@@ -1,0 +1,122 @@
+appId: org.scottishtecharmy.soundscape
+# Roaming flow: every soundscape://action/ link (the audio menu's actions, as
+# an automation or another app sends them), plus the route/ and beacon/ links
+# that give the route actions something to act on.
+#
+# openLink sends a plain VIEW intent, not a BROWSABLE one, so the app takes it
+# as it would from another app (it refuses action links from a browser, see
+# SoundscapeIntents.parse). Most actions only speak, so the flow checks those
+# leave the app on Home; the ones that change the beacon card are checked on
+# it, which also shows the links got through at all.
+---
+- runFlow: ../LaunchHome.yaml
+# The route link below would replace a playing route, but the stop checks need
+# to start from no card.
+- runFlow: ../StopBeacon.yaml
+
+# Callouts. The waits let each one play out before the next.
+- openLink: soundscape://action/my-location
+- runFlow:
+    file: ../../../maestro/Wait.yaml
+    env:
+      timeout: 10000
+- openLink: soundscape://action/around-me
+- runFlow:
+    file: ../../../maestro/Wait.yaml
+    env:
+      timeout: 20000
+- openLink: soundscape://action/ahead-of-me
+- runFlow:
+    file: ../../../maestro/Wait.yaml
+    env:
+      timeout: 20000
+- openLink: soundscape://action/nearby-markers
+- runFlow:
+    file: ../../../maestro/Wait.yaml
+    env:
+      timeout: 10000
+# With nothing playing these say so rather than doing anything.
+- openLink: soundscape://action/callout-beacon
+- openLink: soundscape://action/next-waypoint
+- openLink: soundscape://action/stop-beacon
+- runFlow:
+    file: ../../../maestro/Wait.yaml
+    env:
+      timeout: 5000
+- runFlow:
+    file: ../../../maestro/WaitForScreen.yaml
+    env:
+      screen: Home
+
+# The set-up's route (B -> C).
+- openLink: soundscape://route/Test%20Route
+- extendedWaitUntil:
+    visible:
+      id: routeBeaconTitle
+    timeout: 15000
+- openLink: soundscape://action/beacon-info
+- runFlow:
+    file: ../../../maestro/Wait.yaml
+    env:
+      timeout: 5000
+- openLink: soundscape://action/callout-beacon
+- runFlow:
+    file: ../../../maestro/Wait.yaml
+    env:
+      timeout: 5000
+- openLink: soundscape://action/next-waypoint
+- runFlow:
+    file: ../../../maestro/Wait.yaml
+    env:
+      timeout: 5000
+- openLink: soundscape://action/previous-waypoint
+- runFlow:
+    file: ../../../maestro/Wait.yaml
+    env:
+      timeout: 5000
+# Mute flips the card's mute button, then back. The button is in the row at
+# the bottom of the card, which can be below the fold on a phone whose Home
+# scrolls (the Cubot), so it's only looked at elsewhere.
+- openLink: soundscape://action/mute-beacon
+- runFlow:
+    when:
+      true: ${HOME_SCROLLS !== 'true'}
+    commands:
+      - extendedWaitUntil:
+          visible:
+            text: "Unmute Beacon"
+          timeout: 10000
+- openLink: soundscape://action/mute-beacon
+- runFlow:
+    when:
+      true: ${HOME_SCROLLS !== 'true'}
+    commands:
+      - extendedWaitUntil:
+          visible:
+            text: "Mute Beacon"
+          timeout: 10000
+- openLink: soundscape://action/stop-route
+- extendedWaitUntil:
+    notVisible:
+      id: routeBeaconTitle
+    timeout: 10000
+
+# A beacon on the set-up's marker B, stopped by its own action.
+- openLink: soundscape://beacon/B
+- extendedWaitUntil:
+    visible:
+      id: routeBeaconTitle
+    timeout: 15000
+- runFlow:
+    file: ../../../maestro/Wait.yaml
+    env:
+      timeout: 10000
+- openLink: soundscape://action/stop-beacon
+- extendedWaitUntil:
+    notVisible:
+      id: routeBeaconTitle
+    timeout: 10000
+- runFlow:
+    file: ../../../maestro/WaitForScreen.yaml
+    env:
+      screen: Home
