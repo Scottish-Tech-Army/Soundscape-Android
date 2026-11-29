@@ -689,6 +689,6 @@ class SoundscapeActionExecutorTest {
         val result = executor(service).execute(SoundscapeAction.StopBeacon)
         assertIs<ActionResult.Ok>(result)
         assertEquals("ActionBeaconStopped()", result.speech)
-        assertContentEquals(listOf("destroyBeacon"), service.calls)
+        assertContentEquals(listOf("routeStop"), service.calls)
     }
 }
