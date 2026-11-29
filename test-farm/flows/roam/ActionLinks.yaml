@@ -74,27 +74,33 @@ appId: org.scottishtecharmy.soundscape
     file: ../../../maestro/Wait.yaml
     env:
       timeout: 5000
-# Mute flips the card's mute button, then back. The button is in the row at
-# the bottom of the card, which can be below the fold on a phone whose Home
-# scrolls (the Cubot), so it's only looked at elsewhere.
-- openLink: soundscape://action/mute-beacon
+# Mute flips the card's mute button between "Mute Beacon" and "Unmute Beacon",
+# then back. Farm phones run in other languages (the A52 in Bulgarian), so the
+# flow compares the button's label before and after rather than with English.
+# The button is in the row at the bottom of the card, which can be below the
+# fold on a phone whose Home scrolls (the Cubot), so it's only looked at
+# elsewhere.
 - runFlow:
     when:
       true: ${HOME_SCROLLS !== 'true'}
     commands:
-      - extendedWaitUntil:
-          visible:
-            text: "Unmute Beacon"
-          timeout: 10000
+      - copyTextFrom:
+          id: RouteMute
+      - evalScript: ${output.unmutedLabel = maestro.copiedText}
 - openLink: soundscape://action/mute-beacon
 - runFlow:
     when:
       true: ${HOME_SCROLLS !== 'true'}
-    commands:
-      - extendedWaitUntil:
-          visible:
-            text: "Mute Beacon"
-          timeout: 10000
+    file: ../MuteLabel.yaml
+    env:
+      changed: "true"
+- openLink: soundscape://action/mute-beacon
+- runFlow:
+    when:
+      true: ${HOME_SCROLLS !== 'true'}
+    file: ../MuteLabel.yaml
+    env:
+      changed: "false"
 - openLink: soundscape://action/stop-route
 - extendedWaitUntil:
     notVisible:

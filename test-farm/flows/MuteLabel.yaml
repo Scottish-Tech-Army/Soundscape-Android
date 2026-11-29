@@ -1,0 +1,21 @@
+appId: org.scottishtecharmy.soundscape
+# For roam/ActionLinks.yaml: waits up to 10s for the beacon card's mute button
+# label to differ from output.unmutedLabel (changed: "true", the beacon was
+# muted) or to match it again (changed: "false", unmuted), then asserts it.
+# Compares labels rather than English text because farm phones run in other
+# languages.
+---
+- copyTextFrom:
+    id: RouteMute
+- repeat:
+    while:
+      true: ${(maestro.copiedText !== output.unmutedLabel) !== (changed === 'true')}
+    times: 10
+    commands:
+      - runFlow:
+          file: ../../maestro/Wait.yaml
+          env:
+            timeout: 1000
+      - copyTextFrom:
+          id: RouteMute
+- assertTrue: ${(maestro.copiedText !== output.unmutedLabel) === (changed === 'true')}
