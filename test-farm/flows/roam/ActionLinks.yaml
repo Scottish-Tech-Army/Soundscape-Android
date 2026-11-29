@@ -107,7 +107,8 @@ appId: org.scottishtecharmy.soundscape
       id: routeBeaconTitle
     timeout: 10000
 
-# A beacon on the set-up's marker B, stopped by its own action.
+# A beacon on the set-up's marker B, stopped by its own action. Releases up
+# to 2.0.120 fail this: stop-beacon silenced the beacon but left its card.
 - openLink: soundscape://beacon/B
 - extendedWaitUntil:
     visible:

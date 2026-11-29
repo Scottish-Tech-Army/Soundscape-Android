@@ -167,8 +167,12 @@ class SoundscapeActionExecutor(
             }
         }
 
+        // Every beacon plays through the RoutePlayer, as a one-waypoint route (see
+        // beaconOn), so stopping one ends that playback, as the Stop button on Home's
+        // beacon card does. destroyBeacon() alone silenced the beacon but left the
+        // RoutePlayer's route behind it, and with it the card.
         SoundscapeAction.StopBeacon -> {
-            service.destroyBeacon()
+            service.routeStop()
             ActionResult.Ok(strings.get(StringKey.ActionBeaconStopped))
         }
 
