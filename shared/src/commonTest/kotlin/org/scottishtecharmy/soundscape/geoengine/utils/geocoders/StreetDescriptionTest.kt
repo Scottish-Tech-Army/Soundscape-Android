@@ -17,6 +17,7 @@ import org.scottishtecharmy.soundscape.geojsonparser.geojson.FeatureCollection
 import org.scottishtecharmy.soundscape.geojsonparser.geojson.LineString
 import org.scottishtecharmy.soundscape.geojsonparser.geojson.LngLatAlt
 import org.scottishtecharmy.soundscape.geojsonparser.geojson.Point
+import org.scottishtecharmy.soundscape.geojsonparser.geojson.Polygon
 import org.scottishtecharmy.soundscape.i18n.LocalizedStrings
 import org.scottishtecharmy.soundscape.i18n.PluralKey
 import org.scottishtecharmy.soundscape.i18n.StringKey
@@ -824,6 +825,106 @@ class StreetDescriptionTest {
         // floorDistance=20, ceilingDistance=20 -> adjustment=0.5 -> (18-10)*0.5=4, rounded to the
         // nearest even step -> 10 + 4 = 14.
         assertEquals("14", result.first)
+    }
+
+    @Test
+    fun findStreetNumber_exactHouseIsAtTheHouse() {
+        val sd = newStreetDescription()
+        val ruler = LngLatAlt(-2.657, 51.430).createCheapRuler()
+        val south = LngLatAlt(-2.657, 51.430)
+        val north = getDestinationCoordinate(south, 0.0, 100.0)
+        val way = Way().apply { geometry = LineString(south, north); length = ruler.distance(south, north) }
+        sd.gridState.ruler = ruler
+        sd.ways.add(Pair(way, true))
+
+        val queryPoint = getDestinationCoordinate(getDestinationCoordinate(south, 0.0, 40.0), 90.0, 5.0)
+        // Set back 15m from the street, so that it's clearly not where the user is
+        val housePoint = getDestinationCoordinate(getDestinationCoordinate(south, 0.0, 41.0), 90.0, 15.0)
+        sd.leftSortedNumbers = mapOf(41.0 to house("26", housePoint))
+
+        val result = sd.findStreetNumber(way, queryPoint)
+        assertEquals("26", result.number)
+        assertEquals(housePoint, result.location)
+    }
+
+    @Test
+    fun findStreetNumber_interpolatedHouseIsBetweenItsNeighbours() {
+        val sd = newStreetDescription()
+        val ruler = LngLatAlt(-2.657, 51.430).createCheapRuler()
+        val south = LngLatAlt(-2.657, 51.430)
+        val north = getDestinationCoordinate(south, 0.0, 100.0)
+        val way = Way().apply { geometry = LineString(south, north); length = ruler.distance(south, north) }
+        sd.gridState.ruler = ruler
+        sd.ways.add(Pair(way, true))
+
+        val queryPoint = getDestinationCoordinate(getDestinationCoordinate(south, 0.0, 40.0), 90.0, 5.0)
+        val floorPoint = getDestinationCoordinate(south, 0.0, 20.0)
+        val ceilingPoint = getDestinationCoordinate(south, 0.0, 60.0)
+        sd.rightSortedNumbers = mapOf(
+            20.0 to house("10", floorPoint),
+            60.0 to house("18", ceilingPoint),
+        )
+
+        val result = sd.findStreetNumber(way, queryPoint)
+        assertEquals("14", result.number)
+        val expected = getDestinationCoordinate(south, 0.0, 40.0)
+        val location = assertNotNull(result.location)
+        assertTrue(ruler.distance(expected, location) < 0.5)
+    }
+
+    @Test
+    fun findStreetNumber_insideTheHouseIsWhereTheLocationIs() {
+        val sd = newStreetDescription()
+        val ruler = LngLatAlt(-2.657, 51.430).createCheapRuler()
+        val south = LngLatAlt(-2.657, 51.430)
+        val north = getDestinationCoordinate(south, 0.0, 100.0)
+        val way = Way().apply { geometry = LineString(south, north); length = ruler.distance(south, north) }
+        sd.gridState.ruler = ruler
+        sd.ways.add(Pair(way, true))
+
+        // A 12m square building from 5m to 17m east of the street, the location 6m from its centre
+        val corner = getDestinationCoordinate(getDestinationCoordinate(south, 0.0, 35.0), 90.0, 5.0)
+        val ring = arrayListOf(
+            corner,
+            getDestinationCoordinate(corner, 0.0, 12.0),
+            getDestinationCoordinate(getDestinationCoordinate(corner, 0.0, 12.0), 90.0, 12.0),
+            getDestinationCoordinate(corner, 90.0, 12.0),
+            corner
+        )
+        val building = MvtFeature().apply {
+            housenumber = "26"
+            geometry = Polygon(ring)
+        }
+        val queryPoint = getDestinationCoordinate(getDestinationCoordinate(south, 0.0, 41.0), 90.0, 6.0)
+        sd.leftSortedNumbers = mapOf(41.0 to building)
+
+        val result = sd.findStreetNumber(way, queryPoint)
+        assertEquals("26", result.number)
+        assertEquals(queryPoint, result.location)
+    }
+
+    @Test
+    fun findStreetNumber_interpolatedHouseIsPlacedByItsRoundedNumber() {
+        val sd = newStreetDescription()
+        val ruler = LngLatAlt(-2.657, 51.430).createCheapRuler()
+        val south = LngLatAlt(-2.657, 51.430)
+        val north = getDestinationCoordinate(south, 0.0, 100.0)
+        val way = Way().apply { geometry = LineString(south, north); length = ruler.distance(south, north) }
+        sd.gridState.ruler = ruler
+        sd.ways.add(Pair(way, true))
+
+        // 15m along from house 10 to house 12 at 60m: rounded to 10, so it's at house 10
+        val queryPoint = getDestinationCoordinate(getDestinationCoordinate(south, 0.0, 35.0), 90.0, 5.0)
+        val floorPoint = getDestinationCoordinate(south, 0.0, 20.0)
+        val ceilingPoint = getDestinationCoordinate(south, 0.0, 60.0)
+        sd.rightSortedNumbers = mapOf(
+            20.0 to house("10", floorPoint),
+            60.0 to house("12", ceilingPoint),
+        )
+
+        val result = sd.findStreetNumber(way, queryPoint)
+        assertEquals("10", result.number)
+        assertEquals(floorPoint, result.location)
     }
 
     // ============================================================================================

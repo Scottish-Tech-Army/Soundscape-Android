@@ -130,6 +130,10 @@ fun buildBeaconMoreInfoCallout(
     )
 }
 
+// Nearer than this, the house or place My Location names is where the user is standing - or
+// close enough that GPS error would decide which side it's heard from
+private const val MY_LOCATION_MIN_DIRECTIONAL_DISTANCE = 5.0
+
 @OptIn(ExperimentalCoroutinesApi::class)
 fun buildMyLocationCallout(
     userGeometry: UserGeometry,
@@ -171,10 +175,19 @@ fun buildMyLocationCallout(
                             )
                         )
                     }
+                    // A house number or a place is spoken from where it is, so that the user
+                    // can tell which house or which side of the street it is. A street or an
+                    // area has no one direction, and something the user is standing on has none
+                    // worth giving.
+                    val from = ld.calloutLocation?.takeIf {
+                        userGeometry.ruler.distance(userGeometry.location, it) >=
+                            MY_LOCATION_MIN_DIRECTIONAL_DISTANCE
+                    }
                     list.add(
                         PositionedString(
                             text = ld.name,
-                            type = AudioType.STANDARD
+                            location = from,
+                            type = if (from != null) AudioType.LOCALIZED else AudioType.STANDARD
                         )
                     )
                     list

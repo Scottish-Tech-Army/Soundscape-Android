@@ -10,6 +10,7 @@ import org.scottishtecharmy.soundscape.geojsonparser.geojson.Point
 import org.scottishtecharmy.soundscape.i18n.LocalizedStrings
 import org.scottishtecharmy.soundscape.network.PhotonSearch
 import org.scottishtecharmy.soundscape.screens.home.data.LocationDescription
+import org.scottishtecharmy.soundscape.screens.home.data.LocationType
 import org.scottishtecharmy.soundscape.utils.deferredToLocationDescription
 
 class PhotonGeocoder(
@@ -148,7 +149,11 @@ class PhotonGeocoder(
         analyticsLogger("photonReverseGeocode")
 
         return searchResult?.features?.firstNotNullOfOrNull { feature ->
-            feature.toPhotonLocationDescription(localizedStrings).also(processor)
+            feature.toPhotonLocationDescription(localizedStrings).also(processor).also {
+                // A house, or a named place with an address, is at one spot; a street's
+                // location is just somewhere along it
+                if (it.locationType == LocationType.StreetNumber) it.calloutLocation = it.location
+            }
         }
     }
 

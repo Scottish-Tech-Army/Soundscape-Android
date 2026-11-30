@@ -91,11 +91,14 @@ fun buildAddressLocationDescription(
         chosenName = formattedAddress.substringBefore('\n')
     }
 
+    val location = LngLatAlt(longitude, latitude)
     return LocationDescription(
         name = chosenName,
         description = formattedAddress.replace("\n", ", ").substringBeforeLast(","),
-        location = LngLatAlt(longitude, latitude),
+        location = location,
         locationType = locationType,
         source = source,
+        // Only a house number is at one spot: a street's location is just somewhere along it
+        calloutLocation = location.takeIf { locationType == LocationType.StreetNumber },
     )
 }
