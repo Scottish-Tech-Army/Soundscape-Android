@@ -256,19 +256,20 @@ class OfflineGeocoder(
                 val nearestWay = description.nearestWayOnStreet(userGeometry.location)
                 if ((nearestWay != null) && !ignoreHouseNumbers) {
                     val houseNumber =
-                        description.getStreetNumber(nearestWay.first, userGeometry.location)
-                    if (houseNumber.first.isNotEmpty()) {
+                        description.findStreetNumber(nearestWay.first, userGeometry.location)
+                    if (houseNumber.number.isNotEmpty()) {
                         // We've got a street number
                         val houseFeature = MvtFeature()
                         houseFeature.properties = hashMapOf()
                         houseFeature.properties?.let { props ->
-                            props["housenumber"] = houseNumber.first
+                            props["housenumber"] = houseNumber.number
                             props["street"] = nearbyName
-                            props["opposite"] = houseNumber.second
+                            props["opposite"] = houseNumber.opposite
                         }
                         houseFeature.geometry = Point(userGeometry.location)
                         return houseFeature.deferredToLocationDescription(LocationSource.OfflineGeocoder)
                             .also(processor)
+                            .also { it.calloutLocation = houseNumber.location }
                     }
                 }
                 blockAddress?.let { return it }
@@ -376,9 +377,11 @@ class OfflineGeocoder(
             val nearestBusStop = busStopTree.getNearestFeature(location, gridState.ruler, 20.0)
             if (nearestBusStop != null) {
                 val busStopText = (nearestBusStop as MvtFeature).getText(localizedStrings)
+                val stop = getNearestPointOnFeature(nearestBusStop, location)
                 return LocationDescription(
                     name = busStopText.text,
-                    location = getNearestPointOnFeature(nearestBusStop, location)
+                    location = stop,
+                    calloutLocation = stop
                 )
             }
 
@@ -388,6 +391,7 @@ class OfflineGeocoder(
             insidePois.forEach { poi ->
                 val mvt = poi as MvtFeature
                 if (!mvt.name.isNullOrEmpty()) {
+                    // Inside it, so there's no direction to speak it from
                     val featureText = mvt.getText(localizedStrings)
                     return LocationDescription(
                         name = featureText.text,
@@ -414,9 +418,11 @@ class OfflineGeocoder(
                 poiStrategy()
             )?.let { best ->
                 val mvt = best.feature as MvtFeature
+                val poi = getNearestPointOnFeature(mvt, location)
                 return LocationDescription(
                     name = mvt.getText(localizedStrings).text,
-                    location = getNearestPointOnFeature(mvt, location),
+                    location = poi,
+                    calloutLocation = poi,
                 )
             }
         }
@@ -513,6 +519,7 @@ class OfflineGeocoder(
         houseFeature.geometry = Point(location)
         return houseFeature.deferredToLocationDescription(LocationSource.OfflineGeocoder)
             .also(processor)
+            .also { it.calloutLocation = getNearestPointOnFeature(nearest, location) }
     }
 
     /** Whether a road runs between [from] and [to], so that they're in different blocks. */

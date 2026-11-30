@@ -772,10 +772,26 @@ class StreetDescription(
     }
 
     /**
+     * A best guess house number, from [findStreetNumber]. [opposite] is true when it's on the
+     * other side of the street, and [location] is where the house is - the nearest point of it
+     * when it's one that's mapped, which is the location asked about when that's inside it, or a
+     * point between the two either side of it when the number is interpolated.
+     */
+    data class StreetNumber(
+        val number: String,
+        val opposite: Boolean,
+        val location: LngLatAlt?
+    )
+
+    /**
      * Given a point and a Way this function returns the best guess house number for it. The Boolean
      * is true if the house number is on the other side of the street.
      */
-    fun getStreetNumber(way: Way, location: LngLatAlt): Pair<String, Boolean> {
+    fun getStreetNumber(way: Way, location: LngLatAlt): Pair<String, Boolean> =
+        findStreetNumber(way, location).let { Pair(it.number, it.opposite) }
+
+    /** [getStreetNumber], along with where the house is. */
+    fun findStreetNumber(way: Way, location: LngLatAlt): StreetNumber {
 
         // Find the way in our list and see which direction it's going
         var direction: Boolean? = null
@@ -785,7 +801,7 @@ class StreetDescription(
                 break
             }
         }
-        if (direction == null) return Pair("", false)
+        if (direction == null) return StreetNumber("", false, null)
 
         // Get the distance along our lines of points
         val pdh = getDistanceToFeature(location, way, gridState.ruler)
@@ -813,22 +829,27 @@ class StreetDescription(
             var floorDistance = Double.MAX_VALUE
 
             var houseNumber = ""
+            var house: MvtFeature? = null
             if (ceiling != null) {
                 ceilingDistance = ceiling - distance
-                if (ceilingDistance < 10.0)
+                if (ceilingDistance < 10.0) {
                     houseNumber = ceilingValue?.housenumber ?: ""
+                    house = ceilingValue
+                }
             }
             if (floor != null) {
                 floorDistance = distance - floor
                 if ((floorDistance < 10.0) &&
                     ((floorDistance < ceilingDistance) || houseNumber.isEmpty())
-                )
+                ) {
                     houseNumber = floorValue?.housenumber ?: ""
+                    house = floorValue
+                }
             }
 
             // Check to see if we have an exact match
             if (houseNumber.isNotEmpty())
-                return Pair(houseNumber, side != locationSide)
+                return StreetNumber(houseNumber, side != locationSide, house?.let { nearestPoint(it, location) })
 
             if ((ceilingDistance != Double.MAX_VALUE) && ((floorDistance != Double.MAX_VALUE))) {
                 val floorNumber = parseHouseNumber(floorValue?.housenumber ?: "")
@@ -837,13 +858,48 @@ class StreetDescription(
                     val adjustment = floorDistance / (ceilingDistance + floorDistance)
                     val interpolatedDouble = ((ceilingNumber - floorNumber) * adjustment)
                     val interpolatedInt = round(interpolatedDouble / 2.0).toInt() * 2
-                    return Pair((interpolatedInt + floorNumber).toString(), side != locationSide)
+                    return StreetNumber(
+                        (interpolatedInt + floorNumber).toString(),
+                        side != locationSide,
+                        interpolatedHouseLocation(
+                            floorValue, ceilingValue, interpolatedInt, ceilingNumber - floorNumber, location
+                        )
+                    )
                 }
             }
             if (houseNumber.isNotEmpty())
-                return Pair(houseNumber, side != locationSide)
+                return StreetNumber(houseNumber, side != locationSide, house?.let { nearestPoint(it, location) })
         }
-        return Pair("", false)
+        return StreetNumber("", false, null)
+    }
+
+    /** The point of [house] nearest to [location] - [location] itself when it's inside it. */
+    private fun nearestPoint(house: MvtFeature, location: LngLatAlt): LngLatAlt =
+        getDistanceToFeature(location, house, gridState.ruler).point
+
+    /**
+     * Where an interpolated house is: [offset] numbers on from [floor] out of the [span] to
+     * [ceiling]. It's placed by the number it was given rather than by where [location] is
+     * between its neighbours, as that's rounded - a house called 10 is at house 10, not a third
+     * of the way to house 12.
+     */
+    private fun interpolatedHouseLocation(
+        floor: MvtFeature?,
+        ceiling: MvtFeature?,
+        offset: Int,
+        span: Int,
+        location: LngLatAlt
+    ): LngLatAlt? {
+        if ((floor == null) || (ceiling == null)) return null
+        val fraction = if (span == 0) 0.0 else offset.toDouble() / span
+        if (fraction <= 0.0) return nearestPoint(floor, location)
+        if (fraction >= 1.0) return nearestPoint(ceiling, location)
+        val floorPoint = getCentralPointForFeature(floor) ?: return null
+        val ceilingPoint = getCentralPointForFeature(ceiling) ?: return null
+        return LngLatAlt(
+            floorPoint.longitude + (ceilingPoint.longitude - floorPoint.longitude) * fraction,
+            floorPoint.latitude + (ceilingPoint.latitude - floorPoint.latitude) * fraction
+        )
     }
 
     data class StreetPosition(

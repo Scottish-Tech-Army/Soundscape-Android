@@ -105,6 +105,7 @@ class FusedGeocoder(
                                 streetResult.name = photonResult.name
                             }
                             streetResult.location = photonResult.location
+                            streetResult.calloutLocation = photonResult.location
                             streetResult.typeDescription = photonResult.typeDescription
                             continue
                         }
@@ -137,12 +138,22 @@ class FusedGeocoder(
         }
 
         val platformResult = if (geocoderList.size > 1) geocoderResults[0] else null
-        if (platformResult != null) {
-            if (platformResult.locationType == LocationType.StreetNumber) {
-                return platformResult
-            }
+        val result = if (platformResult?.locationType == LocationType.StreetNumber) {
+            platformResult
+        } else {
+            if (geocoderList.size > 1) geocoderResults[1] else geocoderResults[0]
         }
+        // A network geocoder's house can be further down the street - the platform one picks
+        // whichever of its answers is on the map matched road, and an address range is placed
+        // along the middle of it. Too far off, its direction isn't where the user is.
+        result?.calloutLocation = result?.calloutLocation?.takeIf {
+            userGeometry.ruler.distance(userGeometry.location, it) <= MAX_ONLINE_CALLOUT_DISTANCE
+        }
+        return result
+    }
 
-        return if (geocoderList.size > 1) geocoderResults[1] else geocoderResults[0]
+    companion object {
+        // How far away a network geocoder's house can be and still be spoken from its direction
+        const val MAX_ONLINE_CALLOUT_DISTANCE = 25.0
     }
 }

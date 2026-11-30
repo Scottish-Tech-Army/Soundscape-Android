@@ -29,6 +29,13 @@ data class LocationDescription(
     var source: LocationSource = LocationSource.UnknownSource,
     var orderId: Long = 0L,
     var databaseId: Long = 0,
+    /**
+     * Where the house or place a reverse geocode named actually is, so that My Location can
+     * speak its name from that direction. Null when the answer is a street, an area or anything
+     * else which isn't at one spot - and [location] can't stand in for it, as the offline
+     * geocoder gives the location it was asked about there, not the house's.
+     */
+    var calloutLocation: LngLatAlt? = null,
 
     // Deferred properties
     var feature: Feature? = null,
