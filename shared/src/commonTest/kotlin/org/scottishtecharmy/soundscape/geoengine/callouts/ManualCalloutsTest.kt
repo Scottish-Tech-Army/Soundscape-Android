@@ -437,4 +437,117 @@ class ManualCalloutsTest {
         assertEquals(strings.get(StringKey.CalloutsNoBeaconActive), callout.positionedStrings[0].text)
         assertEquals(AudioType.STANDARD, callout.positionedStrings[0].type)
     }
+
+    // ---- Relative directions for manual callouts ------------------------------------------
+
+    @Test
+    fun whatsAroundMe_withRelativeDirections_usesLeftRightAheadBehind() {
+        val origin = LngLatAlt(-2.657, 51.430)
+        val north = getDestinationCoordinate(origin, 0.0, 100.0)
+        val east = getDestinationCoordinate(origin, 90.0, 100.0)
+        val south = getDestinationCoordinate(origin, 180.0, 100.0)
+        val west = getDestinationCoordinate(origin, 270.0, 100.0)
+
+        val collection = FeatureCollection().apply {
+            addFeature(landmark("North Point", north))
+            addFeature(landmark("East Point", east))
+            addFeature(landmark("South Point", south))
+            addFeature(landmark("West Point", west))
+        }
+        val gridState = GridState()
+        gridState.featureTrees[TreeId.PLACES_AND_LANDMARKS.id] = FeatureTree(collection)
+
+        val userGeometry = UserGeometry(location = origin, phoneHeading = 0.0)
+        val callout = buildWhatsAroundMeCallout(
+            userGeometry = userGeometry,
+            hasValidLocation = true,
+            localizedStrings = strings,
+            gridState = gridState,
+            useRelativeDirections = true,
+            relativeDirectionMode = "LeftRight",
+        )
+
+        assertEquals(4, callout.positionedStrings.size)
+        assertTrue(callout.positionedStrings[0].text.contains("${StringKey.RelativeLeftRightDirectionBehind}"))
+        assertTrue(callout.positionedStrings[1].text.contains("${StringKey.RelativeLeftRightDirectionLeft}"))
+        assertTrue(callout.positionedStrings[2].text.contains("${StringKey.RelativeLeftRightDirectionAhead}"))
+        assertTrue(callout.positionedStrings[3].text.contains("${StringKey.RelativeLeftRightDirectionRight}"))
+    }
+
+    @Test
+    fun aheadOfMe_withRelativeDirections_usesSelectedMode() {
+        val origin = LngLatAlt(-2.657, 51.430)
+        val north = getDestinationCoordinate(origin, 0.0, 100.0)
+        val collection = FeatureCollection().apply {
+            addFeature(landmark("North Point", north))
+        }
+        val gridState = GridState()
+        gridState.featureTrees[TreeId.PLACES_AND_LANDMARKS.id] = FeatureTree(collection)
+
+        val userGeometry = UserGeometry(location = origin, phoneHeading = 0.0)
+        val callout = buildAheadOfMeCallout(
+            userGeometry = userGeometry,
+            hasValidLocation = true,
+            localizedStrings = strings,
+            gridState = gridState,
+            useRelativeDirections = true,
+            relativeDirectionMode = "LeftRight",
+        )
+
+        assertNotNull(callout)
+        assertEquals(1, callout.positionedStrings.size)
+        assertTrue(callout.positionedStrings[0].text.contains("${StringKey.RelativeLeftRightDirectionAhead}"))
+    }
+
+    @Test
+    fun nearbyMarkers_withRelativeDirections_usesLeftRight() {
+        val origin = LngLatAlt(-2.657, 51.430)
+        val west = getDestinationCoordinate(origin, 270.0, 100.0)
+        val markers = FeatureCollection().apply {
+            addFeature(landmark("West Marker", west))
+        }
+        val gridState = GridState()
+        gridState.markerTree = FeatureTree(markers)
+
+        val userGeometry = UserGeometry(location = origin, phoneHeading = 0.0)
+        val callout = buildNearbyMarkersCallout(
+            userGeometry = userGeometry,
+            hasValidLocation = true,
+            localizedStrings = strings,
+            gridState = gridState,
+            useRelativeDirections = true,
+            relativeDirectionMode = "LeftRight",
+        )
+
+        assertEquals(1, callout.positionedStrings.size)
+        assertTrue(callout.positionedStrings[0].text.contains("${StringKey.RelativeLeftRightDirectionLeft}"))
+    }
+
+    @Test
+    fun beaconMoreInfo_withRelativeDirections_usesRelativeWhenHeadingKnownAndCompassWhenNull() {
+        val origin = LngLatAlt(-2.657, 51.430)
+        val east = getDestinationCoordinate(origin, 90.0, 100.0)
+
+        val withHeading = buildBeaconMoreInfoCallout(
+            userGeometry = UserGeometry(location = origin, phoneHeading = 0.0, currentBeacon = east),
+            localizedStrings = strings,
+            beaconName = "Library",
+            address = null,
+            useRelativeDirections = true,
+            relativeDirectionMode = "LeftRight",
+        )
+        assertNotNull(withHeading)
+        assertTrue(withHeading.positionedStrings[0].text.contains("${StringKey.RelativeLeftRightDirectionRight}"))
+
+        val withoutHeading = buildBeaconMoreInfoCallout(
+            userGeometry = UserGeometry(location = origin, phoneHeading = null, currentBeacon = east),
+            localizedStrings = strings,
+            beaconName = "Library",
+            address = null,
+            useRelativeDirections = true,
+            relativeDirectionMode = "LeftRight",
+        )
+        assertNotNull(withoutHeading)
+        assertTrue(withoutHeading.positionedStrings[0].text.contains("${StringKey.DirectionsCardinalEast}"))
+    }
 }

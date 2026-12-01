@@ -110,6 +110,8 @@ import org.scottishtecharmy.soundscape.resources.settings_relative_directions_cl
 import org.scottishtecharmy.soundscape.resources.settings_relative_directions_degrees
 import org.scottishtecharmy.soundscape.resources.settings_relative_directions_description
 import org.scottishtecharmy.soundscape.resources.settings_relative_directions_left_right
+import org.scottishtecharmy.soundscape.resources.settings_relative_directions_manual_callouts_description
+import org.scottishtecharmy.soundscape.resources.settings_relative_directions_manual_callouts_text
 import org.scottishtecharmy.soundscape.resources.settings_relative_directions_text
 import org.scottishtecharmy.soundscape.resources.settings_reset_button
 import org.scottishtecharmy.soundscape.resources.settings_reset_button_hint
@@ -430,6 +432,18 @@ fun SharedSettingsScreen(
                         SettingDescriptionAndOption(
                             Res.string.settings_relative_directions_description,
                             relativeDirectionDescriptions[relativeDirectionValues.indexOf(it)],
+                            textColor
+                        )
+                    },
+                )
+                switchPreference(
+                    key = PreferenceKeys.RELATIVE_DIRECTION_MANUAL_CALLOUTS,
+                    defaultValue = PreferenceDefaults.RELATIVE_DIRECTION_MANUAL_CALLOUTS,
+                    modifier = expandedSectionModifier,
+                    title = {
+                        SettingDetails(
+                            Res.string.settings_relative_directions_manual_callouts_text,
+                            Res.string.settings_relative_directions_manual_callouts_description,
                             textColor
                         )
                     },

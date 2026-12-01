@@ -23,6 +23,7 @@ import org.scottishtecharmy.soundscape.geoengine.utils.getTriangleForDirection
 import org.scottishtecharmy.soundscape.geojsonparser.geojson.Feature
 import org.scottishtecharmy.soundscape.i18n.LocalizedStrings
 import org.scottishtecharmy.soundscape.i18n.StringKey
+import org.scottishtecharmy.soundscape.preferences.PreferenceDefaults
 import org.scottishtecharmy.soundscape.screens.home.data.LocationDescription
 
 /**
@@ -95,13 +96,20 @@ fun buildBeaconMoreInfoCallout(
     localizedStrings: LocalizedStrings?,
     beaconName: String,
     address: LocationDescription?,
+    useRelativeDirections: Boolean = false,
+    relativeDirectionMode: String = PreferenceDefaults.RELATIVE_DIRECTION,
 ): TrackedCallout? {
     val beacon = userGeometry.currentBeacon ?: return null
 
     val distance = userGeometry.ruler.distance(userGeometry.location, beacon)
     val bearing = userGeometry.ruler.bearing(userGeometry.location, beacon)
     val distanceString = formatDistanceAndDirection(
-        distance, bearing, localizedStrings, speed = userGeometry.speed
+        distance,
+        bearing,
+        localizedStrings,
+        userHeading = if (useRelativeDirections) userGeometry.heading() else null,
+        relativeDirectionMode = relativeDirectionMode,
+        speed = userGeometry.speed,
     )
     val street = address?.description?.takeIf { it.isNotEmpty() }
         ?: address?.name?.takeIf { it.isNotEmpty() }
@@ -267,6 +275,8 @@ fun buildWhatsAroundMeCallout(
     hasValidLocation: Boolean,
     localizedStrings: LocalizedStrings,
     gridState: GridState,
+    useRelativeDirections: Boolean = false,
+    relativeDirectionMode: String = PreferenceDefaults.RELATIVE_DIRECTION,
 ): TrackedCallout {
 
     var results: MutableList<PositionedString> = mutableListOf()
@@ -341,6 +351,8 @@ fun buildWhatsAroundMeCallout(
                             poiLocation.distance,
                             poiLocation.heading,
                             localizedStrings,
+                            userHeading = if (useRelativeDirections) userGeometry.heading() else null,
+                            relativeDirectionMode = relativeDirectionMode,
                             speed = userGeometry.speed
                         )
                     }"
@@ -371,6 +383,8 @@ fun buildAheadOfMeCallout(
     hasValidLocation: Boolean,
     localizedStrings: LocalizedStrings,
     gridState: GridState,
+    useRelativeDirections: Boolean = false,
+    relativeDirectionMode: String = PreferenceDefaults.RELATIVE_DIRECTION,
 ): TrackedCallout? {
 
     var results: MutableList<PositionedString> = mutableListOf()
@@ -415,6 +429,8 @@ fun buildAheadOfMeCallout(
                             poiLocation.distance,
                             poiLocation.heading,
                             localizedStrings,
+                            userHeading = if (useRelativeDirections) userGeometry.heading() else null,
+                            relativeDirectionMode = relativeDirectionMode,
                             speed = userGeometry.speed
                         )
                     }"
@@ -455,6 +471,8 @@ fun buildNearbyMarkersCallout(
     hasValidLocation: Boolean,
     localizedStrings: LocalizedStrings,
     gridState: GridState,
+    useRelativeDirections: Boolean = false,
+    relativeDirectionMode: String = PreferenceDefaults.RELATIVE_DIRECTION,
 ): TrackedCallout {
 
     var results: MutableList<PositionedString> = mutableListOf()
@@ -489,6 +507,8 @@ fun buildNearbyMarkersCallout(
                                 markerLocation.distance,
                                 markerLocation.heading,
                                 localizedStrings,
+                                userHeading = if (useRelativeDirections) userGeometry.heading() else null,
+                                relativeDirectionMode = relativeDirectionMode,
                                 speed = userGeometry.speed
                             )
                         }"

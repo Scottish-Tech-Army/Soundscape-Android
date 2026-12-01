@@ -60,6 +60,10 @@
     <string name="settings_relative_directions_degrees">Degrees</string>
     <!-- Left/Right relative direction mode e.g. Left, or Right or Behind -->
     <string name="settings_relative_directions_left_right">Left/Right</string>
+    <!-- Option to use relative directions (e.g. Left/Right) in manual callouts instead of compass directions -->
+    <string name="settings_relative_directions_manual_callouts_text">Use relative directions for Around Me and Ahead of Me</string>
+    <!-- Longer description for using relative directions in manual callouts -->
+    <string name="settings_relative_directions_manual_callouts_description">Speak directions relative to the way you are facing in Around Me, Ahead of Me, Nearby Markers, and Beacon Info instead of compass directions.</string>
     <!-- Hint for Settings sections to indicate what tapping on the section will do when it is expanded -->
     <string name="settings_collapse_section">collapse section</string>
     <!-- Hint for Settings sections to indicate what tapping on the section will do when it is collapsed -->
