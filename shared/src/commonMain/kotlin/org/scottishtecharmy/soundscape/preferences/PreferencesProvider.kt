@@ -70,6 +70,12 @@ object PreferenceKeys {
     const val DISTANCE_TO_INTERSECTION = "DistanceToIntersection"
     const val POSITION_INCLUDES_HEADING_AND_DISTANCE = "PositionTextDescription"
     const val RELATIVE_DIRECTION = "RelativeDirectionMode"
+    /**
+     * Whether manual callouts (Around Me, Ahead of Me, Nearby Markers, Beacon Info) use relative
+     * directions based on the user's heading instead of compass directions. Off by default to
+     * preserve the existing compass-plus-spatial-audio behaviour.
+     */
+    const val RELATIVE_DIRECTION_MANUAL_CALLOUTS = "RelativeDirectionManualCallouts"
 
     const val BEACON_TYPE = "BeaconType"
     const val SPEECH_RATE = "SpeechRate"
@@ -135,6 +141,7 @@ object PreferenceDefaults {
     // mobility training in some countries but is unfamiliar in others, and in Swahili the hour
     // count itself differs (saa tatu is 9 o'clock).
     const val RELATIVE_DIRECTION = "LeftRight"
+    const val RELATIVE_DIRECTION_MANUAL_CALLOUTS = false
 
     const val BEACON_TYPE = "Classic"
     const val SPEECH_RATE = 1.0f

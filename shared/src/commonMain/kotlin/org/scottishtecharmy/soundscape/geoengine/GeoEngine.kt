@@ -204,6 +204,17 @@ class GeoEngine {
             PreferenceDefaults.RELATIVE_DIRECTION
         }
 
+    /** Whether manual callouts (Around Me, Ahead of Me, etc.) use relative directions. */
+    fun useRelativeDirectionsForManualCallouts(): Boolean =
+        if (::preferencesProvider.isInitialized) {
+            preferencesProvider.getBoolean(
+                PreferenceKeys.RELATIVE_DIRECTION_MANUAL_CALLOUTS,
+                PreferenceDefaults.RELATIVE_DIRECTION_MANUAL_CALLOUTS
+            )
+        } else {
+            PreferenceDefaults.RELATIVE_DIRECTION_MANUAL_CALLOUTS
+        }
+
     lateinit var geocoder: SoundscapeGeocoder
     private lateinit var multiGeocoder: MultiGeocoder
     lateinit var tileSearch: TileSearch
@@ -916,6 +927,8 @@ class GeoEngine {
             hasValidLocation = locationProvider.hasValidLocation(),
             localizedStrings = localizedStrings,
             gridState = gridState,
+            useRelativeDirections = useRelativeDirectionsForManualCallouts(),
+            relativeDirectionMode = relativeDirectionMode(),
         )
     }
 
@@ -927,6 +940,8 @@ class GeoEngine {
             hasValidLocation = locationProvider.hasValidLocation(),
             localizedStrings = localizedStrings,
             gridState = gridState,
+            useRelativeDirections = useRelativeDirectionsForManualCallouts(),
+            relativeDirectionMode = relativeDirectionMode(),
         )
     }
 
@@ -963,6 +978,8 @@ class GeoEngine {
             localizedStrings = localizedStrings,
             beaconName = beaconName,
             address = getOfflineAddress(beacon),
+            useRelativeDirections = useRelativeDirectionsForManualCallouts(),
+            relativeDirectionMode = relativeDirectionMode(),
         )
     }
 
@@ -974,6 +991,8 @@ class GeoEngine {
             hasValidLocation = locationProvider.hasValidLocation(),
             localizedStrings = localizedStrings,
             gridState = gridState,
+            useRelativeDirections = useRelativeDirectionsForManualCallouts(),
+            relativeDirectionMode = relativeDirectionMode(),
         )
     }
 
@@ -1147,6 +1166,7 @@ private val BOOLEAN_SETTINGS = setOf(
     PreferenceKeys.DISTANCE_TO_BEACON,
     PreferenceKeys.DISTANCE_TO_INTERSECTION,
     PreferenceKeys.POSITION_INCLUDES_HEADING_AND_DISTANCE,
+    PreferenceKeys.RELATIVE_DIRECTION_MANUAL_CALLOUTS,
     PreferenceKeys.MIX_AUDIO,
     PreferenceKeys.HEAD_TRACKING_ENABLED,
     PreferenceKeys.RECORD_TRAVEL,
