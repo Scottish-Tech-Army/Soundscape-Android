@@ -5,6 +5,7 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.RowScope
 import androidx.compose.foundation.layout.aspectRatio
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -126,8 +127,13 @@ data class ButtonState(
     val hintInactive: StringResource? = null,
 )
 
+/**
+ * One of the route card's buttons. Each takes an equal share of the row, so that however many
+ * there are and however large the text is set, none is squeezed - the full screen map button, last
+ * of six, used to get only what the others left.
+ */
 @Composable
-fun CardStatefulButton(
+fun RowScope.CardStatefulButton(
     states: Array<ButtonState>,
     currentState: Int,
     active: Boolean = true,
@@ -153,7 +159,7 @@ fun CardStatefulButton(
         shape = MaterialTheme.shapes.small,
         colors = if (!LocalInspectionMode.current) currentAppButtonColors else ButtonDefaults.buttonColors(),
         contentPadding = PaddingValues(horizontal = 0.dp, vertical = 0.dp),
-        modifier = modifier,
+        modifier = modifier.weight(1f).padding(horizontal = 2.dp),
     ) {
         Icon(
             modifier = modifier,
@@ -169,7 +175,7 @@ fun CardStatefulButton(
 }
 
 @Composable
-fun CardButton(
+fun RowScope.CardButton(
     onClick: () -> Unit,
     imageVector: ImageVector,
     active: Boolean = true,
