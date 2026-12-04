@@ -426,7 +426,7 @@
     <string name="osm_vacuum_cleaner">ร้านเครื่องดูดฝุ่น</string>
     <string name="osm_mobile_phone">ร้านโทรศัพท์มือถือ</string>
     <string name="osm_carpet">ร้านพรม</string>
-    <string name="osm_trade">ร้านค้าทั่วไป</string>
+    <string name="osm_trade">ร้านวัสดุก่อสร้าง</string>
     <string name="osm_garden_centre">ร้านต้นไม้และสวน</string>
     <string name="osm_florist">ร้านดอกไม้</string>
     <string name="osm_fireplace">เตาผิง</string>
@@ -470,7 +470,7 @@
     <string name="osm_biergarten">สวนเบียร์</string>
     <string name="osm_running">ลู่วิ่ง</string>
     <string name="osm_glaziery">ร้านกระจก</string>
-    <string name="osm_garages">อู่ซ่อมรถ</string>
+    <string name="osm_garages">โรงจอดรถ</string>
     <string name="osm_retail">ร้านค้าปลีก</string>
     <string name="osm_hotel">โรงแรม</string>
     <string name="osm_camp_site">ลานตั้งแคมป์</string>
@@ -1081,7 +1081,7 @@
     <string name="osm_cheese">ร้านชีส</string>
     <string name="osm_bakery">ร้านเบเกอรี่</string>
     <string name="osm_telecommunication">ร้านโทรคมนาคม</string>
-    <string name="osm_tax">สำนักงานภาษี</string>
+    <string name="osm_tax">สำนักงานที่ปรึกษาภาษี</string>
     <string name="osm_real_estate_agent">ตัวแทนอสังหาริมทรัพย์</string>
     <string name="osm_notary">สำนักงานรับรองเอกสาร</string>
     <string name="osm_ngo">สำนักงานองค์กรพัฒนาเอกชน</string>
@@ -1324,7 +1324,7 @@
     <string name="tour_continue_hint">ปิดป๊อปอัปและดำเนินบทเรียนต่อ</string>
     <string name="voice_cmd_help_response">คำสั่งเสียงที่ใช้งานได้:</string>
     <string name="voice_cmd_listening">กำลังฟัง…</string>
-    <string name="voice_cmd_not_recognized">ขออภัย ไม่พบคำสั่ง %1$s คำสั่งเสียง %2$s จะแสดงรายการคำสั่งที่ใช้งานได้</string>
+    <string name="voice_cmd_not_recognized">ขออภัย ไม่พบคำสั่ง %1$s คำสั่งเสียง %2$s จะบอกรายการคำสั่งที่ใช้งานได้</string>
     <string name="voice_cmd_list_routes">แสดงรายการเส้นทาง</string>
     <string name="voice_cmd_routes_list">เส้นทางที่มีอยู่ ได้แก่</string>
     <string name="voice_cmd_list_markers">แสดงรายการหมุด</string>
@@ -1649,7 +1649,7 @@
     <string name="callouts_verbosity_level_detailed">ละเอียด</string>
     <string name="callouts_verbosity_set">ระดับรายละเอียดการแจ้งเตือน: %1$s</string>
     <string name="callouts_streets_and_junctions">ถนนและทางแยก</string>
-    <string name="callouts_streets_and_junctions_description">ทางแยกข้างหน้าและถนนที่คุณกำลังเดินอยู่</string>
+    <string name="callouts_streets_and_junctions_description">ทางแยกข้างหน้าและถนนที่คุณอยู่</string>
     <string name="callouts_places_to_call_out">สถานที่ที่จะแจ้งเตือน</string>
     <string name="callouts_places_to_call_out_description">ประเภทของสถานที่ที่จะแจ้งเตือนเมื่อคุณเดินผ่าน เลือกได้มากเท่าที่ต้องการ หรือเลือก ทั้งหมด หรือ ไม่แจ้งสถานที่ หมุดของคุณจะถูกแจ้งเตือนเสมอ</string>
     <string name="callouts_places_everything">ทั้งหมด</string>
