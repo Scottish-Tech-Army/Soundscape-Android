@@ -110,7 +110,19 @@ magázásra, anyanyelvi ellenőrzés nélkül. A „Készen áll!” önmagában
 
 **A kérdés:** természetesen hangzanak így? Ha nem, hogyan mondaná?
 
-### Q3 — Valami más? *(Anything else)*
+### Q3 — „Ön előtt: Andrássy út” *(“Ahead Moor Road”, changed 2026-12-04)*
+
+**Mikor hallja:** gyalog, amikor egy út közvetlenül Ön előtt, a haladási irányában van.
+
+**Angolul:** „Ahead Moor Road”
+
+**Most így szól:** „Ön előtt: Andrássy út”. Korábban „Előre Andrássy út” volt.
+
+**Amiben bizonytalanok vagyunk:** az „Előre” mozgás irányát jelenti, és felszólításnak hangzik, ezért cseréltük. Az új változatot mi választottuk, nem anyanyelvi beszélő.
+
+**A kérdés:** természetesen hangzik? Jobb lenne „Ön előtt az Andrássy út”, „Előttem: Andrássy út” vagy más?
+
+### Q4 — Valami más? *(Anything else)*
 
 Ha egy mondat angolból fordítottnak hangzik, túl hosszú vagy nem érthető,
 szóljon nekünk.

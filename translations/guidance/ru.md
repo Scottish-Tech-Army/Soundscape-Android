@@ -19,7 +19,7 @@ Yurt Page's terms still ship and are marked `confirmed` in the Spanish-file
 sense: "confirmed then, not re-checked since." Everything newer is AI.
 
 The authored Siri phrases (`ru.lproj`) match the help text. Questions:
-`docs/translation-questions/questions-ru.md` (Q1…Q9).
+`docs/translation-questions/questions-ru.md` (Q1…Q10).
 
 ## Glossary
 
@@ -90,7 +90,8 @@ visual thing with no connection to speech. They have been replaced by
    decided (2026-09-29). The third button, «Моя позиция» (an AI pass, 2026-08-20), was
    aligned to «Моё местоположение».
 8. **The four detail levels** (Подробный / Упрощённый / Основной / Беззвучный), renamed 2026-09-30 (C22) and retranslated literally: distinct by ear? Better names for the middle two?
-9. Anything else.
+9. Motorway junctions: «На M8 у съезда 2, Robroyston» since 2026-12-04 (was ungrammatical «у Съезд 2»; the junction strings are only heard after «у», so genitive). «съезд» or «развязка»? AI choice.
+10. Anything else.
 
 ## Provenance
 
@@ -126,3 +127,5 @@ Also changed the same day:
 **2026-10-01 — home-button names.** Ahead of Me button «Впереди\nменя» → «Передо\nмной»; help and tour «Отметки рядом» → «Ближайшие отметки» (5 strings) (C27).
 
 **2026-11-27 — unnamed train/tram line (C30), left for a speaker.** `directions_generic_train` / `directions_generic_tram` still name the vehicle: «На %1$s» needs the prepositional («железной дороге») and «вдоль %1$s» the genitive («железной дороги»), so no one word fits; a template needs rewording.
+
+**2026-12-04 — full review (1697 units), no speaker involved.** 43 flagged, 40 applied in `cd52bfa1a`. Junction callouts said «у Съезд 15»; `directions_junction_with_ref(_and_name)` are now genitive «съезда %1$s» (asked as Q9). Ten OSM names had a bracketed gloss the screen reader reads aloud («Додзё (зал боевых искусств)» …). Place types wrong or sharing a word: trade shop «Торговая точка» → «Магазин стройматериалов», trophy («трофеи») → «Магазин кубков и наград», caravan site («караван») → «Стоянка для автодомов», beacon «Бакен» (a buoy) → «Навигационный знак», lift gate → «Шлагбаум», fire flapper «лопатка» → «хлопушка», confectionery (= pastry), beauty (= cosmetics), variety store (= general), rugby league (= union), debris (= wreck). `search_button_current_location_accessibility_hint` used the non-word «предпросмотреть» and mixed cases; `faq_how_to_use_beacon_answer` said a beacon is a beacon for your ears; iOS Shortcuts is «Быстрые команды»; iOS Enhanced voices «Улучшенное качество» (applelocalization.com, iOS 26). Compass points «Северо-восток» …; expand/collapse lower case after «чтобы»; `location_detail_exit_full_screen_hint` was a lowercase hint, now a label; quotes restored in the share message; English «contributors»/«library» in the credits translated. All AI choices, `unconfirmed`. **Held:** the three head-tracker battery strings say «%d процентов», wrong for 1, 2–4, 21–24…; needs a plurals resource in English, not a translation fix.

@@ -18,7 +18,7 @@ names, picked new words for Beacon and Callout, and leaned towards «Ön»
 for the register. The VoiceOver template «Duplán koppintva: %1$s» with verbal-noun
 hints is already the colon frame that C13 recommends. There is no
 `hu.lproj`, so the Siri phrases stay in English. Questions:
-`docs/translation-questions/questions-hu.md` (Q1…Q3).
+`docs/translation-questions/questions-hu.md` (Q1…Q4).
 
 ## Glossary
 
@@ -184,7 +184,8 @@ often. The corpus mixed three words for one concept (C12 split corpus):
 2. Register switch (HU-R1): do the AI-converted «Ön» UI strings sound
    natural? «Készen áll!» on its own can read as "something is ready";
    also «Üdvözöljük!», «Biztos benne?», `tour_create_marker_done`.
-3. Anything else.
+3. "Ahead" + road name (`directions_ahead_road`, C24): «Ön előtt: %1$s» since 2026-12-04 (was «Előre %1$s», which reads as a direction of motion or a command). AI choice: natural?
+4. Anything else.
 
 ## Provenance
 
@@ -212,3 +213,5 @@ with overlaps). HU-G3 done in code the same day.
 **2026-10-01 — home-button names.** Home buttons renamed to the names the tour, help and Siri use: «Saját\nhelyzetem», «Körülöttem», «Előttem» (were «Saját helyzet», «Magam körül», «Előre nézve»). The tour told users to tap «Körülöttem». Release notes too (C27).
 
 **2026-11-27 — unnamed train/tram line (C30), no speaker involved.** `directions_generic_train` / `directions_generic_tram` named the vehicle; now «vasútvonal» / «villamosvonal», the line, as the English comment asks. Checked against this language's «On %1$s» and «along %1$s» templates (and the grammar markers, where they apply). AI choice, `unconfirmed`.
+
+**2026-12-04 — full review (1697 units), no speaker involved.** 37 flagged, all applied in `5842000de`. `osm_shared_space` «Osztott tér» meant divided space → «Közös használatú tér»; rugby league/union «Rögbi liga/unió» → «Tizenhármas/Tizenötös rögbi»; tenpin «Tekézés» (the nine-pin word) → «Bowling»; chemist «Patika» (= pharmacy) → «Drogéria»; soccer «Foci» → «Labdarúgás» like football; audio guide was English → «Hangos ismertető»; «Általános hely/bolt» for plain Place/Shop → «Hely»/«Bolt»; plus taxi waiting area, seafood, consumer electronics, Kent carriage gap (bracket read aloud). `directions_on_road_and_settlement_since` used temporal «óta» for a distance → «%4$s után %3$s»; «A hallgatás leállt» (the silence stopped) → «A figyelés leállt»; `confect_name_to_no_access_gate_via` attached the no-access clause to the via road; `directions_ahead_road` «Előre» → «Ön előtt:» (asked as Q3). Ten shop names written as one word («Vasárubolt», «Divatárubolt» …). The three full-screen map labels were lowercase hints → capitalised verbal-noun labels; quotes restored in the share message and terms of use; «fülhallgató» → «fejhallgató»; «megjelenítéséhez» (visual) dropped from the units setting; English «library» in the credits translated. All AI choices, `unconfirmed`.
