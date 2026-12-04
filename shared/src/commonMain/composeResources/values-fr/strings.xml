@@ -871,7 +871,7 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="osm_paddle_tennis">Padel</string>
     <string name="osm_hockey">Hockey</string>
     <string name="osm_fencing">Escrime</string>
-    <string name="osm_bowls">Boulingrin</string>
+    <string name="osm_bowls">Jeu de boules sur gazon</string>
     <string name="osm_badminton">Badminton</string>
     <string name="osm_archery">Tir à l'arc</string>
     <string name="osm_american_football">Football américain</string>
@@ -892,7 +892,7 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="osm_cheese">Fromagerie</string>
     <string name="osm_bakery">Boulangerie</string>
     <string name="osm_telecommunication">Boutique de télécommunications</string>
-    <string name="osm_tax">Conseiller fiscal</string>
+    <string name="osm_tax">Cabinet de conseil fiscal</string>
     <string name="osm_real_estate_agent">Agence immobilière</string>
     <string name="osm_notary">Notaire</string>
     <string name="osm_ngo">Bureau d'ONG</string>
