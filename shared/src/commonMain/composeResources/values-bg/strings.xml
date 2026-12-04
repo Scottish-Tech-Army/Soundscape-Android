@@ -1503,8 +1503,8 @@
     <string name="settings_theme_contrast_medium">Среден</string>
     <string name="settings_theme_contrast_high">Висок</string>
     <string name="settings_list_item_description">%1$s е избор %2$s от %3$s</string>
-    <string name="settings_keep_value">запази</string>
-    <string name="settings_use_value">използвай</string>
+    <string name="settings_keep_value">запазване</string>
+    <string name="settings_use_value">използване</string>
     <string name="street_preview_exit">Изход от симулацията на местоположение</string>
     <string name="settings_travel_recording">Разреши записване на пътуването</string>
     <string name="settings_travel_recording_description">Пази запис на местата, където сте били през последния час, за да ни помогне да проучваме проблеми. Остава на телефона Ви, освен ако не решите да го включите, когато се свързвате с поддръжката.</string>

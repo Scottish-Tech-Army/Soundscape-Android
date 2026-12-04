@@ -525,8 +525,8 @@
     <string name="settings_theme_contrast_medium">Middels</string>
     <string name="settings_theme_contrast_high">Høy</string>
     <string name="settings_list_item_description">%1$s er valg %2$s av %3$s</string>
-    <string name="settings_keep_value">behold</string>
-    <string name="settings_use_value">bruk</string>
+    <string name="settings_keep_value">beholde</string>
+    <string name="settings_use_value">bruke</string>
     <string name="street_preview_exit">Avslutt posisjonssimulering</string>
     <string name="settings_travel_recording">Aktiver registrering av reiser</string>
     <string name="settings_travel_recording_description">Lagrer hvor du har vært den siste timen, for å hjelpe oss å undersøke problemer. Registreringen blir på telefonen din med mindre du velger å legge den ved når du kontakter brukerstøtte.</string>

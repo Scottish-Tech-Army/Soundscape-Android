@@ -1543,8 +1543,8 @@ Tafadhali endelea kuripoti tatizo lolote, hata liwe dogo kiasi gani, kupitia “
     <string name="settings_theme_contrast_medium">Wastani</string>
     <string name="settings_theme_contrast_high">Juu</string>
     <string name="settings_list_item_description">%1$s ni chaguo %2$s kati ya %3$s</string>
-    <string name="settings_keep_value">weka</string>
-    <string name="settings_use_value">tumia</string>
+    <string name="settings_keep_value">kuweka</string>
+    <string name="settings_use_value">kutumia</string>
     <string name="street_preview_exit">Toka kwenye uigaji wa mahali</string>
     <string name="settings_travel_recording">Wezesha kurekodi safari</string>
     <string name="settings_travel_recording_description">Huhifadhi rekodi ya mahali ulipokuwa katika saa moja iliyopita, ili kutusaidia kuchunguza matatizo. Hubaki kwenye simu yako isipokuwa ukichagua kuiambatisha unapowasiliana na usaidizi.</string>

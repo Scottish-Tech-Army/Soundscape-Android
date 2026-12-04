@@ -469,8 +469,8 @@
     <string name="voice_engine">Tekstistä puheeksi -moottori</string>
     <string name="preview_go_nearest_intersection">Mene lähimpään risteykseen</string>
     <string name="last_entry_in_list"> ja %1$s</string>
-    <string name="location_detail_full_screen_hint">näyttääksesi kartan koko näytöllä</string>
-    <string name="location_detail_exit_full_screen_hint">poistuaksesi koko näytön karttanäkymästä</string>
+    <string name="location_detail_full_screen_hint">Näytä kartta koko näytöllä</string>
+    <string name="location_detail_exit_full_screen_hint">Poistu koko näytön karttanäkymästä</string>
     <string name="route_detail_action_previous_disabled_hint">Ei käytettävissä, koska reitti on jo alussa</string>
     <string name="route_detail_action_next_disabled_hint">Ei käytettävissä, koska reitti on jo lopussa</string>
     <string name="directions_near_road_and_settlement">Lähellä kohdetta %1$s ja lähellä kohdetta %2$s</string>
@@ -525,8 +525,8 @@
     <string name="settings_theme_contrast_medium">Keskitaso</string>
     <string name="settings_theme_contrast_high">Korkea</string>
     <string name="settings_list_item_description">%1$s on valinta %2$s (yhteensä %3$s)</string>
-    <string name="settings_keep_value">pidä</string>
-    <string name="settings_use_value">käytä</string>
+    <string name="settings_keep_value">pitääksesi</string>
+    <string name="settings_use_value">käyttääksesi</string>
     <string name="street_preview_exit">Poistu sijainnin esikatselusta</string>
     <string name="settings_travel_recording">Ota matkojen tallennus käyttöön</string>
     <string name="settings_travel_recording_description">Tallentaa, missä olet ollut viimeisen tunnin aikana, jotta voimme selvittää ongelmia. Tallennus pysyy puhelimessasi, ellet päätä liittää sitä, kun otat yhteyttä tukeen.</string>
@@ -1343,7 +1343,7 @@ Ilmoita meille jatkossakin kaikista ongelmista, olivatpa ne kuinka pieniä tahan
     <string name="tour_continue_button">Jatka</string>
     <string name="tour_continue_hint">sulkeaksesi ponnahdusikkunan ja jatkaaksesi tutoriaalia</string>
     <string name="location_detail_action_beacon_from_markers">Käynnistä äänimajakka tälle merkitsimelle</string>
-    <string name="location_detail_full_screen_for_edit_hint">näyttääksesi kartan koko näytöllä ja muokataksesi merkitsimen sijaintia</string>
+    <string name="location_detail_full_screen_for_edit_hint">Näytä kartta koko näytöllä ja muokkaa merkitsimen sijaintia</string>
     <string name="street_description_relative_before">{Kadulla %1$s} juuri ennen kohdetta %2$s</string>
     <string name="street_description_relative_after">{Kadulla %1$s} juuri kohteen %2$s jälkeen</string>
     <string name="street_description_intersection">Lähellä risteystä %1$s</string>

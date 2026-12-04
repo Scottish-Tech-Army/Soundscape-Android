@@ -810,9 +810,9 @@
     <string name="location_detail_action_preview_hint">spustíte náhled tohoto místa</string>
     <string name="location_detail_add_waypoint_existing_hint">odeberete tuto značku z trasy</string>
     <string name="location_detail_add_waypoint_new_hint">přidáte tuto značku jako trasový bod do trasy</string>
-    <string name="location_detail_full_screen_hint">zobrazíte mapu na celou obrazovku</string>
-    <string name="location_detail_exit_full_screen_hint">ukončíte zobrazení mapy na celou obrazovku</string>
-    <string name="location_detail_full_screen_for_edit_hint">zobrazíte mapu na celou obrazovku a upravíte polohu značky</string>
+    <string name="location_detail_full_screen_hint">Zobrazit mapu na celou obrazovku</string>
+    <string name="location_detail_exit_full_screen_hint">Ukončit zobrazení mapy na celou obrazovku</string>
+    <string name="location_detail_full_screen_for_edit_hint">Zobrazit mapu na celou obrazovku a upravit polohu značky</string>
     <string name="route_detail_action_start_route">Spustit trasu</string>
     <string name="route_detail_action_stop_route">Zastavit trasu</string>
     <string name="route_detail_action_edit">Upravit trasu</string>
@@ -1338,8 +1338,8 @@
     <string name="settings_theme_contrast_medium">Střední</string>
     <string name="settings_theme_contrast_high">Vysoký</string>
     <string name="settings_list_item_description">%1$s je volba %2$s z %3$s</string>
-    <string name="settings_keep_value">ponechat</string>
-    <string name="settings_use_value">použít</string>
+    <string name="settings_keep_value">ponecháte</string>
+    <string name="settings_use_value">použijete</string>
     <string name="street_preview_exit">Ukončit simulaci polohy</string>
     <string name="settings_travel_recording">Povolit záznam cesty</string>
     <string name="settings_travel_recording_description">Uchovává záznam o tom, kde jste byli za poslední hodinu, aby nám pomohl při řešení problémů. Zůstává ve vašem telefonu, dokud se ho nerozhodnete přiložit, když kontaktujete podporu.</string>
