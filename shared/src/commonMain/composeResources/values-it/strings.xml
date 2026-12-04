@@ -215,7 +215,7 @@
     <string name="help_basics_intro">Soundscape descrive con il suono il mondo intorno a te. Senti ogni luogo dalla direzione in cui si trova. Così impari dove sono le cose, oltre a che cosa sono.</string>
     <string name="help_basics_callouts">Mentre cammini, Soundscape annuncia strade, incroci e luoghi vicini a te. Non devi fare nulla. Consulta la pagina della guida *Notifiche automatiche*.</string>
     <string name="help_basics_buttons">I quattro pulsanti in basso nella schermata iniziale descrivono ciò che ti circonda ogni volta che lo chiedi. Sono *La mia posizione*, *Intorno a me*, *Davanti a me* e *Indicatori nelle vicinanze*.</string>
-    <string name="help_basics_beacon">Un audiofaro è un suono che proviene dalla direzione di un luogo scelto da te. Ti mostra dove si trova il luogo, e sei tu a decidere come arrivarci. Consulta la pagina della guida *Audiofaro*.</string>
+    <string name="help_basics_beacon">Un audiofaro è un suono che proviene dalla direzione di un luogo scelto da te. Ti indica dove si trova il luogo, e sei tu a decidere come arrivarci. Consulta la pagina della guida *Audiofaro*.</string>
     <string name="help_basics_direction_heading">In che direzione guardi</string>
     <string name="help_basics_direction">Mentre cammini, Soundscape usa la tua direzione di marcia. Il telefono può quindi restare in tasca o in borsa. Quando non ti muovi, punta la parte superiore del telefono nella direzione in cui guardi. Soundscape usa allora il telefono come bussola. Se il telefono è bloccato, o Soundscape non è sullo schermo, tieni anche il telefono in piano.</string>
     <string name="help_basics_headphones_heading">Auricolari</string>
@@ -323,7 +323,7 @@
     <string name="osm_townhall">Municipio</string>
     <string name="osm_steps">Scalini</string>
     <string name="osm_elevator">Ascensore</string>
-    <string name="osm_walking_path">Percorso a piedi</string>
+    <string name="osm_walking_path">Sentiero pedonale</string>
     <string name="osm_pedestrian_street">Isola pedonale</string>
     <string name="osm_bicycle_path">Pista ciclabile</string>
     <string name="osm_residential_street">Strada residenziale</string>
@@ -342,7 +342,7 @@
     <string name="osm_assembly_point">Punto di raccolta</string>
     <string name="osm_cycle_barrier">Barriera di accesso al transito di biciclette</string>
     <string name="osm_turnstile">Tornello</string>
-    <string name="osm_cattle_grid">Griglia per bestiame</string>
+    <string name="osm_cattle_grid">Griglia anti-bestiame</string>
     <string name="osm_gate">Cancello</string>
     <string name="osm_restroom">Toilette</string>
     <string name="osm_parking_lot">Area di parcheggio</string>
@@ -436,7 +436,7 @@
     <string name="faq_how_close_to_destination_question">Che cosa succede quando arrivo a destinazione?</string>
     <string name="faq_how_close_to_destination_answer">Quando sei a circa 12 metri, Soundscape te lo dice e rimuove l'audiofaro. Il telefono non può determinare la tua posizione con più precisione, quindi per gli ultimi passi usa le tue altre capacità. Per sentire di nuovo l'audiofaro, impostalo di nuovo.</string>
     <string name="faq_road_names_question">Perché a un incrocio sento due volte il nome di una strada?</string>
-    <string name="faq_road_names_answer">Soundscape nomina ogni strada che esce dall'incrocio, dalla direzione in cui va. Una strada che attraversa la tua va sia a sinistra sia a destra, quindi senti il suo nome due volte. Se senti solo una sinistra e una destra, la tua strada finisce davanti a te.</string>
+    <string name="faq_road_names_answer">Soundscape nomina ogni strada che esce dall'incrocio, dalla direzione in cui va. Una strada che attraversa la tua va sia a sinistra sia a destra, quindi senti il suo nome due volte. Se senti solo una strada a sinistra e una a destra, la tua strada finisce davanti a te.</string>
     <string name="faq_why_not_every_business_question">Perché Soundscape non comunica ogni attività commerciale che incontro?</string>
     <string name="faq_why_not_every_business_answer">Soundscape prende i suoi luoghi da OpenStreetMap, una mappa creata da volontari. Se un'attività manca da quella mappa, Soundscape non può annunciarla. Soundscape limita anche le notifiche, perché tu non ne senta troppe. Per sentirne di più, imposta *Dettaglio delle notifiche* su *Dettagliato* e controlla *Luoghi da annunciare*.</string>
     <string name="faq_callouts_stopping_in_vehicle_question">Che cosa cambia quando sono in un veicolo?</string>
@@ -469,8 +469,8 @@
     <string name="no_language_selected">Nessuna lingua selezionata</string>
     <string name="preview_go_nearest_intersection">Vai all'incrocio più vicino</string>
     <string name="last_entry_in_list"> e %1$s</string>
-    <string name="location_detail_full_screen_hint">Mettere la mappa a schermo intero</string>
-    <string name="location_detail_exit_full_screen_hint">uscire dalla mappa a schermo intero</string>
+    <string name="location_detail_full_screen_hint">Metti la mappa a schermo intero</string>
+    <string name="location_detail_exit_full_screen_hint">Esci dalla mappa a schermo intero</string>
     <string name="directions_near_road_and_settlement">Vicino {it:a %1$s} e vicino {it:a %2$s}</string>
     <string name="directions_cardinal_north">Nord</string>
     <string name="directions_cardinal_north_east">Nord Est</string>
@@ -552,7 +552,7 @@
     <string name="offline_maps_title">Mappe offline</string>
     <string name="offline_map_details_title">Dettagli della mappa offline</string>
     <string name="offline_maps_loading">Caricamento…</string>
-    <string name="offline_maps_downloading">Scaricamento %1$s</string>
+    <string name="offline_maps_downloading">Scaricamento di %1$s</string>
     <string name="offline_maps_caching">Il server sta preparando %1$s per il download. L'operazione potrebbe richiedere alcuni minuti, dopodiché il download inizierà automaticamente.</string>
     <string name="offline_maps_free_space">%1$s liberi</string>
     <string name="offline_maps_storage">Le mappe vengono salvate in %1$s, che ha %2$s liberi</string>
@@ -568,7 +568,7 @@
     <string name="offline_map_details_alternate_city_list">Quei luoghi sono conosciuti anche come: %1$s</string>
     <string name="offline_map_storage_title">Archiviazione mappe offline</string>
     <string name="offline_map_storage_description">Puoi scaricare le mappe e salvarle sul telefono in modo che Soundscape funzioni senza connessione Internet. Per impostazione predefinita le mappe vengono salvate nella memoria esterna del telefono, ma qui puoi scegliere una posizione diversa.</string>
-    <string name="offline_map_wifi_only">Utilizzare il WiFi solo per scaricare la mappa</string>
+    <string name="offline_map_wifi_only">Scarica le mappe solo tramite Wi-Fi</string>
     <string name="text_field_clear_text">Cancella testo</string>
     <string name="text_field_paste">Incolla</string>
     <string name="marker_name_description_hint">modificare il nome dell'indicatore</string>
@@ -578,7 +578,7 @@
     <string name="fab_add_item">Aggiungi elemento</string>
     <string name="fab_add_route">Aggiungi percorso</string>
     <string name="route_waypoint_progress">Percorso %1$s al waypoint %2$s di %3$s</string>
-    <string name="home_screen_title">Soundscape</string>
+    <string name="home_screen_title">Schermata iniziale di Soundscape</string>
     <string name="offline_maps_manifest_failed">Impossibile scaricare i dati della mappa offline</string>
     <string name="settings_reset_button">Ripristina impostazioni predefinite</string>
     <string name="settings_reset_button_hint">ripristinare le impostazioni ai valori predefiniti e riavviare l'app.</string>
@@ -616,7 +616,7 @@ Continua a segnalarci eventuali problemi, per quanto piccoli, tramite «Contatta
     <string name="osm_school">Scuola</string>
     <string name="osm_roof">Tetto</string>
     <string name="osm_convenience">Minimarket</string>
-    <string name="osm_lift_gate">Cancello sollevabile</string>
+    <string name="osm_lift_gate">Sbarra</string>
     <string name="osm_toilets">Bagni</string>
     <string name="osm_parking">Parcheggio</string>
     <string name="osm_taxi">Posteggio taxi</string>
@@ -649,11 +649,11 @@ Continua a segnalarci eventuali problemi, per quanto piccoli, tramite «Contatta
     <string name="osm_generic_object">Oggetto generico</string>
     <string name="osm_signal">Segnale</string>
     <string name="osm_rock">Roccia</string>
-    <string name="osm_kiln">Forno</string>
+    <string name="osm_kiln">Fornace</string>
     <string name="osm_crane">Gru</string>
     <string name="osm_rune_stone">Pietra runica</string>
     <string name="osm_milestone">Pietra miliare</string>
-    <string name="osm_lifeguard_platform">Postazione del bagnino</string>
+    <string name="osm_lifeguard_platform">Torretta del bagnino</string>
     <string name="osm_water_tank">Serbatoio d'acqua</string>
     <string name="osm_sty">Porcilaia</string>
     <string name="osm_navigationaid">Aiuto alla navigazione</string>
@@ -695,7 +695,7 @@ Continua a segnalarci eventuali problemi, per quanto piccoli, tramite «Contatta
     <string name="osm_vacuum_cleaner">Negozio di aspirapolvere</string>
     <string name="osm_mobile_phone">Negozio di telefonia</string>
     <string name="osm_carpet">Negozio di tappeti</string>
-    <string name="osm_trade">Commercio</string>
+    <string name="osm_trade">Rivendita di materiali edili</string>
     <string name="osm_garden_centre">Centro di giardinaggio</string>
     <string name="osm_florist">Fioraio</string>
     <string name="osm_fireplace">Caminetto</string>
@@ -719,7 +719,7 @@ Continua a segnalarci eventuali problemi, per quanto piccoli, tramite «Contatta
     <string name="osm_metal_construction">Carpenteria metallica</string>
     <string name="osm_handicraft">Negozio di prodotti artigianali</string>
     <string name="osm_cowshed">Stalla per bovini</string>
-    <string name="osm_cabin">Capanna</string>
+    <string name="osm_cabin">Baita</string>
     <string name="osm_barn">Fienile</string>
     <string name="osm_warehouse">Magazzino</string>
     <string name="osm_houseboat">Casa galleggiante</string>
@@ -733,13 +733,13 @@ Continua a segnalarci eventuali problemi, per quanto piccoli, tramite «Contatta
     <string name="osm_blood_donation">Donazione di sangue</string>
     <string name="osm_nursing_home">Casa di riposo</string>
     <string name="osm_dentist">Dentista</string>
-    <string name="osm_baby_hatch">Culla per neonati (punto di abbandono sicuro)</string>
+    <string name="osm_baby_hatch">Culla per la vita</string>
     <string name="osm_language_school">Scuola di lingue</string>
     <string name="osm_public_bookcase">Scaffale pubblico per scambio di libri</string>
     <string name="osm_biergarten">Birreria all'aperto</string>
     <string name="osm_running">Pista per corsa</string>
     <string name="osm_glaziery">Vetreria</string>
-    <string name="osm_garages">Officine</string>
+    <string name="osm_garages">Box auto</string>
     <string name="osm_retail">Negozio al dettaglio</string>
     <string name="osm_hotel">Hotel</string>
     <string name="osm_camp_site">Campeggio</string>
@@ -843,7 +843,7 @@ Continua a segnalarci eventuali problemi, per quanto piccoli, tramite «Contatta
     <string name="osm_hair_dresser">Parrucchiere</string>
     <string name="osm_clothing_store">Negozio di abbigliamento</string>
     <string name="osm_user">Utente</string>
-    <string name="osm_dojo">Dojo (sala arti marziali)</string>
+    <string name="osm_dojo">Dojo</string>
     <string name="osm_nightclub">Discoteca</string>
     <string name="osm_community_centre">Centro comunitario</string>
     <string name="osm_brothel">Bordello</string>
@@ -892,7 +892,7 @@ Continua a segnalarci eventuali problemi, per quanto piccoli, tramite «Contatta
     <string name="osm_cheese">Formaggeria</string>
     <string name="osm_bakery">Panetteria</string>
     <string name="osm_telecommunication">Negozio di telefonia</string>
-    <string name="osm_tax">Ufficio delle imposte</string>
+    <string name="osm_tax">Consulenza fiscale</string>
     <string name="osm_real_estate_agent">Agenzia immobiliare</string>
     <string name="osm_notary">Notaio</string>
     <string name="osm_ngo">Ufficio ONG</string>
@@ -940,13 +940,13 @@ Continua a segnalarci eventuali problemi, per quanto piccoli, tramite «Contatta
     <string name="osm_kitesurfing">Kitesurf</string>
     <string name="osm_karting">Kartodromo</string>
     <string name="osm_judo">Judo</string>
-    <string name="osm_horseshoes">Horseshoes (lancio del ferro di cavallo)</string>
+    <string name="osm_horseshoes">Lancio del ferro di cavallo</string>
     <string name="osm_handball">Pallamano</string>
     <string name="osm_golf">Golf</string>
     <string name="osm_gaelic_games">Giochi gaelici</string>
     <string name="osm_diving">Immersione</string>
     <string name="osm_darts">Freccette</string>
-    <string name="osm_climbing_adventure">Avventura di arrampicata</string>
+    <string name="osm_climbing_adventure">Parco avventura</string>
     <string name="osm_basketball">Pallacanestro</string>
     <string name="osm_bandy">Bandy</string>
     <string name="osm_australian_football">Football australiano</string>
@@ -981,18 +981,18 @@ Continua a segnalarci eventuali problemi, per quanto piccoli, tramite «Contatta
     <string name="osm_realtor">Agente immobiliare</string>
     <string name="osm_company">Azienda</string>
     <string name="osm_accountant">Commercialista</string>
-    <string name="osm_bunker_silo">Silo per insilamento</string>
+    <string name="osm_bunker_silo">Silo a trincea</string>
     <string name="osm_hackerspace">Spazio hacker</string>
     <string name="osm_lifeguard_base">Postazione dei bagnini</string>
     <string name="osm_roofer">Tettoista</string>
-    <string name="osm_rigger">Addetto al montaggio (rigger)</string>
+    <string name="osm_rigger">Addetto al montaggio di impianti di sollevamento</string>
     <string name="osm_parquet_layer">Posatore di parquet</string>
     <string name="osm_gardener">Giardiniere</string>
     <string name="osm_stable">Scuderia</string>
     <string name="osm_garage">Autorimessa</string>
     <string name="osm_transportation">Struttura di trasporto</string>
     <string name="osm_house">Abitazione</string>
-    <string name="osm_helipad">Eliporto</string>
+    <string name="osm_helipad">Elisuperficie</string>
     <string name="osm_apron">Piazzale aeromobili</string>
     <string name="osm_consumer_electronics_store">Negozio di elettronica</string>
     <string name="osm_speciality_store">Negozio specializzato</string>
@@ -1232,7 +1232,7 @@ Continua a segnalarci eventuali problemi, per quanto piccoli, tramite «Contatta
     <string name="osm_pharmacy">Farmacia</string>
     <string name="osm_kneipp_water_cure">Cura Kneipp</string>
     <string name="osm_food_court">Area ristoro</string>
-    <string name="osm_chemist">Farmacia</string>
+    <string name="osm_chemist">Parafarmacia</string>
     <string name="osm_checkpoint">Posto di controllo</string>
     <string name="osm_dog_park">Parco per cani</string>
     <string name="osm_kissing_gate">Cancelletto a passaggio limitato</string>
@@ -1261,7 +1261,7 @@ Continua a segnalarci eventuali problemi, per quanto piccoli, tramite «Contatta
     <string name="osm_spending_area">Area per soste brevi</string>
     <string name="osm_bicycle_repair_station">Stazione riparazione biciclette</string>
     <string name="osm_motorcycle_barrier">Barriera per motocicli</string>
-    <string name="osm_kent_carriage_gap">Passaggio per carrozze (Kent)</string>
+    <string name="osm_kent_carriage_gap">Passaggio per carrozze tipo Kent</string>
     <string name="osm_shared_space">Spazio condiviso</string>
     <string name="osm_cliff">Dirupo</string>
     <string name="osm_training_area">Area di addestramento</string>
@@ -1320,7 +1320,7 @@ Continua a segnalarci eventuali problemi, per quanto piccoli, tramite «Contatta
     <string name="tour_select_place">Luoghi nelle vicinanze raggruppa i punti di interesse per tipologia. Sfoglia i luoghi negli elenchi e selezionane uno.</string>
     <string name="tour_create_marker_started">Perfetto! Ora sei nella schermata Dettagli posizione. Da qui puoi salvare questa posizione come Indicatore, oltre a eseguire altre azioni. Con Soundscape puoi contrassegnare qualsiasi luogo a cui tieni, come la tua abitazione, la fermata dell'autobus o persino il punto in cui ti trovi. Provalo ora. Salva questa posizione come indicatore toccando Salva come indicatore.</string>
     <string name="tour_create_marker_done">Perfetto! Quando crei un indicatore puoi modificarne il nome e aggiungere note. Prova ora e, quando hai finito, tocca Fatto.</string>
-    <string name="tour_my_location">Ora che sai come usare gli indicatori, vediamo altre funzioni. In basso allo schermo ci sono quattro pulsanti. Li proveremo uno alla volta. Il pulsante a sinistra è La mia posizione. Descrive la tua posizione attuale. Provalo toccandolo ora.</string>
+    <string name="tour_my_location">Ora che sai come usare gli indicatori, vediamo altre funzioni. Nella parte inferiore dello schermo ci sono quattro pulsanti. Li proveremo uno alla volta. Il pulsante a sinistra è La mia posizione. Descrive la tua posizione attuale. Provalo toccandolo ora.</string>
     <string name="tour_around_me">Il pulsante successivo è «Intorno a me». Ti indica cosa c'è nelle vicinanze in ogni direzione. Tocca «Intorno a me».</string>
     <string name="tour_ahead">Il pulsante successivo è «Davanti a me». Ti dice cosa si trova davanti a te. Tocca «Davanti a me».</string>
     <string name="tour_nearby_markers">L'ultimo pulsante è «Indicatori nelle vicinanze», che annuncia i luoghi salvati intorno a te. Tocca «Indicatori nelle vicinanze» per provarlo.</string>
@@ -1345,9 +1345,9 @@ Continua a segnalarci eventuali problemi, per quanto piccoli, tramite «Contatta
     <string name="accessibility_screen_reader_enabled">Poiché hai un lettore di schermo attivato, ti consigliamo di disattivare le mappe grafiche nell'app. Puoi modificare questa impostazione qui oppure continuare.</string>
     <string name="accessibility_screen_reader_disabled">Poiché non hai un lettore di schermo attivato, presumiamo che tu voglia vedere le mappe grafiche nell'app. Puoi modificare questa impostazione qui oppure continuare.</string>
     <string name="tour_continue_button">Continua</string>
-    <string name="tour_continue_hint">chiudi il popup e continua il tutorial</string>
-    <string name="location_detail_action_beacon_from_markers">Avviare l'audiofaro su questo indicatore</string>
-    <string name="location_detail_full_screen_for_edit_hint">Mettere la mappa a schermo intero e modificare la posizione dell'indicatore</string>
+    <string name="tour_continue_hint">chiudere il popup e continuare il tutorial</string>
+    <string name="location_detail_action_beacon_from_markers">Avvia l'audiofaro su questo indicatore</string>
+    <string name="location_detail_full_screen_for_edit_hint">Metti la mappa a schermo intero e modifica la posizione dell'indicatore</string>
     <string name="street_description_relative_before">{it:Su %1$s} appena prima {it:di %2$s}</string>
     <string name="street_description_relative_after">{it:Su %1$s} appena dopo %2$s</string>
     <string name="street_description_intersection">Nei pressi dell'incrocio tra %1$s</string>
@@ -1381,7 +1381,7 @@ Continua a segnalarci eventuali problemi, per quanto piccoli, tramite «Contatta
     <string name="first_launch_permissions_record_audio">Registra audio</string>
     <string name="first_launch_permissions_required_for_voice_control">Questa autorizzazione è facoltativa, ma è necessaria se desideri utilizzare i comandi vocali per controllare l'app</string>
     <string name="first_launch_permissions_physical_activity">Attività fisica</string>
-    <string name="first_launch_permissions_physical_activity_disclosure">Obbligatoria. Soundscape usa il contapassi del telefono per capire quando stai camminando, per esempio quando sei sceso da un veicolo o ti sei fermato. I dati sui tuoi passi restano sul telefono.</string>
+    <string name="first_launch_permissions_physical_activity_disclosure">Obbligatoria. Soundscape usa il contapassi del telefono per capire quando stai camminando, per esempio quando scendi da un veicolo o ti fermi. I dati sui tuoi passi restano sul telefono.</string>
     <string name="menu_media_controls">Controlli multimediali</string>
     <string name="settings_section_media_controls">Modalità dei controlli multimediali</string>
     <string name="settings_section_media_controls_description">Questa impostazione determina il funzionamento dei pulsanti dei controlli multimediali sugli auricolari o sul telecomando.</string>
@@ -1460,9 +1460,9 @@ Continua a segnalarci eventuali problemi, per quanto piccoli, tramite «Contatta
     <string name="settings_expanded">Espansa</string>
     <string name="ui_grant_permission">Concedi autorizzazione</string>
     <string name="copyright_notices">Soundscape si basa su queste eccellenti librerie e dati di terze parti. Tocca i link per visualizzarne le licenze:</string>
-    <string name="osm_copyright">[©OpenStreetMap contributors](https://www.openstreetmap.org/copyright) forniscono tutti i dati geografici per le mappe e l'audio utilizzati in Soundscape.</string>
+    <string name="osm_copyright">[©Collaboratori di OpenStreetMap](https://www.openstreetmap.org/copyright) forniscono tutti i dati geografici per le mappe e l'audio utilizzati in Soundscape.</string>
     <string name="openmaptiles_copyright">[©OpenMapTiles](https://github.com/openmaptiles/openmaptiles/blob/master/LICENSE.md) viene utilizzato per generare i tasselli di mappa che usiamo.</string>
-    <string name="steam_copyright">[Steam Audio library ©Valve Corporation](https://github.com/ValveSoftware/steam-audio) viene utilizzata per generare l'audio 3D ed è resa disponibile per l'uso sotto la [licenza Apache 2.0](https://github.com/ValveSoftware/steam-audio/blob/master/LICENSE.md).</string>
+    <string name="steam_copyright">[Libreria Steam Audio ©Valve Corporation](https://github.com/ValveSoftware/steam-audio) viene utilizzata per generare l'audio 3D ed è resa disponibile per l'uso sotto la [licenza Apache 2.0](https://github.com/ValveSoftware/steam-audio/blob/master/LICENSE.md).</string>
     <string name="trademark_disclaimer">Tutti i nomi e i loghi di prodotti e aziende di terze parti sono marchi commerciali o marchi registrati e restano di proprietà dei rispettivi titolari.</string>
     <string name="loading_indicator_content_description">Caricamento</string>
     <string name="offline_maps_extract_damaged">Danneggiata - elimina e scarica di nuovo</string>
@@ -1527,7 +1527,7 @@ Continua a segnalarci eventuali problemi, per quanto piccoli, tramite «Contatta
         <item quantity="many">%1$s terabyte</item>
         <item quantity="other">%1$s terabyte</item>
     </plurals>
-    <string name="help_config_voices_content_ios">Soundscape può usare qualsiasi voce installata sul tuo iPhone, tranne le voci di Siri. Le voci *Enhanced* suonano meglio, ma devi prima scaricarle. Nell'app Impostazioni di iOS, vai su Accessibilità &gt; Leggi e parla &gt; Voci e seleziona una voce. Prima di iOS 26, *Leggi e parla* si chiama *Contenuti letti ad alta voce*. Per scegliere una voce in Soundscape, apri il menu e seleziona *Impostazioni*, poi *Audio*, poi *Voci*.</string>
+    <string name="help_config_voices_content_ios">Soundscape può usare qualsiasi voce installata sul tuo iPhone, tranne le voci di Siri. Le voci con l'etichetta *Avanzata* suonano meglio, ma devi prima scaricarle. Nell'app Impostazioni di iOS, vai su Accessibilità &gt; Lettura e voce &gt; Voci e seleziona una voce. Prima di iOS 26, *Lettura e voce* si chiama *Contenuto letto ad alta voce*. Per scegliere una voce in Soundscape, apri il menu e seleziona *Impostazioni*, poi *Audio*, poi *Voci*.</string>
     <string name="settings_mix_audio">Mescola l'audio con altre app</string>
     <string name="settings_mix_audio_description">Se disattivato, le altre app audio verranno messe in pausa e saranno disponibili i controlli multimediali nella schermata di blocco</string>
     <string name="settings_head_tracking">Abilitare il tracciamento della testa</string>
@@ -1595,7 +1595,7 @@ Continua a segnalarci eventuali problemi, per quanto piccoli, tramite «Contatta
     <string name="confect_name_next_to">%1$s accanto {it:a %2$s}</string>
     <string name="street_description_relative_near">{it:Su %1$s} vicino {it:a %2$s}</string>
     <string name="directions_road_with_ref_and_name">%1$s (%2$s)</string>
-    <string name="oboe_copyright">[Oboe library ©The Android Open Source Project](https://github.com/google/oboe) viene utilizzata per riprodurre l'audio con bassa latenza ed è resa disponibile per l'uso sotto la [licenza Apache 2.0](https://github.com/google/oboe/blob/main/LICENSE).</string>
+    <string name="oboe_copyright">[Libreria Oboe ©The Android Open Source Project](https://github.com/google/oboe) viene utilizzata per riprodurre l'audio con bassa latenza ed è resa disponibile per l'uso sotto la [licenza Apache 2.0](https://github.com/google/oboe/blob/main/LICENSE).</string>
     <string name="directions_entering_tunnel">Ingresso in una galleria</string>
     <string name="directions_entering_tunnel_named">Ingresso {it:in %1$s}</string>
     <string name="directions_entering_tunnel_vehicle">Ingresso in una galleria</string>
@@ -1659,7 +1659,7 @@ Continua a segnalarci eventuali problemi, per quanto piccoli, tramite «Contatta
     <string name="directions_generic_tram">La linea del tram</string>
     <string name="ios_permission_location_when_in_use">Soundscape ha bisogno della tua posizione per fornire la navigazione audio e descrivere i tuoi dintorni.</string>
     <string name="ios_permission_location_always">Soundscape ha bisogno della tua posizione per fornire la navigazione audio anche quando l'app è in background.</string>
-    <string name="ios_permission_motion">Soundscape utilizza i dati di movimento per rilevare la direzione verso cui sei rivolto, capire quando stai camminando e orientare le notifiche audio rispetto ai tuoi dintorni.</string>
+    <string name="ios_permission_motion">Soundscape utilizza i dati di movimento per rilevare la direzione in cui guardi, capire quando stai camminando e orientare le notifiche audio rispetto ai tuoi dintorni.</string>
     <string name="ios_permission_bluetooth">Soundscape utilizza il Bluetooth per rilevare auricolari con tracciamento della testa e altri dispositivi audio e connettersi a essi.</string>
     <string name="route_detail_edit_remove_waypoint_hint">rimuovere questo waypoint dal percorso</string>
     <string name="route_detail_edit_remove_waypoint_alert_message">%1$s verrà rimosso da questo percorso. L'indicatore stesso non verrà eliminato. Vuoi continuare?</string>
