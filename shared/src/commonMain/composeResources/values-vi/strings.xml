@@ -13,7 +13,7 @@
     <string name="osm_taekwondo">Câu lạc bộ Taekwondo</string>
     <string name="osm_swimming">Hồ bơi</string>
     <string name="osm_surfing">Khu vực lướt sóng</string>
-    <string name="osm_skating">Sân trượt patin</string>
+    <string name="osm_skating">Sân trượt</string>
     <string name="osm_racquet">Cơ sở thể thao vợt</string>
     <string name="osm_pelota">Sân pelota</string>
     <string name="osm_paragliding">Khu vực dù lượn</string>
@@ -95,7 +95,7 @@
     <string name="osm_reservoir">Hồ chứa nước</string>
     <string name="osm_monument">Tượng đài</string>
     <string name="osm_battlefield">Chiến trường</string>
-    <string name="osm_planetarium">Nhà chiếu hình vũ trụ</string>
+    <string name="osm_planetarium">Cung thiên văn</string>
     <string name="osm_social_centre">Trung tâm cộng đồng</string>
     <string name="osm_prison">Nhà tù</string>
     <string name="osm_courthouse">Tòa án</string>
@@ -161,7 +161,7 @@
     <string name="osm_shrine">Đền thờ</string>
     <string name="osm_church">Nhà thờ</string>
     <string name="osm_historic_monument">Di tích lịch sử</string>
-    <string name="osm_generic_landmark">Địa danh</string>
+    <string name="osm_generic_landmark">Điểm mốc</string>
     <string name="osm_tourism_museum">Bảo tàng</string>
     <string name="osm_register_office">Văn phòng hộ tịch</string>
     <string name="osm_grave_yard">Nghĩa trang</string>
@@ -243,7 +243,7 @@
     <string name="osm_vacuum_cleaner">Cửa hàng máy hút bụi</string>
     <string name="osm_mobile_phone">Cửa hàng điện thoại di động</string>
     <string name="osm_carpet">Cửa hàng thảm</string>
-    <string name="osm_trade">Cửa hàng thương mại</string>
+    <string name="osm_trade">Cửa hàng vật liệu xây dựng</string>
     <string name="osm_garden_centre">Trung tâm làm vườn</string>
     <string name="osm_florist">Cửa hàng hoa</string>
     <string name="osm_fireplace">Lò sưởi</string>
@@ -261,7 +261,7 @@
     <string name="osm_ammunition">Cửa hàng đạn dược</string>
     <string name="osm_wildlife_hide">Lều quan sát động vật hoang dã</string>
     <string name="osm_watchmaker">Cửa hàng đồng hồ</string>
-    <string name="osm_tinsmith">Cửa hàng thợ thiếc</string>
+    <string name="osm_tinsmith">Cửa hàng đồ thiếc</string>
     <string name="osm_sun_protection">Cửa hàng chống nắng</string>
     <string name="osm_sculptor">Xưởng điêu khắc</string>
     <string name="osm_metal_construction">Xưởng kết cấu kim loại</string>
@@ -367,7 +367,7 @@
     <string name="osm_summer_camp">Trại hè</string>
     <string name="osm_dance">Trung tâm khiêu vũ</string>
     <string name="osm_amusement_arcade">Khu trò chơi điện tử</string>
-    <string name="osm_adult_gaming_centre">Trung tâm trò chơi dành cho người lớn</string>
+    <string name="osm_adult_gaming_centre">Khu trò chơi điện tử có thưởng</string>
     <string name="osm_window_construction">Xưởng lắp đặt cửa sổ</string>
     <string name="osm_upholsterer">Dịch vụ bọc nệm ghế</string>
     <string name="osm_shoemaker">Thợ đóng giày</string>
@@ -721,7 +721,7 @@ Vui lòng tiếp tục báo cáo bất kỳ vấn đề nào bạn gặp phải,
     <string name="waypoint_title">Điểm dừng</string>
     <string name="route_not_found">Không tìm thấy lộ trình</string>
     <string name="universal_links_alert_action_marker">Lưu làm điểm đánh dấu</string>
-    <string name="universal_links_marker_share_message">Tôi đã chia sẻ một điểm đánh dấu Soundscape với bạn: %1$s.\n\nĐể mở trong Soundscape, hãy dùng %2$s.\n\n Để mở trong Google Maps, hãy dùng %3$s.</string>
+    <string name="universal_links_marker_share_message">Tôi đã chia sẻ một điểm đánh dấu Soundscape với bạn: “%1$s”.\n\nĐể mở trong Soundscape, hãy dùng %2$s.\n\n Để mở trong Google Maps, hãy dùng %3$s.</string>
     <string name="user_activity_save_marker_title">Lưu điểm đánh dấu</string>
     <string name="routes_title">Lộ trình</string>
     <string name="routes_action_deleted">Đã xóa lộ trình</string>
@@ -981,7 +981,7 @@ Vui lòng tiếp tục báo cáo bất kỳ vấn đề nào bạn gặp phải,
     <string name="help_basics_buttons">Bốn nút ở cuối màn hình chính mô tả xung quanh bạn bất cứ khi nào bạn yêu cầu. Đó là *Vị trí của tôi*, *Xung quanh tôi*, *Phía trước tôi* và *Điểm đánh dấu gần đây*.</string>
     <string name="help_basics_beacon">Đèn hiệu âm thanh là một âm thanh phát ra từ hướng của địa điểm bạn chọn. Nó cho bạn biết địa điểm ở đâu, còn bạn quyết định cách đi đến đó. Xem trang trợ giúp *Đèn hiệu âm thanh*.</string>
     <string name="help_basics_direction_heading">Bạn đang quay mặt về hướng nào</string>
-    <string name="help_basics_direction">Khi bạn đi bộ, Soundscape dùng hướng di chuyển của bạn. Vì vậy điện thoại có thể nằm trong túi quần hoặc túi xách. Khi bạn đứng yên, hãy hướng cạnh trên của điện thoại về phía bạn đang quay mặt. Khi đó Soundscape dùng điện thoại làm la bàn. Nếu điện thoại đang khóa, hoặc Soundscape không hiện trên màn hình, hãy giữ thêm điện thoại nằm ngang.</string>
+    <string name="help_basics_direction">Khi bạn đi bộ, Soundscape dùng hướng di chuyển của bạn. Vì vậy điện thoại có thể nằm trong túi quần hoặc túi xách. Khi bạn đứng yên, hãy hướng cạnh trên của điện thoại về phía bạn đang quay mặt. Khi đó Soundscape dùng điện thoại làm la bàn. Nếu điện thoại đang khóa, hoặc Soundscape không hiện trên màn hình, hãy đồng thời giữ điện thoại nằm phẳng.</string>
     <string name="help_basics_headphones_heading">Tai nghe</string>
     <string name="help_basics_headphones">Tai nghe stereo cho cảm nhận về hướng rõ nhất. Soundscape cũng hoạt động qua loa điện thoại.</string>
     <string name="help_basics_tutorial">Để thử các tính năng chính theo từng bước, hãy mở menu và chọn *Hướng dẫn từng bước*.</string>
@@ -1004,7 +1004,7 @@ Vui lòng tiếp tục báo cáo bất kỳ vấn đề nào bạn gặp phải,
     <string name="terms_of_use_message">Việc bạn sử dụng Soundscape phải tuân theo các điều khoản của %1$s và các điều khoản được nêu dưới đây (gọi chung là *Điều khoản sử dụng*).</string>
     <string name="terms_of_use_service_agreement">Thỏa thuận Dịch vụ Scottish Tech Army</string>
     <string name="terms_of_use_accept_checkbox_acc_label">Chấp nhận điều khoản sử dụng</string>
-    <string name="terms_of_use_medical_safety_disclaimer">Bạn xác nhận rằng Soundscape (1) không được thiết kế, dự định hoặc cung cấp như một thiết bị y tế, và (2) không được thiết kế hoặc dự định để thay thế cho tư vấn, chẩn đoán, điều trị hoặc phán đoán y tế chuyên nghiệp, và không nên được sử dụng để thay thế cho tư vấn, chẩn đoán, điều trị hoặc phán đoán y tế chuyên nghiệp.\n\nThông báo an toàn\n\nSoundscape là một công cụ hỗ trợ di chuyển và không nên được sử dụng thay cho kỹ năng di chuyển, việc nhận biết môi trường xung quanh và khả năng phán đoán tốt. Hãy thận trọng khi di chuyển trong môi trường của bạn vì dữ liệu bản đồ được tích hợp trong chương trình Soundscape được thu thập từ một chương trình của bên thứ ba, do đó có thể có những hạn chế về độ chính xác của thông tin được hiển thị.</string>
+    <string name="terms_of_use_medical_safety_disclaimer">Bạn xác nhận rằng Soundscape (1) không được thiết kế, dự định hoặc cung cấp như một thiết bị y tế, và (2) không được thiết kế hoặc dự định để thay thế cho tư vấn, chẩn đoán, điều trị hoặc phán đoán y tế chuyên nghiệp, và không nên được sử dụng để thay thế cho tư vấn, chẩn đoán, điều trị hoặc phán đoán y tế chuyên nghiệp.\n\nThông báo an toàn\n\nSoundscape là một công cụ hỗ trợ di chuyển và không nên được sử dụng thay cho kỹ năng di chuyển, việc nhận biết môi trường xung quanh và khả năng phán đoán tốt. Hãy thận trọng khi di chuyển trong môi trường của bạn vì dữ liệu bản đồ được tích hợp trong chương trình Soundscape được thu thập từ một chương trình của bên thứ ba, do đó có thể có những hạn chế về độ chính xác của thông tin được cung cấp.</string>
     <string name="first_launch_soundscape_language">Ngôn ngữ Soundscape</string>
     <string name="first_launch_soundscape_language_text">Chọn ngôn ngữ bạn muốn Soundscape sử dụng. Bạn luôn có thể thay đổi lựa chọn này trong cài đặt ứng dụng.</string>
     <string name="first_launch_welcome_title">Chào mừng!</string>
@@ -1396,7 +1396,7 @@ Vui lòng tiếp tục báo cáo bất kỳ vấn đề nào bạn gặp phải,
     <string name="first_launch_prompt_title">Bạn đã sẵn sàng!</string>
     <string name="first_launch_prompt_message">Bạn đã sẵn sàng cho chuyến đi bộ đầu tiên cùng Soundscape. Để bắt đầu, hãy chọn một điểm đến gần đó và bật đèn hiệu âm thanh — bạn sẽ nghe thấy nó phát ra từ hướng điểm đến của mình.</string>
     <string name="first_launch_prompt_button">Hoàn tất</string>
-    <string name="first_launch_change_language">Thay đổi Ngôn ngữ</string>
+    <string name="first_launch_change_language">Thay đổi ngôn ngữ</string>
     <string name="first_launch_change_language_hint">thay đổi ngôn ngữ được sử dụng cho ứng dụng</string>
     <string name="help_text_destination_beacons_what">Đèn hiệu âm thanh là một âm thanh phát ra từ hướng của địa điểm bạn chọn. Nó cho bạn biết địa điểm ở đâu theo đường thẳng. Nó không chỉ đường từng chặng, vì vậy bạn tự chọn đường đi đến đó.</string>
     <string name="help_text_destination_beacons_when">Đèn hiệu đổi âm thanh khi bạn quay mặt về phía địa điểm hoặc đi thẳng về phía đó. Để tìm âm thanh đó, hãy giữ điện thoại nằm ngang và xoay người chậm. Bạn có thể chọn âm thanh đèn hiệu khác trong *Cài đặt*.</string>
@@ -1430,8 +1430,8 @@ Vui lòng tiếp tục báo cáo bất kỳ vấn đề nào bạn gặp phải,
     <string name="help_text_remote_control_what">Bạn có thể điều khiển Soundscape bằng các nút đa phương tiện trên tai nghe: *phát/tạm dừng*, *tiếp theo* và *trước*. Cách này dùng được với tai nghe có dây và tai nghe Bluetooth. Nó cũng dùng được khi Soundscape chạy nền hoặc điện thoại đang khóa.\n\nKhông phải tai nghe nào cũng có đủ ba nút.</string>
     <string name="help_text_remote_control_when">Các nút chỉ điều khiển Soundscape khi không có ứng dụng nào khác đang phát âm thanh. Nếu bạn đang nghe nhạc hoặc podcast, các nút sẽ điều khiển ứng dụng đó.</string>
     <string name="help_text_remote_control_when_ios">Các nút chỉ điều khiển Soundscape khi không có ứng dụng nào khác đang phát âm thanh. Nếu bạn đang nghe nhạc hoặc podcast, các nút sẽ điều khiển ứng dụng đó.\n\nCác nút cũng không điều khiển Soundscape khi *Trộn âm thanh với ứng dụng khác* đang bật trong *Cài đặt*.</string>
-    <string name="help_text_remote_control_modes">Các nút có thể hoạt động theo hai cách: *Chế độ gốc* hoặc *Menu âm thanh*. Để chọn, hãy mở menu và chọn *Cài đặt*, rồi *Điều khiển Đa phương tiện*.</string>
-    <string name="help_text_remote_control_original">*Phát/tạm dừng* tắt tiếng đèn hiệu. Nhấn lại để nghe đèn hiệu.\n\n*Tiếp theo* chuyển đèn hiệu đến điểm dừng tiếp theo khi bạn đang đi theo một lộ trình. Nếu không, nút này thông báo *Xung quanh tôi*.\n\n*Trước* chuyển đèn hiệu đến điểm dừng trước khi bạn đang đi theo một lộ trình. Nếu không, nút này thay đổi *Mức chi tiết thông báo*. Mỗi lần nhấn giảm một mức: *Chi tiết*, *Đơn giản*, *Thiết yếu*, rồi *Im lặng*. Nhấn thêm một lần nữa sẽ quay lại *Chi tiết*. Soundscape đọc tên mức mới.</string>
+    <string name="help_text_remote_control_modes">Các nút có thể hoạt động theo hai cách: *Chế độ gốc* hoặc *Menu âm thanh*. Để chọn, hãy mở menu và chọn *Cài đặt*, rồi *Điều khiển đa phương tiện*.</string>
+    <string name="help_text_remote_control_original">*Phát/tạm dừng* tắt tiếng đèn hiệu. Nhấn lại để nghe đèn hiệu.\n\n*Tiếp theo* chuyển đèn hiệu đến điểm dừng tiếp theo khi bạn đang đi theo một lộ trình. Nếu không, nút này thông báo *Xung quanh tôi*.\n\n*Trước* chuyển đèn hiệu đến điểm dừng trước đó khi bạn đang đi theo một lộ trình. Nếu không, nút này thay đổi *Mức chi tiết thông báo*. Mỗi lần nhấn giảm một mức: *Chi tiết*, *Đơn giản*, *Thiết yếu*, rồi *Im lặng*. Nhấn thêm một lần nữa sẽ quay lại *Chi tiết*. Soundscape đọc tên mức mới.</string>
     <string name="help_text_remote_control_audio_menu">Menu âm thanh cho bạn nhiều thao tác hơn với cùng ba nút đó. Soundscape đọc to từng tùy chọn.\n\n*Tiếp theo* chuyển sang tùy chọn kế tiếp. Sau tùy chọn cuối cùng, menu quay lại tùy chọn đầu tiên.\n\n*Phát/tạm dừng* chọn tùy chọn bạn vừa nghe.\n\n*Trước* thay đổi *Mức chi tiết thông báo*, giống như ở *Chế độ gốc*.\n\nMenu bắt đầu với bốn nhóm: *Nghe xung quanh tôi*, *Điều khiển lộ trình*, *Bắt đầu lộ trình* và *Bắt đầu đèn hiệu âm thanh*. Chọn một nhóm để nghe các thao tác của nhóm đó. *Nghe xung quanh tôi* và *Điều khiển lộ trình* kết thúc bằng *Menu chính*, đưa bạn trở lại bốn nhóm.</string>
     <string name="help_text_markers_content_1">Điểm đánh dấu là một địa điểm bạn đã lưu. Đó có thể là bất kỳ nơi nào quan trọng với bạn: nhà bạn, một điểm dừng xe buýt, lối vào một tòa nhà hoặc một lối qua đường.</string>
     <string name="help_text_markers_content_2">Soundscape thông báo các điểm đánh dấu của bạn khi bạn đi ngang qua. Bạn có thể đặt đèn hiệu âm thanh tại một điểm đánh dấu, thêm nó vào lộ trình, hoặc nghe những điểm gần nhất bằng nút *Điểm đánh dấu gần đây*.</string>
@@ -1449,7 +1449,7 @@ Vui lòng tiếp tục báo cáo bất kỳ vấn đề nào bạn gặp phải,
     <string name="help_routes_edit_heading">Thay đổi lộ trình</string>
     <string name="help_routes_share_heading">Chia sẻ lộ trình</string>
     <string name="share_title">Chia sẻ</string>
-    <string name="faq_title">Câu hỏi Thường gặp</string>
+    <string name="faq_title">Câu hỏi thường gặp</string>
     <string name="faq_title_abbreviated">FAQ</string>
     <string name="faq_tips_title">Mẹo</string>
     <string name="faq_section_what_is_soundscape">Giới thiệu về Soundscape</string>
@@ -1465,7 +1465,7 @@ Vui lòng tiếp tục báo cáo bất kỳ vấn đề nào bạn gặp phải,
     <string name="faq_how_close_to_destination_question">Điều gì xảy ra khi tôi đến đích?</string>
     <string name="faq_how_close_to_destination_answer">Khi bạn còn cách khoảng 12 mét, Soundscape báo cho bạn và gỡ đèn hiệu. Điện thoại không thể xác định vị trí của bạn chính xác hơn thế, vì vậy hãy dùng các kỹ năng khác của bạn cho vài bước cuối. Để nghe lại đèn hiệu, hãy đặt lại đèn hiệu.</string>
     <string name="faq_road_names_question">Vì sao tôi nghe tên một con đường hai lần ở giao lộ?</string>
-    <string name="faq_road_names_answer">Soundscape nêu tên từng con đường đi ra từ giao lộ, từ hướng con đường đó đi. Con đường cắt ngang đường của bạn đi cả sang trái lẫn sang phải, nên bạn nghe tên nó hai lần. Nếu bạn chỉ nghe một bên trái và một bên phải thì đường của bạn kết thúc ở phía trước.</string>
+    <string name="faq_road_names_answer">Soundscape nêu tên từng con đường đi ra từ giao lộ, từ hướng con đường đó đi. Con đường cắt ngang đường của bạn đi cả sang trái lẫn sang phải, nên bạn nghe tên nó hai lần. Nếu bạn chỉ nghe một đường bên trái và một đường bên phải thì đường của bạn kết thúc ở phía trước.</string>
     <string name="faq_why_not_every_business_question">Tại sao Soundscape không thông báo mọi cửa hàng mà tôi đi ngang qua?</string>
     <string name="faq_why_not_every_business_answer">Soundscape lấy địa điểm từ OpenStreetMap, một bản đồ do các tình nguyện viên xây dựng. Nếu một cơ sở kinh doanh không có trên bản đồ đó, Soundscape không thể thông báo nó. Soundscape cũng giới hạn số thông báo để bạn không phải nghe quá nhiều. Để nghe nhiều hơn, hãy đặt *Mức chi tiết thông báo* thành *Chi tiết* và kiểm tra *Địa điểm cần thông báo*.</string>
     <string name="faq_callouts_stopping_in_vehicle_question">Có gì thay đổi khi tôi ở trên xe?</string>
@@ -1500,14 +1500,14 @@ Vui lòng tiếp tục báo cáo bất kỳ vấn đề nào bạn gặp phải,
     <string name="first_launch_permissions_required_for_voice_control">Quyền này là tùy chọn, nhưng bắt buộc nếu bạn muốn sử dụng lệnh thoại để điều khiển ứng dụng</string>
     <string name="first_launch_permissions_physical_activity">Hoạt động thể chất</string>
     <string name="first_launch_permissions_physical_activity_disclosure">Bắt buộc. Soundscape dùng bộ đếm bước của điện thoại để biết khi nào bạn đang đi bộ, ví dụ khi bạn vừa xuống xe hoặc dừng lại. Dữ liệu bước chân của bạn chỉ ở trên điện thoại.</string>
-    <string name="battery_optimization_title">Mức sử dụng Pin ở Chế độ Nền</string>
+    <string name="battery_optimization_title">Mức sử dụng pin ở chế độ nền</string>
     <string name="battery_optimization_message">Soundscape cần được sử dụng pin không giới hạn để tiếp tục cung cấp điều hướng bằng âm thanh khi điện thoại của bạn bị khóa. Vui lòng cho phép sử dụng pin không giới hạn trong hộp thoại tiếp theo. Nếu bạn đóng Soundscape, mọi dịch vụ sẽ dừng lại và ứng dụng sẽ không còn sử dụng pin nữa.</string>
     <string name="notification_text">Dịch vụ vị trí của Soundscape vẫn chạy ngay cả khi điện thoại bị khóa.</string>
     <string name="cancel_search_contentDescription">Hủy tìm kiếm</string>
     <string name="menu_manage_audio">Âm thanh</string>
     <string name="menu_manage_locale">Ngôn ngữ và Khu vực</string>
     <string name="menu_manage_accessibility">Trợ năng</string>
-    <string name="menu_media_controls">Điều khiển Đa phương tiện</string>
+    <string name="menu_media_controls">Điều khiển đa phương tiện</string>
     <string name="settings_section_media_controls">Chế độ điều khiển đa phương tiện</string>
     <string name="settings_section_media_controls_description">Cài đặt này quyết định cách hoạt động của các nút điều khiển đa phương tiện trên tai nghe hoặc điều khiển từ xa của bạn.</string>
     <string name="settings_media_controls_original">Chế độ gốc</string>
@@ -1517,7 +1517,7 @@ Vui lòng tiếp tục báo cáo bất kỳ vấn đề nào bạn gặp phải,
     <string name="settings_voice_command_listening_prompt_description">Phát lời nhắc bằng giọng nói trước khi bắt đầu nhận dạng giọng nói.</string>
     <string name="settings_voice_command_microphone">Micrô</string>
     <string name="settings_voice_command_microphone_description">Chọn micrô sẽ sử dụng cho lệnh thoại.</string>
-    <string name="settings_theme_light_dark">Giao diện Sáng hoặc Tối</string>
+    <string name="settings_theme_light_dark">Giao diện sáng hoặc tối</string>
     <string name="settings_theme_auto">Tự động</string>
     <string name="settings_theme_is_light">Dùng giao diện sáng</string>
     <string name="settings_theme_light">Sáng</string>
