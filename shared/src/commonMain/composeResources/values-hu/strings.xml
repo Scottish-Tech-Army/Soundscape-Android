@@ -44,12 +44,12 @@
     <string name="osm_bbq">Grillező hely</string>
     <string name="osm_shop">Bolt</string>
     <string name="osm_newsagent">Újságos</string>
-    <string name="osm_anime">Anime bolt</string>
+    <string name="osm_anime">Animebolt</string>
     <string name="osm_musical_instrument">Hangszerbolt</string>
     <string name="osm_vacuum_cleaner">Porszívóbolt</string>
     <string name="osm_mobile_phone">Mobiltelefon-bolt</string>
     <string name="osm_carpet">Szőnyegbolt</string>
-    <string name="osm_trade">Kereskedés</string>
+    <string name="osm_trade">Építőanyag-kereskedés</string>
     <string name="osm_garden_centre">Kertészeti áruház</string>
     <string name="osm_florist">Virágbolt</string>
     <string name="osm_fireplace">Kandalló</string>
@@ -78,7 +78,7 @@
     <string name="osm_warehouse">Raktár</string>
     <string name="osm_houseboat">Lakóhajó</string>
     <string name="osm_book_store">Könyvesbolt</string>
-    <string name="osm_generic_place">Általános hely</string>
+    <string name="osm_generic_place">Hely</string>
     <string name="osm_hunting_stand">Vadles</string>
     <string name="osm_game_feeding">Vadetető</string>
     <string name="osm_crypt">Kripta</string>
@@ -97,7 +97,7 @@
     <string name="osm_retail">Kiskereskedés</string>
     <string name="osm_hotel">Szálloda</string>
     <string name="osm_camp_site">Kemping</string>
-    <string name="osm_rugby_league">Rögbi liga</string>
+    <string name="osm_rugby_league">Tizenhármas rögbi</string>
     <string name="osm_roller_skating">Görkorcsolyázás</string>
     <string name="osm_multi">Többfunkciós</string>
     <string name="osm_ice_hockey">Jégkorong</string>
@@ -139,7 +139,7 @@
     <string name="osm_bobsleigh">Bob</string>
     <string name="osm_baseball">Baseball</string>
     <string name="osm_aikido">Aikido</string>
-    <string name="osm_10pin">Tekézés</string>
+    <string name="osm_10pin">Bowling</string>
     <string name="osm_weapons">Fegyverbolt</string>
     <string name="osm_pet">Kisállatkereskedés</string>
     <string name="osm_money_lender">Pénzkölcsönző</string>
@@ -231,7 +231,7 @@
     <string name="osm_american_football">Amerikai futball</string>
     <string name="osm_travel_agency">Utazási iroda</string>
     <string name="osm_tobacco">Dohánybolt</string>
-    <string name="osm_e_cigarette">E-cigaretta bolt</string>
+    <string name="osm_e_cigarette">E-cigaretta-bolt</string>
     <string name="osm_video">Videótéka</string>
     <string name="osm_car_repair">Autószerviz</string>
     <string name="osm_hifi">Audiotechnikai bolt</string>
@@ -276,7 +276,7 @@
     <string name="osm_apartments">Társasház</string>
     <string name="osm_internet_cafe">Internetkávézó</string>
     <string name="osm_shoe_shop">Cipőbolt</string>
-    <string name="osm_generic_shop">Általános bolt</string>
+    <string name="osm_generic_shop">Bolt</string>
     <string name="osm_coffee_shop">Kávézó</string>
     <string name="osm_coworking_space">Közösségi iroda</string>
     <string name="osm_stripclub">Sztriptízbár</string>
@@ -285,9 +285,9 @@
     <string name="osm_obstacle_course">Akadálypálya</string>
     <string name="osm_volleyball">Röplabda</string>
     <string name="osm_tennis">Tenisz</string>
-    <string name="osm_soccer">Foci</string>
+    <string name="osm_soccer">Labdarúgás</string>
     <string name="osm_shooting">Lövészet</string>
-    <string name="osm_rugby_union">Rögbi unió</string>
+    <string name="osm_rugby_union">Tizenötös rögbi</string>
     <string name="osm_orienteering">Tájékozódási futás</string>
     <string name="osm_netball">Netball</string>
     <string name="osm_motor">Motoralkatrész-bolt</string>
@@ -318,17 +318,17 @@
     <string name="osm_computer">Számítástechnikai bolt</string>
     <string name="osm_furniture">Bútorbolt</string>
     <string name="osm_candles">Gyertyabolt</string>
-    <string name="osm_hardware">Vasáru bolt</string>
+    <string name="osm_hardware">Vasárubolt</string>
     <string name="osm_gas">Benzinkút</string>
     <string name="osm_energy">Energiaszolgáltató</string>
     <string name="osm_doityourself">Barkácsbolt</string>
-    <string name="osm_bathroom_furnishing">Fürdőszoba-felszerelés bolt</string>
-    <string name="osm_medical_supply">Gyógyászati segédeszköz bolt</string>
+    <string name="osm_bathroom_furnishing">Fürdőszoba-felszerelési bolt</string>
+    <string name="osm_medical_supply">Gyógyászatisegédeszköz-bolt</string>
     <string name="osm_variety_store">Vegyesbolt</string>
     <string name="osm_second_hand">Használtcikk-bolt</string>
     <string name="osm_charity">Jótékonysági bolt</string>
-    <string name="osm_fashion">Divatáru bolt</string>
-    <string name="osm_fabric">Méteráru bolt</string>
+    <string name="osm_fashion">Divatárubolt</string>
+    <string name="osm_fabric">Méterárubolt</string>
     <string name="osm_clothes">Ruhabolt</string>
     <string name="osm_butcher">Hentesüzlet</string>
     <string name="osm_water_utility">Vízművek</string>
@@ -348,7 +348,7 @@
     <string name="osm_house">Ház</string>
     <string name="osm_helipad">Helikopter-leszállóhely</string>
     <string name="osm_apron">Repülőgép-előtér</string>
-    <string name="osm_consumer_electronics_store">Fogyasztói elektronikai bolt</string>
+    <string name="osm_consumer_electronics_store">Szórakoztatóelektronikai bolt</string>
     <string name="osm_speciality_store">Szaküzlet</string>
     <string name="osm_defined">Meghatározott</string>
     <string name="osm_sauna">Szauna</string>
@@ -400,9 +400,9 @@
     <string name="osm_hairdresser">Fodrász</string>
     <string name="osm_drugstore">Drogéria</string>
     <string name="osm_shoes">Cipőbolt</string>
-    <string name="osm_leather">Bőrdíszmű bolt</string>
+    <string name="osm_leather">Bőrdíszműbolt</string>
     <string name="osm_general">Vegyesbolt</string>
-    <string name="osm_seafood">Tenger gyümölcsei bolt</string>
+    <string name="osm_seafood">Halbolt</string>
     <string name="osm_organic">Biobolt</string>
     <string name="osm_greengrocer">Zöldséges</string>
     <string name="osm_chocolate">Csokoládébolt</string>
@@ -478,7 +478,7 @@
     <string name="osm_information_terminal">Információs terminál</string>
     <string name="osm_information_tactile_map">Tapintható térkép</string>
     <string name="osm_information_tactile_model">Tapintható makett</string>
-    <string name="osm_information_audioguide">Audioguide</string>
+    <string name="osm_information_audioguide">Hangos ismertető</string>
     <string name="osm_alpine_hut">Menedékház</string>
     <string name="osm_plant">Gyár</string>
     <string name="osm_insurance">Biztosító iroda</string>
@@ -591,7 +591,7 @@
     <string name="osm_pharmacy">Gyógyszertár</string>
     <string name="osm_kneipp_water_cure">Kneipp-vízikúra</string>
     <string name="osm_food_court">Étkezőudvar</string>
-    <string name="osm_chemist">Patika</string>
+    <string name="osm_chemist">Drogéria</string>
     <string name="osm_checkpoint">Ellenőrző pont</string>
     <string name="osm_dog_park">Kutyafuttató</string>
     <string name="osm_kissing_gate">Terelőkapu</string>
@@ -624,8 +624,8 @@
     <string name="osm_spending_area">Vásárlási terület</string>
     <string name="osm_bicycle_repair_station">Kerékpárszerviz-állomás</string>
     <string name="osm_motorcycle_barrier">Motorkerékpár-korlát</string>
-    <string name="osm_kent_carriage_gap">Kocsiáthajtó rés (Kent)</string>
-    <string name="osm_shared_space">Osztott tér</string>
+    <string name="osm_kent_carriage_gap">Kenti kocsiáthajtó rés</string>
+    <string name="osm_shared_space">Közös használatú tér</string>
     <string name="osm_cliff">Sziklafal</string>
     <string name="osm_training_area">Gyakorlóterület</string>
     <string name="osm_log">Fatörzs</string>
@@ -702,8 +702,8 @@
     <string name="voice_cmd_speech_recognition_error_audio">Hiba történt a beszédfelismerés hangfelvétele közben.</string>
     <string name="voice_cmd_speech_recognition_error_server">Beszédfelismerési hiba: kiszolgálóhiba.</string>
     <string name="voice_cmd_speech_recognition_error_client">Beszédfelismerési hiba: kliensoldali hiba.</string>
-    <string name="voice_cmd_speech_recognition_error_speech_timeout">A beszédre való várakozás időtúllépéssel véget ért. A hallgatás leállt. Kérjük, próbálja újra.</string>
-    <string name="voice_cmd_speech_recognition_not_match">Nem érzékeltünk beszédet. A hallgatás leállt. Kérjük, próbálja újra.</string>
+    <string name="voice_cmd_speech_recognition_error_speech_timeout">A beszédre való várakozás időtúllépéssel véget ért. A figyelés leállt. Kérjük, próbálja újra.</string>
+    <string name="voice_cmd_speech_recognition_not_match">Nem érzékeltünk beszédet. A figyelés leállt. Kérjük, próbálja újra.</string>
     <string name="voice_cmd_speech_recognition_busy">Beszédfelismerési hiba: a szolgáltatás foglalt.</string>
     <string name="voice_cmd_speech_recognition_error_permissions">Az alkalmazásnak nincs jogosultsága a beszédfelismerés használatához.</string>
     <string name="voice_cmd_speech_recognition_error_too_many_requests">Beszédfelismerési hiba: túl sok kérés.</string>
@@ -744,7 +744,7 @@
     <string name="settings_explanation">Az alkalmazás beállításai alább csoportokba vannak rendezve. Koppintson egy csoportra a kibontásához és az elérhető lehetőségek megtekintéséhez.</string>
     <string name="settings_about_app">A Soundscape névjegye</string>
     <string name="settings_section_units">Mértékegységek</string>
-    <string name="settings_section_units_description">Válassza ki a távolságok megjelenítéséhez használt mértékegységet</string>
+    <string name="settings_section_units_description">Válassza ki a távolságokhoz használt mértékegységet</string>
     <string name="settings_units_imperial">Angolszász (láb)</string>
     <string name="settings_units_metric">Metrikus (méter)</string>
     <string name="settings_section_search">Keresés</string>
@@ -756,7 +756,7 @@
     <string name="settings_search_auto">Automatikus</string>
     <string name="settings_relative_directions_text">Relatív irányok módja</string>
     <string name="settings_relative_directions_description">Módosítsa, hogyan legyenek megadva a relatív irányok.</string>
-    <string name="settings_relative_directions_clockface">Óra számlap</string>
+    <string name="settings_relative_directions_clockface">Óraszámlap</string>
     <string name="settings_relative_directions_degrees">Fokok</string>
     <string name="settings_relative_directions_left_right">Bal/Jobb</string>
     <string name="settings_collapse_section">szakasz összecsukása</string>
@@ -808,9 +808,9 @@
     <string name="location_detail_action_preview_hint">előnézet indítása ennél a helyszínnél</string>
     <string name="location_detail_add_waypoint_existing_hint">a jelölő eltávolítása az útvonalról</string>
     <string name="location_detail_add_waypoint_new_hint">a jelölő hozzáadása útvonalpontként az útvonalhoz</string>
-    <string name="location_detail_full_screen_hint">a térkép teljes képernyőre állítása</string>
-    <string name="location_detail_exit_full_screen_hint">kilépés a teljes képernyős térképből</string>
-    <string name="location_detail_full_screen_for_edit_hint">a térkép teljes képernyőre állítása és a jelölő helyzetének szerkesztése</string>
+    <string name="location_detail_full_screen_hint">A térkép teljes képernyőre állítása</string>
+    <string name="location_detail_exit_full_screen_hint">Kilépés a teljes képernyős térképből</string>
+    <string name="location_detail_full_screen_for_edit_hint">A térkép teljes képernyőre állítása és a jelölő helyzetének szerkesztése</string>
     <string name="route_detail_action_start_route">Útvonal indítása</string>
     <string name="route_detail_action_stop_route">Útvonal leállítása</string>
     <string name="route_detail_action_edit">Útvonal szerkesztése</string>
@@ -842,7 +842,7 @@
     <string name="waypoint_title">Útvonalpont</string>
     <string name="route_not_found">Az útvonal nem található</string>
     <string name="universal_links_alert_action_marker">Mentés jelölőként</string>
-    <string name="universal_links_marker_share_message">Megosztottam veled egy Soundscape jelölőt: %1$s.\n\nA Soundscape-ben való megnyitáshoz használd: %2$s.\n\n A Google Térképen való megnyitáshoz használd: %3$s.</string>
+    <string name="universal_links_marker_share_message">Megosztottam veled egy Soundscape jelölőt: „%1$s”.\n\nA Soundscape-ben való megnyitáshoz használd: %2$s.\n\n A Google Térképen való megnyitáshoz használd: %3$s.</string>
     <string name="user_activity_save_marker_title">Jelölő mentése</string>
     <string name="routes_title">Útvonalak</string>
     <string name="routes_action_deleted">Útvonal törölve</string>
@@ -921,7 +921,7 @@
     <string name="directions_name_goes_left">%1$s, balra tart</string>
     <string name="directions_name_goes_right">%1$s, jobbra tart</string>
     <string name="directions_name_continues_ahead">%1$s, egyenesen folytatódik</string>
-    <string name="directions_ahead_road">Előre %1$s</string>
+    <string name="directions_ahead_road">Ön előtt: %1$s</string>
     <string name="directions_near_road_and_settlement">%1$s közelében és %2$s mellett</string>
     <string name="directions_junction_with_ref">Csomópont: %1$s</string>
     <string name="directions_junction_with_ref_and_name">Csomópont: %1$s, %2$s</string>
@@ -929,7 +929,7 @@
     <string name="directions_on_road_and_settlement">A(z) %1$s{úton}, %2$s közelében</string>
     <string name="directions_on_road_at_junction">A(z) %1$s{úton}, itt: %2$s</string>
     <string name="directions_at_junction_inline">itt: %1$s</string>
-    <string name="directions_on_road_and_settlement_since">A(z) %1$s{úton}, %2$s közelében, %3$s %4$s óta</string>
+    <string name="directions_on_road_and_settlement_since">A(z) %1$s{úton}, %2$s közelében, %4$s után %3$s</string>
     <string name="directions_towards_settlement">%1$s felé, %2$s távolságra</string>
     <string name="directions_away_from_settlement">eltávolodva ettől: %1$s, %2$s Ön mögött</string>
     <string name="directions_near_settlement_inline">%1$s közelében</string>
@@ -1137,7 +1137,7 @@
     <string name="help_edit_markers_page_title">Jelölők testreszabása</string>
     <string name="help_remote_page_title">Médiavezérlők használata</string>
     <string name="terms_of_use_title">Felhasználási feltételek</string>
-    <string name="terms_of_use_message">A Soundscape használatára a(z) %1$s feltételei, valamint az alább meghatározott feltételek vonatkoznak (együttesen: *Felhasználási feltételek*).</string>
+    <string name="terms_of_use_message">A Soundscape használatára a(z) %1$s feltételei, valamint az alább meghatározott feltételek vonatkoznak (együttesen: *„Felhasználási feltételek”*).</string>
     <string name="terms_of_use_service_agreement">Scottish Tech Army Szolgáltatási Szerződés</string>
     <string name="terms_of_use_accept_checkbox_acc_label">Felhasználási feltételek elfogadása</string>
     <string name="terms_of_use_medical_safety_disclaimer">Tudomásul veszi, hogy a Soundscape (1) nem orvostechnikai eszközként lett tervezve, szánva vagy elérhetővé téve, és (2) nem szakmai orvosi tanács, diagnózis, kezelés vagy megítélés helyettesítésére lett tervezve vagy szánva, és nem használható szakmai orvosi tanács, diagnózis, kezelés vagy megítélés helyettesítésére vagy pótlására.\n\nBiztonsági figyelmeztetés\n\nA Soundscape egy navigációs segédeszköz, és nem használható a tájékozódási készségek, a környezete tudatosítása és a józan megítélés helyettesítésére. Legyen körültekintő a környezetében való tájékozódás során, mivel a Soundscape programba beépített térképadatok egy külső, harmadik féltől származó programból származnak, ezért előfordulhatnak pontossági korlátok a megjelenített információkban.</string>
@@ -1288,7 +1288,7 @@
     <string name="menu_manage_accessibility">Kisegítő lehetőségek</string>
     <string name="menu_media_controls">Médiavezérlők</string>
     <string name="settings_section_media_controls">Médiavezérlők üzemmódja</string>
-    <string name="settings_section_media_controls_description">Ez a beállítás szabályozza, hogyan működnek a fülhallgatón vagy távirányítón található médiavezérlő gombok.</string>
+    <string name="settings_section_media_controls_description">Ez a beállítás szabályozza, hogyan működnek a fejhallgatón vagy távirányítón található médiavezérlő gombok.</string>
     <string name="settings_media_controls_original">Eredeti mód</string>
     <string name="settings_media_controls_voice_command">Hangparancs</string>
     <string name="settings_media_controls_audio_menu">Hangmenü</string>
@@ -1422,7 +1422,7 @@ Kérjük, továbbra is jelezze nekünk a felmerülő problémákat, bármilyen k
     <string name="copyright_notices">A Soundscape ezekre a kiváló, harmadik féltől származó könyvtárakra és adatokra épül. Kattintson a linkekre a licenceik megtekintéséhez:</string>
     <string name="osm_copyright">[©OpenStreetMap közreműködők](https://www.openstreetmap.org/copyright) biztosítják a Soundscape-ben használt térképészeti és hangos adatok teljes geoadatkészletét.</string>
     <string name="openmaptiles_copyright">Az [©OpenMapTiles](https://github.com/openmaptiles/openmaptiles/blob/master/LICENSE.md) szolgál az általunk használt térképcsempék előállítására.</string>
-    <string name="steam_copyright">A [Steam Audio library ©Valve Corporation](https://github.com/ValveSoftware/steam-audio) szolgál a 3D hang előállítására, és az [Apache 2.0 licenc](https://github.com/ValveSoftware/steam-audio/blob/master/LICENSE.md) alapján érhető el használatra.</string>
+    <string name="steam_copyright">A [Steam Audio könyvtár ©Valve Corporation](https://github.com/ValveSoftware/steam-audio) szolgál a 3D hang előállítására, és az [Apache 2.0 licenc](https://github.com/ValveSoftware/steam-audio/blob/master/LICENSE.md) alapján érhető el használatra.</string>
     <string name="trademark_disclaimer">Minden harmadik féltől származó termék, cégnév és embléma védjegy vagy bejegyzett védjegy, és a megfelelő jogtulajdonosok tulajdonában marad.</string>
     <string name="osm_office_building">Irodaépület</string>
     <string name="osm_school_building">Iskolaépület</string>
@@ -1431,7 +1431,7 @@ Kérjük, továbbra is jelezze nekünk a felmerülő problémákat, bármilyen k
     <string name="osm_building_entrance">Épület bejárata</string>
     <string name="osm_restroom">Mosdó</string>
     <string name="osm_parking_lot">Parkoló</string>
-    <string name="osm_taxi_waiting_area">Taxiváró terület</string>
+    <string name="osm_taxi_waiting_area">Taxik várakozóhelye</string>
     <string name="osm_bike_parking">Kerékpártároló</string>
     <string name="osm_gas_station">Benzinkút</string>
     <string name="osm_bus_stop_named">Buszmegálló: %1$s</string>
@@ -1579,7 +1579,7 @@ Kérjük, továbbra is jelezze nekünk a felmerülő problémákat, bármilyen k
     <string name="confect_name_next_to">%1$s a(z) %2$s mellett</string>
     <string name="street_description_relative_near">A(z) %1$s{úton}, a(z) %2$s közelében</string>
     <string name="directions_road_with_ref_and_name">%1$s (%2$s)</string>
-    <string name="oboe_copyright">Az [Oboe library ©The Android Open Source Project](https://github.com/google/oboe) szolgál a hang alacsony késleltetésű lejátszására, és az [Apache 2.0 licenc](https://github.com/google/oboe/blob/main/LICENSE) alapján érhető el használatra.</string>
+    <string name="oboe_copyright">Az [Oboe könyvtár ©The Android Open Source Project](https://github.com/google/oboe) szolgál a hang alacsony késleltetésű lejátszására, és az [Apache 2.0 licenc](https://github.com/google/oboe/blob/main/LICENSE) alapján érhető el használatra.</string>
     <string name="directions_entering_tunnel">Belépés egy alagútba</string>
     <string name="directions_entering_tunnel_named">Belépés ide: %1$s</string>
     <string name="directions_entering_tunnel_vehicle">Belépés egy alagútba</string>
@@ -1749,7 +1749,7 @@ Kérjük, továbbra is jelezze nekünk a felmerülő problémákat, bármilyen k
     <string name="confect_name_to_locked_gate_via">%1$s bezárt kapuhoz, %2$s érintésével</string>
     <string name="confect_name_locked_gate">Bezárt kapu</string>
     <string name="confect_name_to_no_access_gate">%1$s kapuhoz, ahol tilos az átjárás</string>
-    <string name="confect_name_to_no_access_gate_via">%1$s kapuhoz, %2$s érintésével, ahol tilos az átjárás</string>
+    <string name="confect_name_to_no_access_gate_via">%1$s olyan kapuhoz, ahol tilos az átjárás, %2$s érintésével</string>
     <string name="confect_name_no_access_gate">Kapu, ahol tilos az átjárás</string>
     <string name="relative_clock_hour_1">1</string>
     <string name="relative_clock_hour_2">2</string>
