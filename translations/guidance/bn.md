@@ -15,7 +15,7 @@ Read with [`_common.md`](_common.md).
 2026-08-21. Structurally sound: the VoiceOver hints are «-তে» infinitives
 that compose correctly with «%1$s ডাবল ট্যাপ করুন», and `confect_name_to`
 «%2$s পর্যন্ত %1$s» avoids the C10 misreading. The open items are term
-choices. Questions: `docs/translation-questions/questions-bn.md` (Q1…Q9).
+choices. Questions: `docs/translation-questions/questions-bn.md` (Q1…Q10).
 
 ## Glossary
 
@@ -65,7 +65,8 @@ Nothing yet.
 6. Is «আপনি» right?
 7. **The four detail levels** (বিস্তারিত / সরলীকৃত / প্রয়োজনীয় / নীরব), renamed 2026-09-30 (C22) and retranslated literally: distinct by ear? Better names for the middle two?
 8. **"Ahead" + road name** (`directions_ahead_road`, C24): «%1$s সামনে» since 2026-09-30, name first like «%1$s-এর কাছে» (AI choice; was «সামনে %1$s»). Natural by ear?
-9. Anything else.
+9. **Water: «জল» or «পানি»?** The corpus is mostly «জল» (West Bengal: «পানীয় জল», «জলাধার», and `osm_water_fountain` since 2026-12-04), but `osm_water_point` is «পানির কল» (Bangladesh). No variety has been chosen. Which, and should it be one throughout?
+10. Anything else.
 
 ## Provenance
 
@@ -83,3 +84,7 @@ Most serious fixed:
 - `settings_keep_value`: This is a TalkBack hint (SettingsComponents.kt passes it to talkbackHint), so it follows 'Double tap to'.
 
 **2026-11-27 — unnamed train/tram line (C30), no speaker involved.** `directions_generic_train` / `directions_generic_tram` named the vehicle; now «রেললাইন» / «ট্রামলাইন», the line, as the English comment asks. Checked against this language's «On %1$s» and «along %1$s» templates (and the grammar markers, where they apply). AI choice, `unconfirmed`.
+
+**2026-12-04 — five-string check across all languages, no speaker involved.** The three full-screen map buttons are spoken as labels, but had the «-তে» hint form; now commands («…করুন», «…বের হন») (`0172f7236`).
+
+**2026-12-04 — full review (1697 units), no speaker involved.** 12 flagged, 11 applied in `17fd06c95`: a spoken reply that said the command list would be «দেখাবে» (shown), now «শোনাবে»; «নিজের ভাষা» (own language) for your own Siri wording; and mistranslated or misspelt OSM types (trade shop, tax office, builder, stonemason, dyke, sport venue, drinking fountain, perfumery, «দূরবিন»). `osm_water_fountain` now uses «জল», like most of the corpus, which raised Q9. Held: `open_in_app_change`, which TalkBack reads after "Double tap and hold to" (needs «-তে») but iOS uses as an action name (needs a label); one string can't do both, in any language.
