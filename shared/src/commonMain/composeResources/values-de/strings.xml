@@ -325,7 +325,7 @@
     <string name="osm_residential_street">Anliegerstraße</string>
     <string name="osm_service_road">Zufahrtsstraße</string>
     <string name="osm_road">Straße</string>
-    <string name="osm_highway">Autobahn</string>
+    <string name="osm_highway">Fernstraße</string>
     <string name="osm_intersection">Kreuzung</string>
     <string name="osm_roundabout">Kreisverkehr</string>
     <string name="osm_highway_ramp">Autobahnrampe</string>
@@ -691,7 +691,7 @@ Bitte melden Sie weiterhin alle Probleme, egal wie klein, über „Support konta
     <string name="osm_vacuum_cleaner">Staubsaugergeschäft</string>
     <string name="osm_mobile_phone">Handygeschäft</string>
     <string name="osm_carpet">Teppichgeschäft</string>
-    <string name="osm_trade">Handelsgeschäft</string>
+    <string name="osm_trade">Baustoffhandel</string>
     <string name="osm_garden_centre">Gartencenter</string>
     <string name="osm_florist">Blumenladen</string>
     <string name="osm_fireplace">Kamin</string>
@@ -789,7 +789,7 @@ Bitte melden Sie weiterhin alle Probleme, egal wie klein, über „Support konta
     <string name="osm_books">Buchhandlung</string>
     <string name="osm_bookmaker">Wettbüro</string>
     <string name="osm_photo">Fotofachgeschäft</string>
-    <string name="osm_craft">Kunsthandwerksladen</string>
+    <string name="osm_craft">Bastelladen</string>
     <string name="osm_motorcycle">Motorradgeschäft</string>
     <string name="osm_hunting">Jagdgeschäft</string>
     <string name="osm_window_blind">Jalousien-Fachgeschäft</string>
@@ -814,14 +814,14 @@ Bitte melden Sie weiterhin alle Probleme, egal wie klein, über „Support konta
     <string name="osm_advertising_agency">Werbeagentur</string>
     <string name="osm_summer_camp">Sommercamp</string>
     <string name="osm_dance">Tanzstudio</string>
-    <string name="osm_amusement_arcade">Spielhalle</string>
+    <string name="osm_amusement_arcade">Videospielhalle</string>
     <string name="osm_adult_gaming_centre">Spielhalle</string>
     <string name="osm_window_construction">Fensterbau</string>
     <string name="osm_upholsterer">Polsterer</string>
     <string name="osm_shoemaker">Schuhmacher</string>
     <string name="osm_sawmill">Sägewerk</string>
     <string name="osm_pottery">Töpferei</string>
-    <string name="osm_key_cutter">Schlüsseldienst</string>
+    <string name="osm_key_cutter">Schlüsselnachfertigung</string>
     <string name="osm_hvac">Heizungs- und Klimatechnikbetrieb</string>
     <string name="osm_clockmaker">Uhrmacher</string>
     <string name="osm_carpenter">Tischlerei</string>
@@ -882,7 +882,7 @@ Bitte melden Sie weiterhin alle Probleme, egal wie klein, über „Support konta
     <string name="osm_interior_decoration">Einrichtungsgeschäft</string>
     <string name="osm_houseware">Haushaltswarenladen</string>
     <string name="osm_erotic">Erotikgeschäft</string>
-    <string name="osm_beauty">Kosmetikgeschäft</string>
+    <string name="osm_beauty">Kosmetikstudio</string>
     <string name="osm_wine">Weinladen</string>
     <string name="osm_dairy">Milchladen</string>
     <string name="osm_cheese">Käsegeschäft</string>
@@ -946,7 +946,7 @@ Bitte melden Sie weiterhin alle Probleme, egal wie klein, über „Support konta
     <string name="osm_basketball">Basketballplatz</string>
     <string name="osm_bandy">Bandyfeld</string>
     <string name="osm_australian_football">Feld für Australian Football</string>
-    <string name="osm_9pin">Kegelbahn (9er)</string>
+    <string name="osm_9pin">Kegelbahn</string>
     <string name="osm_vacant">Leerstehendes Objekt</string>
     <string name="osm_lottery">Lottoannahmestelle</string>
     <string name="osm_trophy">Trophäenladen</string>
@@ -1073,7 +1073,7 @@ Bitte melden Sie weiterhin alle Probleme, egal wie klein, über „Support konta
     <string name="osm_swingerclub">Swingerclub</string>
     <string name="osm_doctors">Arztpraxis</string>
     <string name="osm_driving_school">Fahrschule</string>
-    <string name="osm_free_flying">Freiflug</string>
+    <string name="osm_free_flying">Gleitschirmfluggelände</string>
     <string name="osm_religion">Religion</string>
     <string name="osm_kiosk">Kiosk</string>
     <string name="osm_residential">Wohngebiet</string>
@@ -1090,7 +1090,7 @@ Bitte melden Sie weiterhin alle Probleme, egal wie klein, über „Support konta
     <string name="osm_telescope">Teleskop</string>
     <string name="osm_pier">Pier</string>
     <string name="osm_observatory">Sternwarte</string>
-    <string name="osm_reservoir">Wasserspeicher</string>
+    <string name="osm_reservoir">Speicherbecken</string>
     <string name="osm_monument">Denkmal</string>
     <string name="osm_battlefield">Schlachtfeld</string>
     <string name="osm_planetarium">Planetarium</string>
@@ -1133,7 +1133,7 @@ Bitte melden Sie weiterhin alle Probleme, egal wie klein, über „Support konta
     <string name="osm_beach_resort">Strandresort</string>
     <string name="osm_village_green">Dorfanger</string>
     <string name="osm_ship">Schiff</string>
-    <string name="osm_memorial">Denkmal</string>
+    <string name="osm_memorial">Gedenkstätte</string>
     <string name="osm_synagogue">Synagoge</string>
     <string name="osm_mosque">Moschee</string>
     <string name="osm_chapel">Kapelle</string>
@@ -1209,7 +1209,7 @@ Bitte melden Sie weiterhin alle Probleme, egal wie klein, über „Support konta
     <string name="osm_castle">Burg</string>
     <string name="osm_aircraft">Flugzeug</string>
     <string name="osm_digester">Faulturm</string>
-    <string name="osm_sally_port">Sally-Port (gesicherte Pforte)</string>
+    <string name="osm_sally_port">Ausfallpforte</string>
     <string name="osm_aerodrome">Flugplatz</string>
     <string name="osm_shopping_mall">Einkaufszentrum</string>
     <string name="osm_cinema">Kino</string>
@@ -1230,8 +1230,8 @@ Bitte melden Sie weiterhin alle Probleme, egal wie klein, über „Support konta
     <string name="osm_food_court">Foodcourt</string>
     <string name="osm_chemist">Drogerie</string>
     <string name="osm_checkpoint">Kontrollpunkt</string>
-    <string name="osm_dog_park">Hundeauslauf (eingezäunt)</string>
-    <string name="osm_kissing_gate">Schlupftor (für Personen)</string>
+    <string name="osm_dog_park">Hundeauslaufgebiet</string>
+    <string name="osm_kissing_gate">Schlupftor</string>
     <string name="osm_car_rental">Autovermietung</string>
     <string name="osm_pedestrianised_area">Fußgängerzone</string>
     <string name="osm_escalator">Rolltreppe</string>
@@ -1257,7 +1257,7 @@ Bitte melden Sie weiterhin alle Probleme, egal wie klein, über „Support konta
     <string name="osm_spending_area">Aufenthaltsbereich</string>
     <string name="osm_bicycle_repair_station">Fahrradreparaturstation</string>
     <string name="osm_motorcycle_barrier">Motorradsperre</string>
-    <string name="osm_kent_carriage_gap">Kent-Durchlass (für Kutschen)</string>
+    <string name="osm_kent_carriage_gap">Kent-Durchlass</string>
     <string name="osm_shared_space">Shared Space</string>
     <string name="osm_cliff">Klippe</string>
     <string name="osm_training_area">Übungsplatz</string>
@@ -1280,7 +1280,7 @@ Bitte melden Sie weiterhin alle Probleme, egal wie klein, über „Support konta
     <string name="osm_contact_line">Oberleitung</string>
     <string name="osm_danger_area">Gefahrenbereich</string>
     <string name="osm_chain">Kettenabsperrung</string>
-    <string name="osm_parking_space">Parkplatz</string>
+    <string name="osm_parking_space">Stellplatz</string>
     <string name="osm_motorcycle_parking">Motorradparkplatz</string>
     <string name="settings_section_search">Suche</string>
     <string name="settings_search_online">Online</string>
@@ -1319,11 +1319,11 @@ Bitte melden Sie weiterhin alle Probleme, egal wie klein, über „Support konta
     <string name="tour_my_location">Jetzt, da Sie wissen, wie Markierungen funktionieren, schauen wir uns einige weitere Funktionen an. Unten auf dem Bildschirm befinden sich vier Schaltflächen. Wir probieren jede davon aus. Die Schaltfläche links ist „Mein Standort“. Sie beschreibt Ihren aktuellen Standort. Tippen Sie jetzt darauf.</string>
     <string name="tour_around_me">Die nächste Schaltfläche ist „Um mich herum“. Sie sagt Ihnen, was in jeder Richtung in der Nähe liegt. Tippen Sie auf „Um mich herum“.</string>
     <string name="tour_ahead">Die nächste Schaltfläche ist „Vor mir“. Sie informiert Sie darüber, was sich vor Ihnen befindet. Tippen Sie auf „Vor mir“.</string>
-    <string name="tour_nearby_markers">Die letzte Schaltfläche ist „Markierungen in der Nähe“ – sie kündigt gespeicherte Orte in Ihrer Umgebung an. Tippen Sie auf „Markierungen in der Nähe“, um es auszuprobieren.</string>
+    <string name="tour_nearby_markers">Die letzte Schaltfläche ist „Markierungen in der Nähe“ – sie sagt Ihnen gespeicherte Orte in Ihrer Umgebung an. Tippen Sie auf „Markierungen in der Nähe“, um es auszuprobieren.</string>
     <string name="tour_markers_and_routes">Sie haben nun erfolgreich eine Markierung erstellt. Lassen Sie uns ein Audiobeacon abspielen, das uns zu diesem Ort führt. Tippen Sie auf „Markierungen“, direkt unter „Orte in der Nähe“.</string>
-    <string name="tour_start_beacon">Sie sind jetzt auf dem Bildschirm „Markierungen“, der alle gespeicherten Markierungen anzeigt. Wählen Sie eine Markierung aus, und wenn der Bildschirm mit den Standortdetails erscheint, tippen Sie auf „Audiobeacon starten“.</string>
+    <string name="tour_start_beacon">Sie sind jetzt auf dem Bildschirm „Markierungen“, der alle gespeicherten Markierungen auflistet. Wählen Sie eine Markierung aus, und wenn der Bildschirm „Standortdetails“ erscheint, tippen Sie auf „Audiobeacon starten“.</string>
     <string name="tour_beacon_demo">Sie können nun das Audiobeacon hören. Es ertönt aus der Richtung Ihres Ziels. Wenn Sie Ihr Telefon drehen, hören Sie, wie sich das Beacon bewegt und seinen Klang verändert. Probieren Sie es jetzt aus.</string>
-    <string name="tour_beacon_demo_locked">Das Beacon spielt auch weiter, wenn Ihr Telefon gesperrt ist. Wenn Sie gehen oder in einem Fahrzeug sitzen, verwendet die App Ihre Fahrtrichtung, um das Audiobeacon abzuspielen. Selbst bei gesperrtem Telefon können Sie es jedoch flach vor sich halten, wie einen Kompass. Dann verwendet das Beacon die Richtung, in die Ihr Telefon zeigt. Probieren Sie es jetzt aus.</string>
+    <string name="tour_beacon_demo_locked">Das Beacon spielt auch weiter, wenn Ihr Telefon gesperrt ist. Wenn Sie gehen oder in einem Fahrzeug sitzen, verwendet die App Ihre Bewegungsrichtung, um das Audiobeacon abzuspielen. Selbst bei gesperrtem Telefon können Sie es jedoch flach vor sich halten, wie einen Kompass. Dann verwendet das Beacon die Richtung, in die Ihr Telefon zeigt. Probieren Sie es jetzt aus.</string>
     <string name="tour_stop_beacon">Wenn Sie das Beacon beenden möchten, tippen Sie auf die Schaltfläche „Route anhalten“.</string>
     <string name="tour_finish">Das Tutorial ist damit abgeschlossen. Sie können es jederzeit über das Hauptmenü erneut starten. Wir hoffen, die App ist für Sie nützlich!</string>
     <string name="tour_cancel">Das geführte Tutorial wurde abgebrochen. Falls Sie möchten, können Sie es jederzeit über das Hauptmenü erneut starten.</string>
@@ -1455,9 +1455,9 @@ Bitte melden Sie weiterhin alle Probleme, egal wie klein, über „Support konta
     <string name="settings_expanded">Ausgeklappt</string>
     <string name="ui_grant_permission">Berechtigung erteilen</string>
     <string name="copyright_notices">Soundscape baut auf diesen hervorragenden Bibliotheken und Daten von Drittanbietern auf. Klicken Sie auf die Links, um deren Lizenzen einzusehen:</string>
-    <string name="osm_copyright">[©OpenStreetMap contributors](https://www.openstreetmap.org/copyright) stellen alle Geodaten für die Kartendarstellung und die in Soundscape verwendeten Audiodaten bereit.</string>
+    <string name="osm_copyright">[©OpenStreetMap-Mitwirkende](https://www.openstreetmap.org/copyright) stellen alle Geodaten bereit, die in Soundscape für Karten und Audio verwendet werden.</string>
     <string name="openmaptiles_copyright">[©OpenMapTiles](https://github.com/openmaptiles/openmaptiles/blob/master/LICENSE.md) wird verwendet, um die Kartenkacheln zu erzeugen, die wir einsetzen.</string>
-    <string name="steam_copyright">[Steam Audio library ©Valve Corporation](https://github.com/ValveSoftware/steam-audio) wird zur Erzeugung des 3D‑Audios verwendet und steht unter der [Apache‑2.0‑Lizenz](https://github.com/ValveSoftware/steam-audio/blob/master/LICENSE.md) zur Nutzung bereit.</string>
+    <string name="steam_copyright">[Steam-Audio-Bibliothek ©Valve Corporation](https://github.com/ValveSoftware/steam-audio) wird zur Erzeugung des 3D‑Audios verwendet und steht unter der [Apache‑2.0‑Lizenz](https://github.com/ValveSoftware/steam-audio/blob/master/LICENSE.md) zur Nutzung bereit.</string>
     <string name="trademark_disclaimer">Alle Produkt‑ und Firmennamen Dritter sowie deren Logos sind Marken oder eingetragene Marken und bleiben Eigentum ihrer jeweiligen Inhaber.</string>
     <string name="loading_indicator_content_description">Wird geladen</string>
     <string name="offline_maps_extract_damaged">Beschädigt – löschen und erneut herunterladen</string>
@@ -1511,11 +1511,11 @@ Bitte melden Sie weiterhin alle Probleme, egal wie klein, über „Support konta
         <item quantity="one">%1$s Terabyte</item>
         <item quantity="other">%1$s Terabyte</item>
     </plurals>
-    <string name="help_config_voices_content_ios">Soundscape kann jede Stimme verwenden, die auf Ihrem iPhone installiert ist, außer den Siri-Stimmen. Die Stimmen mit dem Zusatz *Erweitert* klingen am besten, müssen aber zuerst heruntergeladen werden. Gehen Sie in der iOS-App „Einstellungen“ zu Bedienungshilfen &gt; Vorlesen &amp; Sprechen &gt; Stimmen und wählen Sie eine Stimme. Vor iOS 26 heißt *Vorlesen &amp; Sprechen* noch *Gesprochene Inhalte*. Um in Soundscape eine Stimme auszuwählen, öffnen Sie das Menü und wählen Sie *Einstellungen*, dann *Audio*, dann *Stimmen*.</string>
+    <string name="help_config_voices_content_ios">Soundscape kann jede Stimme verwenden, die auf Ihrem iPhone installiert ist, außer den Siri-Stimmen. Die Stimmen mit dem Zusatz *Erweitert* klingen am besten, müssen aber zuerst heruntergeladen werden. Gehen Sie in der iOS-App „Einstellungen“ zu Bedienungshilfen &gt; Lesen &amp; Sprechen &gt; Stimmen und wählen Sie eine Stimme. Vor iOS 26 heißt *Lesen &amp; Sprechen* noch *Gesprochene Inhalte*. Um in Soundscape eine Stimme auszuwählen, öffnen Sie das Menü und wählen Sie *Einstellungen*, dann *Audio*, dann *Stimmen*.</string>
     <string name="settings_mix_audio">Audio mit anderen Apps mischen</string>
     <string name="settings_mix_audio_description">Wenn deaktiviert, werden andere Audio‑Apps pausiert und die Mediensteuerung auf dem Sperrbildschirm ist verfügbar</string>
     <string name="settings_head_tracking">Head‑Tracking aktivieren</string>
-    <string name="settings_head_tracking_description">Positioniert das räumliche Audio relativ zur Blickrichtung Ihres Kopfes unter Verwendung von Bewegungsdaten unterstützter AirPods, Bose Frames oder eines externen Bluetooth‑IMU. Kalibriert automatisch, während Sie gehen.</string>
+    <string name="settings_head_tracking_description">Positioniert das räumliche Audio relativ zur Blickrichtung Ihres Kopfes unter Verwendung von Bewegungsdaten unterstützter AirPods, Bose Frames oder einer externen Bluetooth‑IMU. Kalibriert automatisch, während Sie gehen.</string>
     <string name="settings_head_tracking_description_android">Dreht den 3D‑Klang mit Ihrem Kopf statt mit Ihrem Telefon. Funktioniert mit Bose Frames oder mit einem WitMotion‑Bluetooth‑Bewegungssensor, den Sie am Kopf tragen. Die ersten 30 Sekunden Bewegung dienen der Kalibrierung des Head‑Trackings, danach steuert die Richtung Ihres Kopfes die Position aller Klänge.</string>
     <string name="head_tracker_connected">%1$s‑Head‑Tracker verbunden</string>
     <string name="head_tracker_connected_battery">%1$s‑Head‑Tracker verbunden, Akku %2$d Prozent</string>
@@ -1579,11 +1579,11 @@ Bitte melden Sie weiterhin alle Probleme, egal wie klein, über „Support konta
     <string name="confect_name_next_to">%1$s neben %2$s</string>
     <string name="street_description_relative_near">Auf %1$s nahe %2$s</string>
     <string name="directions_road_with_ref_and_name">%1$s (%2$s)</string>
-    <string name="oboe_copyright">[Oboe library ©The Android Open Source Project](https://github.com/google/oboe) wird zur Wiedergabe des Audios mit geringer Latenz verwendet und steht unter der [Apache‑2.0‑Lizenz](https://github.com/google/oboe/blob/main/LICENSE) zur Nutzung bereit.</string>
+    <string name="oboe_copyright">[Oboe-Bibliothek ©The Android Open Source Project](https://github.com/google/oboe) wird zur Wiedergabe des Audios mit geringer Latenz verwendet und steht unter der [Apache‑2.0‑Lizenz](https://github.com/google/oboe/blob/main/LICENSE) zur Nutzung bereit.</string>
     <string name="directions_entering_tunnel">Tunnel wird betreten</string>
     <string name="directions_entering_tunnel_named">%1$s wird betreten</string>
-    <string name="directions_entering_tunnel_vehicle">Tunnel wird betreten</string>
-    <string name="directions_entering_tunnel_named_vehicle">%1$s wird betreten</string>
+    <string name="directions_entering_tunnel_vehicle">Einfahrt in einen Tunnel</string>
+    <string name="directions_entering_tunnel_named_vehicle">Einfahrt in %1$s</string>
     <string name="help_assistant_page_title">Sprachbefehle mit Siri</string>
     <string name="help_assistant_how_heading">So fragen Sie</string>
     <string name="help_assistant_commands_heading">Wonach Sie fragen können</string>
@@ -1643,7 +1643,7 @@ Bitte melden Sie weiterhin alle Probleme, egal wie klein, über „Support konta
     <string name="directions_generic_tram">der Straßenbahnstrecke</string>
     <string name="ios_permission_location_when_in_use">Soundscape benötigt Ihren Standort, um Audio-Navigation zu bieten und Ihre Umgebung zu beschreiben.</string>
     <string name="ios_permission_location_always">Soundscape benötigt Ihren Standort, um Audio-Navigation auch dann zu bieten, wenn die App im Hintergrund ist.</string>
-    <string name="ios_permission_motion">Soundscape verwendet Bewegungsdaten, um Ihre Blickrichtung zu erkennen, festzustellen, wann Sie gehen, und Audio-Hinweise an Ihrer Umgebung auszurichten.</string>
+    <string name="ios_permission_motion">Soundscape verwendet Bewegungsdaten, um Ihre Blickrichtung zu erkennen, festzustellen, wann Sie gehen, und Audio-Hinweise an Ihre Umgebung auszurichten.</string>
     <string name="ios_permission_bluetooth">Soundscape verwendet Bluetooth, um Kopfhörer mit Head-Tracking und andere Audiogeräte zu finden und sich mit ihnen zu verbinden.</string>
     <string name="route_detail_edit_remove_waypoint_hint">diesen Wegpunkt aus der Route entfernen</string>
     <string name="route_detail_edit_remove_waypoint_alert_message">%1$s wird aus dieser Route entfernt. Die Markierung selbst wird nicht gelöscht. Möchten Sie fortfahren?</string>
@@ -1658,7 +1658,7 @@ Bitte melden Sie weiterhin alle Probleme, egal wie klein, über „Support konta
     <string name="markers_sort_action_distance_ascending">nach Entfernung sortieren, nächste zuerst</string>
     <string name="markers_sort_action_distance_descending">nach Entfernung sortieren, entfernteste zuerst</string>
     <string name="callouts_verbosity">Detailgrad der Hinweise</string>
-    <string name="callouts_verbosity_description">Der Detailgrad der Hinweise steuert, wie viel Soundscape Ihnen beim Gehen oder Fahren mitteilt. Im Modus „Ausführlich“ wird alles in der Nähe angesagt. Im Modus „Vereinfacht“ werden kleinere Wege und Wirtschaftswege ausgelassen und Ansagen seltener wiederholt. Im Modus „Wesentlich“ werden nur Straßen, Kreuzungen und Orientierungspunkte angesagt, beim Fahren mit Auto oder Bus nur Hauptstraßen und nummerierte Straßen, ohne Bushaltestellen. Im Modus „Stumm“ erfolgen überhaupt keine automatischen Hinweise; Beacons, Routen und die Schaltflächen auf dem Startbildschirm bleiben erhalten.</string>
+    <string name="callouts_verbosity_description">Der Detailgrad der Hinweise steuert, wie viel Soundscape Ihnen beim Gehen oder Fahren mitteilt. Im Modus „Ausführlich“ wird alles in der Nähe angesagt. Im Modus „Vereinfacht“ werden kleinere Wege und Zufahrtsstraßen ausgelassen und Ansagen seltener wiederholt. Im Modus „Wesentlich“ werden nur Straßen, Kreuzungen und Orientierungspunkte angesagt, beim Fahren mit Auto oder Bus nur Hauptstraßen und nummerierte Straßen, ohne Bushaltestellen. Im Modus „Stumm“ erfolgen überhaupt keine automatischen Hinweise; Beacons, Routen und die Schaltflächen auf dem Startbildschirm funktionieren weiterhin.</string>
     <string name="callouts_verbosity_level_silent">Stumm</string>
     <string name="callouts_verbosity_level_quiet">Wesentlich</string>
     <string name="callouts_verbosity_level_balanced">Vereinfacht</string>
