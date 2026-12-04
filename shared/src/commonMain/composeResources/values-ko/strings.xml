@@ -26,7 +26,7 @@
     <string name="settings_search_auto">자동</string>
     <string name="settings_relative_directions_text">상대 방향 모드</string>
     <string name="settings_relative_directions_description">상대 방향을 설명하는 방식을 변경합니다.</string>
-    <string name="settings_relative_directions_clockface">시계 방향</string>
+    <string name="settings_relative_directions_clockface">몇 시 방향</string>
     <string name="settings_relative_directions_degrees">도</string>
     <string name="settings_relative_directions_left_right">좌/우</string>
     <string name="settings_collapse_section">섹션 접기</string>
@@ -112,11 +112,11 @@
     <string name="waypoint_title">경유지</string>
     <string name="route_not_found">경로를 찾을 수 없습니다</string>
     <string name="universal_links_alert_action_marker">마커로 저장</string>
-    <string name="universal_links_marker_share_message">Soundscape 마커를 공유했습니다: “%1$s”.\n\nSoundscape에서 열려면 %2$s을(를) 사용하세요.\n\n Google 지도에서 열려면 %3$s을(를) 사용하세요.</string>
+    <string name="universal_links_marker_share_message">Soundscape 마커를 공유했습니다: “%1$s”.\n\nSoundscape에서 열려면 %2$s 링크를 사용하세요.\n\n Google 지도에서 열려면 %3$s 링크를 사용하세요.</string>
     <string name="user_activity_save_marker_title">마커 저장</string>
     <string name="routes_title">경로</string>
     <string name="routes_action_deleted">경로가 삭제되었습니다</string>
-    <string name="routes_no_routes_title">경로 시작하기</string>
+    <string name="routes_no_routes_title">경로 사용 시작하기</string>
     <string name="routes_no_routes_hint_1">나 자신이나 다른 사람을 위한 경로를 만들어 보세요. 화면 오른쪽 상단의 '새로 만들기' 버튼을 사용한 다음, 마커를 경유지로 추가하여 경로를 구성합니다.</string>
     <string name="routes_no_routes_hint_2">경로를 따라 걷는 동안 각 경유지에 도착하면 Soundscape가 이를 안내합니다. 그런 다음 오디오 비콘이 자동으로 다음 경유지로 이동합니다.</string>
     <string name="routes_sort_by_name">이름순 정렬</string>
@@ -127,7 +127,7 @@
     <string name="markers_sort_button_sort_by_name_voiceover">이름순으로 정렬됨</string>
     <string name="markers_sort_button_sort_by_distance">거리</string>
     <string name="markers_sort_button_sort_by_distance_voiceover">거리순으로 정렬됨</string>
-    <string name="markers_no_markers_title">마커 시작하기</string>
+    <string name="markers_no_markers_title">마커 사용 시작하기</string>
     <string name="markers_no_markers_hint_1">자주 찾는 목적지, 경로의 경유지 또는 안내받고 싶은 모든 위치에 마커를 만들어 보세요. 화면 오른쪽 상단의 '새로 만들기' 버튼으로 현재 위치나 주변 장소를 마커로 지정하거나, 홈 화면에서 장소를 검색한 다음 '마커로 저장'을 선택하세요.</string>
     <string name="markers_no_markers_hint_2">집, 직장 입구 또는 공원에서 좋아하는 장소를 마커로 표시해 보세요.</string>
     <string name="markers_edit_screen_title_edit">마커 편집</string>
@@ -139,8 +139,8 @@
     <string name="search_use_current_location">현재 위치</string>
     <string name="search_nearby_screen_title">주변 장소</string>
     <string name="search_view_markers">마커 및 경로</string>
-    <string name="search_button_markers_only_accessibility_hint">저장된 마커 선택 또는 편집</string>
-    <string name="search_button_routes_accessibility_hint">저장된 경로 선택, 시작 또는 편집</string>
+    <string name="search_button_markers_only_accessibility_hint">저장된 마커 선택 또는 편집하기</string>
+    <string name="search_button_routes_accessibility_hint">저장된 경로 선택, 시작 또는 편집하기</string>
     <string name="search_button_nearby_accessibility_hint">주변 음식점, 대중교통 정류장 등 둘러보기</string>
     <string name="search_button_current_location_accessibility_hint">현재 위치 미리보기, 마커 저장 또는 친구와 공유하기</string>
     <string name="filter_all">모든 장소</string>
@@ -379,7 +379,7 @@
     <string name="settings_help_section_beacons_and_pois">비콘 및 안내</string>
     <string name="settings_help_section_home_screen_buttons">위치 및 탐색 버튼</string>
     <string name="help_config_voices_content">Soundscape는 휴대폰에 설치된 어떤 음성이든 사용할 수 있습니다. 음성을 추가하려면 휴대폰 설정을 열고 *텍스트 음성 변환 출력*을 찾으세요. Soundscape에서 음성을 고르려면 메뉴를 열고 *설정*, *오디오*, *음성*을 차례로 선택하세요.</string>
-    <string name="help_config_voices_content_ios">Soundscape는 Siri 음성을 제외하고 iPhone에 설치된 어떤 음성이든 사용할 수 있습니다. *Enhanced* 음성이 가장 듣기 좋지만 먼저 다운로드해야 합니다. iOS 설정 앱에서 손쉬운 사용 &gt; 읽기 및 말하기 &gt; 음성으로 이동해 음성을 선택하세요. iOS 26 이전에는 *읽기 및 말하기*의 이름이 *음성 콘텐츠*입니다. Soundscape에서 음성을 고르려면 메뉴를 열고 *설정*, *오디오*, *음성*을 차례로 선택하세요.</string>
+    <string name="help_config_voices_content_ios">Soundscape는 Siri 음성을 제외하고 iPhone에 설치된 어떤 음성이든 사용할 수 있습니다. *고품질* 음성이 가장 듣기 좋지만 먼저 다운로드해야 합니다. iOS 설정 앱에서 손쉬운 사용 &gt; 읽기 및 말하기 &gt; 음성으로 이동해 음성을 선택하세요. iOS 26 이전에는 *읽기 및 말하기*의 이름이 *음성 콘텐츠*입니다. Soundscape에서 음성을 고르려면 메뉴를 열고 *설정*, *오디오*, *음성*을 차례로 선택하세요.</string>
     <string name="help_offline_page_title">Soundscape 오프라인으로 사용하기</string>
     <string name="help_offline_description">Soundscape는 보통 이동하는 동안 지도 데이터를 다운로드합니다. 인터넷에 연결되어 있지 않으면 그렇게 할 수 없습니다. 모든 기능이 계속 작동하도록 출발하기 전에 오프라인 지도를 다운로드하세요.</string>
     <string name="help_offline_limitations_heading">오프라인 지도 다운로드하기</string>
@@ -533,7 +533,7 @@
     <string name="first_launch_permissions_record_audio">오디오 녹음</string>
     <string name="first_launch_permissions_required_for_voice_control">이 권한은 선택 사항이지만, 음성 명령으로 앱을 제어하려면 필요합니다</string>
     <string name="first_launch_permissions_physical_activity">신체 활동</string>
-    <string name="first_launch_permissions_physical_activity_disclosure">필수입니다. Soundscape는 휴대전화의 걸음 수 측정기를 사용해 차량에서 내렸거나 멈춰 섰을 때처럼 사용자가 걷고 있는지를 파악합니다. 걸음 데이터는 휴대전화에만 저장됩니다.</string>
+    <string name="first_launch_permissions_physical_activity_disclosure">필수입니다. Soundscape는 휴대폰의 걸음 수 측정기를 사용해 차량에서 내렸거나 멈춰 섰을 때처럼 사용자가 걷고 있는지를 파악합니다. 걸음 데이터는 휴대폰에만 저장됩니다.</string>
     <string name="battery_optimization_title">백그라운드 배터리 사용</string>
     <string name="battery_optimization_message">Soundscape는 휴대폰이 잠겨 있을 때도 오디오 내비게이션을 계속 제공하기 위해 배터리 사용 제한 없음이 필요합니다. 다음 대화 상자에서 배터리 사용 제한 없음을 허용해 주세요. Soundscape를 종료하면 모든 서비스가 중지되며 앱은 더 이상 배터리를 사용하지 않습니다.</string>
     <string name="notification_text">Soundscape 위치 서비스는 휴대폰이 잠겨 있을 때도 실행됩니다.</string>
@@ -565,7 +565,7 @@
     <string name="settings_use_value">사용</string>
     <string name="street_preview_exit">위치 시뮬레이션 종료</string>
     <string name="settings_travel_recording">이동 기록 사용</string>
-    <string name="settings_travel_recording_description">지난 1시간 동안 어디에 있었는지 기록하여 문제를 조사하는 데 도움을 줍니다. 지원팀에 문의할 때 첨부하기로 선택하지 않는 한 기록은 휴대전화에만 저장됩니다.</string>
+    <string name="settings_travel_recording_description">지난 1시간 동안 어디에 있었는지 기록하여 문제를 조사하는 데 도움을 줍니다. 지원팀에 문의할 때 첨부하기로 선택하지 않는 한 기록은 휴대폰에만 저장됩니다.</string>
     <string name="settings_alpha_features">알파 테스트 기능 사용</string>
     <string name="settings_alpha_features_description">아직 테스트 중인 기능의 설정을 표시합니다. 완성되지 않았거나 불안정할 수 있습니다.</string>
     <string name="settings_record_head_tracker_input">헤드 트래커 데이터 기록</string>
@@ -625,10 +625,10 @@
     <string name="accessibility_screen_reader_disabled">화면 읽기 프로그램이 켜져 있지 않으므로, 앱에 그래픽 지도를 표시하기를 원하는 것으로 간주합니다. 여기에서 이 설정을 변경하거나 그냥 계속 진행할 수 있습니다.</string>
     <string name="text_field_clear_text">텍스트 지우기</string>
     <string name="text_field_paste">붙여넣기</string>
-    <string name="marker_name_description_hint">마커 이름 편집</string>
-    <string name="annotation_description_hint">나중에 이 마커를 알아볼 수 있도록 선택적으로 메모 추가</string>
-    <string name="route_name_description_hint">경로 이름 편집</string>
-    <string name="route_description_description_hint">이 경로에 대한 선택적 설명 추가</string>
+    <string name="marker_name_description_hint">마커 이름 편집하기</string>
+    <string name="annotation_description_hint">나중에 이 마커를 알아볼 수 있도록 선택적으로 메모 추가하기</string>
+    <string name="route_name_description_hint">경로 이름 편집하기</string>
+    <string name="route_description_description_hint">이 경로에 대한 선택적 설명 추가하기</string>
     <string name="fab_add_item">항목 추가</string>
     <string name="fab_add_route">경로 추가</string>
     <string name="route_waypoint_progress">%1$s 경로, 경유지 %3$s개 중 %2$s번째</string>
@@ -677,7 +677,7 @@
     <string name="copyright_notices">Soundscape는 이 훌륭한 타사 라이브러리와 데이터를 기반으로 합니다. 링크를 클릭하면 각 라이선스를 확인할 수 있습니다:</string>
     <string name="osm_copyright">[©OpenStreetMap contributors](https://www.openstreetmap.org/copyright)가 Soundscape에서 사용되는 모든 지도 및 오디오용 지리 데이터를 제공합니다.</string>
     <string name="openmaptiles_copyright">[©OpenMapTiles](https://github.com/openmaptiles/openmaptiles/blob/master/LICENSE.md)는 저희가 사용하는 지도 타일을 생성하는 데 사용됩니다.</string>
-    <string name="steam_copyright">[Steam Audio library ©Valve Corporation](https://github.com/ValveSoftware/steam-audio)는 3D 오디오를 생성하는 데 사용되며, [Apache 2.0 license](https://github.com/ValveSoftware/steam-audio/blob/master/LICENSE.md)에 따라 사용할 수 있습니다.</string>
+    <string name="steam_copyright">[Steam Audio 라이브러리 ©Valve Corporation](https://github.com/ValveSoftware/steam-audio)는 3D 오디오를 생성하는 데 사용되며, [Apache 2.0 라이선스](https://github.com/ValveSoftware/steam-audio/blob/master/LICENSE.md)에 따라 사용할 수 있습니다.</string>
     <string name="trademark_disclaimer">모든 타사 제품명, 회사명 및 로고는 각 소유권자의 상표 또는 등록 상표이며, 해당 소유권자의 자산입니다.</string>
     <string name="osm_office_building">사무용 건물</string>
     <string name="osm_school_building">학교 건물</string>
@@ -878,7 +878,7 @@
     <string name="osm_vacuum_cleaner">청소기 판매점</string>
     <string name="osm_mobile_phone">휴대폰 판매점</string>
     <string name="osm_carpet">카펫 판매점</string>
-    <string name="osm_trade">잡화점</string>
+    <string name="osm_trade">건축자재 판매점</string>
     <string name="osm_garden_centre">원예용품점</string>
     <string name="osm_florist">꽃집</string>
     <string name="osm_fireplace">벽난로</string>
@@ -944,7 +944,7 @@
     <string name="osm_dry_cleaning">드라이클리닝점</string>
     <string name="osm_copyshop">복사 인쇄소</string>
     <string name="osm_chalet">샬레</string>
-    <string name="osm_apartment">아파트</string>
+    <string name="osm_apartment">아파트 세대</string>
     <string name="osm_water_ski">수상스키</string>
     <string name="osm_water_polo">수구장</string>
     <string name="osm_table_soccer">테이블 축구</string>
@@ -1075,7 +1075,7 @@
     <string name="osm_cheese">치즈 판매점</string>
     <string name="osm_bakery">베이커리</string>
     <string name="osm_telecommunication">통신기기 판매점</string>
-    <string name="osm_tax">세무서</string>
+    <string name="osm_tax">세무사무소</string>
     <string name="osm_real_estate_agent">부동산 중개소</string>
     <string name="osm_notary">공증사무소</string>
     <string name="osm_ngo">시민단체 사무소</string>
@@ -1260,7 +1260,7 @@
     <string name="osm_swingerclub">스윙어 클럽</string>
     <string name="osm_doctors">의원</string>
     <string name="osm_driving_school">운전 학원</string>
-    <string name="osm_free_flying">자유비행</string>
+    <string name="osm_free_flying">활공장</string>
     <string name="osm_religion">종교 시설</string>
     <string name="osm_kiosk">매점</string>
     <string name="osm_residential">주거 지역</string>
@@ -1364,7 +1364,7 @@
     <string name="osm_gasometer">가스 저장고</string>
     <string name="osm_water_park">워터파크</string>
     <string name="osm_bandstand">야외 음악당</string>
-    <string name="osm_wreck">잔해</string>
+    <string name="osm_wreck">난파선</string>
     <string name="osm_pillory">형틀</string>
     <string name="osm_monastery">수도원</string>
     <string name="osm_locomotive">기관차</string>
@@ -1384,7 +1384,7 @@
     <string name="osm_ferry_terminal_named">%1$s 여객선 터미널</string>
     <string name="osm_stadium">경기장</string>
     <string name="osm_dam">댐</string>
-    <string name="osm_dock">부두</string>
+    <string name="osm_dock">선착장</string>
     <string name="osm_geyser">간헐천</string>
     <string name="osm_bay">만</string>
     <string name="osm_barracks">병영</string>
@@ -1522,10 +1522,10 @@
     <string name="voice_cmd_route_not_found">경로를 찾을 수 없습니다: %1$s</string>
     <string name="voice_cmd_starting_route">%1$s 경로를 시작합니다</string>
     <string name="voice_cmd_start_route">%1$s 경로 시작</string>
-    <string name="voice_cmd_start_beacon_at_marker_with_name">%1$s에서 오디오 비콘 시작</string>
-    <string name="voice_cmd_starting_beacon_at_marker">%1$s에서 오디오 비콘을 시작합니다</string>
+    <string name="voice_cmd_start_beacon_at_marker_with_name">%1$s에 오디오 비콘 시작</string>
+    <string name="voice_cmd_starting_beacon_at_marker">%1$s에 오디오 비콘을 시작합니다</string>
     <string name="voice_cmd_marker_not_found">마커를 찾을 수 없습니다: %1$s</string>
-    <string name="voice_cmd_explain_dynamic_markers">예를 들어 이름으로 경로와 마커를 시작할 수도 있습니다.</string>
+    <string name="voice_cmd_explain_dynamic_markers">이름으로 경로와 마커를 시작할 수도 있습니다. 예를 들면 다음과 같습니다.</string>
     <string name="voice_cmd_speech_recognition_error_network_timeout">음성 인식 네트워크 시간 초과 오류입니다.</string>
     <string name="voice_cmd_speech_recognition_error_network">음성 인식 네트워크 오류입니다.</string>
     <string name="voice_cmd_speech_recognition_error_audio">음성을 녹음하는 중 음성 인식 오류가 발생했습니다.</string>
@@ -1563,7 +1563,7 @@
     <string name="confect_name_next_to">%2$s 옆 %1$s</string>
     <string name="street_description_relative_near">%1$s, %2$s 근처</string>
     <string name="directions_road_with_ref_and_name">%1$s (%2$s)</string>
-    <string name="oboe_copyright">[Oboe library ©The Android Open Source Project](https://github.com/google/oboe)는 낮은 지연 시간으로 오디오를 재생하는 데 사용되며, [Apache 2.0 license](https://github.com/google/oboe/blob/main/LICENSE)에 따라 사용할 수 있습니다.</string>
+    <string name="oboe_copyright">[Oboe 라이브러리 ©The Android Open Source Project](https://github.com/google/oboe)는 낮은 지연 시간으로 오디오를 재생하는 데 사용되며, [Apache 2.0 라이선스](https://github.com/google/oboe/blob/main/LICENSE)에 따라 사용할 수 있습니다.</string>
     <string name="directions_entering_tunnel">터널에 진입합니다</string>
     <string name="directions_entering_tunnel_named">%1$s에 진입합니다</string>
     <string name="directions_entering_tunnel_vehicle">터널에 진입합니다</string>
@@ -1637,10 +1637,10 @@
     <string name="markers_sort_name_descending">이름 가나다 역순으로 정렬됨</string>
     <string name="markers_sort_distance_ascending">거리순으로 정렬됨, 가까운 곳부터</string>
     <string name="markers_sort_distance_descending">거리순으로 정렬됨, 먼 곳부터</string>
-    <string name="markers_sort_action_name_ascending">이름 가나다순으로 정렬</string>
-    <string name="markers_sort_action_name_descending">이름 가나다 역순으로 정렬</string>
-    <string name="markers_sort_action_distance_ascending">가까운 곳부터 거리순으로 정렬</string>
-    <string name="markers_sort_action_distance_descending">먼 곳부터 거리순으로 정렬</string>
+    <string name="markers_sort_action_name_ascending">이름 가나다순으로 정렬하기</string>
+    <string name="markers_sort_action_name_descending">이름 가나다 역순으로 정렬하기</string>
+    <string name="markers_sort_action_distance_ascending">가까운 곳부터 거리순으로 정렬하기</string>
+    <string name="markers_sort_action_distance_descending">먼 곳부터 거리순으로 정렬하기</string>
     <string name="callouts_verbosity">안내 상세도</string>
     <string name="callouts_verbosity_description">안내 상세도는 걷거나 이동하는 동안 Soundscape가 얼마나 많이 알려줄지 조절합니다. 상세 모드는 주변의 모든 것을 안내합니다. 간소화 모드는 작은 샛길과 이면도로를 제외하고, 같은 내용을 덜 자주 반복합니다. 핵심 모드는 도로, 교차로, 랜드마크만 안내하며, 자동차나 버스로 이동할 때는 주요 도로와 번호가 있는 도로만 안내하고 버스 정류장은 안내하지 않습니다. 무음 모드는 자동 안내를 전혀 하지 않으며, 비콘과 경로, 홈 화면의 버튼은 그대로 사용할 수 있습니다.</string>
     <string name="callouts_verbosity_level_silent">무음</string>
