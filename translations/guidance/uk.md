@@ -165,7 +165,8 @@ change was never the mechanical swap it appeared to be (rule C3).
    notes on the callouts that sound wrong (2026-09-25). Apply those when they
    arrive, then ask about any of the 54 their notes don't cover.
 2. **The four detail levels** (Докладний / Спрощений / Основний / Беззвучний), renamed 2026-09-30 (C22); the reporter had confirmed the old «Збалансований / Тихий», overridden by Dave for literal names: distinct by ear? Better names for the middle two?
-3. Anything else.
+3. Motorway junctions: «На M8 біля з'їзду 2, Robroyston» since 2026-12-04 (was «біля З'їзд 2», a UK-G1 case: the junction strings are only heard after «біля»). «з'їзд» or «розв'язка»? AI choice.
+4. Anything else.
 
 *Answered and closed: the two locked terms, confirmed final, and the four detail levels, confirmed distinct (both 2026-09-25); undeclined destination names → the label form (UK-G2, 2026-09-25); the two callout questions, see "Rejected"; the guided-tutorial term, confirmed OK 2026-09-21; register, formal «ви» confirmed 2026-09-21.*
 
@@ -250,3 +251,5 @@ Held for a person: `directions_along_heading_n` (reviewer: awaiting); `direction
 **2026-10-01 — home-button names.** My Location button «Моє\nмісце» → «Моє\nмісцезнаходження» (C27); release notes too.
 
 **2026-11-27 — unnamed train/tram line (C30), no speaker involved.** `directions_generic_train` / `directions_generic_tram` named the vehicle; now «залізниці» / «трамвайній лінії», the line, as the English comment asks. Checked against this language's «On %1$s» and «along %1$s» templates (and the grammar markers, where they apply). AI choice, `unconfirmed`.
+
+**2026-12-04 — full review (1697 units), no speaker involved.** 36 flagged, 33 applied in `4d0d6c02e`. Junction callouts said «біля З'їзд 2»; `directions_junction_with_ref(_and_name)` are now genitive «з'їзду %1$s» (UK-G1; asked as Q3). `help_config_voices_content_ios` had the iOS menu path in English; now the Ukrainian iOS labels «Доступність» > «Читання і мовлення» > «Голоси», «Усний вміст», «Удосконалений» (applelocalization.com). Seven OSM names had a bracketed gloss read aloud (garages' also said «автомайстерні»). Place types wrong or sharing a word: trade shop → «Будівельна база», trophy → «Магазин кубків і нагород», amusement arcade («аркада») → «Зал ігрових автоматів», apartments (the building) → «Багатоквартирний будинок», bunker silo → «Силосна траншея», lift gate → «Шлагбаум», weir (= dam) → «Водозлив», dressmaker (= tailor) → «Швачка», chemist (= pharmacy) → «Магазин косметики та побутової хімії», beauty (= cosmetics) → «Салон краси», variety store (= general), realtor (two names) → «Агентство нерухомості». App «додаток»/«застосунок» → «програма» like the rest of the corpus; «Направляюча» (Russianism) → «з напрямними»; keep «зберігати» → «залишити»; the current-location hint mixed cases; beacon help «показує» → «підказує»; two stray capitals; English «contributors»/«library» in the credits translated. All AI choices, `unconfirmed`. **Held:** the three head-tracker battery strings say «%d відсотків», wrong for 1–4, 21–24…; needs a plurals resource in English.
