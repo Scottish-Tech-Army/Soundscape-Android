@@ -57,7 +57,7 @@
     <string name="beacon_styles_mallet_very_slow">ਹਥੌੜੀ (ਬਹੁਤ ਹੌਲੀ)</string>
     <string name="beacon_audio_beacon">ਆਡੀਓ ਬੀਕਨ</string>
     <string name="help_gps_accuracy_page_title">GPS ਸਟੀਕਤਾ</string>
-    <string name="help_gps_accuracy_description">Soundscape ਤੁਹਾਡੇ ਆਲੇ-ਦੁਆਲੇ ਦਾ ਵਰਣਨ ਓਨਾ ਹੀ ਸਹੀ ਕਰ ਸਕਦਾ ਹੈ ਜਿੰਨਾ ਸਹੀ ਤੁਹਾਡਾ ਫ਼ੋਨ ਜਾਣਦਾ ਹੈ ਕਿ ਤੁਸੀਂ ਕਿੱਥੇ ਹੋ। 10 ਮੀਟਰ ਜਾਂ ਇਸ ਤੋਂ ਬਿਹਤਰ ਸ਼ੁੱਧਤਾ ਚੰਗੀ ਹੈ। 20 ਮੀਟਰ ਤੱਕ ਠੀਕ ਹੈ। ਇਸ ਤੋਂ ਵੱਧ ਹੋਣ 'ਤੇ ਘੋਸ਼ਣਾਵਾਂ ਸੜਕ ਦਾ ਗਲਤ ਪਾਸਾ ਦੱਸ ਸਕਦੀਆਂ ਹਨ ਜਾਂ ਦੇਰ ਨਾਲ ਆ ਸਕਦੀਆਂ ਹਨ।\n\nਸ਼ੁੱਧਤਾ ਆਮ ਤੌਰ 'ਤੇ ਇਮਾਰਤ ਦੇ ਅੰਦਰ, ਉੱਚੀਆਂ ਇਮਾਰਤਾਂ ਦੇ ਵਿਚਕਾਰ ਅਤੇ ਬਾਹਰ ਨਿਕਲਣ ਤੋਂ ਬਾਅਦ ਪਹਿਲੇ ਮਿੰਟ ਵਿੱਚ ਸਭ ਤੋਂ ਮਾੜੀ ਹੁੰਦੀ ਹੈ। ਜੇ ਬਾਹਰ ਖੁੱਲ੍ਹੀ ਥਾਂ 'ਤੇ ਵੀ ਹੇਠਲਾ ਅੰਕੜਾ ਮਾੜਾ ਰਹੇ, ਤਾਂ ਆਪਣੇ ਫ਼ੋਨ ਦੀਆਂ ਟਿਕਾਣਾ ਸੇਵਾਵਾਂ ਬੰਦ ਕਰਕੇ ਮੁੜ ਚਾਲੂ ਕਰੋ।</string>
+    <string name="help_gps_accuracy_description">Soundscape ਤੁਹਾਡੇ ਆਲੇ-ਦੁਆਲੇ ਦਾ ਵਰਣਨ ਓਨਾ ਹੀ ਸਹੀ ਕਰ ਸਕਦਾ ਹੈ ਜਿੰਨਾ ਸਹੀ ਤੁਹਾਡਾ ਫ਼ੋਨ ਜਾਣਦਾ ਹੈ ਕਿ ਤੁਸੀਂ ਕਿੱਥੇ ਹੋ। 10 ਮੀਟਰ ਜਾਂ ਇਸ ਤੋਂ ਬਿਹਤਰ ਸਟੀਕਤਾ ਚੰਗੀ ਹੈ। 20 ਮੀਟਰ ਤੱਕ ਠੀਕ ਹੈ। ਇਸ ਤੋਂ ਵੱਧ ਹੋਣ 'ਤੇ ਘੋਸ਼ਣਾਵਾਂ ਸੜਕ ਦਾ ਗਲਤ ਪਾਸਾ ਦੱਸ ਸਕਦੀਆਂ ਹਨ ਜਾਂ ਦੇਰ ਨਾਲ ਆ ਸਕਦੀਆਂ ਹਨ।\n\nਸਟੀਕਤਾ ਆਮ ਤੌਰ 'ਤੇ ਇਮਾਰਤ ਦੇ ਅੰਦਰ, ਉੱਚੀਆਂ ਇਮਾਰਤਾਂ ਦੇ ਵਿਚਕਾਰ ਅਤੇ ਬਾਹਰ ਨਿਕਲਣ ਤੋਂ ਬਾਅਦ ਪਹਿਲੇ ਮਿੰਟ ਵਿੱਚ ਸਭ ਤੋਂ ਮਾੜੀ ਹੁੰਦੀ ਹੈ। ਜੇ ਬਾਹਰ ਖੁੱਲ੍ਹੀ ਥਾਂ 'ਤੇ ਵੀ ਹੇਠਲਾ ਅੰਕੜਾ ਮਾੜਾ ਰਹੇ, ਤਾਂ ਆਪਣੇ ਫ਼ੋਨ ਦੀਆਂ ਟਿਕਾਣਾ ਸੇਵਾਵਾਂ ਬੰਦ ਕਰਕੇ ਮੁੜ ਚਾਲੂ ਕਰੋ।</string>
     <string name="help_gps_accuracy_current">ਮੌਜੂਦਾ ਸਟੀਕਤਾ: %1$s (%2$s)</string>
     <string name="help_gps_accuracy_good">ਚੰਗੀ</string>
     <string name="help_gps_accuracy_ok">ਠੀਕ-ਠਾਕ</string>
@@ -97,9 +97,9 @@
     <string name="open_in_app_change">ਕੋਈ ਹੋਰ ਐਪ ਚੁਣੋ</string>
     <string name="location_detail_add_waypoint_existing_hint">ਇਸ ਮਾਰਕਰ ਨੂੰ ਆਪਣੇ ਰੂਟ ਵਿੱਚੋਂ ਹਟਾਉਣ ਲਈ</string>
     <string name="location_detail_add_waypoint_new_hint">ਇਸ ਮਾਰਕਰ ਨੂੰ ਆਪਣੇ ਰੂਟ 'ਤੇ ਮਾਰਗ ਬਿੰਦੂ ਵਜੋਂ ਜੋੜਨ ਲਈ</string>
-    <string name="location_detail_full_screen_hint">ਨਕਸ਼ੇ ਨੂੰ ਪੂਰੀ ਸਕ੍ਰੀਨ 'ਤੇ ਦਿਖਾਉਣ ਲਈ</string>
-    <string name="location_detail_exit_full_screen_hint">ਪੂਰੀ ਸਕ੍ਰੀਨ ਵਾਲੇ ਨਕਸ਼ੇ ਤੋਂ ਬਾਹਰ ਆਉਣ ਲਈ</string>
-    <string name="location_detail_full_screen_for_edit_hint">ਨਕਸ਼ੇ ਨੂੰ ਪੂਰੀ ਸਕ੍ਰੀਨ 'ਤੇ ਦਿਖਾਉਣ ਅਤੇ ਮਾਰਕਰ ਦਾ ਟਿਕਾਣਾ ਬਦਲਣ ਲਈ</string>
+    <string name="location_detail_full_screen_hint">ਨਕਸ਼ੇ ਨੂੰ ਪੂਰੀ ਸਕ੍ਰੀਨ 'ਤੇ ਦਿਖਾਓ</string>
+    <string name="location_detail_exit_full_screen_hint">ਪੂਰੀ ਸਕ੍ਰੀਨ ਵਾਲੇ ਨਕਸ਼ੇ ਤੋਂ ਬਾਹਰ ਆਓ</string>
+    <string name="location_detail_full_screen_for_edit_hint">ਨਕਸ਼ੇ ਨੂੰ ਪੂਰੀ ਸਕ੍ਰੀਨ 'ਤੇ ਦਿਖਾਓ ਅਤੇ ਮਾਰਕਰ ਦਾ ਟਿਕਾਣਾ ਬਦਲੋ</string>
     <string name="location_detail_adjust_marker_location">ਟਿਕਾਣਾ ਬਦਲੋ</string>
     <string name="location_detail_adjust_marker_location_instructions">ਮਾਰਕਰ ਦਾ ਟਿਕਾਣਾ ਹਿਲਾਉਣ ਲਈ ਨਕਸ਼ੇ ਨੂੰ ਖਿੱਚੋ। ਨਵਾਂ ਟਿਕਾਣਾ ਰੱਖਣ ਲਈ ‘ਹੋ ਗਿਆ’ 'ਤੇ ਟੈਪ ਕਰੋ, ਜਾਂ ਇਸਨੂੰ ਬਿਨਾਂ ਬਦਲੇ ਛੱਡਣ ਲਈ ‘ਰੱਦ ਕਰੋ’ 'ਤੇ ਟੈਪ ਕਰੋ।</string>
     <string name="location_detail_unknown_location">ਅਣਜਾਣ ਟਿਕਾਣਾ</string>
@@ -207,7 +207,7 @@
     <string name="callouts_streets_and_junctions">ਸੜਕਾਂ ਅਤੇ ਚੌਂਕ</string>
     <string name="callouts_streets_and_junctions_description">ਅੱਗੇ ਆਉਣ ਵਾਲੇ ਚੌਂਕ ਅਤੇ ਉਹ ਸੜਕ ਜਿਸ 'ਤੇ ਤੁਸੀਂ ਹੋ</string>
     <string name="callouts_places_to_call_out">ਘੋਸ਼ਣਾ ਲਈ ਥਾਵਾਂ</string>
-    <string name="callouts_places_to_call_out_description">ਕੋਲੋਂ ਲੰਘਦੇ ਸਮੇਂ ਕਿਸ ਤਰ੍ਹਾਂ ਦੀਆਂ ਥਾਵਾਂ ਦੀ ਘੋਸ਼ਣਾ ਹੋਵੇ। ਜਿੰਨੀਆਂ ਚਾਹੋ ਚੁਣੋ, ਜਾਂ ਸਭ ਕੁਝ ਜਾਂ ਕੋਈ ਥਾਂ ਨਹੀਂ ਚੁਣੋ। ਤੁਹਾਡੇ ਮਾਰਕਰਾਂ ਦੀ ਘੋਸ਼ਣਾ ਹਮੇਸ਼ਾ ਹੁੰਦੀ ਹੈ।</string>
+    <string name="callouts_places_to_call_out_description">ਕੋਲੋਂ ਲੰਘਦੇ ਸਮੇਂ ਕਿਸ ਤਰ੍ਹਾਂ ਦੀਆਂ ਥਾਵਾਂ ਦੀ ਘੋਸ਼ਣਾ ਹੋਵੇ। ਜਿੰਨੀਆਂ ਚਾਹੋ ਚੁਣੋ, ਜਾਂ ‘ਸਭ ਕੁਝ’ ਜਾਂ ‘ਕੋਈ ਥਾਂ ਨਹੀਂ’ ਚੁਣੋ। ਤੁਹਾਡੇ ਮਾਰਕਰਾਂ ਦੀ ਘੋਸ਼ਣਾ ਹਮੇਸ਼ਾ ਹੁੰਦੀ ਹੈ।</string>
     <string name="callouts_places_everything">ਸਭ ਕੁਝ</string>
     <string name="callouts_places_landmarks">ਲੈਂਡਮਾਰਕ</string>
     <string name="callouts_places_nothing">ਕੋਈ ਥਾਂ ਨਹੀਂ</string>
@@ -445,7 +445,7 @@
     <string name="help_basics_buttons">ਹੋਮ ਸਕ੍ਰੀਨ ਦੇ ਹੇਠਾਂ ਵਾਲੇ ਚਾਰ ਬਟਨ ਤੁਹਾਡੇ ਕਹਿਣ 'ਤੇ ਆਲੇ-ਦੁਆਲੇ ਦਾ ਵਰਣਨ ਕਰਦੇ ਹਨ। ਇਹ ਹਨ *ਮੇਰਾ ਟਿਕਾਣਾ*, *ਮੇਰੇ ਆਲੇ-ਦੁਆਲੇ*, *ਮੇਰੇ ਅੱਗੇ* ਅਤੇ *ਨੇੜਲੇ ਮਾਰਕਰ*।</string>
     <string name="help_basics_beacon">ਆਡੀਓ ਬੀਕਨ ਇੱਕ ਆਵਾਜ਼ ਹੈ ਜੋ ਤੁਹਾਡੀ ਚੁਣੀ ਹੋਈ ਥਾਂ ਦੀ ਦਿਸ਼ਾ ਤੋਂ ਆਉਂਦੀ ਹੈ। ਇਹ ਦੱਸਦਾ ਹੈ ਕਿ ਥਾਂ ਕਿੱਥੇ ਹੈ, ਅਤੇ ਉੱਥੇ ਕਿਵੇਂ ਪਹੁੰਚਣਾ ਹੈ ਇਹ ਤੁਸੀਂ ਤੈਅ ਕਰਦੇ ਹੋ। ਮਦਦ ਪੰਨਾ *ਆਡੀਓ ਬੀਕਨ* ਦੇਖੋ।</string>
     <string name="help_basics_direction_heading">ਤੁਹਾਡਾ ਮੂੰਹ ਕਿਸ ਪਾਸੇ ਹੈ</string>
-    <string name="help_basics_direction">ਤੁਰਦੇ ਸਮੇਂ Soundscape ਤੁਹਾਡੇ ਸਫ਼ਰ ਦੀ ਦਿਸ਼ਾ ਵਰਤਦਾ ਹੈ। ਇਸ ਲਈ ਫ਼ੋਨ ਜੇਬ ਜਾਂ ਬੈਗ ਵਿੱਚ ਰਹਿ ਸਕਦਾ ਹੈ। ਜਦੋਂ ਤੁਸੀਂ ਇੱਕ ਥਾਂ ਖੜ੍ਹੇ ਹੋਵੋ, ਤਾਂ ਫ਼ੋਨ ਦਾ ਉੱਪਰਲਾ ਸਿਰਾ ਉਸ ਪਾਸੇ ਕਰੋ ਜਿੱਧਰ ਤੁਹਾਡਾ ਮੂੰਹ ਹੈ। ਫਿਰ Soundscape ਤੁਹਾਡੇ ਫ਼ੋਨ ਨੂੰ ਕੰਪਾਸ ਵਾਂਗ ਵਰਤਦਾ ਹੈ। ਜੇ ਫ਼ੋਨ ਲਾਕ ਹੈ, ਜਾਂ Soundscape ਸਕ੍ਰੀਨ 'ਤੇ ਨਹੀਂ ਹੈ, ਤਾਂ ਫ਼ੋਨ ਨੂੰ ਸਿੱਧਾ ਪੱਧਰਾ ਵੀ ਫੜੋ।</string>
+    <string name="help_basics_direction">ਤੁਰਦੇ ਸਮੇਂ Soundscape ਤੁਹਾਡੇ ਸਫ਼ਰ ਦੀ ਦਿਸ਼ਾ ਵਰਤਦਾ ਹੈ। ਇਸ ਲਈ ਫ਼ੋਨ ਜੇਬ ਜਾਂ ਬੈਗ ਵਿੱਚ ਰਹਿ ਸਕਦਾ ਹੈ। ਜਦੋਂ ਤੁਸੀਂ ਇੱਕ ਥਾਂ ਖੜ੍ਹੇ ਹੋਵੋ, ਤਾਂ ਫ਼ੋਨ ਦਾ ਉੱਪਰਲਾ ਸਿਰਾ ਉਸ ਪਾਸੇ ਕਰੋ ਜਿੱਧਰ ਤੁਹਾਡਾ ਮੂੰਹ ਹੈ। ਫਿਰ Soundscape ਤੁਹਾਡੇ ਫ਼ੋਨ ਨੂੰ ਕੰਪਾਸ ਵਾਂਗ ਵਰਤਦਾ ਹੈ। ਜੇ ਫ਼ੋਨ ਲਾਕ ਹੈ, ਜਾਂ Soundscape ਸਕ੍ਰੀਨ 'ਤੇ ਨਹੀਂ ਹੈ, ਤਾਂ ਫ਼ੋਨ ਨੂੰ ਪੱਧਰਾ ਵੀ ਫੜੋ।</string>
     <string name="help_basics_headphones_heading">ਹੈੱਡਫ਼ੋਨ</string>
     <string name="help_basics_headphones">ਸਟੀਰੀਓ ਹੈੱਡਫ਼ੋਨ ਦਿਸ਼ਾ ਦਾ ਸਭ ਤੋਂ ਸਾਫ਼ ਅਹਿਸਾਸ ਦਿੰਦੇ ਹਨ। Soundscape ਤੁਹਾਡੇ ਫ਼ੋਨ ਦੇ ਸਪੀਕਰ ਰਾਹੀਂ ਵੀ ਕੰਮ ਕਰਦਾ ਹੈ।</string>
     <string name="help_basics_tutorial">ਮੁੱਖ ਸਹੂਲਤਾਂ ਨੂੰ ਇੱਕ-ਇੱਕ ਕਦਮ ਕਰਕੇ ਅਜ਼ਮਾਉਣ ਲਈ ਮੀਨੂ ਖੋਲ੍ਹੋ ਅਤੇ *ਨਿਰਦੇਸ਼ਿਤ ਟਿਊਟੋਰੀਅਲ* ਚੁਣੋ।</string>
@@ -510,7 +510,7 @@
     <string name="first_launch_change_language">ਭਾਸ਼ਾ ਬਦਲੋ</string>
     <string name="first_launch_change_language_hint">ਐਪ ਦੀ ਭਾਸ਼ਾ ਬਦਲਣ ਲਈ</string>
     <string name="help_text_destination_beacons_what">ਆਡੀਓ ਬੀਕਨ ਇੱਕ ਆਵਾਜ਼ ਹੈ ਜੋ ਤੁਹਾਡੀ ਚੁਣੀ ਹੋਈ ਥਾਂ ਦੀ ਦਿਸ਼ਾ ਤੋਂ ਆਉਂਦੀ ਹੈ। ਇਹ ਦੱਸਦਾ ਹੈ ਕਿ ਥਾਂ ਸਿੱਧੀ ਲਕੀਰ ਵਿੱਚ ਕਿੱਥੇ ਹੈ। ਇਹ ਮੋੜ-ਦਰ-ਮੋੜ ਹਦਾਇਤਾਂ ਨਹੀਂ ਦਿੰਦਾ, ਇਸ ਲਈ ਉੱਥੇ ਤੱਕ ਦਾ ਰਸਤਾ ਤੁਸੀਂ ਆਪ ਚੁਣਦੇ ਹੋ।</string>
-    <string name="help_text_destination_beacons_when">ਜਦੋਂ ਤੁਹਾਡਾ ਮੂੰਹ ਥਾਂ ਵੱਲ ਹੋਵੇ ਜਾਂ ਤੁਸੀਂ ਸਿੱਧੇ ਉਸ ਵੱਲ ਤੁਰ ਰਹੇ ਹੋਵੋ, ਤਾਂ ਬੀਕਨ ਦੀ ਆਵਾਜ਼ ਬਦਲ ਜਾਂਦੀ ਹੈ। ਉਹ ਆਵਾਜ਼ ਲੱਭਣ ਲਈ ਫ਼ੋਨ ਨੂੰ ਸਿੱਧਾ ਪੱਧਰਾ ਫੜੋ ਅਤੇ ਹੌਲੀ-ਹੌਲੀ ਘੁੰਮੋ। ਤੁਸੀਂ *ਸੈਟਿੰਗਾਂ* ਵਿੱਚ ਬੀਕਨ ਦੀ ਕੋਈ ਹੋਰ ਆਵਾਜ਼ ਚੁਣ ਸਕਦੇ ਹੋ।</string>
+    <string name="help_text_destination_beacons_when">ਜਦੋਂ ਤੁਹਾਡਾ ਮੂੰਹ ਥਾਂ ਵੱਲ ਹੋਵੇ ਜਾਂ ਤੁਸੀਂ ਸਿੱਧੇ ਉਸ ਵੱਲ ਤੁਰ ਰਹੇ ਹੋਵੋ, ਤਾਂ ਬੀਕਨ ਦੀ ਆਵਾਜ਼ ਬਦਲ ਜਾਂਦੀ ਹੈ। ਉਹ ਆਵਾਜ਼ ਲੱਭਣ ਲਈ ਫ਼ੋਨ ਨੂੰ ਪੱਧਰਾ ਫੜੋ ਅਤੇ ਹੌਲੀ-ਹੌਲੀ ਘੁੰਮੋ। ਤੁਸੀਂ *ਸੈਟਿੰਗਾਂ* ਵਿੱਚ ਬੀਕਨ ਦੀ ਕੋਈ ਹੋਰ ਆਵਾਜ਼ ਚੁਣ ਸਕਦੇ ਹੋ।</string>
     <string name="help_text_destination_beacons_how_1">1. ਥਾਂ ਲੱਭੋ। ਹੋਮ ਸਕ੍ਰੀਨ 'ਤੇ ਖੋਜ ਪੱਟੀ, *ਨੇੜਲੀਆਂ ਥਾਵਾਂ*, *ਮਾਰਕਰ* ਜਾਂ *ਮੌਜੂਦਾ ਟਿਕਾਣਾ* ਵਰਤੋ।\n\n2. *ਟਿਕਾਣੇ ਦੇ ਵੇਰਵੇ* ਖੋਲ੍ਹਣ ਲਈ ਥਾਂ ਚੁਣੋ।\n\n3. *ਆਡੀਓ ਬੀਕਨ ਸ਼ੁਰੂ ਕਰੋ* ਚੁਣੋ।\n\nSoundscape ਹੋਮ ਸਕ੍ਰੀਨ 'ਤੇ ਵਾਪਸ ਆਉਂਦਾ ਹੈ ਅਤੇ ਬੀਕਨ ਸ਼ੁਰੂ ਹੋ ਜਾਂਦਾ ਹੈ। ਹੋਮ ਸਕ੍ਰੀਨ ਥਾਂ ਦਾ ਨਾਮ ਅਤੇ ਉਸ ਦੀ ਦੂਰੀ ਦਿਖਾਉਂਦੀ ਹੈ।</string>
     <string name="help_text_destination_beacons_how_2">ਹੋਮ ਸਕ੍ਰੀਨ 'ਤੇ *ਰੂਟ ਰੋਕੋ* ਚੁਣੋ। ਬਟਨ ਦਾ ਇਹੀ ਨਾਮ ਰਹਿੰਦਾ ਹੈ, ਭਾਵੇਂ ਬੀਕਨ ਕਿਸੇ ਰੂਟ ਦਾ ਹਿੱਸਾ ਨਾ ਹੋਵੇ।</string>
     <string name="help_text_destination_beacons_how_3">ਹੋਮ ਸਕ੍ਰੀਨ 'ਤੇ *ਬੀਕਨ ਮਿਊਟ ਕਰੋ* ਚੁਣੋ। ਤੁਹਾਡੇ ਚੱਲਣ ਦੌਰਾਨ Soundscape ਫਿਰ ਵੀ ਦੱਸਦਾ ਰਹਿੰਦਾ ਹੈ ਕਿ ਥਾਂ ਕਿੰਨੀ ਦੂਰ ਹੈ। ਬੀਕਨ ਮੁੜ ਸੁਣਨ ਲਈ *ਬੀਕਨ ਅਨਮਿਊਟ ਕਰੋ* ਚੁਣੋ।</string>
@@ -537,7 +537,7 @@
     <string name="help_text_nearby_markers_what">*ਨੇੜਲੇ ਮਾਰਕਰ* ਤੁਹਾਡੇ ਵੱਧ ਤੋਂ ਵੱਧ ਚਾਰ ਮਾਰਕਰਾਂ ਦੀ ਘੋਸ਼ਣਾ ਕਰਦਾ ਹੈ, ਜੋ ਤੁਹਾਡੇ ਸਭ ਤੋਂ ਨੇੜੇ ਹਨ। ਹਰ ਇੱਕ ਆਪਣੀ ਦਿਸ਼ਾ ਤੋਂ, ਆਪਣੀ ਦੂਰੀ ਸਮੇਤ ਸੁਣਾਈ ਦਿੰਦਾ ਹੈ। ਜਿਨ੍ਹਾਂ ਥਾਵਾਂ ਨੂੰ ਤੁਸੀਂ ਪਹਿਲਾਂ ਤੋਂ ਜਾਣਦੇ ਹੋ, ਉਨ੍ਹਾਂ ਦੀ ਮਦਦ ਨਾਲ ਆਪਣੀ ਥਾਂ ਸਮਝਣ ਲਈ ਇਸ ਨੂੰ ਵਰਤੋ। ਲਗਭਗ 2 ਕਿਲੋਮੀਟਰ ਤੋਂ ਵੱਧ ਦੂਰ ਦੇ ਮਾਰਕਰ ਛੱਡ ਦਿੱਤੇ ਜਾਂਦੇ ਹਨ।</string>
     <string name="help_text_around_me_what">*ਮੇਰੇ ਆਲੇ-ਦੁਆਲੇ* ਤੁਹਾਡੇ ਨੇੜੇ ਦੀਆਂ ਵੱਧ ਤੋਂ ਵੱਧ ਚਾਰ ਥਾਵਾਂ ਦੀ ਘੋਸ਼ਣਾ ਕਰਦਾ ਹੈ: ਇੱਕ ਅੱਗੇ, ਇੱਕ ਸੱਜੇ, ਇੱਕ ਪਿੱਛੇ ਅਤੇ ਇੱਕ ਖੱਬੇ। ਹਰ ਇੱਕ ਆਪਣੀ ਦਿਸ਼ਾ ਤੋਂ, ਆਪਣੀ ਦੂਰੀ ਸਮੇਤ ਸੁਣਾਈ ਦਿੰਦੀ ਹੈ। ਕਿਤੇ ਪਹੁੰਚਣ 'ਤੇ ਆਪਣੀ ਥਾਂ ਸਮਝਣ ਲਈ ਇਸ ਨੂੰ ਵਰਤੋ।</string>
     <string name="help_text_ahead_of_me_what">*ਮੇਰੇ ਅੱਗੇ* ਤੁਹਾਡੇ ਸਾਹਮਣੇ ਦੀਆਂ ਵੱਧ ਤੋਂ ਵੱਧ ਪੰਜ ਥਾਵਾਂ ਦੀ ਘੋਸ਼ਣਾ ਕਰਦਾ ਹੈ। ਹਰ ਇੱਕ ਆਪਣੀ ਦਿਸ਼ਾ ਤੋਂ, ਆਪਣੀ ਦੂਰੀ ਸਮੇਤ ਸੁਣਾਈ ਦਿੰਦੀ ਹੈ। ਕਿਸੇ ਅਣਜਾਣ ਸੜਕ 'ਤੇ ਇਹ ਜਾਣਨ ਲਈ ਇਸ ਨੂੰ ਵਰਤੋ ਕਿ ਅੱਗੇ ਕੀ ਹੈ।</string>
-    <string name="help_text_buttons_direction">ਜੇ ਤੁਸੀਂ ਇੱਕ ਥਾਂ ਖੜ੍ਹੇ ਹੋ, ਤਾਂ ਪਹਿਲਾਂ ਫ਼ੋਨ ਦਾ ਉੱਪਰਲਾ ਸਿਰਾ ਉਸ ਪਾਸੇ ਕਰੋ ਜਿੱਧਰ ਤੁਹਾਡਾ ਮੂੰਹ ਹੈ। ਜੇ ਫ਼ੋਨ ਲਾਕ ਹੈ, ਜਾਂ Soundscape ਸਕ੍ਰੀਨ 'ਤੇ ਨਹੀਂ ਹੈ, ਤਾਂ ਫ਼ੋਨ ਨੂੰ ਸਿੱਧਾ ਪੱਧਰਾ ਵੀ ਫੜੋ।</string>
+    <string name="help_text_buttons_direction">ਜੇ ਤੁਸੀਂ ਇੱਕ ਥਾਂ ਖੜ੍ਹੇ ਹੋ, ਤਾਂ ਪਹਿਲਾਂ ਫ਼ੋਨ ਦਾ ਉੱਪਰਲਾ ਸਿਰਾ ਉਸ ਪਾਸੇ ਕਰੋ ਜਿੱਧਰ ਤੁਹਾਡਾ ਮੂੰਹ ਹੈ। ਜੇ ਫ਼ੋਨ ਲਾਕ ਹੈ, ਜਾਂ Soundscape ਸਕ੍ਰੀਨ 'ਤੇ ਨਹੀਂ ਹੈ, ਤਾਂ ਫ਼ੋਨ ਨੂੰ ਪੱਧਰਾ ਵੀ ਫੜੋ।</string>
     <string name="help_text_remote_control_what">ਤੁਸੀਂ ਆਪਣੇ ਹੈੱਡਫ਼ੋਨ ਦੇ ਮੀਡੀਆ ਬਟਨਾਂ ਨਾਲ Soundscape ਨੂੰ ਕੰਟਰੋਲ ਕਰ ਸਕਦੇ ਹੋ: *ਚਲਾਓ/ਰੋਕੋ*, *ਅਗਲਾ* ਅਤੇ *ਪਿਛਲਾ*। ਇਹ ਤਾਰ ਵਾਲੇ ਅਤੇ Bluetooth ਹੈੱਡਫ਼ੋਨ, ਦੋਵਾਂ ਨਾਲ ਕੰਮ ਕਰਦਾ ਹੈ। ਇਹ ਉਦੋਂ ਵੀ ਕੰਮ ਕਰਦਾ ਹੈ ਜਦੋਂ Soundscape ਬੈਕਗ੍ਰਾਊਂਡ ਵਿੱਚ ਹੋਵੇ ਜਾਂ ਫ਼ੋਨ ਲਾਕ ਹੋਵੇ।\n\nਹਰ ਹੈੱਡਫ਼ੋਨ ਵਿੱਚ ਤਿੰਨੇ ਬਟਨ ਨਹੀਂ ਹੁੰਦੇ।</string>
     <string name="help_text_remote_control_when">ਬਟਨ ਸਿਰਫ਼ ਉਦੋਂ Soundscape ਨੂੰ ਕੰਟਰੋਲ ਕਰਦੇ ਹਨ ਜਦੋਂ ਕੋਈ ਹੋਰ ਐਪ ਆਡੀਓ ਨਾ ਚਲਾ ਰਹੀ ਹੋਵੇ। ਜੇ ਤੁਸੀਂ ਸੰਗੀਤ ਜਾਂ ਪੌਡਕਾਸਟ ਚਲਾ ਰਹੇ ਹੋ, ਤਾਂ ਬਟਨ ਉਸੇ ਐਪ ਨੂੰ ਕੰਟਰੋਲ ਕਰਦੇ ਹਨ।</string>
     <string name="help_text_remote_control_when_ios">ਬਟਨ ਸਿਰਫ਼ ਉਦੋਂ Soundscape ਨੂੰ ਕੰਟਰੋਲ ਕਰਦੇ ਹਨ ਜਦੋਂ ਕੋਈ ਹੋਰ ਐਪ ਆਡੀਓ ਨਾ ਚਲਾ ਰਹੀ ਹੋਵੇ। ਜੇ ਤੁਸੀਂ ਸੰਗੀਤ ਜਾਂ ਪੌਡਕਾਸਟ ਚਲਾ ਰਹੇ ਹੋ, ਤਾਂ ਬਟਨ ਉਸੇ ਐਪ ਨੂੰ ਕੰਟਰੋਲ ਕਰਦੇ ਹਨ।\n\nਜਦੋਂ ਤੱਕ *ਸੈਟਿੰਗਾਂ* ਵਿੱਚ *ਹੋਰ ਐਪਾਂ ਨਾਲ ਆਡੀਓ ਮਿਲਾਓ* ਚਾਲੂ ਹੈ, ਉਦੋਂ ਵੀ ਬਟਨ Soundscape ਨੂੰ ਕੰਟਰੋਲ ਨਹੀਂ ਕਰਦੇ।</string>
@@ -573,9 +573,9 @@
     <string name="faq_when_to_use_soundscape_answer">ਜਦੋਂ ਵੀ ਤੁਸੀਂ ਬਾਹਰ ਹੋਵੋ, Soundscape ਵਰਤੋ। ਇਹ ਬੈਕਗ੍ਰਾਊਂਡ ਵਿੱਚ ਚੱਲਦਾ ਹੈ ਅਤੇ ਦੱਸਦਾ ਹੈ ਕਿ ਤੁਸੀਂ ਕਿਹੜੀਆਂ ਸੜਕਾਂ 'ਤੇ ਹੋ ਅਤੇ ਕਿਹੜੀਆਂ ਥਾਵਾਂ ਕੋਲੋਂ ਲੰਘ ਰਹੇ ਹੋ। ਇਹ ਕਿਸੇ ਇੱਕ ਕੰਮ ਵਿੱਚ ਵੀ ਮਦਦ ਕਰ ਸਕਦਾ ਹੈ, ਜਿਵੇਂ ਉਸ ਥਾਂ ਦਾ ਧਿਆਨ ਰੱਖਣਾ ਜਿੱਥੇ ਤੁਸੀਂ ਤੁਰ ਕੇ ਜਾ ਰਹੇ ਹੋ।</string>
     <string name="faq_section_getting_the_best_experience">ਬੀਕਨ ਅਤੇ ਘੋਸ਼ਣਾਵਾਂ</string>
     <string name="faq_how_to_use_beacon_question">ਬੀਕਨ ਦਾ ਪੂਰਾ ਲਾਭ ਕਿਵੇਂ ਲਿਆ ਜਾਵੇ?</string>
-    <string name="faq_how_to_use_beacon_answer">ਬੀਕਨ ਨੂੰ ਆਪਣੇ ਕੰਨਾਂ ਲਈ ਇੱਕ ਚਾਨਣ ਮੁਨਾਰਾ ਸਮਝੋ। ਇਹ ਦੱਸਦਾ ਹੈ ਕਿ ਥਾਂ ਸਿੱਧੀ ਲਕੀਰ ਵਿੱਚ ਕਿੱਥੇ ਹੈ, ਉੱਥੇ ਤੱਕ ਦਾ ਰਸਤਾ ਨਹੀਂ। ਇਮਾਰਤਾਂ ਦੁਆਲਿਓਂ ਲੰਘਣ ਅਤੇ ਸੜਕਾਂ ਪਾਰ ਕਰਨ ਦਾ ਰਸਤਾ ਅਜੇ ਵੀ ਤੁਸੀਂ ਆਪ ਚੁਣਦੇ ਹੋ।\n\nਜਦੋਂ ਤੁਹਾਡਾ ਮੂੰਹ ਥਾਂ ਵੱਲ ਹੋਵੇ, ਤਾਂ ਬੀਕਨ ਦੀ ਆਵਾਜ਼ ਬਦਲ ਜਾਂਦੀ ਹੈ। ਉਹ ਆਵਾਜ਼ ਲੱਭਣ ਲਈ ਫ਼ੋਨ ਨੂੰ ਸਿੱਧਾ ਪੱਧਰਾ ਫੜੋ ਅਤੇ ਹੌਲੀ-ਹੌਲੀ ਘੁੰਮੋ।\n\nਜੇ ਤੁਹਾਨੂੰ ਬਹੁਤਾ ਰਸਤਾ ਪਤਾ ਹੈ, ਤਾਂ ਬੀਕਨ ਮਿਊਟ ਕਰੋ ਅਤੇ ਨੇੜੇ ਪਹੁੰਚ ਕੇ ਅਨਮਿਊਟ ਕਰੋ।</string>
+    <string name="faq_how_to_use_beacon_answer">ਬੀਕਨ ਨੂੰ ਆਪਣੇ ਕੰਨਾਂ ਲਈ ਇੱਕ ਚਾਨਣ ਮੁਨਾਰਾ ਸਮਝੋ। ਇਹ ਦੱਸਦਾ ਹੈ ਕਿ ਥਾਂ ਸਿੱਧੀ ਲਕੀਰ ਵਿੱਚ ਕਿੱਥੇ ਹੈ, ਉੱਥੇ ਤੱਕ ਦਾ ਰਸਤਾ ਨਹੀਂ। ਇਮਾਰਤਾਂ ਦੁਆਲਿਓਂ ਲੰਘਣ ਅਤੇ ਸੜਕਾਂ ਪਾਰ ਕਰਨ ਦਾ ਰਸਤਾ ਅਜੇ ਵੀ ਤੁਸੀਂ ਆਪ ਚੁਣਦੇ ਹੋ।\n\nਜਦੋਂ ਤੁਹਾਡਾ ਮੂੰਹ ਥਾਂ ਵੱਲ ਹੋਵੇ, ਤਾਂ ਬੀਕਨ ਦੀ ਆਵਾਜ਼ ਬਦਲ ਜਾਂਦੀ ਹੈ। ਉਹ ਆਵਾਜ਼ ਲੱਭਣ ਲਈ ਫ਼ੋਨ ਨੂੰ ਪੱਧਰਾ ਫੜੋ ਅਤੇ ਹੌਲੀ-ਹੌਲੀ ਘੁੰਮੋ।\n\nਜੇ ਤੁਹਾਨੂੰ ਬਹੁਤਾ ਰਸਤਾ ਪਤਾ ਹੈ, ਤਾਂ ਬੀਕਨ ਮਿਊਟ ਕਰੋ ਅਤੇ ਨੇੜੇ ਪਹੁੰਚ ਕੇ ਅਨਮਿਊਟ ਕਰੋ।</string>
     <string name="faq_why_does_beacon_disappear_question">ਤੁਰਨਾ ਬੰਦ ਕਰਨ 'ਤੇ ਬੀਕਨ ਦੀ ਆਵਾਜ਼ ਵੱਖਰੀ ਕਿਉਂ ਹੋ ਜਾਂਦੀ ਹੈ?</string>
-    <string name="faq_why_does_beacon_disappear_answer">ਜਦੋਂ ਫ਼ੋਨ ਜੇਬ ਜਾਂ ਬੈਗ ਵਿੱਚ ਹੋਵੇ, ਤਾਂ Soundscape ਤੁਹਾਡੇ ਸਫ਼ਰ ਦੀ ਦਿਸ਼ਾ ਤੋਂ ਅੰਦਾਜ਼ਾ ਲਾਉਂਦਾ ਹੈ ਕਿ ਤੁਹਾਡਾ ਮੂੰਹ ਕਿਸ ਪਾਸੇ ਹੈ। ਜਦੋਂ ਤੁਸੀਂ ਰੁਕਦੇ ਹੋ, ਤਾਂ ਇਹ ਹੋਰ ਨਹੀਂ ਜਾਣ ਸਕਦਾ, ਇਸ ਲਈ ਬੀਕਨ ਇਸ ਤਰ੍ਹਾਂ ਵੱਜਦਾ ਹੈ ਜਿਵੇਂ ਤੁਹਾਡੀ ਪਿੱਠ ਥਾਂ ਵੱਲ ਹੋਵੇ। ਮੁੜ ਤੁਰਨਾ ਸ਼ੁਰੂ ਕਰੋ, ਜਾਂ ਫ਼ੋਨ ਦਾ ਉੱਪਰਲਾ ਸਿਰਾ ਉਸ ਪਾਸੇ ਕਰੋ ਜਿੱਧਰ ਤੁਹਾਡਾ ਮੂੰਹ ਹੈ। ਜੇ ਫ਼ੋਨ ਲਾਕ ਹੈ, ਜਾਂ Soundscape ਸਕ੍ਰੀਨ 'ਤੇ ਨਹੀਂ ਹੈ, ਤਾਂ ਫ਼ੋਨ ਨੂੰ ਸਿੱਧਾ ਪੱਧਰਾ ਵੀ ਫੜੋ।</string>
+    <string name="faq_why_does_beacon_disappear_answer">ਜਦੋਂ ਫ਼ੋਨ ਜੇਬ ਜਾਂ ਬੈਗ ਵਿੱਚ ਹੋਵੇ, ਤਾਂ Soundscape ਤੁਹਾਡੇ ਸਫ਼ਰ ਦੀ ਦਿਸ਼ਾ ਤੋਂ ਅੰਦਾਜ਼ਾ ਲਾਉਂਦਾ ਹੈ ਕਿ ਤੁਹਾਡਾ ਮੂੰਹ ਕਿਸ ਪਾਸੇ ਹੈ। ਜਦੋਂ ਤੁਸੀਂ ਰੁਕਦੇ ਹੋ, ਤਾਂ ਇਹ ਹੋਰ ਨਹੀਂ ਜਾਣ ਸਕਦਾ, ਇਸ ਲਈ ਬੀਕਨ ਇਸ ਤਰ੍ਹਾਂ ਵੱਜਦਾ ਹੈ ਜਿਵੇਂ ਤੁਹਾਡੀ ਪਿੱਠ ਥਾਂ ਵੱਲ ਹੋਵੇ। ਮੁੜ ਤੁਰਨਾ ਸ਼ੁਰੂ ਕਰੋ, ਜਾਂ ਫ਼ੋਨ ਦਾ ਉੱਪਰਲਾ ਸਿਰਾ ਉਸ ਪਾਸੇ ਕਰੋ ਜਿੱਧਰ ਤੁਹਾਡਾ ਮੂੰਹ ਹੈ। ਜੇ ਫ਼ੋਨ ਲਾਕ ਹੈ, ਜਾਂ Soundscape ਸਕ੍ਰੀਨ 'ਤੇ ਨਹੀਂ ਹੈ, ਤਾਂ ਫ਼ੋਨ ਨੂੰ ਪੱਧਰਾ ਵੀ ਫੜੋ।</string>
     <string name="faq_beacon_on_address_question">ਕੀ ਕਿਸੇ ਪਤੇ 'ਤੇ, ਜਿਵੇਂ ਮੇਰੇ ਘਰ 'ਤੇ, ਬੀਕਨ ਸੈੱਟ ਕੀਤਾ ਜਾ ਸਕਦਾ ਹੈ?</string>
     <string name="faq_beacon_on_address_answer">ਹਾਂ। ਹੋਮ ਸਕ੍ਰੀਨ ਦੀ ਖੋਜ ਪੱਟੀ ਵਿੱਚ ਪਤਾ ਲਿਖੋ ਅਤੇ ਨਤੀਜਿਆਂ ਵਿੱਚੋਂ ਉਸ ਨੂੰ ਚੁਣੋ। ਫਿਰ *ਆਡੀਓ ਬੀਕਨ ਸ਼ੁਰੂ ਕਰੋ* ਚੁਣੋ। ਅਗਲੀ ਵਾਰ ਲਈ ਪਤਾ ਰੱਖਣ ਨੂੰ *ਮਾਰਕਰ ਵਜੋਂ ਸੇਵ ਕਰੋ* ਚੁਣੋ।</string>
     <string name="faq_how_close_to_destination_question">ਮੰਜ਼ਿਲ 'ਤੇ ਪਹੁੰਚਣ 'ਤੇ ਕੀ ਹੁੰਦਾ ਹੈ?</string>
@@ -602,7 +602,7 @@
     <string name="faq_controlling_what_you_hear_question">Soundscape ਨੂੰ ਘੱਟ ਬੋਲਣ ਵਾਲਾ ਕਿਵੇਂ ਬਣਾਈਏ?</string>
     <string name="faq_controlling_what_you_hear_answer">1. ਘੱਟ ਘੋਸ਼ਣਾਵਾਂ ਸੁਣਨ ਲਈ *ਸੈਟਿੰਗਾਂ* ਖੋਲ੍ਹੋ, *ਘੋਸ਼ਣਾਵਾਂ ਦਾ ਪ੍ਰਬੰਧ* ਚੁਣੋ ਅਤੇ *ਘੋਸ਼ਣਾ ਦਾ ਵੇਰਵਾ* ਘਟਾਓ। *ਚੁੱਪ* ਸਾਰੀਆਂ ਆਪਣੇ-ਆਪ ਘੋਸ਼ਣਾਵਾਂ ਰੋਕ ਦਿੰਦਾ ਹੈ।\n\n2. ਬੀਕਨ ਨੂੰ ਚੁੱਪ ਕਰਾਉਣ ਲਈ ਹੋਮ ਸਕ੍ਰੀਨ 'ਤੇ *ਬੀਕਨ ਮਿਊਟ ਕਰੋ* ਚੁਣੋ।\n\n3. Soundscape ਨੂੰ ਕੁਝ ਦੇਰ ਲਈ ਰੋਕਣ ਨੂੰ ਹੋਮ ਸਕ੍ਰੀਨ ਦੇ ਉੱਪਰ *ਸਲੀਪ* ਚੁਣੋ।</string>
     <string name="faq_holding_phone_flat_question">ਕੀ ਹਰ ਸਮੇਂ ਫ਼ੋਨ ਹੱਥ ਵਿੱਚ ਰੱਖਣਾ ਜ਼ਰੂਰੀ ਹੈ?</string>
-    <string name="faq_holding_phone_flat_answer">ਨਹੀਂ। ਤੁਰਦੇ ਸਮੇਂ Soundscape ਤੁਹਾਡੇ ਸਫ਼ਰ ਦੀ ਦਿਸ਼ਾ ਵਰਤਦਾ ਹੈ। ਇਸ ਲਈ ਫ਼ੋਨ ਜੇਬ ਜਾਂ ਬੈਗ ਵਿੱਚ ਰਹਿ ਸਕਦਾ ਹੈ। ਜਦੋਂ ਤੁਸੀਂ ਇੱਕ ਥਾਂ ਖੜ੍ਹੇ ਹੋਵੋ ਅਤੇ ਦਿਸ਼ਾਵਾਂ ਸਹੀ ਚਾਹੁੰਦੇ ਹੋਵੋ, ਤਾਂ ਉਸ ਨੂੰ ਬਾਹਰ ਕੱਢੋ। ਫ਼ੋਨ ਦਾ ਉੱਪਰਲਾ ਸਿਰਾ ਉਸ ਪਾਸੇ ਕਰੋ ਜਿੱਧਰ ਤੁਹਾਡਾ ਮੂੰਹ ਹੈ। ਜੇ ਫ਼ੋਨ ਲਾਕ ਹੈ, ਜਾਂ Soundscape ਸਕ੍ਰੀਨ 'ਤੇ ਨਹੀਂ ਹੈ, ਤਾਂ ਫ਼ੋਨ ਨੂੰ ਸਿੱਧਾ ਪੱਧਰਾ ਵੀ ਫੜੋ।</string>
+    <string name="faq_holding_phone_flat_answer">ਨਹੀਂ। ਤੁਰਦੇ ਸਮੇਂ Soundscape ਤੁਹਾਡੇ ਸਫ਼ਰ ਦੀ ਦਿਸ਼ਾ ਵਰਤਦਾ ਹੈ। ਇਸ ਲਈ ਫ਼ੋਨ ਜੇਬ ਜਾਂ ਬੈਗ ਵਿੱਚ ਰਹਿ ਸਕਦਾ ਹੈ। ਜਦੋਂ ਤੁਸੀਂ ਇੱਕ ਥਾਂ ਖੜ੍ਹੇ ਹੋਵੋ ਅਤੇ ਦਿਸ਼ਾਵਾਂ ਸਹੀ ਚਾਹੁੰਦੇ ਹੋਵੋ, ਤਾਂ ਉਸ ਨੂੰ ਬਾਹਰ ਕੱਢੋ। ਫ਼ੋਨ ਦਾ ਉੱਪਰਲਾ ਸਿਰਾ ਉਸ ਪਾਸੇ ਕਰੋ ਜਿੱਧਰ ਤੁਹਾਡਾ ਮੂੰਹ ਹੈ। ਜੇ ਫ਼ੋਨ ਲਾਕ ਹੈ, ਜਾਂ Soundscape ਸਕ੍ਰੀਨ 'ਤੇ ਨਹੀਂ ਹੈ, ਤਾਂ ਫ਼ੋਨ ਨੂੰ ਪੱਧਰਾ ਵੀ ਫੜੋ।</string>
     <string name="faq_what_is_osm_question">OpenStreetMap ਕੀ ਹੈ?</string>
     <string name="faq_what_is_osm_answer">OpenStreetMap ਦੁਨੀਆ ਦਾ ਇੱਕ ਆਜ਼ਾਦ ਨਕਸ਼ਾ ਹੈ, ਜਿਸ ਨੂੰ ਸਵੈ-ਸੇਵਕ ਬਣਾਉਂਦੇ ਹਨ। Soundscape ਇਸ ਨੂੰ ਸੜਕਾਂ ਅਤੇ ਥਾਵਾਂ ਲਈ ਵਰਤਦਾ ਹੈ। ਕੋਈ ਵੀ www.openstreetmap.org 'ਤੇ ਥਾਂ ਜੋੜ ਜਾਂ ਠੀਕ ਕਰ ਸਕਦਾ ਹੈ, ਅਤੇ ਇਹ ਤਬਦੀਲੀ ਨਕਸ਼ੇ ਦੇ ਕਿਸੇ ਬਾਅਦ ਵਾਲੇ ਅੱਪਡੇਟ ਵਿੱਚ Soundscape ਤੱਕ ਪਹੁੰਚਦੀ ਹੈ।</string>
     <string name="faq_tip_finding_bus_stops">ਨੇੜਲੇ ਬੱਸ ਸਟਾਪ ਲੱਭਣ ਲਈ *ਨੇੜਲੀਆਂ ਥਾਵਾਂ* ਚੁਣੋ ਅਤੇ *ਜਨਤਕ ਆਵਾਜਾਈ* ਚੁਣੋ।</string>
@@ -825,9 +825,9 @@
     <string name="osm_pitch_skateboard">ਸਕੇਟ ਪਾਰਕ</string>
     <string name="osm_pitch_equestrian">ਘੋੜਸਵਾਰੀ ਮੈਦਾਨ</string>
     <string name="osm_pitch_table_tennis">ਟੇਬਲ ਟੈਨਿਸ ਮੇਜ਼</string>
-    <string name="osm_pitch_chess">ਖੁੱਲ੍ਹੀ ਥਾਂ ਸ਼ਤਰੰਜ ਬੋਰਡ</string>
+    <string name="osm_pitch_chess">ਬਾਹਰੀ ਸ਼ਤਰੰਜ ਬੋਰਡ</string>
     <string name="osm_pitch_swimming">ਤੈਰਾਕੀ ਵਾਲੀ ਥਾਂ</string>
-    <string name="osm_pitch_fitness">ਖੁੱਲ੍ਹੀ ਥਾਂ ਫਿਟਨੈੱਸ ਖੇਤਰ</string>
+    <string name="osm_pitch_fitness">ਬਾਹਰੀ ਫਿਟਨੈੱਸ ਖੇਤਰ</string>
     <string name="osm_pitch_climbing">ਚੜ੍ਹਾਈ ਖੇਤਰ</string>
     <string name="osm_pitch_yoga">ਯੋਗਾ ਖੇਤਰ</string>
     <string name="osm_pitch_gymnastics">ਜਿਮਨਾਸਟਿਕਸ ਖੇਤਰ</string>
@@ -960,7 +960,7 @@
     <string name="osm_tomb">ਮਕਬਰਾ</string>
     <string name="osm_traffic_signals">ਟ੍ਰੈਫ਼ਿਕ ਲਾਈਟਾਂ</string>
     <string name="osm_hut">ਝੌਂਪੜੀ</string>
-    <string name="osm_static_caravan">ਸਥਿਰ ਕਾਰਵਾਂ</string>
+    <string name="osm_static_caravan">ਸਥਿਰ ਕੈਰਾਵੈਨ ਘਰ</string>
     <string name="osm_bollard">ਬੋਲਾਰਡ</string>
     <string name="osm_block">ਬਲਾਕ</string>
     <string name="osm_waste_disposal">ਕੂੜਾ ਨਿਪਟਾਰਾ</string>
@@ -996,7 +996,7 @@
     <string name="osm_sculptor">ਮੂਰਤੀਕਾਰ ਦਾ ਸਟੂਡੀਓ</string>
     <string name="osm_metal_construction">ਧਾਤ ਦੀ ਵਰਕਸ਼ਾਪ</string>
     <string name="osm_handicraft">ਦਸਤਕਾਰੀ ਦੀ ਦੁਕਾਨ</string>
-    <string name="osm_cowshed">ਗਊਸ਼ਾਲਾ</string>
+    <string name="osm_cowshed">ਪਸ਼ੂਆਂ ਦਾ ਵਾੜਾ</string>
     <string name="osm_cabin">ਕੈਬਿਨ</string>
     <string name="osm_barn">ਕੋਠਾ</string>
     <string name="osm_warehouse">ਗੋਦਾਮ</string>
@@ -1047,7 +1047,7 @@
     <string name="osm_skateboard">ਸਕੇਟਬੋਰਡਿੰਗ</string>
     <string name="osm_sailing">ਕਿਸ਼ਤੀ ਚਲਾਉਣਾ</string>
     <string name="osm_safety_training">ਸੁਰੱਖਿਆ ਸਿਖਲਾਈ</string>
-    <string name="osm_rowing">ਚੱਪੂ ਕਿਸ਼ਤੀ</string>
+    <string name="osm_rowing">ਰੋਇੰਗ</string>
     <string name="osm_model_aerodrome">ਮਾਡਲ ਹਵਾਈ ਪੱਟੀ</string>
     <string name="osm_korfball">ਕੋਰਫ਼ਬਾਲ</string>
     <string name="osm_ice_stock">ਆਈਸ ਸਟੌਕ</string>
@@ -1233,7 +1233,7 @@
     <string name="osm_lottery">ਲਾਟਰੀ ਦੀ ਦੁਕਾਨ</string>
     <string name="osm_trophy">ਟਰਾਫ਼ੀਆਂ ਦੀ ਦੁਕਾਨ</string>
     <string name="osm_music">ਸੰਗੀਤ ਦੀ ਦੁਕਾਨ</string>
-    <string name="osm_games">ਖੇਡਾਂ ਦੀ ਦੁਕਾਨ</string>
+    <string name="osm_games">ਗੇਮਾਂ ਦੀ ਦੁਕਾਨ</string>
     <string name="osm_tyres">ਟਾਇਰਾਂ ਦੀ ਦੁਕਾਨ</string>
     <string name="osm_sports">ਖੇਡ ਸਮਾਨ ਦੀ ਦੁਕਾਨ</string>
     <string name="osm_outdoor">ਬਾਹਰੀ ਸਮਾਨ ਦੀ ਦੁਕਾਨ</string>
@@ -1288,7 +1288,7 @@
     <string name="osm_industrial">ਉਦਯੋਗਿਕ ਖੇਤਰ</string>
     <string name="osm_wilderness_hut">ਜੰਗਲ ਵਿਚਲੀ ਕੁਟੀਆ</string>
     <string name="osm_hostel">ਹੋਸਟਲ</string>
-    <string name="osm_caravan_site">ਕਾਰਵਾਂ ਸਾਈਟ</string>
+    <string name="osm_caravan_site">ਕੈਰਾਵੈਨ ਸਾਈਟ</string>
     <string name="osm_weightlifting">ਭਾਰ ਚੁੱਕਣ ਦੀ ਥਾਂ</string>
     <string name="osm_taekwondo">ਤਾਇਕਵਾਂਡੋ ਕਲੱਬ</string>
     <string name="osm_swimming">ਸਵਿਮਿੰਗ ਪੂਲ</string>
@@ -1388,7 +1388,7 @@
     <string name="osm_gallery">ਗੈਲਰੀ</string>
     <string name="osm_artwork">ਕਲਾਕ੍ਰਿਤੀ</string>
     <string name="osm_artwork_mural">ਕੰਧ ਚਿੱਤਰ</string>
-    <string name="osm_artwork_sculpture">ਬੁੱਤਕਾਰੀ</string>
+    <string name="osm_artwork_sculpture">ਮੂਰਤੀ</string>
     <string name="osm_artwork_statue">ਬੁੱਤ</string>
     <string name="osm_artwork_mosaic">ਮੋਜ਼ੇਕ</string>
     <string name="osm_artwork_graffiti">ਗ੍ਰੈਫ਼ਿਟੀ</string>
@@ -1710,7 +1710,7 @@
     <string name="action_no_other_waypoints">ਹੋਰ ਕੋਈ ਮਾਰਗ ਬਿੰਦੂ ਨਹੀਂ ਹੈ</string>
     <string name="action_service_not_running">ਪਹਿਲਾਂ Soundscape ਖੋਲ੍ਹੋ</string>
     <string name="legacy_migration_title">ਤੁਹਾਡਾ ਸੇਵ ਕੀਤਾ ਡਾਟਾ ਇੰਪੋਰਟ ਹੋ ਰਿਹਾ ਹੈ</string>
-    <string name="legacy_migration_description">ਤੁਹਾਡੇ ਮਾਰਕਰ ਅਤੇ ਰੂਟ Soundscape ਦੇ ਪਿਛਲੇ ਵਰਜਨ ਤੋਂ ਲਿਆਂਦੇ ਜਾ ਰਹੇ ਹਨ। ਉਨ੍ਹਾਂ ਵਾਲੀਆਂ ਥਾਵਾਂ ਲੱਭਣ ਵਿੱਚ ਥੋੜ੍ਹਾ ਸਮਾਂ ਲੱਗ ਸਕਦਾ ਹੈ।</string>
+    <string name="legacy_migration_description">ਤੁਹਾਡੇ ਮਾਰਕਰ ਅਤੇ ਰੂਟ Soundscape ਦੇ ਪਿਛਲੇ ਵਰਜਨ ਤੋਂ ਲਿਆਂਦੇ ਜਾ ਰਹੇ ਹਨ। ਉਨ੍ਹਾਂ ਨਾਲ ਜੁੜੀਆਂ ਥਾਵਾਂ ਲੱਭਣ ਵਿੱਚ ਥੋੜ੍ਹਾ ਸਮਾਂ ਲੱਗ ਸਕਦਾ ਹੈ।</string>
     <string name="legacy_migration_progress">%2$s ਵਿੱਚੋਂ %1$s ਇੰਪੋਰਟ ਹੋਏ</string>
     <string name="legacy_migration_complete">ਤੁਹਾਡੇ ਮਾਰਕਰ ਅਤੇ ਰੂਟ ਵਰਤਣ ਲਈ ਤਿਆਰ ਹਨ।</string>
     <string name="legacy_migration_needs_map_data">ਤੁਹਾਡੀਆਂ ਸੇਵ ਕੀਤੀਆਂ ਥਾਵਾਂ ਲੱਭਣ ਲਈ Soundscape ਨੂੰ ਇੰਟਰਨੈੱਟ ਕਨੈਕਸ਼ਨ ਦੀ ਲੋੜ ਹੈ। ਕਨੈਕਟ ਕਰਕੇ ਮੁੜ ਕੋਸ਼ਿਸ਼ ਕਰੋ, ਜਾਂ ਅਗਲੀ ਵਾਰ Soundscape ਖੋਲ੍ਹਣ 'ਤੇ ਇਸ 'ਤੇ ਵਾਪਸ ਆਓ।</string>
