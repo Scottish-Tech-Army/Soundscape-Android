@@ -204,10 +204,10 @@
     <string name="ui_continue">Continuar</string>
     <string name="menu_manage_callouts">Gerenciar Notificações</string>
     <string name="menu_help_and_tutorials">Ajuda e Tutoriais</string>
-    <string name="menu_rate">Classificar</string>
+    <string name="menu_rate">Avaliar</string>
     <string name="ui_back_button_title">Voltar</string>
     <string name="behavior_experiences_route_nav_title">Detalhes da Rota</string>
-    <string name="behavior_scavenger_hunt_callout_next_flag">Sinalizador definido em %1$s, %2$s de distância, %3$s de %4$s</string>
+    <string name="behavior_scavenger_hunt_callout_next_flag">Sinalizador definido em %1$s, a %2$s de distância, %3$s de %4$s</string>
     <string name="help_configuration_section_title">Configurando o Soundscape</string>
     <string name="help_getting_started_section_title">Primeiros Passos</string>
     <string name="help_more_help_section_title">Mais Ajuda</string>
@@ -216,7 +216,7 @@
     <string name="help_basics_callouts">Enquanto você caminha, o Soundscape anuncia ruas, cruzamentos e lugares perto de você. Você não precisa fazer nada. Consulte a página de ajuda *Notificações Automáticas*.</string>
     <string name="help_basics_buttons">Os quatro botões na parte inferior da tela inicial descrevem o que está ao seu redor sempre que você pedir. Eles são *Minha Localização*, *Ao Meu Redor*, *À Minha Frente* e *Favoritos nas Proximidades*.</string>
     <string name="help_basics_beacon">Um sinalizador sonoro é um som que vem da direção de um lugar que você escolhe. Ele mostra onde o lugar fica, e você decide como chegar lá. Consulte a página de ajuda *Sinalizador Sonoro*.</string>
-    <string name="help_basics_direction_heading">A Direção em Que Você Está de Frente</string>
+    <string name="help_basics_direction_heading">A Direção para a Qual Você Está de Frente</string>
     <string name="help_basics_direction">Enquanto você caminha, o Soundscape usa a sua direção de deslocamento. Por isso, o telefone pode ficar em um bolso ou em uma bolsa. Quando não estiver em movimento, aponte a parte de cima do telefone para a sua frente. O Soundscape então usa o telefone como bússola. Se o telefone estiver bloqueado, ou se o Soundscape não estiver na tela, segure também o telefone na horizontal.</string>
     <string name="help_basics_headphones_heading">Fones de Ouvido</string>
     <string name="help_basics_headphones">Fones de ouvido estéreo dão a noção de direção mais clara. O Soundscape também funciona pelo alto-falante do telefone.</string>
@@ -342,7 +342,7 @@
     <string name="osm_assembly_point">Ponto de Encontro</string>
     <string name="osm_cycle_barrier">Barreira para Bicicletas</string>
     <string name="osm_turnstile">Catraca</string>
-    <string name="osm_cattle_grid">Grade para Gado</string>
+    <string name="osm_cattle_grid">Mata-burro</string>
     <string name="osm_gate">Portão</string>
     <string name="osm_restroom">Banheiro</string>
     <string name="osm_parking_lot">Estacionamento</string>
@@ -525,7 +525,7 @@
     <string name="settings_debug_heading">Opções de Depuração</string>
     <string name="confect_name_to_via">%1$s {pt:para %2$s} via %3$s</string>
     <string name="confect_name_to">%1$s {pt:para %2$s}</string>
-    <string name="confect_name_joins">%1$s que liga %2$s a %3$s</string>
+    <string name="confect_name_joins">%1$s que liga %2$s e %3$s</string>
     <string name="confect_name_via">%1$s via %2$s</string>
     <string name="confect_name_pavement_next_to">Calçada ao lado {pt:de %1$s}</string>
     <string name="confect_name_pavement">Calçada</string>
@@ -572,7 +572,7 @@
     <string name="text_field_clear_text">limpar o texto</string>
     <string name="text_field_paste">Colar</string>
     <string name="marker_name_description_hint">editar o nome do favorito</string>
-    <string name="annotation_description_hint">adicionar uma nota opcional que o ajude a reconhecer este favorito mais tarde</string>
+    <string name="annotation_description_hint">adicionar uma nota opcional que ajude você a reconhecer este favorito mais tarde</string>
     <string name="route_name_description_hint">editar o nome da rota</string>
     <string name="route_description_description_hint">adicionar uma descrição opcional para esta rota</string>
     <string name="fab_add_item">adicionar um item</string>
@@ -616,7 +616,7 @@ Continue relatando quaisquer problemas, por menores que sejam, por meio de “Co
     <string name="osm_school">Escola</string>
     <string name="osm_roof">Telhado</string>
     <string name="osm_convenience">Loja de conveniência</string>
-    <string name="osm_lift_gate">Portão elevatório</string>
+    <string name="osm_lift_gate">Cancela</string>
     <string name="osm_toilets">Banheiros</string>
     <string name="osm_parking">Estacionamento</string>
     <string name="osm_taxi">Ponto de táxi</string>
@@ -671,9 +671,9 @@ Continue relatando quaisquer problemas, por menores que sejam, por meio de “Co
     <string name="osm_optical_telegraph">Telégrafo óptico</string>
     <string name="osm_cannon">Canhão</string>
     <string name="osm_boundary_stone">Marco divisório</string>
-    <string name="osm_shed">Abrigo</string>
+    <string name="osm_shed">Galpão</string>
     <string name="osm_traffic_cones">Cones de trânsito</string>
-    <string name="osm_firepit">Fogueira</string>
+    <string name="osm_firepit">Local para fogueira</string>
     <string name="osm_stone">Pedra</string>
     <string name="osm_surveillance">Vigilância</string>
     <string name="osm_monitoring_station">Estação de monitoramento</string>
@@ -682,7 +682,7 @@ Continue relatando quaisquer problemas, por menores que sejam, por meio de “Co
     <string name="osm_tomb">Túmulo</string>
     <string name="osm_traffic_signals">Semáforos</string>
     <string name="osm_hut">Cabana</string>
-    <string name="osm_static_caravan">Caravana fixa</string>
+    <string name="osm_static_caravan">Trailer fixo</string>
     <string name="osm_bollard">Bolardo</string>
     <string name="osm_block">Bloco</string>
     <string name="osm_waste_disposal">Descarte de resíduos</string>
@@ -695,12 +695,12 @@ Continue relatando quaisquer problemas, por menores que sejam, por meio de “Co
     <string name="osm_vacuum_cleaner">Loja de aspiradores de pó</string>
     <string name="osm_mobile_phone">Loja de celulares</string>
     <string name="osm_carpet">Loja de tapetes</string>
-    <string name="osm_trade">Comércio</string>
+    <string name="osm_trade">Loja de materiais de construção</string>
     <string name="osm_garden_centre">Centro de jardinagem</string>
     <string name="osm_florist">Floricultura</string>
     <string name="osm_fireplace">Lareira</string>
     <string name="osm_massage">Massagem</string>
-    <string name="osm_herbalist">Herbalista</string>
+    <string name="osm_herbalist">Loja de ervas medicinais</string>
     <string name="osm_bag">Loja de bolsas</string>
     <string name="osm_pastry">Confeitaria</string>
     <string name="osm_deli">Delicatessen</string>
@@ -726,7 +726,7 @@ Continue relatando quaisquer problemas, por menores que sejam, por meio de “Co
     <string name="osm_book_store">Livraria</string>
     <string name="osm_generic_place">Local</string>
     <string name="osm_hunting_stand">Plataforma de caça</string>
-    <string name="osm_game_feeding">Alimentação de animais selvagens</string>
+    <string name="osm_game_feeding">Comedouro para animais silvestres</string>
     <string name="osm_crypt">Cripta</string>
     <string name="osm_animal_shelter">Abrigo de animais</string>
     <string name="osm_animal_boarding">Hospedagem para animais</string>
@@ -743,7 +743,7 @@ Continue relatando quaisquer problemas, por menores que sejam, por meio de “Co
     <string name="osm_retail">Loja de varejo</string>
     <string name="osm_hotel">Hotel</string>
     <string name="osm_camp_site">Área de acampamento</string>
-    <string name="osm_rugby_league">Rugby League</string>
+    <string name="osm_rugby_league">Rúgbi de 13</string>
     <string name="osm_roller_skating">Patinação</string>
     <string name="osm_multi">Uso múltiplo</string>
     <string name="osm_ice_hockey">Hóquei no gelo</string>
@@ -839,7 +839,7 @@ Continue relatando quaisquer problemas, por menores que sejam, por meio de “Co
     <string name="osm_farm_auxiliary">Instalação de fazenda</string>
     <string name="osm_civic">Edifício cívico</string>
     <string name="osm_bungalow">Bangalô (casa térrea)</string>
-    <string name="osm_detached">Casa isolada</string>
+    <string name="osm_detached">Casa independente</string>
     <string name="osm_hair_dresser">Cabeleireiro</string>
     <string name="osm_clothing_store">Loja de roupas</string>
     <string name="osm_user">Usuário</string>
@@ -910,7 +910,7 @@ Continue relatando quaisquer problemas, por menores que sejam, por meio de “Co
     <string name="osm_stand_builder">Montador de estandes</string>
     <string name="osm_saddler">Selaria</string>
     <string name="osm_plumber">Encanador</string>
-    <string name="osm_plasterer">Rebocador</string>
+    <string name="osm_plasterer">Gesseiro</string>
     <string name="osm_painter">Pintor</string>
     <string name="osm_jeweller">Joalheria</string>
     <string name="osm_floorer">Instalador de pisos</string>
@@ -918,7 +918,7 @@ Continue relatando quaisquer problemas, por menores que sejam, por meio de “Co
     <string name="osm_carpet_layer">Instalador de carpetes</string>
     <string name="osm_beekeeper">Apicultor</string>
     <string name="osm_public">Instalação pública</string>
-    <string name="osm_dormitory">Dormitório</string>
+    <string name="osm_dormitory">Alojamento</string>
     <string name="osm_apartments">Apartamentos</string>
     <string name="osm_internet_cafe">Cibercafé</string>
     <string name="osm_shoe_shop">Loja de calçados</string>
@@ -934,7 +934,7 @@ Continue relatando quaisquer problemas, por menores que sejam, por meio de “Co
     <string name="osm_soccer">Futebol</string>
     <string name="osm_shooting">Campo de tiro</string>
     <string name="osm_rugby_union">Rúgbi</string>
-    <string name="osm_orienteering">Orientação</string>
+    <string name="osm_orienteering">Corrida de orientação</string>
     <string name="osm_netball">Netebol</string>
     <string name="osm_motor">Loja de veículos</string>
     <string name="osm_kitesurfing">Kitesurf</string>
@@ -950,7 +950,7 @@ Continue relatando quaisquer problemas, por menores que sejam, por meio de “Co
     <string name="osm_basketball">Basquete</string>
     <string name="osm_bandy">Bandy</string>
     <string name="osm_australian_football">Futebol australiano</string>
-    <string name="osm_9pin">9 pinos</string>
+    <string name="osm_9pin">Boliche de nove pinos</string>
     <string name="osm_vacant">Imóvel vago</string>
     <string name="osm_lottery">Casa lotérica</string>
     <string name="osm_trophy">Loja de troféus</string>
@@ -981,7 +981,7 @@ Continue relatando quaisquer problemas, por menores que sejam, por meio de “Co
     <string name="osm_realtor">Corretor de Imóveis</string>
     <string name="osm_company">Empresa</string>
     <string name="osm_accountant">Contador</string>
-    <string name="osm_bunker_silo">Silo de Silagem</string>
+    <string name="osm_bunker_silo">Silo trincheira</string>
     <string name="osm_hackerspace">Hackerspace</string>
     <string name="osm_lifeguard_base">Posto de Salva-vidas</string>
     <string name="osm_roofer">Profissional de Telhados</string>
@@ -1008,7 +1008,7 @@ Continue relatando quaisquer problemas, por menores que sejam, por meio de “Co
     <string name="osm_tailor">Alfaiate</string>
     <string name="osm_locksmith">Chaveiro</string>
     <string name="osm_industrial">Área industrial</string>
-    <string name="osm_wilderness_hut">Refúgio Silvestre</string>
+    <string name="osm_wilderness_hut">Abrigo para trilheiros</string>
     <string name="osm_hostel">Albergue</string>
     <string name="osm_caravan_site">Área para trailers e motorhomes</string>
     <string name="osm_weightlifting">Instalação de halterofilismo</string>
@@ -1062,7 +1062,7 @@ Continue relatando quaisquer problemas, por menores que sejam, por meio de “Co
     <string name="osm_golf_course">Campo de Golfe</string>
     <string name="osm_ses_station">Estação de serviços de emergência</string>
     <string name="osm_lifeguard_place">Posto de Guarda-vidas</string>
-    <string name="osm_stonemason">Canteiro</string>
+    <string name="osm_stonemason">Marmoraria</string>
     <string name="osm_scaffolder">Montador de Andaimes</string>
     <string name="osm_sailmaker">Confeccionador de Velas</string>
     <string name="osm_photographic_laboratory">Laboratório Fotográfico</string>
@@ -1235,7 +1235,7 @@ Continue relatando quaisquer problemas, por menores que sejam, por meio de “Co
     <string name="osm_chemist">Drogaria</string>
     <string name="osm_checkpoint">Ponto de Controle</string>
     <string name="osm_dog_park">Parque para Cães</string>
-    <string name="osm_kissing_gate">Portão tipo 'kissing gate'</string>
+    <string name="osm_kissing_gate">Portão de passagem para pedestres</string>
     <string name="osm_car_rental">Locadora de Carros</string>
     <string name="osm_pedestrianised_area">Área de Pedestres</string>
     <string name="osm_escalator">Escada Rolante</string>
@@ -1243,7 +1243,7 @@ Continue relatando quaisquer problemas, por menores que sejam, por meio de “Co
     <string name="osm_water_point">Ponto de Água</string>
     <string name="osm_subway_entrance">Entrada do Metrô</string>
     <string name="osm_cave_entrance">Entrada de Caverna</string>
-    <string name="osm_swing_gate">Portão de Balanço</string>
+    <string name="osm_swing_gate">Portão de Abrir</string>
     <string name="osm_stile">Escada de Cerca</string>
     <string name="osm_car_sharing">Compartilhamento de Carros</string>
     <string name="osm_customer_service">Atendimento ao Cliente</string>
@@ -1371,7 +1371,7 @@ Continue relatando quaisquer problemas, por menores que sejam, por meio de “Co
     <string name="offline_map_download_complete">Download concluído</string>
     <string name="offline_map_download_cancelled">Download cancelado</string>
     <string name="offline_map_download_error">Erro no download</string>
-    <string name="behavior_scavenger_hunt_callout_next_flag_short_route">Sinalizador definido em %1$s, %2$s de distância</string>
+    <string name="behavior_scavenger_hunt_callout_next_flag_short_route">Sinalizador definido em %1$s, a %2$s de distância</string>
     <string name="route_beacon_progress">Sinalizador definido em %1$s</string>
     <string name="menu_route">Controle de Rota</string>
     <string name="menu_route_next_waypoint">Próximo Localizador</string>
