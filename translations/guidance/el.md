@@ -15,7 +15,7 @@ Read with [`_common.md`](_common.md).
 A Microsoft baseline. There is no `el.lproj`, so the Siri phrases stay in
 English (PL-C1). The formal plural «Είστε έτοιμοι!» is Microsoft's and
 gender-neutral enough. There is one VoiceOver defect (EL-B1). Questions:
-`docs/translation-questions/questions-el.md` (Q1…Q6).
+`docs/translation-questions/questions-el.md` (Q1…Q7).
 
 ## Glossary
 
@@ -53,12 +53,13 @@ Nothing yet.
 
 ## Open questions
 
-1. VoiceOver: «Πατήστε δύο φορές: θέστε σε σίγαση το ηχητικό σήμα»? (EL-B1)
+1. VoiceOver: «Πατήστε δύο φορές: θέστε σε σίγαση το ηχητικό σήμα»? (EL-B1) `settings_reset_button_hint` mixes both forms («επαναφέρετε … και να επανεκκινήσετε») and waits on this.
 2. Callout «επεξήγηση»: natural for a short spoken description?
 3. The four detail levels (Λεπτομερές / Απλοποιημένο / Βασικό / Σιωπηλό), renamed 2026-09-30 (C22): clear by ear? Better names for the middle two?
 4. Snooze «αναβολή»: clear?
 5. Clock-face directions «στις %1$s η ώρα»: 1 needs «στη μία», and the TTS may read «στις 3» with the neuter «τρία». Write the hours as words? (all-language review 2026-09-30, C20)
-6. Anything else.
+6. **Junctions** (`directions_junction_with_ref*`, `directions_on_road_at_junction`, `directions_at_junction_inline`): «Στην M8 στον κόμβο 2, Robroyston» since 2026-12-04 (AI choice; was «σε Κόμβος 2»). Natural? «κόμβος» or «έξοδος» for a numbered motorway exit?
+7. Anything else.
 
 ## Provenance
 
@@ -98,3 +99,7 @@ Most serious fixed:
 Held for a person: `ui_menu_hint` (reviewer: open question). The two `osm_tag_ferry_terminal*` strings were made consistent with `osm_ferry_terminal*` («Τερματικός σταθμός φέρι», dropping «μποτ») later the same day.
 
 **2026-11-27 — unnamed train/tram line (C30), left for a speaker.** `directions_generic_train` / `directions_generic_tram` still name the vehicle: the templates carry their own article and case («Στην %1$s», «κατά μήκος της %1$s»), so no one noun fits both.
+
+**2026-12-04 — five-string check across all languages, no speaker involved.** `settings_keep_value` / `settings_use_value` were nouns («Διατήρηση», «Χρήση»); now «διατηρήσετε» / «χρησιμοποιήσετε» to fit today's «για να» template (`0172f7236`). If EL-B1 settles on imperatives, they change with the other hints.
+
+**2026-12-04 — full review (1697 units), no speaker involved.** 24 flagged, 22 applied in `e34969458`. Junction callouts said «σε Κόμβος 15»: the junction strings are now accusative («κόμβο %1$s») and both templates use «στον» (Q6). English glosses in brackets the screen reader read aloud are gone (`osm_stile`, `osm_horse_stile`, `osm_10pin`, `osm_9pin`), the headphones FAQ no longer calques "will do", and mistranslated OSM types are fixed (garages, trade shop, signal, orienteering, beach volleyball, builder, village green), plus two accents and four stray capitals. Held: `settings_reset_button_hint` (EL-B1, Q1); «Enhanced» in `help_config_voices_content_ios`, which needs the Greek iOS label («Βελτιωμένη»?) checked on a device.
