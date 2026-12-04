@@ -112,7 +112,7 @@
     <string name="waypoint_title">Točka poti</string>
     <string name="route_not_found">Pot ni najdena</string>
     <string name="universal_links_alert_action_marker">Shrani kot oznako</string>
-    <string name="universal_links_marker_share_message">Z vami delim oznako Soundscape: %1$s.\n\nZa odpiranje v aplikaciji Soundscape uporabite %2$s.\n\n Za odpiranje v Google Zemljevidih uporabite %3$s.</string>
+    <string name="universal_links_marker_share_message">Z vami delim oznako Soundscape: »%1$s«.\n\nZa odpiranje v aplikaciji Soundscape uporabite %2$s.\n\n Za odpiranje v Google Zemljevidih uporabite %3$s.</string>
     <string name="user_activity_save_marker_title">Shrani oznako</string>
     <string name="routes_title">Poti</string>
     <string name="routes_action_deleted">Pot izbrisana</string>
@@ -165,7 +165,7 @@
     <string name="callouts_audio_beacon">Razdalja do zvočnega svetilnika</string>
     <string name="callouts_audio_beacon_description">Posodobitve o razdalji do zvočnega svetilnika, ko je ta nastavljen</string>
     <string name="callouts_automatic_callouts">Samodejna zvočna obvestila</string>
-    <string name="callouts_nothing_to_call_out_now">Trenutno ni ničesar za sporočiti</string>
+    <string name="callouts_nothing_to_call_out_now">Trenutno ni ničesar, kar bi lahko oznanili</string>
     <string name="callouts_nearby_markers">Oznake v bližini</string>
     <string name="callouts_no_nearby_markers">V bližini ni oznak</string>
     <string name="callout_settings_position_text">Pri napovedovanju zanimivosti vključi razdaljo in smer</string>
@@ -395,7 +395,7 @@ Prosimo, da nam še naprej sporočate vse težave, ne glede na to, kako majhne s
     <string name="osm_pitch_rugby">Igrišče za ragbi</string>
     <string name="osm_pitch_field_hockey">Igrišče za hokej na travi</string>
     <string name="osm_pitch_golf">Vadbišče za putanje</string>
-    <string name="osm_pitch_bowls">Igrišče za bowls</string>
+    <string name="osm_pitch_bowls">Igrišče za balinanje na travi</string>
     <string name="osm_pitch_tennis">Teniško igrišče</string>
     <string name="osm_pitch_basketball">Košarkarsko igrišče</string>
     <string name="osm_pitch_multi">Večnamensko igrišče</string>
@@ -412,8 +412,8 @@ Prosimo, da nam še naprej sporočate vse težave, ne glede na to, kako majhne s
     <string name="osm_pitch_athletics">Atletska steza</string>
     <string name="osm_pitch_running">Tekaška steza</string>
     <string name="osm_pitch_cycling">Velodrom</string>
-    <string name="osm_pitch_motocross">Motokrosistična proga</string>
-    <string name="osm_pitch_karting">Kartinška proga</string>
+    <string name="osm_pitch_motocross">Motokros proga</string>
+    <string name="osm_pitch_karting">Proga za karting</string>
     <string name="osm_pitch_bmx">Proga za BMX</string>
     <string name="osm_pitch_motor">Dirkališče</string>
     <string name="osm_pitch_horse_racing">Hipodrom</string>
@@ -520,7 +520,7 @@ Prosimo, da nam še naprej sporočate vse težave, ne glede na to, kako majhne s
     <string name="osm_survey_point">Geodetska točka</string>
     <string name="osm_snow_net">Mreža proti snegu</string>
     <string name="osm_silo">Silos</string>
-    <string name="osm_mast">Jambor</string>
+    <string name="osm_mast">Antenski drog</string>
     <string name="osm_bird_hide">Opazovalnica ptic</string>
     <string name="osm_transformer_tower">Transformatorski stolp</string>
     <string name="osm_generic_object">Splošni objekt</string>
@@ -533,7 +533,7 @@ Prosimo, da nam še naprej sporočate vse težave, ne glede na to, kako majhne s
     <string name="osm_lifeguard_platform">Reševalna ploščad</string>
     <string name="osm_water_tank">Vodni rezervoar</string>
     <string name="osm_sty">Svinjak</string>
-    <string name="osm_navigationaid">Navigacijska pomoč</string>
+    <string name="osm_navigationaid">Navigacijska oznaka</string>
     <string name="osm_terminal">Terminal</string>
     <string name="osm_water_tap">Pipa za vodo</string>
     <string name="osm_water_well">Vodnjak</string>
@@ -552,7 +552,7 @@ Prosimo, da nam še naprej sporočate vse težave, ne glede na to, kako majhne s
     <string name="osm_traffic_cones">Prometni stožci</string>
     <string name="osm_firepit">Kurišče</string>
     <string name="osm_stone">Kamen</string>
-    <string name="osm_surveillance">Video nadzor</string>
+    <string name="osm_surveillance">Videonadzor</string>
     <string name="osm_monitoring_station">Merilna postaja</string>
     <string name="osm_wayside_shrine">Obcestna kapelica</string>
     <string name="osm_wayside_cross">Obcestni križ</string>
@@ -786,7 +786,7 @@ Prosimo, da nam še naprej sporočate vse težave, ne glede na to, kako majhne s
     <string name="osm_chimney_sweeper">Dimnikar</string>
     <string name="osm_stand_builder">Izdelovalec razstavnih stojnic</string>
     <string name="osm_saddler">Sedlar</string>
-    <string name="osm_plumber">Vodovodar</string>
+    <string name="osm_plumber">Vodoinštalater</string>
     <string name="osm_plasterer">Ometač</string>
     <string name="osm_painter">Slikopleskar</string>
     <string name="osm_jeweller">Zlatarska delavnica</string>
@@ -898,7 +898,7 @@ Prosimo, da nam še naprej sporočate vse težave, ne glede na to, kako majhne s
     <string name="osm_paragliding">Vzletišče za jadralno padalstvo</string>
     <string name="osm_parachuting">Območje za padalstvo</string>
     <string name="osm_motocross">Motokros steza</string>
-    <string name="osm_ice_skating">Drsališče na ledu</string>
+    <string name="osm_ice_skating">Ledeno drsališče</string>
     <string name="osm_horse_racing">Hipodrom</string>
     <string name="osm_dog_racing">Steza za pasje dirke</string>
     <string name="osm_climbing">Plezalno območje</string>
@@ -941,7 +941,7 @@ Prosimo, da nam še naprej sporočate vse težave, ne glede na to, kako majhne s
     <string name="osm_lifeguard_place">Mesto reševalca iz vode</string>
     <string name="osm_stonemason">Kamnosek</string>
     <string name="osm_scaffolder">Postavljavec odrov</string>
-    <string name="osm_sailmaker">Jadrar</string>
+    <string name="osm_sailmaker">Izdelovalec jader</string>
     <string name="osm_photographic_laboratory">Fotografski laboratorij</string>
     <string name="osm_photographer">Fotograf</string>
     <string name="osm_insulation">Izolacija</string>
@@ -1159,7 +1159,7 @@ Prosimo, da nam še naprej sporočate vse težave, ne glede na to, kako majhne s
     <string name="osm_dyke">Nasip</string>
     <string name="osm_sump_buster">Ovira za nizka vozila</string>
     <string name="osm_rope">Vrv</string>
-    <string name="osm_debris">Ruševine</string>
+    <string name="osm_debris">Drobir</string>
     <string name="osm_road_works">Cestna dela</string>
     <string name="osm_lock_gate">Zapornica</string>
     <string name="osm_sinkhole">Vrtača</string>
@@ -1206,10 +1206,10 @@ Prosimo, da nam še naprej sporočate vse težave, ne glede na to, kako majhne s
     <string name="tour_continue_hint">zapiranje pojavnega okna in nadaljevanje vadnice</string>
     <string name="voice_cmd_help_response">Razpoložljivi glasovni ukazi:</string>
     <string name="voice_cmd_listening">Poslušam…</string>
-    <string name="voice_cmd_not_recognized">Oprostite, ukaza %1$s ne najdem. Glasovni ukaz %2$s bo prikazal seznam razpoložljivih ukazov.</string>
-    <string name="voice_cmd_list_routes">Prikaži poti</string>
+    <string name="voice_cmd_not_recognized">Oprostite, ukaza %1$s ne najdem. Glasovni ukaz %2$s bo navedel razpoložljive ukaze.</string>
+    <string name="voice_cmd_list_routes">Naštej poti</string>
     <string name="voice_cmd_routes_list">Razpoložljive poti so,</string>
-    <string name="voice_cmd_list_markers">Prikaži oznake</string>
+    <string name="voice_cmd_list_markers">Naštej oznake</string>
     <string name="voice_cmd_markers_list">Razpoložljive oznake so,</string>
     <string name="voice_cmd_no_routes">Nimate shranjenih poti</string>
     <string name="voice_cmd_no_markers">Nimate shranjenih oznak</string>
