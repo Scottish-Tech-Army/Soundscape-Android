@@ -16,7 +16,7 @@ A well-preserved Microsoft baseline. Microsoft's Title Case style («Sinal de
 Áudio», «Ponto de Passagem») is carried through, which is a house style and
 not an error. The hints compose correctly («Toque duas vezes para desativar
 o Sinal de Áudio»), and the Siri phrases (`pt.lproj`) match the help text.
-Questions: `docs/translation-questions/questions-pt.md` (Q1…Q7).
+Questions: `docs/translation-questions/questions-pt.md` (Q1…Q8).
 
 ## Glossary
 
@@ -72,7 +72,8 @@ Nothing yet.
    familiar»). Elsewhere landmark is «Ponto de Referência». Should both become
    «Pontos de Referência» / «ponto de referência»? Both are held unchanged under
    C14 (iOS users have heard Microsoft's wording) until Dave or a reviewer decides.
-7. Anything else.
+7. Help heading `help_basics_direction_heading` «A Direção em Que Está de Frente» sounds awkward. The obvious «Para Onde Está Virado» is masculine (C15). A gender-free title?
+8. Anything else.
 
 ## Provenance
 
@@ -108,3 +109,5 @@ Also changed the same day:
 - `f4fd7a092`: `relative_degrees_direction` is a plural now, and this language's forms differ by angle (C25).
 
 **2026-11-27 — unnamed train/tram line (C30), no speaker involved.** `directions_generic_train` / `directions_generic_tram` named the vehicle; now «linha férrea» / «linha do elétrico», the line, as the English comment asks. Checked against this language's «On %1$s» and «along %1$s» templates (and the grammar markers, where they apply). AI choice, `unconfirmed`.
+
+**2026-12-04 — full review (1697 units), no speaker involved.** 27 flagged, 23 applied in `601dbd639`: missing «a» before distances, «vindo de» in the entrance template, gendered tour wording («guiá-lo», «informa-o»), Brazilian forms («Configurações», «Ateliê», subject «Ele»), and mistranslated OSM types (garages, shed, ridge, roofer, floorer and others). Held: `help_basics_direction_heading` (Q7); `osm_gas` «Posto de gasolina» and `osm_sawmill` «Serraria», which are also used in Portugal; «Aprimoradas» in `help_config_voices_content_ios`, which needs the pt-PT iOS label checked on a device.

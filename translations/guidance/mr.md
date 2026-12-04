@@ -17,7 +17,7 @@ Read with [`_common.md`](_common.md).
 - `confect_name_to` «%2$s कडे जाणारा %1$s» is the model C10 answer.
 - The VoiceOver template «%1$sसाठी डबल टॅप करा» composes correctly.
 
-Questions: `docs/translation-questions/questions-mr.md` (Q1…Q8).
+Questions: `docs/translation-questions/questions-mr.md` (Q1…Q9).
 
 ## Glossary
 
@@ -62,7 +62,8 @@ Nothing yet.
 5. Is «तुम्ही» right?
 6. **The four detail levels** (तपशीलवार / सरलीकृत / आवश्यक / निःशब्द), renamed 2026-09-30 (C22) and retranslated literally: distinct by ear? Better names for the middle two?
 7. **"Ahead" + road name** (`directions_ahead_road`, C24): «%1$s पुढे» since 2026-09-30, name first like «%1$s जवळ» (AI choice; was «पुढे %1$s»). Natural by ear, or heard as "in front of the road"?
-8. Anything else.
+8. **Way descriptions**: `confect_name_to` «%2$s कडे जाणारा %1$s» agrees masculine with %1$s, so a feminine way gives «…कडे जाणारा वाट», which C10 forbids. `confect_name_joins` was changed 2026-12-04 to «%1$s, %2$s आणि %3$s यांच्या दरम्यान» for the same reason (AI choice). Natural by ear? A non-agreeing form for `confect_name_to`?
+9. Anything else.
 
 ## Provenance
 
@@ -91,3 +92,5 @@ Also changed the same day:
 - `c85663f73`: `help_text_remote_control_how` now names the real Around Me button, following the English fix.
 
 **2026-11-27 — unnamed train/tram line (C30), no speaker involved.** `directions_generic_train` / `directions_generic_tram` named the vehicle; now «रेल्वे मार्ग» / «ट्राम मार्ग», the line, as the English comment asks. Checked against this language's «On %1$s» and «along %1$s» templates (and the grammar markers, where they apply). AI choice, `unconfirmed`.
+
+**2026-12-04 — full review (1697 units), no speaker involved.** 17 flagged, all applied in `6eeb98a7c`. The three full-screen map buttons are spoken as labels, so they lost the «-ण्या» hint form; `settings_keep_value` / `settings_use_value` gained it (MR-B1). `confect_name_joins` no longer agrees with the way type (Q8, which also asks about `confect_name_to`). Also «रचना» for a command's shape, and mistranslated or inconsistent OSM types (wreck, contact line, garages, trade shop, lifeguard, «बॉलिंग» and others).
