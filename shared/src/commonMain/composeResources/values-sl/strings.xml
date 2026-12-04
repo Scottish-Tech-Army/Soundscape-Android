@@ -1535,8 +1535,8 @@ Prosimo, da nam še naprej sporočate vse težave, ne glede na to, kako majhne s
     <string name="settings_theme_contrast_medium">Srednji</string>
     <string name="settings_theme_contrast_high">Visok</string>
     <string name="settings_list_item_description">%1$s je izbira %2$s od %3$s</string>
-    <string name="settings_keep_value">obdrži</string>
-    <string name="settings_use_value">uporabi</string>
+    <string name="settings_keep_value">ohranitev</string>
+    <string name="settings_use_value">uporabo</string>
     <string name="street_preview_exit">Izhod iz simulacije lokacije</string>
     <string name="settings_travel_recording">Omogoči snemanje poti</string>
     <string name="settings_travel_recording_description">Hrani zapis o tem, kje ste bili v zadnji uri, da nam pomaga pri raziskovanju težav. Ostane v vašem telefonu, razen če se odločite, da ga priložite, ko se obrnete na podporo.</string>

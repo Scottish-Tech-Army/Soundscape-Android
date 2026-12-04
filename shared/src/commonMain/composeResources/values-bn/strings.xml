@@ -1101,9 +1101,9 @@
     <string name="location_detail_action_preview_hint">এই অবস্থানে প্রিভিউ শুরু করতে</string>
     <string name="location_detail_add_waypoint_existing_hint">আপনার রুট থেকে এই মার্কারটি সরাতে</string>
     <string name="location_detail_add_waypoint_new_hint">এই মার্কারটি আপনার রুটে একটি ওয়েপয়েন্ট হিসেবে যোগ করতে</string>
-    <string name="location_detail_full_screen_hint">মানচিত্রটি পূর্ণ পর্দা করতে</string>
-    <string name="location_detail_exit_full_screen_hint">পূর্ণ পর্দার মানচিত্র থেকে বের হতে</string>
-    <string name="location_detail_full_screen_for_edit_hint">মানচিত্রটি পূর্ণ পর্দা করে মার্কারের অবস্থান সম্পাদনা করতে</string>
+    <string name="location_detail_full_screen_hint">মানচিত্রটি পূর্ণ পর্দা করুন</string>
+    <string name="location_detail_exit_full_screen_hint">পূর্ণ পর্দার মানচিত্র থেকে বের হন</string>
+    <string name="location_detail_full_screen_for_edit_hint">মানচিত্রটি পূর্ণ পর্দা করে মার্কারের অবস্থান সম্পাদনা করুন</string>
     <string name="route_detail_action_start_route">রুট শুরু করুন</string>
     <string name="route_detail_action_stop_route">রুট বন্ধ করুন</string>
     <string name="route_detail_action_edit">রুট সম্পাদনা করুন</string>

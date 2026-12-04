@@ -62,9 +62,9 @@
     <string name="location_detail_action_preview_hint">a începe previzualizarea acestei locații</string>
     <string name="location_detail_add_waypoint_existing_hint">a elimina acest marcaj din rută</string>
     <string name="location_detail_add_waypoint_new_hint">a adăuga acest marcaj ca punct de traseu pe ruta ta</string>
-    <string name="location_detail_full_screen_hint">a afișa harta pe tot ecranul</string>
-    <string name="location_detail_exit_full_screen_hint">a ieși din harta pe tot ecranul</string>
-    <string name="location_detail_full_screen_for_edit_hint">a afișa harta pe tot ecranul și a edita locația marcajului</string>
+    <string name="location_detail_full_screen_hint">Afișează harta pe tot ecranul</string>
+    <string name="location_detail_exit_full_screen_hint">Ieși din harta pe tot ecranul</string>
+    <string name="location_detail_full_screen_for_edit_hint">Afișează harta pe tot ecranul și editează locația marcajului</string>
     <string name="route_detail_action_start_route">Pornește ruta</string>
     <string name="route_detail_action_stop_route">Oprește ruta</string>
     <string name="route_detail_action_edit">Editează ruta</string>
@@ -447,8 +447,8 @@
     <string name="settings_theme_contrast_medium">Mediu</string>
     <string name="settings_theme_contrast_high">Ridicat</string>
     <string name="settings_list_item_description">%1$s este opțiunea %2$s din %3$s</string>
-    <string name="settings_keep_value">păstrează</string>
-    <string name="settings_use_value">folosește</string>
+    <string name="settings_keep_value">a păstra</string>
+    <string name="settings_use_value">a folosi</string>
     <string name="street_preview_exit">Ieși din simularea locației</string>
     <string name="settings_travel_recording">Activează înregistrarea deplasării</string>
     <string name="settings_travel_recording_description">Păstrează o evidență a locurilor pe unde ai fost în ultima oră, ca să ne ajute să investigăm problemele. Rămâne pe telefonul tău, cu excepția cazului în care alegi să o incluzi când contactezi asistența.</string>

@@ -527,8 +527,8 @@
     <string name="settings_theme_contrast_medium">Średni</string>
     <string name="settings_theme_contrast_high">Wysoki</string>
     <string name="settings_list_item_description">%1$s to opcja %2$s z %3$s</string>
-    <string name="settings_keep_value">zachowaj</string>
-    <string name="settings_use_value">użyj</string>
+    <string name="settings_keep_value">zachować</string>
+    <string name="settings_use_value">użyć</string>
     <string name="street_preview_exit">Zakończ podgląd lokalizacji</string>
     <string name="settings_travel_recording">Włącz rejestrowanie podróży</string>
     <string name="settings_travel_recording_description">Zapisuje Twoje przemieszczanie się w ciągu ostatniej godziny, aby pomóc nam badać problemy. Zapis pozostaje w Twoim telefonie, chyba że zdecydujesz się dołączyć go podczas kontaktu z pomocą techniczną.</string>

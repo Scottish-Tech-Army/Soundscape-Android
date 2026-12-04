@@ -1527,8 +1527,8 @@ Silakan terus laporkan masalah apa pun, sekecil apa pun itu, melalui “Hubungi 
     <string name="settings_theme_contrast_medium">Sedang</string>
     <string name="settings_theme_contrast_high">Tinggi</string>
     <string name="settings_list_item_description">%1$s adalah pilihan %2$s dari %3$s</string>
-    <string name="settings_keep_value">pertahankan</string>
-    <string name="settings_use_value">gunakan</string>
+    <string name="settings_keep_value">mempertahankan</string>
+    <string name="settings_use_value">menggunakan</string>
     <string name="street_preview_exit">Keluar dari simulasi lokasi</string>
     <string name="settings_travel_recording">Aktifkan perekaman perjalanan</string>
     <string name="settings_travel_recording_description">Menyimpan catatan tempat yang Anda kunjungi selama satu jam terakhir, untuk membantu kami menyelidiki masalah. Catatan ini tetap di ponsel Anda kecuali Anda memilih untuk menyertakannya saat menghubungi dukungan.</string>

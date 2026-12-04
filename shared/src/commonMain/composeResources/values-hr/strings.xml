@@ -809,9 +809,9 @@
     <string name="location_detail_action_preview_hint">započeli pregled na ovoj lokaciji</string>
     <string name="location_detail_add_waypoint_existing_hint">uklonili ovu oznaku iz svoje rute</string>
     <string name="location_detail_add_waypoint_new_hint">dodali ovu oznaku kao putnu točku na svojoj ruti</string>
-    <string name="location_detail_full_screen_hint">prikazali kartu preko cijelog zaslona</string>
-    <string name="location_detail_exit_full_screen_hint">izašli iz karte preko cijelog zaslona</string>
-    <string name="location_detail_full_screen_for_edit_hint">prikazali kartu preko cijelog zaslona i uredili lokaciju oznake</string>
+    <string name="location_detail_full_screen_hint">Prikaz karte preko cijelog zaslona</string>
+    <string name="location_detail_exit_full_screen_hint">Izlaz iz karte preko cijelog zaslona</string>
+    <string name="location_detail_full_screen_for_edit_hint">Prikaz karte preko cijelog zaslona i uređivanje lokacije oznake</string>
     <string name="route_detail_action_start_route">Pokreni rutu</string>
     <string name="route_detail_action_stop_route">Zaustavi rutu</string>
     <string name="route_detail_action_edit">Uredi rutu</string>
@@ -1322,8 +1322,8 @@
     <string name="settings_theme_contrast_medium">Srednji</string>
     <string name="settings_theme_contrast_high">Visok</string>
     <string name="settings_list_item_description">%1$s je izbor %2$s od %3$s</string>
-    <string name="settings_keep_value">zadrži</string>
-    <string name="settings_use_value">koristi</string>
+    <string name="settings_keep_value">zadržali</string>
+    <string name="settings_use_value">koristili</string>
     <string name="street_preview_exit">Izađi iz simulacije lokacije</string>
     <string name="settings_travel_recording">Omogući snimanje putovanja</string>
     <string name="settings_travel_recording_description">Čuva zapis o tome gdje ste bili tijekom posljednjeg sata kako bi nam pomogao istražiti probleme. Ostaje na vašem telefonu, osim ako ga odlučite priložiti kada kontaktirate podršku.</string>
