@@ -76,7 +76,7 @@
     <string name="osm_building">इमारत</string>
     <string name="osm_winery">वाइनरी</string>
     <string name="osm_tiler">टाइल बसवणारा</string>
-    <string name="osm_chimney_sweeper">चिमणी साफ करणारा</string>
+    <string name="osm_chimney_sweeper">धुराडे साफ करणारा</string>
     <string name="osm_stand_builder">प्रदर्शन स्टॉल बांधणारा</string>
     <string name="osm_saddler">खोगीर कारागीर</string>
     <string name="osm_plumber">प्लंबर</string>
@@ -153,7 +153,7 @@
     <string name="osm_accountant">लेखापाल</string>
     <string name="osm_bunker_silo">बंकर सायलो</string>
     <string name="osm_hackerspace">हॅकरस्पेस</string>
-    <string name="osm_lifeguard_base">लाइफगार्ड तळ</string>
+    <string name="osm_lifeguard_base">जीवरक्षक तळ</string>
     <string name="osm_roofer">छप्पर कारागीर</string>
     <string name="osm_rigger">रिगिंग कारागीर</string>
     <string name="osm_parquet_layer">पारकेट फ्लोअरिंग कारागीर</string>
@@ -315,7 +315,7 @@
     <string name="osm_crane">क्रेन</string>
     <string name="osm_rune_stone">रून शिळा</string>
     <string name="osm_milestone">मैलाचा दगड</string>
-    <string name="osm_lifeguard_platform">जीवरक्षक व्यासपीठ</string>
+    <string name="osm_lifeguard_platform">जीवरक्षक मचाण</string>
     <string name="osm_water_tank">पाण्याची टाकी</string>
     <string name="osm_sty">डुकरांचा गोठा</string>
     <string name="osm_navigationaid">नौवहन साधन</string>
@@ -344,7 +344,7 @@
     <string name="osm_tomb">कबर</string>
     <string name="osm_traffic_signals">वाहतूक सिग्नल</string>
     <string name="osm_hut">झोपडी</string>
-    <string name="osm_static_caravan">स्थिर कॅरव्हॅन</string>
+    <string name="osm_static_caravan">स्थिर कॅराव्हॅन</string>
     <string name="osm_bollard">अडथळा खांब</string>
     <string name="osm_block">ठोकळा</string>
     <string name="osm_waste_disposal">कचरा विल्हेवाट</string>
@@ -357,7 +357,7 @@
     <string name="osm_vacuum_cleaner">व्हॅक्यूम क्लीनर दुकान</string>
     <string name="osm_mobile_phone">मोबाईल फोन दुकान</string>
     <string name="osm_carpet">गालिचा दुकान</string>
-    <string name="osm_trade">व्यापारी दुकान</string>
+    <string name="osm_trade">बांधकाम साहित्य दुकान</string>
     <string name="osm_garden_centre">बागकाम केंद्र</string>
     <string name="osm_florist">फुलांचे दुकान</string>
     <string name="osm_fireplace">शेगडी</string>
@@ -401,7 +401,7 @@
     <string name="osm_biergarten">बिअर गार्डन</string>
     <string name="osm_running">धावण्याचा मार्ग</string>
     <string name="osm_glaziery">काच दुकान</string>
-    <string name="osm_garages">गॅरेज</string>
+    <string name="osm_garages">गॅरेजची रांग</string>
     <string name="osm_retail">किरकोळ दुकान</string>
     <string name="osm_hotel">हॉटेल</string>
     <string name="osm_camp_site">शिबिर स्थळ</string>
@@ -442,12 +442,12 @@
     <string name="osm_cycling">सायकलिंग</string>
     <string name="osm_curling">कर्लिंग</string>
     <string name="osm_cricket_nets">क्रिकेट नेट्स</string>
-    <string name="osm_cliff_diving">कडा डायव्हिंग</string>
+    <string name="osm_cliff_diving">कड्यावरून डायव्हिंग</string>
     <string name="osm_boules">बूल्स</string>
     <string name="osm_bobsleigh">बॉबस्ले</string>
     <string name="osm_baseball">बेसबॉल</string>
     <string name="osm_aikido">ऐकिडो</string>
-    <string name="osm_10pin">टेनपिन बोलिंग</string>
+    <string name="osm_10pin">टेनपिन बॉलिंग</string>
     <string name="osm_weapons">शस्त्रास्त्र दुकान</string>
     <string name="osm_pet">पाळीव प्राणी दुकान</string>
     <string name="osm_money_lender">सावकार</string>
@@ -575,7 +575,7 @@
     <string name="osm_gasometer">गॅस साठवण टाकी</string>
     <string name="osm_water_park">वॉटर पार्क</string>
     <string name="osm_bandstand">बँडस्टँड</string>
-    <string name="osm_wreck">भंगार</string>
+    <string name="osm_wreck">जहाजाचे अवशेष</string>
     <string name="osm_pillory">शिक्षा स्तंभ</string>
     <string name="osm_monastery">मठ</string>
     <string name="osm_locomotive">रेल्वे इंजिन</string>
@@ -684,7 +684,7 @@
     <string name="osm_ambulance_station">रुग्णवाहिका केंद्र</string>
     <string name="osm_spikes">काटेरी अडथळा</string>
     <string name="osm_generic_hazard">सर्वसाधारण धोका</string>
-    <string name="osm_contact_line">संपर्क तार</string>
+    <string name="osm_contact_line">ओव्हरहेड विद्युत तार</string>
     <string name="osm_danger_area">धोकादायक क्षेत्र</string>
     <string name="osm_chain">साखळी अडथळा</string>
     <string name="osm_parking_space">पार्किंग जागा</string>
@@ -810,8 +810,8 @@
     <string name="settings_theme_contrast_medium">मध्यम</string>
     <string name="settings_theme_contrast_high">उच्च</string>
     <string name="settings_list_item_description">%1$s हा %3$s पैकी %2$s क्रमांकाचा पर्याय आहे</string>
-    <string name="settings_keep_value">ठेवा</string>
-    <string name="settings_use_value">वापरा</string>
+    <string name="settings_keep_value">ठेवण्या</string>
+    <string name="settings_use_value">वापरण्या</string>
     <string name="street_preview_exit">स्थान सिम्युलेशनमधून बाहेर पडा</string>
     <string name="settings_travel_recording">प्रवासाचे रेकॉर्डिंग सक्षम करा</string>
     <string name="settings_travel_recording_description">गेल्या एका तासात तुम्ही कुठे कुठे होता याची नोंद ठेवते, जेणेकरून आम्हाला समस्यांचा तपास करण्यास मदत होईल. सपोर्टशी संपर्क साधताना तुम्ही ती जोडण्याचे निवडल्याशिवाय ती तुमच्या फोनवरच राहते.</string>
@@ -838,7 +838,7 @@
     <string name="settings_search_results_language_description">तुम्ही ऑनलाइन शोधाला निकालाची स्थानिक भाषा वापरू देऊ शकता, किंवा इंग्रजी, फ्रेंच किंवा जर्मनमध्ये निकाल देण्यासाठी सक्ती करू शकता.</string>
     <string name="confect_name_to_via">%3$s मार्गे %2$s कडे जाणारा %1$s</string>
     <string name="confect_name_to">%2$s कडे जाणारा %1$s</string>
-    <string name="confect_name_joins">%2$s आणि %3$s यांना जोडणारा %1$s</string>
+    <string name="confect_name_joins">%1$s, %2$s आणि %3$s यांच्या दरम्यान</string>
     <string name="confect_name_via">%2$s मार्गे %1$s</string>
     <string name="confect_name_pavement_next_to">%1$s च्या शेजारील पदपथ</string>
     <string name="confect_name_pavement">पदपथ</string>
@@ -1116,9 +1116,9 @@
     <string name="location_detail_action_preview_hint">या ठिकाणी पूर्वावलोकन सुरू करण्या</string>
     <string name="location_detail_add_waypoint_existing_hint">हा मार्कर तुमच्या मार्गातून काढून टाकण्या</string>
     <string name="location_detail_add_waypoint_new_hint">हा मार्कर तुमच्या मार्गावर मार्ग बिंदू म्हणून जोडण्या</string>
-    <string name="location_detail_full_screen_hint">नकाशा पूर्णस्क्रीन करण्या</string>
-    <string name="location_detail_exit_full_screen_hint">पूर्णस्क्रीन नकाशामधून बाहेर पडण्या</string>
-    <string name="location_detail_full_screen_for_edit_hint">नकाशा पूर्णस्क्रीन करून मार्करचे स्थान संपादित करण्या</string>
+    <string name="location_detail_full_screen_hint">नकाशा पूर्णस्क्रीन करा</string>
+    <string name="location_detail_exit_full_screen_hint">पूर्णस्क्रीन नकाशामधून बाहेर पडा</string>
+    <string name="location_detail_full_screen_for_edit_hint">नकाशा पूर्णस्क्रीन करून मार्करचे स्थान संपादित करा</string>
     <string name="route_detail_action_start_route">मार्ग सुरू करा</string>
     <string name="route_detail_action_stop_route">मार्ग थांबवा</string>
     <string name="route_detail_action_edit">मार्ग संपादित करा</string>
@@ -1590,7 +1590,7 @@
     <string name="help_assistant_notes_heading">माहीत असावे असे</string>
     <string name="help_text_assistant_what_ios">iPhone वर तुम्ही फोनला हात न लावता Siri ला Soundscape मध्ये कामे करायला सांगू शकता. उदाहरणार्थ, ध्वनी सूचना ऐकणे, मार्ग सुरू करणे किंवा एखाद्या मार्करवर बीकन सेट करणे.\n\nSoundscape स्वतःच्या आवाजात, नेहमीच्या ध्वनी सूचना आणि बीकनच्या आवाजांसह उत्तर देते. त्यामुळे प्रत्येक आवाज अजूनही ठिकाणाच्या दिशेने ऐकू येतो.</string>
     <string name="help_text_assistant_when">फोन खिशात असताना किंवा तुमचे हात भरलेले असताना व्हॉइस आदेश वापरा. Soundscape पार्श्वभूमीत असताना आणि फोन लॉक असतानाही ते काम करतात. ध्वनी सूचना मागितल्याने अॅप उघडत नाही.\n\nऐकण्याचे काम Siri करते, Soundscape नाही. त्यामुळे Soundscape कधीही तुमचा मायक्रोफोन वापरत नाही, आणि तुमच्या Bluetooth हेडफोनचा उच्च दर्जाचा आवाज टिकून राहतो.</string>
-    <string name="help_text_assistant_how_ios">प्रत्येक आदेशाचा आकार सारखाच असतो: *“Soundscape”*, नंतर एक गट, नंतर तुमची निवड. उदाहरणार्थ, *“Soundscape surroundings around me”*.\n\nतुम्ही गटानंतर थांबूही शकता, आणि Siri तुम्हाला कोणती निवड हवी ते विचारते. त्यामुळे प्रत्येक गट बोलक्या मेनूसारखा काम करतो. लक्षात ठेवायला फक्त सात गट आहेत.</string>
+    <string name="help_text_assistant_how_ios">प्रत्येक आदेशाची रचना सारखीच असते: *“Soundscape”*, नंतर एक गट, नंतर तुमची निवड. उदाहरणार्थ, *“Soundscape surroundings around me”*.\n\nतुम्ही गटानंतर थांबूही शकता, आणि Siri तुम्हाला कोणती निवड हवी ते विचारते. त्यामुळे प्रत्येक गट बोलक्या मेनूसारखा काम करतो. लक्षात ठेवायला फक्त सात गट आहेत.</string>
     <string name="help_text_assistant_commands_ios">*“Soundscape surroundings”* — नंतर *माझे स्थान*, *माझ्याभोवती*, *माझ्यापुढे*, *जवळचे मार्कर*, *बीकनची ध्वनी सूचना द्या* किंवा *बीकनची माहिती*.\n\n*“Soundscape route”* — नंतर *पुढील मार्ग बिंदू*, *मागील मार्ग बिंदू*, *बीकन म्यूट करा* किंवा *थांबवा*.\n\n*“Soundscape start route”* — नंतर तुमच्या एखाद्या मार्गाचे नाव.\n\n*“Soundscape beacon”* — नंतर तुमच्या एखाद्या मार्करचे नाव.\n\n*“Soundscape stop beacon”*.\n\n*“Soundscape detail”* — नंतर *निःशब्द*, *आवश्यक*, *सरलीकृत* किंवा *तपशीलवार*. *निःशब्द* स्वयंचलित ध्वनी सूचना बंद करते.\n\n*“Soundscape list”* — नंतर *मार्ग*, *मार्कर* किंवा *आदेश*. *आदेश* ही यादी तुम्हाला वाचून दाखवते.</string>
     <string name="help_text_assistant_notes_ios">हे आदेश Shortcuts ॲपमध्ये आणि iOS च्या Settings ॲपमध्ये *Siri* खाली देखील दिसतात. तिथे तुम्ही संपूर्ण यादी पाहू शकता आणि कोणत्याही आदेशासाठी तुमचे स्वतःचे शब्द जोडू शकता.</string>
     <string name="action_route_started">%1$s सुरू करत आहे</string>
