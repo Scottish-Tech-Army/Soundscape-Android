@@ -71,7 +71,7 @@ Nothing yet.
 2. «%2$s へ続く%1$s» for "path to Moor Road"? (JA-G1)
 3. Waypoint: «ウェイポイント» or «経由地»?
 4. Do the four levels 詳細 / 簡略 / 基本 / 無音 work by ear? Renamed 2026-09-30 (C22); better names for the middle two?
-5. Siri phrases «Soundscape 周辺 / ルート / ビーコン…»: natural to say?
+5. Siri phrases «Soundscape 周辺 / ルート / ビーコン…»: natural to say? `siri_short_detail` «詳細» sets the detail level but is also the Detailed level's name: «詳細度»? (held by the 2026-12-04 review; changing it means re-running `scripts/generate-ios-siri-strings.py`)
 6. Is the です/ます register right?
 7. Beacon «音声ビーコン»: natural? (AI-only term, asked for confirmation)
 8. **"Ahead" + road name** (`directions_ahead_road`, C24): «前方に%1$s» since 2026-09-30 (AI choice; was «前方 %1$s» with no particle). Natural, or «%1$sが前方に» / «この先 %1$s»?
@@ -110,3 +110,5 @@ Most serious fixed:
 Held for a person: `confect_name_to` (reviewer: Candidate); `terms_of_use_message` (legal text).
 
 **2026-11-27 — unnamed train/tram line (C30), left for a speaker.** `directions_generic_train` / `directions_generic_tram` still name the vehicle: «電車 にいます» (on the train) reads naturally; naming the line («線路 にいます») would sound like standing on the tracks. Left as it is.
+
+**2026-12-04 — full review (1697 units), no speaker involved.** 31 flagged, 30 applied in `bc7986467`. Fourteen OSM names carried a bracketed gloss the screen reader reads aloud («診療所（一般開業医）», «スパイク（タイヤを損傷する装置）»…); each is one name now. Place types that were wrong or shared a word: trade shop «一般商店» → «建材・工具店», garages «自動車整備工場» (= car repair) → «車庫», cabin/hut both «小屋» → cabin «キャビン», highway/trunk both «幹線道路» → highway «主要道路», chemist/pharmacy both «薬局» → chemist «ドラッグストア», track «トラック» (heard as truck) → «競技用トラック», pavilion → «クラブハウス», lift gate → «遮断機», telephone → «公衆電話», shelter → «屋根付き休憩所», shared space → «歩車共存道路». Three help/FAQ texts said «水平にも持って» → «さらに…水平に持って». iOS calls Enhanced voices «拡張» (applelocalization.com, iOS 26), now in `help_config_voices_content_ios`. Restored the *…* emphasis in `terms_of_use_message`; `tour_start_beacon` lost stray spaces. All AI choices, `unconfirmed`. Held: `siri_short_detail` (Q5).
