@@ -24,7 +24,7 @@ Read with [`_common.md`](_common.md).
 - The Siri phrases (`ko.lproj`) match the help text.
 
 The questions are confirmation, not repair. Questions:
-`docs/translation-questions/questions-ko.md` (Q1…Q10).
+`docs/translation-questions/questions-ko.md` (Q1…Q11).
 
 ## Glossary
 
@@ -70,9 +70,10 @@ Nothing yet.
 5. Register: is 합니다체 right?
 6. Screen reader hints: is «두 번 탭하여 오디오 비콘 음소거하기» natural, and what does Android TalkBack say around the hint? (KO-B1)
 7. **The four detail levels** (상세 / 간소화 / 핵심 / 무음), renamed 2026-09-30 (C22) and retranslated literally: distinct by ear? Better names for the middle two?
-8. `help_config_voices_content_ios`: iOS calls Enhanced voices «고품질», not «고급»? Check on a Korean iPhone. (all-language review 2026-09-30)
+8. Path `osm_path` «소로»: a written-style word, hard to catch by ear? It must stay distinct from «보행로» (`osm_walking_path`) and «경로» (routes). (held by the 2026-12-04 review)
 9. **"Ahead" + road name** (`directions_ahead_road`, C24): «앞쪽에 %1$s» since 2026-09-30 (AI choice; was «앞쪽 %1$s» with no particle). Natural, or «%1$s이(가) 앞에 있습니다»?
-10. Anything else.
+10. `directions_on_road_at_junction` «%1$s에 있음, %2$s» drops the "at": understood? «%2$s에» would put the particle on the junction's place name when it has one. (held by the 2026-12-04 review)
+11. Anything else.
 
 ## Provenance
 
@@ -91,3 +92,5 @@ Most serious fixed:
 Held for a person: `help_config_voices_content_ios` (reviewer: on a device).
 
 **2026-11-27 — unnamed train/tram line (C30), left for a speaker.** `directions_generic_train` / `directions_generic_tram` still name the vehicle: «기차에 있음» (on the train) reads naturally; naming the line would sound like being on the tracks. Left as it is.
+
+**2026-12-04 — full review (1697 units), no speaker involved.** 30 flagged, 28 applied in `228eda821`. Ten "Double tap to" hints (marker/route name and description fields, the four sort actions, two search buttons) lacked the -기 form (KO-B1). `settings_relative_directions_clockface` «시계 방향» means clockwise → «몇 시 방향»; the getting-started titles read as "start route/marker" → «…사용 시작하기»; two beacon voice commands said «에서» (from) → «에». `universal_links_marker_share_message` had a literal «을(를)» that the share path never resolves (`SharedNavGraph.kt` uses `stringResource` only) → «%2$s 링크를». **Settled former Q8:** iOS calls Enhanced voices «고품질» (applelocalization.com, iOS 26, `AccessibilitySettings.bundle` key `ENHANCED`), now in `help_config_voices_content_ios`. OSM: trade shop «잡화점» → «건축자재 판매점», tax office «세무서» → «세무사무소», apartment (a unit) → «아파트 세대», dock (same word as pier) → «선착장», wreck (sounded like debris) → «난파선», free flight → «활공장». «휴대전화» → «휴대폰» in two strings like the other 36; English "library"/"license" in two credits. All AI choices, `unconfirmed`. Held: `osm_path` (Q8), `directions_on_road_at_junction` (Q10).
