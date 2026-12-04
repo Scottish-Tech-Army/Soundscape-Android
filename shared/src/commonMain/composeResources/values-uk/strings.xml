@@ -98,11 +98,11 @@
     <string name="search_choose_destination">Виберіть місце призначення</string>
     <string name="search_use_current_location">Поточне місцезнаходження</string>
     <string name="search_nearby_screen_title">Місця поблизу</string>
-    <string name="search_view_markers">Мітки та Маршрути</string>
+    <string name="search_view_markers">Мітки та маршрути</string>
     <string name="search_button_markers_only_accessibility_hint">вибрати або редагувати збережені мітки</string>
     <string name="search_button_routes_accessibility_hint">вибрати, запустити або редагувати збережені маршрути</string>
     <string name="search_button_nearby_accessibility_hint">переглянути найближчі ресторани, зупинки громадського транспорту та інше</string>
-    <string name="search_button_current_location_accessibility_hint">переглянути, позначити або поділитися своїм поточним місцезнаходженням з другом</string>
+    <string name="search_button_current_location_accessibility_hint">переглянути чи позначити своє поточне місцезнаходження або поділитися ним з другом</string>
     <string name="filter_all">Всі місця</string>
     <string name="filter_transit">Громадський транспорт</string>
     <string name="filter_food_drink">Їжа та напої</string>
@@ -243,7 +243,7 @@
     <string name="help_basics_intro">Soundscape описує світ навколо вас за допомогою звуку. Кожне місце ви чуєте з того боку, де воно розташоване. Так ви дізнаєтеся не лише що є навколо, а й де воно.</string>
     <string name="help_basics_callouts">Поки ви йдете, Soundscape оголошує вулиці, перехрестя та місця поблизу. Вам нічого не потрібно робити. Див. сторінку довідки *Автоматичні оголошення*.</string>
     <string name="help_basics_buttons">Чотири кнопки внизу головного екрана описують ваше оточення, коли ви про це просите. Це *Моє місцезнаходження*, *Навколо мене*, *Попереду мене* та *Мітки поблизу*.</string>
-    <string name="help_basics_beacon">Звуковий маячок — це звук, який лунає з боку вибраного вами місця. Він показує, де розташоване місце, а як туди дістатися, вирішуєте ви. Див. сторінку довідки *Звуковий маячок*.</string>
+    <string name="help_basics_beacon">Звуковий маячок — це звук, який лунає з боку вибраного вами місця. Він підказує, де розташоване місце, а як туди дістатися, вирішуєте ви. Див. сторінку довідки *Звуковий маячок*.</string>
     <string name="help_basics_direction_heading">У який бік ви стоїте обличчям</string>
     <string name="help_basics_direction">Поки ви йдете, Soundscape використовує напрямок вашого руху. Тому телефон може лежати в кишені чи сумці. Коли ви стоїте на місці, спрямуйте верхній край телефона в той бік, куди ви стоїте обличчям. Тоді Soundscape використовує телефон як компас. Якщо телефон заблоковано або Soundscape не на екрані, тримайте телефон ще й горизонтально.</string>
     <string name="help_basics_headphones_heading">Навушники</string>
@@ -517,7 +517,7 @@
     <string name="settings_theme_contrast_medium">Середня</string>
     <string name="settings_theme_contrast_high">Висока</string>
     <string name="settings_list_item_description">%1$s, варіант %2$s з %3$s</string>
-    <string name="settings_keep_value">зберігати</string>
+    <string name="settings_keep_value">залишити</string>
     <string name="settings_use_value">використовувати</string>
     <string name="street_preview_exit">Вийти з режиму симуляції місцезнаходження</string>
     <string name="settings_travel_recording">Увімкнути запис подорожі</string>
@@ -620,7 +620,7 @@
     <string name="osm_school">Школа</string>
     <string name="osm_roof">Дах</string>
     <string name="osm_convenience">Магазин товарів першої необхідності</string>
-    <string name="osm_lift_gate">Підйомні ворота</string>
+    <string name="osm_lift_gate">Шлагбаум</string>
     <string name="osm_toilets">Туалети</string>
     <string name="osm_parking">Парковка</string>
     <string name="osm_taxi">Стоянка таксі</string>
@@ -699,7 +699,7 @@
     <string name="osm_vacuum_cleaner">Магазин пилососів</string>
     <string name="osm_mobile_phone">Магазин мобільних телефонів</string>
     <string name="osm_carpet">Магазин килимів</string>
-    <string name="osm_trade">Торговий магазин</string>
+    <string name="osm_trade">Будівельна база</string>
     <string name="osm_garden_centre">Садовий центр</string>
     <string name="osm_florist">Квітковий магазин</string>
     <string name="osm_fireplace">Камін</string>
@@ -743,7 +743,7 @@
     <string name="osm_biergarten">Пивний сад</string>
     <string name="osm_running">Бігова доріжка</string>
     <string name="osm_glaziery">Склярна майстерня</string>
-    <string name="osm_garages">Гаражі (автомайстерні)</string>
+    <string name="osm_garages">Гаражі</string>
     <string name="osm_retail">Роздрібний магазин</string>
     <string name="osm_hotel">Готель</string>
     <string name="osm_camp_site">Кемпінг</string>
@@ -822,7 +822,7 @@
     <string name="osm_advertising_agency">Рекламне агентство</string>
     <string name="osm_summer_camp">Літній табір</string>
     <string name="osm_dance">Танцювальна студія</string>
-    <string name="osm_amusement_arcade">Ігрова аркада</string>
+    <string name="osm_amusement_arcade">Зал ігрових автоматів</string>
     <string name="osm_adult_gaming_centre">Гральний центр для дорослих</string>
     <string name="osm_window_construction">Віконна майстерня</string>
     <string name="osm_upholsterer">Майстер з оббивки меблів</string>
@@ -890,7 +890,7 @@
     <string name="osm_interior_decoration">Магазин декору</string>
     <string name="osm_houseware">Магазин господарських товарів</string>
     <string name="osm_erotic">Магазин для дорослих</string>
-    <string name="osm_beauty">Косметичний магазин</string>
+    <string name="osm_beauty">Салон краси</string>
     <string name="osm_wine">Винний магазин</string>
     <string name="osm_dairy">Молочний магазин</string>
     <string name="osm_cheese">Магазин сирів</string>
@@ -923,7 +923,7 @@
     <string name="osm_beekeeper">Пасічник</string>
     <string name="osm_public">Громадський об'єкт</string>
     <string name="osm_dormitory">Гуртожиток</string>
-    <string name="osm_apartments">Квартири</string>
+    <string name="osm_apartments">Багатоквартирний будинок</string>
     <string name="osm_internet_cafe">Інтернет-кафе</string>
     <string name="osm_shoe_shop">Магазин взуття</string>
     <string name="osm_generic_shop">Магазин</string>
@@ -957,7 +957,7 @@
     <string name="osm_9pin">9-кегельний боулінг</string>
     <string name="osm_vacant">Порожнє приміщення</string>
     <string name="osm_lottery">Пункт продажу лотерей</string>
-    <string name="osm_trophy">Магазин трофеїв</string>
+    <string name="osm_trophy">Магазин кубків і нагород</string>
     <string name="osm_music">Музичний магазин</string>
     <string name="osm_games">Магазин ігор</string>
     <string name="osm_tyres">Магазин шин</string>
@@ -974,7 +974,7 @@
     <string name="osm_doityourself">Магазин товарів для дому та ремонту</string>
     <string name="osm_bathroom_furnishing">Магазин сантехніки</string>
     <string name="osm_medical_supply">Магазин медичних товарів</string>
-    <string name="osm_variety_store">Універсальний магазин</string>
+    <string name="osm_variety_store">Магазин недорогих товарів</string>
     <string name="osm_second_hand">Магазин уживаних речей</string>
     <string name="osm_charity">Благодійний магазин</string>
     <string name="osm_fashion">Магазин моди</string>
@@ -982,11 +982,11 @@
     <string name="osm_clothes">Магазин одягу</string>
     <string name="osm_butcher">М'ясний магазин</string>
     <string name="osm_water_utility">Підприємство водопостачання</string>
-    <string name="osm_realtor">Агент з нерухомості (рієлтор)</string>
+    <string name="osm_realtor">Агентство нерухомості</string>
     <string name="osm_company">Компанія</string>
     <string name="osm_accountant">Бухгалтер</string>
-    <string name="osm_bunker_silo">Бункерний силос</string>
-    <string name="osm_hackerspace">Хакерспейс (технічний простір)</string>
+    <string name="osm_bunker_silo">Силосна траншея</string>
+    <string name="osm_hackerspace">Хакерспейс</string>
     <string name="osm_lifeguard_base">База рятувальників</string>
     <string name="osm_roofer">Покрівельник</string>
     <string name="osm_rigger">Такелажник</string>
@@ -1010,7 +1010,7 @@
     <string name="osm_farm">Ферма</string>
     <string name="osm_bicycle">Магазин велосипедів</string>
     <string name="osm_tailor">Кравець</string>
-    <string name="osm_locksmith">Майстер з замків і ключів</string>
+    <string name="osm_locksmith">Майстер із замків і ключів</string>
     <string name="osm_industrial">Промислова зона</string>
     <string name="osm_wilderness_hut">Притулок у дикій місцевості</string>
     <string name="osm_hostel">Хостел</string>
@@ -1019,11 +1019,11 @@
     <string name="osm_taekwondo">Клуб тхеквондо</string>
     <string name="osm_swimming">Басейн</string>
     <string name="osm_surfing">Місце для серфінгу</string>
-    <string name="osm_skating">Каток (льодовий або роликовий)</string>
+    <string name="osm_skating">Каток</string>
     <string name="osm_racquet">Корт для ракеткових видів спорту</string>
-    <string name="osm_pelota">Корт для пелоти (баскська гра)</string>
+    <string name="osm_pelota">Корт для пелоти</string>
     <string name="osm_paragliding">Місце для парапланеризму</string>
-    <string name="osm_parachuting">Місце для стрибків із парашутом (дропзона)</string>
+    <string name="osm_parachuting">Місце для стрибків із парашутом</string>
     <string name="osm_motocross">Траса для мотокросу</string>
     <string name="osm_ice_skating">Льодовий каток</string>
     <string name="osm_horse_racing">Траса для кінних перегонів</string>
@@ -1073,7 +1073,7 @@
     <string name="osm_photographer">Фотограф</string>
     <string name="osm_insulation">Ізоляція</string>
     <string name="osm_electrician">Електрик</string>
-    <string name="osm_dressmaker">Кравець</string>
+    <string name="osm_dressmaker">Швачка</string>
     <string name="osm_caterer">Кейтерер</string>
     <string name="osm_terrace">Тераса</string>
     <string name="osm_toy_shop">Магазин іграшок</string>
@@ -1171,7 +1171,7 @@
     <string name="osm_marketplace">Ринок</string>
     <string name="osm_fire_station">Пожежна станція</string>
     <string name="osm_ruins">Руїни</string>
-    <string name="osm_weir">Гребля</string>
+    <string name="osm_weir">Водозлив</string>
     <string name="osm_museum">Музей</string>
     <string name="osm_mall">Торговий центр</string>
     <string name="osm_volcano">Вулкан</string>
@@ -1236,10 +1236,10 @@
     <string name="osm_pharmacy">Аптека</string>
     <string name="osm_kneipp_water_cure">Кнайпова водна терапія</string>
     <string name="osm_food_court">Фудкорт</string>
-    <string name="osm_chemist">Аптека</string>
+    <string name="osm_chemist">Магазин косметики та побутової хімії</string>
     <string name="osm_checkpoint">Контрольний пункт</string>
     <string name="osm_dog_park">Парк для собак</string>
-    <string name="osm_kissing_gate">Хвіртка (пішохідна)</string>
+    <string name="osm_kissing_gate">Пішохідна хвіртка</string>
     <string name="osm_car_rental">Прокат автомобілів</string>
     <string name="osm_pedestrianised_area">Пішохідна зона</string>
     <string name="osm_escalator">Ескалатор</string>
@@ -1383,7 +1383,7 @@
     <string name="menu_no_routes">Немає збережених маршрутів</string>
     <string name="menu_main_menu">Головне меню</string>
     <string name="first_launch_permissions_record_audio">Запис аудіо</string>
-    <string name="first_launch_permissions_required_for_voice_control">Цей дозвіл необов'язковий, але потрібен, якщо ви хочете використовувати голосові команди для керування додатком</string>
+    <string name="first_launch_permissions_required_for_voice_control">Цей дозвіл необов'язковий, але потрібен, якщо ви хочете використовувати голосові команди для керування програмою</string>
     <string name="first_launch_permissions_physical_activity">Фізична активність</string>
     <string name="first_launch_permissions_physical_activity_disclosure">Обов’язково. Soundscape використовує крокомір телефона, щоб розуміти, коли ви йдете пішки, наприклад коли ви вийшли з транспорту або зупинилися. Дані про ваші кроки залишаються на телефоні.</string>
     <string name="menu_media_controls">Керування медіа</string>
@@ -1465,9 +1465,9 @@
     <string name="settings_expanded">Розгорнуто</string>
     <string name="ui_grant_permission">Надати дозвіл</string>
     <string name="copyright_notices">Soundscape спирається на ці чудові сторонні бібліотеки та дані. Натисніть на посилання, щоб переглянути їхні ліцензії:</string>
-    <string name="osm_copyright">[©OpenStreetMap contributors](https://www.openstreetmap.org/copyright) надають усі геодані для картографії та аудіо, що використовуються у Soundscape.</string>
+    <string name="osm_copyright">[©Учасники OpenStreetMap](https://www.openstreetmap.org/copyright) надають усі геодані для картографії та аудіо, що використовуються у Soundscape.</string>
     <string name="openmaptiles_copyright">[©OpenMapTiles](https://github.com/openmaptiles/openmaptiles/blob/master/LICENSE.md) використовується для генерації картографічних плиток, які ми використовуємо.</string>
-    <string name="steam_copyright">[Steam Audio library ©Valve Corporation](https://github.com/ValveSoftware/steam-audio) використовується для генерації 3D‑аудіо і надається для використання відповідно до [ліцензії Apache 2.0](https://github.com/ValveSoftware/steam-audio/blob/master/LICENSE.md).</string>
+    <string name="steam_copyright">[Бібліотека Steam Audio ©Valve Corporation](https://github.com/ValveSoftware/steam-audio) використовується для генерації 3D‑аудіо і надається для використання відповідно до [ліцензії Apache 2.0](https://github.com/ValveSoftware/steam-audio/blob/master/LICENSE.md).</string>
     <string name="trademark_disclaimer">Усі назви сторонніх продуктів, компаній та логотипи є торговельними марками або зареєстрованими торговельними марками й належать їхнім відповідним правовласникам.</string>
     <string name="loading_indicator_content_description">Завантаження</string>
     <string name="offline_maps_extract_damaged">Пошкоджено — видаліть і завантажте знову</string>
@@ -1543,7 +1543,7 @@
         <item quantity="many">%1$s терабайтів</item>
         <item quantity="other">%1$s терабайтів</item>
     </plurals>
-    <string name="help_config_voices_content_ios">Soundscape може використовувати будь-який голос, установлений на iPhone, окрім голосів Siri. Голоси *Enhanced* звучать найкраще, але спершу їх потрібно завантажити. У програмі «Параметри» iOS перейдіть до Accessibility &gt; Read &amp; Speak &gt; Voices і виберіть голос. До iOS 26 пункт *Read &amp; Speak* називається *Spoken Content*. Щоб вибрати голос у Soundscape, відкрийте меню й виберіть *Налаштування*, потім *Аудіо*, потім *Голоси*.</string>
+    <string name="help_config_voices_content_ios">Soundscape може використовувати будь-який голос, установлений на iPhone, окрім голосів Siri. Голоси *Удосконалений* звучать найкраще, але спершу їх потрібно завантажити. У програмі «Параметри» iOS перейдіть до «Доступність» &gt; «Читання і мовлення» &gt; «Голоси» і виберіть голос. До iOS 26 пункт *Читання і мовлення* називається *Усний вміст*. Щоб вибрати голос у Soundscape, відкрийте меню й виберіть *Налаштування*, потім *Аудіо*, потім *Голоси*.</string>
     <string name="settings_mix_audio">Дозволити відтворення аудіо разом з іншими програмами</string>
     <string name="settings_mix_audio_description">Якщо вимкнено, інші аудіопрограми призупинять відтворення, а на заблокованому екрані стануть доступні елементи керування медіа</string>
     <string name="settings_head_tracking">Увімкнути відстеження голови</string>
@@ -1557,7 +1557,7 @@
     <string name="head_tracker_status_searching">Пошук датчика відстеження голови</string>
     <string name="head_tracker_status_calibrated">Датчик відстеження голови %1$s відкалібровано</string>
     <string name="head_tracker_status_calibrated_battery">Датчик відстеження голови %1$s відкалібровано, заряд %2$d відсотків</string>
-    <string name="sleep_snoozing">У режимі Дрімоти</string>
+    <string name="sleep_snoozing">У режимі дрімоти</string>
     <string name="sleep_sleeping_wake_on_leave_message">Soundscape наразі перебуває в режимі дрімоти. Коли ви покинете поточне місцезнаходження, Soundscape автоматично прокинеться. У режимі дрімоти служби визначення місцезнаходження працюють в енергозберігаючому режимі, щоб зберегти заряд акумулятора вашого телефона. Натисніть кнопку нижче, щоб розбудити зараз.</string>
     <string name="sleep_wake_on_leave">Розбудити при виході</string>
     <string name="osm_motorway">Автомагістраль</string>
@@ -1565,7 +1565,7 @@
     <string name="osm_path">Стежка</string>
     <string name="osm_raceway">Гоночна траса</string>
     <string name="osm_busway">Автобусна дорога</string>
-    <string name="osm_bus_guideway">Направляюча автобусна дорога</string>
+    <string name="osm_bus_guideway">Автобусна дорога з напрямними</string>
     <string name="osm_ferry">Поромний маршрут</string>
     <string name="osm_transit">Маршрут громадського транспорту</string>
     <string name="osm_tunnel">Тунель</string>
@@ -1575,8 +1575,8 @@
     <string name="directions_transit_stop_street_locality_bound">%1$s, %2$s %3$s</string>
     <string name="directions_transit_stop_common_name_bound">%1$s %2$s</string>
     <string name="directions_transit_stop_with_landmark">%1$s поблизу %2$s</string>
-    <string name="directions_junction_with_ref">З'їзд %1$s</string>
-    <string name="directions_junction_with_ref_and_name">З'їзд %1$s, %2$s</string>
+    <string name="directions_junction_with_ref">з'їзду %1$s</string>
+    <string name="directions_junction_with_ref_and_name">з'їзду %1$s, %2$s</string>
     <string name="directions_on_road">На %1$s</string>
     <string name="directions_on_road_and_settlement">На %1$s і поблизу %2$s</string>
     <string name="directions_on_road_at_junction">На %1$s біля %2$s</string>
@@ -1611,7 +1611,7 @@
     <string name="confect_name_next_to">%1$s поруч із %2$s</string>
     <string name="street_description_relative_near">На %1$s поблизу %2$s</string>
     <string name="directions_road_with_ref_and_name">%1$s (%2$s)</string>
-    <string name="oboe_copyright">[Oboe library ©The Android Open Source Project](https://github.com/google/oboe) використовується для відтворення звуку з низькою затримкою і надається для використання відповідно до [ліцензії Apache 2.0](https://github.com/google/oboe/blob/main/LICENSE).</string>
+    <string name="oboe_copyright">[Бібліотека Oboe ©The Android Open Source Project](https://github.com/google/oboe) використовується для відтворення звуку з низькою затримкою і надається для використання відповідно до [ліцензії Apache 2.0](https://github.com/google/oboe/blob/main/LICENSE).</string>
     <string name="directions_entering_tunnel">Вхід у тунель</string>
     <string name="directions_entering_tunnel_named">Вхід у %1$s</string>
     <string name="directions_entering_tunnel_vehicle">В’їзд у тунель</string>
@@ -1709,7 +1709,7 @@
     <string name="siri_param_level">Рівень</string>
     <string name="siri_desc_callout_detail">Визначає, скільки Soundscape говорить під час ходьби.</string>
     <string name="intersection_approaching_intersection_distance">Перехрестя за %1$s</string>
-    <string name="microsoft_copyright">[Оригінальний застосунок Soundscape ©Microsoft Corporation](https://github.com/microsoft/soundscape) надав звуки звукового маячка та багато перекладів і надається для використання відповідно до [ліцензії MIT](https://github.com/microsoft/soundscape/blob/main/LICENSE.txt).</string>
+    <string name="microsoft_copyright">[Оригінальна програма Soundscape ©Microsoft Corporation](https://github.com/microsoft/soundscape) надала звуки звукового маячка та багато перекладів і надається для використання відповідно до [ліцензії MIT](https://github.com/microsoft/soundscape/blob/main/LICENSE.txt).</string>
     <string name="soundscape_community_copyright">Волонтери [Soundscape Community ©Soundscape Community contributors](https://github.com/soundscape-community/soundscape) покращили кілька перекладів, які надаються для використання відповідно до [ліцензії MIT](https://github.com/soundscape-community/soundscape/blob/main/LICENSE.txt).</string>
     <string name="help_gps_accuracy_page_title">Точність GPS</string>
     <string name="help_gps_accuracy_description">Soundscape може описати ваше оточення лише настільки точно, наскільки телефон знає, де ви перебуваєте. Точність 10 метрів або краща — добра. До 20 метрів — прийнятна. За гіршої точності оголошення можуть назвати не той бік вулиці або пролунати запізно.\n\nТочність зазвичай найгірша в приміщенні, серед високих будівель і в першу хвилину після виходу надвір. Якщо значення нижче залишається поганим, коли ви надворі на відкритому місці, вимкніть і знову ввімкніть служби геолокації в телефоні.</string>
