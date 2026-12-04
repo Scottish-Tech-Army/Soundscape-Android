@@ -40,7 +40,7 @@
     <string name="osm_sleeping_pods">سلیپنگ پوڈز</string>
     <string name="osm_motel">موٹل</string>
     <string name="osm_guest_house">گیسٹ ہاؤس</string>
-    <string name="osm_wrestling">کشتی</string>
+    <string name="osm_wrestling">کُشتی</string>
     <string name="osm_toboggan">ٹوبوگن</string>
     <string name="osm_skiing">اسکیئنگ</string>
     <string name="osm_rc_car">ریموٹ کنٹرول کار</string>
@@ -176,7 +176,7 @@
     <string name="osm_sauna">ساؤنا</string>
     <string name="osm_gym">جم</string>
     <string name="osm_crematorium">شمشان گھاٹ</string>
-    <string name="osm_gambling">جوئے خانہ</string>
+    <string name="osm_gambling">جوا خانہ</string>
     <string name="osm_music_school">موسیقی کا اسکول</string>
     <string name="osm_generic_object">عمومی چیز</string>
     <string name="osm_signal">سگنل</string>
@@ -227,7 +227,7 @@
     <string name="osm_vacuum_cleaner">ویکیوم کلینر کی دکان</string>
     <string name="osm_mobile_phone">موبائل فون کی دکان</string>
     <string name="osm_carpet">قالین کی دکان</string>
-    <string name="osm_trade">تجارتی دکان</string>
+    <string name="osm_trade">تعمیراتی سامان کی دکان</string>
     <string name="osm_garden_centre">باغبانی مرکز</string>
     <string name="osm_florist">پھول فروش کی دکان</string>
     <string name="osm_fireplace">آتش دان</string>
@@ -271,7 +271,7 @@
     <string name="osm_biergarten">بیئر گارڈن</string>
     <string name="osm_running">دوڑ کا ٹریک</string>
     <string name="osm_glaziery">شیشہ ساز کی دکان</string>
-    <string name="osm_garages">گیراج</string>
+    <string name="osm_garages">گیراجوں کی قطار</string>
     <string name="osm_retail">خوردہ دکان</string>
     <string name="osm_hotel">ہوٹل</string>
     <string name="osm_camp_site">کیمپ سائٹ</string>
@@ -351,7 +351,7 @@
     <string name="osm_summer_camp">موسم گرما کا کیمپ</string>
     <string name="osm_dance">رقص اسٹوڈیو</string>
     <string name="osm_amusement_arcade">کھیلوں کا آرکیڈ</string>
-    <string name="osm_adult_gaming_centre">بالغوں کے لیے گیمنگ سینٹر</string>
+    <string name="osm_adult_gaming_centre">جوئے کا آرکیڈ</string>
     <string name="osm_window_construction">کھڑکی سازی</string>
     <string name="osm_upholsterer">گدی ساز</string>
     <string name="osm_shoemaker">موچی</string>
@@ -455,7 +455,7 @@
     <string name="osm_gas_station">پٹرول پمپ</string>
     <string name="osm_bus_stop_named">بس اسٹاپ: %1$s</string>
     <string name="osm_recycling_bin">ری سائیکلنگ بن</string>
-    <string name="osm_water_fountain">پانی کا فوارہ</string>
+    <string name="osm_water_fountain">پینے کے پانی کا فوارہ</string>
     <string name="osm_sports_field">کھیلوں کا میدان</string>
     <string name="osm_pitch_soccer">فٹ بال کا میدان</string>
     <string name="osm_pitch_american_football">امریکی فٹ بال کا میدان</string>
@@ -542,7 +542,7 @@
     <string name="osm_turnstile">ٹرن اسٹائل</string>
     <string name="osm_cattle_grid">مویشی گرِڈ</string>
     <string name="osm_gate">گیٹ</string>
-    <string name="osm_lift_gate">لفٹ گیٹ</string>
+    <string name="osm_lift_gate">اوپر اٹھنے والا بیریئر</string>
     <string name="osm_toilets">بیت الخلاء</string>
     <string name="osm_parking">پارکنگ</string>
     <string name="osm_parking_entrance">پارکنگ کا داخلی راستہ</string>
@@ -591,7 +591,7 @@
     <string name="osm_snow_net">برف روک جال</string>
     <string name="osm_silo">سائیلو</string>
     <string name="osm_mast">مستول</string>
-    <string name="osm_bird_hide">پرندوں کا مچان</string>
+    <string name="osm_bird_hide">پرندے دیکھنے کی کمین گاہ</string>
     <string name="osm_transformer_tower">ٹرانسفارمر ٹاور</string>
     <string name="general_alert_cancel">منسوخ کریں</string>
     <string name="general_alert_done">ہو گیا</string>
@@ -671,9 +671,9 @@
     <string name="location_detail_action_preview_hint">اس مقام پر پیش منظر شروع کرنے</string>
     <string name="location_detail_add_waypoint_existing_hint">اس مارکر کو اپنے روٹ سے ہٹانے</string>
     <string name="location_detail_add_waypoint_new_hint">اس مارکر کو اپنے روٹ پر ویپوائنٹ کے طور پر شامل کرنے</string>
-    <string name="location_detail_full_screen_hint">نقشے کو مکمل اسکرین بنانے</string>
-    <string name="location_detail_exit_full_screen_hint">مکمل اسکرین نقشے سے باہر نکلنے</string>
-    <string name="location_detail_full_screen_for_edit_hint">نقشے کو مکمل اسکرین بنانے اور مارکر کے مقام میں ترمیم کرنے</string>
+    <string name="location_detail_full_screen_hint">نقشہ مکمل اسکرین پر دکھائیں</string>
+    <string name="location_detail_exit_full_screen_hint">مکمل اسکرین نقشے سے باہر نکلیں</string>
+    <string name="location_detail_full_screen_for_edit_hint">نقشہ مکمل اسکرین پر دکھائیں اور مارکر کے مقام میں ترمیم کریں</string>
     <string name="route_detail_action_start_route">روٹ شروع کریں</string>
     <string name="route_detail_action_stop_route">روٹ روکیں</string>
     <string name="route_detail_action_edit">روٹ میں ترمیم کریں</string>
@@ -934,7 +934,7 @@
     <string name="osm_archaeological_site">آثار قدیمہ کا مقام</string>
     <string name="osm_train_station">ریلوے اسٹیشن</string>
     <string name="osm_train_station_named">%1$s ریلوے اسٹیشن</string>
-    <string name="osm_shrine">مزار</string>
+    <string name="osm_shrine">زیارت گاہ</string>
     <string name="osm_church">گرجا گھر</string>
     <string name="osm_historic_monument">تاریخی یادگار</string>
     <string name="osm_generic_landmark">نمایاں مقام</string>
@@ -1007,7 +1007,7 @@
     <string name="osm_station">اسٹیشن</string>
     <string name="osm_toll_booth">ٹول بوتھ</string>
     <string name="osm_lift">لفٹ</string>
-    <string name="osm_unmanaged_crossing">غیر منظم کراسنگ</string>
+    <string name="osm_unmanaged_crossing">بغیر اشارے کی کراسنگ</string>
     <string name="osm_pharmacy">فارمیسی</string>
     <string name="osm_kneipp_water_cure">کنائپ واٹر تھراپی</string>
     <string name="osm_food_court">فوڈ کورٹ</string>
@@ -1046,7 +1046,7 @@
     <string name="osm_motorcycle_barrier">موٹر سائیکل رکاوٹ</string>
     <string name="osm_kent_carriage_gap">کینٹ کیریج گیپ</string>
     <string name="osm_shared_space">مشترکہ جگہ</string>
-    <string name="osm_cliff">چٹان</string>
+    <string name="osm_cliff">کھڑی چٹان</string>
     <string name="osm_training_area">تربیتی علاقہ</string>
     <string name="osm_log">درخت کا تنا</string>
     <string name="osm_jersey_barrier">جرسی بیریئر</string>
@@ -1087,13 +1087,13 @@
     <string name="tour_create_marker_started">بہت خوب! اب آپ مقام کی تفصیلات کی اسکرین پر ہیں۔ یہ اسکرین آپ کو مختلف اقدامات میں سے انتخاب کرنے دیتی ہے، جن میں مقام کو مارکر کے طور پر محفوظ کرنا بھی شامل ہے۔ Soundscape کے ساتھ، آپ اپنے اردگرد کی کسی بھی اہم چیز کو نشان زد کر سکتے ہیں۔ مثال کے طور پر، آپ اپنے گھر، اپنے بس اسٹاپ، یا صرف اُس جگہ کو نشان زد کر سکتے ہیں جہاں آپ موجود ہیں۔ آئیے آزما کر دیکھتے ہیں۔ “بطور مارکر محفوظ کریں” پر ٹیپ کر کے اس مقام کو مارکر کے طور پر محفوظ کریں۔</string>
     <string name="tour_create_marker_done">زبردست! مارکر بناتے وقت، آپ اس کا نام تبدیل کر سکتے ہیں اور اضافی نوٹس شامل کر سکتے ہیں۔ ابھی یہ آزمائیں، اور جب تیار ہوں تو “ہو گیا” پر ٹیپ کریں۔</string>
     <string name="tour_my_location">اب جب کہ آپ جانتے ہیں کہ مارکرز کیسے استعمال کرتے ہیں، آئیے کچھ دوسری خصوصیات دیکھتے ہیں۔ اسکرین کے نیچے چار بٹن موجود ہیں۔ ہم انہیں باری باری آزمائیں گے۔ دائیں طرف کا بٹن میرا مقام ہے، جو آپ کی موجودہ لوکیشن بتاتا ہے۔ ابھی اس پر ٹیپ کر کے آزمائیں۔</string>
-    <string name="tour_around_me">اگلا بٹن میرے ارد گرد ہے۔ یہ آپ کو ہر سمت میں موجود قریبی چیزوں کے بارے میں بتاتا ہے۔ “میرے ارد گرد” پر ٹیپ کریں۔</string>
+    <string name="tour_around_me">اگلا بٹن میرے اردگرد ہے۔ یہ آپ کو ہر سمت میں موجود قریبی چیزوں کے بارے میں بتاتا ہے۔ “میرے اردگرد” پر ٹیپ کریں۔</string>
     <string name="tour_ahead">اگلا بٹن میرے آگے ہے۔ یہ آپ کو بتاتا ہے کہ آپ کے سامنے کیا ہے۔ “میرے آگے” پر ٹیپ کریں۔</string>
     <string name="tour_nearby_markers">آخری بٹن قریبی مارکرز ہے، جو آپ کے اردگرد محفوظ کردہ مقامات کا اعلان کرتا ہے۔ اسے آزمانے کے لیے “قریبی مارکرز” پر ٹیپ کریں۔</string>
     <string name="tour_markers_and_routes">آپ نے کامیابی سے ایک مارکر بنا لیا ہے۔ آئیے اس مقام تک رہنمائی کے لیے ایک آڈیو بیکن چلاتے ہیں۔ “مارکرز” پر ٹیپ کریں، جو “قریبی مقامات” کے بالکل نیچے موجود ہے۔</string>
     <string name="tour_start_beacon">اب آپ مارکرز اسکرین پر ہیں، جس میں آپ کے تمام محفوظ کردہ مارکرز کی فہرست ہے۔ ایک مارکر منتخب کریں، اور جب مقام کی تفصیلات کی اسکرین ظاہر ہو تو “آڈیو بیکن شروع کریں” پر ٹیپ کریں۔</string>
     <string name="tour_beacon_demo">اب آپ آڈیو بیکن سن سکتے ہیں۔ یہ آپ کی منزل کی سمت سے بجتا ہے۔ جیسے ہی آپ اپنا فون گھماتے ہیں، آپ سنیں گے کہ بیکن حرکت کرتا ہے اور اس کی آواز بدلتی ہے۔ ابھی آزما کر دیکھیں۔</string>
-    <string name="tour_beacon_demo_locked">آپ کا فون لاک ہونے پر بھی بیکن بجتا رہے گا۔ اگر آپ پیدل چل رہے ہیں یا کسی گاڑی میں ہیں، تو ایپ آڈیو بیکن چلاتے وقت آپ کے سفر کی سمت استعمال کرتی ہے۔ تاہم، لاک ہونے کے باوجود بھی آپ اپنا فون قطب نما کی طرح سیدھا اپنے سامنے پکڑ سکتے ہیں، اور تب بیکن اُس سمت کو استعمال کرے گا جس طرف آپ کا فون رخ کیے ہوئے ہے۔ ابھی آزما کر دیکھیں۔</string>
+    <string name="tour_beacon_demo_locked">آپ کا فون لاک ہونے پر بھی بیکن بجتا رہے گا۔ اگر آپ پیدل چل رہے ہیں یا کسی گاڑی میں ہیں، تو ایپ آڈیو بیکن چلاتے وقت آپ کے سفر کی سمت استعمال کرتی ہے۔ تاہم، لاک ہونے کے باوجود بھی آپ اپنا فون قطب نما کی طرح اپنے سامنے افقی حالت میں پکڑ سکتے ہیں، اور تب بیکن اُس سمت کو استعمال کرے گا جس طرف آپ کا فون رخ کیے ہوئے ہے۔ ابھی آزما کر دیکھیں۔</string>
     <string name="tour_stop_beacon">جب آپ بیکن کو روکنے کے لیے تیار ہوں، تو “روٹ روکیں” بٹن پر ٹیپ کریں۔</string>
     <string name="tour_finish">یہ ٹیوٹوریل مکمل ہو گیا۔ آپ اسے مین مینو سے دوبارہ چلا سکتے ہیں۔ ہمیں امید ہے کہ آپ کو یہ ایپ مفید لگے گی!</string>
     <string name="tour_cancel">گائیڈڈ ٹیوٹوریل منسوخ کر دیا گیا ہے۔ اگر آپ چاہیں تو اسے مین مینو سے دوبارہ چلا سکتے ہیں۔</string>
@@ -1103,7 +1103,7 @@
     <string name="tour_continue_hint">پاپ اپ بند کرنے اور ٹیوٹوریل جاری رکھنے</string>
     <string name="voice_cmd_help_response">دستیاب صوتی کمانڈز:</string>
     <string name="voice_cmd_listening">سن رہا ہے…</string>
-    <string name="voice_cmd_not_recognized">معذرت، مجھے کمانڈ %1$s نہیں ملی۔ صوتی کمانڈ %2$s دستیاب کمانڈز کی فہرست دکھائے گی۔</string>
+    <string name="voice_cmd_not_recognized">معذرت، مجھے کمانڈ %1$s نہیں ملی۔ صوتی کمانڈ %2$s دستیاب کمانڈز کی فہرست سنائے گی۔</string>
     <string name="voice_cmd_list_routes">روٹس کی فہرست</string>
     <string name="voice_cmd_routes_list">دستیاب روٹس یہ ہیں،</string>
     <string name="voice_cmd_list_markers">مارکرز کی فہرست</string>
@@ -1335,7 +1335,7 @@
     <string name="menu_help">مدد</string>
     <string name="menu_rate">درجہ بندی کریں</string>
     <string name="menu_contact_support">معاونت سے رابطہ کریں</string>
-    <string name="contact_support_recording_title">اپنی سفر کی ریکارڈنگ شامل کریں؟</string>
+    <string name="contact_support_recording_title">اپنے سفر کی ریکارڈنگ شامل کریں؟</string>
     <string name="contact_support_recording_message">سفر کی ریکارڈنگ دکھاتی ہے کہ پچھلے ایک گھنٹے میں آپ کہاں کہاں رہے۔ اسے اپنی ای میل میں شامل کرنے سے ہمیں مسئلہ سمجھنے میں مدد ملتی ہے۔</string>
     <string name="contact_support_recording_include">ریکارڈنگ شامل کریں</string>
     <string name="contact_support_recording_exclude">شامل نہ کریں</string>
@@ -1401,7 +1401,7 @@
     <string name="first_launch_permissions_granted">اجازت دے دی گئی</string>
     <string name="first_launch_permissions_not_granted">ابھی تک اجازت نہیں دی گئی</string>
     <string name="first_launch_permissions_denied">مسترد۔ سیٹنگز میں اجازت دینے کے لیے تھپتھپائیں۔</string>
-    <string name="first_launch_permissions_location_always">جب iOS آپ کے مقام کے بارے میں پوچھے تو “ایپ استعمال کے دوران اجازت دیں” منتخب کریں۔ بعد میں iOS پوچھے گا کہ کیا Soundscape اس وقت بھی آپ کا مقام استعمال کر سکتا ہے جب آپ ایپ استعمال نہیں کر رہے ہوں۔ تب ‘“ہمیشہ اجازت دیں” میں تبدیل کریں’ منتخب کریں، ورنہ فون لاک ہونے پر Soundscape کام کرنا بند کر دے گا۔</string>
+    <string name="first_launch_permissions_location_always">جب iOS آپ کے مقام کے بارے میں پوچھے تو “ایپ استعمال کے دوران اجازت دیں” منتخب کریں۔ بعد میں iOS پوچھے گا کہ کیا Soundscape اس وقت بھی آپ کا مقام استعمال کر سکتا ہے جب آپ ایپ استعمال نہیں کر رہے ہوں۔ تب “ہمیشہ اجازت دیں میں تبدیل کریں” منتخب کریں، ورنہ فون لاک ہونے پر Soundscape کام کرنا بند کر دے گا۔</string>
     <string name="first_launch_permissions_location_denied">“ہمیشہ” پر سیٹ نہیں ہے۔ سیٹنگز کھولنے کے لیے تھپتھپائیں، پھر “لوکیشن” منتخب کریں، “ہمیشہ” چنیں اور “درست لوکیشن” آن کریں۔</string>
     <string name="permissions_required">ایپ کو چلنے کے لیے مقام کی اجازت درکار ہے۔</string>
     <string name="permissions_button">ایپ کی سیٹنگز میں اجازتیں تبدیل کریں</string>
@@ -1543,8 +1543,8 @@
     <string name="settings_theme_contrast_medium">درمیانہ</string>
     <string name="settings_theme_contrast_high">زیادہ</string>
     <string name="settings_list_item_description">%1$s، %3$s میں سے %2$s نمبر انتخاب ہے</string>
-    <string name="settings_keep_value">برقرار رکھیں</string>
-    <string name="settings_use_value">استعمال کریں</string>
+    <string name="settings_keep_value">برقرار رکھنے</string>
+    <string name="settings_use_value">استعمال کرنے</string>
     <string name="street_preview_exit">مقام کی نقالی سے باہر نکلیں</string>
     <string name="settings_travel_recording">سفر کی ریکارڈنگ فعال کریں</string>
     <string name="settings_travel_recording_description">پچھلے ایک گھنٹے میں آپ کہاں کہاں رہے، اس کا ریکارڈ رکھتا ہے، تاکہ مسائل کی جانچ میں ہماری مدد ہو۔ یہ آپ کے فون پر ہی رہتا ہے، جب تک آپ معاونت سے رابطہ کرتے وقت اسے شامل کرنے کا انتخاب نہ کریں۔</string>
@@ -1635,7 +1635,7 @@
     <string name="legacy_migration_needs_map_data">آپ کے محفوظ کردہ مقامات تلاش کرنے کے لیے Soundscape کو انٹرنیٹ کنکشن درکار ہے۔ منسلک ہوں اور دوبارہ کوشش کریں، یا اگلی بار جب آپ Soundscape کھولیں تو اس پر واپس آئیں۔</string>
     <string name="legacy_migration_try_again">دوبارہ کوشش کریں</string>
     <string name="legacy_migration_not_now">ابھی نہیں</string>
-    <string name="legacy_migration_failed">آپ کا ڈیٹا امپورٹ نہیں کیا جا سکا۔ Soundscape کے آپ کے پچھلے ورژن میں یہ اب بھی موجود ہے — براہ کرم ترتیبات، مدد سے معاونت سے رابطہ کریں۔</string>
+    <string name="legacy_migration_failed">آپ کا ڈیٹا امپورٹ نہیں کیا جا سکا۔ Soundscape کے آپ کے پچھلے ورژن میں یہ اب بھی موجود ہے — براہ کرم ترتیبات میں جا کر مدد کے ذریعے معاونت سے رابطہ کریں۔</string>
     <string name="legacy_migration_continue">جاری رکھیں</string>
     <string name="callouts_bus_and_tram_stops">بس اور ٹرام اسٹاپ</string>
     <string name="callouts_bus_and_tram_stops_description">گزرتے ہوئے بس اسٹاپ اور ٹرام اسٹاپ کا اعلان کریں</string>
