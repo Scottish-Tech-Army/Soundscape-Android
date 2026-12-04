@@ -143,23 +143,24 @@ havaalanı anonslarını çağrıştırabilir.
 
 **Soru:** doğal mı? Değilse ne derdiniz?
 
-### Q7 — Otoyol kavşakları ve iskeleler *(Motorway junctions, ferry terminals)*
+### Q7 — Otoyol kavşakları, iskeleler ve iki yer adı *(Motorway junctions, ferry terminals, two place names)*
 
 **Ne zaman duyulur:** araçla seyahat ederken otoyol kavşağına yaklaştığınızda,
 ve yakındaki yerler listesinde.
 
 **İngilizcesi:** "Junction %1$s" (ör. "Junction 5"), "%1$s Ferry Terminal",
-"Rigger".
+"Rigger", "Ice Stock".
 
 **Şu an nasıl:** "5. Kavşak"; bir yerde "Kadıköy Vapur İskelesi", başka bir
-yerde "Feribot İskelesi"; "Rigger" hâlâ İngilizce.
+yerde "Feribot İskelesi"; "Rigger" hâlâ İngilizce; "Ice Stock" için "Buz Topu Sporu".
 
 **Bizi düşündüren:** "5. Kavşak" "beşinci kavşak" gibi okunuyor, oysa 5 kavşağın
 numarası; "15A. Kavşak" da garip. "Rigger" (vinç ve halat donanımı kuran usta)
-için Türkçe bir meslek adı bilmiyoruz.
+için Türkçe bir meslek adı bilmiyoruz. "Ice Stock" (Eisstock) curling'e benzer bir buz
+sporudur ve top kullanılmaz; "Buz Topu Sporu" bu yüzden yanlış.
 
 **Soru:** "5 numaralı kavşak", "Kavşak 5" ya da başka bir biçim mi? Vapur mu,
-feribot mu? "Rigger" Türkçede nasıl denir?
+feribot mu? "Rigger" ve "Ice Stock" sahası Türkçede nasıl denir?
 
 ### Q8 — Dört ayrıntı düzeyi *(Four detail levels, renamed 2026-09-30)*
 
