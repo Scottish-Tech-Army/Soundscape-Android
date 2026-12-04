@@ -119,7 +119,26 @@ et le mot ajouté garde sa majuscule.
 **La question :** est-ce compréhensible ainsi ? Faudrait-il plutôt « Chemin sans
 issue, par des marches », ou une autre tournure ?
 
-## Q3 — Autre chose ? *(Anything else)*
+## Q3 — Tournures sans genre *(Gender-free wording)*
+
+**Quand on l'entend :** dans plusieurs écrans et dans la visite guidée.
+
+**En anglais :** « Are you sure? » (avant de réinitialiser les réglages),
+« When you're ready to stop the beacon, tap the Stop Route button. »,
+« …to detect which way you're facing… » (demande d'autorisation sur iPhone).
+
+**Ce que ça donne aujourd'hui :** « Réinitialiser les réglages ? », « Quand
+vous souhaitez arrêter la balise sonore, appuyez sur le bouton Arrêter
+l’itinéraire. », « …détecter la direction à laquelle vous faites face… ».
+
+**Ce qui nous fait hésiter :** l'application ne connaît pas le genre de la
+personne qui l'utilise. Avant, ces textes disaient « Êtes-vous sûr ? », « Lorsque
+vous êtes prêt… » et « la direction dans laquelle vous êtes tourné », au
+masculin. Ces nouvelles tournures, nous les avons choisies nous-mêmes.
+
+**La question :** sonnent-elles naturellement ?
+
+## Q4 — Autre chose ? *(Anything else)*
 
 Y a-t-il des phrases qui sonnent comme une traduction de l'anglais, qui sont trop
 longues ou pas claires ? Tout commentaire est bienvenu, même sans numéro.

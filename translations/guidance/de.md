@@ -19,7 +19,7 @@ Microsoft never had (callout detail, confected way names, voice commands,
 travel mode, ~410 keys) is AI. The 20 drifted strings look like
 improvements: they fix Microsoft errors such as «Endpunkt» for "Done" and
 «Wie verwenden ich». The Siri phrases (`de.lproj`) match the help text.
-Questions: `docs/translation-questions/questions-de.md` (Q1…Q6).
+Questions: `docs/translation-questions/questions-de.md` (Q1…Q7).
 
 ## Glossary
 
@@ -79,7 +79,8 @@ Microsoft's files.
 5. The *Nearby Markers* button reads «Mark.⏎in Nähe» (Microsoft's wording). TalkBack
    says "Mark", not "Markierungen". Should the label be spelled out, or should the
    button get a separate spoken label in code? Unchanged until decided (2026-09-29).
-6. Anything else.
+6. Tunnel callouts in a vehicle (C29): «Einfahrt in einen Tunnel» / «Einfahrt in %1$s» since 2026-12-04 (was «… wird betreten», a walking verb). The named form has no article («Einfahrt in Gotthardtunnel»). AI choice: natural?
+7. Anything else.
 
 ## Provenance
 
@@ -120,3 +121,5 @@ Also changed the same day:
 **2026-11-23 — iOS Always-location instructions (`e465ada77`).** `first_launch_permissions_location_always` and `_denied` quote Apple’s own iOS labels, taken from Apple’s shipped iOS files via applelocalization.com: «Beim Verwenden der App erlauben», «In „Immer erlauben“ ändern», «Ort», «Immer», «Genauer Standort». «Ort» was confirmed on a device the same day. The other labels are Apple’s text and have not been checked on a device.
 
 **2026-11-27 — unnamed train/tram line (C30), no speaker involved.** `directions_generic_train` / `directions_generic_tram` named the vehicle; now «der Bahnstrecke» / «der Straßenbahnstrecke», the line, as the English comment asks. Checked against this language's «On %1$s» and «along %1$s» templates (and the grammar markers, where they apply). AI choice, `unconfirmed`.
+
+**2026-12-04 — full review (1697 units), no speaker involved.** 31 flagged; 27 applied in `165454f7b`. Vehicle tunnel callouts «wird betreten» (walking) → «Einfahrt in einen Tunnel» / «Einfahrt in %1$s» (asked as Q6). `callouts_verbosity_description` «Wirtschaftswege» (farm tracks) → «Zufahrtsstraßen», «bleiben erhalten» → «funktionieren weiterhin». Place types that shared a word: `osm_highway` «Autobahn» (= motorway) → «Fernstraße», beauty «Kosmetikstudio», amusement arcade «Videospielhalle», craft «Bastelladen», key cutter «Schlüsselnachfertigung», memorial «Gedenkstätte», parking space «Stellplatz»; trade → «Baustoffhandel», reservoir «Speicherbecken», free flying «Gleitschirmfluggelände»; five bracketed glosses removed (read aloud), sally port no longer English. «einer externen Bluetooth-IMU», «an Ihre Umgebung»; «ankündigen» → «ansagen», «Fahrtrichtung» → «Bewegungsrichtung», «anzeigt» → «auflistet». English link text in the three credits translated («OpenStreetMap-Mitwirkende»), and the OSM credit no longer says OSM supplies audio data. iOS voices help: «Lesen & Sprechen», Apple's iOS 26 label. Not applied: lowercasing four «Den/Eine …» hints (DE-B1 is fixed in the template, not the hints) and `osm_residential_street` «Anliegerstraße» (the usual German OSM term). All AI choices, `unconfirmed`.
