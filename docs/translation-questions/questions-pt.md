@@ -158,7 +158,22 @@ iPhone, e quem a usava está habituado a elas.
 **A pergunta:** devemos mudar para „Locais e Pontos de Referência” e „um ponto
 de referência familiar”, ou „marco” não causa confusão?
 
-### Q7 — Mais alguma coisa? *(Anything else)*
+### Q7 — „A Direção em Que Está de Frente” *(Help heading: which way you are facing)*
+
+**Quando se ouve:** como título de uma secção da ajuda inicial, a que explica
+como a aplicação sabe para que lado está virado.
+
+**Em inglês:** „Which Way You Are Facing”
+
+**Como soa agora:** „A Direção em Que Está de Frente”
+
+**O que nos deixa em dúvida:** o título parece-nos pouco natural. A alternativa
+óbvia, „Para Onde Está Virado”, obriga a escolher entre masculino e feminino, e
+a aplicação evita isso porque não sabe quem a está a ouvir.
+
+**A pergunta:** o título atual soa bem? Se não, que título sem género sugere?
+
+### Q8 — Mais alguma coisa? *(Anything else)*
 
 Se alguma frase soar a tradução do inglês, for demasiado longa ou pouco clara,
 diga-nos.

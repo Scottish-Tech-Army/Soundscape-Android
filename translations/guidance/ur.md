@@ -81,3 +81,5 @@ Also changed the same day:
 **2026-10-01 — home-button names.** `tour_my_location` said «میری لوکیشن»; the button says «میرا مقام» (C27).
 
 **2026-11-27 — unnamed train/tram line (C30), no speaker involved.** `directions_generic_train` / `directions_generic_tram` named the vehicle; now «ریلوے لائن» / «ٹرام لائن», the line, as the English comment asks. Checked against this language's «On %1$s» and «along %1$s» templates (and the grammar markers, where they apply). AI choice, `unconfirmed`.
+
+**2026-12-04 — full review (1697 units), no speaker involved.** 22 flagged, all applied in `9de80ae8a`. The three full-screen map buttons are spoken as labels, so they lost the «…نے» hint form; `settings_keep_value` / `settings_use_value` gained it (UR-B1). Also «اپنی سفر» → «اپنے سفر», a visual «دکھائے گی» in a spoken reply, garbled quotes around the iOS button, «سیدھا» for "flat", «میرے اردگرد» (C27), and mistranslated OSM types (drinking fountain, lift gate, cliff, shrine, «کُشتی» and others). Sheet Q6 now quotes the real detail-levels text.

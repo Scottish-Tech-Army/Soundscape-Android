@@ -118,3 +118,5 @@ Also changed the same day:
 - `f4fd7a092`: `relative_degrees_direction` is a plural now, and this language's forms differ by angle (C25).
 
 **2026-11-27 — unnamed train/tram line (C30), no speaker involved.** `directions_generic_train` / `directions_generic_tram` named the vehicle; now «linha férrea» / «linha do bonde», the line, as the English comment asks. Checked against this language's «On %1$s» and «along %1$s» templates (and the grammar markers, where they apply). AI choice, `unconfirmed`.
+
+**2026-12-04 — full review (1697 units), no speaker involved.** 25 flagged, all applied in `601dbd639`: «Classificar» → «Avaliar» for Rate (it is also the sort verb), missing «a» before distances, the unmarked «a» in `confect_name_joins`, English left in `osm_rugby_league` and `osm_kissing_gate`, «o ajude» → «ajude você», and mistranslated OSM types («Cancela», «Mata-burro», «Gesseiro», «Marmoraria» and others).

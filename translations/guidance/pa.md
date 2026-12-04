@@ -24,7 +24,7 @@ The a11y template `talkback_double_tap_template` is «%1$s ਦੋ ਵਾਰ ਟ�
 There is no `pa.lproj`, so Siri phrases stay in English; the help and FAQ text quotes
 them in English inside “ ”.
 
-Questions: `docs/translation-questions/questions-pa.md` (Q1…Q10).
+Questions: `docs/translation-questions/questions-pa.md` (Q1…Q11).
 
 ## Plurals
 
@@ -82,7 +82,8 @@ Nothing yet.
 7. "Hold the phone flat" is now «ਪੱਧਰਾ ਫੜੋ» (PA-S3): is that clear?
 8. **"Ahead" + road name** (`directions_ahead_road`, C24): «%1$s ਅੱਗੇ» since 2026-09-30, name first like «%1$s ਦੇ ਨੇੜੇ» (AI choice; was «ਅੱਗੇ %1$s»). Natural by ear?
 9. **Path** (`osm_path` «ਰਸਤਾ» reads as "way / the way to somewhere", not a footpath (it is also the %1$s of «%1$s, %2$s ਵੱਲ»). Proposed «ਪਗਡੰਡੀ», which may sound rural; «ਪੈਦਲ ਰਸਤਾ» is taken by `osm_walking_path`. Which word?)
-10. Anything else.
+10. Beacon style "Drop" `beacon_styles_drop` «ਬੂੰਦ» is a liquid droplet; the sound is an object dropped on a hard floor. A better short name?
+11. Anything else.
 
 ## Provenance
 
@@ -97,3 +98,5 @@ Most serious fixed:
 - `osm_crypt`: «ਤਹਿਖਾਨਾ ਕਬਰਗਾਹ» puts two nouns side by side ('basement graveyard'), which isn't grammatical Punjabi.
 
 **2026-11-27 — unnamed train/tram line (C30), no speaker involved.** `directions_generic_train` / `directions_generic_tram` named the vehicle; now «ਰੇਲ ਲਾਈਨ» / «ਟਰਾਮ ਲਾਈਨ», the line, as the English comment asks. Checked against this language's «On %1$s» and «along %1$s» templates (and the grammar markers, where they apply). AI choice, `unconfirmed`.
+
+**2026-12-04 — full review (1697 units), no speaker involved.** 21 flagged, 20 applied in `768783b5a`. Six help/FAQ strings still said «ਸਿੱਧਾ ਪੱਧਰਾ» and are now «ਪੱਧਰਾ» (PA-S3). The three full-screen map buttons are spoken as labels, so they lost the «…ਲਈ» hint form. Also quoted option names, «ਸਟੀਕਤਾ» throughout the accuracy help, a grammar fix, and mistranslated OSM types (caravan, cowshed, rowing, games shop, sculpture, outdoor pitches). Held: `beacon_styles_drop` (Q10). Sheet Q7 now quotes a real string; the English it quoted had been rewritten.

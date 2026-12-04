@@ -15,7 +15,7 @@ Read with [`_common.md`](_common.md).
 2026-08-21. Structurally sound: `confect_name_to` «%2$sకు వెళ్ళే %1$s» is
 correct under C10, and the double-tap template now composes (fixed 2026-09-29, TE-B1).
 It leans heavily on loanwords. Questions: `docs/translation-questions/questions-te.md`
-(Q1…Q8).
+(Q1…Q9).
 
 ## Glossary
 
@@ -55,7 +55,8 @@ Nothing yet.
 5. Sleep/Snooze «నిద్ర» / «స్నూజ్»: natural?
 6. **The four detail levels** (వివరణాత్మకం / సరళీకృతం / ముఖ్యం / నిశ్శబ్దం), renamed 2026-09-30 (C22) and retranslated literally: distinct by ear? Better names for the middle two?
 7. **"Ahead" + road name** (`directions_ahead_road`, C24): «%1$s ముందు» since 2026-09-30, name first like «%1$s సమీపంలో» (AI choice; was «ముందు %1$s»). Natural by ear, or heard as "in front of the road"?
-8. Anything else.
+8. Neighbourhood `osm_neighbourhood` «పొరుగు ప్రాంతం» reads as "the neighbouring area", not a part of a town. «కాలనీ», «బస్తీ», «పేట»?
+9. Anything else.
 
 ## Provenance
 
@@ -76,3 +77,5 @@ Most serious fixed:
 Held for a person: `terms_of_use_medical_safety_disclaimer` (legal text).
 
 **2026-11-27 — unnamed train/tram line (C30), no speaker involved.** `directions_generic_train` / `directions_generic_tram` named the vehicle; now «రైలు మార్గం» / «ట్రామ్ మార్గం», the line, as the English comment asks. Checked against this language's «On %1$s» and «along %1$s» templates (and the grammar markers, where they apply). AI choice, `unconfirmed`.
+
+**2026-12-04 — full review (1697 units), no speaker involved.** 12 flagged, 10 applied in `65066e663`. The three full-screen map buttons are spoken as labels, so they became polite commands («-ండి») instead of the «-డానికి» hint form. Also the bus/tram stops setting (the app announces, not the user), Telugu words in the home-screen buttons help heading, and five OSM types (lift gate, trade shop, perfumery, life ring, planetarium). Held: `osm_neighbourhood` (Q8); `first_launch_permissions_location_always` quotes the iOS button "Allow While Using App" without «అనుమతించండి», to be fixed once the Telugu iOS label is checked on a device.
