@@ -169,10 +169,12 @@ tipo, per esempio nell'elenco dei luoghi vicini.
 **Cosa ci lascia in dubbio:** una cittadina e un villaggio suonano uguali. E
 "drogheria" oggi fa pensare a un negozio di alimentari o di spezie, mentre qui
 si intende un negozio che vende farmaci da banco, prodotti per l'igiene e
-articoli vari.
+articoli vari. "Parafarmacia" ora indica già un altro tipo di negozio, quello
+che in inglese si chiama *chemist* (prodotti per la salute e l'igiene senza
+ricetta).
 
 **La domanda:** va bene "Cittadina" per *town* e "Paese" per *village*? E per
-*drugstore*, "Parafarmacia" o altro?
+*drugstore*, quale parola useresti, visto che "Parafarmacia" è già usata?
 
 ### Q9 — Altro? *(Anything else)*
 

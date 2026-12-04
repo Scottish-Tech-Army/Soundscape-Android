@@ -66,7 +66,7 @@ Nothing yet.
 5. Siri phrases «Soundscape dintorni / percorso / audiofaro / ferma audiofaro…»: natural?
 6. Articulated prepositions are now automatic («alla Scala», «sul Corso»). Right? (IT-G1)
 7. **The four detail levels** (Dettagliato / Semplificato / Essenziale / Silenzioso), renamed 2026-09-30 (C22) and retranslated literally: distinct by ear? Better names for the middle two?
-8. «Paese» is both `osm_town` and `osm_village`: «Cittadina» for town? And `osm_drugstore` «Drogheria» (a grocer/spice shop): «Parafarmacia»? (all-language review 2026-09-30)
+8. «Paese» is both `osm_town` and `osm_village`: «Cittadina» for town? And `osm_drugstore` «Drogheria» (a grocer/spice shop): what instead, now that `osm_chemist` is «Parafarmacia» (2026-12-04)? (all-language review 2026-09-30)
 9. Anything else.
 
 ## Provenance
@@ -114,3 +114,5 @@ Most serious fixed:
 Held for a person: `confect_name_to` (reviewer: candidate); `first_launch_prompt_title` (reviewer: candidate); `osm_drugstore` (reviewer: Needs a native); `osm_town` (reviewer: Needs a native).
 
 **2026-11-27 — unnamed train/tram line (C30), no speaker involved.** `directions_generic_train` / `directions_generic_tram` named the vehicle; now «La ferrovia» / «La linea del tram», the line, as the English comment asks. Checked against this language's «On %1$s» and «along %1$s» templates (and the grammar markers, where they apply). AI choice, `unconfirmed`.
+
+**2026-12-04 — full review (1697 units), no speaker involved.** 35 flagged, all applied in `93faf197b`. `home_screen_title` was only «Soundscape» → «Schermata iniziale di Soundscape» (C16). Map buttons read as their own label: «Metti la mappa a schermo intero» (+ «e modifica…»), «Esci dalla mappa a schermo intero» (was a lowercase hint fragment); `location_detail_action_beacon_from_markers` «Avvia l'audiofaro…» like «Avvia audiofaro». `tour_continue_hint` imperative after «Tocca due volte per» → infinitive. Gender-free: «quando scendi da un veicolo o ti fermi», «la direzione in cui guardi». «Scaricamento di %1$s»; Wi-Fi-only setting «Scarica le mappe solo tramite Wi-Fi»; «Nella parte inferiore dello schermo». Place types: chemist «Parafarmacia» (was «Farmacia», = pharmacy; Q8 updated), garages «Box auto» (was «Officine», = repair), cabin «Baita» (was «Capanna», = hut), walking path «Sentiero pedonale» (was «Percorso», the Route word), trade «Rivendita di materiali edili», tax «Consulenza fiscale», lift gate «Sbarra», helipad «Elisuperficie», kiln «Fornace», bunker silo «Silo a trincea», lifeguard platform «Torretta del bagnino», climbing adventure «Parco avventura», cattle grid «Griglia anti-bestiame», baby hatch «Culla per la vita»; bracketed glosses removed (read aloud). «Ti mostra» → «Ti indica»; one unnatural FAQ sentence. English link text in the three credits translated. iOS voices help: «Lettura e voce», «Contenuto letto ad alta voce», voices labelled *Avanzata* (Apple's labels). All AI choices, `unconfirmed`.

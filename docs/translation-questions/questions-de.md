@@ -150,7 +150,28 @@ vor, also wie ein Name oder die alte Währung, nicht als „Markierungen“.
 verständlich ist, zum Beispiel „Markierungen in der Nähe“? Oder ist „Mark.
 in Nähe“ verständlich genug?
 
-### Q6 — Sonst noch etwas? *(Anything else)*
+### Q6 — „Einfahrt in einen Tunnel“ *(Tunnel callout in a vehicle)*
+
+**Wann man es hört:** wenn Sie in einem Auto, Bus oder Zug sitzen und das
+Fahrzeug in einen Tunnel fährt. Die Ansage warnt auch, dass das GPS gleich
+ungenau wird.
+
+**Auf Englisch:** „Entering a tunnel“, und mit Namen „Entering %1$s“ (%1$s ist
+der Name des Tunnels aus der Karte).
+
+**Derzeit auf Deutsch:** „Einfahrt in einen Tunnel“, mit Namen zum Beispiel
+„Einfahrt in Gotthardtunnel“. Zu Fuß heißt es weiterhin „Tunnel wird betreten“.
+
+**Was uns unsicher macht:** Bis vor Kurzem sagte die App auch im Fahrzeug
+„wird betreten“, was nur zum Gehen passt. Die neue Fassung haben wir selbst
+gewählt. Der Name wird so eingesetzt, wie er in der Karte steht, deshalb fehlt
+der Artikel („in Gotthardtunnel“).
+
+**Die Frage:** Klingt „Einfahrt in einen Tunnel“ natürlich? Ist „Einfahrt in
+Gotthardtunnel“ ohne Artikel verständlich, oder wäre etwa „Tunneleinfahrt:
+Gotthardtunnel“ besser?
+
+### Q7 — Sonst noch etwas? *(Anything else)*
 
 Wenn ein Satz wie aus dem Englischen übersetzt klingt, zu lang oder
 unverständlich ist, sagen Sie es uns bitte.

@@ -47,7 +47,7 @@ space that turned two words into one, and is now fixed. In FR-G1 the *replacemen
 `unconfirmed`.
 
 The questions for reviewers are in `docs/translation-questions/questions-fr.md`. Feedback will
-cite its numbered questions (round 5 since 2026-10-20, Q1…Q3 with "anything else" last), which match the round-5 list below.
+cite its numbered questions (round 5 since 2026-10-20, Q1…Q4 with "anything else" last), which match the round-5 list below.
 
 ---
 
@@ -364,7 +364,8 @@ The sheet was rewritten 2026-10-20 with these, and its «Ce que nous avons déci
 
 1. FR-B3: are our derived forms natural? «Placer la balise sonore sur ce marqueur», «Placer la balise sonore sur %1$s» (voice command), and «choisissez une destination proche et placez-y la balise sonore» (`first_launch_prompt_message`).
 2. FR-G1: the long form «%1$s sans issue via %2$s» comes out as «Chemin sans issue via Marches» (`%2$s` is `osm_steps`/`osm_bridge`/`osm_tunnel`, capitalised). Understandable, or «Chemin sans issue, par des marches» or similar? The capital also affects `confect_name_via` and `_to_via`.
-3. Anything else.
+3. Gender-free wording (C15/C28), AI choices from the 2026-12-04 review: «Réinitialiser les réglages ?» for "Are you sure?" (was «Êtes-vous sûr ?»), «Quand vous souhaitez arrêter la balise sonore…» (was «Lorsque vous êtes prêt…»), «la direction à laquelle vous faites face» (was «vous êtes tourné»). Natural?
+4. Anything else.
 
 ## Questionnaire round 4 — answered 2026-10-20 by JMB
 
@@ -446,3 +447,5 @@ Also changed the same day:
 **2026-10-01 — release notes (C26).** `docs/release-notes.fr.md`: «Minimal», «balise» after the first mention, *Annoncer la balise*, and the sleep passage quotes *Reprendre au déplacement*.
 
 **2026-11-27 — unnamed train/tram line (C30), no speaker involved.** `directions_generic_train` / `directions_generic_tram` named the vehicle; now «la voie ferrée» / «la ligne de tramway», the line, as the English comment asks. Checked against this language's «On %1$s» and «along %1$s» templates (and the grammar markers, where they apply). AI choice, `unconfirmed`.
+
+**2026-12-04 — full review (1697 units), no speaker involved.** 39 flagged; 38 applied in `604284968`, two of them adjusted in `5f124ce51` so they don't duplicate another type (`osm_tax` «Cabinet de conseil fiscal», `osm_bowls` «Jeu de boules sur gazon»). Seven strings that made the user masculine («vous êtes prêt», «Êtes-vous sûr ?», «vous êtes tourné», «descendu», «invité») rephrased gender-free (asked as round-5 Q3). `voice_cmd_starting_beacon_at_marker` «Démarrage de la balise» → «Placement de la balise sonore» (FR-B3). `annotation_description_hint` imperative → infinitive. «enregistrement des voyages» → «des déplacements» (2). Place types: town «Petite ville» (was «Ville», = city), chemist «Parapharmacie» (was «Pharmacie»), hut «Hutte» (was «Cabane», = cabin), alcohol «Magasin d'alcools» (was «Caviste», = wine), garages «Boxes de garage», trade «Négoce de matériaux», variety store «Bazar», pelota «pelote basque», weir «Déversoir»; ten bracketed glosses folded in or removed (read aloud). «montre» → «indique» for the beacon; two unnatural help sentences. English link text in the three credits translated («© les contributeurs d’OpenStreetMap», «Bibliothèque … utilisée»). iOS voices help: *Premium* and «Lire et énoncer», Apple's labels. Not applied: `beacon_styles_current` «Actuelle» (agrees with «balise», as the note intends). fr_CA not yet checked against these. All AI choices, `unconfirmed`.
