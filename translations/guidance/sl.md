@@ -95,3 +95,7 @@ Most serious fixed:
 - `osm_casino`: «Igralnica» is also osm_gambling, so casino and gambling venue sound the same;
 
 **2026-11-27 — unnamed train/tram line (C30), no speaker involved.** `directions_generic_train` / `directions_generic_tram` named the vehicle; now «železniški progi» / «tramvajski progi», the line, as the English comment asks. Checked against this language's «On %1$s» and «along %1$s» templates (and the grammar markers, where they apply). AI choice, `unconfirmed`.
+
+**2026-12-04 — five-string check across all languages, no speaker involved.** `settings_keep_value` / `settings_use_value` follow "Double tap to" but had been left as commands; now the hint form (`0172f7236`).
+
+**2026-12-04 — full review (1697 units), no speaker involved.** 15 flagged, all applied in `17a551320`. OSM mistranslations: sailmaker «Jadrar» (a sailor) → «Izdelovalec jader», mast «Jambor» (a ship's mast) → «Antenski drog», debris «Ruševine» (same word as ruins) → «Drobir», navigation aid → «Navigacijska oznaka», plumber → «Vodoinštalater», karting/motocross track words that don't exist, bowling green with English "bowls" left in, «Ledeno drsališče», «Videonadzor». Restored the quotes around the marker name in `universal_links_marker_share_message`. Visual «prikaži» for things read aloud: `voice_cmd_not_recognized` → «bo navedel», and the spoken commands `voice_cmd_list_routes` / `voice_cmd_list_markers` → «Naštej poti» / «Naštej oznake» (users now say these). `callouts_nothing_to_call_out_now` lost a nonstandard «za + infinitive». All AI choices, `unconfirmed`.

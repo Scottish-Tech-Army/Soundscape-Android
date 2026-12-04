@@ -105,7 +105,7 @@ Nothing yet.
 4. Beacon «Sesli İşaret»: natural?
 5. Siri phrases: natural?
 6. Callout «anons»: natural? (AI-only term, asked for confirmation)
-7. Motorway junctions: «5. Kavşak» reads as "the 5th junction". Better «5 numaralı kavşak» or «Kavşak 5»? Also: is «Vapur İskelesi» or «Feribot İskelesi» right for a ferry terminal, and what is a *rigger* (a craft trade) in Turkish?
+7. Motorway junctions: «5. Kavşak» reads as "the 5th junction". Better «5 numaralı kavşak» or «Kavşak 5»? Also: is «Vapur İskelesi» or «Feribot İskelesi» right for a ferry terminal, what is a *rigger* (a craft trade) in Turkish, and what is an ice stock (Eisstock) rink? `osm_ice_stock` «Buz Topu Sporu» says "ice ball sport", but the game has no ball (held by the 2026-12-04 review).
 8. **The four detail levels** (Ayrıntılı / Sadeleştirilmiş / Temel / Sessiz), renamed 2026-09-30 (C22) and retranslated literally: distinct by ear? Better names for the middle two?
 9. **"Ahead" + road name** (`directions_ahead_road`, C24): «İleride %1$s» since 2026-09-30 (C24; was «düz», AI choice). Natural, or «%1$s ileride»?
 10. Anything else.
@@ -139,3 +139,5 @@ Also changed the same day:
 - `1094f4f7a`: "ahead" became the template `directions_ahead_road`; Turkish is «İleride %1$s» instead of «düz» (C24).
 
 **2026-11-27 — unnamed train/tram line (C30), no speaker involved.** `directions_generic_train` / `directions_generic_tram` named the vehicle; now «demiryolu» / «tramvay hattı», the line, as the English comment asks. Checked against this language's «On %1$s» and «along %1$s» templates (and the grammar markers, where they apply). AI choice, `unconfirmed`.
+
+**2026-12-04 — full review (1697 units), no speaker involved.** 22 flagged, 21 applied in `b4fa96d41`. Three home buttons split one word with a line break («Konu\nmum», «Etra\nfımda», «Önüm\nde»), so TalkBack read two words; now whole words like their Siri names, written straight to the XML because `apply` requires the line break (C27; missed by the 2026-10-01 check). OSM false friends and mistranslations: pavilion «Spor Pavyonu» (a «pavyon» is a nightclub) → «Spor Kulübü Binası», drugstore «Eczane» (a pharmacy) → «Kişisel Bakım Mağazası», kiln «Fırın» (a bakery) → «Seramik Fırını», spikes «Lastik Dişleri» (tread) → «Lastik Patlatıcı», shrine «Türbe» (a mausoleum) → «Kutsal Yer», plus trade shop, service area «Dinlenme Tesisi», swing gate, covered pavilion, 9-pin. English "contributors"/"library" in three copyright link texts translated. Precise Location «Kesin Konum» → iOS's «Tam Konum»; landmark «Referans Noktası» → «Simge Yapı» (glossary); feet «Ayak» → «Fit»; «Kaydedilmiş kayıtlı noktanız yok» doubled "saved"; the listening-prompt setting description read as an order. All AI choices, `unconfirmed`. Held: `osm_ice_stock` (added to Q7).
