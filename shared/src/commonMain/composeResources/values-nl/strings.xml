@@ -82,7 +82,7 @@
     <string name="markers_sort_button_sort_by_distance_voiceover">Gesorteerd op afstand</string>
     <string name="markers_no_markers_title">Aan de slag met markeringen</string>
     <string name="markers_no_markers_hint_1">Maak markeringen voor uw favoriete bestemmingen, routepunten of locaties waarvoor u een beschrijving wilt horen. Gebruik de knop ‘Nieuw’ rechtsboven in het scherm om uw huidige locatie of een plaats in de buurt te markeren, of zoek een plaats op het startscherm en selecteer ‘Opslaan als markering’.</string>
-    <string name="markers_no_markers_hint_2">Probeer uw huis te markeren, de toegang tot uw werkplek of uw favoriete plek in het park.</string>
+    <string name="markers_no_markers_hint_2">Probeer bijvoorbeeld uw huis, de ingang van uw werk of uw favoriete plek in het park te markeren.</string>
     <string name="markers_edit_screen_title_edit">Markering bewerken</string>
     <string name="markers_generic_name">Markering</string>
     <string name="markers_marker_with_name">Markering. %1$s</string>
@@ -464,13 +464,13 @@
     <string name="first_launch_permissions_notification">Meldingen</string>
     <string name="no_language_selected">Geen taal geselecteerd</string>
     <string name="settings_section_units">Meeteenheden</string>
-    <string name="settings_units_imperial">Imperial (voet)</string>
+    <string name="settings_units_imperial">Imperiaal (voet)</string>
     <string name="settings_units_metric">Metrisch (meter)</string>
     <string name="voice_engine">Tekst-naar-spraakmotor</string>
     <string name="preview_go_nearest_intersection">Ga naar het dichtstbijzijnde kruispunt</string>
     <string name="last_entry_in_list"> en %1$s</string>
     <string name="location_detail_full_screen_hint">Kaart op volledig scherm weergeven</string>
-    <string name="location_detail_exit_full_screen_hint">het volledige scherm van de kaart sluiten</string>
+    <string name="location_detail_exit_full_screen_hint">Volledig scherm van de kaart sluiten</string>
     <string name="route_detail_action_previous_disabled_hint">Inactief omdat de route al bij het begin is</string>
     <string name="route_detail_action_next_disabled_hint">Inactief omdat de route al bij het einde is</string>
     <string name="directions_near_road_and_settlement">Nabij %1$s en dicht bij %2$s</string>
@@ -563,7 +563,7 @@
     <string name="offline_map_details_alternate_city_list">Deze plaatsen zijn ook bekend als: %1$s</string>
     <string name="offline_map_storage_title">Offline kaartopslag</string>
     <string name="offline_map_storage_description">U kunt kaarten downloaden en op uw telefoon opslaan zodat Soundscape zonder internetverbinding werkt. Standaard worden kaarten opgeslagen in de externe opslag van uw telefoon, maar u kunt hier een andere locatie kiezen.</string>
-    <string name="offline_map_wifi_only">Alleen Wi‑Fi gebruiken voor kaartdownload</string>
+    <string name="offline_map_wifi_only">Alleen wifi gebruiken voor kaartdownload</string>
     <string name="text_field_clear_text">Tekst wissen</string>
     <string name="text_field_paste">Plakken</string>
     <string name="marker_name_description_hint">de naam van de markering bewerken</string>
@@ -624,7 +624,7 @@ Meld eventuele problemen, hoe klein ook, via “Contact opnemen met ondersteunin
     <string name="osm_picnic_site">Picknickplaats</string>
     <string name="osm_information">Informatie</string>
     <string name="osm_fire_extinguisher">Brandblusser</string>
-    <string name="osm_defibrillator">AED (defibrillator)</string>
+    <string name="osm_defibrillator">AED</string>
     <string name="osm_guide">Wegwijzer</string>
     <string name="osm_water">Water</string>
     <string name="osm_fire_hose">Brandslang</string>
@@ -646,7 +646,7 @@ Meld eventuele problemen, hoe klein ook, via “Contact opnemen met ondersteunin
     <string name="osm_signal">Signaal</string>
     <string name="osm_rock">Rots</string>
     <string name="osm_kiln">Oven</string>
-    <string name="osm_crane">Kraan</string>
+    <string name="osm_crane">Hijskraan</string>
     <string name="osm_rune_stone">Runensteen</string>
     <string name="osm_milestone">Mijlpaal</string>
     <string name="osm_lifeguard_platform">Reddersplatform</string>
@@ -691,7 +691,7 @@ Meld eventuele problemen, hoe klein ook, via “Contact opnemen met ondersteunin
     <string name="osm_vacuum_cleaner">Stofzuigerwinkel</string>
     <string name="osm_mobile_phone">Telefoonwinkel</string>
     <string name="osm_carpet">Tapijtwinkel</string>
-    <string name="osm_trade">Handelswinkel</string>
+    <string name="osm_trade">Bouwmaterialenhandel</string>
     <string name="osm_garden_centre">Tuincentrum</string>
     <string name="osm_florist">Bloemist</string>
     <string name="osm_fireplace">Haard</string>
@@ -712,7 +712,7 @@ Meld eventuele problemen, hoe klein ook, via “Contact opnemen met ondersteunin
     <string name="osm_tinsmith">Blikslagerij</string>
     <string name="osm_sun_protection">Zonnebeschermingswinkel</string>
     <string name="osm_sculptor">Beeldhouwatelier</string>
-    <string name="osm_metal_construction">Metaalconstructie</string>
+    <string name="osm_metal_construction">Metaalconstructiebedrijf</string>
     <string name="osm_handicraft">Ambachtelijke winkel</string>
     <string name="osm_cowshed">Koestal</string>
     <string name="osm_cabin">Blokhut</string>
@@ -735,7 +735,7 @@ Meld eventuele problemen, hoe klein ook, via “Contact opnemen met ondersteunin
     <string name="osm_biergarten">Biertuin</string>
     <string name="osm_running">Hardloopbaan</string>
     <string name="osm_glaziery">Glaszetterszaak</string>
-    <string name="osm_garages">Autogarages</string>
+    <string name="osm_garages">Garageboxen</string>
     <string name="osm_retail">Winkel</string>
     <string name="osm_hotel">Hotel</string>
     <string name="osm_camp_site">Camping</string>
@@ -888,7 +888,7 @@ Meld eventuele problemen, hoe klein ook, via “Contact opnemen met ondersteunin
     <string name="osm_cheese">Kaaswinkel</string>
     <string name="osm_bakery">Bakkerij</string>
     <string name="osm_telecommunication">Telecomwinkel</string>
-    <string name="osm_tax">Belastingkantoor</string>
+    <string name="osm_tax">Belastingadvieskantoor</string>
     <string name="osm_real_estate_agent">Makelaarskantoor</string>
     <string name="osm_notary">Notaris</string>
     <string name="osm_ngo">NGO-kantoor</string>
@@ -914,7 +914,7 @@ Meld eventuele problemen, hoe klein ook, via “Contact opnemen met ondersteunin
     <string name="osm_carpet_layer">Tapijtlegger</string>
     <string name="osm_beekeeper">Imker</string>
     <string name="osm_public">Openbare voorziening</string>
-    <string name="osm_dormitory">Slaapzaal</string>
+    <string name="osm_dormitory">Studentenhuis</string>
     <string name="osm_apartments">Appartementen</string>
     <string name="osm_internet_cafe">Internetcafé</string>
     <string name="osm_shoe_shop">Schoenenwinkel</string>
@@ -932,14 +932,14 @@ Meld eventuele problemen, hoe klein ook, via “Contact opnemen met ondersteunin
     <string name="osm_rugby_union">Rugbyveld</string>
     <string name="osm_orienteering">Oriëntatieterrein</string>
     <string name="osm_netball">Netbalveld</string>
-    <string name="osm_motor">Motorzaak</string>
+    <string name="osm_motor">Motorvoertuigenzaak</string>
     <string name="osm_kitesurfing">Kitesurflocatie</string>
     <string name="osm_karting">Kartbaan</string>
     <string name="osm_judo">Judohal</string>
     <string name="osm_horseshoes">Hoefijzerwerplocatie</string>
     <string name="osm_handball">Handbalveld</string>
     <string name="osm_golf">Golfbaan</string>
-    <string name="osm_gaelic_games">Gaelic-spelen (hurling en Gaelic football)</string>
+    <string name="osm_gaelic_games">Gaelic-sportveld</string>
     <string name="osm_diving">Duiklocatie</string>
     <string name="osm_darts">Dartlocatie</string>
     <string name="osm_climbing_adventure">Klimpark</string>
@@ -1065,7 +1065,7 @@ Meld eventuele problemen, hoe klein ook, via “Contact opnemen met ondersteunin
     <string name="osm_photographer">Fotograaf</string>
     <string name="osm_insulation">Isolatie</string>
     <string name="osm_electrician">Elektricien</string>
-    <string name="osm_dressmaker">Kleermaker</string>
+    <string name="osm_dressmaker">Naaiatelier</string>
     <string name="osm_caterer">Cateraar</string>
     <string name="osm_terrace">Terras</string>
     <string name="osm_toy_shop">Speelgoedwinkel</string>
@@ -1085,7 +1085,7 @@ Meld eventuele problemen, hoe klein ook, via “Contact opnemen met ondersteunin
     <string name="osm_generator">Generator</string>
     <string name="osm_beach">Strand</string>
     <string name="osm_naval_base">Marinebasis</string>
-    <string name="osm_works">Industrieterrein</string>
+    <string name="osm_works">Fabriekscomplex</string>
     <string name="osm_water_works">Drinkwaterinstallatie</string>
     <string name="osm_telescope">Telescoop</string>
     <string name="osm_pier">Pier</string>
@@ -1180,7 +1180,7 @@ Meld eventuele problemen, hoe klein ook, via “Contact opnemen met ondersteunin
     <string name="osm_locomotive">Locomotief</string>
     <string name="osm_fort">Fort</string>
     <string name="osm_services">Verzorgingsplaats</string>
-    <string name="osm_lifeguard_tower">Reddingspost</string>
+    <string name="osm_lifeguard_tower">Reddingstoren</string>
     <string name="osm_temple">Tempel</string>
     <string name="osm_national_park">Nationaal park</string>
     <string name="osm_heliport">Heliport</string>
@@ -1213,7 +1213,7 @@ Meld eventuele problemen, hoe klein ook, via “Contact opnemen met ondersteunin
     <string name="osm_aerodrome">Vliegveld</string>
     <string name="osm_shopping_mall">Winkelcentrum</string>
     <string name="osm_cinema">Bioscoop</string>
-    <string name="osm_rescue_station">Reddingspost</string>
+    <string name="osm_rescue_station">Reddingsstation</string>
     <string name="osm_airport">Luchthaven</string>
     <string name="osm_theatre">Theater</string>
     <string name="osm_library">Bibliotheek</string>
@@ -1243,7 +1243,7 @@ Meld eventuele problemen, hoe klein ook, via “Contact opnemen met ondersteunin
     <string name="osm_stile">Overstapje</string>
     <string name="osm_car_sharing">Autodelen</string>
     <string name="osm_customer_service">Klantenservice</string>
-    <string name="osm_watering_place">Drinkplaats (voor dieren)</string>
+    <string name="osm_watering_place">Drinkplaats voor dieren</string>
     <string name="osm_platform">Perron</string>
     <string name="osm_horse_stile">Paardenoversteek</string>
     <string name="osm_bureau_de_change">Wisselkantoor</string>
@@ -1257,7 +1257,7 @@ Meld eventuele problemen, hoe klein ook, via “Contact opnemen met ondersteunin
     <string name="osm_spending_area">Gebied voor kort verblijf</string>
     <string name="osm_bicycle_repair_station">Fietsreparatiepunt</string>
     <string name="osm_motorcycle_barrier">Motorbarrière</string>
-    <string name="osm_kent_carriage_gap">Opening voor koetsen (Kent‑stijl)</string>
+    <string name="osm_kent_carriage_gap">Kent-doorgang voor koetsen</string>
     <string name="osm_shared_space">Gedeelde ruimte</string>
     <string name="osm_cliff">Klif</string>
     <string name="osm_training_area">Oefenterrein</string>
@@ -1297,7 +1297,7 @@ Meld eventuele problemen, hoe klein ook, via “Contact opnemen met ondersteunin
     <string name="location_item_move_down">Naar beneden verplaatsen</string>
     <string name="street_description_between">Op %1$s tussen %2$s en %3$s</string>
     <string name="street_description_until">Op %1$s, %2$s tot %3$s</string>
-    <string name="street_description_since">Op %1$s, %2$s sinds %3$s</string>
+    <string name="street_description_since">Op %1$s, %2$s voorbij %3$s</string>
     <string name="osm_city">Stad</string>
     <string name="osm_town">Plaats</string>
     <string name="osm_neighbourhood">Wijk</string>
@@ -1325,7 +1325,7 @@ Meld eventuele problemen, hoe klein ook, via “Contact opnemen met ondersteunin
     <string name="tour_beacon_demo">U hoort nu het audiobaken. Het klinkt vanuit de richting van uw bestemming. Als u uw telefoon draait, hoort u het baken verschuiven en van klank veranderen. Probeer het nu.</string>
     <string name="tour_beacon_demo_locked">Wanneer uw telefoon vergrendeld is, blijft het baken toch spelen. Als u loopt of in een voertuig zit, gebruikt de app de richting van uw beweging om het audiobaken af te spelen. Ook wanneer uw telefoon vergrendeld is, kunt u hem echter vlak voor u houden als een kompas. Het baken gebruikt dan de richting waarin uw telefoon wijst. Probeer het nu.</string>
     <string name="tour_stop_beacon">Als u het baken wilt stoppen, tikt u op de knop Route stoppen.</string>
-    <string name="tour_finish">Dat voltooit de zelfstudie. U kunt deze opnieuw starten via het hoofdmenu. We hopen dat u de app nuttig vindt!</string>
+    <string name="tour_finish">Hiermee is de zelfstudie voltooid. U kunt deze opnieuw starten via het hoofdmenu. We hopen dat u de app nuttig vindt!</string>
     <string name="tour_cancel">De geleide zelfstudie is geannuleerd. Als u wilt, kunt u deze opnieuw starten via het hoofdmenu.</string>
     <string name="menu_audio_tutorial">Geleide zelfstudie</string>
     <string name="menu_audio_tutorial_cancel">Geleide zelfstudie annuleren</string>
@@ -1359,7 +1359,7 @@ Meld eventuele problemen, hoe klein ook, via “Contact opnemen met ondersteunin
     <string name="callouts_mobility_description">Informatie over kruispunten en vervoer</string>
     <string name="callouts_audio_beacon_description">Updates over de afstand tot het audiobaken wanneer dit is ingesteld</string>
     <string name="settings_search_results_language_description">U kunt online zoeken de lokale taal van het resultaat laten gebruiken, of forceren dat resultaten in het Engels, Frans of Duits worden teruggegeven.</string>
-    <string name="preview_go_hint">beweeg in deze richting naar het volgende kruispunt</string>
+    <string name="preview_go_hint">in deze richting naar het volgende kruispunt gaan</string>
     <string name="error_message_route_not_found">We kunnen de route niet in de database vinden.</string>
     <string name="error_message_deleting_route">Het verwijderen van de route is mislukt.</string>
     <string name="error_message_saving_route">Het opslaan van de route is mislukt.</string>
@@ -1455,9 +1455,9 @@ Meld eventuele problemen, hoe klein ook, via “Contact opnemen met ondersteunin
     <string name="settings_expanded">Uitgeklapt</string>
     <string name="ui_grant_permission">Toestemming verlenen</string>
     <string name="copyright_notices">Soundscape bouwt voort op deze uitstekende bibliotheken en gegevens van derden. Klik op de links om hun licenties te bekijken:</string>
-    <string name="osm_copyright">[©OpenStreetMap contributors](https://www.openstreetmap.org/copyright) leveren alle geografische gegevens die worden gebruikt voor de kaarten en audio in Soundscape.</string>
+    <string name="osm_copyright">[©OpenStreetMap-bijdragers](https://www.openstreetmap.org/copyright) leveren alle geografische gegevens die worden gebruikt voor de kaarten en audio in Soundscape.</string>
     <string name="openmaptiles_copyright">[©OpenMapTiles](https://github.com/openmaptiles/openmaptiles/blob/master/LICENSE.md) wordt gebruikt om de kaarttegels te genereren die we gebruiken.</string>
-    <string name="steam_copyright">[Steam Audio library ©Valve Corporation](https://github.com/ValveSoftware/steam-audio) wordt gebruikt om de 3D-audio te genereren en is beschikbaar voor gebruik onder de [Apache 2.0-licentie](https://github.com/ValveSoftware/steam-audio/blob/master/LICENSE.md).</string>
+    <string name="steam_copyright">[Steam Audio-bibliotheek ©Valve Corporation](https://github.com/ValveSoftware/steam-audio) wordt gebruikt om de 3D-audio te genereren en is beschikbaar voor gebruik onder de [Apache 2.0-licentie](https://github.com/ValveSoftware/steam-audio/blob/master/LICENSE.md).</string>
     <string name="trademark_disclaimer">Alle product- en bedrijfsnamen en logo's van derden zijn handelsmerken of geregistreerde handelsmerken en blijven het eigendom van de betreffende houders.</string>
     <string name="loading_indicator_content_description">Laden</string>
     <string name="offline_maps_extract_damaged">Beschadigd - verwijderen en opnieuw downloaden</string>
@@ -1511,12 +1511,12 @@ Meld eventuele problemen, hoe klein ook, via “Contact opnemen met ondersteunin
         <item quantity="one">%1$s terabyte</item>
         <item quantity="other">%1$s terabytes</item>
     </plurals>
-    <string name="help_config_voices_content_ios">Soundscape kan elke stem gebruiken die op uw iPhone is geïnstalleerd, behalve de Siri-stemmen. De *Enhanced*-stemmen klinken het best, maar u moet ze eerst downloaden. Ga in de app Instellingen van iOS naar Toegankelijkheid &gt; Lees en spreek &gt; Stemmen en selecteer een stem. Vóór iOS 26 heet *Lees en spreek* nog *Gesproken materiaal*. Om in Soundscape een stem te kiezen, opent u het menu en selecteert u *Instellingen*, dan *Audio* en dan *Stemmen*.</string>
+    <string name="help_config_voices_content_ios">Soundscape kan elke stem gebruiken die op uw iPhone is geïnstalleerd, behalve de Siri-stemmen. De stemmen met *Verbeterd* klinken het best, maar u moet ze eerst downloaden. Ga in de app Instellingen van iOS naar Toegankelijkheid &gt; Lezen en spreken &gt; Stemmen en selecteer een stem. Vóór iOS 26 heet *Lezen en spreken* nog *Gesproken materiaal*. Om in Soundscape een stem te kiezen, opent u het menu en selecteert u *Instellingen*, dan *Audio* en dan *Stemmen*.</string>
     <string name="settings_mix_audio">Audio met andere apps mixen</string>
     <string name="settings_mix_audio_description">Wanneer uitgeschakeld, worden andere audio‑apps gepauzeerd en zijn de mediacontroles op het vergrendelscherm beschikbaar</string>
     <string name="settings_head_tracking">Hoofdtracking inschakelen</string>
     <string name="settings_head_tracking_description">Plaats ruimtelijke audio ten opzichte van de richting waarin uw hoofd is gericht, met behulp van bewegingsgegevens van ondersteunde AirPods, Bose Frames of een externe Bluetooth‑IMU. Kalibreert automatisch terwijl u loopt.</string>
-    <string name="settings_head_tracking_description_android">Draai de 3D‑audio mee met uw hoofd in plaats van met uw telefoon. Werkt met Bose Frames of met een WitMotion Bluetooth‑bewegingssensor die u op uw hoofd draagt. De eerste 30 seconden van bewegen worden gebruikt om de hoofdtracking te kalibreren, en daarna bepaalt de richting van uw hoofd de positie van alle audio.</string>
+    <string name="settings_head_tracking_description_android">Draai de 3D‑audio mee met uw hoofd in plaats van met uw telefoon. Werkt met Bose Frames of met een WitMotion Bluetooth‑bewegingssensor die u op uw hoofd draagt. De eerste 30 seconden dat u beweegt, worden gebruikt om de hoofdtracking te kalibreren, en daarna bepaalt de richting van uw hoofd de positie van alle audio.</string>
     <string name="head_tracker_connected">%1$s-hoofdtracker verbonden</string>
     <string name="head_tracker_connected_battery">%1$s-hoofdtracker verbonden, batterij %2$d procent</string>
     <string name="head_tracker_calibrated">Hoofdtracking gekalibreerd, de richting van uw hoofd bepaalt nu de audio</string>
@@ -1579,7 +1579,7 @@ Meld eventuele problemen, hoe klein ook, via “Contact opnemen met ondersteunin
     <string name="confect_name_next_to">%1$s naast %2$s</string>
     <string name="street_description_relative_near">Op %1$s bij %2$s</string>
     <string name="directions_road_with_ref_and_name">%1$s (%2$s)</string>
-    <string name="oboe_copyright">[Oboe library ©The Android Open Source Project](https://github.com/google/oboe) wordt gebruikt om de audio met lage latentie af te spelen en is beschikbaar voor gebruik onder de [Apache 2.0-licentie](https://github.com/google/oboe/blob/main/LICENSE).</string>
+    <string name="oboe_copyright">[Oboe-bibliotheek ©The Android Open Source Project](https://github.com/google/oboe) wordt gebruikt om de audio met lage latentie af te spelen en is beschikbaar voor gebruik onder de [Apache 2.0-licentie](https://github.com/google/oboe/blob/main/LICENSE).</string>
     <string name="directions_entering_tunnel">U gaat een tunnel in</string>
     <string name="directions_entering_tunnel_named">U gaat %1$s in</string>
     <string name="directions_entering_tunnel_vehicle">U gaat een tunnel in</string>
@@ -1641,8 +1641,8 @@ Meld eventuele problemen, hoe klein ook, via “Contact opnemen met ondersteunin
     <string name="callouts_bus_and_tram_stops_description">Bushaltes en tramhaltes aankondigen wanneer u er langs komt</string>
     <string name="directions_approaching_name">U nadert %1$s</string>
     <string name="directions_generic_tram">de tramlijn</string>
-    <string name="ios_permission_location_when_in_use">Soundscape heeft uw locatie nodig om audio-navigatie te bieden en uw omgeving te beschrijven.</string>
-    <string name="ios_permission_location_always">Soundscape heeft uw locatie nodig om audio-navigatie te bieden, zelfs wanneer de app op de achtergrond draait.</string>
+    <string name="ios_permission_location_when_in_use">Soundscape heeft uw locatie nodig om audionavigatie te bieden en uw omgeving te beschrijven.</string>
+    <string name="ios_permission_location_always">Soundscape heeft uw locatie nodig om audionavigatie te bieden, zelfs wanneer de app op de achtergrond draait.</string>
     <string name="ios_permission_motion">Soundscape gebruikt bewegingsgegevens om te bepalen welke richting u op kijkt, wanneer u loopt, en om de audio-aankondigingen op uw omgeving af te stemmen.</string>
     <string name="ios_permission_bluetooth">Soundscape gebruikt Bluetooth om koptelefoons met hoofdtracking en andere audioapparaten te vinden en er verbinding mee te maken.</string>
     <string name="route_detail_edit_remove_waypoint_hint">dit routepunt uit de route verwijderen</string>
