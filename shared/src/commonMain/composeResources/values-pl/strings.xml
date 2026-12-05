@@ -47,8 +47,8 @@
     <string name="location_detail_action_preview_hint">rozpocząć podgląd tej lokalizacji</string>
     <string name="location_detail_add_waypoint_existing_hint">usunąć ten znacznik z trasy</string>
     <string name="location_detail_add_waypoint_new_hint">dodać ten znacznik jako punkt trasy</string>
-    <string name="location_detail_full_screen_hint">wyświetlić mapę na pełnym ekranie</string>
-    <string name="location_detail_exit_full_screen_hint">zamknąć mapę w trybie pełnoekranowym</string>
+    <string name="location_detail_full_screen_hint">Wyświetl mapę na pełnym ekranie</string>
+    <string name="location_detail_exit_full_screen_hint">Zamknij mapę pełnoekranową</string>
     <string name="route_detail_action_start_route">Rozpocznij trasę</string>
     <string name="route_detail_action_stop_route">Zatrzymaj trasę</string>
     <string name="route_detail_action_edit">Edytuj trasę</string>
@@ -89,7 +89,7 @@
     <string name="markers_sort_button_sort_by_distance">Odległość</string>
     <string name="markers_sort_button_sort_by_distance_voiceover">Posortowano według odległości</string>
     <string name="markers_no_markers_title">Pierwsze kroki ze znacznikami</string>
-    <string name="markers_no_markers_hint_1">Twórz znaczniki dla swoich ulubionych celów, punktów trasy lub dowolnych lokalizacji, o których chcesz otrzymywać komunikaty. Użyj przycisku „Nowy” w prawym górnym rogu ekranu, aby oznaczyć bieżącą lokalizację lub miejsce w pobliżu, albo wyszukaj miejsce na ekranie głównym i wybierz „Zapisz jako znacznik”.</string>
+    <string name="markers_no_markers_hint_1">Twórz znaczniki dla swoich ulubionych celów, punktów trasy lub dowolnych lokalizacji, o których Soundscape ma cię powiadamiać. Użyj przycisku „Nowy” w prawym górnym rogu ekranu, aby oznaczyć bieżącą lokalizację lub miejsce w pobliżu, albo wyszukaj miejsce na ekranie głównym i wybierz „Zapisz jako znacznik”.</string>
     <string name="markers_no_markers_hint_2">Spróbuj oznaczyć swój dom, wejście do pracy lub ulubione miejsce w parku.</string>
     <string name="markers_edit_screen_title_edit">Edytuj znacznik</string>
     <string name="markers_generic_name">Znacznik</string>
@@ -249,7 +249,7 @@
     <string name="help_basics_intro">Soundscape opisuje dźwiękiem świat wokół ciebie. Każde miejsce słyszysz z kierunku, w którym się znajduje. Dzięki temu wiesz, gdzie coś jest, a nie tylko, co to jest.</string>
     <string name="help_basics_callouts">Gdy idziesz, Soundscape powiadamia o ulicach, skrzyżowaniach i miejscach w pobliżu. Nie musisz nic robić. Zobacz stronę pomocy *Automatyczne powiadomienia głosowe*.</string>
     <string name="help_basics_buttons">Cztery przyciski na dole ekranu głównego opisują twoje otoczenie, kiedy tylko o to poprosisz. Są to *Moja lokalizacja*, *Wokół mnie*, *Przede mną* i *Bliskie znaczniki*.</string>
-    <string name="help_basics_beacon">Dźwięk naprowadzający to dźwięk dobiegający z kierunku miejsca, które wybierzesz. Pokazuje, gdzie jest to miejsce, a ty decydujesz, jak tam dotrzeć. Zobacz stronę pomocy *Dźwięk naprowadzający*.</string>
+    <string name="help_basics_beacon">Dźwięk naprowadzający to dźwięk dobiegający z kierunku miejsca, które wybierzesz. Wskazuje, gdzie jest to miejsce, a ty decydujesz, jak tam dotrzeć. Zobacz stronę pomocy *Dźwięk naprowadzający*.</string>
     <string name="help_basics_direction_heading">W którą stronę jesteś zwrócony</string>
     <string name="help_basics_direction">Gdy idziesz, Soundscape korzysta z kierunku twojego ruchu. Telefon może więc zostać w kieszeni lub torbie. Gdy stoisz w miejscu, skieruj górną krawędź telefonu w stronę, w którą jesteś zwrócony. Soundscape używa wtedy telefonu jako kompasu. Jeśli telefon jest zablokowany albo Soundscape nie jest widoczny na ekranie, trzymaj też telefon poziomo.</string>
     <string name="help_basics_headphones_heading">Słuchawki</string>
@@ -270,7 +270,7 @@
     <string name="help_edit_markers_page_title">Dostosowywanie znaczników</string>
     <string name="help_remote_page_title">Sterowanie przyciskami multimedialnymi</string>
     <string name="terms_of_use_title">Warunki korzystania z Soundscape</string>
-    <string name="terms_of_use_message">Korzystanie z Soundscape podlega warunkom %1$s oraz warunkom przedstawionym poniżej (łącznie zwanymi „Warunkami użytkowania”).</string>
+    <string name="terms_of_use_message">Korzystanie z Soundscape podlega warunkom %1$s oraz warunkom przedstawionym poniżej (łącznie zwanymi *„Warunkami użytkowania”*).</string>
     <string name="terms_of_use_service_agreement">Umowa o świadczenie usług Scottish Tech Army</string>
     <string name="terms_of_use_accept_checkbox_acc_label">Akceptuję warunki użytkowania</string>
     <string name="terms_of_use_medical_safety_disclaimer">Przyjmujesz do wiadomości, że Soundscape (1) nie jest zaprojektowany, przeznaczony ani udostępniony jako urządzenie medyczne oraz (2) nie jest zaprojektowany ani przeznaczony do zastąpienia profesjonalnej porady medycznej, diagnozy, leczenia ani oceny i nie powinien być używany jako zamiennik profesjonalnej porady medycznej, diagnozy, leczenia ani oceny.\n\nOstrzeżenie dotyczące bezpieczeństwa\n\nSoundscape jest narzędziem nawigacyjnym i nie powinien być używany zamiast umiejętności poruszania się, świadomości otoczenia oraz zdrowego rozsądku. Zachowaj ostrożność podczas poruszania się w swoim otoczeniu, ponieważ dane mapowe użyte w programie Soundscape pochodzą od podmiotu trzeciego i mogą mieć ograniczoną dokładność.</string>
@@ -306,7 +306,7 @@
     <string name="first_launch_change_language">Zmień język</string>
     <string name="first_launch_change_language_hint">zmienić język używany przez aplikację</string>
     <string name="help_text_destination_beacons_what">Dźwięk naprowadzający to dźwięk dobiegający z kierunku miejsca, które wybierzesz. Mówi ci, gdzie jest to miejsce w linii prostej. Nie podaje wskazówek zakręt po zakręcie, więc drogę wybierasz samodzielnie.</string>
-    <string name="help_text_destination_beacons_when">Dźwięk naprowadzający zmienia się, gdy jesteś zwrócony w stronę miejsca albo idziesz prosto do niego. Aby znaleźć ten dźwięk, trzymaj telefon poziomo i powoli się obracaj. Inny dźwięk naprowadzający możesz wybrać w *Ustawienia*.</string>
+    <string name="help_text_destination_beacons_when">Dźwięk naprowadzający zmienia się, gdy jesteś zwrócony w stronę miejsca albo idziesz prosto do niego. Aby znaleźć ten dźwięk, trzymaj telefon poziomo i powoli się obracaj. Inny dźwięk naprowadzający możesz wybrać na ekranie *Ustawienia*.</string>
     <string name="help_text_destination_beacons_how_1">1. Znajdź miejsce. Użyj paska wyszukiwania albo pozycji *Miejsca w pobliżu*, *Znaczniki* lub *Bieżąca lokalizacja* na ekranie głównym.\n\n2. Wybierz miejsce, aby otworzyć *Szczegóły lokalizacji*.\n\n3. Wybierz *Uruchom dźwięk naprowadzający*.\n\nSoundscape wraca do ekranu głównego i naprowadzanie się zaczyna. Ekran główny pokazuje nazwę miejsca i odległość do niego.</string>
     <string name="help_text_destination_beacons_how_2">Wybierz *Zatrzymaj trasę* na ekranie głównym. Przycisk ma tę nazwę także wtedy, gdy naprowadzanie nie jest częścią trasy.</string>
     <string name="help_text_destination_beacons_how_3">Wybierz *Wycisz dźwięk naprowadzający* na ekranie głównym. Soundscape nadal mówi ci po drodze, jak daleko jest miejsce. Wybierz *Włącz dźwięk naprowadzający*, aby znów słyszeć dźwięk naprowadzający.</string>
@@ -336,7 +336,7 @@
     <string name="help_text_buttons_direction">Jeśli stoisz w miejscu, najpierw skieruj górną krawędź telefonu w stronę, w którą jesteś zwrócony. Jeśli telefon jest zablokowany albo Soundscape nie jest widoczny na ekranie, trzymaj też telefon poziomo.</string>
     <string name="help_text_remote_control_what">Możesz sterować Soundscape przyciskami multimedialnymi na słuchawkach: *odtwórz/pauza*, *następny* i *poprzedni*. Działa to ze słuchawkami przewodowymi i Bluetooth. Działa też wtedy, gdy Soundscape jest w tle albo telefon jest zablokowany.\n\nNie wszystkie słuchawki mają wszystkie trzy przyciski.</string>
     <string name="help_text_remote_control_when">Przyciski sterują Soundscape tylko wtedy, gdy żadna inna aplikacja nie odtwarza dźwięku. Jeśli słuchasz muzyki lub podcastu, przyciski sterują tamtą aplikacją.</string>
-    <string name="help_text_remote_control_when_ios">Przyciski sterują Soundscape tylko wtedy, gdy żadna inna aplikacja nie odtwarza dźwięku. Jeśli słuchasz muzyki lub podcastu, przyciski sterują tamtą aplikacją.\n\nPrzyciski nie sterują też Soundscape, gdy w *Ustawienia* jest włączona opcja *Mieszaj dźwięk z innymi aplikacjami*.</string>
+    <string name="help_text_remote_control_when_ios">Przyciski sterują Soundscape tylko wtedy, gdy żadna inna aplikacja nie odtwarza dźwięku. Jeśli słuchasz muzyki lub podcastu, przyciski sterują tamtą aplikacją.\n\nPrzyciski nie sterują też Soundscape, gdy na ekranie *Ustawienia* jest włączona opcja *Mieszaj dźwięk z innymi aplikacjami*.</string>
     <string name="help_text_remote_control_modes">Przyciski mogą działać na dwa sposoby: *Tryb oryginalny* albo *Menu audio*. Aby wybrać, otwórz menu i wybierz *Ustawienia*, a potem *Sterowanie przyciskami multimedialnymi*.</string>
     <string name="help_text_remote_control_original">*Odtwórz/pauza* wycisza dźwięk naprowadzający. Naciśnij ponownie, aby znów go słyszeć.\n\n*Następny* przenosi naprowadzanie do następnego punktu trasy, gdy idziesz trasą. W innym przypadku uruchamia *Wokół mnie*.\n\n*Poprzedni* przenosi naprowadzanie do poprzedniego punktu trasy, gdy idziesz trasą. W innym przypadku zmienia ustawienie *Szczegółowość powiadomień*. Każde naciśnięcie przechodzi o jeden poziom ciszej: *Szczegółowy*, *Uproszczony*, *Podstawowy*, a potem *Wyciszony*. Kolejne naciśnięcie wraca do poziomu *Szczegółowy*. Soundscape mówi nazwę nowego poziomu.</string>
     <string name="help_text_remote_control_audio_menu">Menu audio daje więcej działań przy użyciu tych samych trzech przycisków. Soundscape odczytuje każdą opcję na głos.\n\n*Następny* przechodzi do następnej opcji. Po ostatniej opcji wraca do pierwszej.\n\n*Odtwórz/pauza* wybiera ostatnio usłyszaną opcję.\n\n*Poprzedni* zmienia ustawienie *Szczegółowość powiadomień*, tak samo jak w trybie *Tryb oryginalny*.\n\nMenu zaczyna się od czterech grup: *Słuchaj opisu otoczenia*, *Sterowanie trasą*, *Rozpocznij trasę* i *Uruchom dźwięk naprowadzający*. Wybierz grupę, aby usłyszeć jej działania. Grupy *Słuchaj opisu otoczenia* i *Sterowanie trasą* kończą się pozycją *Menu główne*, która wraca do czterech grup.</string>
@@ -653,7 +653,7 @@ Prosimy o dalsze zgłaszanie wszelkich problemów, nawet najmniejszych, za pomoc
     <string name="osm_generic_object">Obiekt ogólny</string>
     <string name="osm_signal">Sygnalizacja</string>
     <string name="osm_rock">Skała</string>
-    <string name="osm_kiln">Piec</string>
+    <string name="osm_kiln">Piec do wypalania</string>
     <string name="osm_crane">Dźwig</string>
     <string name="osm_rune_stone">Kamień runiczny</string>
     <string name="osm_milestone">Słup milowy</string>
@@ -695,11 +695,11 @@ Prosimy o dalsze zgłaszanie wszelkich problemów, nawet najmniejszych, za pomoc
     <string name="osm_shop">Sklep</string>
     <string name="osm_newsagent">Kiosk z prasą</string>
     <string name="osm_anime">Sklep z anime</string>
-    <string name="osm_musical_instrument">Sklep muzyczny</string>
+    <string name="osm_musical_instrument">Sklep z instrumentami muzycznymi</string>
     <string name="osm_vacuum_cleaner">Sklep z odkurzaczami</string>
     <string name="osm_mobile_phone">Sklep z telefonami komórkowymi</string>
     <string name="osm_carpet">Sklep z dywanami</string>
-    <string name="osm_trade">Sklep handlowy</string>
+    <string name="osm_trade">Hurtownia budowlana</string>
     <string name="osm_garden_centre">Centrum ogrodnicze</string>
     <string name="osm_florist">Kwiaciarnia</string>
     <string name="osm_fireplace">Kominek</string>
@@ -747,7 +747,7 @@ Prosimy o dalsze zgłaszanie wszelkich problemów, nawet najmniejszych, za pomoc
     <string name="osm_retail">Sklep detaliczny</string>
     <string name="osm_hotel">Hotel</string>
     <string name="osm_camp_site">Kemping</string>
-    <string name="osm_rugby_league">Boisko do rugby league</string>
+    <string name="osm_rugby_league">Boisko do rugby trzynastoosobowego</string>
     <string name="osm_roller_skating">Tor do jazdy na wrotkach</string>
     <string name="osm_multi">Obiekt wielofunkcyjny</string>
     <string name="osm_ice_hockey">Lodowisko do hokeja</string>
@@ -776,7 +776,7 @@ Prosimy o dalsze zgłaszanie wszelkich problemów, nawet najmniejszych, za pomoc
     <string name="osm_rowing">Wioślarstwo</string>
     <string name="osm_model_aerodrome">Lotnisko modelarskie</string>
     <string name="osm_korfball">Korfball</string>
-    <string name="osm_ice_stock">Eisstock (sport na lodzie)</string>
+    <string name="osm_ice_stock">Curling bawarski</string>
     <string name="osm_gymnastics">Gimnastyka</string>
     <string name="osm_football">Piłka nożna</string>
     <string name="osm_field_hockey">Hokej na trawie</string>
@@ -785,11 +785,11 @@ Prosimy o dalsze zgłaszanie wszelkich problemów, nawet najmniejszych, za pomoc
     <string name="osm_curling">Curling</string>
     <string name="osm_cricket_nets">Siatki treningowe krykieta</string>
     <string name="osm_cliff_diving">Skoki z klifu</string>
-    <string name="osm_boules">Petanque (bule)</string>
+    <string name="osm_boules">Bule</string>
     <string name="osm_bobsleigh">Bobslej</string>
     <string name="osm_baseball">Baseball</string>
     <string name="osm_aikido">Aikido</string>
-    <string name="osm_10pin">Kręgielnia (tenpin)</string>
+    <string name="osm_10pin">Kręgielnia</string>
     <string name="osm_weapons">Sklep z bronią</string>
     <string name="osm_pet">Sklep zoologiczny</string>
     <string name="osm_money_lender">Firma pożyczkowa</string>
@@ -797,7 +797,7 @@ Prosimy o dalsze zgłaszanie wszelkich problemów, nawet najmniejszych, za pomoc
     <string name="osm_books">Księgarnia</string>
     <string name="osm_bookmaker">Punkt bukmacherski</string>
     <string name="osm_photo">Studio fotograficzne</string>
-    <string name="osm_craft">Sklep z rękodziełem</string>
+    <string name="osm_craft">Sklep z artykułami do rękodzieła</string>
     <string name="osm_motorcycle">Sklep motocyklowy</string>
     <string name="osm_hunting">Sklep myśliwski</string>
     <string name="osm_window_blind">Sklep z żaluzjami</string>
@@ -875,7 +875,7 @@ Prosimy o dalsze zgłaszanie wszelkich problemów, nawet najmniejszych, za pomoc
     <string name="osm_paddle_tennis">Kort do padla</string>
     <string name="osm_hockey">Boisko do hokeja</string>
     <string name="osm_fencing">Szermierka</string>
-    <string name="osm_bowls">Boisko do bowls (gra na trawie)</string>
+    <string name="osm_bowls">Boisko do bowls</string>
     <string name="osm_badminton">Kort do badmintona</string>
     <string name="osm_archery">Strzelnica łucznicza</string>
     <string name="osm_american_football">Boisko do futbolu amerykańskiego</string>
@@ -954,7 +954,7 @@ Prosimy o dalsze zgłaszanie wszelkich problemów, nawet najmniejszych, za pomoc
     <string name="osm_basketball">Boisko do koszykówki</string>
     <string name="osm_bandy">Lodowisko do bandy</string>
     <string name="osm_australian_football">Boisko do futbolu australijskiego</string>
-    <string name="osm_9pin">Tor do kręgli (9-pin)</string>
+    <string name="osm_9pin">Kręgielnia klasyczna</string>
     <string name="osm_vacant">Pusty lokal</string>
     <string name="osm_lottery">Punkt sprzedaży losów</string>
     <string name="osm_trophy">Sklep z pucharami i medalami</string>
@@ -1014,14 +1014,14 @@ Prosimy o dalsze zgłaszanie wszelkich problemów, nawet najmniejszych, za pomoc
     <string name="osm_industrial">Teren przemysłowy</string>
     <string name="osm_wilderness_hut">Chatka na odludziu</string>
     <string name="osm_hostel">Hostel</string>
-    <string name="osm_caravan_site">Pole kempingowe</string>
+    <string name="osm_caravan_site">Pole karawaningowe</string>
     <string name="osm_weightlifting">Obiekt do podnoszenia ciężarów</string>
     <string name="osm_taekwondo">Klub taekwon-do</string>
     <string name="osm_swimming">Basen</string>
     <string name="osm_surfing">Miejsce do surfingu</string>
     <string name="osm_skating">Miejsce do jazdy na łyżwach i rolkach</string>
     <string name="osm_racquet">Obiekt do sportów rakietowych</string>
-    <string name="osm_pelota">Kort do pelota</string>
+    <string name="osm_pelota">Kort do peloty</string>
     <string name="osm_paragliding">Miejsce do paralotniarstwa</string>
     <string name="osm_parachuting">Strefa skoków spadochronowych</string>
     <string name="osm_motocross">Tor motocrossowy</string>
@@ -1206,7 +1206,7 @@ Prosimy o dalsze zgłaszanie wszelkich problemów, nawet najmniejszych, za pomoc
     <string name="osm_barracks">Koszary</string>
     <string name="osm_windmill">Wiatrak</string>
     <string name="osm_watermill">Młyn wodny</string>
-    <string name="osm_communications_tower">Wieża komunikacyjna</string>
+    <string name="osm_communications_tower">Wieża telekomunikacyjna</string>
     <string name="osm_swimming_area">Strefa pływania</string>
     <string name="osm_slipway">Rampa do wodowania łodzi</string>
     <string name="osm_nature_reserve">Rezerwat przyrody</string>
@@ -1234,7 +1234,7 @@ Prosimy o dalsze zgłaszanie wszelkich problemów, nawet najmniejszych, za pomoc
     <string name="osm_lift">Winda</string>
     <string name="osm_unmanaged_crossing">Przejście dla pieszych bez sygnalizacji</string>
     <string name="osm_pharmacy">Apteka</string>
-    <string name="osm_kneipp_water_cure">Kneipp (kuracja wodna)</string>
+    <string name="osm_kneipp_water_cure">Brodzik Kneippa</string>
     <string name="osm_food_court">Strefa gastronomiczna</string>
     <string name="osm_chemist">Drogeria</string>
     <string name="osm_checkpoint">Punkt kontrolny</string>
@@ -1308,7 +1308,7 @@ Prosimy o dalsze zgłaszanie wszelkich problemów, nawet najmniejszych, za pomoc
     <string name="street_description_since">Na %1$s, %2$s od %3$s</string>
     <string name="osm_city">Miasto</string>
     <string name="osm_town">Miasteczko</string>
-    <string name="osm_neighbourhood">Dzielnica</string>
+    <string name="osm_neighbourhood">Osiedle</string>
     <string name="osm_village">Wieś</string>
     <string name="osm_hamlet">Osada</string>
     <string name="osm_recreation_ground">Teren rekreacyjny</string>
@@ -1328,7 +1328,7 @@ Prosimy o dalsze zgłaszanie wszelkich problemów, nawet najmniejszych, za pomoc
     <string name="tour_around_me">Kolejny przycisk to „Wokół mnie”. Informuje o tym, co jest w pobliżu w każdym kierunku. Stuknij „Wokół mnie”.</string>
     <string name="tour_ahead">Następny przycisk to „Przede mną”. Mówi o tym, co znajduje się przed Tobą. Stuknij „Przede mną”.</string>
     <string name="tour_nearby_markers">Ostatni przycisk to „Bliskie znaczniki”, który powiadamia o zapisanych miejscach wokół Ciebie. Stuknij „Bliskie znaczniki”, aby to wypróbować.</string>
-    <string name="tour_markers_and_routes">Znacznik został utworzony. Uruchomimy dźwięk naprowadzający, który poprowadzi nas do tej lokalizacji. Stuknij „Znaczniki”, tuż pod „Miejsca w pobliżu”.</string>
+    <string name="tour_markers_and_routes">Znacznik został utworzony. Uruchomimy dźwięk naprowadzający, który poprowadzi nas do tej lokalizacji. Stuknij „Znaczniki”, tuż pod przyciskiem „Miejsca w pobliżu”.</string>
     <string name="tour_start_beacon">Jesteś teraz na ekranie „Znaczniki”, gdzie widoczne są wszystkie zapisane znaczniki. Wybierz znacznik, a gdy pojawi się ekran „Szczegóły lokalizacji”, stuknij „Uruchom dźwięk naprowadzający”.</string>
     <string name="tour_beacon_demo">Teraz możesz usłyszeć dźwięk naprowadzający. Odtwarzany jest z kierunku Twojego celu. Gdy obracasz telefon, usłyszysz, jak dźwięk naprowadzający przesuwa się i zmienia brzmienie. Wypróbuj to teraz.</string>
     <string name="tour_beacon_demo_locked">Gdy telefon jest zablokowany, dźwięk naprowadzający nadal będzie odtwarzany. Jeśli idziesz lub jedziesz pojazdem, aplikacja używa kierunku Twojego ruchu do odtwarzania dźwięku naprowadzającego. Jednak nawet gdy telefon jest zablokowany, możesz trzymać go płasko przed sobą jak kompas. Wtedy naprowadzanie użyje kierunku, w którym telefon wskazuje. Wypróbuj to teraz.</string>
@@ -1351,7 +1351,7 @@ Prosimy o dalsze zgłaszanie wszelkich problemów, nawet najmniejszych, za pomoc
     <string name="tour_continue_button">Kontynuuj</string>
     <string name="tour_continue_hint">zamknąć okienko i kontynuować samouczek</string>
     <string name="location_detail_action_beacon_from_markers">Uruchom dźwięk naprowadzający na tym znaczniku</string>
-    <string name="location_detail_full_screen_for_edit_hint">wyświetlić mapę w trybie pełnoekranowym i edytować lokalizację znacznika</string>
+    <string name="location_detail_full_screen_for_edit_hint">Wyświetl mapę na pełnym ekranie i edytuj lokalizację znacznika</string>
     <string name="street_description_relative_before">Na %1$s tuż przed %2$s</string>
     <string name="street_description_relative_after">Na %1$s tuż po %2$s</string>
     <string name="street_description_intersection">W pobliżu skrzyżowania %1$s</string>
@@ -1443,7 +1443,7 @@ Prosimy o dalsze zgłaszanie wszelkich problemów, nawet najmniejszych, za pomoc
     <string name="settings_relative_directions_degrees">Stopnie</string>
     <string name="settings_relative_directions_left_right">Lewo/Prawo</string>
     <string name="callout_settings_position_text">Uwzględniaj odległość i kierunek w powiadomieniach o punktach zainteresowania</string>
-    <string name="callout_settings_position_description">Domyślnie komunikaty o punktach zainteresowania nie zawierają odległości ani kierunku. To ustawienie je dodaje.</string>
+    <string name="callout_settings_position_description">Domyślnie powiadomienia o punktach zainteresowania nie zawierają odległości ani kierunku. To ustawienie je dodaje.</string>
     <string name="relative_clock_direction">na godzinie %1$s</string>
     <plurals name="relative_degrees_direction">
         <item quantity="one">pod kątem %1$s stopni</item>
@@ -1465,9 +1465,9 @@ Prosimy o dalsze zgłaszanie wszelkich problemów, nawet najmniejszych, za pomoc
     <string name="settings_expanded">Rozwinięte</string>
     <string name="ui_grant_permission">Przyznaj uprawnienie</string>
     <string name="copyright_notices">Soundscape opiera się na tych znakomitych bibliotekach i danych stron trzecich. Kliknij linki, aby zobaczyć ich licencje:</string>
-    <string name="osm_copyright">[©OpenStreetMap contributors](https://www.openstreetmap.org/copyright) dostarczają wszystkie dane geograficzne wykorzystywane do mapowania i generowania dźwięku w Soundscape.</string>
+    <string name="osm_copyright">[© autorzy OpenStreetMap](https://www.openstreetmap.org/copyright) dostarczają wszystkie dane geograficzne wykorzystywane do mapowania i generowania dźwięku w Soundscape.</string>
     <string name="openmaptiles_copyright">[©OpenMapTiles](https://github.com/openmaptiles/openmaptiles/blob/master/LICENSE.md) jest używany do generowania kafelków mapy, których używamy.</string>
-    <string name="steam_copyright">[Steam Audio library ©Valve Corporation](https://github.com/ValveSoftware/steam-audio) służy do generowania dźwięku 3D i jest udostępniona do użytku na warunkach [licencji Apache 2.0](https://github.com/ValveSoftware/steam-audio/blob/master/LICENSE.md).</string>
+    <string name="steam_copyright">[Biblioteka Steam Audio ©Valve Corporation](https://github.com/ValveSoftware/steam-audio) służy do generowania dźwięku 3D i jest udostępniona do użytku na warunkach [licencji Apache 2.0](https://github.com/ValveSoftware/steam-audio/blob/master/LICENSE.md).</string>
     <string name="trademark_disclaimer">Wszystkie nazwy produktów i firm oraz logotypy stron trzecich są znakami towarowymi lub zarejestrowanymi znakami towarowymi i pozostają własnością ich odpowiednich właścicieli.</string>
     <string name="loading_indicator_content_description">Wczytywanie</string>
     <string name="offline_maps_extract_damaged">Uszkodzona — usuń i pobierz ponownie</string>
@@ -1543,7 +1543,7 @@ Prosimy o dalsze zgłaszanie wszelkich problemów, nawet najmniejszych, za pomoc
         <item quantity="many">%1$s terabajtów</item>
         <item quantity="other">%1$s terabajtów</item>
     </plurals>
-    <string name="help_config_voices_content_ios">Soundscape może używać dowolnego głosu zainstalowanego na iPhonie, z wyjątkiem głosów Siri. Głosy *Enhanced* (Ulepszone) brzmią najlepiej, ale najpierw trzeba je pobrać. W aplikacji Ustawienia systemu iOS przejdź do Dostępność &gt; Czytanie i mówienie &gt; Głosy i wybierz głos. Przed iOS 26 pozycja *Czytanie i mówienie* nazywa się *Mówiony tekst*. Aby wybrać głos w Soundscape, otwórz menu i wybierz *Ustawienia*, potem *Dźwięk*, a potem *Wybór głosu TTS*.</string>
+    <string name="help_config_voices_content_ios">Soundscape może używać dowolnego głosu zainstalowanego na iPhonie, z wyjątkiem głosów Siri. Głosy oznaczone jako *Rozszerzony* brzmią najlepiej, ale najpierw trzeba je pobrać. W aplikacji Ustawienia systemu iOS przejdź do Dostępność &gt; Czytaj i mów &gt; Głosy i wybierz głos. Przed iOS 26 pozycja *Czytaj i mów* nazywa się *Zawartość mówiona*. Aby wybrać głos w Soundscape, otwórz menu i wybierz *Ustawienia*, potem *Dźwięk*, a potem *Wybór głosu TTS*.</string>
     <string name="settings_mix_audio">Mieszaj dźwięk z innymi aplikacjami</string>
     <string name="settings_mix_audio_description">Gdy wyłączone, inne aplikacje audio zostaną wstrzymane, a na ekranie blokady będzie dostępne sterowanie mediami</string>
     <string name="settings_head_tracking">Włącz śledzenie ruchu głowy</string>
@@ -1611,7 +1611,7 @@ Prosimy o dalsze zgłaszanie wszelkich problemów, nawet najmniejszych, za pomoc
     <string name="confect_name_next_to">%1$s obok %2$s</string>
     <string name="street_description_relative_near">Na %1$s w pobliżu %2$s</string>
     <string name="directions_road_with_ref_and_name">%1$s (%2$s)</string>
-    <string name="oboe_copyright">[Oboe library ©The Android Open Source Project](https://github.com/google/oboe) służy do odtwarzania dźwięku z niskim opóźnieniem i jest udostępniona do użytku na warunkach [licencji Apache 2.0](https://github.com/google/oboe/blob/main/LICENSE).</string>
+    <string name="oboe_copyright">[Biblioteka Oboe ©The Android Open Source Project](https://github.com/google/oboe) służy do odtwarzania dźwięku z niskim opóźnieniem i jest udostępniona do użytku na warunkach [licencji Apache 2.0](https://github.com/google/oboe/blob/main/LICENSE).</string>
     <string name="directions_entering_tunnel">Wchodzisz do tunelu</string>
     <string name="directions_entering_tunnel_named">Wchodzisz do %1$s</string>
     <string name="directions_entering_tunnel_vehicle">Wjeżdżasz do tunelu</string>
