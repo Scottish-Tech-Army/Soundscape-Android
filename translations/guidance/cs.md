@@ -19,7 +19,7 @@ Read with [`_common.md`](_common.md).
   split (see `bg.md` BG-T4).
 - «%1$s, vede doleva» is descriptive (C11).
 
-One `agreed` defect. Questions: `docs/translation-questions/questions-cs.md` (Q1…Q8).
+One `agreed` defect. Questions: `docs/translation-questions/questions-cs.md` (Q1…Q9).
 
 ## Glossary
 
@@ -68,7 +68,8 @@ Nothing yet.
 5. Is vykání right?
 6. Beacon «zvukový maják»: natural? (AI-only term, asked for confirmation)
 7. **The four detail levels** (Podrobný / Zjednodušený / Základní / Bez zvuku), renamed 2026-09-30 (C22) and retranslated literally: distinct by ear? Better names for the middle two?
-8. Anything else.
+8. Motorway junctions (C9): «Na M8 u sjezdu 2, Robroyston» since 2026-12-05 (was «u Sjezd 2», nominative after «u»). AI choice: natural? «sjezd» or «exit»/«křižovatka»?
+9. Anything else.
 
 ## Provenance
 
@@ -90,3 +91,5 @@ Most serious fixed:
 - `faq_holding_phone_flat_answer`: The reflexive is missing: 'všimnete si, že ztiší' reads as 'that it silences [something]'.
 Also changed the same day:
 - `c85663f73`: `help_text_remote_control_how` now names the real Around Me button, following the English fix.
+
+**2026-12-05 — full review (1697 units), no speaker involved.** 23 flagged, all applied in `a5bf4834b`. Junction strings only follow «u», so genitive «sjezdu %1$s» (asked as Q8); quotes restored around the marker name in the share message; `voice_cmd_not_recognized` «zobrazí» (visual) → «vyjmenuje»; beacon FAQ «maják jako maják» (tautology, C2) → «jako maják na pobřeží, jen pro uši». iOS voices help: «Vylepšená verze», «Čtení a mluvení» (Apple's labels). Place types that shared a word: pylon «Stožár vedení» (= mast), arcade «Zábavní herna» (= gambling «herna»), scuba «Přístrojové potápění», variety store, SES station «Stanice civilní ochrany» (= ambulance station), electrical «Elektroinstalační materiál»; «Hasicí tlumice» (not a word) → «plácačka», «Fast food» → «Rychlé občerstvení», «Klíčová služba» → «Výroba klíčů», construction «Staveniště» (same as construction site, as the English means the same), tea shop, water tank, wilderness hut «Útulna», sailing «Jachting», rugby league, bunker silo, trade «Stavebniny». All AI choices, `unconfirmed`.

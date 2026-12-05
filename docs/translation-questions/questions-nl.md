@@ -115,21 +115,21 @@ misschien beter leest. Op knoppen en in menu's blijft het „Markering”.
 **De vraag:** zullen we „opgeslagen plek” in de langere hulpteksten gebruiken, of
 overal „markering” laten staan?
 
-### Q4 — „Enhanced”-stemmen *(iOS Enhanced voices)*
+### Q4 — „125 meter voorbij Kerkstraat” *(Distance past a street)*
 
-**Wanneer u het hoort:** in de hulp over stemmen op de iPhone.
+**Wanneer u het hoort:** onderweg, als Soundscape zegt op welke straat u loopt
+en hoe ver u bent sinds de vorige straat.
 
-**In het Engels:** „We recommend choosing one of the higher quality *Enhanced*
-voices”.
+**In het Engels:** „On Royal Road, 125m since 32nd Street”.
 
-**Zo klinkt het nu:** „We raden u aan een van de *Enhanced*-stemmen van hogere
-kwaliteit te kiezen”.
+**Zo klinkt het nu:** „Op Dorpsstraat, 125 meter voorbij Kerkstraat”. Tot
+kortgeleden zei de app „125 meter sinds Kerkstraat”.
 
-**Waar we over twijfelen:** op een Nederlandse iPhone heten deze stemmen
-waarschijnlijk „Verbeterd”. Als de hulptekst een ander woord gebruikt dan de
-stemmenlijst, is de stem moeilijk te vinden.
+**Waar we over twijfelen:** „sinds” gaat in het Nederlands over tijd, niet
+over afstand. „Voorbij” hebben we zelf gekozen, niet een Nederlandstalige.
 
-**De vraag:** hoe heten deze stemmen in de stemmenlijst van uw iPhone?
+**De vraag:** klinkt „125 meter voorbij Kerkstraat” natuurlijk? Of zou u
+„125 meter na Kerkstraat” zeggen, of iets anders?
 
 ### Q5 — Nog iets? *(Anything else)*
 

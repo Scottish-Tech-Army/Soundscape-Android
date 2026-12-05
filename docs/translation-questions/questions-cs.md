@@ -147,7 +147,24 @@ nebo adresu“).
 
 **Otázka:** Jsou čtyři úrovně při poslechu snadno rozlišitelné a srozumitelné? Pojmenovali byste ty dvě prostřední jinak?
 
-### Q8 — Něco dalšího? *(Anything else)*
+### Q8 — „u sjezdu 2“ *(Motorway junctions)*
+
+**Kdy to zazní:** v autě nebo autobusu, když se blížíte k očíslovanému sjezdu z
+dálnice.
+
+**Anglicky:** „On the M8 at Junction 2, Robroyston“
+
+**Jak to zní teď:** „Na M8 u sjezdu 2, Robroyston“. Dříve to bylo „Na M8 u Sjezd
+2“, což je gramaticky špatně.
+
+**Čím si nejsme jistí:** novou podobu jsme vybrali my, ne rodilý mluvčí
+češtiny. Nevíme, zda se v Česku o očíslovaném sjezdu z dálnice říká „sjezd“,
+„exit“, nebo jinak.
+
+**Otázka:** Zní to přirozeně? Řekli byste „u sjezdu 2“, „u exitu 2“, nebo
+jinak?
+
+### Q9 — Něco dalšího? *(Anything else)*
 
 Pokud nějaká věta zní jako překlad z angličtiny, je příliš dlouhá nebo
 nesrozumitelná, dejte nám vědět.

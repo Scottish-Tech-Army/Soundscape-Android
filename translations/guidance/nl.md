@@ -96,7 +96,7 @@ Numbered as on `questions-nl.md`; Q5 is "anything else".
 1. «Pad, doodlopend» / «Dorpsstraat, doodlopend»: natural?
 2. Detail levels after the English rename: Uitgebreid / Vereenvoudigd / Essentieel / Stil (reviewer had Normaal / Beperkt). Also: the Q3 answer was cut off after «Stil».
 3. In help texts, would «opgeslagen plek» read better than «markering»?
-4. `help_config_voices_content_ios`: Dutch iOS calls Enhanced voices «Verbeterd», not «Enhanced»? Check on a Dutch iPhone. (all-language review 2026-09-30)
+4. `street_description_since` «Op %1$s, %2$s voorbij %3$s» since 2026-12-05 (was «sinds», which is temporal). AI choice: natural, or «na»? (Replaces the Enhanced-voices question, settled 2026-12-05 from Apple's own label «Verbeterd».)
 
 ## Provenance
 
@@ -145,3 +145,5 @@ Most serious fixed:
 Held for a person: `help_config_voices_content_ios` (reviewer: unconfirmed).
 
 **2026-11-27 — unnamed train/tram line (C30), no speaker involved.** `directions_generic_train` / `directions_generic_tram` named the vehicle; now «het spoor» / «de tramlijn», the line, as the English comment asks. Checked against this language's «On %1$s» and «along %1$s» templates (and the grammar markers, where they apply). AI choice, `unconfirmed`.
+
+**2026-12-05 — full review (1697 units), no speaker involved.** 29 flagged, all applied in `0810f0157`. `street_description_since` «sinds» (time) → «voorbij» (asked as Q4); iOS voices help: «Verbeterd» and «Lezen en spreken», Apple's labels (settles the old Q4); «Imperial» → «Imperiaal»; `preview_go_hint` imperative → infinitive; exit-full-screen label capitalised; «Dat voltooit de zelfstudie» → «Hiermee is de zelfstudie voltooid»; «audionavigatie», «wifi». Place types that shared a word: garages «Garageboxen» (was «Autogarages», = car repair), dressmaker «Naaiatelier» (= tailor), lifeguard tower «Reddingstoren» and rescue station «Reddingsstation» (were «Reddingspost»), motor «Motorvoertuigenzaak» (= motorcycle); crane «Hijskraan» (not a tap), dormitory «Studentenhuis», trade, tax, metal construction, works; three bracketed glosses removed (read aloud). English link text in the three credits translated («OpenStreetMap-bijdragers»). All AI choices, `unconfirmed`.
