@@ -8,7 +8,7 @@
     <string name="osm_rune_stone">Runový kámen</string>
     <string name="osm_milestone">Milník</string>
     <string name="osm_lifeguard_platform">Plošina plavčíka</string>
-    <string name="osm_water_tank">Vodní nádrž</string>
+    <string name="osm_water_tank">Nádrž na vodu</string>
     <string name="osm_sty">Vepřín</string>
     <string name="osm_navigationaid">Plavební znak</string>
     <string name="osm_terminal">Terminál</string>
@@ -19,7 +19,7 @@
     <string name="osm_gallows">Šibenice</string>
     <string name="osm_speed_camera">Radar</string>
     <string name="osm_siren">Siréna</string>
-    <string name="osm_pylon">Stožár</string>
+    <string name="osm_pylon">Stožár vedení</string>
     <string name="osm_mineshaft">Důlní šachta</string>
     <string name="osm_flagpole">Stožár na vlajku</string>
     <string name="osm_optical_telegraph">Optický telegraf</string>
@@ -49,7 +49,7 @@
     <string name="osm_vacuum_cleaner">Obchod s vysavači</string>
     <string name="osm_mobile_phone">Obchod s mobilními telefony</string>
     <string name="osm_carpet">Obchod s koberci</string>
-    <string name="osm_trade">Velkoobchod</string>
+    <string name="osm_trade">Stavebniny</string>
     <string name="osm_garden_centre">Zahradní centrum</string>
     <string name="osm_florist">Květinářství</string>
     <string name="osm_fireplace">Krb</string>
@@ -97,7 +97,7 @@
     <string name="osm_retail">Maloobchod</string>
     <string name="osm_hotel">Hotel</string>
     <string name="osm_camp_site">Kemp</string>
-    <string name="osm_rugby_league">Ragbyová liga</string>
+    <string name="osm_rugby_league">Ragby třináctek</string>
     <string name="osm_roller_skating">Kolečkové bruslení</string>
     <string name="osm_multi">Víceúčelové zařízení</string>
     <string name="osm_ice_hockey">Lední hokej</string>
@@ -121,7 +121,7 @@
     <string name="osm_table_soccer">Stolní fotbal</string>
     <string name="osm_table_tennis">Stolní tenis</string>
     <string name="osm_skateboard">Skateboarding</string>
-    <string name="osm_sailing">Plachtění</string>
+    <string name="osm_sailing">Jachting</string>
     <string name="osm_safety_training">Bezpečnostní výcvik</string>
     <string name="osm_rowing">Veslování</string>
     <string name="osm_model_aerodrome">Letiště pro modely letadel</string>
@@ -162,7 +162,7 @@
     <string name="osm_jewelry">Klenotnictví</string>
     <string name="osm_boutique">Butik</string>
     <string name="osm_baby_goods">Obchod s dětským zbožím</string>
-    <string name="osm_tea">Čajovna</string>
+    <string name="osm_tea">Obchod s čajem</string>
     <string name="osm_pasta">Obchod s těstovinami</string>
     <string name="osm_coffee">Kavárna</string>
     <string name="osm_quango">Veřejnoprávní instituce</string>
@@ -172,14 +172,14 @@
     <string name="osm_advertising_agency">Reklamní agentura</string>
     <string name="osm_summer_camp">Letní tábor</string>
     <string name="osm_dance">Taneční studio</string>
-    <string name="osm_amusement_arcade">Herna</string>
+    <string name="osm_amusement_arcade">Zábavní herna</string>
     <string name="osm_adult_gaming_centre">Herna</string>
     <string name="osm_window_construction">Výroba oken</string>
     <string name="osm_upholsterer">Čalouník</string>
     <string name="osm_shoemaker">Obuvník</string>
     <string name="osm_sawmill">Pila</string>
     <string name="osm_pottery">Hrnčířská dílna</string>
-    <string name="osm_key_cutter">Klíčová služba</string>
+    <string name="osm_key_cutter">Výroba klíčů</string>
     <string name="osm_hvac">Topenářství a klimatizace</string>
     <string name="osm_clockmaker">Hodinář</string>
     <string name="osm_carpenter">Tesař</string>
@@ -207,10 +207,10 @@
     <string name="osm_charging_station">Nabíjecí stanice</string>
     <string name="osm_kindergarten">Mateřská škola</string>
     <string name="osm_ice_cream">Zmrzlinárna</string>
-    <string name="osm_fast_food">Fast food</string>
+    <string name="osm_fast_food">Rychlé občerstvení</string>
     <string name="osm_commercial">Komerční budova</string>
     <string name="osm_canoe">Kanoistika</string>
-    <string name="osm_scuba_diving">Potápění</string>
+    <string name="osm_scuba_diving">Přístrojové potápění</string>
     <string name="osm_fishing">Rybaření</string>
     <string name="osm_optician">Optika</string>
     <string name="osm_confectionery">Cukrovinky</string>
@@ -324,7 +324,7 @@
     <string name="osm_doityourself">Hobbymarket</string>
     <string name="osm_bathroom_furnishing">Obchod s koupelnami</string>
     <string name="osm_medical_supply">Zdravotnické potřeby</string>
-    <string name="osm_variety_store">Smíšené zboží</string>
+    <string name="osm_variety_store">Obchod s levným zbožím</string>
     <string name="osm_second_hand">Second hand</string>
     <string name="osm_charity">Charitativní obchod</string>
     <string name="osm_fashion">Módní butik</string>
@@ -335,7 +335,7 @@
     <string name="osm_realtor">Realitní kancelář</string>
     <string name="osm_company">Společnost</string>
     <string name="osm_accountant">Účetní</string>
-    <string name="osm_bunker_silo">Skladovací silo</string>
+    <string name="osm_bunker_silo">Silážní žlab</string>
     <string name="osm_hackerspace">Hackerspace</string>
     <string name="osm_lifeguard_base">Stanoviště plavčíků</string>
     <string name="osm_roofer">Pokrývač</string>
@@ -362,7 +362,7 @@
     <string name="osm_tailor">Krejčovství</string>
     <string name="osm_locksmith">Zámečnictví</string>
     <string name="osm_industrial">Průmyslová zóna</string>
-    <string name="osm_wilderness_hut">Turistická chata</string>
+    <string name="osm_wilderness_hut">Útulna</string>
     <string name="osm_hostel">Hostel</string>
     <string name="osm_caravan_site">Kemp pro karavany</string>
     <string name="osm_weightlifting">Posilovna pro vzpírání</string>
@@ -395,7 +395,7 @@
     <string name="osm_radiotechnics">Obchod s radiotechnikou</string>
     <string name="osm_bed">Obchod s postelemi</string>
     <string name="osm_garden_furniture">Obchod se zahradním nábytkem</string>
-    <string name="osm_electrical">Elektro obchod</string>
+    <string name="osm_electrical">Elektroinstalační materiál</string>
     <string name="osm_perfumery">Parfumerie</string>
     <string name="osm_hairdresser">Kadeřnictví</string>
     <string name="osm_drugstore">Drogerie</string>
@@ -414,7 +414,7 @@
     <string name="osm_estate_agent">Realitní kancelář</string>
     <string name="osm_spring">Pramen</string>
     <string name="osm_golf_course">Golfové hřiště</string>
-    <string name="osm_ses_station">Stanice záchranné služby</string>
+    <string name="osm_ses_station">Stanice civilní ochrany</string>
     <string name="osm_lifeguard_place">Stanoviště plavčíka</string>
     <string name="osm_stonemason">Kamenictví</string>
     <string name="osm_scaffolder">Lešenářství</string>
@@ -683,7 +683,7 @@
     <string name="tour_continue_hint">zavřete vyskakovací okno a budete pokračovat v průvodci</string>
     <string name="voice_cmd_help_response">Dostupné hlasové příkazy:</string>
     <string name="voice_cmd_listening">Poslouchám…</string>
-    <string name="voice_cmd_not_recognized">Omlouvám se, příkaz %1$s se nepodařilo najít. Hlasový příkaz %2$s zobrazí seznam dostupných příkazů.</string>
+    <string name="voice_cmd_not_recognized">Omlouvám se, příkaz %1$s se nepodařilo najít. Hlasový příkaz %2$s vyjmenuje dostupné příkazy.</string>
     <string name="voice_cmd_list_routes">Seznam tras</string>
     <string name="voice_cmd_routes_list">Dostupné trasy jsou,</string>
     <string name="voice_cmd_list_markers">Seznam značek</string>
@@ -844,7 +844,7 @@
     <string name="waypoint_title">Trasový bod</string>
     <string name="route_not_found">Trasa nebyla nalezena</string>
     <string name="universal_links_alert_action_marker">Uložit jako značku</string>
-    <string name="universal_links_marker_share_message">Sdílím s vámi značku ze Soundscape: %1$s.\n\nChcete-li ji otevřít v aplikaci Soundscape, použijte %2$s.\n\n Chcete-li ji otevřít v Mapách Google, použijte %3$s.</string>
+    <string name="universal_links_marker_share_message">Sdílím s vámi značku ze Soundscape: „%1$s“.\n\nChcete-li ji otevřít v aplikaci Soundscape, použijte %2$s.\n\n Chcete-li ji otevřít v Mapách Google, použijte %3$s.</string>
     <string name="user_activity_save_marker_title">Uložit značku</string>
     <string name="routes_title">Trasy</string>
     <string name="routes_action_deleted">Trasa byla odstraněna</string>
@@ -925,8 +925,8 @@
     <string name="directions_name_continues_ahead">%1$s, pokračuje rovně</string>
     <string name="directions_ahead_road">Vpředu %1$s</string>
     <string name="directions_near_road_and_settlement">Poblíž %1$s a blízko %2$s</string>
-    <string name="directions_junction_with_ref">Sjezd %1$s</string>
-    <string name="directions_junction_with_ref_and_name">Sjezd %1$s, %2$s</string>
+    <string name="directions_junction_with_ref">sjezdu %1$s</string>
+    <string name="directions_junction_with_ref_and_name">sjezdu %1$s, %2$s</string>
     <string name="directions_on_road">Na %1$s</string>
     <string name="directions_on_road_and_settlement">Na %1$s a blízko %2$s</string>
     <string name="directions_on_road_at_junction">Na %1$s u %2$s</string>
@@ -1156,7 +1156,7 @@
     <string name="settings_help_section_beacons_and_pois">Majáky a hlášení</string>
     <string name="settings_help_section_home_screen_buttons">Tlačítka pro polohu a průzkum</string>
     <string name="help_config_voices_content">Soundscape může používat jakýkoli hlas nainstalovaný v telefonu. Chcete-li přidat hlasy, otevřete nastavení telefonu a najděte *Výstup převodu textu na řeč*. Chcete-li vybrat hlas v Soundscape, otevřete nabídku a vyberte *Nastavení*, pak *Zvuk* a pak *Hlasy*.</string>
-    <string name="help_config_voices_content_ios">Soundscape může používat jakýkoli hlas nainstalovaný v iPhonu, kromě hlasů Siri. *Vylepšené* hlasy znějí nejlépe, ale nejdřív je musíte stáhnout. V aplikaci Nastavení systému iOS přejděte na Zpřístupnění &gt; Číst a mluvit &gt; Hlasy a vyberte hlas. Před iOS 26 se *Číst a mluvit* jmenuje *Předčítání obsahu*. Chcete-li vybrat hlas v Soundscape, otevřete nabídku a vyberte *Nastavení*, pak *Zvuk* a pak *Hlasy*.</string>
+    <string name="help_config_voices_content_ios">Soundscape může používat jakýkoli hlas nainstalovaný v iPhonu, kromě hlasů Siri. Hlasy označené *Vylepšená verze* znějí nejlépe, ale nejdřív je musíte stáhnout. V aplikaci Nastavení systému iOS přejděte na Zpřístupnění &gt; Čtení a mluvení &gt; Hlasy a vyberte hlas. Před iOS 26 se *Čtení a mluvení* jmenuje *Předčítání obsahu*. Chcete-li vybrat hlas v Soundscape, otevřete nabídku a vyberte *Nastavení*, pak *Zvuk* a pak *Hlasy*.</string>
     <string name="help_offline_page_title">Používání Soundscape offline</string>
     <string name="help_offline_description">Soundscape obvykle stahuje mapová data, když se pohybujete. Bez připojení k internetu to nejde. Aby vše fungovalo dál, stáhněte si před cestou offline mapu.</string>
     <string name="help_offline_limitations_heading">Stažení offline mapy</string>
@@ -1268,7 +1268,7 @@
     <string name="faq_when_to_use_soundscape_answer">Soundscape používejte vždy, když jste venku. Běží na pozadí a říká vám, na kterých ulicích jste a která místa míjíte. Může pomoci i s jedním úkolem, například sledovat místo, ke kterému jdete.</string>
     <string name="faq_section_getting_the_best_experience">Majáky a hlášení</string>
     <string name="faq_how_to_use_beacon_question">Jak z majáku vytěžit co nejvíc?</string>
-    <string name="faq_how_to_use_beacon_answer">Představte si maják jako maják pro vaše uši. Ukazuje, kde místo leží vzdušnou čarou, ne cestu k němu. Jak obejít budovy a přejít ulice, si dál volíte sami.\n\nMaják změní zvuk, když stojíte čelem k místu. Tento zvuk najdete tak, že držíte telefon naplocho a pomalu se otáčíte.\n\nPokud většinu cesty znáte, maják ztlumte a ztlumení zrušte, až budete blízko.</string>
+    <string name="faq_how_to_use_beacon_answer">Představte si zvukový maják jako maják na pobřeží, jen pro uši. Ukazuje, kde místo leží vzdušnou čarou, ne cestu k němu. Jak obejít budovy a přejít ulice, si dál volíte sami.\n\nMaják změní zvuk, když stojíte čelem k místu. Tento zvuk najdete tak, že držíte telefon naplocho a pomalu se otáčíte.\n\nPokud většinu cesty znáte, maják ztlumte a ztlumení zrušte, až budete blízko.</string>
     <string name="faq_why_does_beacon_disappear_question">Proč maják zní jinak, když se zastavím?</string>
     <string name="faq_why_does_beacon_disappear_answer">Když máte telefon v kapse nebo tašce, Soundscape určuje, kterým směrem stojíte čelem, podle směru vašeho pohybu. Když se zastavíte, už to určit nedokáže, takže maják zní, jako by místo bylo za vámi. Vydejte se znovu na cestu nebo namiřte horní okraj telefonu směrem, kterým stojíte čelem. Pokud je telefon zamčený nebo Soundscape není na obrazovce, držte telefon také naplocho.</string>
     <string name="faq_beacon_on_address_question">Mohu nastavit maják na adresu, například na svůj domov?</string>
@@ -1521,7 +1521,7 @@ Nahlašujte nám prosím i nadále jakékoli problémy, ať jsou sebemenší, pr
     <string name="osm_tag_ferry_terminal">Přístaviště trajektu</string>
     <string name="osm_tag_ferry_terminal_named">Přístaviště trajektu %1$s</string>
     <string name="osm_crossing">Přechod pro chodce</string>
-    <string name="osm_construction">Stavba</string>
+    <string name="osm_construction">Staveniště</string>
     <string name="osm_dangerous_area">Nebezpečná oblast</string>
     <string name="osm_townhall">Radnice</string>
     <string name="osm_steps">Schody</string>
@@ -1592,7 +1592,7 @@ Nahlašujte nám prosím i nadále jakékoli problémy, ať jsou sebemenší, pr
     <string name="osm_guide">Rozcestník</string>
     <string name="osm_water">Voda</string>
     <string name="osm_fire_hose">Požární hadice</string>
-    <string name="osm_fire_flapper">Hasicí tlumice</string>
+    <string name="osm_fire_flapper">Hasicí plácačka</string>
     <string name="osm_information_point">Informační bod</string>
     <string name="osm_wetland">Mokřad</string>
     <string name="osm_mud">Bahno</string>
