@@ -190,7 +190,45 @@ et « Reprendre quand je pars » a été jugé trop long et peu naturel.
 **La question :** gardez-vous les libellés actuels, ou les mots de France
 conviennent-ils mieux au Québec? Sinon, que diriez-vous?
 
-### Q8 — Autre chose? *(Anything else)*
+### Q8 — Tournures sans genre *(Gender-free wording)*
+
+**Quand on l'entend :** dans plusieurs écrans et dans la visite guidée.
+
+**En anglais :** « Are you sure? » (avant de réinitialiser les réglages),
+« When you're ready to stop the beacon, tap the Stop Route button. »,
+« …to detect which way you're facing… » (demande d'autorisation sur iPhone).
+
+**Ce que dit l'application :** « Réinitialiser les réglages? », « Quand vous
+souhaitez arrêter la balise sonore, appuyez sur le bouton Arrêter
+l’Itinéraire. », « …détecter la direction à laquelle vous faites face… ».
+
+**Ce qui nous fait hésiter :** avant, ces textes disaient « Êtes-vous sûr? »,
+« Lorsque vous êtes prêt… » et « la direction dans laquelle vous êtes tourné »,
+au masculin. Ces nouvelles tournures, nous les avons choisies nous-mêmes, en
+même temps que pour la France.
+
+**La question :** sonnent-elles naturellement?
+
+### Q9 — « Pharmacie » et « Parapharmacie » *(Pharmacy, drugstore, chemist)*
+
+**Quand on l'entend :** quand l'application nomme un commerce par son type, par
+exemple dans la liste des lieux à proximité.
+
+**En anglais :** « Pharmacy », « Drugstore » (médicaments, produits de toilette
+et articles courants), « Chemist Shop » (médicaments et produits de santé).
+
+**Ce que dit l'application :** « Pharmacie » pour *pharmacy* et pour
+*drugstore*, « Parapharmacie » pour *chemist*.
+
+**Ce qui nous fait hésiter :** au Québec, une pharmacie vend souvent aussi de
+tout, donc « Pharmacie » pour *drugstore* est peut-être juste. Mais à
+l'oreille, on ne distingue plus les deux types. « Parapharmacie » vient de
+France.
+
+**La question :** ces trois mots conviennent-ils au Québec? Faudrait-il un
+autre mot pour *drugstore*?
+
+### Q10 — Autre chose? *(Anything else)*
 
 Si une phrase sonne comme une traduction de l'anglais, est trop longue ou peu
 claire, dites-le-nous.
