@@ -49,7 +49,7 @@
     <string name="osm_vacuum_cleaner">Продавница усисивача</string>
     <string name="osm_mobile_phone">Продавница мобилних телефона</string>
     <string name="osm_carpet">Продавница тепиха</string>
-    <string name="osm_trade">Трговинска радња</string>
+    <string name="osm_trade">Продавница грађевинског материјала</string>
     <string name="osm_garden_centre">Вртни центар</string>
     <string name="osm_florist">Цвећара</string>
     <string name="osm_fireplace">Камин</string>
@@ -98,7 +98,7 @@
     <string name="osm_hotel">Хотел</string>
     <string name="osm_camp_site">Камп</string>
     <string name="osm_rugby_league">Рагби лига</string>
-    <string name="osm_roller_skating">Ролер клизање</string>
+    <string name="osm_roller_skating">Клизање на ролерима</string>
     <string name="osm_multi">Вишенаменско</string>
     <string name="osm_ice_hockey">Хокеј на леду</string>
     <string name="osm_hapkido">Хапкидо</string>
@@ -110,7 +110,7 @@
     <string name="osm_billiards">Билијар</string>
     <string name="osm_toys">Продавница играчака</string>
     <string name="osm_pyrotechnics">Продавница пиротехнике</string>
-    <string name="osm_laundry">Веш перионица</string>
+    <string name="osm_laundry">Перионица веша</string>
     <string name="osm_funeral_directors">Погребно предузеће</string>
     <string name="osm_dry_cleaning">Хемијско чишћење</string>
     <string name="osm_copyshop">Копирница</string>
@@ -172,8 +172,8 @@
     <string name="osm_advertising_agency">Рекламна агенција</string>
     <string name="osm_summer_camp">Летњи камп</string>
     <string name="osm_dance">Плесни студио</string>
-    <string name="osm_amusement_arcade">Игроница</string>
-    <string name="osm_adult_gaming_centre">Коцкарница</string>
+    <string name="osm_amusement_arcade">Играоница</string>
+    <string name="osm_adult_gaming_centre">Аутомат клуб</string>
     <string name="osm_window_construction">Столарска радња за прозоре</string>
     <string name="osm_upholsterer">Тапетар</string>
     <string name="osm_shoemaker">Обућар</string>
@@ -210,10 +210,10 @@
     <string name="osm_fast_food">Ресторан брзе хране</string>
     <string name="osm_commercial">Пословна зграда</string>
     <string name="osm_canoe">Кануинг</string>
-    <string name="osm_scuba_diving">Роњење</string>
+    <string name="osm_scuba_diving">Роњење са боцом</string>
     <string name="osm_fishing">Пецање</string>
     <string name="osm_optician">Оптичар</string>
-    <string name="osm_confectionery">Посластичарница</string>
+    <string name="osm_confectionery">Продавница слаткиша</string>
     <string name="osm_bunker">Бункер</string>
     <string name="osm_sleeping_pods">Капсуле за спавање</string>
     <string name="osm_motel">Мотел</string>
@@ -230,7 +230,7 @@
     <string name="osm_archery">Стреличарство</string>
     <string name="osm_american_football">Амерички фудбал</string>
     <string name="osm_travel_agency">Туристичка агенција</string>
-    <string name="osm_tobacco">Трафика за дуван</string>
+    <string name="osm_tobacco">Продавница дувана</string>
     <string name="osm_e_cigarette">Продавница е-цигарета</string>
     <string name="osm_video">Видеотека</string>
     <string name="osm_car_repair">Аутомеханичарска радња</string>
@@ -246,7 +246,7 @@
     <string name="osm_cheese">Продавница сира</string>
     <string name="osm_bakery">Пекара</string>
     <string name="osm_telecommunication">Продавница телекомуникационих услуга</string>
-    <string name="osm_tax">Пореска канцеларија</string>
+    <string name="osm_tax">Канцеларија за пореско саветовање</string>
     <string name="osm_real_estate_agent">Агенција за некретнине</string>
     <string name="osm_notary">Јавни бележник</string>
     <string name="osm_ngo">Канцеларија невладине организације</string>
@@ -290,7 +290,7 @@
     <string name="osm_rugby_union">Рагби јунион</string>
     <string name="osm_orienteering">Оријентиринг</string>
     <string name="osm_netball">Нетбол</string>
-    <string name="osm_motor">Продавница мотора</string>
+    <string name="osm_motor">Продавница моторних возила</string>
     <string name="osm_kitesurfing">Кајтсерфинг</string>
     <string name="osm_karting">Картинг</string>
     <string name="osm_judo">Џудо</string>
@@ -311,8 +311,8 @@
     <string name="osm_music">Продавница музике</string>
     <string name="osm_games">Продавница игара</string>
     <string name="osm_tyres">Продавница гума</string>
-    <string name="osm_sports">Спортска опрема</string>
-    <string name="osm_outdoor">Опрема за боравак у природи</string>
+    <string name="osm_sports">Продавница спортске опреме</string>
+    <string name="osm_outdoor">Продавница опреме за боравак у природи</string>
     <string name="osm_car">Продавац аутомобила</string>
     <string name="osm_electronics">Продавница електронике</string>
     <string name="osm_computer">Продавница рачунара</string>
@@ -403,7 +403,7 @@
     <string name="beacon_styles_shimmer">Треперење</string>
     <string name="beacon_styles_tactile">Тактилни</string>
     <string name="beacon_styles_ping">Пинг</string>
-    <string name="beacon_styles_drop">Капљица</string>
+    <string name="beacon_styles_drop">Пад</string>
     <string name="beacon_styles_signal">Сигнал</string>
     <string name="beacon_styles_signal_slow">Сигнал (споро)</string>
     <string name="beacon_styles_signal_very_slow">Сигнал (веома споро)</string>
@@ -524,7 +524,7 @@
     <string name="callouts_nothing_to_call_out_now">Тренутно нема ничега за најаву</string>
     <string name="callouts_nearby_markers">Оближњи маркери</string>
     <string name="callouts_no_nearby_markers">Нема оближњих маркера</string>
-    <string name="callout_settings_position_text">Укључи удаљеност и смер приликом најављивања занимљивих места</string>
+    <string name="callout_settings_position_text">Укључи удаљеност и смер приликом најављивања тачака од интереса</string>
     <string name="callout_settings_position_description">По подразумеваним подешавањима, најаве тачака од интереса не укључују удаљеност или смер. Ово подешавање их додаје.</string>
     <string name="sleep_sleep">Спавање</string>
     <string name="sleep_sleeping">Спавање</string>
@@ -549,8 +549,8 @@
     <string name="directions_name_continues_ahead">%1$s, наставља право</string>
     <string name="directions_ahead_road">Напред %1$s</string>
     <string name="directions_near_road_and_settlement">Близу %1$s и у близини %2$s</string>
-    <string name="directions_junction_with_ref">Чвор %1$s</string>
-    <string name="directions_junction_with_ref_and_name">Чвор %1$s, %2$s</string>
+    <string name="directions_junction_with_ref">Чвора %1$s</string>
+    <string name="directions_junction_with_ref_and_name">Чвора %1$s, %2$s</string>
     <string name="directions_on_road">На %1$s</string>
     <string name="directions_on_road_and_settlement">На %1$s и у близини %2$s</string>
     <string name="directions_on_road_at_junction">На %1$s код %2$s</string>
@@ -764,8 +764,8 @@
     <string name="help_basics_tutorial">Да бисте главне функције испробали корак по корак, отворите мени и изаберите *Вођени водич*.</string>
     <string name="settings_help_section_beacons_and_pois">Бакени и најаве</string>
     <string name="settings_help_section_home_screen_buttons">Дугмад за локацију и истраживање</string>
-    <string name="help_config_voices_content">Soundscape може да користи било који глас инсталиран на вашем телефону. Да бисте додали гласове, отворите подешавања телефона и пронађите *Претварање текста у говор*. Да бисте изабрали глас у апликацији Soundscape, отворите мени и изаберите *Подешавања*, затим *Звук*, затим *Гласови*.</string>
-    <string name="help_config_voices_content_ios">Soundscape може да користи било који глас инсталиран на вашем iPhone-у, осим Siri гласова. Гласови *Enhanced* звуче најбоље, али прво морате да их преузмете. У iOS апликацији Подешавања идите на Accessibility &gt; Read &amp; Speak &gt; Voices и изаберите глас. Пре iOS-а 26 *Read &amp; Speak* се зове *Spoken Content*. Да бисте изабрали глас у апликацији Soundscape, отворите мени и изаберите *Подешавања*, затим *Звук*, затим *Гласови*.</string>
+    <string name="help_config_voices_content">Soundscape може да користи било који глас инсталиран на вашем телефону. Да бисте додали гласове, отворите подешавања телефона и пронађите *Излаз за претварање текста у говор*. Да бисте изабрали глас у апликацији Soundscape, отворите мени и изаберите *Подешавања*, затим *Звук*, затим *Гласови*.</string>
+    <string name="help_config_voices_content_ios">Soundscape може да користи било који глас инсталиран на вашем iPhone-у, осим Siri гласова. Гласови *Enhanced* звуче најбоље, али прво морате да их преузмете. У iOS апликацији Settings идите на Accessibility &gt; Read &amp; Speak &gt; Voices и изаберите глас. Пре iOS-а 26 *Read &amp; Speak* се зове *Spoken Content*. Да бисте изабрали глас у апликацији Soundscape, отворите мени и изаберите *Подешавања*, затим *Звук*, затим *Гласови*.</string>
     <string name="help_offline_page_title">Коришћење апликације Soundscape ван мреже</string>
     <string name="help_offline_description">Soundscape обично преузима податке мапе док се крећете. Без интернет везе то не може. Да би све и даље радило, преузмите офлајн мапу пре пута.</string>
     <string name="help_offline_limitations_heading">Преузимање офлајн мапе</string>
@@ -778,7 +778,7 @@
     <string name="help_edit_markers_page_title">Прилагођавање маркера</string>
     <string name="help_remote_page_title">Коришћење медијских контрола</string>
     <string name="terms_of_use_title">Услови коришћења</string>
-    <string name="terms_of_use_message">Ваше коришћење апликације Soundscape подлеже условима документа %1$s и условима наведеним у наставку (заједно, *Услови коришћења*).</string>
+    <string name="terms_of_use_message">Ваше коришћење апликације Soundscape подлеже условима документа %1$s и условима наведеним у наставку (заједно, *„Услови коришћења“*).</string>
     <string name="terms_of_use_service_agreement">Уговор о услугама Scottish Tech Army</string>
     <string name="terms_of_use_accept_checkbox_acc_label">Прихвати услове коришћења</string>
     <string name="terms_of_use_medical_safety_disclaimer">Потврђујете да Soundscape (1) није направљен, намењен, нити доступан као медицински уређај, и (2) није направљен нити намењен да буде замена за стручни медицински савет, дијагнозу, лечење или процену и не сме се користити као замена за стручни медицински савет, дијагнозу, лечење или процену.\n\nБезбедносно упозорење\n\nSoundscape је помагало за навигацију и не сме се користити уместо вештина кретања, свести о околини и добре процене. Будите опрезни приликом кретања кроз своју околину, јер су картографски подаци уграђени у Soundscape преузети из програма треће стране, те стога могу постојати ограничења у тачности приказаних информација.</string>
@@ -829,7 +829,7 @@
     <string name="osm_radiotechnics">Продавница радио опреме</string>
     <string name="osm_bed">Продавница кревета</string>
     <string name="osm_garden_furniture">Продавница баштенског намештаја</string>
-    <string name="osm_electrical">Продавница електричних уређаја</string>
+    <string name="osm_electrical">Продавница електроматеријала</string>
     <string name="osm_perfumery">Парфимерија</string>
     <string name="osm_hairdresser">Фризерски салон</string>
     <string name="osm_drugstore">Дрогерија</string>
@@ -849,7 +849,7 @@
     <string name="osm_spring">Извор</string>
     <string name="osm_golf_course">Голф терен</string>
     <string name="osm_ses_station">Станица хитних служби</string>
-    <string name="osm_lifeguard_place">Спасилачка станица</string>
+    <string name="osm_lifeguard_place">Спасилачки пункт</string>
     <string name="osm_stonemason">Каменорезац</string>
     <string name="osm_scaffolder">Монтер скела</string>
     <string name="osm_sailmaker">Израђивач једара</string>
@@ -958,7 +958,7 @@
     <string name="osm_marketplace">Пијаца</string>
     <string name="osm_fire_station">Ватрогасна станица</string>
     <string name="osm_ruins">Рушевине</string>
-    <string name="osm_weir">Устава</string>
+    <string name="osm_weir">Преливна брана</string>
     <string name="osm_museum">Музеј</string>
     <string name="osm_mall">Тржни центар</string>
     <string name="osm_volcano">Вулкан</string>
@@ -1033,7 +1033,7 @@
     <string name="osm_pedestrianised_area">Пешачка зона</string>
     <string name="osm_escalator">Покретне степенице</string>
     <string name="osm_shelter">Заклон</string>
-    <string name="osm_water_point">Извор пијаће воде</string>
+    <string name="osm_water_point">Место за точење воде</string>
     <string name="osm_subway_entrance">Улаз у метро</string>
     <string name="osm_cave_entrance">Улаз у пећину</string>
     <string name="osm_swing_gate">Капија на шарке</string>
@@ -1058,7 +1058,7 @@
     <string name="osm_spending_area">Зона за куповину</string>
     <string name="osm_bicycle_repair_station">Станица за поправку бицикала</string>
     <string name="osm_motorcycle_barrier">Препрека за мотоцикле</string>
-    <string name="osm_kent_carriage_gap">Кент пролаз (баријера)</string>
+    <string name="osm_kent_carriage_gap">Кентски пролаз у баријери</string>
     <string name="osm_shared_space">Дељени простор</string>
     <string name="osm_cliff">Литица</string>
     <string name="osm_training_area">Подручје за обуку</string>
@@ -1117,7 +1117,7 @@
     <string name="tour_continue_hint">затворите искачући прозор и наставите водич</string>
     <string name="voice_cmd_help_response">Доступне гласовне команде:</string>
     <string name="voice_cmd_listening">Слушам…</string>
-    <string name="voice_cmd_not_recognized">Жао ми је, не могу да пронађем команду %1$s. Гласовна команда %2$s ће приказати доступне команде.</string>
+    <string name="voice_cmd_not_recognized">Жао ми је, не могу да пронађем команду %1$s. Гласовна команда %2$s ће набројати доступне команде.</string>
     <string name="voice_cmd_list_routes">Прикажи руте</string>
     <string name="voice_cmd_routes_list">Доступне руте су,</string>
     <string name="voice_cmd_list_markers">Прикажи маркере</string>
@@ -1194,7 +1194,7 @@
     <string name="first_launch_change_language">Промени језик</string>
     <string name="first_launch_change_language_hint">промените језик који апликација користи</string>
     <string name="help_text_destination_beacons_what">Звучни бакен је звук који долази из смера места које изаберете. Говори вам где је место ваздушном линијом. Не даје упутства скретање по скретање, па сами бирате пут до њега.</string>
-    <string name="help_text_destination_beacons_when">Бакен мења звук када гледате ка месту или ходате право ка њему. Да бисте пронашли тај звук, држите телефон водоравно и полако се окрећите. Други звук бакена можете изабрати у *Подешавања*.</string>
+    <string name="help_text_destination_beacons_when">Бакен мења звук када гледате ка месту или ходате право ка њему. Да бисте пронашли тај звук, држите телефон водоравно и полако се окрећите. Други звук бакена можете изабрати у одељку *Подешавања*.</string>
     <string name="help_text_destination_beacons_how_1">1. Пронађите место. Употребите траку за претрагу, *Места у близини*, *Маркери* или *Тренутна локација* на почетном екрану.\n\n2. Изаберите место да бисте отворили *Детаљи локације*.\n\n3. Изаберите *Покрени звучни бакен*.\n\nSoundscape се враћа на почетни екран и бакен почиње. Почетни екран приказује назив места и колико је удаљено.</string>
     <string name="help_text_destination_beacons_how_2">Изаберите *Заустави руту* на почетном екрану. Дугме има тај назив и када бакен није део руте.</string>
     <string name="help_text_destination_beacons_how_3">Изаберите *Утишај бакен* на почетном екрану. Soundscape вам и даље говори колико је место удаљено док се крећете. Изаберите *Укључи звук бакена* да бисте поново чули бакен.</string>
@@ -1224,14 +1224,14 @@
     <string name="help_text_buttons_direction">Ако стојите у месту, прво усмерите врх телефона у смеру у којем гледате. Ако је телефон закључан или Soundscape није на екрану, држите телефон и водоравно.</string>
     <string name="help_text_remote_control_what">Апликацијом Soundscape можете управљати медијским дугмадима на слушалицама: *play/pause*, *next* и *previous*. То ради са жичаним и Bluetooth слушалицама. Ради и када је Soundscape у позадини или је телефон закључан.\n\nНемају све слушалице сва три дугмета.</string>
     <string name="help_text_remote_control_when">Дугмад управљају апликацијом Soundscape само када ниједна друга апликација не пушта звук. Ако слушате музику или подкаст, дугмад управљају том апликацијом.</string>
-    <string name="help_text_remote_control_when_ios">Дугмад управљају апликацијом Soundscape само када ниједна друга апликација не пушта звук. Ако слушате музику или подкаст, дугмад управљају том апликацијом.\n\nДугмад не управљају апликацијом Soundscape ни док је у *Подешавања* укључена опција *Мешај звук са другим апликацијама*.</string>
+    <string name="help_text_remote_control_when_ios">Дугмад управљају апликацијом Soundscape само када ниједна друга апликација не пушта звук. Ако слушате музику или подкаст, дугмад управљају том апликацијом.\n\nДугмад не управљају апликацијом Soundscape ни док је у одељку *Подешавања* укључена опција *Мешај звук са другим апликацијама*.</string>
     <string name="help_text_remote_control_modes">Дугмад могу да раде на два начина: *Оригинални режим* или *Звучни мени*. Да бисте изабрали, отворите мени и изаберите *Подешавања*, затим *Управљање медијима*.</string>
     <string name="help_text_remote_control_original">*Play/pause* утишава бакен. Притисните поново да бисте чули бакен.\n\n*Next* помера бакен на следећу путну тачку када пратите руту. Иначе најављује *Око мене*.\n\n*Previous* помера бакен на претходну путну тачку када пратите руту. Иначе мења подешавање *Ниво детаља најава*. Сваки притисак прелази један ниво тише: *Детаљно*, *Поједностављено*, *Основно*, затим *Без звука*. Још један притисак враћа на *Детаљно*. Soundscape изговара назив новог нивоа.</string>
     <string name="help_text_remote_control_audio_menu">Звучни мени вам даје више радњи са иста три дугмета. Soundscape наглас чита сваку опцију.\n\n*Next* прелази на следећу опцију. После последње опције враћа се на прву.\n\n*Play/pause* бира опцију коју сте управо чули.\n\n*Previous* мења подешавање *Ниво детаља најава*, исто као *Оригинални режим*.\n\nМени почиње са четири групе: *Чуј моју околину*, *Контрола руте*, *Покрени руту* и *Покрени звучни бакен*. Изаберите групу да бисте чули њене радње. *Чуј моју околину* и *Контрола руте* завршавају се ставком *Главни мени*, која вас враћа на четири групе.</string>
     <string name="help_text_markers_content_1">Маркер је место које сте сачували. То може бити било које место које вам је важно: ваш дом, аутобуско стајалиште, улаз у зграду или пешачки прелаз.</string>
     <string name="help_text_markers_content_2">Soundscape најављује ваше маркере док пролазите поред њих. На маркер можете поставити звучни бакен, додати га рути или чути најближе маркере дугметом *Оближњи маркери*.</string>
     <string name="help_text_creating_markers_content_1">1. Изаберите *Маркери* на почетном екрану, затим изаберите *Ново*.\n\n2. Изаберите *Тренутна локација* или место са листе *Места у близини*.\n\n3. Ако желите, промените назив и додајте белешке. Soundscape чита белешке заједно са маркером.\n\n4. Изаберите *Готово*.</string>
-    <string name="help_text_creating_markers_content_2">Можете сачувати и било које место које пронађете. Отворите његове *Детаљи локације* и изаберите *Сачувај као маркер*.</string>
+    <string name="help_text_creating_markers_content_2">Можете сачувати и било које место које пронађете. Отворите екран *Детаљи локације* за то место и изаберите *Сачувај као маркер*.</string>
     <string name="help_text_customizing_markers_content_1">Изаберите маркер на екрану *Маркери*, затим изаберите *Уреди маркер*. Можете променити његов назив, белешке и положај или изабрати *Обриши маркер*. Брисањем се маркер уклања и из ваших рута.</string>
     <string name="help_text_routes_content_what">Рута је списак локација, које се зову путне тачке, а посећујете их редом. Soundscape поставља бакен на прву путну тачку. Када стигнете, то вам каже и помера бакен на следећу.</string>
     <string name="help_text_routes_content_when">Користите руту да бисте научили нови пут или да не скренете са пута који познајете.</string>
@@ -1287,7 +1287,7 @@
     <string name="faq_tip_finding_bus_stops">Да бисте пронашли оближња аутобуска стајалишта, изаберите *Места у близини*, затим *Јавни превоз*.</string>
     <string name="faq_tip_turning_beacon_off">Можете утишати бакен и ипак чути колико је место удаљено. Soundscape повремено изговара удаљеност док се крећете.</string>
     <string name="faq_tip_create_marker_at_bus_stop">Ако се често возите истим аутобусом, сачувајте своја стајалишта као маркере. Поставите бакен на стајалиште на којем излазите, па вам Soundscape током вожње говори колико је удаљено.</string>
-    <string name="faq_tip_simulate_location">Да бисте место истражили пре одласка, отворите његове *Детаљи локације* и изаберите *Симулација локације*. Soundscape се тада понаша као да сте тамо.</string>
+    <string name="faq_tip_simulate_location">Да бисте место истражили пре одласка, отворите екран *Детаљи локације* за то место и изаберите *Симулација локације*. Soundscape се тада понаша као да сте тамо.</string>
     <string name="faq_tip_open_in_maps">За упутства скретање по скретање отворите *Детаљи локације* неког места и изаберите *Отвори у апликацији за мапе*. Soundscape наставља да ради док друга апликација даје упутства.</string>
     <string name="no_language_selected">Није изабран језик</string>
     <string name="first_launch_permissions_notification">Обавештења</string>
@@ -1524,7 +1524,7 @@
     <string name="osm_bus_guideway">Вођена аутобуска трака</string>
     <string name="osm_ferry">Трајектна линија</string>
     <string name="osm_transit">Линија јавног превоза</string>
-    <string name="osm_highway">Магистрала</string>
+    <string name="osm_highway">Главни пут</string>
     <string name="osm_intersection">Раскрсница</string>
     <string name="osm_roundabout">Кружни ток</string>
     <string name="osm_highway_ramp">Прикључна рампа</string>
@@ -1589,7 +1589,7 @@
     <string name="osm_silo">Силос</string>
     <string name="osm_mast">Стуб</string>
     <string name="osm_bird_hide">Заклон за посматрање птица</string>
-    <string name="osm_transformer_tower">Трансформаторска станица</string>
+    <string name="osm_transformer_tower">Трансформаторски стуб</string>
     <string name="callouts_audio_beacon_distance">Бакен је тренутно удаљен %1$s</string>
     <string name="directions_street_settlement">%1$s, %2$s</string>
     <string name="confect_name_next_to">%1$s поред %2$s</string>
@@ -1608,7 +1608,7 @@
     <string name="help_text_assistant_when">Користите гласовне команде када вам је телефон у џепу или су вам руке заузете. Раде док је Soundscape у позадини и док је телефон закључан. Тражење најаве не отвара апликацију.\n\nСлуша Siri, а не Soundscape. Зато Soundscape никада не користи ваш микрофон, а ваше Bluetooth слушалице задржавају висок квалитет звука.</string>
     <string name="help_text_assistant_how_ios">Све команде имају исти облик: *„Soundscape“*, затим група, затим ваш избор. На пример, *„Soundscape surroundings around me“*.\n\nМожете и да станете после групе, па Siri пита који избор желите. Тако свака група ради као говорни мени. Треба запамтити само седам група.</string>
     <string name="help_text_assistant_commands_ios">*„Soundscape surroundings“* — затим *Моја локација*, *Око мене*, *Испред мене*, *Оближњи маркери*, *Најави бакен* или *Информације о бакену*.\n\n*„Soundscape route“* — затим *Следећа путна тачка*, *Претходна путна тачка*, *Утишај бакен* или *Заустави*.\n\n*„Soundscape start route“* — затим назив једне од ваших рута.\n\n*„Soundscape beacon“* — затим назив једног од ваших маркера.\n\n*„Soundscape stop beacon“*.\n\n*„Soundscape detail“* — затим *Без звука*, *Основно*, *Поједностављено* или *Детаљно*. *Без звука* искључује аутоматске најаве.\n\n*„Soundscape list“* — затим *Руте*, *Маркери* или *Команде*. *Команде* вам чита овај списак.</string>
-    <string name="help_text_assistant_notes_ios">Команде се појављују и у апликацији Пречице и у апликацији Подешавања на iOS-у, под *Siri*. Тамо можете видети цео списак и за било коју команду додати сопствену формулацију.</string>
+    <string name="help_text_assistant_notes_ios">Команде се појављују и у апликацији Shortcuts и у апликацији Подешавања на iOS-у, под *Siri*. Тамо можете видети цео списак и за било коју команду додати сопствену формулацију.</string>
     <string name="action_route_started">Покрећем %1$s</string>
     <string name="action_route_stopped">Рута заустављена</string>
     <string name="action_beacon_started">Бакен постављен на %1$s</string>
@@ -1651,7 +1651,7 @@
     <string name="legacy_migration_needs_map_data">Soundscape-у је потребна интернет веза да би пронашао места која сте сачували. Повежите се и покушајте поново или се вратите на то следећи пут када отворите Soundscape.</string>
     <string name="legacy_migration_try_again">Покушај поново</string>
     <string name="legacy_migration_not_now">Не сада</string>
-    <string name="legacy_migration_failed">Ваши подаци нису могли бити увезени. Претходна верзија Soundscape-а их и даље има — контактирајте подршку у Подешавања, Помоћ.</string>
+    <string name="legacy_migration_failed">Ваши подаци нису могли бити увезени. Претходна верзија Soundscape-а их и даље има — контактирајте подршку преко ставки Подешавања, Помоћ.</string>
     <string name="legacy_migration_continue">Настави</string>
     <string name="callouts_bus_and_tram_stops">Аутобуска и трамвајска стајалишта</string>
     <string name="callouts_bus_and_tram_stops_description">Најављује аутобуска и трамвајска стајалишта док пролазите поред њих</string>
