@@ -251,7 +251,7 @@
     <string name="directions_on_road">Važiuojate: %1$s</string>
     <string name="directions_on_road_and_settlement">Važiuojate: %1$s, netoli: %2$s</string>
     <string name="directions_on_road_at_junction">Važiuojate: %1$s, %2$s</string>
-    <string name="directions_at_junction_inline">ties %1$s</string>
+    <string name="directions_at_junction_inline">ties: %1$s</string>
     <string name="directions_on_road_and_settlement_since">Važiuojate: %1$s, netoli: %2$s, %3$s nuo paskutinės stoties: %4$s</string>
     <string name="directions_towards_settlement">kryptis – %1$s, liko %2$s</string>
     <string name="directions_away_from_settlement">už nugaros – %1$s, nutolta %2$s</string>
@@ -482,7 +482,7 @@
     <string name="settings_help_section_beacons_and_pois">Švyturiai ir pranešimai</string>
     <string name="settings_help_section_home_screen_buttons">Vietos ir aplinkos mygtukai</string>
     <string name="help_config_voices_content">Soundscape gali naudoti bet kurį telefone įdiegtą balsą. Norėdami pridėti balsų, atidarykite telefono nustatymus ir suraskite *Teksto į kalbą išvestis*. Norėdami pasirinkti balsą programoje Soundscape, atidarykite meniu ir pasirinkite *Nustatymai*, tada *Garsas*, tada *Balsai*.</string>
-    <string name="help_config_voices_content_ios">Soundscape gali naudoti bet kurį jūsų iPhone įdiegtą balsą, išskyrus Siri balsus. Geriausiai skamba *Patobulinti* balsai, bet pirma juos reikia parsisiųsti. iOS programoje Nustatymai eikite į Pritaikymas neįgaliesiems &gt; Skaitymas ir kalbėjimas &gt; Balsai ir pasirinkite balsą. Iki iOS 26 *Skaitymas ir kalbėjimas* vadinosi *Sakomas turinys*. Norėdami pasirinkti balsą programoje Soundscape, atidarykite meniu ir pasirinkite *Nustatymai*, tada *Garsas*, tada *Balsai*.</string>
+    <string name="help_config_voices_content_ios">Soundscape gali naudoti bet kurį jūsų iPhone įdiegtą balsą, išskyrus Siri balsus. Geriausiai skamba balsai *Pagerinta*, bet pirma juos reikia parsisiųsti. iOS programoje Nustatymai eikite į Pritaikymas neįgaliesiems &gt; Skaitymas ir ištarimas &gt; Balsai ir pasirinkite balsą. Iki iOS 26 *Skaitymas ir ištarimas* vadinosi *Perskaitomas turinys*. Norėdami pasirinkti balsą programoje Soundscape, atidarykite meniu ir pasirinkite *Nustatymai*, tada *Garsas*, tada *Balsai*.</string>
     <string name="help_offline_page_title">Soundscape be interneto</string>
     <string name="help_offline_description">Paprastai Soundscape siunčiasi žemėlapio duomenis jums judant. Be interneto ryšio to padaryti negali. Kad viskas veiktų, prieš kelionę parsisiųskite žemėlapį darbui be interneto.</string>
     <string name="help_offline_limitations_heading">Kaip parsisiųsti žemėlapį</string>
@@ -797,11 +797,11 @@ Ir toliau praneškite apie visas, net ir smulkias, problemas per pagrindinio men
 </string>
     <string name="about_soundscape">Soundscape naudoja naujovišką garsu grįstą technologiją, padedančią žmonėms geriau pažinti savo aplinką. Tai suteikia daugiau pasitikėjimo ir galimybių judėti savarankiškai.</string>
     <string name="copyright_notices">Soundscape remiasi šiomis puikiomis trečiųjų šalių bibliotekomis ir duomenimis. Spustelėkite nuorodas, kad pamatytumėte jų licencijas:</string>
-    <string name="osm_copyright">[©OpenStreetMap contributors](https://www.openstreetmap.org/copyright) teikia visus geografinius duomenis, naudojamus Soundscape žemėlapiams ir garsui.</string>
+    <string name="osm_copyright">[©OpenStreetMap bendraautoriai](https://www.openstreetmap.org/copyright) teikia visus geografinius duomenis, naudojamus Soundscape žemėlapiams ir garsui.</string>
     <string name="openmaptiles_copyright">[©OpenMapTiles](https://github.com/openmaptiles/openmaptiles/blob/master/LICENSE.md) naudojama mūsų žemėlapio plytelėms generuoti.</string>
-    <string name="steam_copyright">[Steam Audio library ©Valve Corporation](https://github.com/ValveSoftware/steam-audio) naudojama erdviniam garsui kurti ir platinama pagal [Apache 2.0 licenciją](https://github.com/ValveSoftware/steam-audio/blob/master/LICENSE.md).</string>
-    <string name="oboe_copyright">[Oboe library ©The Android Open Source Project](https://github.com/google/oboe) naudojama garsui leisti su maža delsa ir platinama pagal [Apache 2.0 licenciją](https://github.com/google/oboe/blob/main/LICENSE).</string>
-    <string name="microsoft_copyright">[The original Soundscape app ©Microsoft Corporation](https://github.com/microsoft/soundscape) – iš jos paimti švyturių garsai ir daug vertimų; ji platinama pagal [MIT licenciją](https://github.com/microsoft/soundscape/blob/main/LICENSE.txt).</string>
+    <string name="steam_copyright">[Steam Audio biblioteka ©Valve Corporation](https://github.com/ValveSoftware/steam-audio) naudojama erdviniam garsui kurti ir platinama pagal [Apache 2.0 licenciją](https://github.com/ValveSoftware/steam-audio/blob/master/LICENSE.md).</string>
+    <string name="oboe_copyright">[Oboe biblioteka ©The Android Open Source Project](https://github.com/google/oboe) naudojama garsui leisti su maža delsa ir platinama pagal [Apache 2.0 licenciją](https://github.com/google/oboe/blob/main/LICENSE).</string>
+    <string name="microsoft_copyright">[Originali Soundscape programa ©Microsoft Corporation](https://github.com/microsoft/soundscape) – iš jos paimti švyturių garsai ir daug vertimų; ji platinama pagal [MIT licenciją](https://github.com/microsoft/soundscape/blob/main/LICENSE.txt).</string>
     <string name="soundscape_community_copyright">[Soundscape Community ©Soundscape Community contributors](https://github.com/soundscape-community/soundscape) savanoriai patobulino kelis vertimus, kurie platinami pagal [MIT licenciją](https://github.com/soundscape-community/soundscape/blob/main/LICENSE.txt).</string>
     <string name="trademark_disclaimer">Visi trečiųjų šalių produktų ir įmonių pavadinimai bei logotipai yra prekių ženklai arba registruotieji prekių ženklai ir lieka atitinkamų savininkų nuosavybe.</string>
     <string name="osm_office_building">Biurų pastatas</string>
@@ -1070,11 +1070,11 @@ Ir toliau praneškite apie visas, net ir smulkias, problemas per pagrindinio men
     <string name="osm_copyshop">Kopijavimo centras</string>
     <string name="osm_chalet">Poilsio namelis</string>
     <string name="osm_apartment">Butas</string>
-    <string name="osm_water_ski">Vandens slidės</string>
+    <string name="osm_water_ski">Vandens slidinėjimas</string>
     <string name="osm_water_polo">Vandensvydis</string>
     <string name="osm_table_soccer">Stalo futbolas</string>
     <string name="osm_table_tennis">Stalo tenisas</string>
-    <string name="osm_skateboard">Riedlentės</string>
+    <string name="osm_skateboard">Riedlenčių sportas</string>
     <string name="osm_sailing">Buriavimas</string>
     <string name="osm_safety_training">Saugos mokymai</string>
     <string name="osm_rowing">Irklavimas</string>
@@ -1625,7 +1625,7 @@ Ir toliau praneškite apie visas, net ir smulkias, problemas per pagrindinio men
     <string name="tour_ahead">Kitas mygtukas – Priešais mane. Jis pasako, kas yra priešais jus. Palieskite Priešais mane.</string>
     <string name="tour_nearby_markers">Paskutinis mygtukas – Artimiausios žymės. Jis praneša apie aplink jus esančias išsaugotas vietas. Palieskite Artimiausios žymės ir išbandykite.</string>
     <string name="tour_markers_and_routes">Žymę sukūrėte sėkmingai. Dabar įjunkime švyturį, kuris ves į tą vietą. Palieskite Žymės – šis mygtukas yra iškart po mygtuku Vietos netoliese.</string>
-    <string name="tour_start_beacon">Dabar esate ekrane Žymės, kuriame rodomos visos jūsų išsaugotos žymės. Pasirinkite žymę, o kai atsidarys ekranas Vietos informacija, palieskite Įjungti švyturį.</string>
+    <string name="tour_start_beacon">Dabar esate ekrane Žymės, kuriame išvardytos visos jūsų išsaugotos žymės. Pasirinkite žymę, o kai atsidarys ekranas Vietos informacija, palieskite Įjungti švyturį.</string>
     <string name="tour_beacon_demo">Dabar girdite švyturį. Jo garsas sklinda iš tos pusės, kurioje yra jūsų tikslas. Sukdami telefoną girdėsite, kaip švyturys juda ir kaip keičiasi jo garsas. Išbandykite.</string>
     <string name="tour_beacon_demo_locked">Kai telefonas užrakintas, švyturys skamba toliau. Jei einate ar važiuojate, programa švyturio garsą dėlioja pagal jūsų judėjimo kryptį. Tačiau ir užrakintą telefoną galite laikyti plokščiai priešais save kaip kompasą. Tada švyturys naudoja kryptį, į kurią nukreiptas telefonas. Išbandykite.</string>
     <string name="tour_stop_beacon">Kai norėsite išjungti švyturį, palieskite mygtuką Sustabdyti maršrutą.</string>
@@ -1705,7 +1705,7 @@ Ir toliau praneškite apie visas, net ir smulkias, problemas per pagrindinio men
     <string name="action_no_such_callout_detail">Pranešimų išsamumo lygio %1$s nėra. Pasirinkite Tylus, Esminis, Supaprastintas arba Išsamus.</string>
     <string name="action_no_such_route">Nerandu maršruto pavadinimu %1$s</string>
     <string name="action_no_such_marker">Nerandu žymės pavadinimu %1$s</string>
-    <string name="action_item_not_found">Tai nebėra išsaugota Soundscape</string>
+    <string name="action_item_not_found">Tai nebėra išsaugota programoje Soundscape</string>
     <string name="action_no_markers_saved">Nėra išsaugotų žymių</string>
     <string name="action_no_location">Soundscape dar nežino jūsų vietos</string>
     <string name="action_no_map_data">Soundscape dar įkelia jūsų vietovės žemėlapį</string>
@@ -1748,7 +1748,7 @@ Ir toliau praneškite apie visas, net ir smulkias, problemas per pagrindinio men
     <string name="legacy_migration_needs_map_data">Kad rastų jūsų išsaugotas vietas, Soundscape reikia interneto ryšio. Prisijunkite ir bandykite dar kartą arba grįžkite prie to kitą kartą atidarę Soundscape.</string>
     <string name="legacy_migration_try_again">Bandyti dar kartą</string>
     <string name="legacy_migration_not_now">Ne dabar</string>
-    <string name="legacy_migration_failed">Jūsų duomenų importuoti nepavyko. Jie tebėra ankstesnėje Soundscape versijoje – kreipkitės pagalbos per Nustatymai, Pagalba.</string>
+    <string name="legacy_migration_failed">Jūsų duomenų importuoti nepavyko. Jie tebėra ankstesnėje Soundscape versijoje – kreipkitės pagalbos skiltyje Nustatymai, Pagalba.</string>
     <string name="legacy_migration_continue">Tęsti</string>
     <string name="search_synonyms_pharmacy">vaistinė, vaistai</string>
     <string name="search_synonyms_cafe">kavinė, kava</string>
