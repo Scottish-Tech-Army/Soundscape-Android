@@ -158,7 +158,19 @@ kellotaulu on valinnainen asetus.)
 
 **Kysymys:** miten sanoisit tämän?
 
-### Q7 — Jotain muuta? *(Anything else)*
+### Q7 — "Polku kulkien kohteen Portaat kautta" *(Way description with "via")*
+
+**Milloin sen kuulee:** kävellessä, kun ohitat sivutien, joka kulkee jonkin toisen väylän, esimerkiksi portaiden, kautta.
+
+**Englanniksi:** "%1$s via %2$s", esimerkiksi "Path via Steps".
+
+**Nyt se kuulostaa tältä:** "Polku kulkien kohteen Portaat kautta". Aiemmin se oli "Polku kulkien Portaat kautta", joka ei ole kieliopillista, koska "kautta" vaatii genetiivin eikä sovellus osaa taivuttaa nimiä.
+
+**Mikä meitä epäilyttää:** "kohteen" on sama kiertotie kuin kysymyksen 1 "kohteeseen". Se on kieliopillinen, mutta voi kuulostaa kankealta.
+
+**Kysymys:** kuulostaako tämä hyväksyttävältä? Miten sanoisit sen niin, ettei nimeä tarvitse taivuttaa?
+
+### Q8 — Jotain muuta? *(Anything else)*
 
 Jos jokin lause kuulostaa englannista käännetyltä, liian pitkältä tai
 epäselvältä, kerro meille.

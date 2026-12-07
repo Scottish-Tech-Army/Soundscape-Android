@@ -7,7 +7,7 @@
 | Last native-speaker input | 2026-11-27: Robertas (Lithuania, GitHub `RobertasTa`) approved the glossary before translation and changed one term (Audio Beacon = «švyturys»), then read the finished text in a three-column review table and changed nothing |
 | Register | Polite plural «jūs» throughout. See LT-R1 |
 | Reporter platform | Android 15, free Lithuanian TTS engine "Ingutė". See LT-V1 |
-| Questions | `docs/translation-questions/questions-lt.md` (Q1…Q5) |
+| Questions | `docs/translation-questions/questions-lt.md` (Q1…Q4) |
 
 Read with [`_common.md`](_common.md).
 
@@ -162,8 +162,8 @@ enough once the user has heard the beacon. LT-G6 handles the one clash.
   Lithuanian once the language is enabled.
 - **Q2.** Do the label forms of LT-G1 sound acceptable to blind listeners on a
   real walk, or tiring? Needs a walk test in Vilnius or Kaunas.
-- **Q3.** The iOS menu names quoted in `help_config_voices_content_ios` follow
-  Apple's Lithuanian iOS wording from memory; verify on an iPhone.
-- **Q4.** The unconfirmed place-type words above: settlement names
+- **Q3.** The unconfirmed place-type words above: settlement names
   (`osm_city`…`osm_hamlet`), `osm_convenience`, `osm_supermarket`,
   `osm_townhall`, `osm_pier`.
+
+**2026-12-07 — full review (1697 units), no speaker involved.** 11 fixes in `38226e4f5`: `directions_at_junction_inline` «ties %1$s» (forbidden by LT-G1) → «ties: %1$s»; iOS voices help now quotes Apple's Lithuanian labels («Pagerinta», «Skaitymas ir ištarimas», «Perskaitomas turinys») from applelocalization.com, which settles old Q3 (removed, questions renumbered); credit link text translated; «rodomos» → «išvardytos» in the tutorial; «programoje Soundscape», «skiltyje Nustatymai»; water skiing and skateboarding name the activity.
