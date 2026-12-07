@@ -98,26 +98,7 @@ girdima dešimtis kartų, ir gali skambėti mechaniškai ir varginti.
 pranešimas skamba blogiausiai, ir kaip jį sakytumėte, nekeisdami pavadinimo
 formos?
 
-### Q3 – iPhone nustatymų pavadinimai *(iOS menu names in the voices help)*
-
-**Kada tai pasigirsta:** pagalbos puslapyje, kuriame paaiškinta, kaip iPhone
-pasirinkti balsą.
-
-**Angliškai:** „In the iOS Settings app, go to Accessibility > Read & Speak >
-Voices and select a voice. Before iOS 26, *Read & Speak* is called *Spoken
-Content*.“
-
-**Kaip dabar skamba:** „iOS programoje Nustatymai eikite į Pritaikymas
-neįgaliesiems > Skaitymas ir kalbėjimas > Balsai ir pasirinkite balsą. Iki
-iOS 26 *Skaitymas ir kalbėjimas* vadinosi *Sakomas turinys*.“
-
-**Dėl ko abejojame:** meniu pavadinimai turi būti lygiai tokie, kokius rodo
-iPhone, o mes jų nepatikrinome lietuviškame iPhone.
-
-**Klausimas:** jei turite iPhone lietuvių kalba, ar šie pavadinimai sutampa su
-tuo, ką matote ar girdite? Jei ne, kaip jie vadinasi?
-
-### Q4 – Kai kurių vietų pavadinimai *(Unconfirmed place-type words)*
+### Q3 – Kai kurių vietų pavadinimai *(Unconfirmed place-type words)*
 
 **Kada tai pasigirsta:** kai einate ar važiuojate pro tokią vietą, ir vietų
 sąrašuose.
@@ -138,7 +119,7 @@ gyvenviečių eilė galėtų būti „Miestas / Miestelis / Kaimas / Viensėdis�
 **Klausimas:** kuriuos žodžius pakeistumėte? Svarbiausia, kad jie būtų trumpi
 ir aiškūs klausantis.
 
-### Q5 – Dar kas nors? *(Anything else)*
+### Q4 – Dar kas nors? *(Anything else)*
 
 Jei kuris nors sakinys skamba kaip vertimas iš anglų kalbos, yra per ilgas ar
 neaiškus, praneškite.

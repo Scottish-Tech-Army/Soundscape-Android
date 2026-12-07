@@ -135,6 +135,8 @@ praegusest kohast lahkute (näiteks kodust).
 „Pärnu maanteel“, „Kalda põigul“, „Kadrioru puiesteel“. Kaardiandmetes on
 tänavanimed ilma sõnata „tänav“ („Metsa“), nii et ühesõnalise nime puhul ütleb
 rakendus „Metsa tänaval“. Kui nime ei saa käänata (nt „E20“), jääb „Teel E20“.
+Sama käänamine on nüüd ka teadetes „Traveling north along …“: varem „Liigub
+põhja suunas mööda Pärnu maantee“, nüüd „Liigub põhja suunas Pärnu maanteel“.
 
 **Mis meid kahtlema paneb:** kas iga ühesõnaline nimi on tõesti tänav.
 

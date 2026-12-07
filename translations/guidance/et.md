@@ -73,7 +73,7 @@ label. **New road templates must use the wrapped form.**
 3. «Liigub põhja suunas»: natural, or «Sõidate…»? (ET-S1)
 4. Callout «häälteade»: natural?
 5. Snooze «Uinak»: clear?
-6. Street names are now inflected («Pärnu maanteel», «Metsa tänaval») instead of «Teel X». Right? Especially: is every single-word name a «tänav»? (ET-G2)
+6. Street names are now inflected («Pärnu maanteel», «Metsa tänaval») instead of «Teel X». Right? Especially: is every single-word name a «tänav»? (ET-G2) Since 2026-12-07 the 24 «along %1$s» callouts use it too («Liigub põhja suunas Pärnu maanteel», was «mööda %1$s»).
 7. **The four detail levels** (Üksikasjalik / Lihtsustatud / Põhiline / Hääletu), renamed 2026-09-30 (C22) and retranslated literally: distinct by ear? Better names for the middle two?
 8. Clock-face directions «kell %1$s» sounds like a time of day. «kella kolme suunas» instead, with genitive hour words? (all-language review 2026-09-30, C20)
 9. Anything else.
@@ -105,3 +105,5 @@ Most serious fixed:
 **2026-10-01 — home-button names.** Nearby Markers button «Lähedal\nmarkerid» → «Lähedal asuvad\nmarkerid» (C27).
 
 **2026-11-27 — unnamed train/tram line (C30), no speaker involved.** `directions_generic_train` / `directions_generic_tram` named the vehicle; now «raudtee» / «trammitee», the line, as the English comment asks. Checked against this language's «On %1$s» and «along %1$s» templates (and the grammar markers, where they apply). AI choice, `unconfirmed`.
+
+**2026-12-07 — full review (1697 units), no speaker involved.** 54 fixes in `109f0ec7d`: 24 «along %1$s» callouts → «{teel %1$s}» (ET-G2 marker; «mööda» needed the partitive); junction callouts «ristmiku %1$s» before «juures»; «Nimetud teed» (= named) → «Nimeta teed»; the "since" train callout regained «{Teel %1$s}»; import progress «Imporditud %1$s, kokku %2$s» (no read-aloud slash); iOS menu and app names back to English (iOS has no Estonian); full-screen map buttons are labels; place names: hamlet «Väike küla» (alevik is bigger than küla), rock «Rahn», hut «Onn», aerodrome «Aerodroom», rowing «Sõudmine», cliff diving «Kaljuhüpped», animal boarding «Loomahotell», drinking water «Joogikraan», «Ragbi», «Kurling», «Verstapost». No confident fix: `osm_fire_flapper` «Tulelöök», `osm_rigger` «Rigger».

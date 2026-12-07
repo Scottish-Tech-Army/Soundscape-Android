@@ -17,7 +17,7 @@ An earlier note (FR-B1 in `fr.md`) worried that «Kaksoisnapauta %1$s» lacked
 a connective, but the hints are translative infinitives («hiljentääksesi
 äänimajakan», "in order to mute the beacon"), which carry the "to" meaning
 themselves. The Siri phrases (`fi.lproj`) match the help text. Questions:
-`docs/translation-questions/questions-fi.md` (Q1…Q7).
+`docs/translation-questions/questions-fi.md` (Q1…Q8).
 
 ## Glossary
 
@@ -95,7 +95,8 @@ templates must use the wrapped form.**
 4. Siri phrases «Soundscape ympäristö / reitti / majakka / pysäytä majakka…»: natural?
 5. Street names are now inflected («Mannerheimintiellä», «Vanhalla Vihdintiellä») instead of «Tiellä X». Right? Any names it gets wrong? (FI-G2)
 6. Clock-face directions «kello %1$s»: heard as a time? «kello kolmessa» / «kello kolmen suunnassa»?
-7. Anything else.
+7. `confect_name_*via`: «kulkien %2$s kautta» needed a genitive the name never gets; now «kulkien kohteen %2$s kautta» (same dodge as FI-G1, applied 2026-12-07). Acceptable?
+8. Anything else.
 
 ## Provenance
 
@@ -133,3 +134,5 @@ Held for a person: `terms_of_use_message` (legal text); `terms_of_use_service_ag
 **2026-10-01 — home-button names.** `help_text_assistant_commands_ios` said *Lähellä olevat merkitsimet*; Siri and the button say «Lähiympäristön merkitsimet» (C27).
 
 **2026-11-27 — unnamed train/tram line (C30), no speaker involved.** `directions_generic_train` / `directions_generic_tram` named the vehicle; now «rautatie» / «raitiotie», the line, as the English comment asks. Checked against this language's «On %1$s» and «along %1$s» templates (and the grammar markers, where they apply). AI choice, `unconfirmed`.
+
+**2026-12-07 — full review (1697 units), no speaker involved.** 29 fixes in `a188f76e1`: home buttons no longer hyphenated across the line break (C27; «Lähiympäristö» and «Edessäpäin» written to the XML directly, since `apply` rejects a label without `\n`, «Oma\nsijaintini»); iOS voices help uses Apple's «Parempi»; credit link text translated; `confect_name_*via` «kulkien kohteen %N$s kautta» (asked in Q7); beacon FAQ lighthouse tautology and «näyttää»; place types that shared a word split (pastry «Konditoria», rock «Kivilohkare», works «Tehdas», monument «Monumentti», weir «Pohjapato», airfield «Pienlentokenttä», chemist «Kemikalio»); garages «Autotallit», apartments «Kerrostalo», «Siilo», «Rattikelkkailu», «Nurmikeilailu», «Ajojohdin». Not changed: `terms_of_use_message` (held, legal text); the comma in «Herää kun poistut» (quoted verbatim in help and release notes); `osm_ses_station` = `osm_rescue_station` «Pelastusasema» (no confident alternative).
