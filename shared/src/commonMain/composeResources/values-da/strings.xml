@@ -65,7 +65,7 @@
     <string name="route_update_success_title">Opdatering fuldført!</string>
     <string name="waypoint_title">Vejpunkt</string>
     <string name="universal_links_alert_action_marker">Gem som mærke</string>
-    <string name="universal_links_marker_share_message">Jeg har delt et Soundscape-mærke med dig: »%1$s«.\n\nFor at åbne i Soundscape brug %2$s.\n\n For at åbne i Google Maps brug %3$s.</string>
+    <string name="universal_links_marker_share_message">Jeg har delt et Soundscape-mærke med dig: »%1$s«.\n\nBrug %2$s for at åbne det i Soundscape.\n\n Brug %3$s for at åbne det i Google Maps.</string>
     <string name="user_activity_save_marker_title">Gem mærke</string>
     <string name="routes_title">Ruter</string>
     <string name="routes_action_deleted">Rute er slettet</string>
@@ -81,7 +81,7 @@
     <string name="markers_sort_button_sort_by_distance">Afstand</string>
     <string name="markers_sort_button_sort_by_distance_voiceover">Sorteret efter afstand</string>
     <string name="markers_no_markers_title">Introduktion til mærker</string>
-    <string name="markers_no_markers_hint_1">Opret mærker til dine foretrukne destinationer, vejpunkter på en rute eller de steder, du vil have udtalt. Brug knappen “Ny” i øverste højre hjørne af skærmen til at markere din aktuelle placering eller et sted i nærheden, eller søg efter et sted på startskærmen, og vælg “Gem som mærke”.</string>
+    <string name="markers_no_markers_hint_1">Opret mærker til dine foretrukne destinationer, vejpunkter på en rute eller de steder, du vil have annonceret. Brug knappen “Ny” i øverste højre hjørne af skærmen til at markere din aktuelle placering eller et sted i nærheden, eller søg efter et sted på startskærmen, og vælg “Gem som mærke”.</string>
     <string name="markers_no_markers_hint_2">Prøv at markere dit hjem, indgangen til dit arbejde eller dit yndlingssted i parken.</string>
     <string name="markers_edit_screen_title_edit">Rediger mærke</string>
     <string name="markers_generic_name">Mærke</string>
@@ -461,7 +461,7 @@
     <string name="faq_tip_create_marker_at_bus_stop">Hvis du ofte tager den samme bus, kan du gemme dine stoppesteder som mærker. Sæt et lydfyr på det stoppested, hvor du står af, så fortæller Soundscape dig, hvor langt væk det er, mens du kører.</string>
     <string name="faq_tip_simulate_location">Hvis du vil udforske et sted, før du tager derhen, skal du åbne stedets *Oplysninger om placering* og vælge *Simuler placering*. Soundscape opfører sig så, som om du var der.</string>
     <string name="faq_tip_open_in_maps">Hvis du vil have rutevejledning sving for sving, skal du åbne *Oplysninger om placering* for et sted og vælge *Åbn i kortapp*. Soundscape bliver ved med at køre, mens den anden app giver rutevejledning.</string>
-    <string name="first_launch_permissions_notification">Meddelelser</string>
+    <string name="first_launch_permissions_notification">Notifikationer</string>
     <string name="no_language_selected">Intet sprog valgt</string>
     <string name="osm_tram_stop_named">Sporvognsstop: %1$s</string>
     <string name="notification_text">Soundscape-lokalitetstjenesten kører, selv når telefonen er låst.</string>
@@ -498,8 +498,8 @@
     <string name="voice_engine">Tekst-til-tale-motor</string>
     <string name="preview_go_nearest_intersection">Gå til nærmeste kryds</string>
     <string name="last_entry_in_list"> og %1$s</string>
-    <string name="location_detail_full_screen_hint">vise kortet i fuld skærm</string>
-    <string name="location_detail_exit_full_screen_hint">afslutte fuldskærmskortet</string>
+    <string name="location_detail_full_screen_hint">Vis kortet i fuld skærm</string>
+    <string name="location_detail_exit_full_screen_hint">Luk fuldskærmskortet</string>
     <string name="route_detail_action_previous_disabled_hint">Deaktiveret, fordi ruten allerede er ved starten</string>
     <string name="route_detail_action_next_disabled_hint">Deaktiveret, fordi ruten allerede er ved slutningen</string>
     <string name="directions_near_road_and_settlement">Nær %1$s og tæt på %2$s</string>
@@ -610,7 +610,7 @@ Bliv endelig ved med at rapportere eventuelle problemer, uanset hvor små de er,
     <string name="osm_school">Skole</string>
     <string name="osm_roof">Tag</string>
     <string name="osm_convenience">Nærbutik</string>
-    <string name="osm_lift_gate">Løfteport</string>
+    <string name="osm_lift_gate">Bom</string>
     <string name="osm_toilets">Toiletter</string>
     <string name="osm_parking">Parkering</string>
     <string name="osm_taxi">Taxaholdeplads</string>
@@ -668,7 +668,7 @@ Bliv endelig ved med at rapportere eventuelle problemer, uanset hvor små de er,
     <string name="osm_shed">Skur</string>
     <string name="osm_traffic_cones">Trafikkegler</string>
     <string name="osm_firepit">Bålplads</string>
-    <string name="osm_stone">Sten</string>
+    <string name="osm_stone">Bautasten</string>
     <string name="osm_surveillance">Overvågning</string>
     <string name="osm_monitoring_station">Overvågningsstation</string>
     <string name="osm_wayside_shrine">Vejsidekapel</string>
@@ -679,7 +679,7 @@ Bliv endelig ved med at rapportere eventuelle problemer, uanset hvor små de er,
     <string name="osm_static_caravan">Stationær campingvogn</string>
     <string name="osm_bollard">Pullert</string>
     <string name="osm_block">Blok</string>
-    <string name="osm_waste_disposal">Affaldshåndtering</string>
+    <string name="osm_waste_disposal">Affaldscontainer</string>
     <string name="osm_photo_booth">Fotoautomat</string>
     <string name="osm_bbq">Grill</string>
     <string name="osm_shop">Butik</string>
@@ -689,7 +689,7 @@ Bliv endelig ved med at rapportere eventuelle problemer, uanset hvor små de er,
     <string name="osm_vacuum_cleaner">Støvsugerbutik</string>
     <string name="osm_mobile_phone">Mobiltelefonbutik</string>
     <string name="osm_carpet">Tæppeforretning</string>
-    <string name="osm_trade">Handel</string>
+    <string name="osm_trade">Trælasthandel</string>
     <string name="osm_garden_centre">Havecenter</string>
     <string name="osm_florist">Blomsterhandler</string>
     <string name="osm_fireplace">Pejs</string>
@@ -710,7 +710,7 @@ Bliv endelig ved med at rapportere eventuelle problemer, uanset hvor små de er,
     <string name="osm_tinsmith">Blikslager</string>
     <string name="osm_sun_protection">Butik med solbeskyttelse</string>
     <string name="osm_sculptor">Billedhuggerværksted</string>
-    <string name="osm_metal_construction">Metalkonstruktion</string>
+    <string name="osm_metal_construction">Metalværksted</string>
     <string name="osm_handicraft">Kunsthåndværksbutik</string>
     <string name="osm_cowshed">Kostald</string>
     <string name="osm_cabin">Hytte</string>
@@ -742,7 +742,7 @@ Bliv endelig ved med at rapportere eventuelle problemer, uanset hvor små de er,
     <string name="osm_multi">Multibane</string>
     <string name="osm_ice_hockey">Ishockey</string>
     <string name="osm_hapkido">Hapkido</string>
-    <string name="osm_croquet">Krocket</string>
+    <string name="osm_croquet">Kroket</string>
     <string name="osm_cricket">Cricket</string>
     <string name="osm_cockfighting">Hanekamp</string>
     <string name="osm_boxing">Boksning</string>
@@ -760,7 +760,7 @@ Bliv endelig ved med at rapportere eventuelle problemer, uanset hvor små de er,
     <string name="osm_water_polo">Vandpolo</string>
     <string name="osm_table_soccer">Bordfodbold</string>
     <string name="osm_table_tennis">Bordtennis</string>
-    <string name="osm_skateboard">Skateboard</string>
+    <string name="osm_skateboard">Skateboarding</string>
     <string name="osm_sailing">Sejlads</string>
     <string name="osm_safety_training">Sikkerhedstræning</string>
     <string name="osm_rowing">Roning</string>
@@ -776,10 +776,10 @@ Bliv endelig ved med at rapportere eventuelle problemer, uanset hvor små de er,
     <string name="osm_cricket_nets">Cricketnet</string>
     <string name="osm_cliff_diving">Klippeudspring</string>
     <string name="osm_boules">Petanque</string>
-    <string name="osm_bobsleigh">Bobslæde</string>
+    <string name="osm_bobsleigh">Bobslædebane</string>
     <string name="osm_baseball">Baseball</string>
     <string name="osm_aikido">Aikido</string>
-    <string name="osm_10pin">10-kegle bowling</string>
+    <string name="osm_10pin">10-keglebowling</string>
     <string name="osm_weapons">Våbenhandler</string>
     <string name="osm_pet">Dyrehandel</string>
     <string name="osm_money_lender">Låneudbyder</string>
@@ -812,7 +812,7 @@ Bliv endelig ved med at rapportere eventuelle problemer, uanset hvor små de er,
     <string name="osm_advertising_agency">Reklamebureau</string>
     <string name="osm_summer_camp">Sommerlejr</string>
     <string name="osm_dance">Dansestudie</string>
-    <string name="osm_amusement_arcade">Spillehal</string>
+    <string name="osm_amusement_arcade">Arkadehal</string>
     <string name="osm_adult_gaming_centre">Spillehal</string>
     <string name="osm_window_construction">Vinduesfremstilling</string>
     <string name="osm_upholsterer">Polstrer</string>
@@ -849,7 +849,7 @@ Bliv endelig ved med at rapportere eventuelle problemer, uanset hvor små de er,
     <string name="osm_ice_cream">Isbutik</string>
     <string name="osm_fast_food">Fastfoodrestaurant</string>
     <string name="osm_commercial">Erhvervsbygning</string>
-    <string name="osm_canoe">Kano</string>
+    <string name="osm_canoe">Kanosejlads</string>
     <string name="osm_scuba_diving">Scuba-dykning</string>
     <string name="osm_fishing">Fiskeri</string>
     <string name="osm_optician">Optiker</string>
@@ -859,9 +859,9 @@ Bliv endelig ved med at rapportere eventuelle problemer, uanset hvor små de er,
     <string name="osm_motel">Motel</string>
     <string name="osm_guest_house">Gæstehus</string>
     <string name="osm_wrestling">Brydning</string>
-    <string name="osm_toboggan">Kælk</string>
+    <string name="osm_toboggan">Kælkebakke</string>
     <string name="osm_skiing">Skiløb</string>
-    <string name="osm_rc_car">Fjernstyret bil</string>
+    <string name="osm_rc_car">Bane til fjernstyrede biler</string>
     <string name="osm_paddle_tennis">Padeltennis</string>
     <string name="osm_hockey">Hockey</string>
     <string name="osm_fencing">Fægtning</string>
@@ -932,9 +932,9 @@ Bliv endelig ved med at rapportere eventuelle problemer, uanset hvor små de er,
     <string name="osm_netball">Netball</string>
     <string name="osm_motor">Motorforhandler</string>
     <string name="osm_kitesurfing">Kitesurfing</string>
-    <string name="osm_karting">Gokart</string>
+    <string name="osm_karting">Gokartbane</string>
     <string name="osm_judo">Judo</string>
-    <string name="osm_horseshoes">Hestesko</string>
+    <string name="osm_horseshoes">Hesteskokast</string>
     <string name="osm_handball">Håndbold</string>
     <string name="osm_golf">Golf</string>
     <string name="osm_gaelic_games">Gaeliske spil</string>
@@ -944,7 +944,7 @@ Bliv endelig ved med at rapportere eventuelle problemer, uanset hvor små de er,
     <string name="osm_basketball">Basketball</string>
     <string name="osm_bandy">Bandy</string>
     <string name="osm_australian_football">Australsk fodbold</string>
-    <string name="osm_9pin">Ni-kegler</string>
+    <string name="osm_9pin">Keglebane</string>
     <string name="osm_vacant">Tom ejendom</string>
     <string name="osm_lottery">Lotteriforhandler</string>
     <string name="osm_trophy">Pokalbutik</string>
@@ -1004,7 +1004,7 @@ Bliv endelig ved med at rapportere eventuelle problemer, uanset hvor små de er,
     <string name="osm_industrial">Industriområde</string>
     <string name="osm_wilderness_hut">Vildmarkshytte</string>
     <string name="osm_hostel">Vandrerhjem</string>
-    <string name="osm_caravan_site">Campingplads</string>
+    <string name="osm_caravan_site">Autocamperplads</string>
     <string name="osm_weightlifting">Vægtløftningscenter</string>
     <string name="osm_taekwondo">Taekwondoklub</string>
     <string name="osm_swimming">Svømmehal</string>
@@ -1041,7 +1041,7 @@ Bliv endelig ved med at rapportere eventuelle problemer, uanset hvor små de er,
     <string name="osm_drugstore">Drogistforretning</string>
     <string name="osm_shoes">Skobutik</string>
     <string name="osm_leather">Lædervareforretning</string>
-    <string name="osm_general">Blandet butik</string>
+    <string name="osm_general">Købmand</string>
     <string name="osm_seafood">Fiskeforretning</string>
     <string name="osm_organic">Økologisk butik</string>
     <string name="osm_greengrocer">Grøntsagsbutik</string>
@@ -1226,14 +1226,14 @@ Bliv endelig ved med at rapportere eventuelle problemer, uanset hvor små de er,
     <string name="osm_pharmacy">Apotek</string>
     <string name="osm_kneipp_water_cure">Kneipp-vandkur</string>
     <string name="osm_food_court">Madområde</string>
-    <string name="osm_chemist">Apotek</string>
+    <string name="osm_chemist">Materialist</string>
     <string name="osm_checkpoint">Kontrolpunkt</string>
     <string name="osm_dog_park">Hundepark</string>
     <string name="osm_kissing_gate">Drejelåge</string>
     <string name="osm_car_rental">Biludlejning</string>
     <string name="osm_pedestrianised_area">Fodgængerområde</string>
     <string name="osm_escalator">Rulletrappe</string>
-    <string name="osm_shelter">Ly</string>
+    <string name="osm_shelter">Læskur</string>
     <string name="osm_water_point">Vandpost</string>
     <string name="osm_subway_entrance">Metroindgang</string>
     <string name="osm_cave_entrance">Huleindgang</string>
@@ -1256,7 +1256,7 @@ Bliv endelig ved med at rapportere eventuelle problemer, uanset hvor små de er,
     <string name="osm_bicycle_repair_station">Cykelreparationsstation</string>
     <string name="osm_motorcycle_barrier">Motorcykelspærre</string>
     <string name="osm_kent_carriage_gap">Kent-vognåbning</string>
-    <string name="osm_shared_space">Fællesområde</string>
+    <string name="osm_shared_space">Sivegade</string>
     <string name="osm_cliff">Klippe</string>
     <string name="osm_training_area">Træningsområde</string>
     <string name="osm_log">Træstamme</string>
@@ -1277,7 +1277,7 @@ Bliv endelig ved med at rapportere eventuelle problemer, uanset hvor små de er,
     <string name="osm_generic_hazard">Fare</string>
     <string name="osm_contact_line">Kontaktledning</string>
     <string name="osm_danger_area">Farligt område</string>
-    <string name="osm_chain">Kæde</string>
+    <string name="osm_chain">Kædespærre</string>
     <string name="osm_parking_space">Parkeringsbås</string>
     <string name="osm_motorcycle_parking">Motorcykelparkering</string>
     <string name="osm_tag_ferry_terminal">Færgeterminal</string>
@@ -1298,7 +1298,7 @@ Bliv endelig ved med at rapportere eventuelle problemer, uanset hvor små de er,
     <string name="street_description_between">På %1$s mellem %2$s og %3$s</string>
     <string name="street_description_until">På %1$s, %2$s indtil %3$s</string>
     <string name="street_description_since">På %1$s, %2$s siden %3$s</string>
-    <string name="osm_city">By</string>
+    <string name="osm_city">Storby</string>
     <string name="osm_town">By</string>
     <string name="osm_neighbourhood">Nabolag</string>
     <string name="osm_village">Landsby</string>
@@ -1309,7 +1309,7 @@ Bliv endelig ved med at rapportere eventuelle problemer, uanset hvor små de er,
     <string name="osm_wood">Skov</string>
     <string name="osm_pavillion">Pavillon</string>
     <string name="osm_sport">Sportssted</string>
-    <string name="osm_health_food">Helsekost</string>
+    <string name="osm_health_food">Helsekostbutik</string>
     <string name="osm_events_venue">Eventsted</string>
     <string name="menu_help">Hjælp</string>
     <string name="tour_welcome">Velkommen til den guidede tutorial. Denne tutorial vil føre dig gennem appens vigtigste funktioner. Du kan stoppe tutorialen når som helst ved at trykke på Annuller guidet tutorial i hovedmenuen. Vi starter med Steder i nærheden. Den hjælper dig med at finde interessepunkter. Knappen Steder i nærheden findes på startskærmen lige under søgefeltet. Tryk på den nu for at prøve.</string>
@@ -1343,7 +1343,7 @@ Bliv endelig ved med at rapportere eventuelle problemer, uanset hvor små de er,
     <string name="tour_continue_button">Fortsæt</string>
     <string name="tour_continue_hint">lukke popuppen og fortsætte tutorialen</string>
     <string name="location_detail_action_beacon_from_markers">Start lydfyr ved dette mærke</string>
-    <string name="location_detail_full_screen_for_edit_hint">vise kortet i fuld skærm og redigere mærkets placering</string>
+    <string name="location_detail_full_screen_for_edit_hint">Vis kortet i fuld skærm, og rediger mærkets placering</string>
     <string name="street_description_relative_before">På %1$s lige før %2$s</string>
     <string name="street_description_relative_after">På %1$s lige efter %2$s</string>
     <string name="street_description_intersection">Nær krydset ved %1$s</string>
@@ -1413,8 +1413,8 @@ Bliv endelig ved med at rapportere eventuelle problemer, uanset hvor små de er,
     <string name="voice_cmd_speech_recognition_error_server_disconnected">Fejl: forbindelsen til talegenkendelsens server blev afbrudt.</string>
     <string name="voice_cmd_speech_recognition_error_language_not_supported">Det aktuelle sprog understøttes ikke af Android til talegenkendelse.</string>
     <string name="voice_cmd_speech_recognition_error_language_unavailable">Dette sprog understøttes, men dets taledata er endnu ikke downloadet til denne telefon.</string>
-    <string name="voice_cmd_speech_recognition_error_cannot_check_support">Fejl ved kontrol af støtte til talegenkendelse.</string>
-    <string name="voice_cmd_speech_recognition_error_cannot_listen_to_download_events">Fejl ved aflytning af downloadhændelser for talegenkendelse.</string>
+    <string name="voice_cmd_speech_recognition_error_cannot_check_support">Fejl ved kontrol af understøttelse af talegenkendelse.</string>
+    <string name="voice_cmd_speech_recognition_error_cannot_listen_to_download_events">Fejl ved lytning efter downloadhændelser for talegenkendelse.</string>
     <string name="voice_cmd_speech_recognition_error_unknown">Ukendt fejl ved talegenkendelse.</string>
     <string name="voice_cmd_speech_recognition_error_unsupported">Talegenkendelse understøttes ikke på denne telefon.</string>
     <string name="settings_voice_command_listening_prompt">Annoncér, når der lyttes</string>
@@ -1455,9 +1455,9 @@ Bliv endelig ved med at rapportere eventuelle problemer, uanset hvor små de er,
     <string name="settings_expanded">Udvidet</string>
     <string name="ui_grant_permission">Giv tilladelse</string>
     <string name="copyright_notices">Soundscape bygger på disse fremragende tredjepartsbiblioteker og data. Klik på linkene for at se deres licenser:</string>
-    <string name="osm_copyright">[©OpenStreetMap contributors](https://www.openstreetmap.org/copyright) leverer alle geodata til kortlægning og lyd, som bruges i Soundscape.</string>
+    <string name="osm_copyright">[©OpenStreetMap-bidragydere](https://www.openstreetmap.org/copyright) leverer alle geodata til kortlægning og lyd, som bruges i Soundscape.</string>
     <string name="openmaptiles_copyright">[©OpenMapTiles](https://github.com/openmaptiles/openmaptiles/blob/master/LICENSE.md) bruges til at generere de kortfliser, vi bruger.</string>
-    <string name="steam_copyright">[Steam Audio library ©Valve Corporation](https://github.com/ValveSoftware/steam-audio) bruges til at generere 3D-lyden og stilles til rådighed under [Apache 2.0-licensen](https://github.com/ValveSoftware/steam-audio/blob/master/LICENSE.md).</string>
+    <string name="steam_copyright">[Steam Audio-biblioteket ©Valve Corporation](https://github.com/ValveSoftware/steam-audio) bruges til at generere 3D-lyden og stilles til rådighed under [Apache 2.0-licensen](https://github.com/ValveSoftware/steam-audio/blob/master/LICENSE.md).</string>
     <string name="trademark_disclaimer">Alle tredjeparts produkt- og firmanavne samt logoer er varemærker eller registrerede varemærker og forbliver deres respektive ejeres ejendom.</string>
     <string name="loading_indicator_content_description">Indlæser</string>
     <string name="offline_maps_extract_damaged">Beskadiget - slet og download igen</string>
@@ -1511,7 +1511,7 @@ Bliv endelig ved med at rapportere eventuelle problemer, uanset hvor små de er,
         <item quantity="one">%1$s terabyte</item>
         <item quantity="other">%1$s terabyte</item>
     </plurals>
-    <string name="help_config_voices_content_ios">Soundscape kan bruge alle stemmer, der er installeret på din iPhone, undtagen Siri-stemmerne. De *forbedrede* stemmer lyder bedst, men du skal downloade dem først. Gå til Tilgængelighed &gt; Læs og tal &gt; Stemmer i iOS' Indstillinger, og vælg en stemme. Før iOS 26 hedder *Læs og tal* i stedet *Taleindhold*. Hvis du vil vælge en stemme i Soundscape, skal du åbne menuen og vælge *Indstillinger*, derefter *Lyd* og derefter *Stemmer*.</string>
+    <string name="help_config_voices_content_ios">Soundscape kan bruge alle stemmer, der er installeret på din iPhone, undtagen Siri-stemmerne. Stemmerne af typen *Forbedret* lyder bedst, men du skal downloade dem først. Gå til Tilgængelighed &gt; Læs og tal &gt; Stemmer i iOS' Indstillinger, og vælg en stemme. Før iOS 26 hedder *Læs og tal* i stedet *Oplæst indhold*. Hvis du vil vælge en stemme i Soundscape, skal du åbne menuen og vælge *Indstillinger*, derefter *Lyd* og derefter *Stemmer*.</string>
     <string name="settings_mix_audio">Bland lyd med andre apps</string>
     <string name="settings_mix_audio_description">Når den er deaktiveret, vil andre lyd‑apps blive sat på pause, og mediekontroller på låseskærmen vil være tilgængelige</string>
     <string name="settings_head_tracking">Aktivér hovedsporing</string>
@@ -1549,7 +1549,7 @@ Bliv endelig ved med at rapportere eventuelle problemer, uanset hvor små de er,
     <string name="directions_on_road_and_settlement">På %1$s og tæt på %2$s</string>
     <string name="directions_on_road_at_junction">På %1$s ved %2$s</string>
     <string name="directions_at_junction_inline">ved %1$s</string>
-    <string name="directions_on_road_and_settlement_since">På %1$s og tæt på %2$s, %3$s siden %4$s</string>
+    <string name="directions_on_road_and_settlement_since">På %1$s og tæt på %2$s, %3$s efter %4$s</string>
     <string name="directions_towards_settlement">mod %1$s, %2$s væk</string>
     <string name="directions_away_from_settlement">væk fra %1$s, %2$s bag dig</string>
     <string name="directions_near_settlement_inline">nær %1$s</string>
@@ -1579,7 +1579,7 @@ Bliv endelig ved med at rapportere eventuelle problemer, uanset hvor små de er,
     <string name="confect_name_next_to">%1$s ved siden af %2$s</string>
     <string name="street_description_relative_near">På %1$s nær %2$s</string>
     <string name="directions_road_with_ref_and_name">%1$s (%2$s)</string>
-    <string name="oboe_copyright">[Oboe library ©The Android Open Source Project](https://github.com/google/oboe) bruges til at afspille lyden med lav latenstid og stilles til rådighed under [Apache 2.0-licensen](https://github.com/google/oboe/blob/main/LICENSE).</string>
+    <string name="oboe_copyright">[Oboe-biblioteket ©The Android Open Source Project](https://github.com/google/oboe) bruges til at afspille lyden med lav latenstid og stilles til rådighed under [Apache 2.0-licensen](https://github.com/google/oboe/blob/main/LICENSE).</string>
     <string name="directions_entering_tunnel">Du går ind i en tunnel</string>
     <string name="directions_entering_tunnel_named">Du går ind i %1$s</string>
     <string name="directions_entering_tunnel_vehicle">Du kører ind i en tunnel</string>
@@ -1678,7 +1678,7 @@ Bliv endelig ved med at rapportere eventuelle problemer, uanset hvor små de er,
     <string name="siri_desc_callout_detail">Angiver, hvor meget Soundscape siger, mens du går.</string>
     <string name="intersection_approaching_intersection_distance">Vejkryds %1$s væk</string>
     <string name="microsoft_copyright">[Den oprindelige Soundscape-app ©Microsoft Corporation](https://github.com/microsoft/soundscape) leverede lydfyrets lyde og mange af oversættelserne og stilles til rådighed under [MIT-licensen](https://github.com/microsoft/soundscape/blob/main/LICENSE.txt).</string>
-    <string name="soundscape_community_copyright">Frivillige fra [Soundscape Community ©Soundscape Community contributors](https://github.com/soundscape-community/soundscape) har forbedret flere af oversættelserne, som stilles til rådighed under [MIT-licensen](https://github.com/soundscape-community/soundscape/blob/main/LICENSE.txt).</string>
+    <string name="soundscape_community_copyright">Frivillige fra [Soundscape Community ©Soundscape Community-bidragydere](https://github.com/soundscape-community/soundscape) har forbedret flere af oversættelserne, som stilles til rådighed under [MIT-licensen](https://github.com/soundscape-community/soundscape/blob/main/LICENSE.txt).</string>
     <string name="help_gps_accuracy_page_title">GPS-nøjagtighed</string>
     <string name="help_gps_accuracy_description">Soundscape kan kun beskrive dine omgivelser så godt, som din telefon ved, hvor du er. En nøjagtighed på 10 meter eller bedre er god. Op til 20 meter er i orden. Over det kan lydbeskeder nævne den forkerte side af gaden eller komme for sent.\n\nNøjagtigheden er normalt dårligst indendørs, mellem høje bygninger og i det første minut, efter at du er gået udenfor. Hvis tallet nedenfor bliver ved med at være dårligt, mens du er ude i det fri, skal du slå telefonens lokalitetstjenester fra og til igen.</string>
     <string name="help_gps_accuracy_current">Aktuel nøjagtighed: %1$s (%2$s)</string>
