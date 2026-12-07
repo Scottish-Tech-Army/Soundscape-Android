@@ -183,8 +183,8 @@
         <item quantity="other">%1$s fot</item>
     </plurals>
     <plurals name="distance_format_miles">
-        <item quantity="one">%1$s mile</item>
-        <item quantity="other">%1$s miles</item>
+        <item quantity="one">%1$s engelsk mil</item>
+        <item quantity="other">%1$s engelska mil</item>
     </plurals>
     <string name="ui_action_button_my_location">Min\nplats</string>
     <string name="ui_action_button_my_location_acc_hint">höra information om din aktuella plats</string>
@@ -469,8 +469,8 @@
     <string name="voice_engine">Text-till-tal-motor</string>
     <string name="preview_go_nearest_intersection">Gå till närmaste korsning</string>
     <string name="last_entry_in_list"> och %1$s</string>
-    <string name="location_detail_full_screen_hint">göra kartan till helskärm</string>
-    <string name="location_detail_exit_full_screen_hint">avsluta helskärmsläget för kartan</string>
+    <string name="location_detail_full_screen_hint">Gör kartan till helskärm</string>
+    <string name="location_detail_exit_full_screen_hint">Avsluta helskärmsläget för kartan</string>
     <string name="directions_near_road_and_settlement">Nära %1$s och i närheten av %2$s</string>
     <string name="directions_cardinal_north">Norr</string>
     <string name="directions_cardinal_north_east">Nordost</string>
@@ -518,7 +518,7 @@
     <string name="settings_theme_contrast_regular">Normal</string>
     <string name="settings_theme_contrast_medium">Medium</string>
     <string name="settings_theme_contrast_high">Hög</string>
-    <string name="settings_list_item_description">%1$s är valet %2$s av %3$s</string>
+    <string name="settings_list_item_description">%1$s är val %2$s av %3$s</string>
     <string name="settings_keep_value">behålla</string>
     <string name="settings_use_value">använda</string>
     <string name="street_preview_exit">Avsluta platssimulering</string>
@@ -547,7 +547,7 @@
     <string name="osm_entrance_with_destination">%1$s %2$s</string>
     <string name="offline_maps_title">Offlinekartor</string>
     <string name="offline_map_details_title">Detaljer om offlinekarta</string>
-    <string name="offline_maps_loading">Laddar…</string>
+    <string name="offline_maps_loading">Läser in…</string>
     <string name="offline_maps_downloading">Laddar ned %1$s</string>
     <string name="offline_maps_caching">Servern förbereder %1$s för nedladdning. Det kan ta några minuter, och sedan startar nedladdningen automatiskt.</string>
     <string name="offline_maps_free_space">%1$s ledigt</string>
@@ -612,7 +612,7 @@ Fortsätt gärna rapportera eventuella problem, hur små de än är, via ”Kont
     <string name="osm_school">Skola</string>
     <string name="osm_roof">Tak</string>
     <string name="osm_convenience">Närbutik</string>
-    <string name="osm_lift_gate">Lyftgrind</string>
+    <string name="osm_lift_gate">Bom</string>
     <string name="osm_toilets">Toaletter</string>
     <string name="osm_parking">Parkering</string>
     <string name="osm_taxi">Taxiplats</string>
@@ -644,7 +644,7 @@ Fortsätt gärna rapportera eventuella problem, hur små de än är, via ”Kont
     <string name="osm_transformer_tower">Transformatorstorn</string>
     <string name="osm_generic_object">Allmänt objekt</string>
     <string name="osm_signal">Signal</string>
-    <string name="osm_rock">Sten</string>
+    <string name="osm_rock">Stenblock</string>
     <string name="osm_kiln">Brännugn</string>
     <string name="osm_crane">Kran</string>
     <string name="osm_rune_stone">Runsten</string>
@@ -677,11 +677,11 @@ Fortsätt gärna rapportera eventuella problem, hur små de än är, via ”Kont
     <string name="osm_wayside_cross">Vägkors</string>
     <string name="osm_tomb">Gravmonument</string>
     <string name="osm_traffic_signals">Trafikljus</string>
-    <string name="osm_hut">Stuga</string>
+    <string name="osm_hut">Koja</string>
     <string name="osm_static_caravan">Fast husvagn</string>
     <string name="osm_bollard">Pollare</string>
     <string name="osm_block">Block</string>
-    <string name="osm_waste_disposal">Avfallshantering</string>
+    <string name="osm_waste_disposal">Avfallsstation</string>
     <string name="osm_photo_booth">Fotobås</string>
     <string name="osm_bbq">Grillplats</string>
     <string name="osm_shop">Butik</string>
@@ -691,7 +691,7 @@ Fortsätt gärna rapportera eventuella problem, hur små de än är, via ”Kont
     <string name="osm_vacuum_cleaner">Damsugarbutik</string>
     <string name="osm_mobile_phone">Mobilbutik</string>
     <string name="osm_carpet">Mattbutik</string>
-    <string name="osm_trade">Handelsbutik</string>
+    <string name="osm_trade">Byggvaruhandel</string>
     <string name="osm_garden_centre">Trädgårdscenter</string>
     <string name="osm_florist">Blomsteraffär</string>
     <string name="osm_fireplace">Eldstad</string>
@@ -756,7 +756,7 @@ Fortsätt gärna rapportera eventuella problem, hur små de än är, via ”Kont
     <string name="osm_funeral_directors">Begravningsbyrå</string>
     <string name="osm_dry_cleaning">Kemtvätt</string>
     <string name="osm_copyshop">Kopieringsbutik</string>
-    <string name="osm_chalet">Stuga</string>
+    <string name="osm_chalet">Semesterstuga</string>
     <string name="osm_apartment">Lägenhet</string>
     <string name="osm_water_ski">Vattenskidåkning</string>
     <string name="osm_water_polo">Vattenpolo</string>
@@ -787,7 +787,7 @@ Fortsätt gärna rapportera eventuella problem, hur små de än är, via ”Kont
     <string name="osm_money_lender">Låneföretag</string>
     <string name="osm_gift">Presentbutik</string>
     <string name="osm_books">Bokhandel</string>
-    <string name="osm_bookmaker">Spelbutik</string>
+    <string name="osm_bookmaker">Spelombud</string>
     <string name="osm_photo">Fotobutik</string>
     <string name="osm_craft">Hantverksbutik</string>
     <string name="osm_motorcycle">Motorcykelbutik</string>
@@ -815,7 +815,7 @@ Fortsätt gärna rapportera eventuella problem, hur små de än är, via ”Kont
     <string name="osm_summer_camp">Sommarläger</string>
     <string name="osm_dance">Dansstudio</string>
     <string name="osm_amusement_arcade">Spelhall</string>
-    <string name="osm_adult_gaming_centre">Spelhall</string>
+    <string name="osm_adult_gaming_centre">Spelhall för penningspel</string>
     <string name="osm_window_construction">Fönstertillverkning</string>
     <string name="osm_upholsterer">Tapetserare</string>
     <string name="osm_shoemaker">Skomakare</string>
@@ -863,7 +863,7 @@ Fortsätt gärna rapportera eventuella problem, hur små de än är, via ”Kont
     <string name="osm_wrestling">Brottning</string>
     <string name="osm_toboggan">Kälkbacke</string>
     <string name="osm_skiing">Skidåkning</string>
-    <string name="osm_rc_car">Radiostyrd bil</string>
+    <string name="osm_rc_car">Bana för radiostyrda bilar</string>
     <string name="osm_paddle_tennis">Padeltennis</string>
     <string name="osm_hockey">Hockey</string>
     <string name="osm_fencing">Fäktning</string>
@@ -900,7 +900,7 @@ Fortsätt gärna rapportera eventuella problem, hur små de än är, via ”Kont
     <string name="osm_adoption_agency">Adoptionsbyrå</string>
     <string name="osm_miniature_golf">Minigolf</string>
     <string name="osm_building">Byggnad</string>
-    <string name="osm_winery">Vingård</string>
+    <string name="osm_winery">Vineri</string>
     <string name="osm_tiler">Plattsättare</string>
     <string name="osm_chimney_sweeper">Skorstensfejare</string>
     <string name="osm_stand_builder">Monterbyggare</string>
@@ -914,7 +914,7 @@ Fortsätt gärna rapportera eventuella problem, hur små de än är, via ”Kont
     <string name="osm_carpet_layer">Mattläggare</string>
     <string name="osm_beekeeper">Biodlare</string>
     <string name="osm_public">Offentlig anläggning</string>
-    <string name="osm_dormitory">Sovsal</string>
+    <string name="osm_dormitory">Studenthem</string>
     <string name="osm_apartments">Lägenheter</string>
     <string name="osm_internet_cafe">Internetcafé</string>
     <string name="osm_shoe_shop">Skobutik</string>
@@ -946,7 +946,7 @@ Fortsätt gärna rapportera eventuella problem, hur små de än är, via ”Kont
     <string name="osm_basketball">Basket</string>
     <string name="osm_bandy">Bandy</string>
     <string name="osm_australian_football">Australisk fotboll</string>
-    <string name="osm_9pin">9-kegling</string>
+    <string name="osm_9pin">Kägelbana</string>
     <string name="osm_vacant">Tom lokal</string>
     <string name="osm_lottery">Lottobutik</string>
     <string name="osm_trophy">Trofébutik</string>
@@ -965,7 +965,7 @@ Fortsätt gärna rapportera eventuella problem, hur små de än är, via ”Kont
     <string name="osm_energy">Energibolag</string>
     <string name="osm_doityourself">Gör-det-själv-butik</string>
     <string name="osm_bathroom_furnishing">Badrumsbutik</string>
-    <string name="osm_medical_supply">Medicinsk utrustningsbutik</string>
+    <string name="osm_medical_supply">Butik för medicinsk utrustning</string>
     <string name="osm_variety_store">Diversebutik</string>
     <string name="osm_second_hand">Second hand-butik</string>
     <string name="osm_charity">Välgörenhetsbutik</string>
@@ -1029,7 +1029,7 @@ Fortsätt gärna rapportera eventuella problem, hur små de än är, via ”Kont
     <string name="osm_pawnbroker">Pantbank</string>
     <string name="osm_ticket">Biljettkassa</string>
     <string name="osm_stationery">Pappershandel</string>
-    <string name="osm_video_games">Spelbutik</string>
+    <string name="osm_video_games">TV-spelsbutik</string>
     <string name="osm_model">Modellbutik</string>
     <string name="osm_frame">Rambutik</string>
     <string name="osm_art">Konstbutik</string>
@@ -1065,7 +1065,7 @@ Fortsätt gärna rapportera eventuella problem, hur små de än är, via ”Kont
     <string name="osm_photographer">Fotograf</string>
     <string name="osm_insulation">Isolering</string>
     <string name="osm_electrician">Elektriker</string>
-    <string name="osm_dressmaker">Skräddare</string>
+    <string name="osm_dressmaker">Sömmerska</string>
     <string name="osm_caterer">Cateringfirma</string>
     <string name="osm_terrace">Terrass</string>
     <string name="osm_toy_shop">Leksaksaffär</string>
@@ -1085,7 +1085,7 @@ Fortsätt gärna rapportera eventuella problem, hur små de än är, via ”Kont
     <string name="osm_generator">Generator</string>
     <string name="osm_beach">Strand</string>
     <string name="osm_naval_base">Marinbas</string>
-    <string name="osm_works">Industrianläggning</string>
+    <string name="osm_works">Fabrik</string>
     <string name="osm_water_works">Vattenverk</string>
     <string name="osm_telescope">Teleskop</string>
     <string name="osm_pier">Brygga</string>
@@ -1163,7 +1163,7 @@ Fortsätt gärna rapportera eventuella problem, hur små de än är, via ”Kont
     <string name="osm_marketplace">Marknadsplats</string>
     <string name="osm_fire_station">Brandstation</string>
     <string name="osm_ruins">Ruiner</string>
-    <string name="osm_weir">Damm</string>
+    <string name="osm_weir">Överfallsdamm</string>
     <string name="osm_museum">Museum</string>
     <string name="osm_mall">Galleria</string>
     <string name="osm_volcano">Vulkan</string>
@@ -1231,7 +1231,7 @@ Fortsätt gärna rapportera eventuella problem, hur små de än är, via ”Kont
     <string name="osm_chemist">Apotek</string>
     <string name="osm_checkpoint">Kontrollpunkt</string>
     <string name="osm_dog_park">Hundrastgård</string>
-    <string name="osm_kissing_gate">Passagegrind (tillåter människor men inte boskap)</string>
+    <string name="osm_kissing_gate">Passagegrind</string>
     <string name="osm_car_rental">Biluthyrning</string>
     <string name="osm_pedestrianised_area">Gågata</string>
     <string name="osm_escalator">Rulltrappa</string>
@@ -1257,7 +1257,7 @@ Fortsätt gärna rapportera eventuella problem, hur små de än är, via ”Kont
     <string name="osm_spending_area">Uppehållsområde</string>
     <string name="osm_bicycle_repair_station">Cykelreparationsstation</string>
     <string name="osm_motorcycle_barrier">Motorcykelspärr</string>
-    <string name="osm_kent_carriage_gap">Kentpassage (öppning för vagnar)</string>
+    <string name="osm_kent_carriage_gap">Vagnspassage</string>
     <string name="osm_shared_space">Delat utrymme</string>
     <string name="osm_cliff">Stup</string>
     <string name="osm_training_area">Övningsområde</string>
@@ -1343,8 +1343,8 @@ Fortsätt gärna rapportera eventuella problem, hur små de än är, via ”Kont
     <string name="tour_continue_button">Fortsätt</string>
     <string name="tour_continue_hint">stänga popupen och fortsätta självstudien</string>
     <string name="location_detail_action_beacon_from_markers">Starta ljudfyr på den här platsmarkören</string>
-    <string name="location_detail_full_screen_for_edit_hint">göra kartan till helskärm och redigera platsmarkörens läge</string>
-    <string name="street_description_relative_before">På %1$s precis innan %2$s</string>
+    <string name="location_detail_full_screen_for_edit_hint">Gör kartan till helskärm och redigera platsmarkörens läge</string>
+    <string name="street_description_relative_before">På %1$s precis före %2$s</string>
     <string name="street_description_relative_after">På %1$s precis efter %2$s</string>
     <string name="street_description_intersection">Nära korsningen vid %1$s</string>
     <string name="general_error_add_marker_duplicate">Det finns redan en platsmarkör på den här platsen i rutten. Du kan inte lägga till den igen.</string>
@@ -1455,9 +1455,9 @@ Fortsätt gärna rapportera eventuella problem, hur små de än är, via ”Kont
     <string name="settings_expanded">Utfällt</string>
     <string name="ui_grant_permission">Ge behörighet</string>
     <string name="copyright_notices">Soundscape bygger på dessa utmärkta tredjepartsbibliotek och data. Klicka på länkarna för att se deras licenser:</string>
-    <string name="osm_copyright">[©OpenStreetMap contributors](https://www.openstreetmap.org/copyright) tillhandahåller all geodata för kartläggning och ljud som används i Soundscape.</string>
+    <string name="osm_copyright">[©OpenStreetMap-bidragsgivare](https://www.openstreetmap.org/copyright) tillhandahåller all geodata för kartläggning och ljud som används i Soundscape.</string>
     <string name="openmaptiles_copyright">[©OpenMapTiles](https://github.com/openmaptiles/openmaptiles/blob/master/LICENSE.md) används för att generera de kartplattor vi använder.</string>
-    <string name="steam_copyright">[Steam Audio library ©Valve Corporation](https://github.com/ValveSoftware/steam-audio) används för att generera 3D-ljud och görs tillgänglig för användning under [Apache 2.0-licensen](https://github.com/ValveSoftware/steam-audio/blob/master/LICENSE.md).</string>
+    <string name="steam_copyright">[Steam Audio-biblioteket ©Valve Corporation](https://github.com/ValveSoftware/steam-audio) används för att generera 3D-ljud och görs tillgängligt för användning under [Apache 2.0-licensen](https://github.com/ValveSoftware/steam-audio/blob/master/LICENSE.md).</string>
     <string name="trademark_disclaimer">Alla tredjepartsproduktnamn, företagsnamn och logotyper är varumärken eller registrerade varumärken och tillhör sina respektive innehavare.</string>
     <string name="loading_indicator_content_description">Läser in</string>
     <string name="offline_maps_extract_damaged">Skadad – ta bort och ladda ned igen</string>
@@ -1511,7 +1511,7 @@ Fortsätt gärna rapportera eventuella problem, hur små de än är, via ”Kont
         <item quantity="one">%1$s terabyte</item>
         <item quantity="other">%1$s terabyte</item>
     </plurals>
-    <string name="help_config_voices_content_ios">Soundscape kan använda alla röster som är installerade på din iPhone, utom Siri-rösterna. De *förbättrade* rösterna låter bäst, men du måste ladda ned dem först. Gå till Tillgänglighet &gt; Läs och tala &gt; Röster i iOS-appen Inställningar och välj en röst. Före iOS 26 heter *Läs och tala* i stället *Talat innehåll*. Om du vill välja en röst i Soundscape öppnar du menyn och väljer *Inställningar*, sedan *Ljud* och sedan *Röster*.</string>
+    <string name="help_config_voices_content_ios">Soundscape kan använda alla röster som är installerade på din iPhone, utom Siri-rösterna. Rösterna märkta *Förbättrad* låter bäst, men du måste ladda ned dem först. Gå till Tillgänglighet &gt; Uppläsning och tal &gt; Röster i iOS-appen Inställningar och välj en röst. Före iOS 26 heter *Uppläsning och tal* i stället *Talat innehåll*. Om du vill välja en röst i Soundscape öppnar du menyn och väljer *Inställningar*, sedan *Ljud* och sedan *Röster*.</string>
     <string name="settings_mix_audio">Blanda ljud med andra appar</string>
     <string name="settings_mix_audio_description">När det är inaktiverat pausas andra ljudappar och mediereglagen på låsskärmen blir tillgängliga</string>
     <string name="settings_head_tracking">Aktivera huvudspårning</string>
@@ -1579,7 +1579,7 @@ Fortsätt gärna rapportera eventuella problem, hur små de än är, via ”Kont
     <string name="confect_name_next_to">%1$s intill %2$s</string>
     <string name="street_description_relative_near">På %1$s nära %2$s</string>
     <string name="directions_road_with_ref_and_name">%1$s (%2$s)</string>
-    <string name="oboe_copyright">[Oboe library ©The Android Open Source Project](https://github.com/google/oboe) används för att spela upp ljudet med låg latens och görs tillgänglig för användning under [Apache 2.0-licensen](https://github.com/google/oboe/blob/main/LICENSE).</string>
+    <string name="oboe_copyright">[Oboe-biblioteket ©The Android Open Source Project](https://github.com/google/oboe) används för att spela upp ljudet med låg latens och görs tillgängligt för användning under [Apache 2.0-licensen](https://github.com/google/oboe/blob/main/LICENSE).</string>
     <string name="directions_entering_tunnel">Du går in i en tunnel</string>
     <string name="directions_entering_tunnel_named">Du går in i %1$s</string>
     <string name="directions_entering_tunnel_vehicle">Du åker in i en tunnel</string>
