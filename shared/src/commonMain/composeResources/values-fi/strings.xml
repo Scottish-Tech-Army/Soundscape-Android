@@ -186,13 +186,13 @@
         <item quantity="one">%1$s maili</item>
         <item quantity="other">%1$s mailia</item>
     </plurals>
-    <string name="ui_action_button_my_location">Oma si-\njaintini</string>
+    <string name="ui_action_button_my_location">Oma\nsijaintini</string>
     <string name="ui_action_button_my_location_acc_hint">kuullaksesi tietoja nykyisestä sijainnistasi</string>
     <string name="ui_action_button_nearby_markers">Lähiympäristön\nmerkitsimet</string>
     <string name="ui_action_button_nearby_markers_acc_hint">kuullaksesi tietoja lähellä olevista paikoista, jotka olet merkinnyt</string>
-    <string name="ui_action_button_around_me">Lähiym-\npäristö</string>
+    <string name="ui_action_button_around_me">Lähiympäristö</string>
     <string name="ui_action_button_around_me_acc_hint">kuullaksesi tietoja paikoista neljässä ympärilläsi olevassa neljänneksessä</string>
-    <string name="ui_action_button_ahead_of_me">Edessä-\npäin</string>
+    <string name="ui_action_button_ahead_of_me">Edessäpäin</string>
     <string name="ui_action_button_ahead_of_me_acc_hint">kuullaksesi tietoja edessäsi olevista paikoista</string>
     <string name="ui_menu">Valikko</string>
     <string name="ui_menu_hint">avataksesi valikon</string>
@@ -424,7 +424,7 @@
     <string name="faq_when_to_use_soundscape_answer">Käytä Soundscapea aina, kun olet liikkeellä. Se toimii taustalla ja kertoo, millä kaduilla olet ja minkä paikkojen ohi kuljet. Se voi auttaa myös yhdessä tehtävässä, esimerkiksi seuraamaan paikkaa, johon olet kävelemässä.</string>
     <string name="faq_section_getting_the_best_experience">Majakat ja ilmoitukset</string>
     <string name="faq_how_to_use_beacon_question">Miten saan majakasta kaiken irti?</string>
-    <string name="faq_how_to_use_beacon_answer">Ajattele majakkaa korviesi majakkana. Se näyttää, missä paikka on linnuntietä, ei reittiä sinne. Valitset edelleen itse, miten kierrät rakennukset ja ylität kadut.\n\nMajakan ääni muuttuu, kun olet kääntynyt paikkaa kohti. Löydät tämän äänen, kun pidät puhelinta vaakatasossa ja käännyt hitaasti.\n\nJos tunnet suurimman osan matkasta, hiljennä majakka ja poista hiljennys, kun olet lähellä.</string>
+    <string name="faq_how_to_use_beacon_answer">Ajattele äänimajakkaa majakkana, jota seuraat korvillasi. Se kertoo, missä paikka on linnuntietä, ei reittiä sinne. Valitset edelleen itse, miten kierrät rakennukset ja ylität kadut.\n\nMajakan ääni muuttuu, kun olet kääntynyt paikkaa kohti. Löydät tämän äänen, kun pidät puhelinta vaakatasossa ja käännyt hitaasti.\n\nJos tunnet suurimman osan matkasta, hiljennä majakka ja poista hiljennys, kun olet lähellä.</string>
     <string name="faq_why_does_beacon_disappear_question">Miksi majakka kuulostaa erilaiselta, kun lakkaan kävelemästä?</string>
     <string name="faq_why_does_beacon_disappear_answer">Kun puhelin on taskussa tai laukussa, Soundscape päättelee kulkusuunnastasi, mihin suuntaan olet kääntynyt. Kun pysähdyt, se ei enää pysty siihen, joten majakka kuulostaa siltä kuin olisit selin paikkaan. Lähde taas kävelemään tai osoita puhelimen yläreunalla siihen suuntaan, johon olet kääntynyt. Jos puhelin on lukittu tai Soundscape ei ole näytöllä, pidä puhelinta lisäksi vaakatasossa.</string>
     <string name="faq_beacon_on_address_question">Voinko asettaa majakan osoitteeseen, esimerkiksi kotiini?</string>
@@ -537,10 +537,10 @@
     <string name="settings_show_map">Näytä kartta näytöllä</string>
     <string name="settings_debug_heading">Virheenkorjausasetukset</string>
     <string name="settings_search_results_language">Hakutulosten kieli</string>
-    <string name="confect_name_to_via">%1$s kohteeseen %2$s kulkien %3$s kautta</string>
+    <string name="confect_name_to_via">%1$s kohteeseen %2$s kulkien kohteen %3$s kautta</string>
     <string name="confect_name_to">%1$s kohteeseen %2$s</string>
     <string name="confect_name_joins">%1$s, joka yhdistää tiet %2$s ja %3$s</string>
-    <string name="confect_name_via">%1$s kulkien %2$s kautta</string>
+    <string name="confect_name_via">%1$s kulkien kohteen %2$s kautta</string>
     <string name="confect_name_pavement_next_to">Jalkakäytävä tien %1$s vieressä</string>
     <string name="confect_name_pavement">Jalkakäytävä</string>
     <string name="confect_name_dead_end">umpikuja</string>
@@ -612,7 +612,7 @@ Ilmoita meille jatkossakin kaikista ongelmista, olivatpa ne kuinka pieniä tahan
     <string name="osm_school">Koulu</string>
     <string name="osm_roof">Katto</string>
     <string name="osm_convenience">Lähikauppa</string>
-    <string name="osm_lift_gate">Nostoportti</string>
+    <string name="osm_lift_gate">Puomi</string>
     <string name="osm_toilets">WC-tilat</string>
     <string name="osm_parking">Pysäköinti</string>
     <string name="osm_taxi">Taksipysäkki</string>
@@ -638,13 +638,13 @@ Ilmoita meille jatkossakin kaikista ongelmista, olivatpa ne kuinka pieniä tahan
     <string name="osm_turntable">Kääntöpöytä</string>
     <string name="osm_survey_point">Maanmittauspiste</string>
     <string name="osm_snow_net">Lumiverkko</string>
-    <string name="osm_silo">Silo</string>
+    <string name="osm_silo">Siilo</string>
     <string name="osm_mast">Masto</string>
     <string name="osm_bird_hide">Lintuhavaintokoju</string>
     <string name="osm_transformer_tower">Muuntajatorni</string>
     <string name="osm_generic_object">Yleinen kohde</string>
     <string name="osm_signal">Signaali</string>
-    <string name="osm_rock">Kivi</string>
+    <string name="osm_rock">Kivilohkare</string>
     <string name="osm_kiln">Polttouuni</string>
     <string name="osm_crane">Nosturi</string>
     <string name="osm_rune_stone">Riimukivi</string>
@@ -691,14 +691,14 @@ Ilmoita meille jatkossakin kaikista ongelmista, olivatpa ne kuinka pieniä tahan
     <string name="osm_vacuum_cleaner">Imurikauppa</string>
     <string name="osm_mobile_phone">Matkapuhelinliike</string>
     <string name="osm_carpet">Mattokauppa</string>
-    <string name="osm_trade">Kauppa</string>
+    <string name="osm_trade">Rakennustarvikekauppa</string>
     <string name="osm_garden_centre">Puutarhakauppa</string>
     <string name="osm_florist">Kukkakauppa</string>
     <string name="osm_fireplace">Takka</string>
     <string name="osm_massage">Hieronta</string>
     <string name="osm_herbalist">Yrttikauppa</string>
     <string name="osm_bag">Laukkukauppa</string>
-    <string name="osm_pastry">Leipomo</string>
+    <string name="osm_pastry">Konditoria</string>
     <string name="osm_deli">Delikauppa</string>
     <string name="osm_beverages">Juomakauppa</string>
     <string name="osm_alcohol">Alkoholikauppa</string>
@@ -735,7 +735,7 @@ Ilmoita meille jatkossakin kaikista ongelmista, olivatpa ne kuinka pieniä tahan
     <string name="osm_biergarten">Olutpuutarha</string>
     <string name="osm_running">Juoksurata</string>
     <string name="osm_glaziery">Lasiliike</string>
-    <string name="osm_garages">Autokorjaamot</string>
+    <string name="osm_garages">Autotallit</string>
     <string name="osm_retail">Vähittäiskauppa</string>
     <string name="osm_hotel">Hotelli</string>
     <string name="osm_camp_site">Leirintäalue</string>
@@ -778,7 +778,7 @@ Ilmoita meille jatkossakin kaikista ongelmista, olivatpa ne kuinka pieniä tahan
     <string name="osm_cricket_nets">Kriketin harjoitusverkot</string>
     <string name="osm_cliff_diving">Kalliohyppy</string>
     <string name="osm_boules">Petankki</string>
-    <string name="osm_bobsleigh">Bobsleigh</string>
+    <string name="osm_bobsleigh">Rattikelkkailu</string>
     <string name="osm_baseball">Baseball</string>
     <string name="osm_aikido">Aikido</string>
     <string name="osm_10pin">Keilailu</string>
@@ -867,7 +867,7 @@ Ilmoita meille jatkossakin kaikista ongelmista, olivatpa ne kuinka pieniä tahan
     <string name="osm_paddle_tennis">Padel</string>
     <string name="osm_hockey">Maahockey</string>
     <string name="osm_fencing">Miekkailu</string>
-    <string name="osm_bowls">Bowls (ruohopeli)</string>
+    <string name="osm_bowls">Nurmikeilailu</string>
     <string name="osm_badminton">Sulkapallo</string>
     <string name="osm_archery">Jousiammunta</string>
     <string name="osm_american_football">Amerikkalainen jalkapallo</string>
@@ -915,7 +915,7 @@ Ilmoita meille jatkossakin kaikista ongelmista, olivatpa ne kuinka pieniä tahan
     <string name="osm_beekeeper">Mehiläistarhaaja</string>
     <string name="osm_public">Julkinen tila</string>
     <string name="osm_dormitory">Asuntola</string>
-    <string name="osm_apartments">Asunnot</string>
+    <string name="osm_apartments">Kerrostalo</string>
     <string name="osm_internet_cafe">Internet-kahvila</string>
     <string name="osm_shoe_shop">Kenkäkauppa</string>
     <string name="osm_generic_shop">Kauppa</string>
@@ -966,7 +966,7 @@ Ilmoita meille jatkossakin kaikista ongelmista, olivatpa ne kuinka pieniä tahan
     <string name="osm_doityourself">Tee-se-itse-kauppa</string>
     <string name="osm_bathroom_furnishing">Kylpyhuonetarvikekauppa</string>
     <string name="osm_medical_supply">Lääketarvikekauppa</string>
-    <string name="osm_variety_store">Sekatavarakauppa</string>
+    <string name="osm_variety_store">Halpakauppa</string>
     <string name="osm_second_hand">Kirpputori</string>
     <string name="osm_charity">Hyväntekeväisyysmyymälä</string>
     <string name="osm_fashion">Muotiliike</string>
@@ -1085,13 +1085,13 @@ Ilmoita meille jatkossakin kaikista ongelmista, olivatpa ne kuinka pieniä tahan
     <string name="osm_generator">Generaattori</string>
     <string name="osm_beach">Ranta</string>
     <string name="osm_naval_base">Laivastotukikohta</string>
-    <string name="osm_works">Teollisuuslaitos</string>
+    <string name="osm_works">Tehdas</string>
     <string name="osm_water_works">Vesilaitos</string>
     <string name="osm_telescope">Teleskooppi</string>
     <string name="osm_pier">Laituri</string>
     <string name="osm_observatory">Observatorio</string>
     <string name="osm_reservoir">Vesivarasto</string>
-    <string name="osm_monument">Muistomerkki</string>
+    <string name="osm_monument">Monumentti</string>
     <string name="osm_battlefield">Taistelukenttä</string>
     <string name="osm_planetarium">Planetaario</string>
     <string name="osm_social_centre">Yhteisökeskus</string>
@@ -1123,7 +1123,7 @@ Ilmoita meille jatkossakin kaikista ongelmista, olivatpa ne kuinka pieniä tahan
     <string name="osm_alpine_hut">Vuorimaja</string>
     <string name="osm_plant">Teollisuuslaitos</string>
     <string name="osm_insurance">Vakuutustoimisto</string>
-    <string name="osm_airfield">Lentokenttä</string>
+    <string name="osm_airfield">Pienlentokenttä</string>
     <string name="osm_water_tower">Vesitorni</string>
     <string name="osm_pumping_station">Pumppaamo</string>
     <string name="osm_hot_water_tank">Lämminvesisäiliö</string>
@@ -1163,7 +1163,7 @@ Ilmoita meille jatkossakin kaikista ongelmista, olivatpa ne kuinka pieniä tahan
     <string name="osm_marketplace">Tori</string>
     <string name="osm_fire_station">Paloasema</string>
     <string name="osm_ruins">Rauniot</string>
-    <string name="osm_weir">Pato</string>
+    <string name="osm_weir">Pohjapato</string>
     <string name="osm_museum">Museo</string>
     <string name="osm_mall">Ostoskeskus</string>
     <string name="osm_volcano">Tulivuori</string>
@@ -1228,7 +1228,7 @@ Ilmoita meille jatkossakin kaikista ongelmista, olivatpa ne kuinka pieniä tahan
     <string name="osm_pharmacy">Apteekki</string>
     <string name="osm_kneipp_water_cure">Kneipp-vesihoitola</string>
     <string name="osm_food_court">Ruokailualue</string>
-    <string name="osm_chemist">Apteekki</string>
+    <string name="osm_chemist">Kemikalio</string>
     <string name="osm_checkpoint">Tarkastuspiste</string>
     <string name="osm_dog_park">Koirapuisto</string>
     <string name="osm_kissing_gate">Pieni jalankulkijaportti</string>
@@ -1277,7 +1277,7 @@ Ilmoita meille jatkossakin kaikista ongelmista, olivatpa ne kuinka pieniä tahan
     <string name="osm_ambulance_station">Ambulanssiasema</string>
     <string name="osm_spikes">Piikkimatto</string>
     <string name="osm_generic_hazard">Yleinen vaara</string>
-    <string name="osm_contact_line">Kontaktijohto</string>
+    <string name="osm_contact_line">Ajojohdin</string>
     <string name="osm_danger_area">Vaara-alue</string>
     <string name="osm_chain">Ketjueste</string>
     <string name="osm_parking_space">Pysäköintipaikka</string>
@@ -1455,9 +1455,9 @@ Ilmoita meille jatkossakin kaikista ongelmista, olivatpa ne kuinka pieniä tahan
     <string name="settings_expanded">Avoinna</string>
     <string name="ui_grant_permission">Salli käyttöoikeus</string>
     <string name="copyright_notices">Soundscape nojaa näihin erinomaisiin kolmannen osapuolen kirjastoihin ja tietoihin. Napsauta linkkejä nähdäksesi niiden lisenssit:</string>
-    <string name="osm_copyright">[©OpenStreetMap contributors](https://www.openstreetmap.org/copyright) tarjoavat kaikki Soundscape-sovelluksessa kartoituksessa ja ääniin liittyvässä käytössä olevat paikkatiedot.</string>
+    <string name="osm_copyright">[©OpenStreetMapin tekijät](https://www.openstreetmap.org/copyright) tarjoavat kaikki Soundscape-sovelluksessa kartoituksessa ja ääniin liittyvässä käytössä olevat paikkatiedot.</string>
     <string name="openmaptiles_copyright">[©OpenMapTiles](https://github.com/openmaptiles/openmaptiles/blob/master/LICENSE.md)ia käytetään niiden karttatiilten tuottamiseen, joita sovelluksemme käyttää.</string>
-    <string name="steam_copyright">3D-ääni tuotetaan [Steam Audio library ©Valve Corporation](https://github.com/ValveSoftware/steam-audio) -kirjastolla, joka on saatavilla käytettäväksi [Apache 2.0 -lisenssin](https://github.com/ValveSoftware/steam-audio/blob/master/LICENSE.md) nojalla.</string>
+    <string name="steam_copyright">3D-ääni tuotetaan [Steam Audio -kirjastolla ©Valve Corporation](https://github.com/ValveSoftware/steam-audio), joka on saatavilla käytettäväksi [Apache 2.0 -lisenssin](https://github.com/ValveSoftware/steam-audio/blob/master/LICENSE.md) nojalla.</string>
     <string name="trademark_disclaimer">Kaikki kolmansien osapuolten tuotteiden ja yritysten nimet sekä logot ovat tavaramerkkejä tai rekisteröityjä tavaramerkkejä, ja ne säilyvät niiden omistajien omaisuutena.</string>
     <string name="loading_indicator_content_description">Ladataan</string>
     <string name="offline_maps_extract_damaged">Viallinen - poista ja lataa uudelleen</string>
@@ -1511,7 +1511,7 @@ Ilmoita meille jatkossakin kaikista ongelmista, olivatpa ne kuinka pieniä tahan
         <item quantity="one">%1$s teratavu</item>
         <item quantity="other">%1$s teratavua</item>
     </plurals>
-    <string name="help_config_voices_content_ios">Soundscape voi käyttää mitä tahansa iPhoneesi asennettua ääntä Siri-ääniä lukuun ottamatta. *Enhanced*-äänet kuulostavat parhailta, mutta ne on ensin ladattava. Siirry iOS:n Asetukset-sovelluksessa kohtaan Käyttöapu &gt; Lue ja puhu &gt; Äänet ja valitse ääni. Ennen iOS 26:ta kohdan *Lue ja puhu* nimi on *Puhuttu sisältö*. Jos haluat valita äänen Soundscapessa, avaa valikko ja valitse *Asetukset*, sitten *Ääni* ja sitten *Puheen äänet*.</string>
+    <string name="help_config_voices_content_ios">Soundscape voi käyttää mitä tahansa iPhoneesi asennettua ääntä Siri-ääniä lukuun ottamatta. *Parempi*-äänet kuulostavat parhailta, mutta ne on ensin ladattava. Siirry iOS:n Asetukset-sovelluksessa kohtaan Käyttöapu &gt; Lue ja puhu &gt; Äänet ja valitse ääni. Ennen iOS 26:ta kohdan *Lue ja puhu* nimi on *Puhuttu sisältö*. Jos haluat valita äänen Soundscapessa, avaa valikko ja valitse *Asetukset*, sitten *Ääni* ja sitten *Puheen äänet*.</string>
     <string name="settings_mix_audio">Sekoita ääni muiden sovellusten kanssa</string>
     <string name="settings_mix_audio_description">Kun tämä on pois päältä, muiden äänisovellusten toisto keskeytetään ja lukitusnäytön mediasäätimet ovat käytettävissä</string>
     <string name="settings_head_tracking">Ota pään seuranta käyttöön</string>
@@ -1579,7 +1579,7 @@ Ilmoita meille jatkossakin kaikista ongelmista, olivatpa ne kuinka pieniä tahan
     <string name="confect_name_next_to">%1$s kohteen %2$s vieressä</string>
     <string name="street_description_relative_near">{Kadulla %1$s} lähellä kohdetta %2$s</string>
     <string name="directions_road_with_ref_and_name">%1$s (%2$s)</string>
-    <string name="oboe_copyright">Ääni toistetaan pienellä viiveellä [Oboe library ©The Android Open Source Project](https://github.com/google/oboe) -kirjastolla, joka on saatavilla käytettäväksi [Apache 2.0 -lisenssin](https://github.com/google/oboe/blob/main/LICENSE) nojalla.</string>
+    <string name="oboe_copyright">Ääni toistetaan pienellä viiveellä [Oboe-kirjastolla ©The Android Open Source Project](https://github.com/google/oboe), joka on saatavilla käytettäväksi [Apache 2.0 -lisenssin](https://github.com/google/oboe/blob/main/LICENSE) nojalla.</string>
     <string name="directions_entering_tunnel">Menet tunneliin</string>
     <string name="directions_entering_tunnel_named">Siirryt kohteeseen %1$s</string>
     <string name="directions_entering_tunnel_vehicle">Ajetaan tunneliin</string>
@@ -1744,12 +1744,12 @@ Ilmoita meille jatkossakin kaikista ongelmista, olivatpa ne kuinka pieniä tahan
     <string name="open_in_app_remember">Käytä aina tätä sovellusta</string>
     <string name="open_in_app_change">Valitse toinen sovellus</string>
     <string name="confect_name_to_dead_end">%1$s kohteeseen umpikuja</string>
-    <string name="confect_name_to_dead_end_via">%1$s kohteeseen umpikuja kulkien %2$s kautta</string>
+    <string name="confect_name_to_dead_end_via">%1$s kohteeseen umpikuja kulkien kohteen %2$s kautta</string>
     <string name="confect_name_to_locked_gate">%1$s lukitulle portille</string>
-    <string name="confect_name_to_locked_gate_via">%1$s lukitulle portille kulkien %2$s kautta</string>
+    <string name="confect_name_to_locked_gate_via">%1$s lukitulle portille kulkien kohteen %2$s kautta</string>
     <string name="confect_name_locked_gate">Lukittu portti</string>
     <string name="confect_name_to_no_access_gate">%1$s portille, jonka läpi pääsy on kielletty</string>
-    <string name="confect_name_to_no_access_gate_via">%1$s portille kulkien %2$s kautta, pääsy portista kielletty</string>
+    <string name="confect_name_to_no_access_gate_via">%1$s portille kulkien kohteen %2$s kautta, pääsy portista kielletty</string>
     <string name="confect_name_no_access_gate">Portti, jonka läpi pääsy on kielletty</string>
     <string name="relative_clock_hour_1">1</string>
     <string name="relative_clock_hour_2">2</string>
