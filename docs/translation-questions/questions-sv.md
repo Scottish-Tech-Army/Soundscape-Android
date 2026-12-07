@@ -116,7 +116,19 @@ kommer ingen ihåg dem.
 
 **Frågan:** Är de fyra nivåerna lätta att skilja åt och förstå när man hör dem? Skulle du kalla de två mittersta något annat?
 
-### Q5 — Något annat? *(Anything else)*
+### Q5 — Nya namn på platser *(New place names)*
+
+**När du hör det:** när du går förbi en plats som saknar namn på kartan. Då säger appen vilken sorts plats det är.
+
+**På engelska:** "Gambling Arcade", "Betting Shop", "Weir", "Hut", "Chalet".
+
+**Så låter det nu:** «Spelhall för penningspel», «Spelombud», «Överfallsdamm», «Koja», «Semesterstuga». Förut delade flera av dem namn med en annan sorts plats (till exempel «Spelhall», «Damm», «Stuga»), så man kunde inte höra skillnad.
+
+**Det här är vi osäkra på:** de nya namnen är inte skrivna av någon med svenska som modersmål.
+
+**Frågan:** Låter de naturligt? Vilka skulle du kalla något annat?
+
+### Q6 — Något annat? *(Anything else)*
 
 Om en mening låter översatt från engelska, är för lång eller otydlig, säg gärna
 till.

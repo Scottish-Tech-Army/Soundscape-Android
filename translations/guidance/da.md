@@ -22,7 +22,7 @@ drifted the most, but on inspection the drift is mostly tidying:
 
 The VoiceOver template composes correctly («Dobbelttryk for at slå lydfyret
 fra»). The Siri phrases (`da.lproj`) match the help text. Questions:
-`docs/translation-questions/questions-da.md` (Q1…Q5).
+`docs/translation-questions/questions-da.md` (Q1…Q6).
 
 ## Glossary
 
@@ -77,7 +77,8 @@ Numbered as on the questionnaire.
    Better names for the middle two?
 3. Siri phrases «Soundscape omgivelser / rute / lydfyr / stop lydfyr…»: natural?
 4. Shop names «Isbutik», «Kaffebutik», «Dyrehandel», «Isenkræmmer»…: natural? (DA-T2, AI coinages)
-5. Anything else.
+5. New place names «Arkadehal», «Materialist», «Autocamperplads», «Storby», «Sivegade» (2026-12-07 review, AI coinages): natural?
+6. Anything else.
 
 *Settled 2026-09-25 (C14 drift pass): beacon sound names restored to
 Microsoft's («Hammer», «Dråbe», «Glitre»), DA-T1; compass phrasing restored to
@@ -122,3 +123,5 @@ Most serious fixed:
 - `osm_car`: «Bil» just means "car", so a car dealership is announced as if a car were there.
 
 **2026-11-27 — unnamed train/tram line (C30), no speaker involved.** `directions_generic_train` / `directions_generic_tram` named the vehicle; now «jernbanen» / «sporvognslinjen», the line, as the English comment asks. Checked against this language's «On %1$s» and «along %1$s» templates (and the grammar markers, where they apply). AI choice, `unconfirmed`.
+
+**2026-12-07 — full review (1697 units), no speaker involved.** 38 fixes in `a02b8d559`: false friends «aflytning», «støtte», «udtalt» fixed; «1,6 km siden» → «efter»; share message word order; notifications permission → «Notifikationer» (Android's word); credit link text translated; iOS voices help quotes Apple's «Forbedret», «Læs og tal», «Oplæst indhold»; the three full-screen map buttons are labels (their English note says they are not read after «Dobbelttryk for at», so DA-B1 does not apply to them); sport/place names that named the object (kælk, gokart, kano…) now name the place; city «Storby», shared space «Sivegade», chemist «Materialist» and others to split shared words. New coinages asked in Q5. `osm_karting` and `osm_pitch_karting` now both «Gokartbane»: same place.
