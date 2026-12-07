@@ -151,7 +151,19 @@ kde ste (napríklad z domu).
 
 **Otázka:** Sú štyri úrovne pri počúvaní ľahko rozlíšiteľné a zrozumiteľné? Pomenovali by ste tie dve stredné inak?
 
-### Q8 — Niečo ďalšie? *(Anything else)*
+### Q8 — „Čelom na sever“ *(Facing north)*
+
+**Kedy to zaznie:** keď stojíte a stlačíte tlačidlo, ktoré hlási, kde ste. Aplikácia povie, ktorým smerom ste otočení.
+
+**Po anglicky:** „Facing north“, „Facing north along %1$s“
+
+**Ako to znie teraz:** „Čelom na sever“, „Čelom na sever po Hlavná“. Predtým to bolo „Otočený na sever“.
+
+**Čím si nie sme istí:** „Otočený“ je mužský rod, takže aplikácia hovorila každému ako mužovi. „Čelom na sever“ nemá rod, ale vybrali sme ho my, nie rodený hovoriaci slovenčiny.
+
+**Otázka:** Znie „Čelom na sever“ prirodzene? Povedali by ste to inak?
+
+### Q9 — Niečo ďalšie? *(Anything else)*
 
 Ak nejaká veta znie ako preklad z angličtiny, je príliš dlhá alebo nezrozumiteľná,
 dajte nám vedieť.

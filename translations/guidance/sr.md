@@ -16,7 +16,7 @@ Read with [`_common.md`](_common.md).
 2026-08-21. The VoiceOver template «Двапут додирните да %1$s» with
 present-tense hints («утишате») composes correctly. Traveling/Heading are
 «Путовање»/«Ходање», the correct vehicle/walking split. Questions:
-`docs/translation-questions/questions-sr.md` (Q1…Q8).
+`docs/translation-questions/questions-sr.md` (Q1…Q9).
 
 ## Glossary
 
@@ -70,7 +70,8 @@ Nothing yet.
 5. Snooze «Дремање»: clear?
 6. Is «Ви» right?
 7. **The four detail levels** (Детаљно / Поједностављено / Основно / Без звука), renamed 2026-09-30 (C22) and retranslated literally: distinct by ear? Better names for the middle two?
-8. Anything else.
+8. Beacon style «Пад» for "Drop" (was «Капљица», a water droplet; the English note says an object dropped on a hard floor). Applied 2026-12-07, AI choice: clear?
+9. Anything else.
 
 ## Provenance
 
@@ -95,3 +96,5 @@ Also changed the same day:
 - `c85663f73`: `help_text_remote_control_how` now names the real Around Me button, following the English fix.
 
 **2026-11-27 — unnamed train/tram line (C30), left for a speaker.** `directions_generic_train` / `directions_generic_tram` still name the vehicle: «На %1$s» needs the locative («прузи») and «дуж %1$s» the genitive («пруге»), so no one word fits; a template needs rewording.
+
+**2026-12-07 — full review (1697 units), no speaker involved.** 33 fixes in `9d66343c4`: junction callouts in the genitive after «код»; iOS app names «Подешавања»/«Пречице» → English Settings/Shortcuts (iOS has no Serbian); Android voice setting «Излаз за претварање текста у говор»; beacon style «Капљица» → «Пад» (asked in Q8); «тачке од интереса» made consistent; labels after «у» introduced with «одељку»/«екран» (C28); place types that shared a word split (gambling, scuba diving, lifeguard post, transformer tower, water point, confectionery); shop names given a shop word; «Игроница» → «Играоница»; weir «Преливна брана»; bracketed gloss dropped from Kent carriage gap.

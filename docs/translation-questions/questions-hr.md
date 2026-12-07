@@ -168,7 +168,19 @@ rečenice riješili oznakom, npr. „Krećete se prema sjeveru, ulica: Ilica”.
 
 **Pitanje:** Razlikuju li se četiri razine lako i jesu li razumljive kad ih čujete? Biste li dvije srednje nazvali drukčije?
 
-### Q9 — Još nešto? *(Anything else)*
+### Q9 — „Vođeni vodič” *(Guided tutorial)*
+
+**Kada se čuje:** u glavnom izborniku, kao naziv stavke koja pokreće zvučni vodič kroz aplikaciju, i na početku tog vodiča.
+
+**Na engleskom:** „Guided tutorial”
+
+**Kako sada zvuči:** „Vođeni vodič”, i „Dobrodošli u vođeni vodič.”
+
+**Što nas brine:** „vođeni vodič” doslovno znači „vođeni vodič”, dvaput ista riječ. Možda je bolje „Upute za aplikaciju” ili „Vodič kroz aplikaciju”.
+
+**Pitanje:** Kako biste nazvali ovu stavku?
+
+### Q10 — Još nešto? *(Anything else)*
 
 Ako neka rečenica zvuči kao prijevod s engleskog, predugačka je ili nejasna,
 javite nam.

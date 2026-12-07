@@ -14,7 +14,7 @@ Read with [`_common.md`](_common.md).
 **No native speaker has reviewed Slovak.** It has been AI-only since
 2026-08-21. There are two `agreed` defects: the C9 dead-end case, and an
 iOS-only VoiceOver template that doesn't fit the hints (SK-B1, the case
-that produced rule C13). Questions: `docs/translation-questions/questions-sk.md` (Q1…Q8).
+that produced rule C13). Questions: `docs/translation-questions/questions-sk.md` (Q1…Q9).
 
 ## Glossary
 
@@ -69,7 +69,8 @@ Nothing yet.
 5. Is vykanie right?
 6. Beacon «zvukový maják»: natural? (AI-only term, asked for confirmation)
 7. **The four detail levels** (Podrobný / Zjednodušený / Základný / Bez zvuku), renamed 2026-09-30 (C22) and retranslated literally: distinct by ear? Better names for the middle two?
-8. Anything else.
+8. Gender-free facing callouts «Čelom na sever» (was masculine «Otočený na sever», C15; applied 2026-12-07, AI choice): natural?
+9. Anything else.
 
 ## Provenance
 
@@ -92,3 +93,5 @@ Most serious fixed:
 Held for a person: `talkback_double_tap_template` (reviewer: candidate).
 
 **2026-11-27 — unnamed train/tram line (C30), no speaker involved.** `directions_generic_train` / `directions_generic_tram` named the vehicle; now «železničnej trati» / «električkovej trati», the line, as the English comment asks. Checked against this language's «On %1$s» and «along %1$s» templates (and the grammar markers, where they apply). AI choice, `unconfirmed`.
+
+**2026-12-07 — full review (1697 units), no speaker involved.** 44 fixes in `4295da99e`: junction callouts declined after «pri» («pri križovatke 15»); 16 facing callouts «Otočený» → gender-free «Čelom na» (C15, asked in Q8); iOS voices help uses Apple's «Vylepšené», «Čítanie a rozprávanie», «Predčítanie obsahu», with the read-aloud «(Enhanced)» gloss gone; «Lokalizačné služby» → «Polohové služby»; «míňajú» ("spend") → «ich míňate» in the vehicle help; «v časti *Nastavenia*» before bare labels (C28); `confect_name_joins` → «medzi» (C10); shop names that named a factory or tea room (dairy, cheese, tea), pools («Bazén»), key cutter, water tank, 9-pin «Kolky», rugby league, ambulance station. Swimming and swimming pool share «Bazén», ice skating and ice rink share «Klzisko»: same places.

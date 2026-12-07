@@ -15,7 +15,7 @@ Read with [`_common.md`](_common.md).
 2026-08-21. The VoiceOver template «Dvaput dodirnite da biste %1$s» with
 conditional participle hints («utišali») composes correctly. There is one
 `agreed` case defect (C9) and one TTS-audible defect (HR-G2). Questions:
-`docs/translation-questions/questions-hr.md` (Q1…Q9).
+`docs/translation-questions/questions-hr.md` (Q1…Q10).
 
 ## Glossary
 
@@ -86,7 +86,8 @@ Nothing yet.
    Ilica») sound better? Not fixable in code: the street word sits at either end
    of the name and the adjective declines with it. See C17.
 8. **The four detail levels** (Detaljno / Pojednostavljeno / Osnovno / Bez zvuka), renamed 2026-09-30 (C22) and retranslated literally: distinct by ear? Better names for the middle two?
-9. Anything else.
+9. `menu_audio_tutorial` «Vođeni vodič» is a tautology ("guided guide"). Rename? Also touches `tour_welcome`, `tour_cancel`, `menu_audio_tutorial_cancel` (flagged 2026-12-07).
+10. Anything else.
 
 ## Provenance
 
@@ -123,3 +124,5 @@ Also changed the same day:
 **2026-09-30 — HR-G2 wording applied, on Dave's request.** The five FAQ questions with «trebao/la» / «smanjio/la» were rephrased impersonally: `faq_section_what_is_soundscape` «…i kako ga koristiti?», `faq_when_to_use_soundscape_question` «Kada koristiti Soundscape?», `faq_supported_headsets_question` «Koje slušalice koristiti uz Soundscape?», and the two battery questions «Kako koristiti način rada Mirovanje/Odgoda za smanjenje utjecaja…». Q3 on the sheet now asks whether the new wording is natural. Still open: the six slashes inside the first-person testimonials in `faq_when_to_use_soundscape_answer`, which need a gender picked per quote.
 
 **2026-11-27 — unnamed train/tram line (C30), no speaker involved.** `directions_generic_train` / `directions_generic_tram` named the vehicle; now «pruzi» / «tramvajskoj pruzi», the line, as the English comment asks. Checked against this language's «On %1$s» and «along %1$s» templates (and the grammar markers, where they apply). AI choice, `unconfirmed`.
+
+**2026-12-07 — full review (1697 units), no speaker involved.** 21 fixes in `81827ef8d`: junction callouts in the genitive after «kod» («kod čvora 15»); iOS voices help uses Apple's «Poboljšano», «Čitanje i govorenje», «Pročitani sadržaj»; the lighthouse tautology in `faq_how_to_use_beacon_answer`; share-message quotes restored; `confect_name_joins` → «između» (C10); «na zaslonu *Postavke*» (C28); Serbian «atelje» → «atelijer», English «bowls» → «boćanje na travi»; place types that shared a word split (motorsport, works, transformer tower, confectionery). Held: «Vođeni vodič» (asked in Q9); `osm_skating` «Klizalište za rolanje» kept because «Klizalište» is `osm_ice_rink`.
