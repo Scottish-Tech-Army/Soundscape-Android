@@ -20,7 +20,7 @@ core term is still Microsoft's. There are no defects:
 - The Siri phrases (`nb.lproj`) match the help text.
 
 Questions are confirmations. Questions: `docs/translation-questions/questions-nb_NO.md`
-(Q1…Q4).
+(Q1…Q5).
 
 ## Glossary
 
@@ -55,7 +55,8 @@ Nothing yet.
 1. Callout «melding»: confused with text messages or notifications?
 2. The four detail levels (Detaljert / Forenklet / Grunnleggende / Lydløs), renamed 2026-09-30 (C22): clear by ear? Better names for the middle two?
 3. Siri phrases «Soundscape omgivelser / rute / lydsignal / stopp lydsignal…»: natural?
-4. Anything else.
+4. New place names «Koie», «Pengespillhall», «Passasjegrind», «Parkeringsbås», «Helligdom ved veien» (2026-12-07 review, AI coinages): natural?
+5. Anything else.
 
 ## Provenance
 
@@ -88,3 +89,5 @@ Most serious fixed:
 Held for a person: `terms_of_use_service_agreement` (legal text).
 
 **2026-11-27 — unnamed train/tram line (C30), no speaker involved.** `directions_generic_train` / `directions_generic_tram` named the vehicle; now «jernbanen» / «trikkelinjen», the line, as the English comment asks. Checked against this language's «On %1$s» and «along %1$s» templates (and the grammar markers, where they apply). AI choice, `unconfirmed`.
+
+**2026-12-07 — full review (1697 units), no speaker involved.** 21 fixes in `994da4c51`: credit link text translated; iOS voices help quotes Apple's «Forbedret», «Opplesing og tale», «Opplest innhold» (Enhanced had been left in English); full-screen map buttons are labels; «Kissing-gate»/«Hampshire-gate» → «Passasjegrind»/«Hampshire-grind» («gate» is 'street'); «%1$s T-banestasjon»; callout settings help «stikkveier», the word callouts use; names shared by two place types split (hut «Koie», airfield «Flyfelt», works «Fabrikk», pedestrianised area, parking space, dressmaker, adult gaming centre). New coinages asked in Q4. Cabin/chalet («Hytte») and airport/aerodrome («Flyplass») still share a word.

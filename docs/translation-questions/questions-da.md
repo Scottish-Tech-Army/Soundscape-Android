@@ -126,7 +126,19 @@ mønstret -butik/-forretning/-handel, men nogle af dem siger man måske ikke.
 
 **Spørgsmålet:** Lyder de naturligt? Hvilke ville du kalde noget andet?
 
-### Q5 — Andet? *(Anything else)*
+### Q5 — Nye navne på steder *(New place names)*
+
+**Hvornår du hører det:** når du går forbi et sted, der ikke har et navn på kortet. Så siger appen, hvilken slags sted det er.
+
+**På engelsk:** "Amusement Arcade", "Chemist Shop", "Caravan Site", "City", "Shared Space".
+
+**Sådan lyder det nu:** «Arkadehal», «Materialist», «Autocamperplads», «Storby», «Sivegade». Før delte de navn med en anden slags sted («Spillehal», «Apotek», «Campingplads», «By») eller betød noget andet («Fællesområde»).
+
+**Det er vi usikre på:** de nye navne er ikke skrevet af en dansker. «Arkadehal» og «Materialist» er vi mest i tvivl om.
+
+**Spørgsmålet:** Lyder de naturligt? Hvilke ville du kalde noget andet?
+
+### Q6 — Andet? *(Anything else)*
 
 Hvis en sætning lyder oversat fra engelsk, er for lang eller uklar, så sig til.
 

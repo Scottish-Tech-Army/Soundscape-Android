@@ -16,7 +16,7 @@ Swedish started from Microsoft's professional translation (C14) and has
 drifted the least of the Nordic languages. The VoiceOver template composes
 correctly («Dubbeltryck för att stänga av ljudfyren»). The Siri phrases
 (`sv.lproj`) match the help text. There is one real inconsistency (SV-T1).
-Questions: `docs/translation-questions/questions-sv.md` (Q1…Q5).
+Questions: `docs/translation-questions/questions-sv.md` (Q1…Q6).
 
 ## Glossary
 
@@ -72,7 +72,8 @@ Numbered as on the questionnaire.
 2. «Stig till återvändsgata»: natural, or with «en»?
 3. Siri phrases «Soundscape omgivning / rutt / ljudfyr / stoppa ljudfyr…»: natural?
 4. **The four detail levels** (Detaljerad / Förenklad / Grundläggande / Tyst), renamed 2026-09-30 (C22) and retranslated literally: distinct by ear? Better names for the middle two?
-5. Anything else.
+5. New place names «Spelhall för penningspel», «Spelombud», «Överfallsdamm», «Koja», «Semesterstuga» (2026-12-07 review, AI coinages to split names shared by two place types): natural?
+6. Anything else.
 
 ## Provenance
 
@@ -118,3 +119,5 @@ Held for a person: `terms_of_use_medical_safety_disclaimer` (legal text).
 **2026-10-01 — home-button names.** Nearby Markers button «Markörer\nnära» → «Platsmarkörer\ni närheten» (C27).
 
 **2026-11-27 — unnamed train/tram line (C30), no speaker involved.** `directions_generic_train` / `directions_generic_tram` named the vehicle; now «järnvägen» / «spårvägen», the line, as the English comment asks. Checked against this language's «On %1$s» and «along %1$s» templates (and the grammar markers, where they apply). AI choice, `unconfirmed`.
+
+**2026-12-07 — full review (1697 units), no speaker involved.** 30 fixes in `12d4099b5`: credit link text translated; iOS voices help now quotes Apple's «Förbättrad», «Uppläsning och tal», «Talat innehåll»; the three full-screen map buttons are labels, not «Dubbeltryck för att» infinitives (their English note says so); miles → «engelsk mil / engelska mil» (a Swedish «mil» is 10 km); «precis innan» → «precis före»; «Laddar…» → «Läser in…»; place names that shared a word split (rock/stone, hut/cabin/chalet, arcade/gambling, betting/games/video-game shop, dressmaker/tailor, works/plant, weir/dam); bracketed glosses dropped from kissing gate and Kent carriage gap. New coinages asked in Q5.

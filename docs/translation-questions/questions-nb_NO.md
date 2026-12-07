@@ -106,7 +106,19 @@ dem ikke.
 
 **Spørsmålet:** Høres de naturlige ut? Ville du sagt noe annet?
 
-### Q4 — Noe annet? *(Anything else)*
+### Q4 — Nye navn på steder *(New place names)*
+
+**Når du hører det:** når du går forbi et sted som ikke har et navn på kartet. Da sier appen hva slags sted det er.
+
+**På engelsk:** "Hut", "Gambling Arcade", "Kissing Gate", "Parking Space", "Wayside Shrine".
+
+**Slik høres det ut nå:** «Koie», «Pengespillhall», «Passasjegrind», «Parkeringsbås», «Helligdom ved veien». Før delte flere av dem navn med en annen type sted («Hytte», «Spillehall», «Parkeringsplass»), og «Kissing-gate» var engelsk.
+
+**Det er vi usikre på:** de nye navnene er ikke skrevet av en nordmann.
+
+**Spørsmålet:** Høres de naturlige ut? Hvilke ville du kalt noe annet?
+
+### Q5 — Noe annet? *(Anything else)*
 
 Hvis en setning høres oversatt fra engelsk ut, er for lang eller uklar, si
 gjerne fra.
