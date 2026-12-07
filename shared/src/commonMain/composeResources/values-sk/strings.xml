@@ -11,7 +11,7 @@
     <string name="osm_caravan_site">Táborisko pre karavany</string>
     <string name="osm_weightlifting">Vzpieračská hala</string>
     <string name="osm_taekwondo">Klub taekwondo</string>
-    <string name="osm_swimming">Plaváreň</string>
+    <string name="osm_swimming">Bazén</string>
     <string name="osm_surfing">Surfovacia oblasť</string>
     <string name="osm_skating">Korčuliarska dráha</string>
     <string name="osm_racquet">Zariadenie na raketové športy</string>
@@ -19,7 +19,7 @@
     <string name="osm_paragliding">Miesto na paragliding</string>
     <string name="osm_parachuting">Miesto na parašutizmus</string>
     <string name="osm_motocross">Motokrosová dráha</string>
-    <string name="osm_ice_skating">Korčuliarska hala</string>
+    <string name="osm_ice_skating">Klzisko</string>
     <string name="osm_horse_racing">Dostihová dráha</string>
     <string name="osm_dog_racing">Dráha na psie dostihy</string>
     <string name="osm_climbing">Lezecká oblasť</string>
@@ -285,7 +285,7 @@
     <string name="osm_lock_gate">Vráta plavebnej komory</string>
     <string name="osm_sinkhole">Prepadlina</string>
     <string name="osm_range">Strelnica</string>
-    <string name="osm_ambulance_station">Stanica záchrannej služby</string>
+    <string name="osm_ambulance_station">Stanica záchrannej zdravotnej služby</string>
     <string name="osm_spikes">Hroty</string>
     <string name="osm_generic_hazard">Všeobecné nebezpečenstvo</string>
     <string name="osm_contact_line">Trolejové vedenie</string>
@@ -327,7 +327,7 @@
     <string name="tour_continue_hint">zavrieť kontextové okno a pokračovať v návode</string>
     <string name="voice_cmd_help_response">Dostupné hlasové príkazy: </string>
     <string name="voice_cmd_listening">Počúvam…</string>
-    <string name="voice_cmd_not_recognized">Prepáčte, príkaz %1$s sa nenašiel. Hlasový príkaz %2$s zobrazí zoznam dostupných príkazov.</string>
+    <string name="voice_cmd_not_recognized">Prepáčte, príkaz %1$s sa nenašiel. Hlasový príkaz %2$s vymenuje dostupné príkazy.</string>
     <string name="voice_cmd_list_routes">Zobraziť trasy</string>
     <string name="voice_cmd_routes_list">Dostupné trasy sú,</string>
     <string name="voice_cmd_list_markers">Zobraziť značky</string>
@@ -384,7 +384,7 @@
     <string name="osm_rune_stone">Runový kameň</string>
     <string name="osm_milestone">Míľnik</string>
     <string name="osm_lifeguard_platform">Plošina plavčíka</string>
-    <string name="osm_water_tank">Vodná nádrž</string>
+    <string name="osm_water_tank">Nádrž na vodu</string>
     <string name="osm_sty">Chliev pre ošípané</string>
     <string name="osm_navigationaid">Navigačná pomôcka</string>
     <string name="osm_terminal">Dopravný terminál</string>
@@ -425,7 +425,7 @@
     <string name="osm_vacuum_cleaner">Obchod s vysávačmi</string>
     <string name="osm_mobile_phone">Predajňa mobilných telefónov</string>
     <string name="osm_carpet">Obchod s kobercami</string>
-    <string name="osm_trade">Obchodná prevádzka</string>
+    <string name="osm_trade">Stavebniny</string>
     <string name="osm_garden_centre">Záhradné centrum</string>
     <string name="osm_florist">Kvetinárstvo</string>
     <string name="osm_fireplace">Krb</string>
@@ -473,7 +473,7 @@
     <string name="osm_retail">Maloobchodná predajňa</string>
     <string name="osm_hotel">Hotel</string>
     <string name="osm_camp_site">Kemp</string>
-    <string name="osm_rugby_league">Ragby liga</string>
+    <string name="osm_rugby_league">Ragby trinástok</string>
     <string name="osm_roller_skating">Kolieskové korčuľovanie</string>
     <string name="osm_multi">Viacúčelové ihrisko</string>
     <string name="osm_ice_hockey">Ľadový hokej</string>
@@ -538,7 +538,7 @@
     <string name="osm_jewelry">Klenotníctvo</string>
     <string name="osm_boutique">Butik</string>
     <string name="osm_baby_goods">Obchod s detským tovarom</string>
-    <string name="osm_tea">Čajovňa</string>
+    <string name="osm_tea">Obchod s čajom</string>
     <string name="osm_pasta">Obchod s cestovinami</string>
     <string name="osm_coffee">Kaviareň</string>
     <string name="osm_quango">Verejná inštitúcia</string>
@@ -555,7 +555,7 @@
     <string name="osm_shoemaker">Obuvník</string>
     <string name="osm_sawmill">Píla</string>
     <string name="osm_pottery">Hrnčiarske štúdio</string>
-    <string name="osm_key_cutter">Kľúčová služba</string>
+    <string name="osm_key_cutter">Výroba kľúčov</string>
     <string name="osm_hvac">Kúrenárske a chladiarenské služby</string>
     <string name="osm_clockmaker">Hodinár</string>
     <string name="osm_carpenter">Tesár</string>
@@ -589,7 +589,7 @@
     <string name="osm_scuba_diving">Potápanie s prístrojom</string>
     <string name="osm_fishing">Rybolov</string>
     <string name="osm_optician">Optika</string>
-    <string name="osm_confectionery">Cukráreň</string>
+    <string name="osm_confectionery">Obchod so sladkosťami</string>
     <string name="osm_bunker">Bunker</string>
     <string name="osm_sleeping_pods">Spacie kapsuly</string>
     <string name="osm_motel">Motel</string>
@@ -608,7 +608,7 @@
     <string name="osm_travel_agency">Cestovná agentúra</string>
     <string name="osm_tobacco">Trafika</string>
     <string name="osm_e_cigarette">Obchod s elektronickými cigaretami</string>
-    <string name="osm_video">Video požičovňa</string>
+    <string name="osm_video">Videopožičovňa</string>
     <string name="osm_car_repair">Autoservis</string>
     <string name="osm_hifi">Obchod s audiotechnikou</string>
     <string name="osm_lamps">Obchod so svietidlami</string>
@@ -618,8 +618,8 @@
     <string name="osm_erotic">Erotický obchod</string>
     <string name="osm_beauty">Salón krásy</string>
     <string name="osm_wine">Vinotéka</string>
-    <string name="osm_dairy">Mliekáreň</string>
-    <string name="osm_cheese">Syráreň</string>
+    <string name="osm_dairy">Predajňa mliečnych výrobkov</string>
+    <string name="osm_cheese">Obchod so syrmi</string>
     <string name="osm_bakery">Pekáreň</string>
     <string name="osm_telecommunication">Obchod s telekomunikačnými službami</string>
     <string name="osm_tax">Daňová kancelária</string>
@@ -680,7 +680,7 @@
     <string name="osm_basketball">Basketbal</string>
     <string name="osm_bandy">Bandy</string>
     <string name="osm_australian_football">Austrálsky futbal</string>
-    <string name="osm_9pin">Deväťkolky</string>
+    <string name="osm_9pin">Kolky</string>
     <string name="osm_vacant">Neobsadené priestory</string>
     <string name="osm_lottery">Predajňa lotérie</string>
     <string name="osm_trophy">Obchod s trofejami</string>
@@ -700,7 +700,7 @@
     <string name="osm_doityourself">Obchod s potrebami pre kutilov</string>
     <string name="osm_bathroom_furnishing">Obchod s kúpeľňovým vybavením</string>
     <string name="osm_medical_supply">Obchod so zdravotníckymi potrebami</string>
-    <string name="osm_variety_store">Obchod so zmiešaným tovarom</string>
+    <string name="osm_variety_store">Obchod s lacným tovarom</string>
     <string name="osm_second_hand">Bazár</string>
     <string name="osm_charity">Charitatívny obchod</string>
     <string name="osm_fashion">Obchod s módou</string>
@@ -905,8 +905,8 @@
     <string name="sleep_sleep">Spánok</string>
     <string name="sleep_sleeping">Spí</string>
     <string name="sleep_snoozing">Drieme</string>
-    <string name="sleep_sleeping_message">Aplikácia Soundscape momentálne spí. Režim spánku bráni aplikácii Soundscape používať Lokalizačné služby alebo sťahovať údaje. Šetrí to batériu, keď Soundscape nepoužívate. Ťuknutím na tlačidlo nižšie Soundscape prebudíte.</string>
-    <string name="sleep_sleeping_wake_on_leave_message">Aplikácia Soundscape momentálne drieme. Keď opustíte svoju aktuálnu polohu, Soundscape sa automaticky prebudí. Driemanie používa Lokalizačné služby v úspornom režime, aby šetrilo batériu telefónu. Ťuknutím na tlačidlo nižšie ju môžete prebudiť hneď teraz.</string>
+    <string name="sleep_sleeping_message">Aplikácia Soundscape momentálne spí. Režim spánku bráni aplikácii Soundscape používať Polohové služby alebo sťahovať údaje. Šetrí to batériu, keď Soundscape nepoužívate. Ťuknutím na tlačidlo nižšie Soundscape prebudíte.</string>
+    <string name="sleep_sleeping_wake_on_leave_message">Aplikácia Soundscape momentálne drieme. Keď opustíte svoju aktuálnu polohu, Soundscape sa automaticky prebudí. Driemanie používa Polohové služby v úspornom režime, aby šetrilo batériu telefónu. Ťuknutím na tlačidlo nižšie ju môžete prebudiť hneď teraz.</string>
     <string name="sleep_sleep_acc_hint">uspať Soundscape</string>
     <string name="sleep_wake_up_now">Prebudiť teraz</string>
     <string name="sleep_wake_on_leave">Prebudiť pri odchode</string>
@@ -925,8 +925,8 @@
     <string name="directions_name_continues_ahead">%1$s, pokračuje priamo</string>
     <string name="directions_ahead_road">Vpredu %1$s</string>
     <string name="directions_near_road_and_settlement">Blízko %1$s a neďaleko %2$s</string>
-    <string name="directions_junction_with_ref">Križovatka %1$s</string>
-    <string name="directions_junction_with_ref_and_name">Križovatka %1$s, %2$s</string>
+    <string name="directions_junction_with_ref">križovatke %1$s</string>
+    <string name="directions_junction_with_ref_and_name">križovatke %1$s, %2$s</string>
     <string name="directions_on_road">Na %1$s</string>
     <string name="directions_on_road_and_settlement">Na %1$s a neďaleko %2$s</string>
     <string name="directions_on_road_at_junction">Na %1$s pri %2$s</string>
@@ -949,14 +949,14 @@
     <string name="directions_traveling_sw">Cestujete na juhozápad</string>
     <string name="directions_traveling_w">Cestujete na západ</string>
     <string name="directions_traveling_nw">Cestujete na severozápad</string>
-    <string name="directions_facing_n">Otočený na sever</string>
-    <string name="directions_facing_ne">Otočený na severovýchod</string>
-    <string name="directions_facing_e">Otočený na východ</string>
-    <string name="directions_facing_se">Otočený na juhovýchod</string>
-    <string name="directions_facing_s">Otočený na juh</string>
-    <string name="directions_facing_sw">Otočený na juhozápad</string>
-    <string name="directions_facing_w">Otočený na západ</string>
-    <string name="directions_facing_nw">Otočený na severozápad</string>
+    <string name="directions_facing_n">Čelom na sever</string>
+    <string name="directions_facing_ne">Čelom na severovýchod</string>
+    <string name="directions_facing_e">Čelom na východ</string>
+    <string name="directions_facing_se">Čelom na juhovýchod</string>
+    <string name="directions_facing_s">Čelom na juh</string>
+    <string name="directions_facing_sw">Čelom na juhozápad</string>
+    <string name="directions_facing_w">Čelom na západ</string>
+    <string name="directions_facing_nw">Čelom na severozápad</string>
     <string name="directions_heading_n">Smerujete na sever</string>
     <string name="directions_heading_ne">Smerujete na severovýchod</string>
     <string name="directions_heading_e">Smerujete na východ</string>
@@ -973,14 +973,14 @@
     <string name="directions_along_traveling_sw">Cestujete na juhozápad po %1$s</string>
     <string name="directions_along_traveling_w">Cestujete na západ po %1$s</string>
     <string name="directions_along_traveling_nw">Cestujete na severozápad po %1$s</string>
-    <string name="directions_along_facing_n">Otočený na sever po %1$s</string>
-    <string name="directions_along_facing_ne">Otočený na severovýchod po %1$s</string>
-    <string name="directions_along_facing_e">Otočený na východ po %1$s</string>
-    <string name="directions_along_facing_se">Otočený na juhovýchod po %1$s</string>
-    <string name="directions_along_facing_s">Otočený na juh po %1$s</string>
-    <string name="directions_along_facing_sw">Otočený na juhozápad po %1$s</string>
-    <string name="directions_along_facing_w">Otočený na západ po %1$s</string>
-    <string name="directions_along_facing_nw">Otočený na severozápad po %1$s</string>
+    <string name="directions_along_facing_n">Čelom na sever po %1$s</string>
+    <string name="directions_along_facing_ne">Čelom na severovýchod po %1$s</string>
+    <string name="directions_along_facing_e">Čelom na východ po %1$s</string>
+    <string name="directions_along_facing_se">Čelom na juhovýchod po %1$s</string>
+    <string name="directions_along_facing_s">Čelom na juh po %1$s</string>
+    <string name="directions_along_facing_sw">Čelom na juhozápad po %1$s</string>
+    <string name="directions_along_facing_w">Čelom na západ po %1$s</string>
+    <string name="directions_along_facing_nw">Čelom na severozápad po %1$s</string>
     <string name="directions_along_heading_n">Smerujete na sever po %1$s</string>
     <string name="directions_along_heading_ne">Smerujete na severovýchod po %1$s</string>
     <string name="directions_along_heading_e">Smerujete na východ po %1$s</string>
@@ -1156,7 +1156,7 @@
     <string name="settings_help_section_beacons_and_pois">Majáky a hlásenia</string>
     <string name="settings_help_section_home_screen_buttons">Tlačidlá polohy a preskúmania</string>
     <string name="help_config_voices_content">Soundscape môže používať akýkoľvek hlas nainštalovaný v telefóne. Ak chcete pridať hlasy, otvorte nastavenia telefónu a nájdite *Výstup prevodu textu na reč*. Ak chcete vybrať hlas v Soundscape, otvorte menu a vyberte *Nastavenia*, potom *Zvuk* a potom *Hlasy*.</string>
-    <string name="help_config_voices_content_ios">Soundscape môže používať akýkoľvek hlas nainštalovaný v iPhone, okrem hlasov Siri. *Vylepšené (Enhanced)* hlasy znejú najlepšie, ale najprv si ich musíte stiahnuť. V aplikácii Nastavenia v systéme iOS prejdite na Accessibility &gt; Read &amp; Speak &gt; Voices a vyberte hlas. Pred iOS 26 sa *Read &amp; Speak* nazýva *Spoken Content*. Ak chcete vybrať hlas v Soundscape, otvorte menu a vyberte *Nastavenia*, potom *Zvuk* a potom *Hlasy*.</string>
+    <string name="help_config_voices_content_ios">Soundscape môže používať akýkoľvek hlas nainštalovaný v iPhone, okrem hlasov Siri. Hlasy *Vylepšené* znejú najlepšie, ale najprv si ich musíte stiahnuť. V aplikácii Nastavenia v systéme iOS prejdite na Prístupnosť &gt; Čítanie a rozprávanie &gt; Hlasy a vyberte hlas. Pred iOS 26 sa *Čítanie a rozprávanie* nazýva *Predčítanie obsahu*. Ak chcete vybrať hlas v Soundscape, otvorte menu a vyberte *Nastavenia*, potom *Zvuk* a potom *Hlasy*.</string>
     <string name="help_offline_page_title">Používanie Soundscape offline</string>
     <string name="help_offline_description">Soundscape zvyčajne sťahuje mapové údaje, keď sa pohybujete. Bez pripojenia na internet to nejde. Aby všetko fungovalo ďalej, stiahnite si pred cestou offline mapu.</string>
     <string name="help_offline_limitations_heading">Stiahnutie offline mapy</string>
@@ -1169,7 +1169,7 @@
     <string name="help_edit_markers_page_title">Prispôsobenie značiek</string>
     <string name="help_remote_page_title">Používanie ovládacích prvkov médií</string>
     <string name="terms_of_use_title">Podmienky používania</string>
-    <string name="terms_of_use_message">Používanie aplikácie Soundscape podlieha podmienkam %1$s a nižšie uvedeným podmienkam (spolu ďalej len *Podmienky používania*).</string>
+    <string name="terms_of_use_message">Používanie aplikácie Soundscape podlieha podmienkam %1$s a nižšie uvedeným podmienkam (spolu ďalej len *„Podmienky používania“*).</string>
     <string name="terms_of_use_service_agreement">Zmluvy o poskytovaní služieb Scottish Tech Army</string>
     <string name="terms_of_use_accept_checkbox_acc_label">Prijať podmienky používania</string>
     <string name="terms_of_use_medical_safety_disclaimer">Beriete na vedomie, že Soundscape (1) nie je navrhnutý, určený ani sprístupnený ako zdravotnícka pomôcka a (2) nie je navrhnutý ani určený ako náhrada odborného lekárskeho poradenstva, diagnostiky, liečby alebo úsudku a nemal by sa používať ako náhrada odborného lekárskeho poradenstva, diagnostiky, liečby alebo úsudku.\n\nBezpečnostné upozornenie\n\nSoundscape je pomôcka na navigáciu a nemala by sa používať namiesto zručností v oblasti mobility, vnímania okolia a zdravého úsudku. Pri pohybe vo svojom okolí buďte opatrní, keďže mapové údaje použité v programe Soundscape pochádzajú z aplikácie tretej strany, a preto môže byť presnosť zobrazovaných informácií obmedzená.</string>
@@ -1210,7 +1210,7 @@
     <string name="first_launch_change_language">Zmeniť jazyk</string>
     <string name="first_launch_change_language_hint">zmeniť jazyk používaný v aplikácii</string>
     <string name="help_text_destination_beacons_what">Zvukový maják je zvuk, ktorý znie zo smeru miesta, ktoré si vyberiete. Hovorí vám, kde miesto leží vzdušnou čiarou. Nedáva pokyny krok za krokom, takže cestu si vyberáte sami.</string>
-    <string name="help_text_destination_beacons_when">Maják zmení zvuk, keď stojíte čelom k miestu alebo idete priamo k nemu. Tento zvuk nájdete tak, že držíte telefón naplocho a pomaly sa otáčate. Iný zvuk majáka si môžete zvoliť v *Nastavenia*.</string>
+    <string name="help_text_destination_beacons_when">Maják zmení zvuk, keď stojíte čelom k miestu alebo idete priamo k nemu. Tento zvuk nájdete tak, že držíte telefón naplocho a pomaly sa otáčate. Iný zvuk majáka si môžete zvoliť v časti *Nastavenia*.</string>
     <string name="help_text_destination_beacons_how_1">1. Nájdite miesto. Použite vyhľadávacie pole, *Miesta v okolí*, *Značky* alebo *Aktuálna poloha* na domovskej obrazovke.\n\n2. Vyberte miesto a otvoria sa *Podrobnosti o mieste*.\n\n3. Vyberte *Spustiť zvukový maják*.\n\nSoundscape sa vráti na domovskú obrazovku a maják sa spustí. Domovská obrazovka ukazuje názov miesta a ako je ďaleko.</string>
     <string name="help_text_destination_beacons_how_2">Na domovskej obrazovke vyberte *Zastaviť trasu*. Tlačidlo má tento názov, aj keď maják nie je súčasťou trasy.</string>
     <string name="help_text_destination_beacons_how_3">Na domovskej obrazovke vyberte *Stlmiť maják*. Soundscape vám pri pohybe ďalej hovorí, ako ďaleko miesto je. Ak chcete maják znova počuť, vyberte *Zrušiť stlmenie majáka*.</string>
@@ -1226,7 +1226,7 @@
     <string name="help_text_automatic_callouts_when_3">*Spravovať hlásenia* má ešte dve nastavenia. *Ulice a križovatky* zapína alebo vypína hlásenia ulíc a križovatiek. *Miesta na ohlasovanie* určuje, aké druhy miest počujete, napríklad *Verejná doprava* alebo *Jedlo a nápoje*. Vaše značky sa ohlasujú vždy.</string>
     <string name="help_text_automatic_callouts_how_1">Stlačte *predchádzajúce* na ovládaní slúchadiel. Každé stlačenie prejde o jednu úroveň tichšie: *Podrobný*, *Zjednodušený*, *Základný* a potom *Bez zvuku*. Ďalšie stlačenie sa vráti na *Podrobný*. Pozrite si stránku pomocníka *Používanie ovládacích prvkov médií*.</string>
     <string name="help_text_automatic_callouts_how_2">Vyberte tlačidlo *Spánok* v hornej časti domovskej obrazovky. Soundscape prestane používať vašu polohu a mlčí, kým nevyberiete *Prebudiť teraz*. Alebo vyberte *Prebudiť pri odchode* a Soundscape sa prebudí, keď opustíte miesto, kde ste.</string>
-    <string name="help_text_automatic_callouts_vehicle">Soundscape rozpozná, keď sa pohybujete rýchlosťou vozidla. Potom prestane ohlasovať križovatky a obchody v okolí, pretože míňajú príliš rýchlo. Namiesto toho ohlasuje cestu, po ktorej idete, orientačné body, zastávky a stanice, rieky a tunely.</string>
+    <string name="help_text_automatic_callouts_vehicle">Soundscape rozpozná, keď sa pohybujete rýchlosťou vozidla. Potom prestane ohlasovať križovatky a obchody v okolí, pretože ich míňate príliš rýchlo. Namiesto toho ohlasuje cestu, po ktorej idete, orientačné body, zastávky a stanice, rieky a tunely.</string>
     <string name="help_callouts_intersections_heading">Križovatky</string>
     <string name="help_callouts_detail_heading">Koľko toho počujete</string>
     <string name="help_callouts_kinds_heading">Čo počujete</string>
@@ -1240,7 +1240,7 @@
     <string name="help_text_buttons_direction">Ak stojíte na mieste, najprv namierte horný okraj telefónu smerom, ktorým stojíte čelom. Ak je telefón zamknutý alebo Soundscape nie je na obrazovke, držte telefón aj naplocho.</string>
     <string name="help_text_remote_control_what">Soundscape môžete ovládať tlačidlami médií na slúchadlách: *prehrať/pozastaviť*, *ďalej* a *predchádzajúce*. Funguje to s káblovými slúchadlami aj so slúchadlami Bluetooth. Funguje to aj vtedy, keď je Soundscape na pozadí alebo je telefón zamknutý.\n\nNie všetky slúchadlá majú všetky tri tlačidlá.</string>
     <string name="help_text_remote_control_when">Tlačidlá ovládajú Soundscape len vtedy, keď zvuk neprehráva žiadna iná aplikácia. Ak počúvate hudbu alebo podcast, tlačidlá ovládajú túto aplikáciu.</string>
-    <string name="help_text_remote_control_when_ios">Tlačidlá ovládajú Soundscape len vtedy, keď zvuk neprehráva žiadna iná aplikácia. Ak počúvate hudbu alebo podcast, tlačidlá ovládajú túto aplikáciu.\n\nTlačidlá neovládajú Soundscape ani vtedy, keď je v *Nastavenia* zapnutá voľba *Miešať zvuk s inými aplikáciami*.</string>
+    <string name="help_text_remote_control_when_ios">Tlačidlá ovládajú Soundscape len vtedy, keď zvuk neprehráva žiadna iná aplikácia. Ak počúvate hudbu alebo podcast, tlačidlá ovládajú túto aplikáciu.\n\nTlačidlá neovládajú Soundscape ani vtedy, keď je v časti *Nastavenia* zapnutá voľba *Miešať zvuk s inými aplikáciami*.</string>
     <string name="help_text_remote_control_modes">Tlačidlá môžu fungovať dvoma spôsobmi: *Pôvodný režim* alebo *Zvukové menu*. Spôsob vyberiete tak, že otvoríte menu a vyberiete *Nastavenia* a potom *Ovládanie médií*.</string>
     <string name="help_text_remote_control_original">*Prehrať/pozastaviť* stlmí maják. Ďalším stlačením maják znova začujete.\n\n*Ďalej* presunie maják na ďalší bod trasy, keď idete po trase. Inak ohlási *Okolo mňa*.\n\n*Predchádzajúce* presunie maják na predchádzajúci bod trasy, keď idete po trase. Inak zmení *Podrobnosť hlásení*. Každé stlačenie prejde o jednu úroveň tichšie: *Podrobný*, *Zjednodušený*, *Základný* a potom *Bez zvuku*. Ďalšie stlačenie sa vráti na *Podrobný*. Soundscape povie názov novej úrovne.</string>
     <string name="help_text_remote_control_audio_menu">Zvukové menu vám dáva viac akcií s rovnakými tromi tlačidlami. Soundscape každú možnosť prečíta nahlas.\n\n*Ďalej* prejde na ďalšiu možnosť. Po poslednej možnosti sa vráti na prvú.\n\n*Prehrať/pozastaviť* vyberie možnosť, ktorá práve zaznela.\n\n*Predchádzajúce* zmení *Podrobnosť hlásení*, rovnako ako *Pôvodný režim*.\n\nMenu sa začína štyrmi skupinami: *Počúvať svoje okolie*, *Ovládanie trasy*, *Spustiť trasu* a *Spustiť zvukový maják*. Vyberte skupinu a začujete jej akcie. *Počúvať svoje okolie* a *Ovládanie trasy* sa končia položkou *Hlavné menu*, ktorá vás vráti k štyrom skupinám.</string>
@@ -1280,7 +1280,7 @@
     <string name="faq_why_not_every_business_question">Prečo Soundscape neoznamuje každý obchod, popri ktorom prejdem?</string>
     <string name="faq_why_not_every_business_answer">Soundscape berie miesta z OpenStreetMap, mapy, ktorú tvoria dobrovoľníci. Ak nejaký podnik na tejto mape chýba, Soundscape ho nemôže ohlásiť. Soundscape tiež hlásenia obmedzuje, aby ich nebolo príliš veľa. Ak chcete počuť viac, nastavte *Podrobnosť hlásení* na *Podrobný* a skontrolujte *Miesta na ohlasovanie*.</string>
     <string name="faq_callouts_stopping_in_vehicle_question">Čo sa zmení, keď idem vo vozidle?</string>
-    <string name="faq_callouts_stopping_in_vehicle_answer">Soundscape prestane ohlasovať križovatky a obchody v okolí, pretože míňajú príliš rýchlo. Namiesto toho ohlasuje cestu, po ktorej idete, orientačné body, zastávky a stanice, rieky a tunely.</string>
+    <string name="faq_callouts_stopping_in_vehicle_answer">Soundscape prestane ohlasovať križovatky a obchody v okolí, pretože ich míňate príliš rýchlo. Namiesto toho ohlasuje cestu, po ktorej idete, orientačné body, zastávky a stanice, rieky a tunely.</string>
     <string name="faq_miss_a_callout_question">Čo ak mi nejaké hlásenie unikne?</string>
     <string name="faq_miss_a_callout_answer">Soundscape neuchováva zoznam predchádzajúcich hlásení. Opýtajte sa znova tlačidlami v dolnej časti domovskej obrazovky: *Moja poloha*, *Okolo mňa* alebo *Predo mnou*.</string>
     <string name="faq_section_how_soundscape_works">Telefóny, batéria a mapy</string>
@@ -1366,7 +1366,7 @@
     <string name="settings_search_results_language_description">Online vyhľadávaniu môžete povoliť používať miestny jazyk výsledku, alebo ho prinútiť vracať výsledky v angličtine, francúzštine alebo nemčine.</string>
     <string name="confect_name_to_via">%1$s do %2$s cez %3$s</string>
     <string name="confect_name_to">%1$s do %2$s</string>
-    <string name="confect_name_joins">%1$s, ktorá spája %2$s a %3$s</string>
+    <string name="confect_name_joins">%1$s medzi %2$s a %3$s</string>
     <string name="confect_name_via">%1$s cez %2$s</string>
     <string name="confect_name_pavement_next_to">Chodník vedľa %1$s</string>
     <string name="confect_name_pavement">Chodník</string>
@@ -1581,7 +1581,7 @@ Ak narazíte na akýkoľvek problém, aj keď sa zdá byť malý, dajte nám o �
     <string name="osm_vending_machine">Predajný automat</string>
     <string name="osm_playground">Detské ihrisko</string>
     <string name="osm_pitch">Športovisko</string>
-    <string name="osm_swimming_pool">Plaváreň</string>
+    <string name="osm_swimming_pool">Bazén</string>
     <string name="osm_garden">Záhrada</string>
     <string name="osm_park">Park</string>
     <string name="osm_picnic_table">Stôl na piknik</string>
@@ -1667,7 +1667,7 @@ Ak narazíte na akýkoľvek problém, aj keď sa zdá byť malý, dajte nám o �
     <string name="legacy_migration_needs_map_data">Soundscape potrebuje pripojenie na internet, aby mohol vyhľadať miesta, ktoré ste uložili. Pripojte sa a skúste to znova, alebo sa k tomu vráťte pri ďalšom spustení Soundscape.</string>
     <string name="legacy_migration_try_again">Skúsiť znova</string>
     <string name="legacy_migration_not_now">Teraz nie</string>
-    <string name="legacy_migration_failed">Vaše údaje sa nepodarilo importovať. Predchádzajúca verzia Soundscape ich stále má — kontaktujte prosím podporu v Nastavenia, Pomocník.</string>
+    <string name="legacy_migration_failed">Vaše údaje sa nepodarilo importovať. Predchádzajúca verzia Soundscape ich stále má — kontaktujte prosím podporu v časti Nastavenia &gt; Pomocník.</string>
     <string name="legacy_migration_continue">Pokračovať</string>
     <string name="callouts_bus_and_tram_stops">Zastávky autobusov a električiek</string>
     <string name="callouts_bus_and_tram_stops_description">Oznamovať zastávky autobusov a električiek, keď okolo nich prechádzate</string>
