@@ -69,7 +69,7 @@
     <string name="osm_watchmaker">Urarska radnja</string>
     <string name="osm_tinsmith">Limarska radnja</string>
     <string name="osm_sun_protection">Trgovina za zaštitu od sunca</string>
-    <string name="osm_sculptor">Kiparski atelje</string>
+    <string name="osm_sculptor">Kiparski atelijer</string>
     <string name="osm_metal_construction">Metalne konstrukcije</string>
     <string name="osm_handicraft">Trgovina ručnim radovima</string>
     <string name="osm_cowshed">Staja za krave</string>
@@ -135,7 +135,7 @@
     <string name="osm_curling">Curling</string>
     <string name="osm_cricket_nets">Mreže za kriket</string>
     <string name="osm_cliff_diving">Skokovi s litica</string>
-    <string name="osm_boules">Boće</string>
+    <string name="osm_boules">Boćanje</string>
     <string name="osm_bobsleigh">Bob</string>
     <string name="osm_baseball">Bejzbol</string>
     <string name="osm_aikido">Aikido</string>
@@ -213,7 +213,7 @@
     <string name="osm_scuba_diving">Ronjenje s bocama</string>
     <string name="osm_fishing">Ribolov</string>
     <string name="osm_optician">Optičar</string>
-    <string name="osm_confectionery">Slastičarnica</string>
+    <string name="osm_confectionery">Trgovina slatkišima</string>
     <string name="osm_bunker">Bunker</string>
     <string name="osm_sleeping_pods">Kapsule za spavanje</string>
     <string name="osm_motel">Motel</string>
@@ -246,7 +246,7 @@
     <string name="osm_cheese">Trgovina sirevima</string>
     <string name="osm_bakery">Pekarnica</string>
     <string name="osm_telecommunication">Trgovina telekomunikacijskom opremom</string>
-    <string name="osm_tax">Porezna uprava</string>
+    <string name="osm_tax">Ured za porezno savjetovanje</string>
     <string name="osm_real_estate_agent">Agencija za nekretnine</string>
     <string name="osm_notary">Javni bilježnik</string>
     <string name="osm_ngo">Ured nevladine organizacije</string>
@@ -290,7 +290,7 @@
     <string name="osm_rugby_union">Ragbi</string>
     <string name="osm_orienteering">Orijentacijsko trčanje</string>
     <string name="osm_netball">Netball</string>
-    <string name="osm_motor">Trgovina automobilskim dijelovima</string>
+    <string name="osm_motor">Trgovina motornim vozilima</string>
     <string name="osm_kitesurfing">Kitesurfanje</string>
     <string name="osm_karting">Karting</string>
     <string name="osm_judo">Judo</string>
@@ -443,7 +443,7 @@
     <string name="osm_generator">Generator</string>
     <string name="osm_beach">Plaža</string>
     <string name="osm_naval_base">Pomorska baza</string>
-    <string name="osm_works">Industrijsko postrojenje</string>
+    <string name="osm_works">Tvornica</string>
     <string name="osm_water_works">Vodovodno postrojenje</string>
     <string name="osm_telescope">Teleskop</string>
     <string name="osm_pier">Mol</string>
@@ -492,7 +492,7 @@
     <string name="osm_beach_resort">Plažno ljetovalište</string>
     <string name="osm_village_green">Seoski travnjak</string>
     <string name="osm_ship">Brod</string>
-    <string name="osm_memorial">Spomen obilježje</string>
+    <string name="osm_memorial">Spomen-obilježje</string>
     <string name="osm_synagogue">Sinagoga</string>
     <string name="osm_mosque">Džamija</string>
     <string name="osm_chapel">Kapela</string>
@@ -587,7 +587,7 @@
     <string name="osm_station">Stanica</string>
     <string name="osm_toll_booth">Naplatna kućica</string>
     <string name="osm_lift">Dizalo</string>
-    <string name="osm_unmanaged_crossing">Nenadzirani pješački prijelaz</string>
+    <string name="osm_unmanaged_crossing">Nesemaforizirani pješački prijelaz</string>
     <string name="osm_pharmacy">Ljekarna</string>
     <string name="osm_kneipp_water_cure">Kneippovo liječenje vodom</string>
     <string name="osm_food_court">Restoranska zona</string>
@@ -683,7 +683,7 @@
     <string name="tour_continue_hint">zatvorili skočni prozor i nastavili vodič</string>
     <string name="voice_cmd_help_response">Dostupne glasovne naredbe:</string>
     <string name="voice_cmd_listening">Slušam…</string>
-    <string name="voice_cmd_not_recognized">Žao mi je, ne mogu pronaći naredbu %1$s. Glasovna naredba %2$s prikazat će popis dostupnih naredbi.</string>
+    <string name="voice_cmd_not_recognized">Žao mi je, ne mogu pronaći naredbu %1$s. Glasovna naredba %2$s navest će dostupne naredbe.</string>
     <string name="voice_cmd_list_routes">Popiši rute</string>
     <string name="voice_cmd_routes_list">Dostupne rute su,</string>
     <string name="voice_cmd_list_markers">Popiši oznake</string>
@@ -697,7 +697,7 @@
     <string name="voice_cmd_starting_beacon_at_marker">Pokretanje zvučnog svjetionika na %1$s</string>
     <string name="voice_cmd_marker_not_found">Oznaka nije pronađena: %1$s</string>
     <string name="voice_cmd_explain_dynamic_markers">Rute i oznake također možete pokrenuti prema nazivu, na primjer.</string>
-    <string name="voice_cmd_speech_recognition_error_network_timeout">Greška isteka mrežnog vremena za prepoznavanje govora.</string>
+    <string name="voice_cmd_speech_recognition_error_network_timeout">Greška prepoznavanja govora: isteklo je vrijeme čekanja mreže.</string>
     <string name="voice_cmd_speech_recognition_error_network">Mrežna greška prepoznavanja govora.</string>
     <string name="voice_cmd_speech_recognition_error_audio">Greška prepoznavanja govora prilikom snimanja zvuka.</string>
     <string name="voice_cmd_speech_recognition_error_server">Greška poslužitelja za prepoznavanje govora.</string>
@@ -843,7 +843,7 @@
     <string name="waypoint_title">Putna točka</string>
     <string name="route_not_found">Ruta nije pronađena</string>
     <string name="universal_links_alert_action_marker">Spremi kao oznaku</string>
-    <string name="universal_links_marker_share_message">S vama je podijeljena Soundscape oznaka: %1$s.\n\nZa otvaranje u Soundscapeu upotrijebite %2$s.\n\n Za otvaranje u Google kartama upotrijebite %3$s.</string>
+    <string name="universal_links_marker_share_message">S vama je podijeljena Soundscape oznaka: „%1$s”.\n\nZa otvaranje u Soundscapeu upotrijebite %2$s.\n\n Za otvaranje u Google kartama upotrijebite %3$s.</string>
     <string name="user_activity_save_marker_title">Spremi oznaku</string>
     <string name="routes_title">Rute</string>
     <string name="routes_action_deleted">Ruta izbrisana</string>
@@ -924,8 +924,8 @@
     <string name="directions_name_continues_ahead">%1$s, nastavlja ravno</string>
     <string name="directions_ahead_road">Sprijeda %1$s</string>
     <string name="directions_near_road_and_settlement">Blizu %1$s i u blizini %2$s</string>
-    <string name="directions_junction_with_ref">Čvor %1$s</string>
-    <string name="directions_junction_with_ref_and_name">Čvor %1$s, %2$s</string>
+    <string name="directions_junction_with_ref">čvora %1$s</string>
+    <string name="directions_junction_with_ref_and_name">čvora %1$s, %2$s</string>
     <string name="directions_on_road">Na %1$s</string>
     <string name="directions_on_road_and_settlement">Na %1$s, u blizini %2$s</string>
     <string name="directions_on_road_at_junction">Na %1$s kod %2$s</string>
@@ -1140,7 +1140,7 @@
     <string name="settings_help_section_beacons_and_pois">Svjetionici i najave</string>
     <string name="settings_help_section_home_screen_buttons">Gumbi za lokaciju i istraživanje</string>
     <string name="help_config_voices_content">Soundscape može koristiti bilo koji glas instaliran na vašem telefonu. Da biste dodali glasove, otvorite postavke telefona i pronađite *Pretvaranje teksta u govor*. Da biste odabrali glas u Soundscapeu, otvorite izbornik i odaberite *Postavke*, zatim *Zvuk*, zatim *Glasovi*.</string>
-    <string name="help_config_voices_content_ios">Soundscape može koristiti bilo koji glas instaliran na vašem iPhoneu, osim Siri glasova. Glasovi *Enhanced* zvuče najbolje, ali ih najprije morate preuzeti. U aplikaciji iOS Postavke idite na Accessibility &gt; Read &amp; Speak &gt; Voices i odaberite glas. Prije iOS-a 26 *Read &amp; Speak* zove se *Spoken Content*. Da biste odabrali glas u Soundscapeu, otvorite izbornik i odaberite *Postavke*, zatim *Zvuk*, zatim *Glasovi*.</string>
+    <string name="help_config_voices_content_ios">Soundscape može koristiti bilo koji glas instaliran na vašem iPhoneu, osim Siri glasova. Glasovi *Poboljšano* zvuče najbolje, ali ih najprije morate preuzeti. U aplikaciji Postavke idite na Pristupačnost &gt; Čitanje i govorenje &gt; Glasovi i odaberite glas. Prije iOS-a 26 *Čitanje i govorenje* zove se *Pročitani sadržaj*. Da biste odabrali glas u Soundscapeu, otvorite izbornik i odaberite *Postavke*, zatim *Zvuk*, zatim *Glasovi*.</string>
     <string name="help_offline_page_title">Upotreba Soundscapea izvan mreže</string>
     <string name="help_offline_description">Soundscape obično preuzima podatke karte dok se krećete. Bez internetske veze to ne može. Da bi sve i dalje radilo, preuzmite izvanmrežnu kartu prije puta.</string>
     <string name="help_offline_limitations_heading">Preuzimanje izvanmrežne karte</string>
@@ -1194,7 +1194,7 @@
     <string name="first_launch_change_language">Promijeni jezik</string>
     <string name="first_launch_change_language_hint">promijenili jezik koji aplikacija koristi</string>
     <string name="help_text_destination_beacons_what">Zvučni svjetionik je zvuk koji dolazi iz smjera mjesta koje odaberete. Govori vam gdje je mjesto zračnom linijom. Ne daje upute skretanje po skretanje, pa sami birate put do njega.</string>
-    <string name="help_text_destination_beacons_when">Svjetionik mijenja zvuk kad gledate prema mjestu ili hodate ravno prema njemu. Da biste pronašli taj zvuk, držite telefon vodoravno i polako se okrećite. Drugi zvuk svjetionika možete odabrati u *Postavke*.</string>
+    <string name="help_text_destination_beacons_when">Svjetionik mijenja zvuk kad gledate prema mjestu ili hodate ravno prema njemu. Da biste pronašli taj zvuk, držite telefon vodoravno i polako se okrećite. Drugi zvuk svjetionika možete odabrati na zaslonu *Postavke*.</string>
     <string name="help_text_destination_beacons_how_1">1. Pronađite mjesto. Upotrijebite traku za pretraživanje, *Mjesta u blizini*, *Oznake* ili *Trenutačna lokacija* na početnom zaslonu.\n\n2. Odaberite mjesto da biste otvorili *Pojedinosti o lokaciji*.\n\n3. Odaberite *Postavi zvučni svjetionik*.\n\nSoundscape se vraća na početni zaslon i svjetionik počinje. Početni zaslon prikazuje naziv mjesta i koliko je udaljeno.</string>
     <string name="help_text_destination_beacons_how_2">Odaberite *Zaustavi rutu* na početnom zaslonu. Gumb ima taj naziv i kad svjetionik nije dio rute.</string>
     <string name="help_text_destination_beacons_how_3">Odaberite *Utišaj svjetionik* na početnom zaslonu. Soundscape vam i dalje govori koliko je mjesto udaljeno dok se krećete. Odaberite *Uključi zvuk svjetionika* da biste ponovno čuli svjetionik.</string>
@@ -1224,7 +1224,7 @@
     <string name="help_text_buttons_direction">Ako stojite na mjestu, najprije usmjerite vrh telefona u smjeru u kojem gledate. Ako je telefon zaključan ili Soundscape nije na zaslonu, držite telefon i vodoravno.</string>
     <string name="help_text_remote_control_what">Soundscapeom možete upravljati medijskim gumbima na slušalicama: *play/pause*, *next* i *previous*. To radi sa žičnim i Bluetooth slušalicama. Radi i kad je Soundscape u pozadini ili je telefon zaključan.\n\nNemaju sve slušalice sva tri gumba.</string>
     <string name="help_text_remote_control_when">Gumbi upravljaju Soundscapeom samo kad nijedna druga aplikacija ne reproducira zvuk. Ako slušate glazbu ili podcast, gumbi upravljaju tom aplikacijom.</string>
-    <string name="help_text_remote_control_when_ios">Gumbi upravljaju Soundscapeom samo kad nijedna druga aplikacija ne reproducira zvuk. Ako slušate glazbu ili podcast, gumbi upravljaju tom aplikacijom.\n\nGumbi ne upravljaju Soundscapeom ni dok je u *Postavke* uključena opcija *Miješaj zvuk s drugim aplikacijama*.</string>
+    <string name="help_text_remote_control_when_ios">Gumbi upravljaju Soundscapeom samo kad nijedna druga aplikacija ne reproducira zvuk. Ako slušate glazbu ili podcast, gumbi upravljaju tom aplikacijom.\n\nGumbi ne upravljaju Soundscapeom ni dok je na zaslonu *Postavke* uključena opcija *Miješaj zvuk s drugim aplikacijama*.</string>
     <string name="help_text_remote_control_modes">Gumbi mogu raditi na dva načina: *Izvorni način* ili *Zvučni izbornik*. Da biste odabrali, otvorite izbornik i odaberite *Postavke*, zatim *Upravljanje medijima*.</string>
     <string name="help_text_remote_control_original">*Play/pause* utišava svjetionik. Pritisnite ponovno da biste čuli svjetionik.\n\n*Next* pomiče svjetionik na sljedeću putnu točku kad pratite rutu. Inače najavljuje *Oko mene*.\n\n*Previous* pomiče svjetionik na prethodnu putnu točku kad pratite rutu. Inače mijenja postavku *Razina detalja najava*. Svaki pritisak prelazi jednu razinu tiše: *Detaljno*, *Pojednostavljeno*, *Osnovno*, zatim *Bez zvuka*. Još jedan pritisak vraća na *Detaljno*. Soundscape izgovara naziv nove razine.</string>
     <string name="help_text_remote_control_audio_menu">Zvučni izbornik daje vam više radnji s ista tri gumba. Soundscape naglas čita svaku opciju.\n\n*Next* prelazi na sljedeću opciju. Nakon posljednje opcije vraća se na prvu.\n\n*Play/pause* odabire opciju koju ste upravo čuli.\n\n*Previous* mijenja postavku *Razina detalja najava*, isto kao *Izvorni način*.\n\nIzbornik počinje s četiri skupine: *Poslušajte svoju okolinu*, *Upravljanje rutom*, *Pokreni rutu* i *Postavi zvučni svjetionik*. Odaberite skupinu da biste čuli njezine radnje. *Poslušajte svoju okolinu* i *Upravljanje rutom* završavaju stavkom *Glavni izbornik*, koja vas vraća na četiri skupine.</string>
@@ -1252,7 +1252,7 @@
     <string name="faq_when_to_use_soundscape_answer">Koristite Soundscape kad god ste vani. Radi u pozadini i govori vam u kojim ste ulicama i pokraj kojih mjesta prolazite. Može pomoći i s jednim zadatkom, na primjer pratiti mjesto prema kojem hodate.</string>
     <string name="faq_section_getting_the_best_experience">Svjetionici i najave</string>
     <string name="faq_how_to_use_beacon_question">Kako izvući najviše iz zvučnog svjetionika?</string>
-    <string name="faq_how_to_use_beacon_answer">Zamislite svjetionik kao svjetionik za svoje uši. Pokazuje gdje je mjesto zračnom linijom, a ne put do njega. I dalje sami birate kako ćete zaobići zgrade i prijeći ceste.\n\nSvjetionik mijenja zvuk kad gledate prema mjestu. Da biste pronašli taj zvuk, držite telefon vodoravno i polako se okrećite.\n\nAko poznajete veći dio puta, utišajte svjetionik i ponovno mu uključite zvuk kad budete blizu.</string>
+    <string name="faq_how_to_use_beacon_answer">Zamislite zvučni svjetionik kao pravi svjetionik, ali za uši. Pokazuje gdje je mjesto zračnom linijom, a ne put do njega. I dalje sami birate kako ćete zaobići zgrade i prijeći ceste.\n\nSvjetionik mijenja zvuk kad gledate prema mjestu. Da biste pronašli taj zvuk, držite telefon vodoravno i polako se okrećite.\n\nAko poznajete veći dio puta, utišajte svjetionik i ponovno mu uključite zvuk kad budete blizu.</string>
     <string name="faq_why_does_beacon_disappear_question">Zašto svjetionik zvuči drukčije kad prestanem hodati?</string>
     <string name="faq_why_does_beacon_disappear_answer">Kad je telefon u džepu ili torbi, Soundscape iz vašeg smjera kretanja određuje u kojem smjeru gledate. Kad stanete, to više ne može odrediti, pa svjetionik zvuči kao da je mjesto iza vas. Krenite ponovno ili usmjerite vrh telefona u smjeru u kojem gledate. Ako je telefon zaključan ili Soundscape nije na zaslonu, držite telefon i vodoravno.</string>
     <string name="faq_beacon_on_address_question">Mogu li postaviti svjetionik na adresu, na primjer na svoj dom?</string>
@@ -1350,7 +1350,7 @@
     <string name="settings_search_results_language_description">Možete dopustiti internetskom pretraživanju da koristi lokalni jezik rezultata ili ga prisiliti da vraća rezultate na engleskom, francuskom ili njemačkom jeziku.</string>
     <string name="confect_name_to_via">%1$s do %2$s preko %3$s</string>
     <string name="confect_name_to">%1$s do %2$s</string>
-    <string name="confect_name_joins">%1$s koji spaja %2$s i %3$s</string>
+    <string name="confect_name_joins">%1$s između %2$s i %3$s</string>
     <string name="confect_name_via">%1$s preko %2$s</string>
     <string name="confect_name_pavement_next_to">Pločnik pored %1$s</string>
     <string name="confect_name_pavement">Pločnik</string>
@@ -1462,7 +1462,7 @@ Molimo vas da nam i dalje prijavljujete sve probleme, koliko god bili mali, pute
     <string name="osm_pitch_rugby">Ragbijaško igralište</string>
     <string name="osm_pitch_field_hockey">Igralište za hokej na travi</string>
     <string name="osm_pitch_golf">Putting green</string>
-    <string name="osm_pitch_bowls">Igralište za bowls</string>
+    <string name="osm_pitch_bowls">Igralište za boćanje na travi</string>
     <string name="osm_pitch_tennis">Teniski teren</string>
     <string name="osm_pitch_basketball">Košarkaško igralište</string>
     <string name="osm_pitch_multi">Višenamjensko igralište</string>
@@ -1482,7 +1482,7 @@ Molimo vas da nam i dalje prijavljujete sve probleme, koliko god bili mali, pute
     <string name="osm_pitch_motocross">Motokros staza</string>
     <string name="osm_pitch_karting">Karting staza</string>
     <string name="osm_pitch_bmx">BMX staza</string>
-    <string name="osm_pitch_motor">Trkalište</string>
+    <string name="osm_pitch_motor">Staza za motosport</string>
     <string name="osm_pitch_horse_racing">Hipodrom</string>
     <string name="osm_pitch_shooting">Streljana</string>
     <string name="osm_pitch_archery">Streljana za streličarstvo</string>
@@ -1589,7 +1589,7 @@ Molimo vas da nam i dalje prijavljujete sve probleme, koliko god bili mali, pute
     <string name="osm_silo">Silos</string>
     <string name="osm_mast">Stup</string>
     <string name="osm_bird_hide">Skrovište za promatranje ptica</string>
-    <string name="osm_transformer_tower">Transformatorska stanica</string>
+    <string name="osm_transformer_tower">Transformatorski toranj</string>
     <string name="callouts_audio_beacon_distance">Svjetionik je trenutačno udaljen %1$s</string>
     <string name="directions_street_settlement">%1$s, %2$s</string>
     <string name="confect_name_next_to">%1$s pored %2$s</string>
