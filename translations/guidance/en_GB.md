@@ -117,3 +117,5 @@ Most serious fixed:
 - `help_text_my_location_what`: UI names are wrapped as *"Name"* where the source (and sibling help strings such as help_text_ahead_of_me_what) use plain *Name*;
 Also changed the same day:
 - `c85663f73`: `help_text_remote_control_how` now names the real Around Me button, following the English fix.
+
+**2026-12-08 — full review (1697 units), no speaker involved.** 3 fixes in `f0994cf00`: «Homeware Shop» (US «Houseware»); «Underground Station» (Title Case); `tour_welcome` quotes the menu item «Cancel guided tutorial» (the US source had been corrected, en_GB lagged).
