@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="osm_pottery">Studio Tembikar</string>
-    <string name="osm_key_cutter">Tukang Kunci</string>
+    <string name="osm_key_cutter">Jasa Duplikat Kunci</string>
     <string name="osm_hvac">Kontraktor Pemanas dan Pendingin</string>
     <string name="osm_clockmaker">Pembuat Jam</string>
     <string name="osm_carpenter">Tukang Kayu</string>
@@ -50,7 +50,7 @@
     <string name="osm_bowls">Boling Rumput</string>
     <string name="osm_badminton">Bulu Tangkis</string>
     <string name="osm_archery">Panahan</string>
-    <string name="osm_american_football">Football Amerika</string>
+    <string name="osm_american_football">Sepak Bola Amerika</string>
     <string name="osm_travel_agency">Agen Perjalanan</string>
     <string name="osm_tobacco">Toko Tembakau</string>
     <string name="osm_e_cigarette">Toko Rokok Elektrik</string>
@@ -68,7 +68,7 @@
     <string name="osm_cheese">Toko Keju</string>
     <string name="osm_bakery">Toko Roti</string>
     <string name="osm_telecommunication">Toko Telekomunikasi</string>
-    <string name="osm_tax">Kantor Pajak</string>
+    <string name="osm_tax">Kantor Konsultan Pajak</string>
     <string name="osm_real_estate_agent">Agen Real Estat</string>
     <string name="osm_notary">Notaris</string>
     <string name="osm_ngo">Kantor LSM</string>
@@ -95,7 +95,7 @@
     <string name="osm_beekeeper">Peternak Lebah</string>
     <string name="osm_public">Fasilitas Umum</string>
     <string name="osm_dormitory">Asrama</string>
-    <string name="osm_apartments">Apartemen</string>
+    <string name="osm_apartments">Gedung Apartemen</string>
     <string name="osm_internet_cafe">Warnet</string>
     <string name="osm_shoe_shop">Toko Sepatu</string>
     <string name="osm_generic_shop">Toko</string>
@@ -125,7 +125,7 @@
     <string name="osm_climbing_adventure">Taman Petualangan Panjat</string>
     <string name="osm_basketball">Bola Basket</string>
     <string name="osm_bandy">Bandy</string>
-    <string name="osm_australian_football">Football Australia</string>
+    <string name="osm_australian_football">Sepak Bola Australia</string>
     <string name="osm_9pin">Boling 9-Pin</string>
     <string name="osm_vacant">Properti Kosong</string>
     <string name="osm_lottery">Toko Lotre</string>
@@ -159,7 +159,7 @@
     <string name="osm_accountant">Akuntan</string>
     <string name="osm_bunker_silo">Silo Bunker</string>
     <string name="osm_hackerspace">Hackerspace</string>
-    <string name="osm_lifeguard_base">Pos Penjaga (Pantai/Kolam Renang)</string>
+    <string name="osm_lifeguard_base">Pos Penjaga Pantai</string>
     <string name="osm_roofer">Tukang Atap</string>
     <string name="osm_rigger">Teknisi Rigging</string>
     <string name="osm_parquet_layer">Tukang Pasang Parket</string>
@@ -344,7 +344,7 @@ Silakan terus laporkan masalah apa pun, sekecil apa pun itu, melalui “Hubungi 
     <string name="osm_motorway">Jalan Bebas Hambatan</string>
     <string name="osm_trunk">Jalan Utama</string>
     <string name="osm_path">Jalur</string>
-    <string name="osm_raceway">Sirkuit Balap</string>
+    <string name="osm_raceway">Lintasan Balap</string>
     <string name="osm_busway">Jalur Bus</string>
     <string name="osm_bus_guideway">Jalur Panduan Bus</string>
     <string name="osm_ferry">Rute Feri</string>
@@ -435,7 +435,7 @@ Silakan terus laporkan masalah apa pun, sekecil apa pun itu, melalui “Hubungi 
     <string name="osm_speed_camera">Kamera Kecepatan</string>
     <string name="osm_siren">Sirene</string>
     <string name="osm_pylon">Pilon</string>
-    <string name="osm_mineshaft">Poros Tambang</string>
+    <string name="osm_mineshaft">Lubang Tambang</string>
     <string name="osm_flagpole">Tiang Bendera</string>
     <string name="osm_optical_telegraph">Telegraf Optik</string>
     <string name="osm_cannon">Meriam</string>
@@ -464,7 +464,7 @@ Silakan terus laporkan masalah apa pun, sekecil apa pun itu, melalui “Hubungi 
     <string name="osm_vacuum_cleaner">Toko Penyedot Debu</string>
     <string name="osm_mobile_phone">Toko Ponsel</string>
     <string name="osm_carpet">Toko Karpet</string>
-    <string name="osm_trade">Toko Perdagangan</string>
+    <string name="osm_trade">Toko Bahan Bangunan</string>
     <string name="osm_garden_centre">Toko Tanaman dan Perlengkapan Taman</string>
     <string name="osm_florist">Toko Bunga</string>
     <string name="osm_fireplace">Perapian</string>
@@ -517,7 +517,7 @@ Silakan terus laporkan masalah apa pun, sekecil apa pun itu, melalui “Hubungi 
     <string name="osm_multi">Multiguna</string>
     <string name="osm_ice_hockey">Hoki Es</string>
     <string name="osm_hapkido">Hapkido</string>
-    <string name="osm_croquet">Kroket (Olahraga)</string>
+    <string name="osm_croquet">Lapangan Kroket</string>
     <string name="osm_cricket">Kriket</string>
     <string name="osm_cockfighting">Sabung Ayam</string>
     <string name="osm_boxing">Tinju</string>
@@ -617,7 +617,7 @@ Silakan terus laporkan masalah apa pun, sekecil apa pun itu, melalui “Hubungi 
     <string name="osm_dog_racing">Trek Pacuan Anjing</string>
     <string name="osm_climbing">Area Panjat Tebing</string>
     <string name="osm_chess">Klub Catur</string>
-    <string name="osm_canadian_football">Lapangan Football Kanada</string>
+    <string name="osm_canadian_football">Lapangan Sepak Bola Kanada</string>
     <string name="osm_beachvolleyball">Lapangan Voli Pantai</string>
     <string name="osm_base">Markas Operasi</string>
     <string name="osm_athletics">Trek Atletik</string>
@@ -652,7 +652,7 @@ Silakan terus laporkan masalah apa pun, sekecil apa pun itu, melalui “Hubungi 
     <string name="osm_spring">Mata Air</string>
     <string name="osm_golf_course">Lapangan Golf</string>
     <string name="osm_ses_station">Stasiun Layanan Darurat</string>
-    <string name="osm_lifeguard_place">Pos Penjaga (Pantai/Kolam Renang)</string>
+    <string name="osm_lifeguard_place">Pos Penjaga Pantai</string>
     <string name="osm_stonemason">Tukang Batu</string>
     <string name="osm_scaffolder">Tukang Perancah</string>
     <string name="osm_sailmaker">Pembuat Layar</string>
@@ -865,9 +865,9 @@ Silakan terus laporkan masalah apa pun, sekecil apa pun itu, melalui “Hubungi 
     <string name="location_detail_action_preview_hint">memulai pratinjau di lokasi ini</string>
     <string name="location_detail_add_waypoint_existing_hint">menghapus penanda ini dari rute Anda</string>
     <string name="location_detail_add_waypoint_new_hint">menambahkan penanda ini sebagai titik rute pada rute Anda</string>
-    <string name="location_detail_full_screen_hint">menampilkan peta dalam layar penuh</string>
-    <string name="location_detail_exit_full_screen_hint">keluar dari peta layar penuh</string>
-    <string name="location_detail_full_screen_for_edit_hint">menampilkan peta dalam layar penuh dan mengedit lokasi penanda</string>
+    <string name="location_detail_full_screen_hint">Tampilkan peta dalam layar penuh</string>
+    <string name="location_detail_exit_full_screen_hint">Keluar dari peta layar penuh</string>
+    <string name="location_detail_full_screen_for_edit_hint">Tampilkan peta dalam layar penuh dan edit lokasi penanda</string>
     <string name="route_detail_action_start_route">Mulai Rute</string>
     <string name="route_detail_action_stop_route">Hentikan Rute</string>
     <string name="route_detail_action_edit">Edit Rute</string>
@@ -915,7 +915,7 @@ Silakan terus laporkan masalah apa pun, sekecil apa pun itu, melalui “Hubungi 
     <string name="markers_sort_button_sort_by_distance">Jarak</string>
     <string name="markers_sort_button_sort_by_distance_voiceover">Diurutkan berdasarkan jarak</string>
     <string name="markers_no_markers_title">Memulai dengan Penanda</string>
-    <string name="markers_no_markers_hint_1">Buat penanda untuk tujuan favorit Anda, titik rute dalam sebuah rute, atau lokasi apa pun yang ingin Anda dengar sebagai pemberitahuan. Gunakan tombol “Baru” di pojok kanan atas layar untuk menandai lokasi Anda saat ini atau tempat di sekitar, atau cari tempat di layar beranda lalu pilih “Simpan sebagai Penanda”.</string>
+    <string name="markers_no_markers_hint_1">Buat penanda untuk tujuan favorit Anda, titik rute dalam sebuah rute, atau lokasi apa pun yang ingin Anda dengar sebagai pemberitahuan. Gunakan tombol “Baru” di pojok kanan atas layar untuk menandai lokasi Anda saat ini atau tempat di sekitar, atau cari tempat di layar utama lalu pilih “Simpan sebagai Penanda”.</string>
     <string name="markers_no_markers_hint_2">Coba tandai rumah Anda, pintu masuk tempat kerja Anda, atau tempat favorit Anda di taman.</string>
     <string name="markers_edit_screen_title_edit">Edit Penanda</string>
     <string name="markers_generic_name">Penanda</string>
@@ -961,7 +961,7 @@ Silakan terus laporkan masalah apa pun, sekecil apa pun itu, melalui “Hubungi 
     <string name="sleep_sleeping">Sedang Tidur</string>
     <string name="sleep_snoozing">Sedang Menunda</string>
     <string name="sleep_sleeping_message">Soundscape saat ini sedang tidur. Mode tidur mencegah Soundscape menggunakan Layanan Lokasi atau mengunduh data. Ini menghemat baterai saat Anda tidak menggunakan Soundscape. Ketuk tombol di bawah untuk membangunkan Soundscape.</string>
-    <string name="sleep_sleeping_wake_on_leave_message">Soundscape saat ini sedang ditunda. Saat Anda meninggalkan lokasi Anda saat ini, Soundscape akan otomatis bangun. Mode tunda menggunakan Layanan Lokasi dalam mode daya rendah untuk menghemat baterai ponsel Anda. Ketuk tombol di bawah untuk bangun sekarang.</string>
+    <string name="sleep_sleeping_wake_on_leave_message">Soundscape saat ini sedang dalam mode tunda. Saat Anda meninggalkan lokasi Anda saat ini, Soundscape akan otomatis bangun. Mode tunda menggunakan Layanan Lokasi dalam mode daya rendah untuk menghemat baterai ponsel Anda. Ketuk tombol di bawah untuk bangun sekarang.</string>
     <string name="sleep_sleep_acc_hint">membuat Soundscape tidur</string>
     <string name="sleep_wake_up_now">Bangunkan Sekarang</string>
     <string name="sleep_wake_on_leave">Bangun Saat Pergi</string>
@@ -978,7 +978,7 @@ Silakan terus laporkan masalah apa pun, sekecil apa pun itu, melalui “Hubungi 
     <string name="directions_name_goes_left">%1$s, ke kiri</string>
     <string name="directions_name_goes_right">%1$s, ke kanan</string>
     <string name="directions_name_continues_ahead">%1$s, lurus ke depan</string>
-    <string name="directions_ahead_road">Lurus %1$s</string>
+    <string name="directions_ahead_road">%1$s di depan</string>
     <string name="directions_near_road_and_settlement">Dekat %1$s dan tidak jauh dari %2$s</string>
     <string name="directions_junction_with_ref">Persimpangan %1$s</string>
     <string name="directions_junction_with_ref_and_name">Persimpangan %1$s, %2$s</string>
@@ -1166,7 +1166,7 @@ Silakan terus laporkan masalah apa pun, sekecil apa pun itu, melalui “Hubungi 
     <string name="settings_help_section_beacons_and_pois">Suar dan Pemberitahuan</string>
     <string name="settings_help_section_home_screen_buttons">Tombol Lokasi dan Penjelajahan</string>
     <string name="help_config_voices_content">Soundscape dapat menggunakan suara apa pun yang terpasang di ponsel Anda. Untuk menambah suara, buka pengaturan ponsel dan cari *Output text-to-speech*. Untuk memilih suara di Soundscape, buka menu dan pilih *Pengaturan*, lalu *Audio*, lalu *Suara*.</string>
-    <string name="help_config_voices_content_ios">Soundscape dapat menggunakan suara apa pun yang terpasang di iPhone Anda, kecuali suara Siri. Suara *Enhanced* terdengar paling bagus, tetapi Anda harus mengunduhnya terlebih dahulu. Di aplikasi Pengaturan iOS, buka Accessibility &gt; Read &amp; Speak &gt; Voices dan pilih sebuah suara. Sebelum iOS 26, *Read &amp; Speak* disebut *Spoken Content*. Untuk memilih suara di Soundscape, buka menu dan pilih *Pengaturan*, lalu *Audio*, lalu *Suara*.</string>
+    <string name="help_config_voices_content_ios">Soundscape dapat menggunakan suara apa pun yang terpasang di iPhone Anda, kecuali suara Siri. Suara *Ditingkatkan* terdengar paling bagus, tetapi Anda harus mengunduhnya terlebih dahulu. Di aplikasi Pengaturan iOS, buka Aksesibilitas &gt; Baca &amp; Ucapkan &gt; Suara dan pilih sebuah suara. Sebelum iOS 26, *Baca &amp; Ucapkan* disebut *Konten Lisan*. Untuk memilih suara di Soundscape, buka menu dan pilih *Pengaturan*, lalu *Audio*, lalu *Suara*.</string>
     <string name="help_offline_page_title">Menggunakan Soundscape Secara Offline</string>
     <string name="help_offline_description">Soundscape biasanya mengunduh data peta saat Anda bergerak. Tanpa koneksi internet, hal itu tidak bisa dilakukan. Agar semuanya tetap berfungsi, unduh peta offline sebelum Anda bepergian.</string>
     <string name="help_offline_limitations_heading">Mengunduh peta offline</string>
@@ -1179,8 +1179,8 @@ Silakan terus laporkan masalah apa pun, sekecil apa pun itu, melalui “Hubungi 
     <string name="help_edit_markers_page_title">Menyesuaikan Penanda</string>
     <string name="help_remote_page_title">Menggunakan Kontrol Media</string>
     <string name="terms_of_use_title">Ketentuan Penggunaan</string>
-    <string name="terms_of_use_message">Penggunaan Soundscape oleh Anda tunduk pada ketentuan %1$s dan ketentuan yang tercantum di bawah ini (secara bersama-sama disebut *Ketentuan Penggunaan*).</string>
-    <string name="terms_of_use_service_agreement">Scottish Tech Army Services Agreement</string>
+    <string name="terms_of_use_message">Penggunaan Soundscape oleh Anda tunduk pada ketentuan %1$s dan ketentuan yang tercantum di bawah ini (secara bersama-sama disebut *“Ketentuan Penggunaan”*).</string>
+    <string name="terms_of_use_service_agreement">Perjanjian Layanan Scottish Tech Army</string>
     <string name="terms_of_use_accept_checkbox_acc_label">Setujui Ketentuan Penggunaan</string>
     <string name="terms_of_use_medical_safety_disclaimer">Anda mengakui bahwa Soundscape (1) tidak dirancang, dimaksudkan, atau disediakan sebagai perangkat medis, dan (2) tidak dirancang atau dimaksudkan sebagai pengganti nasihat, diagnosis, perawatan, atau penilaian medis profesional dan tidak boleh digunakan untuk menggantikan atau sebagai pengganti nasihat, diagnosis, perawatan, atau penilaian medis profesional.\n\nPemberitahuan Keselamatan\n\nSoundscape adalah alat bantu navigasi dan tidak boleh digunakan sebagai pengganti keterampilan mobilitas, kesadaran akan lingkungan sekitar, dan penilaian yang baik. Berhati-hatilah saat menavigasi lingkungan Anda karena data pemetaan yang digunakan dalam program Soundscape diambil dari program pihak ketiga, sehingga mungkin terdapat keterbatasan dalam keakuratan informasi yang disajikan.</string>
     <string name="first_launch_soundscape_language">Bahasa Soundscape</string>
@@ -1196,7 +1196,7 @@ Silakan terus laporkan masalah apa pun, sekecil apa pun itu, melalui “Hubungi 
     <string name="osm_ferry_terminal_named">Terminal Feri %1$s</string>
     <string name="osm_stadium">Stadion</string>
     <string name="osm_dam">Bendungan</string>
-    <string name="osm_dock">Dermaga</string>
+    <string name="osm_dock">Dok Kapal</string>
     <string name="osm_geyser">Geiser</string>
     <string name="osm_bay">Teluk</string>
     <string name="osm_barracks">Barak</string>
@@ -1312,7 +1312,7 @@ Silakan terus laporkan masalah apa pun, sekecil apa pun itu, melalui “Hubungi 
     <string name="tour_ahead">Tombol berikutnya adalah Di Depan Saya. Ini memberi tahu Anda apa yang ada di depan Anda. Ketuk Di Depan Saya.</string>
     <string name="tour_nearby_markers">Tombol terakhir adalah Penanda Terdekat, yang mengumumkan tempat tersimpan di sekitar Anda. Ketuk Penanda Terdekat untuk mencobanya.</string>
     <string name="tour_markers_and_routes">Anda telah berhasil membuat penanda. Mari kita mainkan suar audio untuk memandu kita ke lokasi tersebut. Ketuk Penanda, tepat di bawah Tempat di Sekitar.</string>
-    <string name="tour_start_beacon">Anda sekarang berada di layar Penanda, yang menampilkan semua penanda tersimpan Anda. Pilih sebuah penanda, dan saat layar Detail Lokasi muncul, ketuk Mulai Suar Audio.</string>
+    <string name="tour_start_beacon">Anda sekarang berada di layar Penanda, yang berisi daftar semua penanda tersimpan Anda. Pilih sebuah penanda, dan saat layar Detail Lokasi muncul, ketuk Mulai Suar Audio.</string>
     <string name="tour_beacon_demo">Sekarang Anda dapat mendengar suar audio. Suara ini diputar dari arah tujuan Anda. Saat Anda memutar ponsel, Anda akan mendengar suar bergerak dan berubah suaranya. Coba sekarang.</string>
     <string name="tour_beacon_demo_locked">Saat ponsel Anda terkunci, suar tetap akan diputar. Jika Anda sedang berjalan atau berada dalam kendaraan, aplikasi menggunakan arah perjalanan Anda untuk memutar suar audio. Namun, meskipun ponsel terkunci, Anda dapat memegangnya secara datar di depan Anda, seperti kompas. Suar kemudian menggunakan arah hadap ponsel Anda. Coba sekarang.</string>
     <string name="tour_stop_beacon">Saat Anda siap menghentikan suar, ketuk tombol Hentikan Rute.</string>
@@ -1324,7 +1324,7 @@ Silakan terus laporkan masalah apa pun, sekecil apa pun itu, melalui “Hubungi 
     <string name="tour_continue_hint">menutup popup dan melanjutkan tutorial</string>
     <string name="voice_cmd_help_response">Perintah suara yang tersedia:</string>
     <string name="voice_cmd_listening">Mendengarkan…</string>
-    <string name="voice_cmd_not_recognized">Maaf, saya tidak dapat menemukan perintah %1$s. Perintah suara %2$s akan menampilkan daftar perintah yang tersedia.</string>
+    <string name="voice_cmd_not_recognized">Maaf, saya tidak dapat menemukan perintah %1$s. Perintah suara %2$s akan menyebutkan daftar perintah yang tersedia.</string>
     <string name="voice_cmd_list_routes">Daftar rute</string>
     <string name="voice_cmd_routes_list">Rute yang tersedia adalah,</string>
     <string name="voice_cmd_list_markers">Daftar penanda</string>
