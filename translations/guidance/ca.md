@@ -14,7 +14,7 @@ Read with [`_common.md`](_common.md).
 **No native speaker has reviewed Catalan.** It has been AI-only since
 2026-08-23. The hints compose with «Fes doble toc per %1$s». There is no
 `ca.lproj`, so the Siri phrases stay in English. Questions:
-`docs/translation-questions/questions-ca.md` (Q1…Q8).
+`docs/translation-questions/questions-ca.md` (Q1…Q9).
 
 ## Glossary
 
@@ -53,7 +53,7 @@ form (C15 applies to the same pattern).
 24 long strings use «vós» («Podeu…», «la vostra destinació»): 21 FAQ answers,
 `settings_section_media_controls_description`, `settings_head_tracking_description`,
 `offline_map_storage_description`, `accessibility_screen_reader_enabled` and
-`new_version_info_details`. Everything else, hints included, uses «tu». Once Q4
+`new_version_info_details`. Everything else, hints included, uses «tu». On 2026-12-08, 11 non-FAQ strings that had drifted to «vós» (confirmation dialogs, battery and microphone settings, `accessibility_screen_reader_disabled`, `copyright_notices`) were converted to «tu». Once Q4
 is answered, convert the minority to match.
 
 ## Rejected
@@ -69,7 +69,8 @@ Nothing yet.
 5. Callout «avís de veu»: natural?
 6. Beacon «balisa sonora»: natural? (AI-only term, asked for confirmation)
 7. **The four detail levels** (Detallat / Simplificat / Essencial / Silenciós), renamed 2026-09-30 (C22) and retranslated literally: distinct by ear? Better names for the middle two?
-8. Anything else.
+8. Gender-free facing callouts «De cara al nord» (was masculine «Orientat cap al nord», C15; applied 2026-12-08, AI choice): natural?
+9. Anything else.
 
 ## Provenance
 
@@ -91,3 +92,5 @@ Also changed the same day:
 - `c85663f73`: `help_text_remote_control_how` now names the real Around Me button, following the English fix.
 
 **2026-11-27 — unnamed train/tram line (C30), no speaker involved.** `directions_generic_train` / `directions_generic_tram` named the vehicle; now «la via del tren» / «la via del tramvia», the line, as the English comment asks. Checked against this language's «On %1$s» and «along %1$s» templates (and the grammar markers, where they apply). AI choice, `unconfirmed`.
+
+**2026-12-08 — full review (1697 units), no speaker involved.** 49 fixes in `efbd37d76`: 16 facing callouts «Orientat» → gender-free «De cara al» (C15, asked in Q8), «per a tu mateix» → «per a tu»; 11 non-FAQ «vós» strings → «tu» (CA-R2); junction callouts «la sortida %1$s» after «a»; iOS voices help quotes Apple's «Millorada», «Lectura i veu»; terms-of-use quotes; full-screen map buttons are labels; «enumerarà» for the spoken command list; place names: bank «Oficina bancària» (was «Banc», = bench), lawn bowls «Boles sobre gespa» and its pitch («bitlles» is skittles), cattle grid «Pas canadenc», bunker silo «Sitja horitzontal», toboggan «Pista de trineus», chemist «Drogueria», builders' merchant, running track, dormitory, apartments. `osm_fuel` now equals `osm_gas_station` «Estació de servei»: same place.

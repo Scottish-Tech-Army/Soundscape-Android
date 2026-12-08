@@ -153,7 +153,19 @@ sabem si "balisa" fa pensar naturalment en un so que indica una direcció.
 
 **La pregunta:** es distingeixen i s'entenen bé d'oïda? Posaries un altre nom als dos del mig?
 
-### Q8 — Alguna cosa més? *(Anything else)*
+### Q8 — "De cara al nord" *(Facing north)*
+
+**Quan se sent:** quan estàs aturat i prems el botó que diu on ets. L'aplicació diu cap a on mires.
+
+**En anglès:** "Facing north", "Facing north along %1$s".
+
+**Com sona ara:** "De cara al nord", "De cara al nord a Carrer Major". Abans era "Orientat cap al nord".
+
+**El que ens fa dubtar:** "Orientat" és masculí, i l'aplicació no sap el gènere de qui la fa servir. "De cara al nord" no té gènere, però l'hem triat nosaltres, no una persona catalanoparlant.
+
+**La pregunta:** sona natural "De cara al nord"? Ho diries d'una altra manera?
+
+### Q9 — Alguna cosa més? *(Anything else)*
 
 Si alguna frase sona com una traducció de l'anglès, és massa llarga o poc clara,
 digues-nos-ho.
