@@ -200,7 +200,19 @@ hægt að stýra Soundscape með Siri án þess að snerta símann.
 
 **Spurningin:** er það í lagi?
 
-### Q10 — Eitthvað annað? *(Anything else)*
+### Q10 — „Framundan Laugavegur“ og „Þú snýrð í norður“ *(Ahead and facing callouts)*
+
+**Hvenær það heyrist:** „Framundan“ þegar ýtt er á hnappinn sem segir hvað er fram undan; „Þú snýrð í norður“ þegar þú stendur kyrr og spyrð hvert þú snýrð.
+
+**Á ensku:** „Ahead Laugavegur“, „Facing north“.
+
+**Hvernig það er núna:** „Framundan Laugavegur“ (áður „Áfram Laugavegur“, sem hljómar eins og hvatning) og „Þú snýrð í norður“ (áður „Stefnir í norður“, sem er sögnin fyrir að ganga í átt).
+
+**Það sem við erum óviss um:** við völdum nýja orðalagið, ekki íslenskumælandi manneskja.
+
+**Spurningin:** hljómar þetta eðlilega? Myndir þú segja það öðruvísi?
+
+### Q11 — Eitthvað annað? *(Anything else)*
 
 Eru setningar sem hljóma eins og þær séu þýddar úr ensku, eru of langar, eða sem
 þú skildir ekki? Allar ábendingar eru vel þegnar, líka án númers.

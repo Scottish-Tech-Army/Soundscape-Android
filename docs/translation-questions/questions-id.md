@@ -155,7 +155,19 @@ membantu orientasi.
 
 **Pertanyaannya:** Apakah keempat tingkat mudah dibedakan dan dipahami saat didengar? Apakah Anda akan memberi nama lain untuk dua yang di tengah?
 
-### Q8 — Ada yang lain? *(Anything else)*
+### Q8 — "Jalan Sudirman di depan" *(Ahead callout)*
+
+**Kapan terdengar:** saat Anda menekan tombol yang memberi tahu apa yang ada di depan.
+
+**Dalam bahasa Inggris:** "Ahead Jalan Sudirman".
+
+**Bunyinya sekarang:** "Jalan Sudirman di depan". Sebelumnya "Lurus Jalan Sudirman", yang terdengar seperti "lurus" sebagai sifat jalan itu.
+
+**Yang membuat kami ragu:** susunan baru ini kami yang memilih, bukan penutur asli bahasa Indonesia.
+
+**Pertanyaannya:** Apakah terdengar wajar? Apakah Anda akan mengatakannya dengan cara lain?
+
+### Q9 — Ada yang lain? *(Anything else)*
 
 Kalau ada kalimat yang terdengar seperti terjemahan dari bahasa Inggris, terlalu
 panjang, atau tidak dimengerti, beri tahu kami.
