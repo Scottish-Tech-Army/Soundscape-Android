@@ -128,7 +128,7 @@ places that help orientation.*
 
 **Kwa Kiingereza:** "Detailed / Simplified / Essential / Silent"
 
-**Linavyosikika sasa:** Kwa Kina / Rahisi / Muhimu / Kimya. "Rahisi" huacha njia ndogo na hurudia mara chache; "Muhimu" hutaja barabara, makutano na alama maarufu tu.
+**Linavyosikika sasa:** Kwa Kina / Rahisi / Muhimu / Kimya. "Rahisi" huacha vijia vidogo na hurudia mara chache; "Muhimu" hutaja barabara, makutano na vivutio tu.
 *Simplified skips minor paths and repeats less; Essential only calls out streets, junctions and landmarks.*
 
 **Kinachotutia shaka:** tumebadilisha majina ya viwango viwili vya kati hivi punde. Awali vilikuwa "Wastani" na "Chache", lakini wazungumzaji asilia wa lugha nyingine waliona majina ya zamani ya Kiingereza hayako wazi. Majina mapya tumeyachagua sisi, si mzungumzaji asilia wa Kiswahili.
