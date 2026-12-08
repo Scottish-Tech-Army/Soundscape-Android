@@ -391,7 +391,7 @@
     <string name="faq_tips_title">Sfaturi</string>
     <string name="faq_section_what_is_soundscape">Despre Soundscape</string>
     <string name="faq_when_to_use_soundscape_question">Când ar trebui să folosesc Soundscape?</string>
-    <string name="faq_when_to_use_soundscape_answer">Folosește Soundscape ori de câte ori ești în oraș. Rulează în fundal și îți spune pe ce străzi ești și pe lângă ce locuri treci. Te poate ajuta și cu o singură sarcină, de exemplu să urmărești un loc spre care mergi.</string>
+    <string name="faq_when_to_use_soundscape_answer">Folosește Soundscape ori de câte ori ieși din casă. Rulează în fundal și îți spune pe ce străzi ești și pe lângă ce locuri treci. Te poate ajuta și cu o singură sarcină, de exemplu să urmărești un loc spre care mergi.</string>
     <string name="faq_section_getting_the_best_experience">Balize și anunțuri</string>
     <string name="faq_how_to_use_beacon_question">Cum profit la maximum de o baliză?</string>
     <string name="faq_how_to_use_beacon_answer">Gândește-te la baliză ca la un far pentru urechile tale. Arată unde este locul în linie dreaptă, nu drumul până la el. Tot tu alegi cum ocolești clădirile și cum traversezi străzile.\n\nBaliza își schimbă sunetul când ești cu fața spre loc. Pentru a găsi acel sunet, ține telefonul în poziție orizontală și întoarce-te încet.\n\nDacă știi cea mai mare parte a drumului, dezactivează sunetul balizei și activează-l din nou când ești aproape.</string>
@@ -503,7 +503,7 @@
     <string name="home_screen_title">Ecran principal Soundscape</string>
     <string name="settings_reset_button">Resetare setări la valorile implicite</string>
     <string name="settings_reset_button_hint">a reseta setările la valorile implicite și apoi a reporni aplicația.</string>
-    <string name="settings_reset_dialog_title">Ești sigur?</string>
+    <string name="settings_reset_dialog_title">Sigur vrei să continui?</string>
     <string name="settings_reset_dialog_message">Resetarea setărilor va șterge toate setările pe care le-ai configurat în aplicație. Vrei să continui?</string>
     <string name="advanced_markers_and_routes_export_button">Exportă baza de date a marcajelor și rutelor</string>
     <string name="advanced_markers_and_routes_import_button">Importă baza de date a marcajelor și rutelor</string>
@@ -680,9 +680,9 @@ Te rugăm să continui să ne raportezi orice problemă, oricât de mică, prin 
     <string name="osm_survey_point">Punct geodezic</string>
     <string name="osm_snow_net">Plasă pentru zăpadă</string>
     <string name="osm_silo">Siloz</string>
-    <string name="osm_mast">Catarg</string>
+    <string name="osm_mast">Stâlp de antene</string>
     <string name="osm_bird_hide">Observator de păsări</string>
-    <string name="osm_transformer_tower">Turn de transformare</string>
+    <string name="osm_transformer_tower">Turn de transformator</string>
     <string name="osm_generic_object">Obiect generic</string>
     <string name="osm_signal">Semnal</string>
     <string name="osm_rock">Stâncă</string>
@@ -700,7 +700,7 @@ Te rugăm să continui să ne raportezi orice problemă, oricât de mică, prin 
     <string name="osm_petroleum_well">Puț de petrol</string>
     <string name="osm_cross">Cruce</string>
     <string name="osm_gallows">Spânzurătoare</string>
-    <string name="osm_speed_camera">Cameră de viteză</string>
+    <string name="osm_speed_camera">Radar de viteză</string>
     <string name="osm_siren">Sirenă</string>
     <string name="osm_pylon">Pilon</string>
     <string name="osm_mineshaft">Puț de mină</string>
@@ -720,8 +720,8 @@ Te rugăm să continui să ne raportezi orice problemă, oricât de mică, prin 
     <string name="osm_traffic_signals">Semafoare</string>
     <string name="osm_hut">Colibă</string>
     <string name="osm_static_caravan">Rulotă staționară</string>
-    <string name="osm_bollard">Bolard</string>
-    <string name="osm_block">Bloc (obstacol)</string>
+    <string name="osm_bollard">Stâlpișor de delimitare</string>
+    <string name="osm_block">Bloc de beton</string>
     <string name="osm_waste_disposal">Punct de eliminare a deșeurilor</string>
     <string name="osm_photo_booth">Cabină foto</string>
     <string name="osm_bbq">Grătar</string>
@@ -732,7 +732,7 @@ Te rugăm să continui să ne raportezi orice problemă, oricât de mică, prin 
     <string name="osm_vacuum_cleaner">Magazin de aspiratoare</string>
     <string name="osm_mobile_phone">Magazin de telefoane mobile</string>
     <string name="osm_carpet">Magazin de covoare</string>
-    <string name="osm_trade">Magazin en-gros</string>
+    <string name="osm_trade">Depozit de materiale de construcții</string>
     <string name="osm_garden_centre">Centru de grădinărit</string>
     <string name="osm_florist">Florărie</string>
     <string name="osm_fireplace">Șemineu</string>
@@ -755,8 +755,8 @@ Te rugăm să continui să ne raportezi orice problemă, oricât de mică, prin 
     <string name="osm_sculptor">Atelier de sculptură</string>
     <string name="osm_metal_construction">Construcții metalice</string>
     <string name="osm_handicraft">Magazin de artizanat</string>
-    <string name="osm_cowshed">Grajd</string>
-    <string name="osm_cabin">Cabană</string>
+    <string name="osm_cowshed">Grajd de vaci</string>
+    <string name="osm_cabin">Căsuță</string>
     <string name="osm_barn">Hambar</string>
     <string name="osm_warehouse">Depozit</string>
     <string name="osm_houseboat">Casă plutitoare</string>
@@ -856,7 +856,7 @@ Te rugăm să continui să ne raportezi orice problemă, oricât de mică, prin 
     <string name="osm_summer_camp">Tabără de vară</string>
     <string name="osm_dance">Studio de dans</string>
     <string name="osm_amusement_arcade">Salon de jocuri</string>
-    <string name="osm_adult_gaming_centre">Sală de jocuri de noroc</string>
+    <string name="osm_adult_gaming_centre">Sală cu aparate de joc</string>
     <string name="osm_window_construction">Confecții de ferestre</string>
     <string name="osm_upholsterer">Tapițer</string>
     <string name="osm_shoemaker">Cizmar</string>
@@ -869,7 +869,7 @@ Te rugăm să continui să ne raportezi orice problemă, oricât de mică, prin 
     <string name="osm_builder">Constructor</string>
     <string name="osm_bookbinder">Legătorie de cărți</string>
     <string name="osm_boatbuilder">Constructor de bărci</string>
-    <string name="osm_brewery">Berărie</string>
+    <string name="osm_brewery">Fabrică de bere</string>
     <string name="osm_blacksmith">Fierar</string>
     <string name="osm_basket_maker">Împletitor de coșuri</string>
     <string name="osm_greenhouse">Seră</string>
@@ -892,7 +892,7 @@ Te rugăm să continui să ne raportezi orice problemă, oricât de mică, prin 
     <string name="osm_ice_cream">Gelaterie</string>
     <string name="osm_fast_food">Restaurant fast-food</string>
     <string name="osm_commercial">Clădire comercială</string>
-    <string name="osm_canoe">Canoe (caiac-canoe)</string>
+    <string name="osm_canoe">Caiac-canoe</string>
     <string name="osm_scuba_diving">Scufundări</string>
     <string name="osm_fishing">Pescuit</string>
     <string name="osm_optician">Optician</string>
@@ -902,9 +902,9 @@ Te rugăm să continui să ne raportezi orice problemă, oricât de mică, prin 
     <string name="osm_motel">Motel</string>
     <string name="osm_guest_house">Pensiune</string>
     <string name="osm_wrestling">Lupte</string>
-    <string name="osm_toboggan">Tobogan</string>
+    <string name="osm_toboggan">Pârtie de sănius</string>
     <string name="osm_skiing">Schi</string>
-    <string name="osm_rc_car">Mașinuță teleghidată</string>
+    <string name="osm_rc_car">Pistă pentru mașinuțe teleghidate</string>
     <string name="osm_paddle_tennis">Padel</string>
     <string name="osm_hockey">Hochei</string>
     <string name="osm_fencing">Scrimă</string>
@@ -1021,7 +1021,7 @@ Te rugăm să continui să ne raportezi orice problemă, oricât de mică, prin 
     <string name="osm_bunker_silo">Siloz buncăr</string>
     <string name="osm_hackerspace">Hackerspace</string>
     <string name="osm_lifeguard_base">Post de salvare</string>
-    <string name="osm_roofer">Acoperișar</string>
+    <string name="osm_roofer">Montator de acoperișuri</string>
     <string name="osm_rigger">Legător de sarcină</string>
     <string name="osm_parquet_layer">Parchetar</string>
     <string name="osm_gardener">Grădinar</string>
@@ -1029,7 +1029,7 @@ Te rugăm să continui să ne raportezi orice problemă, oricât de mică, prin 
     <string name="osm_garage">Garaj</string>
     <string name="osm_transportation">Centru de transport</string>
     <string name="osm_house">Casă</string>
-    <string name="osm_helipad">Heliport</string>
+    <string name="osm_helipad">Platformă pentru elicoptere</string>
     <string name="osm_apron">Platformă de staționare a aeronavelor</string>
     <string name="osm_consumer_electronics_store">Magazin de electronice</string>
     <string name="osm_speciality_store">Magazin de specialitate</string>
@@ -1089,7 +1089,7 @@ Te rugăm să continui să ne raportezi orice problemă, oricât de mică, prin 
     <string name="osm_organic">Magazin de produse bio</string>
     <string name="osm_greengrocer">Legumărie</string>
     <string name="osm_chocolate">Ciocolaterie</string>
-    <string name="osm_brewing_supplies">Magazin de accesorii pentru bere</string>
+    <string name="osm_brewing_supplies">Magazin de articole pentru fabricarea berii</string>
     <string name="osm_tax_advisor">Consultant fiscal</string>
     <string name="osm_private_investigator">Detectiv particular</string>
     <string name="osm_government">Instituție guvernamentală</string>
@@ -1126,7 +1126,7 @@ Te rugăm să continui să ne raportezi orice problemă, oricât de mică, prin 
     <string name="osm_generator">Generator</string>
     <string name="osm_beach">Plajă</string>
     <string name="osm_naval_base">Bază navală</string>
-    <string name="osm_works">Uzină</string>
+    <string name="osm_works">Fabrică</string>
     <string name="osm_water_works">Stație de apă</string>
     <string name="osm_telescope">Telescop</string>
     <string name="osm_pier">Ponton</string>
@@ -1276,7 +1276,7 @@ Te rugăm să continui să ne raportezi orice problemă, oricât de mică, prin 
     <string name="osm_chemist">Drogherie</string>
     <string name="osm_checkpoint">Punct de control</string>
     <string name="osm_dog_park">Parc pentru câini</string>
-    <string name="osm_kissing_gate">Portiță cu balama</string>
+    <string name="osm_kissing_gate">Portiță pentru pietoni</string>
     <string name="osm_car_rental">Închirieri auto</string>
     <string name="osm_pedestrianised_area">Zonă pietonală</string>
     <string name="osm_escalator">Scară rulantă</string>
@@ -1290,7 +1290,7 @@ Te rugăm să continui să ne raportezi orice problemă, oricât de mică, prin 
     <string name="osm_customer_service">Serviciu clienți</string>
     <string name="osm_watering_place">Adăpătoare</string>
     <string name="osm_platform">Peron</string>
-    <string name="osm_horse_stile">Trecătoare pentru cai</string>
+    <string name="osm_horse_stile">Trecere pentru cai</string>
     <string name="osm_bureau_de_change">Casă de schimb valutar</string>
     <string name="osm_stairs">Scări</string>
     <string name="osm_bicycle_rental">Închirieri biciclete</string>
@@ -1460,12 +1460,12 @@ Te rugăm să continui să ne raportezi orice problemă, oricât de mică, prin 
     <string name="settings_expanded">Extinsă</string>
     <string name="ui_grant_permission">Acordă permisiunea</string>
     <string name="copyright_notices">Soundscape se bazează pe aceste biblioteci și date terțe excelente. Apasă pe linkuri pentru a le vedea licențele:</string>
-    <string name="osm_copyright">[©OpenStreetMap contributors](https://www.openstreetmap.org/copyright) furnizează toate datele geografice utilizate pentru cartografiere și pentru audio în Soundscape.</string>
+    <string name="osm_copyright">[Contribuitorii ©OpenStreetMap](https://www.openstreetmap.org/copyright) furnizează toate datele geografice utilizate pentru cartografiere și pentru audio în Soundscape.</string>
     <string name="openmaptiles_copyright">[©OpenMapTiles](https://github.com/openmaptiles/openmaptiles/blob/master/LICENSE.md) este folosit pentru a genera plăcile de hartă pe care le utilizăm.</string>
-    <string name="steam_copyright">[Steam Audio library ©Valve Corporation](https://github.com/ValveSoftware/steam-audio) este folosită pentru generarea audio 3D și este pusă la dispoziție pentru utilizare sub [licența Apache 2.0](https://github.com/ValveSoftware/steam-audio/blob/master/LICENSE.md).</string>
+    <string name="steam_copyright">[Biblioteca Steam Audio ©Valve Corporation](https://github.com/ValveSoftware/steam-audio) este folosită pentru generarea audio 3D și este pusă la dispoziție pentru utilizare sub [licența Apache 2.0](https://github.com/ValveSoftware/steam-audio/blob/master/LICENSE.md).</string>
     <string name="trademark_disclaimer">Toate denumirile și logourile produselor și companiilor terțe sunt mărci comerciale sau mărci înregistrate și rămân proprietatea titularilor lor.</string>
     <string name="loading_indicator_content_description">Se încarcă</string>
-    <string name="offline_maps_extract_damaged">Deteriorat - șterge și descarcă din nou</string>
+    <string name="offline_maps_extract_damaged">Deteriorată - șterge-o și descarc-o din nou</string>
     <string name="offline_maps_extract_outdated">Actualizează această hartă pentru a folosi funcțiile noi din Soundscape.</string>
     <string name="offline_map_details_update">Actualizează harta offline</string>
     <string name="menu_exit_app">Ieși din Soundscape</string>
@@ -1527,7 +1527,7 @@ Te rugăm să continui să ne raportezi orice problemă, oricât de mică, prin 
         <item quantity="few">%1$s teraocteți</item>
         <item quantity="other">%1$s de teraocteți</item>
     </plurals>
-    <string name="help_config_voices_content_ios">Soundscape poate folosi orice voce instalată pe iPhone-ul tău, cu excepția vocilor Siri. Vocile *Enhanced* sună cel mai bine, dar trebuie mai întâi să le descarci. În aplicația Configurări din iOS, accesează Accesibilitate &gt; Citire și vorbire &gt; Voci și selectează o voce. Înainte de iOS 26, *Citire și vorbire* se numește *Conținut vorbit*. Pentru a alege o voce în Soundscape, deschide meniul și selectează *Setări*, apoi *Audio*, apoi *Voci*.</string>
+    <string name="help_config_voices_content_ios">Soundscape poate folosi orice voce instalată pe iPhone-ul tău, cu excepția vocilor Siri. Vocile de tip *Îmbunătățită* sună cel mai bine, dar trebuie mai întâi să le descarci. În aplicația Configurări din iOS, accesează Accesibilitate &gt; Citire și enunțare &gt; Voci și selectează o voce. Înainte de iOS 26, *Citire și enunțare* se numește *Conținut enunțat*. Pentru a alege o voce în Soundscape, deschide meniul și selectează *Setări*, apoi *Audio*, apoi *Voci*.</string>
     <string name="settings_mix_audio">Permite redarea audio împreună cu alte aplicații</string>
     <string name="settings_mix_audio_description">Când este dezactivat, celelalte aplicații audio vor fi puse pe pauză, iar controalele media de pe ecranul blocat vor fi disponibile</string>
     <string name="settings_head_tracking">Activează urmărirea capului</string>
@@ -1537,7 +1537,7 @@ Te rugăm să continui să ne raportezi orice problemă, oricât de mică, prin 
     <string name="head_tracker_connected_battery">Senzorul de urmărire a capului %1$s este conectat, baterie %2$d la sută</string>
     <string name="head_tracker_calibrated">Urmărirea capului este calibrată, acum direcția capului tău controlează sunetul</string>
     <string name="head_tracker_disconnected">Senzorul de urmărire a capului %1$s s-a deconectat</string>
-    <string name="head_tracker_battery_low">Bateria senzorului de urmărire a capului este descărcată, %1$d la sută</string>
+    <string name="head_tracker_battery_low">Bateria senzorului de urmărire a capului este aproape descărcată, %1$d la sută</string>
     <string name="head_tracker_status_searching">Se caută un senzor de urmărire a capului</string>
     <string name="head_tracker_status_calibrated">Senzorul de urmărire a capului %1$s este calibrat</string>
     <string name="head_tracker_status_calibrated_battery">Senzorul de urmărire a capului %1$s este calibrat, baterie %2$d la sută</string>
@@ -1595,7 +1595,7 @@ Te rugăm să continui să ne raportezi orice problemă, oricât de mică, prin 
     <string name="confect_name_next_to">%1$s lângă %2$s</string>
     <string name="street_description_relative_near">Pe %1$s aproape de %2$s</string>
     <string name="directions_road_with_ref_and_name">%1$s (%2$s)</string>
-    <string name="oboe_copyright">[Oboe library ©The Android Open Source Project](https://github.com/google/oboe) este folosită pentru redarea audio cu latență redusă și este pusă la dispoziție pentru utilizare sub [licența Apache 2.0](https://github.com/google/oboe/blob/main/LICENSE).</string>
+    <string name="oboe_copyright">[Biblioteca Oboe ©The Android Open Source Project](https://github.com/google/oboe) este folosită pentru redarea audio cu latență redusă și este pusă la dispoziție pentru utilizare sub [licența Apache 2.0](https://github.com/google/oboe/blob/main/LICENSE).</string>
     <string name="directions_entering_tunnel">Intri într-un tunel</string>
     <string name="directions_entering_tunnel_named">Intri în %1$s</string>
     <string name="directions_entering_tunnel_vehicle">Intri într-un tunel</string>
@@ -1659,12 +1659,12 @@ Te rugăm să continui să ne raportezi orice problemă, oricât de mică, prin 
     <string name="directions_generic_tram">linia de tramvai</string>
     <string name="ios_permission_location_when_in_use">Soundscape are nevoie de locația ta pentru a oferi navigare audio și a descrie împrejurimile tale.</string>
     <string name="ios_permission_location_always">Soundscape are nevoie de locația ta pentru a oferi navigare audio chiar și atunci când aplicația este în fundal.</string>
-    <string name="ios_permission_motion">Soundscape folosește date de mișcare pentru a detecta direcția în care ești orientat, pentru a ști când mergi pe jos și pentru a orienta anunțurile audio în raport cu împrejurimile tale.</string>
-    <string name="ios_permission_bluetooth">Soundscape folosește Bluetooth pentru a detecta căștile cu urmărirea capului și alte dispozitive audio și pentru a se conecta la ele.</string>
+    <string name="ios_permission_motion">Soundscape folosește date de mișcare pentru a detecta direcția spre care ești cu fața, pentru a ști când mergi pe jos și pentru a orienta anunțurile audio în raport cu împrejurimile tale.</string>
+    <string name="ios_permission_bluetooth">Soundscape folosește Bluetooth pentru a detecta căștile cu urmărire a capului și alte dispozitive audio și pentru a se conecta la ele.</string>
     <string name="route_detail_edit_remove_waypoint_hint">a elimina acest punct de traseu din rută</string>
     <string name="route_detail_edit_remove_waypoint_alert_message">Punctul de traseu %1$s va fi eliminat din această rută. Marcajul în sine nu va fi șters. Vrei să continui?</string>
     <string name="route_detail_edit_delete_alert_message">Ștergerea acestei rute nu poate fi anulată. Marcajele din ea nu vor fi șterse. Vrei să continui?</string>
-    <string name="markers_action_delete_alert_message">Ștergerea acestui marcaj nu poate fi anulată și va fi eliminat și din toate rutele care îl folosesc. Vrei să continui?</string>
+    <string name="markers_action_delete_alert_message">Ștergerea acestui marcaj nu poate fi anulată, iar marcajul va fi eliminat și din toate rutele care îl folosesc. Vrei să continui?</string>
     <string name="markers_sort_name_ascending">Sortate după nume, de la A la Z</string>
     <string name="markers_sort_name_descending">Sortate după nume, de la Z la A</string>
     <string name="markers_sort_distance_ascending">Sortate după distanță, de la cel mai apropiat la cel mai îndepărtat</string>
