@@ -472,7 +472,7 @@
     <string name="confect_name_joins">%1$s that joins %2$s and %3$s</string>
     <string name="notification_text">The Soundscape location service runs even when the phone is locked.</string>
     <string name="osm_tram_stop_named">Tram Stop: %1$s</string>
-    <string name="osm_subway">Underground station</string>
+    <string name="osm_subway">Underground Station</string>
     <string name="menu_manage_accessibility">Accessibility</string>
     <string name="settings_theme_is_light">Use light theme</string>
     <string name="confect_name_to_via">%1$s to %2$s via %3$s</string>
@@ -880,7 +880,7 @@ Please continue to report any problems, however small, through “Contact suppor
     <string name="osm_lamps">Lamp Shop</string>
     <string name="osm_kitchen">Kitchen Shop</string>
     <string name="osm_interior_decoration">Interior Decoration Shop</string>
-    <string name="osm_houseware">Houseware Shop</string>
+    <string name="osm_houseware">Homeware Shop</string>
     <string name="osm_erotic">Erotic Shop</string>
     <string name="osm_beauty">Beauty Shop</string>
     <string name="osm_wine">Wine Shop</string>
@@ -1312,7 +1312,7 @@ Please continue to report any problems, however small, through “Contact suppor
     <string name="osm_health_food">Health Food</string>
     <string name="osm_events_venue">Events Venue</string>
     <string name="menu_help">Help</string>
-    <string name="tour_welcome">Welcome to the guided tutorial. This tutorial will guide you through the main features of the app. You can stop the tutorial at any time by tapping Cancel Guided Tutorial in the Main Menu. Let's start with Places Nearby. It lets you find points of interest. The Places Nearby button is on the Home screen, just below the Search bar. Tap it now to try it.</string>
+    <string name="tour_welcome">Welcome to the guided tutorial. This tutorial will guide you through the main features of the app. You can stop the tutorial at any time by tapping Cancel guided tutorial in the Main Menu. Let's start with Places Nearby. It lets you find points of interest. The Places Nearby button is on the Home screen, just below the Search bar. Tap it now to try it.</string>
     <string name="tour_select_place">Places Nearby groups points of interest by type. Browse the places in the lists and select one.</string>
     <string name="tour_create_marker_started">Great! You're now on the Location Details screen. From here you can save this location as a Marker, along with other actions. With Soundscape, you can mark any place that matters to you, such as your home, your bus stop, or even the spot where you are standing. Try it now. Save this location as a marker by tapping Save as Marker.</string>
     <string name="tour_create_marker_done">Great! When creating a marker, you can edit its name and add notes. Try that now, and when you're ready, tap Done.</string>
