@@ -920,6 +920,9 @@ fun addIntersectionCalloutFromDescription(
                     positionedStrings = List(1) {
                         PositionedString(
                             text = calloutText,
+                            // The original app's location earcon, which led its callout of the
+                            // road being walked along once a junction was behind the user.
+                            earcon = Earcons.SENSE_LOCATION,
                             type = AudioType.STANDARD
                         )
                     },

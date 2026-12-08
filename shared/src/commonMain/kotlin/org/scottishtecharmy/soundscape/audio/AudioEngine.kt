@@ -4,6 +4,8 @@ import org.scottishtecharmy.soundscape.geojsonparser.geojson.LngLatAlt
 
 const val EARCON_MODE_ENTER = "file:///android_asset/Sounds/mode_enter.wav"
 const val EARCON_MODE_EXIT = "file:///android_asset/Sounds/mode_exit.wav"
+const val EARCON_APP_LAUNCH = "file:///android_asset/Sounds/app_launch.wav"
+const val EARCON_HUSH = "file:///android_asset/Sounds/hush.wav"
 
 interface AudioEngine {
     fun createBeacon(location: LngLatAlt, headingOnly: Boolean): Long

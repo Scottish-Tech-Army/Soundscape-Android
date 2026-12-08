@@ -51,6 +51,8 @@ import org.scottishtecharmy.soundscape.MainActivity
 import org.scottishtecharmy.soundscape.R
 import org.scottishtecharmy.soundscape.actions.SoundscapeActionExecutor
 import org.scottishtecharmy.soundscape.audio.AudioType
+import org.scottishtecharmy.soundscape.audio.EARCON_APP_LAUNCH
+import org.scottishtecharmy.soundscape.audio.EARCON_HUSH
 import org.scottishtecharmy.soundscape.audio.BeaconPreviewController
 import org.scottishtecharmy.soundscape.audio.CalloutController
 import org.scottishtecharmy.soundscape.audio.NativeAudioEngine
@@ -577,6 +579,9 @@ class SoundscapeService : MediaSessionService(), GeoEngineListener, MediaControl
         val configuration = Configuration(applicationContext.resources.configuration)
         configuration.setLocale(configLocale)
         localizedContext = applicationContext.createConfigurationContext(configuration)
+        // The original app's launch earcon, on every start and every wake from sleep. Played
+        // before the geo engine starts so that it comes ahead of the first callout.
+        if (requestAudioFocus()) audioEngine.createEarcon(EARCON_APP_LAUNCH, AudioType.STANDARD)
         startGeoEngine(false)
         started = true
 
@@ -1133,6 +1138,7 @@ class SoundscapeService : MediaSessionService(), GeoEngineListener, MediaControl
                 )
                 // Update the beacon flow with the new mute state
                 _beaconFlow.value = _beaconFlow.value.copy(muteState = muteState)
+                if (muteState) audioEngine.createEarcon(EARCON_HUSH, AudioType.STANDARD)
             }
         }
         return wasPlaying

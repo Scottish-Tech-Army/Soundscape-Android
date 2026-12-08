@@ -2,6 +2,7 @@ package org.scottishtecharmy.soundscape.geoengine
 
 import org.scottishtecharmy.soundscape.preferences.PreferenceDefaults
 import org.scottishtecharmy.soundscape.audio.AudioType
+import org.scottishtecharmy.soundscape.audio.Earcons
 import org.scottishtecharmy.soundscape.geoengine.mvttranslation.AlongWayKind
 import org.scottishtecharmy.soundscape.geoengine.mvttranslation.MvtFeature
 import org.scottishtecharmy.soundscape.geoengine.utils.nextAlongWayFeature
@@ -843,6 +844,8 @@ fun describeReverseGeocode(
         // behind the listener, and a rear HRTF reads as quiet and dull - so a callout carrying no
         // directional information was being made harder to hear for the sake of it.
         location = userGeometry.location,
+        // The original app's location earcon, which led its own "where you are" callouts.
+        earcon = Earcons.SENSE_LOCATION,
         type = AudioType.STANDARD,
     )
 }
