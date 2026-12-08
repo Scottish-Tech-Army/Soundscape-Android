@@ -167,7 +167,8 @@ These are the questions in `docs/translation-questions/questions-is.md`, in the 
    adjectives: distinct by ear? Better names for the middle two?
 8. **«Tvíbankaðu» or «Ýttu tvisvar»?** (IS-T2)
 9. **Siri phrases stay English:** OK? (IS-C1)
-10. **Anything else.**
+10. **«Framundan %1$s» and «Þú snýrð í norður»** (2026-12-08, AI choices; were «Áfram %1$s», read as a cheer, and «Stefnir í…», the heading verb): natural?
+11. **Anything else.**
 
 *Settled 2026-09-25: labels start with a capital (IS-S1).*
 
@@ -206,3 +207,5 @@ Most serious fixed:
 Held for a person: `terms_of_use_medical_safety_disclaimer` (legal text); `terms_of_use_message` (legal text).
 
 **2026-11-27 — unnamed train/tram line (C30), no speaker involved.** `directions_generic_train` / `directions_generic_tram` named the vehicle; now «járnbrautinni» / «sporvagnsleiðinni», the line, as the English comment asks. Checked against this language's «On %1$s» and «along %1$s» templates (and the grammar markers, where they apply). AI choice, `unconfirmed`.
+
+**2026-12-08 — full review (1697 units), no speaker involved.** 66 fixes in `9b1944dc6`: invented Icelandic iOS names (iOS-stillingunum, Aðgengi, Raddir, Talað efni, Stillingum/Stillingar in the two iOS permission rows) → Apple's English (iOS has no Icelandic); «Framundan %1$s» (was «Áfram», a cheer) and the 8 facing callouts «Þú snýrð í…» (were «Stefnir», the heading verb), both asked in Q10; distance callouts «að»/«frá» (were temporal «þar til»/«síðan»); dative «Merkjum og leiðum eytt», «sem leiðarpunkti», «Lítið hlið»; gender-free «þú ferð út úr ökutæki» (IS-G3); the truncated callouts-example line (C16); FAQ "every business I pass"; contrast «Birtuskil»; «Hætt við niðurhal»; tutorial names the screen «Upplýsingar um staðsetningu»; credit link text; place names: English words translated (bobsleigh, kitesurfing, darts «pílukast», curling «Krulla»), non-words replaced (notary «Lögbókandi», pottery «Leirkerasmiðja», dormitory «Heimavist»), fire flapper «Slökkviklappa», reservoir «Uppistöðulón», guest house «Gistiheimili», «Orrustustaður», «Príla», and highway/pastry/monument/weir/lifeguard post/plant/motor/convenience store split from the types they shared a word with. Held: `terms_of_use_medical_safety_disclaimer` (legal; it also switches to «þið»). No fix: `osm_bowls` «Bowls».

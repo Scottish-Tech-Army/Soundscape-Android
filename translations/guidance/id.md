@@ -14,7 +14,7 @@ Read with [`_common.md`](_common.md).
 **No native speaker has reviewed Indonesian.** It has been AI-only since
 2026-08-21. It is grammatically sound: «Ketuk dua kali untuk %1$s» composes
 with the hints, and «%1$s ke %2$s» is fine under C10. The problems are two
-terms with the wrong sense. Questions: `docs/translation-questions/questions-id.md` (Q1…Q8).
+terms with the wrong sense. Questions: `docs/translation-questions/questions-id.md` (Q1…Q9).
 
 ## Glossary
 
@@ -61,7 +61,8 @@ Nothing yet.
 5. Landmarks: keep «Landmark» or use «Tengara»?
 6. Is «Anda» right?
 7. **The four detail levels** (Rinci / Sederhana / Esensial / Senyap), renamed 2026-09-30 (C22) and retranslated literally: distinct by ear? Better names for the middle two?
-8. Anything else.
+8. Ahead callout «%1$s di depan» (2026-12-08, was «Lurus %1$s», read as "straight X"; C24, AI choice): natural?
+9. Anything else.
 
 ## Provenance
 
@@ -79,3 +80,5 @@ Most serious fixed:
 - `osm_farm`: 'Pertanian' is 'agriculture', the activity.
 
 **2026-11-27 — unnamed train/tram line (C30), no speaker involved.** `directions_generic_train` / `directions_generic_tram` named the vehicle; now «jalur kereta» / «jalur trem», the line, as the English comment asks. Checked against this language's «On %1$s» and «along %1$s» templates (and the grammar markers, where they apply). AI choice, `unconfirmed`.
+
+**2026-12-08 — full review (1697 units), no speaker involved.** 24 fixes in `9b67e68ff`: iOS voices help quotes Apple's «Ditingkatkan», «Baca & Ucapkan», «Konten Lisan»; «%1$s di depan» (was «Lurus %1$s», C24; asked in Q8); full-screen map buttons are labels; «menampilkan» → lists/reads out for spoken text; snooze message «dalam mode tunda»; home screen «layar utama» everywhere; terms-of-use quotes and the service agreement title translated; place names: «Sepak Bola» for the three football codes, mine shaft «Lubang Tambang», bracketed glosses dropped (croquet, lifeguard posts), key cutter, apartments, dock, raceway, builders' merchant and tax adviser. Lifeguard base and lifeguard post both «Pos Penjaga Pantai». No fix: `osm_spending_area` «Area Perbelanjaan».
