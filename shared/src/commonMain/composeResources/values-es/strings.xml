@@ -65,7 +65,7 @@
     <string name="route_update_success_title">¡Actualización completada!</string>
     <string name="waypoint_title">Punto de ruta</string>
     <string name="universal_links_alert_action_marker">Guardar como marcador</string>
-    <string name="universal_links_marker_share_message">He compartido contigo un marcador de Soundscape: %1$s.\n\nPara abrirlo en Soundscape, utiliza %2$s.\n\n Para abrirlo en Google Maps, utiliza %3$s.</string>
+    <string name="universal_links_marker_share_message">He compartido contigo un marcador de Soundscape: «%1$s».\n\nPara abrirlo en Soundscape, utiliza %2$s.\n\n Para abrirlo en Google Maps, utiliza %3$s.</string>
     <string name="user_activity_save_marker_title">Guardar marcador</string>
     <string name="routes_title">Rutas</string>
     <string name="routes_action_deleted">Ruta eliminada</string>
@@ -616,7 +616,7 @@ Sigue informándonos de cualquier problema, por pequeño que sea, a través de �
     <string name="osm_school">Escuela</string>
     <string name="osm_roof">Tejado</string>
     <string name="osm_convenience">Tienda de conveniencia</string>
-    <string name="osm_lift_gate">Puerta elevadora</string>
+    <string name="osm_lift_gate">Barrera levadiza</string>
     <string name="osm_toilets">Aseos</string>
     <string name="osm_parking">Aparcamiento</string>
     <string name="osm_taxi">Parada de taxis</string>
@@ -681,7 +681,7 @@ Sigue informándonos de cualquier problema, por pequeño que sea, a través de �
     <string name="osm_wayside_cross">Cruz junto al camino</string>
     <string name="osm_tomb">Tumba</string>
     <string name="osm_traffic_signals">Semáforos</string>
-    <string name="osm_hut">Cabaña</string>
+    <string name="osm_hut">Caseta</string>
     <string name="osm_static_caravan">Caravana fija</string>
     <string name="osm_bollard">Bolardo</string>
     <string name="osm_block">Bloque</string>
@@ -695,7 +695,7 @@ Sigue informándonos de cualquier problema, por pequeño que sea, a través de �
     <string name="osm_vacuum_cleaner">Tienda de aspiradoras</string>
     <string name="osm_mobile_phone">Tienda de telefonía móvil</string>
     <string name="osm_carpet">Tienda de alfombras</string>
-    <string name="osm_trade">Comercio</string>
+    <string name="osm_trade">Almacén de materiales de construcción</string>
     <string name="osm_garden_centre">Centro de jardinería</string>
     <string name="osm_florist">Floristería</string>
     <string name="osm_fireplace">Chimenea</string>
@@ -737,13 +737,13 @@ Sigue informándonos de cualquier problema, por pequeño que sea, a través de �
     <string name="osm_language_school">Academia de idiomas</string>
     <string name="osm_public_bookcase">Librero comunitario</string>
     <string name="osm_biergarten">Jardín cervecero</string>
-    <string name="osm_running">Pista de atletismo</string>
+    <string name="osm_running">Pista para correr</string>
     <string name="osm_glaziery">Vidriería</string>
     <string name="osm_garages">Garajes</string>
     <string name="osm_retail">Tienda minorista</string>
     <string name="osm_hotel">Hotel</string>
     <string name="osm_camp_site">Campamento</string>
-    <string name="osm_rugby_league">Campo de rugby (liga)</string>
+    <string name="osm_rugby_league">Rugby a trece</string>
     <string name="osm_roller_skating">Patinaje sobre ruedas</string>
     <string name="osm_multi">Polivalente</string>
     <string name="osm_ice_hockey">Hockey sobre hielo</string>
@@ -871,7 +871,7 @@ Sigue informándonos de cualquier problema, por pequeño que sea, a través de �
     <string name="osm_paddle_tennis">Pádel</string>
     <string name="osm_hockey">Hockey</string>
     <string name="osm_fencing">Esgrima</string>
-    <string name="osm_bowls">Bowls (bolos sobre césped)</string>
+    <string name="osm_bowls">Bolos sobre césped</string>
     <string name="osm_badminton">Bádminton</string>
     <string name="osm_archery">Tiro con arco</string>
     <string name="osm_american_football">Fútbol americano</string>
@@ -892,7 +892,7 @@ Sigue informándonos de cualquier problema, por pequeño que sea, a través de �
     <string name="osm_cheese">Quesería</string>
     <string name="osm_bakery">Panadería</string>
     <string name="osm_telecommunication">Tienda de telecomunicaciones</string>
-    <string name="osm_tax">Oficina de impuestos</string>
+    <string name="osm_tax">Asesoría fiscal</string>
     <string name="osm_real_estate_agent">Agencia inmobiliaria</string>
     <string name="osm_notary">Notaría</string>
     <string name="osm_ngo">Oficina de ONG</string>
@@ -950,7 +950,7 @@ Sigue informándonos de cualquier problema, por pequeño que sea, a través de �
     <string name="osm_basketball">Baloncesto</string>
     <string name="osm_bandy">Bandy</string>
     <string name="osm_australian_football">Fútbol australiano</string>
-    <string name="osm_9pin">Bolos (9 bolos)</string>
+    <string name="osm_9pin">Nueve bolos</string>
     <string name="osm_vacant">Local vacío</string>
     <string name="osm_lottery">Punto de lotería</string>
     <string name="osm_trophy">Tienda de trofeos</string>
@@ -1017,7 +1017,7 @@ Sigue informándonos de cualquier problema, por pequeño que sea, a través de �
     <string name="osm_surfing">Zona de surf</string>
     <string name="osm_skating">Pista de patinaje</string>
     <string name="osm_racquet">Instalación de deportes de raqueta</string>
-    <string name="osm_pelota">Frontón (pelota vasca)</string>
+    <string name="osm_pelota">Frontón</string>
     <string name="osm_paragliding">Zona de parapente</string>
     <string name="osm_parachuting">Zona de paracaidismo</string>
     <string name="osm_motocross">Circuito de motocross</string>
@@ -1085,7 +1085,7 @@ Sigue informándonos de cualquier problema, por pequeño que sea, a través de �
     <string name="osm_waterfall">Cascada</string>
     <string name="osm_boatyard">Astillero</string>
     <string name="osm_theme_park">Parque temático</string>
-    <string name="osm_roundhouse">Nave circular (para locomotoras)</string>
+    <string name="osm_roundhouse">Nave circular de locomotoras</string>
     <string name="osm_generator">Generador</string>
     <string name="osm_beach">Playa</string>
     <string name="osm_naval_base">Base naval</string>
@@ -1279,7 +1279,7 @@ Sigue informándonos de cualquier problema, por pequeño que sea, a través de �
     <string name="osm_sinkhole">Sumidero</string>
     <string name="osm_range">Campo de tiro</string>
     <string name="osm_ambulance_station">Estación de ambulancias</string>
-    <string name="osm_spikes">Clavos antipinchazos</string>
+    <string name="osm_spikes">Banda de pinchos</string>
     <string name="osm_generic_hazard">Peligro genérico</string>
     <string name="osm_contact_line">Línea aérea de contacto</string>
     <string name="osm_danger_area">Zona peligrosa</string>
@@ -1460,9 +1460,9 @@ Sigue informándonos de cualquier problema, por pequeño que sea, a través de �
     <string name="settings_expanded">Expandida</string>
     <string name="ui_grant_permission">Conceder permiso</string>
     <string name="copyright_notices">Soundscape se apoya en estas excelentes bibliotecas y datos de terceros. Haz clic en los enlaces para ver sus licencias:</string>
-    <string name="osm_copyright">[©OpenStreetMap contributors](https://www.openstreetmap.org/copyright) proporcionan todos los datos geográficos para la cartografía y el audio utilizados en Soundscape.</string>
+    <string name="osm_copyright">[©Colaboradores de OpenStreetMap](https://www.openstreetmap.org/copyright) proporcionan todos los datos geográficos para la cartografía y el audio utilizados en Soundscape.</string>
     <string name="openmaptiles_copyright">[©OpenMapTiles](https://github.com/openmaptiles/openmaptiles/blob/master/LICENSE.md) se utiliza para generar las teselas de mapas que usamos.</string>
-    <string name="steam_copyright">[Steam Audio library ©Valve Corporation](https://github.com/ValveSoftware/steam-audio) se utiliza para generar el audio 3D y está disponible para su uso bajo la [licencia Apache 2.0](https://github.com/ValveSoftware/steam-audio/blob/master/LICENSE.md).</string>
+    <string name="steam_copyright">[Biblioteca Steam Audio ©Valve Corporation](https://github.com/ValveSoftware/steam-audio) se utiliza para generar el audio 3D y está disponible para su uso bajo la [licencia Apache 2.0](https://github.com/ValveSoftware/steam-audio/blob/master/LICENSE.md).</string>
     <string name="trademark_disclaimer">Todos los nombres y logotipos de productos y empresas de terceros son marcas comerciales o marcas registradas y siguen siendo propiedad de sus respectivos titulares.</string>
     <string name="loading_indicator_content_description">Cargando</string>
     <string name="offline_maps_extract_damaged">Dañado - eliminar y volver a descargar</string>
@@ -1595,7 +1595,7 @@ Sigue informándonos de cualquier problema, por pequeño que sea, a través de �
     <string name="confect_name_next_to">%1$s junto {es:a %2$s}</string>
     <string name="street_description_relative_near">{es:En %1$s} cerca {es:de %2$s}</string>
     <string name="directions_road_with_ref_and_name">%1$s (%2$s)</string>
-    <string name="oboe_copyright">[Oboe library ©The Android Open Source Project](https://github.com/google/oboe) se utiliza para reproducir el audio con baja latencia y está disponible para su uso bajo la [licencia Apache 2.0](https://github.com/google/oboe/blob/main/LICENSE).</string>
+    <string name="oboe_copyright">[Biblioteca Oboe ©The Android Open Source Project](https://github.com/google/oboe) se utiliza para reproducir el audio con baja latencia y está disponible para su uso bajo la [licencia Apache 2.0](https://github.com/google/oboe/blob/main/LICENSE).</string>
     <string name="directions_entering_tunnel">Entrando en un túnel</string>
     <string name="directions_entering_tunnel_named">Entrando {es:en %1$s}</string>
     <string name="directions_entering_tunnel_vehicle">Entrando en un túnel</string>
