@@ -78,9 +78,9 @@
     <string name="location_detail_action_preview_hint">стартиране на преглед на това място</string>
     <string name="location_detail_add_waypoint_existing_hint">премахване на този маркер от маршрута Ви</string>
     <string name="location_detail_add_waypoint_new_hint">добавяне на този маркер като пътна точка в маршрута Ви</string>
-    <string name="location_detail_full_screen_hint">показване на картата на цял екран</string>
-    <string name="location_detail_exit_full_screen_hint">изход от картата на цял екран</string>
-    <string name="location_detail_full_screen_for_edit_hint">показване на картата на цял екран за редактиране на местоположението на маркера</string>
+    <string name="location_detail_full_screen_hint">Показване на картата на цял екран</string>
+    <string name="location_detail_exit_full_screen_hint">Изход от картата на цял екран</string>
+    <string name="location_detail_full_screen_for_edit_hint">Показване на картата на цял екран за редактиране на местоположението на маркера</string>
     <string name="route_detail_action_start_route">Стартирай маршрута</string>
     <string name="route_detail_action_stop_route">Спри маршрута</string>
     <string name="route_detail_action_edit">Редактирай маршрута</string>
@@ -558,7 +558,7 @@
     <string name="osm_vacuum_cleaner">Магазин за прахосмукачки</string>
     <string name="osm_mobile_phone">Магазин за мобилни телефони</string>
     <string name="osm_carpet">Магазин за килими</string>
-    <string name="osm_trade">Търговски магазин</string>
+    <string name="osm_trade">Магазин за строителни материали</string>
     <string name="osm_garden_centre">Градински център</string>
     <string name="osm_florist">Цветарски магазин</string>
     <string name="osm_fireplace">Камина</string>
@@ -600,7 +600,7 @@
     <string name="osm_language_school">Езиково училище</string>
     <string name="osm_public_bookcase">Обществена лавица за книги</string>
     <string name="osm_biergarten">Бирена градина</string>
-    <string name="osm_running">Лекоатлетическа писта</string>
+    <string name="osm_running">Писта за бягане</string>
     <string name="osm_glaziery">Стъкларски магазин</string>
     <string name="osm_garages">Гаражи</string>
     <string name="osm_retail">Магазин на дребно</string>
@@ -644,7 +644,7 @@
     <string name="osm_curling">Кърлинг</string>
     <string name="osm_cricket_nets">Мрежи за крикет</string>
     <string name="osm_cliff_diving">Скокове от скали</string>
-    <string name="osm_boules">Боулс</string>
+    <string name="osm_boules">Петанк</string>
     <string name="osm_bobsleigh">Бобслей</string>
     <string name="osm_baseball">Бейзбол</string>
     <string name="osm_aikido">Айкидо</string>
@@ -722,7 +722,7 @@
     <string name="osm_scuba_diving">Гмуркане с акваланг</string>
     <string name="osm_fishing">Риболов</string>
     <string name="osm_optician">Оптика</string>
-    <string name="osm_confectionery">Сладкарница</string>
+    <string name="osm_confectionery">Магазин за сладкарски изделия</string>
     <string name="osm_bunker">Бункер</string>
     <string name="osm_sleeping_pods">Капсулно настаняване</string>
     <string name="osm_motel">Мотел</string>
@@ -755,7 +755,7 @@
     <string name="osm_cheese">Магазин за сирене</string>
     <string name="osm_bakery">Пекарна</string>
     <string name="osm_telecommunication">Магазин за телекомуникации</string>
-    <string name="osm_tax">Данъчна служба</string>
+    <string name="osm_tax">Данъчни консултации</string>
     <string name="osm_real_estate_agent">Агенция за недвижими имоти</string>
     <string name="osm_notary">Нотариус</string>
     <string name="osm_ngo">Офис на неправителствена организация</string>
@@ -767,7 +767,7 @@
     <string name="osm_adoption_agency">Агенция за осиновяване</string>
     <string name="osm_miniature_golf">Мини голф</string>
     <string name="osm_building">Сграда</string>
-    <string name="osm_winery">Винарна</string>
+    <string name="osm_winery">Винарска изба</string>
     <string name="osm_tiler">Плочкаджия</string>
     <string name="osm_chimney_sweeper">Коминочистач</string>
     <string name="osm_stand_builder">Строител на щандове</string>
@@ -806,7 +806,7 @@
     <string name="osm_horseshoes">Игра с подкови</string>
     <string name="osm_handball">Хандбал</string>
     <string name="osm_golf">Голф</string>
-    <string name="osm_gaelic_games">Гелски игри</string>
+    <string name="osm_gaelic_games">Галски игри</string>
     <string name="osm_diving">Гмуркане</string>
     <string name="osm_darts">Дартс</string>
     <string name="osm_climbing_adventure">Приключенско катерене</string>
@@ -830,7 +830,7 @@
     <string name="osm_hardware">Железария</string>
     <string name="osm_gas">Бензиностанция</string>
     <string name="osm_energy">Енергийна компания</string>
-    <string name="osm_doityourself">Магазин за майсторлък</string>
+    <string name="osm_doityourself">Магазин „Направи си сам“</string>
     <string name="osm_bathroom_furnishing">Магазин за санитарно оборудване</string>
     <string name="osm_medical_supply">Магазин за медицински изделия</string>
     <string name="osm_variety_store">Магазин за битови стоки</string>
@@ -1049,7 +1049,7 @@
     <string name="osm_monastery">Манастир</string>
     <string name="osm_locomotive">Локомотив</string>
     <string name="osm_fort">Крепост</string>
-    <string name="osm_services">Сервизна зона</string>
+    <string name="osm_services">Крайпътен комплекс</string>
     <string name="osm_lifeguard_tower">Кула на спасителите</string>
     <string name="osm_temple">Храм</string>
     <string name="osm_national_park">Национален парк</string>
@@ -1100,7 +1100,7 @@
     <string name="osm_pharmacy">Аптека</string>
     <string name="osm_kneipp_water_cure">Кнайп водолечение</string>
     <string name="osm_food_court">Фуд корт</string>
-    <string name="osm_chemist">Аптека</string>
+    <string name="osm_chemist">Магазин за здравни и хигиенни стоки</string>
     <string name="osm_checkpoint">Контролно-пропускателен пункт</string>
     <string name="osm_dog_park">Парк за кучета</string>
     <string name="osm_kissing_gate">Порта тип „целувка“</string>
@@ -1321,7 +1321,7 @@
     <string name="settings_help_section_beacons_and_pois">Маяци и аудио съобщения</string>
     <string name="settings_help_section_home_screen_buttons">Бутони за местоположение и изследване</string>
     <string name="help_config_voices_content">Soundscape може да използва всеки глас, инсталиран на телефона Ви. За да добавите гласове, отворете настройките на телефона и намерете *Синтезиран говор*. За да изберете глас в Soundscape, отворете менюто и изберете *Настройки*, след това *Аудио*, след това *Гласове*.</string>
-    <string name="help_config_voices_content_ios">Soundscape може да използва всеки глас, инсталиран на Вашия iPhone, с изключение на гласовете на Siri. *Подобрените* гласове звучат най-добре, но първо трябва да ги изтеглите. В приложението Настройки на iOS отидете на Достъпност &gt; Четене и говорене &gt; Гласове и изберете глас. Преди iOS 26 *Четене и говорене* се нарича *Изговорено съдържание*. За да изберете глас в Soundscape, отворете менюто и изберете *Настройки*, след това *Аудио*, след това *Гласове*.</string>
+    <string name="help_config_voices_content_ios">Soundscape може да използва всеки глас, инсталиран на Вашия iPhone, с изключение на гласовете на Siri. Гласовете *С подобрение* звучат най-добре, но първо трябва да ги изтеглите. В приложението Настройки на iOS отидете на Достъпност &gt; Четене и изговаряне &gt; Гласове и изберете глас. Преди iOS 26 *Четене и изговаряне* се нарича *Изговорено съдържание*. За да изберете глас в Soundscape, отворете менюто и изберете *Настройки*, след това *Аудио*, след това *Гласове*.</string>
     <string name="help_offline_page_title">Използване на Soundscape офлайн</string>
     <string name="help_offline_description">Обикновено Soundscape изтегля данните за картата, докато се движите. Без интернет връзка не може да го прави. За да продължи всичко да работи, изтеглете офлайн карта, преди да тръгнете.</string>
     <string name="help_offline_limitations_heading">Изтегляне на офлайн карта</string>
@@ -1334,7 +1334,7 @@
     <string name="help_edit_markers_page_title">Персонализиране на маркери</string>
     <string name="help_remote_page_title">Използване на медийните контроли</string>
     <string name="terms_of_use_title">Условия за ползване</string>
-    <string name="terms_of_use_message">Използването на Soundscape от Ваша страна се урежда от условията на %1$s и условията, посочени по-долу (наричани заедно *Условия за ползване*).</string>
+    <string name="terms_of_use_message">Използването на Soundscape от Ваша страна се урежда от условията на %1$s и условията, посочени по-долу (наричани заедно *„Условия за ползване“*).</string>
     <string name="terms_of_use_service_agreement">Споразумение за услуги на Scottish Tech Army</string>
     <string name="terms_of_use_accept_checkbox_acc_label">Приемане на условията за ползване</string>
     <string name="terms_of_use_medical_safety_disclaimer">Вие потвърждавате, че Soundscape (1) не е проектиран, предназначен или предоставен като медицинско изделие, и (2) не е проектиран или предназначен да замества професионален медицински съвет, диагноза, лечение или преценка и не следва да се използва като заместител на професионален медицински съвет, диагноза, лечение или преценка.\n\nБележка за безопасност\n\nSoundscape е помощно средство за навигация и не следва да се използва вместо умения за придвижване, осведоменост за околната среда и добра преценка. Бъдете внимателни при придвижване в средата си, тъй като картографските данни, включени в програмата Soundscape, са получени от програма на трета страна и поради това може да съществуват ограничения в точността на предоставената информация.</string>
@@ -1408,7 +1408,7 @@
     <string name="help_text_remote_control_when_ios">Бутоните управляват Soundscape само когато никое друго приложение не възпроизвежда звук. Ако слушате музика или подкаст, бутоните управляват онова приложение.\n\nБутоните също не управляват Soundscape, докато *Смесване на звука с други приложения* е включено в *Настройки*.</string>
     <string name="help_text_remote_control_modes">Бутоните могат да работят по два начина: *Оригинален режим* или *Аудио меню*. За да изберете, отворете менюто и изберете *Настройки*, след това *Мултимедийни контроли*.</string>
     <string name="help_text_remote_control_original">*Възпроизвеждане/пауза* изключва звука на маяка. Натиснете отново, за да чуете маяка.\n\n*Напред* премества маяка към следващата пътна точка, когато следвате маршрут. В противен случай съобщава *Около мен*.\n\n*Назад* премества маяка към предишната пътна точка, когато следвате маршрут. В противен случай променя настройката *Детайлност на съобщенията*. Всяко натискане преминава едно ниво по-тихо: *Подробно*, *Опростено*, *Основно*, след това *Без звук*. Още едно натискане връща към *Подробно*. Soundscape казва името на новото ниво.</string>
-    <string name="help_text_remote_control_audio_menu">Аудио менюто Ви дава повече действия със същите три бутона. Soundscape прочита всяка опция на глас.\n\n*Напред* преминава към следващата опция. След последната опция се връща към първата.\n\n*Възпроизвеждане/пауза* избира опцията, която току-що сте чули.\n\n*Назад* променя настройката *Детайлност на съобщенията*, както и *Оригинален режим*.\n\nМенюто започва с четири групи: *Чуй околността си*, *Управление на маршрута*, *Стартирай маршрута* и *Стартирай аудио маяк*. Изберете група, за да чуете действията ѝ. *Чуй околността си* и *Управление на маршрута* завършват с *Основно меню*, което Ви връща към четирите групи.</string>
+    <string name="help_text_remote_control_audio_menu">Аудио менюто Ви дава повече действия със същите три бутона. Soundscape прочита всяка опция на глас.\n\n*Напред* преминава към следващата опция. След последната опция се връща към първата.\n\n*Възпроизвеждане/пауза* избира опцията, която току-що сте чули.\n\n*Назад* променя настройката *Детайлност на съобщенията*, също като в *Оригинален режим*.\n\nМенюто започва с четири групи: *Чуй околността си*, *Управление на маршрута*, *Стартирай маршрута* и *Стартирай аудио маяк*. Изберете група, за да чуете действията ѝ. *Чуй околността си* и *Управление на маршрута* завършват с *Основно меню*, което Ви връща към четирите групи.</string>
     <string name="help_text_markers_content_1">Маркерът е място, което сте запазили. Може да е всяко място, което е важно за Вас: Вашият дом, автобусна спирка, вход на сграда или пешеходна пътека.</string>
     <string name="help_text_markers_content_2">Soundscape съобщава за маркерите Ви, когато минавате покрай тях. Можете да зададете аудио маяк на маркер, да го добавите към маршрут или да чуете най-близките с бутона *Близки маркери*.</string>
     <string name="help_text_creating_markers_content_1">1. Изберете *Маркери* на началния екран, след това изберете *Нов*.\n\n2. Изберете *Текущо местоположение* или място от *Места наблизо*.\n\n3. Променете името, ако искате, и добавете бележки. Soundscape прочита бележките заедно с маркера.\n\n4. Изберете *Готово*.</string>
@@ -1542,7 +1542,7 @@
     <string name="offline_maps_downloading">Изтегляне на %1$s</string>
     <string name="offline_maps_caching">Сървърът подготвя %1$s за изтегляне. Това може да отнеме няколко минути, след което изтеглянето ще започне автоматично.</string>
     <string name="offline_maps_free_space">%1$s свободни</string>
-    <string name="offline_maps_storage">Картите се запазват в %1$s, което разполага със %2$s свободно място</string>
+    <string name="offline_maps_storage">Картите се запазват в %1$s, където има %2$s свободно място</string>
     <string name="offline_maps_already_downloaded">Вече изтеглени карти</string>
     <string name="offline_maps_extract_damaged">Повредена - изтрийте и изтеглете отново</string>
     <string name="offline_maps_extract_outdated">Актуализирайте тази карта, за да използвате новите функции на Soundscape.</string>
@@ -1592,10 +1592,10 @@
     <string name="help_text_assistant_when">Използвайте гласови команди, когато телефонът е в джоба Ви или ръцете Ви са заети. Те работят, докато Soundscape е във фонов режим и докато телефонът е заключен. Искането на аудио съобщение не отваря приложението.\n\nСлуша Siri, а не Soundscape. Затова Soundscape никога не използва микрофона Ви, а Bluetooth слушалките Ви запазват високото качество на звука.</string>
     <string name="help_text_assistant_how_ios">Всички команди имат една и съща форма: *„Soundscape“*, след това група, след това Вашият избор. Например *„Soundscape surroundings around me“*.\n\nМожете също да спрете след групата и Siri пита кой избор искате. Така всяка група работи като говоримо меню. Има само седем групи за запомняне.</string>
     <string name="help_text_assistant_commands_ios">*„Soundscape surroundings“* — след това *Моето местоположение*, *Около мен*, *Пред мен*, *Близки маркери*, *Съобщи за маяка* или *Информация за маяка*.\n\n*„Soundscape route“* — след това *Следваща пътна точка*, *Предишна пътна точка*, *Изключи звука на маяка* или *Спри*.\n\n*„Soundscape start route“* — след това името на един от Вашите маршрути.\n\n*„Soundscape beacon“* — след това името на един от Вашите маркери.\n\n*„Soundscape stop beacon“*.\n\n*„Soundscape detail“* — след това *Без звук*, *Основно*, *Опростено* или *Подробно*. *Без звук* изключва автоматичните аудио съобщения.\n\n*„Soundscape list“* — след това *Маршрути*, *Маркери* или *Команди*. *Команди* Ви прочита този списък.</string>
-    <string name="help_text_assistant_notes_ios">Командите се показват и в приложението Преки пътища, както и в приложението Настройки на iOS в *Siri*. Там можете да видите целия списък и да добавите своя формулировка за всяка команда.</string>
+    <string name="help_text_assistant_notes_ios">Командите се показват и в приложението Бързи команди, както и в приложението Настройки на iOS в *Siri*. Там можете да видите целия списък и да добавите своя формулировка за всяка команда.</string>
     <string name="action_route_started">Стартирам %1$s</string>
     <string name="action_route_stopped">Маршрутът е спрян</string>
-    <string name="action_beacon_started">Маяк, зададен на %1$s</string>
+    <string name="action_beacon_started">Маякът е зададен на %1$s</string>
     <string name="action_beacon_stopped">Маякът е спрян</string>
     <string name="action_no_such_route">Не намирам маршрут с име %1$s</string>
     <string name="action_no_such_marker">Не намирам маркер с име %1$s</string>
