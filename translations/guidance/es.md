@@ -240,8 +240,8 @@ of Microsoft's text.
 
 ## Open questions for the reporter
 
-`docs/translation-questions/questions-es.md` now asks only Q1, "anything else". No
-other questions are open.
+`docs/translation-questions/questions-es.md` asks Q1, `osm_highway` vs `osm_motorway` (both «Autopista»;
+the 2026-12-08 review suggested «Vía principal» but held it for a speaker), and Q2, "anything else".
 
 Still waiting for a human: `osm_signal` («Señal» is also the Beacon term), and a device
 check of the iOS 26 menu names in `help_config_voices_content_ios`.
@@ -439,3 +439,5 @@ Also changed the same day:
 **2026-10-01 — JJ: release notes say «reposo» (ES-D1).** Not an app string: `docs/release-notes.es.md`. Recorded the rule and the replacement text; nothing edited. The same gap exists in most languages' release notes (C26).
 
 **2026-11-27 — unnamed train/tram line (C30), no speaker involved.** `directions_generic_train` / `directions_generic_tram` named the vehicle; now «vía férrea» / «vía del tranvía», the line, as the English comment asks. Checked against this language's «On %1$s» and «along %1$s» templates (and the grammar markers, where they apply). AI choice, `unconfirmed`.
+
+**2026-12-08 — full review (1697 units), no speaker involved; conservative pass (only strings no human decision covers).** 15 fixes in `763fb6c3a`: credit link text translated («Colaboradores de OpenStreetMap», «Biblioteca Steam Audio», «Biblioteca Oboe»); quotes restored around the marker name in `universal_links_marker_share_message`; place names with the wrong sense (spike strip «Banda de pinchos», lift gate «Barrera levadiza», builders' merchant «Almacén de materiales de construcción», tax adviser «Asesoría fiscal»); hut «Caseta» and running «Pista para correr» split from cabin/athletics; read-aloud bracket glosses folded in (bowls, 9-pin, frontón, roundhouse, rugby league «Rugby a trece»). Held: `osm_highway` «Autopista» (= motorway; Q1). Not changed: «*Mejorada*» in `help_config_voices_content_ios` (Apple es is lowercase, es_419 capitalised; still awaiting the device check above).
