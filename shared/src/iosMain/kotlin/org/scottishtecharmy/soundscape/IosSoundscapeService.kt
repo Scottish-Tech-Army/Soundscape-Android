@@ -19,6 +19,8 @@ import org.scottishtecharmy.soundscape.migration.hasPendingLegacyMigration
 import org.scottishtecharmy.soundscape.audio.AudioTourHost
 import org.scottishtecharmy.soundscape.audio.BeaconPreviewController
 import org.scottishtecharmy.soundscape.audio.AudioType
+import org.scottishtecharmy.soundscape.audio.EARCON_APP_LAUNCH
+import org.scottishtecharmy.soundscape.audio.EARCON_HUSH
 import org.scottishtecharmy.soundscape.audio.CalloutController
 import org.scottishtecharmy.soundscape.audio.IosAudioEngine
 import org.scottishtecharmy.soundscape.audio.TourButton
@@ -450,6 +452,7 @@ class IosSoundscapeService : GeoEngineListener, MediaControllableService, Servic
                 releaseGeoEngineStartAfterOnboarding()
             }
         } else {
+            playAppLaunchEarcon()
             startGeoEngine()
         }
         geoEngine.setHeadTrackingProvider(headTrackingProvider)
@@ -536,7 +539,17 @@ class IosSoundscapeService : GeoEngineListener, MediaControllableService, Servic
      */
     private fun startGeoEngineIfNotStarted() {
         if (geoEngineStarted) return
+        playAppLaunchEarcon()
         startGeoEngine()
+    }
+
+    /**
+     * The original app's launch earcon. Played on the launch start only - not when Street
+     * Preview restarts the engine - and, when the splash clip or onboarding held the start
+     * back, only once they have finished so that it doesn't play over them.
+     */
+    private fun playAppLaunchEarcon() {
+        audioEngine.createEarcon(EARCON_APP_LAUNCH, AudioType.STANDARD)
     }
 
     // --- GeoEngineListener ---
@@ -889,6 +902,7 @@ class IosSoundscapeService : GeoEngineListener, MediaControllableService, Servic
             val muted = audioEngine.toggleBeaconMute()
             analytics.logEvent("routePlayback", mapOf("action" to if (muted) "mute" else "unmute"))
             _beaconFlow.value = _beaconFlow.value.copy(muteState = muted)
+            if (muted) audioEngine.createEarcon(EARCON_HUSH, AudioType.STANDARD)
             return true
         }
         return false
