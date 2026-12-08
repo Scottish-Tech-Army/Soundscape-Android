@@ -17,8 +17,8 @@ content_lang: es
 
 La traducción al
 español ya ha pasado por la revisión de hablantes nativos. Aquí tienes un
-resumen de lo que se decidió y, al final, un espacio para cualquier otra cosa
-que quieras contarnos.
+resumen de lo que se decidió, una pregunta nueva y, al final, un espacio para
+cualquier otra cosa que quieras contarnos.
 **No necesitas conocer ni instalar la aplicación:** cada pregunta dice cuándo
 se oye el texto, qué dice en inglés y cómo suena ahora.
 
@@ -99,7 +99,19 @@ ayuda.
 
 ---
 
-### Q1 — ¿Algo más? *(Anything else)*
+### Q1 — «Autopista» para dos tipos de vía *(Highway and Motorway)*
+
+**Cuándo se oye:** al pasar cerca de una carretera grande, en los avisos de lugares cercanos.
+
+**En inglés:** dos tipos de vía distintos del mapa: "Motorway" (autopista de varios carriles con calzadas separadas) y "Highway" (cualquier carretera pública importante, que a veces es una autopista). "Trunk Road" ya es «Carretera principal».
+
+**Cómo suena ahora:** los dos son «Autopista», así que no se distinguen al oído.
+
+**Lo que nos hace dudar:** pensamos en «Vía principal» para "Highway", pero no estamos seguros de que suene natural en España y en Latinoamérica, ni de que se distinga bien de «Carretera principal».
+
+**La pregunta:** ¿cómo llamarías a "Highway" para que no se confunda con «Autopista»? ¿O prefieres dejar los dos igual?
+
+### Q2 — ¿Algo más? *(Anything else)*
 
 Si una frase te suena a traducción del inglés, es demasiado larga o no se
 entiende, cuéntanoslo, aunque no tenga número.
