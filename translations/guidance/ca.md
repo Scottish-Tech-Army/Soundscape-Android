@@ -63,7 +63,7 @@ Nothing yet.
 ## Open questions
 
 1. «Carrer Major, gira a l'esquerra»: does it sound like an instruction? (CA-S1)
-2. «Camí cap a un carrer sense sortida»? (CA-G1)
+2. Dead end is now «Camí, sense sortida» (was «Camí a carrer sense sortida»); natural? And «Camí a Moor Road»? (CA-G1)
 3. «Et donem la benvinguda!» instead of «Benvingut!»? (CA-R1)
 4. Is «tu» right? The FAQ currently uses «vós» (CA-R2).
 5. Callout «avís de veu»: natural?
