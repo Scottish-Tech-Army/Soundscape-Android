@@ -73,19 +73,21 @@ descripció.
 **La pregunta:** "Carrer Major, va cap a l'esquerra" seria millor, o una altra
 forma?
 
-### Q2 — "Camí a carrer sense sortida" *(Dead-end way description)*
+### Q2 — "Camí, sense sortida" *(Dead-end way description)*
 
 **Quan se sent:** mentre camines, quan passes per davant d'un desviament.
 L'aplicació diu on porta.
 
 **En anglès:** "Path to Moor Road", "Path to dead end".
 
-**Com sona ara:** "Camí a Moor Road", "Camí a carrer sense sortida".
+**Com sona ara:** "Camí a Moor Road", "Camí, sense sortida". Abans era "Camí a
+carrer sense sortida", sense article.
 
-**El que ens fa dubtar:** hi falta un article, i "a" potser no és natural aquí.
+**El que ens fa dubtar:** "Camí, sense sortida" ho hem triat nosaltres, no una
+persona catalanoparlant, i "Camí a Moor Road" encara no porta article.
 
-**La pregunta:** "Camí cap a un carrer sense sortida" és millor, o una altra
-cosa?
+**La pregunta:** sonen naturals? Diries "Camí cap a un carrer sense sortida",
+"Camí cap a Moor Road" o una altra cosa?
 
 ### Q3 — "Benvingut!" *(Gendered welcome)*
 

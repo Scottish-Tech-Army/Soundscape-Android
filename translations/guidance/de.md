@@ -19,7 +19,7 @@ Microsoft never had (callout detail, confected way names, voice commands,
 travel mode, ~410 keys) is AI. The 20 drifted strings look like
 improvements: they fix Microsoft errors such as «Endpunkt» for "Done" and
 «Wie verwenden ich». The Siri phrases (`de.lproj`) match the help text.
-Questions: `docs/translation-questions/questions-de.md` (Q1…Q7).
+Questions: `docs/translation-questions/questions-de.md` (Q1…Q6).
 
 ## Glossary
 
@@ -76,11 +76,10 @@ Microsoft's files.
 3. The four detail levels (Ausführlich / Vereinfacht / Wesentlich / Stumm), renamed 2026-09-30 (C22): clear by ear?
    Better names for the middle two?
 4. Siri phrases «Soundscape Umgebung / Route / Beacon / stoppe Beacon…»: natural?
-5. The *Nearby Markers* button reads «Mark.⏎in Nähe» (Microsoft's wording). TalkBack
-   says "Mark", not "Markierungen". Should the label be spelled out, or should the
-   button get a separate spoken label in code? Unchanged until decided (2026-09-29).
-6. Tunnel callouts in a vehicle (C29): «Einfahrt in einen Tunnel» / «Einfahrt in %1$s» since 2026-12-04 (was «… wird betreten», a walking verb). The named form has no article («Einfahrt in Gotthardtunnel»). AI choice: natural?
-7. Anything else.
+5. Tunnel callouts in a vehicle (C29): «Einfahrt in einen Tunnel» / «Einfahrt in %1$s» since 2026-12-04 (was «… wird betreten», a walking verb). The named form has no article («Einfahrt in Gotthardtunnel»). AI choice: natural?
+6. Anything else.
+
+*Settled 2026-12-08: old Q5 (the «Mark.⏎in Nähe» button) was resolved on 2026-10-01 under C27: the button reads «Markierungen⏎in der Nähe». Removed and renumbered.*
 
 ## Provenance
 

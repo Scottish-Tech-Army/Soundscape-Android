@@ -77,7 +77,7 @@ Nothing yet.
 
 1. Callout «najava»: natural?
 2. Beacon «zvučni svjetionik»: odd for a sound?
-3. FAQ headings are now «Kada koristiti…», «Kako koristiti… za smanjenje…» (applied 2026-09-30). Natural? (HR-G2)
+3. FAQ headings are now gender-free: «Kada koristiti Soundscape?», «Trebaju li mi slušalice?», «Kako štedjeti bateriju?». Natural? (HR-G2)
 4. Snooze «Odgođeno»: clear?
 5. Landmarks «znamenitosti»: too touristy?
 6. Is «Vi» right?

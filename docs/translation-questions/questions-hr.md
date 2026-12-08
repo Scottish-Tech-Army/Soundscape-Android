@@ -89,9 +89,8 @@ toga?
 
 **Na engleskom:** „When should I use Soundscape?” i slično.
 
-**Kako sada zvuči:** „Kada koristiti Soundscape?”, „Koje slušalice koristiti uz
-Soundscape?”, „Kako koristiti način rada Mirovanje za smanjenje utjecaja
-Soundscapea na bateriju telefona?”. Do 30. rujna je pisalo „Kada bih
+**Kako sada zvuči:** „Kada koristiti Soundscape?”, „Trebaju li mi
+slušalice?”, „Kako štedjeti bateriju?”. Do 30. rujna je pisalo „Kada bih
 **trebao/la** koristiti Soundscape?” i „…kako bih **smanjio/la** utjecaj…”.
 
 **Što nas brine:** čitač zaslona je kosu crtu izgovarao naglas, pa smo pitanja

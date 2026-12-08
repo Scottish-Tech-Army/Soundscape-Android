@@ -19,7 +19,7 @@ Yurt Page's terms still ship and are marked `confirmed` in the Spanish-file
 sense: "confirmed then, not re-checked since." Everything newer is AI.
 
 The authored Siri phrases (`ru.lproj`) match the help text. Questions:
-`docs/translation-questions/questions-ru.md` (Q1…Q10).
+`docs/translation-questions/questions-ru.md` (Q1…Q9).
 
 ## Glossary
 
@@ -82,16 +82,11 @@ visual thing with no connection to speech. They have been replaced by
 4. Snooze «Отложенный режим»: clear?
 5. «Вы» or «вы»? (RU-S2)
 6. Siri phrases «Soundscape окружение / маршрут / маяк / выключи маяк…»: natural?
-7. Two home-screen buttons are named differently from the help and the tutorial. Yurt Page wrote
-   both versions of each: «Впереди меня» (button) vs «Передо мной» (help page title, help text,
-   tutorial, Siri help, about 8 strings), and «Ближайшие отметки» (button) vs «Отметки рядом» (help and
-   tutorial, 6 strings). The tutorial says «Нажмите «Передо мной»», which no button is labelled.
-   Change the 2 buttons («Передо⏎мной», «Отметки⏎рядом»), or the ~14 help strings? Unchanged until
-   decided (2026-09-29). The third button, «Моя позиция» (an AI pass, 2026-08-20), was
-   aligned to «Моё местоположение».
-8. **The four detail levels** (Подробный / Упрощённый / Основной / Беззвучный), renamed 2026-09-30 (C22) and retranslated literally: distinct by ear? Better names for the middle two?
-9. Motorway junctions: «На M8 у съезда 2, Robroyston» since 2026-12-04 (was ungrammatical «у Съезд 2»; the junction strings are only heard after «у», so genitive). «съезд» or «развязка»? AI choice.
-10. Anything else.
+7. **The four detail levels** (Подробный / Упрощённый / Основной / Беззвучный), renamed 2026-09-30 (C22) and retranslated literally: distinct by ear? Better names for the middle two?
+8. Motorway junctions: «На M8 у съезда 2, Robroyston» since 2026-12-04 (was ungrammatical «у Съезд 2»; the junction strings are only heard after «у», so genitive). «съезд» or «развязка»? AI choice.
+9. Anything else.
+
+*Settled 2026-12-08: old Q7 (two home-button names) was resolved on 2026-10-01 under C27: buttons «Передо⏎мной» / «Ближайшие⏎отметки», help and tour match. Removed and renumbered.*
 
 ## Provenance
 
