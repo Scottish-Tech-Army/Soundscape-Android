@@ -49,7 +49,7 @@
     <string name="osm_vacuum_cleaner">Duka la Mashine za Kufyonza Vumbi</string>
     <string name="osm_mobile_phone">Duka la Simu za Mkononi</string>
     <string name="osm_carpet">Duka la Mazulia</string>
-    <string name="osm_trade">Duka la Biashara</string>
+    <string name="osm_trade">Muuzaji wa Vifaa vya Ujenzi</string>
     <string name="osm_garden_centre">Duka la Bustani</string>
     <string name="osm_florist">Duka la Maua</string>
     <string name="osm_fireplace">Jiko la Moto</string>
@@ -73,7 +73,7 @@
     <string name="osm_metal_construction">Karakana ya Chuma</string>
     <string name="osm_handicraft">Duka la Kazi za Mikono</string>
     <string name="osm_cowshed">Zizi la Ng'ombe</string>
-    <string name="osm_cabin">Nyumba Ndogo ya Mbaoni</string>
+    <string name="osm_cabin">Nyumba Ndogo ya Mbao</string>
     <string name="osm_barn">Ghala la Shambani</string>
     <string name="osm_warehouse">Bohari</string>
     <string name="osm_houseboat">Nyumba ya Boti</string>
@@ -93,7 +93,7 @@
     <string name="osm_biergarten">Bustani ya Bia</string>
     <string name="osm_running">Uwanja wa Mbio</string>
     <string name="osm_glaziery">Duka la Vioo</string>
-    <string name="osm_garages">Karakana za Magari</string>
+    <string name="osm_garages">Vibanda vya Kuegesha Magari</string>
     <string name="osm_retail">Duka la Rejareja</string>
     <string name="osm_hotel">Hoteli</string>
     <string name="osm_camp_site">Kambi</string>
@@ -107,7 +107,7 @@
     <string name="osm_cockfighting">Mapigano ya Jogoo</string>
     <string name="osm_boxing">Ndondi</string>
     <string name="osm_bmx">BMX</string>
-    <string name="osm_billiards">Bilodi</string>
+    <string name="osm_billiards">Biliadi</string>
     <string name="osm_toys">Duka la Michezo ya Watoto</string>
     <string name="osm_pyrotechnics">Duka la Fataki</string>
     <string name="osm_laundry">Dobi</string>
@@ -115,7 +115,7 @@
     <string name="osm_dry_cleaning">Usafi wa Nguo kwa Kemikali</string>
     <string name="osm_copyshop">Duka la Kunakili Nyaraka</string>
     <string name="osm_chalet">Nyumba ya Mbao ya Likizo</string>
-    <string name="osm_apartment">Ghorofa</string>
+    <string name="osm_apartment">Fleti</string>
     <string name="osm_water_ski">Kuteleza kwa Maji</string>
     <string name="osm_water_polo">Polo ya Majini</string>
     <string name="osm_table_soccer">Soka la Mezani</string>
@@ -131,7 +131,7 @@
     <string name="osm_football">Soka</string>
     <string name="osm_field_hockey">Hoki ya Uwanjani</string>
     <string name="osm_equestrian">Kupanda Farasi</string>
-    <string name="osm_cycling">Baiskeli</string>
+    <string name="osm_cycling">Kuendesha Baiskeli</string>
     <string name="osm_curling">Mchezo wa Curling</string>
     <string name="osm_cricket_nets">Nyavu za Mazoezi ya Kriketi</string>
     <string name="osm_cliff_diving">Kurukia Majini kwenye Mwamba</string>
@@ -139,7 +139,7 @@
     <string name="osm_bobsleigh">Bobslei</string>
     <string name="osm_baseball">Besiboli</string>
     <string name="osm_aikido">Aikido</string>
-    <string name="osm_10pin">Boling</string>
+    <string name="osm_10pin">Bowling ya Pini Kumi</string>
     <string name="osm_weapons">Duka la Silaha</string>
     <string name="osm_pet">Duka la Wanyama Kipenzi</string>
     <string name="osm_money_lender">Mkopeshaji Pesa</string>
@@ -154,7 +154,7 @@
     <string name="osm_curtain">Duka la Mapazia</string>
     <string name="osm_antiques">Duka la Vitu vya Kale</string>
     <string name="osm_paint">Duka la Rangi</string>
-    <string name="osm_tattoo">Studio ya Tattoo</string>
+    <string name="osm_tattoo">Studio ya Tatuu</string>
     <string name="osm_nutrition_supplements">Duka la Virutubisho</string>
     <string name="osm_hearing_aids">Duka la Vifaa vya Kusaidia Kusikia</string>
     <string name="osm_cosmetics">Duka la Vipodozi</string>
@@ -256,7 +256,7 @@
     <string name="osm_employment_agency">Wakala wa Ajira</string>
     <string name="osm_educational_institution">Taasisi ya Elimu</string>
     <string name="osm_adoption_agency">Wakala wa Kuasili Watoto</string>
-    <string name="osm_miniature_golf">Golf Ndogo</string>
+    <string name="osm_miniature_golf">Gofu Ndogo</string>
     <string name="osm_building">Jengo</string>
     <string name="osm_winery">Kiwanda cha Mvinyo</string>
     <string name="osm_tiler">Fundi wa Vigae</string>
@@ -291,7 +291,7 @@
     <string name="osm_orienteering">Mchezo wa Kutafuta Njia kwa Ramani</string>
     <string name="osm_netball">Netiboli</string>
     <string name="osm_motor">Duka la Vifaa vya Magari</string>
-    <string name="osm_kitesurfing">Kuteleza kwa Kite Baharini</string>
+    <string name="osm_kitesurfing">Kuteleza Baharini kwa Tiara</string>
     <string name="osm_karting">Mbio za Karti</string>
     <string name="osm_judo">Judo</string>
     <string name="osm_horseshoes">Mchezo wa Viatu vya Farasi</string>
@@ -321,10 +321,10 @@
     <string name="osm_hardware">Duka la Vifaa vya Ujenzi</string>
     <string name="osm_gas">Kituo cha Mafuta</string>
     <string name="osm_energy">Kampuni ya Nishati</string>
-    <string name="osm_doityourself">Duka la Kujitengenezea</string>
+    <string name="osm_doityourself">Duka la Vifaa vya Kujitengenezea</string>
     <string name="osm_bathroom_furnishing">Duka la Samani za Bafuni</string>
     <string name="osm_medical_supply">Duka la Vifaa vya Tiba</string>
-    <string name="osm_variety_store">Duka la Bidhaa Mchanganyiko</string>
+    <string name="osm_variety_store">Duka la Bidhaa za Bei Nafuu</string>
     <string name="osm_second_hand">Duka la Mitumba</string>
     <string name="osm_charity">Duka la Hisani</string>
     <string name="osm_fashion">Duka la Mitindo</string>
@@ -379,7 +379,7 @@
     <string name="osm_horse_racing">Uwanja wa Mbio za Farasi</string>
     <string name="osm_dog_racing">Uwanja wa Mbio za Mbwa</string>
     <string name="osm_climbing">Eneo la Kupanda Miamba</string>
-    <string name="osm_chess">Klabu ya Chess</string>
+    <string name="osm_chess">Klabu ya Sataranji</string>
     <string name="osm_canadian_football">Uwanja wa Mpira wa Miguu wa Kikanada</string>
     <string name="osm_beachvolleyball">Uwanja wa Voliboli ya Ufukweni</string>
     <string name="osm_base">Kituo cha Shughuli</string>
@@ -417,7 +417,7 @@
     <string name="osm_ses_station">Kituo cha Huduma za Dharura</string>
     <string name="osm_lifeguard_place">Kituo cha Waokoaji</string>
     <string name="osm_stonemason">Fundi Mawe</string>
-    <string name="osm_scaffolder">Fundi wa Miunzi</string>
+    <string name="osm_scaffolder">Fundi wa Viunzi</string>
     <string name="osm_sailmaker">Fundi wa Matanga</string>
     <string name="osm_photographic_laboratory">Maabara ya Picha</string>
     <string name="osm_photographer">Mpiga Picha</string>
@@ -428,7 +428,7 @@
     <string name="osm_terrace">Baraza</string>
     <string name="osm_toy_shop">Duka la Vitu vya Kuchezea</string>
     <string name="osm_dive_centre">Kituo cha Kupiga Mbizi</string>
-    <string name="osm_swingerclub">Klabu ya Swinger</string>
+    <string name="osm_swingerclub">Klabu ya Kubadilishana Wapenzi</string>
     <string name="osm_doctors">Kliniki ya Madaktari</string>
     <string name="osm_driving_school">Shule ya Udereva</string>
     <string name="osm_free_flying">Kuruka Bila Injini</string>
@@ -468,7 +468,7 @@
     <string name="osm_artwork_statue">Sanamu</string>
     <string name="osm_artwork_mosaic">Mozaiki</string>
     <string name="osm_artwork_graffiti">Grafiti</string>
-    <string name="osm_artwork_installation">Usakinishaji wa Sanaa</string>
+    <string name="osm_artwork_installation">Kazi ya Sanaa Iliyosimikwa</string>
     <string name="osm_information_guidepost">Kibao cha Kuelekeza Njia</string>
     <string name="osm_information_board">Ubao wa Taarifa</string>
     <string name="osm_information_map">Ubao wa Ramani</string>
@@ -739,7 +739,7 @@
     <string name="contact_support_recording_message">Rekodi ya safari inaonyesha mahali ulipokuwa katika saa moja iliyopita. Kuiambatisha kwenye barua pepe yako kunatusaidia kuelewa tatizo.</string>
     <string name="contact_support_recording_include">Ambatisha rekodi</string>
     <string name="contact_support_recording_exclude">Usiambatishe</string>
-    <string name="menu_advanced_markers_and_routes">Alama na Njia za Juu</string>
+    <string name="menu_advanced_markers_and_routes">Mipangilio ya Juu ya Alama na Njia</string>
     <string name="advanced_markers_and_routes_description">Skrini hii inakuwezesha kuhamisha au kuingiza alama na njia, na kufuta alama na njia zote zilizopo.</string>
     <string name="ui_back_button_title">Rudi</string>
     <string name="behavior_experiences_route_nav_title">Maelezo ya Njia</string>
@@ -761,7 +761,7 @@
     <string name="settings_help_section_beacons_and_pois">Beacon na Matangazo</string>
     <string name="settings_help_section_home_screen_buttons">Vitufe vya Mahali na Uchunguzi</string>
     <string name="help_config_voices_content">Soundscape inaweza kutumia sauti yoyote iliyosakinishwa kwenye simu yako. Ili kuongeza sauti, fungua mipangilio ya simu yako na utafute *Kutoa maandishi kama matamshi*. Ili kuchagua sauti katika Soundscape, fungua menyu na uchague *Mipangilio*, kisha *Sauti*, kisha *Aina za Sauti*.</string>
-    <string name="help_config_voices_content_ios">Soundscape inaweza kutumia sauti yoyote iliyosakinishwa kwenye iPhone yako, isipokuwa sauti za Siri. Sauti za *Enhanced* ndizo zinazosikika vizuri zaidi, lakini lazima uzipakue kwanza. Katika programu ya Mipangilio ya iOS, nenda kwenye Accessibility &gt; Read &amp; Speak &gt; Voices na uchague sauti. Kabla ya iOS 26, *Read &amp; Speak* inaitwa *Spoken Content*. Ili kuchagua sauti katika Soundscape, fungua menyu na uchague *Mipangilio*, kisha *Sauti*, kisha *Aina za Sauti*.</string>
+    <string name="help_config_voices_content_ios">Soundscape inaweza kutumia sauti yoyote iliyosakinishwa kwenye iPhone yako, isipokuwa sauti za Siri. Sauti za *Enhanced* ndizo zinazosikika vizuri zaidi, lakini lazima uzipakue kwanza. Katika programu ya Settings ya iOS, nenda kwenye Accessibility &gt; Read &amp; Speak &gt; Voices na uchague sauti. Kabla ya iOS 26, *Read &amp; Speak* inaitwa *Spoken Content*. Ili kuchagua sauti katika Soundscape, fungua menyu na uchague *Mipangilio*, kisha *Sauti*, kisha *Aina za Sauti*.</string>
     <string name="help_offline_page_title">Kutumia Soundscape Nje ya Mtandao</string>
     <string name="help_offline_description">Kwa kawaida Soundscape inapakua data ya ramani kadiri unavyosogea. Bila muunganisho wa intaneti haiwezi kufanya hivyo. Ili kila kitu kiendelee kufanya kazi, pakua ramani ya nje ya mtandao kabla ya kusafiri.</string>
     <string name="help_offline_limitations_heading">Kupakua ramani ya nje ya mtandao</string>
@@ -864,9 +864,9 @@
     <string name="location_detail_action_preview_hint">kuanza kuiga mahali hapa</string>
     <string name="location_detail_add_waypoint_existing_hint">kuondoa alama hii kwenye njia yako</string>
     <string name="location_detail_add_waypoint_new_hint">kuongeza alama hii kama kituo kwenye njia yako</string>
-    <string name="location_detail_full_screen_hint">kufanya ramani ionekane kwenye skrini nzima</string>
-    <string name="location_detail_exit_full_screen_hint">kutoka kwenye ramani ya skrini nzima</string>
-    <string name="location_detail_full_screen_for_edit_hint">kufanya ramani ionekane kwenye skrini nzima na kuhariri mahali pa alama</string>
+    <string name="location_detail_full_screen_hint">Fanya ramani ionekane kwenye skrini nzima</string>
+    <string name="location_detail_exit_full_screen_hint">Toka kwenye ramani ya skrini nzima</string>
+    <string name="location_detail_full_screen_for_edit_hint">Fanya ramani ionekane kwenye skrini nzima na uhariri mahali pa alama</string>
     <string name="route_detail_action_start_route">Anzisha Njia</string>
     <string name="route_detail_action_stop_route">Simamisha Njia</string>
     <string name="route_detail_action_edit">Hariri Njia</string>
@@ -914,7 +914,7 @@
     <string name="markers_sort_button_sort_by_distance">Umbali</string>
     <string name="markers_sort_button_sort_by_distance_voiceover">Imepangwa kwa umbali</string>
     <string name="markers_no_markers_title">Anza na Alama</string>
-    <string name="markers_no_markers_hint_1">Unda alama kwa ajili ya maeneo unayopenda kwenda, vituo kwenye njia, au mahali popote unapotaka kutajwa. Tumia kitufe cha “Mpya” kilichopo kona ya juu kulia ya skrini kuweka alama mahali ulipo sasa au sehemu ya karibu, au tafuta mahali kwenye skrini ya nyumbani kisha uchague “Hifadhi kama Alama”.</string>
+    <string name="markers_no_markers_hint_1">Unda alama kwa ajili ya maeneo unayopenda kwenda, vituo kwenye njia, au mahali popote unapotaka kutajwa. Tumia kitufe cha “Mpya” kilichopo kona ya juu kulia ya skrini kuweka alama mahali ulipo sasa au sehemu ya karibu, au tafuta mahali kwenye skrini ya mwanzo kisha uchague “Hifadhi kama Alama”.</string>
     <string name="markers_no_markers_hint_2">Jaribu kuweka alama nyumbani kwako, mlangoni pa kazi yako, au sehemu unayopenda zaidi bustanini.</string>
     <string name="markers_edit_screen_title_edit">Hariri Alama</string>
     <string name="markers_generic_name">Alama</string>
@@ -1068,7 +1068,7 @@ Tafadhali endelea kuripoti tatizo lolote, hata liwe dogo kiasi gani, kupitia “
     <string name="osm_gas_station">Kituo cha Mafuta</string>
     <string name="osm_bus_stop_named">Kituo cha Basi: %1$s</string>
     <string name="osm_recycling_bin">Pipa la Kuchakata Taka</string>
-    <string name="osm_water_fountain">Chemchemi ya Maji</string>
+    <string name="osm_water_fountain">Bomba la Maji ya Kunywa</string>
     <string name="osm_sports_field">Uwanja wa Michezo</string>
     <string name="osm_pitch_soccer">Uwanja wa Mpira wa Miguu</string>
     <string name="osm_pitch_american_football">Uwanja wa Mpira wa Miguu wa Kimarekani</string>
@@ -1077,7 +1077,7 @@ Tafadhali endelea kuripoti tatizo lolote, hata liwe dogo kiasi gani, kupitia “
     <string name="osm_pitch_cricket">Uwanja wa Kriketi</string>
     <string name="osm_pitch_rugby">Uwanja wa Raga</string>
     <string name="osm_pitch_field_hockey">Uwanja wa Hoki</string>
-    <string name="osm_pitch_golf">Kijani cha Gofu</string>
+    <string name="osm_pitch_golf">Eneo la Mazoezi ya Gofu</string>
     <string name="osm_pitch_bowls">Uwanja wa Mabakuli kwenye Nyasi</string>
     <string name="osm_pitch_tennis">Uwanja wa Tenisi</string>
     <string name="osm_pitch_basketball">Uwanja wa Mpira wa Kikapu</string>
@@ -1174,7 +1174,7 @@ Tafadhali endelea kuripoti tatizo lolote, hata liwe dogo kiasi gani, kupitia “
     <string name="osm_atm">ATM</string>
     <string name="osm_bus_stop">Kituo cha Basi</string>
     <string name="osm_recycling">Uchakataji</string>
-    <string name="osm_fountain">Chemchemi</string>
+    <string name="osm_fountain">Chemchemi ya Mapambo</string>
     <string name="osm_place_of_worship">Mahali pa Ibada</string>
     <string name="osm_drinking_water">Maji ya Kunywa</string>
     <string name="osm_car_wash">Kuosha Magari</string>
@@ -1197,7 +1197,7 @@ Tafadhali endelea kuripoti tatizo lolote, hata liwe dogo kiasi gani, kupitia “
     <string name="osm_wetland">Ardhioevu</string>
     <string name="osm_mud">Tope</string>
     <string name="osm_access_point">Njia ya Kuingilia</string>
-    <string name="osm_life_ring">Kibuoyo cha Uokoaji</string>
+    <string name="osm_life_ring">Boya la Uokoaji</string>
     <string name="osm_generic_info">Taarifa ya Jumla</string>
     <string name="osm_turntable">Jukwaa la Kuzungusha</string>
     <string name="osm_survey_point">Kigingi cha Upimaji</string>
@@ -1212,7 +1212,7 @@ Tafadhali endelea kuripoti tatizo lolote, hata liwe dogo kiasi gani, kupitia “
     <string name="osm_stadium">Uwanja wa Michezo</string>
     <string name="osm_dam">Bwawa</string>
     <string name="osm_dock">Godi</string>
-    <string name="osm_geyser">Chemchemi ya Maji Moto</string>
+    <string name="osm_geyser">Chemchemi ya Maji Moto Inayoruka</string>
     <string name="osm_bay">Ghuba</string>
     <string name="osm_barracks">Kambi ya Jeshi</string>
     <string name="osm_windmill">Kinu cha Upepo</string>
@@ -1225,7 +1225,7 @@ Tafadhali endelea kuripoti tatizo lolote, hata liwe dogo kiasi gani, kupitia “
     <string name="osm_ice_rink">Uwanja wa Kuteleza kwenye Barafu</string>
     <string name="osm_manor">Jumba la Kifahari</string>
     <string name="osm_city_gate">Lango la Mji</string>
-    <string name="osm_castle">Ngome</string>
+    <string name="osm_castle">Kasri</string>
     <string name="osm_aircraft">Ndege</string>
     <string name="osm_digester">Tangi la Uchakataji Maji Taka</string>
     <string name="osm_sally_port">Mlango wa Siri wa Ngome</string>
@@ -1287,14 +1287,14 @@ Tafadhali endelea kuripoti tatizo lolote, hata liwe dogo kiasi gani, kupitia “
     <string name="osm_log">Gogo</string>
     <string name="osm_jersey_barrier">Kizuizi cha Zege</string>
     <string name="osm_construction_site">Eneo la Ujenzi</string>
-    <string name="osm_ridge">Kilele Kirefu</string>
+    <string name="osm_ridge">Mgongo wa Mlima</string>
     <string name="osm_nuclear_explosion_site">Eneo la Mlipuko wa Nyuklia</string>
     <string name="osm_dyke">Tuta la Kuzuia Maji</string>
     <string name="osm_sump_buster">Kizuizi cha Chini ya Gari</string>
     <string name="osm_rope">Kamba</string>
     <string name="osm_debris">Vifusi</string>
     <string name="osm_road_works">Ukarabati wa Barabara</string>
-    <string name="osm_lock_gate">Lango la Bwawa la Maji</string>
+    <string name="osm_lock_gate">Lango la Mfereji</string>
     <string name="osm_sinkhole">Shimo la Kudidimia</string>
     <string name="osm_range">Uwanja wa Mazoezi ya Kupiga Risasi</string>
     <string name="osm_ambulance_station">Kituo cha Gari la Wagonjwa</string>
@@ -1310,7 +1310,7 @@ Tafadhali endelea kuripoti tatizo lolote, hata liwe dogo kiasi gani, kupitia “
     <string name="osm_neighbourhood">Kitongoji</string>
     <string name="osm_village">Kijiji</string>
     <string name="osm_hamlet">Kijiji Kidogo</string>
-    <string name="osm_recreation_ground">Uwanja wa Michezo</string>
+    <string name="osm_recreation_ground">Kiwanja cha Michezo</string>
     <string name="osm_river">Mto</string>
     <string name="osm_railway">Reli</string>
     <string name="osm_wood">Msitu</string>
@@ -1320,18 +1320,18 @@ Tafadhali endelea kuripoti tatizo lolote, hata liwe dogo kiasi gani, kupitia “
     <string name="osm_events_venue">Ukumbi wa Matukio</string>
     <string name="tour_welcome">Karibu kwenye mafunzo elekezi. Mafunzo haya yatakuongoza kupitia vipengele muhimu vya programu. Unaweza kusitisha mafunzo wakati wowote kwa kugusa Ghairi Mafunzo Elekezi kwenye Menyu Kuu. Tuanze na Sehemu za Karibu. Hukuwezesha kupata sehemu za kuvutia karibu nawe. Kitufe cha Sehemu za Karibu kiko kwenye skrini ya mwanzo, chini kidogo ya Sehemu ya Utafutaji. Gusa sasa ujaribu.</string>
     <string name="tour_select_place">Sehemu za Karibu hupanga sehemu za kuvutia kulingana na aina. Pitia sehemu zilizo kwenye orodha kisha uchague moja.</string>
-    <string name="tour_create_marker_started">Vizuri! Sasa uko kwenye skrini ya Taarifa za Mahali. Kutoka hapa unaweza kuhifadhi mahali hapa kama Alama, pamoja na vitendo vingine. Kwa Soundscape, unaweza kuweka alama kwenye mahali popote panapokujali, kama nyumbani kwako, kituo chako cha basi, au hata mahali ulipo sasa. Jaribu sasa. Hifadhi mahali hapa kama alama kwa kugusa Hifadhi kama Alama.</string>
+    <string name="tour_create_marker_started">Vizuri! Sasa uko kwenye skrini ya Taarifa za Mahali. Kutoka hapa unaweza kuhifadhi mahali hapa kama Alama, pamoja na vitendo vingine. Kwa Soundscape, unaweza kuweka alama kwenye mahali popote palipo muhimu kwako, kama nyumbani kwako, kituo chako cha basi, au hata mahali ulipo sasa. Jaribu sasa. Hifadhi mahali hapa kama alama kwa kugusa Hifadhi kama Alama.</string>
     <string name="tour_create_marker_done">Vizuri! Unapotengeneza alama, unaweza kuhariri jina lake na kuongeza maelezo. Jaribu hilo sasa, na ukiwa tayari gusa Imekamilika.</string>
     <string name="tour_my_location">Kwa kuwa sasa unajua jinsi ya kutumia Alama, hebu tuangalie baadhi ya vipengele vingine. Chini ya skrini kuna vitufe vinne. Tutavijaribu vyote. Kitufe kilicho upande wa kushoto ni Mahali Nilipo. Hueleza mahali ulipo sasa. Jaribu kukigusa sasa.</string>
     <string name="tour_around_me">Kitufe kinachofuata ni Karibu Nami. Hiki hukuambia kilicho karibu katika kila mwelekeo. Gusa Karibu Nami.</string>
     <string name="tour_ahead">Kitufe kinachofuata ni Mbele Yangu. Hiki hukuambia kilicho mbele yako. Gusa Mbele Yangu.</string>
     <string name="tour_nearby_markers">Kitufe cha mwisho ni Alama za Karibu, ambacho hutangaza sehemu zilizohifadhiwa karibu nawe. Gusa Alama za Karibu ujaribu hilo.</string>
     <string name="tour_markers_and_routes">Sasa umefanikiwa kutengeneza alama. Hebu tucheze beacon ya sauti itakayotuongoza hadi mahali hapo. Gusa Alama, chini kidogo ya Sehemu za Karibu.</string>
-    <string name="tour_start_beacon">Sasa uko kwenye skrini ya Alama ambayo huonyesha alama zako zote zilizohifadhiwa. Chagua alama, na skrini ya Taarifa za Mahali itakapoonekana, gusa Anzisha Beacon ya Sauti.</string>
+    <string name="tour_start_beacon">Sasa uko kwenye skrini ya Alama ambayo huorodhesha alama zako zote zilizohifadhiwa. Chagua alama, na skrini ya Taarifa za Mahali itakapofunguka, gusa Anzisha Beacon ya Sauti.</string>
     <string name="tour_beacon_demo">Sasa unaweza kusikia beacon ya sauti. Inachezwa kutoka mwelekeo wa mahali unapoelekea. Unapozungusha simu yako, utasikia beacon ikisogea na sauti yake ikibadilika. Jaribu sasa.</string>
     <string name="tour_beacon_demo_locked">Simu yako ikiwa imefungwa, beacon bado itaendelea kucheza. Ikiwa unatembea au uko ndani ya gari, programu hutumia mwelekeo wa safari yako kucheza beacon ya sauti. Hata hivyo, hata simu ikiwa imefungwa, unaweza kuishikilia kwa usawa mbele yako, kama dira. Kisha beacon hutumia mwelekeo unaoelekeza simu yako. Jaribu sasa.</string>
     <string name="tour_stop_beacon">Ukiwa tayari kusimamisha beacon ya sauti, gusa kitufe cha Simamisha Njia.</string>
-    <string name="tour_finish">Hayo ndiyo mwisho wa mafunzo. Unaweza kuyaendesha tena kutoka kwenye menyu kuu. Tunatumaini utaipata programu hii kuwa na manufaa!</string>
+    <string name="tour_finish">Huo ndio mwisho wa mafunzo. Unaweza kuyaendesha tena kutoka kwenye menyu kuu. Tunatumaini utaipata programu hii kuwa na manufaa!</string>
     <string name="tour_cancel">Mafunzo elekezi yamesitishwa. Ukipenda, unaweza kuyaendesha tena kutoka kwenye menyu kuu.</string>
     <string name="menu_audio_tutorial">Mafunzo elekezi</string>
     <string name="menu_audio_tutorial_cancel">Ghairi mafunzo elekezi</string>
@@ -1339,7 +1339,7 @@ Tafadhali endelea kuripoti tatizo lolote, hata liwe dogo kiasi gani, kupitia “
     <string name="tour_continue_hint">kufunga dirisha ibukizi na kuendelea na mafunzo</string>
     <string name="voice_cmd_help_response">Amri za sauti zinazopatikana:</string>
     <string name="voice_cmd_listening">Inasikiliza…</string>
-    <string name="voice_cmd_not_recognized">Samahani, sikuweza kupata amri %1$s. Amri ya sauti, %2$s, itaonyesha orodha ya amri zinazopatikana.</string>
+    <string name="voice_cmd_not_recognized">Samahani, sikuweza kupata amri %1$s. Amri ya sauti, %2$s, itaorodhesha amri zinazopatikana.</string>
     <string name="voice_cmd_list_routes">Orodhesha njia</string>
     <string name="voice_cmd_routes_list">Njia zinazopatikana ni,</string>
     <string name="voice_cmd_list_markers">Orodhesha alama</string>
@@ -1390,7 +1390,7 @@ Tafadhali endelea kuripoti tatizo lolote, hata liwe dogo kiasi gani, kupitia “
     <string name="first_launch_callouts_message">Soundscape hukusaidia kubaki na ufahamu wa mahali ulipo na unakoelekea kwa kutangaza barabara, makutano ya barabara, na sehemu za kuvutia unapoyakaribia.</string>
     <string name="first_launch_callouts_listen">Sikiliza mfano wa yale ambayo Soundscape inaweza kutangaza katika matembezi yako yajayo</string>
     <string name="first_launch_callouts_listen_accessibility_label">Sikiliza</string>
-    <string name="first_launch_callouts_example_1">Mkahawa</string>
+    <string name="first_launch_callouts_example_1">Kafe</string>
     <string name="first_launch_callouts_example_3">Barabara ya Main Street inaelekea kushoto</string>
     <string name="first_launch_callouts_example_4">Barabara ya Main Street inaelekea kulia</string>
     <string name="first_launch_permissions_title">Ruhusa za Programu</string>
@@ -1400,9 +1400,9 @@ Tafadhali endelea kuripoti tatizo lolote, hata liwe dogo kiasi gani, kupitia “
     <string name="first_launch_permissions_required">Ruhusa hii inahitajika</string>
     <string name="first_launch_permissions_granted">Ruhusa imetolewa</string>
     <string name="first_launch_permissions_not_granted">Bado haijatolewa</string>
-    <string name="first_launch_permissions_denied">Imekataliwa. Gusa ili kuiruhusu kwenye Mipangilio.</string>
+    <string name="first_launch_permissions_denied">Imekataliwa. Gusa ili kuiruhusu kwenye Settings.</string>
     <string name="first_launch_permissions_location_always">iOS itakapouliza kuhusu mahali ulipo, chagua “Allow While Using App”. Baadaye, iOS itauliza kama Soundscape inaweza pia kutumia mahali ulipo wakati hutumii programu. Chagua “Change to Always Allow”, la sivyo Soundscape itaacha kufanya kazi simu yako ikiwa imefungwa.</string>
-    <string name="first_launch_permissions_location_denied">Haijawekwa kuwa “Always”. Gusa ili kufungua Mipangilio, kisha chagua “Location”, chagua “Always” na uwashe “Precise Location”.</string>
+    <string name="first_launch_permissions_location_denied">Haijawekwa kuwa “Always”. Gusa ili kufungua Settings, kisha chagua “Location”, chagua “Always” na uwashe “Precise Location”.</string>
     <string name="permissions_required">Programu hii inahitaji ruhusa za mahali ili iweze kufanya kazi.</string>
     <string name="permissions_button">Badilisha ruhusa katika mipangilio ya programu</string>
     <string name="first_launch_beacon_title">Chagua Beacon ya Sauti</string>
@@ -1516,7 +1516,7 @@ Tafadhali endelea kuripoti tatizo lolote, hata liwe dogo kiasi gani, kupitia “
     <string name="first_launch_permissions_required_for_voice_control">Ruhusa hii si ya lazima, lakini inahitajika ikiwa unataka kutumia amri za sauti kudhibiti programu</string>
     <string name="first_launch_permissions_physical_activity">Shughuli za kimwili</string>
     <string name="first_launch_permissions_physical_activity_disclosure">Inahitajika. Soundscape hutumia kihesabu hatua cha simu yako kujua unapotembea, kwa mfano unaposhuka kwenye gari au unaposimama. Data ya hatua zako hubaki kwenye simu yako.</string>
-    <string name="battery_optimization_title">Matumizi ya Betri Nyuma</string>
+    <string name="battery_optimization_title">Matumizi ya Betri Chinichini</string>
     <string name="battery_optimization_message">Soundscape inahitaji matumizi ya betri yasiyozuiliwa ili kuendelea kutoa maelekezo ya sauti wakati simu yako imefungwa. Tafadhali ruhusu matumizi ya betri yasiyozuiliwa kwenye kidirisha kinachofuata. Ukifunga Soundscape, huduma zote zitasimama na programu haitatumia betri tena.</string>
     <string name="notification_text">Huduma ya mahali ya Soundscape hufanya kazi hata simu ikiwa imefungwa.</string>
     <string name="cancel_search_contentDescription">Ghairi utafutaji</string>
@@ -1571,7 +1571,7 @@ Tafadhali endelea kuripoti tatizo lolote, hata liwe dogo kiasi gani, kupitia “
     <string name="settings_search_results_language_description">Unaweza kuruhusu utafutaji mtandaoni utumie lugha ya kienyeji ya matokeo, au kuulazimisha kurudisha matokeo kwa Kiingereza, Kifaransa au Kijerumani.</string>
     <string name="confect_name_to_via">%1$s hadi %2$s kupitia %3$s</string>
     <string name="confect_name_to">%1$s hadi %2$s</string>
-    <string name="confect_name_joins">%1$s inayounganisha %2$s na %3$s</string>
+    <string name="confect_name_joins">%1$s, kiungo kati ya %2$s na %3$s</string>
     <string name="confect_name_via">%1$s kupitia %2$s</string>
     <string name="confect_name_pavement_next_to">Njia ya miguu karibu na %1$s</string>
     <string name="callouts_audio_beacon_distance">Beacon kwa sasa iko umbali wa %1$s</string>
@@ -1592,14 +1592,14 @@ Tafadhali endelea kuripoti tatizo lolote, hata liwe dogo kiasi gani, kupitia “
     <string name="help_text_assistant_when">Tumia amri za sauti simu yako ikiwa mfukoni au mikono yako ikiwa imejaa. Zinafanya kazi Soundscape ikiwa chinichini na simu yako ikiwa imefungwa. Kuomba tangazo hakufungui programu.\n\nSiri ndiye anayesikiliza, si Soundscape. Kwa hiyo Soundscape haitumii kamwe maikrofoni yako, na vipokea sauti vyako vya Bluetooth vinabaki na sauti ya ubora wa juu.</string>
     <string name="help_text_assistant_how_ios">Kila amri ina umbo lilelile: *“Soundscape”*, kisha kundi, kisha chaguo lako. Kwa mfano, *“Soundscape surroundings around me”*.\n\nUnaweza pia kuacha baada ya kundi, na Siri atakuuliza unataka chaguo lipi. Kwa hiyo kila kundi linafanya kazi kama menyu ya kusemwa. Kuna makundi saba tu ya kukumbuka.</string>
     <string name="help_text_assistant_commands_ios">*“Soundscape surroundings”* — kisha *Mahali Nilipo*, *Karibu Nami*, *Mbele Yangu*, *Alama za Karibu*, *Tangaza Beacon* au *Maelezo ya Beacon*.\n\n*“Soundscape route”* — kisha *Kituo Kinachofuata*, *Kituo Kilichopita*, *Zima Sauti ya Beacon* au *Simamisha*.\n\n*“Soundscape start route”* — kisha jina la mojawapo ya njia zako.\n\n*“Soundscape beacon”* — kisha jina la mojawapo ya alama zako.\n\n*“Soundscape stop beacon”*.\n\n*“Soundscape detail”* — kisha *Kimya*, *Muhimu*, *Rahisi* au *Kwa Kina*. *Kimya* inazima matangazo ya kiotomatiki.\n\n*“Soundscape list”* — kisha *Njia*, *Alama* au *Amri*. *Amri* inakusomea orodha hii.</string>
-    <string name="help_text_assistant_notes_ios">Amri hizi pia huonekana katika programu ya Njia za Mkato na katika programu ya Mipangilio ya iOS chini ya *Siri*. Huko unaweza kuona orodha nzima na kuongeza maneno yako mwenyewe kwa amri yoyote.</string>
+    <string name="help_text_assistant_notes_ios">Amri hizi pia huonekana katika programu ya Shortcuts na katika programu ya Settings ya iOS chini ya *Siri*. Huko unaweza kuona orodha nzima na kuongeza maneno yako mwenyewe kwa amri yoyote.</string>
     <string name="action_route_started">Naanzisha %1$s</string>
     <string name="action_route_stopped">Njia imesimamishwa</string>
     <string name="action_beacon_started">Beacon imewekwa kwenye %1$s</string>
     <string name="action_beacon_stopped">Beacon imesimamishwa</string>
     <string name="action_no_such_route">Sipati njia inayoitwa %1$s</string>
     <string name="action_no_such_marker">Sipati alama inayoitwa %1$s</string>
-    <string name="action_item_not_found">Hiyo haihifadhiwi tena katika Soundscape</string>
+    <string name="action_item_not_found">Hicho hakipo tena kati ya vilivyohifadhiwa katika Soundscape</string>
     <string name="action_no_markers_saved">Hakuna alama zilizohifadhiwa</string>
     <string name="action_no_location">Soundscape bado haijui ulipo</string>
     <string name="action_no_map_data">Soundscape bado inapakia ramani ya eneo lako</string>
@@ -1658,7 +1658,7 @@ Tafadhali endelea kuripoti tatizo lolote, hata liwe dogo kiasi gani, kupitia “
     <string name="markers_sort_action_distance_ascending">kupanga kwa umbali, karibu zaidi kwanza</string>
     <string name="markers_sort_action_distance_descending">kupanga kwa umbali, mbali zaidi kwanza</string>
     <string name="callouts_verbosity">Kiwango cha Matangazo</string>
-    <string name="callouts_verbosity_description">Kiwango cha matangazo hudhibiti kiasi ambacho Soundscape hukueleza unapotembea au kusafiri. Hali ya Kwa Kina hutangaza kila kitu kilicho karibu. Hali ya Rahisi huacha njia ndogo na barabara za huduma, na hujirudia mara chache zaidi. Hali ya Muhimu hutangaza barabara, makutano na vivutio pekee, na unaposafiri kwa gari au basi, barabara kuu na barabara zenye namba pekee, bila vituo vya basi. Hali ya Kimya haitoi matangazo ya kiotomatiki kabisa, lakini beacon, njia na vitufe vya skrini ya mwanzo huendelea kufanya kazi.</string>
+    <string name="callouts_verbosity_description">Kiwango cha matangazo hudhibiti kiasi ambacho Soundscape hukueleza unapotembea au kusafiri. Hali ya Kwa Kina hutangaza kila kitu kilicho karibu. Hali ya Rahisi huacha vijia vidogo na barabara za huduma, na hujirudia mara chache zaidi. Hali ya Muhimu hutangaza barabara, makutano na vivutio pekee, na unaposafiri kwa gari au basi, barabara kuu na barabara zenye namba pekee, bila vituo vya basi. Hali ya Kimya haitoi matangazo ya kiotomatiki kabisa, lakini beacon, njia na vitufe vya skrini ya mwanzo huendelea kufanya kazi.</string>
     <string name="callouts_verbosity_level_silent">Kimya</string>
     <string name="callouts_verbosity_level_quiet">Muhimu</string>
     <string name="callouts_verbosity_level_balanced">Rahisi</string>
