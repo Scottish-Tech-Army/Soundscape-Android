@@ -89,6 +89,8 @@ class RoutePlayer(
                 beaconOnly = true
             )
         }
+        // A mute only lasts for the playback it was made in: a new beacon always starts audible
+        service.unmuteBeacon()
         play()
 
         if (trackDistance) {
@@ -128,6 +130,8 @@ class RoutePlayer(
                     reverse = reverse
                 )
             }
+            // A mute only lasts for the playback it was made in: a new route always starts audible
+            service.unmuteBeacon()
             play()
         }
         startMonitoringLocation()

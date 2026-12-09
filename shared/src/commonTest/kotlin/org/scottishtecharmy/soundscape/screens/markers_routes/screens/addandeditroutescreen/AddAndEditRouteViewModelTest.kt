@@ -120,6 +120,7 @@ private class FakeMediaControllableService : MediaControllableService {
     val speakCalloutCalls = mutableListOf<TrackedCallout?>()
 
     override fun routeMute(): Boolean = false
+    override fun unmuteBeacon() {}
     override fun routeSkipNext(): Boolean = false
     override fun routeSkipPrevious(): Boolean = false
     override fun myLocation() {}

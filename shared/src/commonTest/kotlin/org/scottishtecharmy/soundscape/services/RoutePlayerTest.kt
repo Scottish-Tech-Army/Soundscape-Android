@@ -155,8 +155,13 @@ private class FakeMediaControllableService(
     var destroyBeaconCallCount = 0
     val speakTextCalls = mutableListOf<String>()
     var clearQueueCallCount = 0
+    /** unmuteBeacon and createBeacon calls, in the order they were made. */
+    val beaconEvents = mutableListOf<String>()
 
     override fun routeMute(): Boolean = false
+    override fun unmuteBeacon() {
+        beaconEvents.add("unmute")
+    }
     override fun routeSkipNext(): Boolean = false
     override fun routeSkipPrevious(): Boolean = false
     override fun myLocation() {}
@@ -178,6 +183,7 @@ private class FakeMediaControllableService(
 
     override fun createBeacon(location: LngLatAlt?, headingOnly: Boolean) {
         if (location != null) createBeaconCalls.add(location to headingOnly)
+        beaconEvents.add("create")
     }
 
     override fun destroyBeacon() {
@@ -281,6 +287,34 @@ class RoutePlayerTest {
         assertTrue(state.beaconOnly)
         assertTrue(player.isPlaying())
         assertEquals(listOf(beaconLocation to false), service.createBeaconCalls)
+    }
+
+    // ----- mute -----
+
+    /**
+     * A beacon muted and then stopped must not leave the next one silent: starting a beacon or
+     * a route unmutes before the beacon is created, while moving between waypoints keeps it.
+     */
+    @Test
+    fun newPlayback_unmutesBeforeCreatingTheBeacon_butWaypointMovesDoNot() = runBlocking {
+        val dao = FakeRouteDao()
+        val routeId = dao.createRoute("Loop", listOf(MARKER_A, MARKER_B, MARKER_C))
+        val service = FakeMediaControllableService()
+        val player = RoutePlayer(service, dao)
+
+        player.startBeacon(LngLatAlt(-4.30, 55.90), "Cafe")
+        assertEquals(listOf("unmute", "create"), service.beaconEvents)
+
+        service.beaconEvents.clear()
+        player.startRoute(routeId)
+        waitUntil { service.beaconEvents.size == 2 }
+        assertEquals(listOf("unmute", "create"), service.beaconEvents)
+
+        service.beaconEvents.clear()
+        assertTrue(player.moveToNext(true))
+        waitUntil { service.beaconEvents.isNotEmpty() }
+        delay(100)
+        assertEquals(listOf("create"), service.beaconEvents)
     }
 
     // ----- startRoute -----

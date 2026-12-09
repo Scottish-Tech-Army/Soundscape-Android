@@ -118,6 +118,7 @@ private class FakeService : MediaControllableService {
         return routeCommandsSucceed
     }
 
+    override fun unmuteBeacon() {}
     override fun routeSkipNext(): Boolean {
         calls.add("routeSkipNext")
         return routeCommandsSucceed

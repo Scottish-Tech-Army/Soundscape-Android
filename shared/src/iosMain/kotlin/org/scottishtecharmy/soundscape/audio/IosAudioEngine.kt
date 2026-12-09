@@ -687,6 +687,16 @@ class IosAudioEngine : AudioEngine {
             beaconMuted = !beaconMuted
             beaconMuted
         }
+        applyBeaconMute(newState)
+        return newState
+    }
+
+    override fun setBeaconMute(muted: Boolean) {
+        withActivePlayersLock { beaconMuted = muted }
+        applyBeaconMute(muted)
+    }
+
+    private fun applyBeaconMute(newState: Boolean) {
         dispatch_async(audioQueue) {
             val beacons = withActivePlayersLock {
                 activePlayers.values.filterIsInstance<PlayerEntry.Beacon>()
@@ -695,7 +705,6 @@ class IosAudioEngine : AudioEngine {
                 entry.players.forEach { it.setMuted(newState) }
             }
         }
-        return newState
     }
 
     // --- AudioEngine Interface: Geometry ---

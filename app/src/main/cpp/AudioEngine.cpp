@@ -426,14 +426,18 @@ namespace soundscape {
     }
 
     bool AudioEngine::ToggleBeaconMute() {
-        m_BeaconMute ^= true;
-
         std::lock_guard<std::recursive_mutex> guard(m_BeaconsMutex);
+        bool mute = !m_BeaconMute;
+        SetBeaconMute(mute);
+        return mute;
+    }
+
+    void AudioEngine::SetBeaconMute(bool mute) {
+        std::lock_guard<std::recursive_mutex> guard(m_BeaconsMutex);
+        m_BeaconMute = mute;
         for (const auto &beacon: m_Beacons) {
             beacon->Mute(m_BeaconMute);
         }
-
-        return m_BeaconMute;
     }
 
     void AudioEngine::Eof(long long id) {
@@ -645,6 +649,19 @@ Java_org_scottishtecharmy_soundscape_audio_NativeAudioEngine_toggleNativeBeaconM
         return ae->ToggleBeaconMute();
     }
     return false;
+}
+
+extern "C"
+JNIEXPORT void JNICALL
+Java_org_scottishtecharmy_soundscape_audio_NativeAudioEngine_setNativeBeaconMute(
+        JNIEnv *env MAYBE_UNUSED,
+        jobject thiz MAYBE_UNUSED,
+        jlong engine_handle,
+        jboolean muted) {
+    auto *ae = reinterpret_cast<soundscape::AudioEngine *>(engine_handle);
+    if (ae) {
+        ae->SetBeaconMute(muted);
+    }
 }
 
 extern "C"

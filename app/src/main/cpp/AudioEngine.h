@@ -80,6 +80,7 @@ namespace soundscape {
         void RemoveBeacon(PositionedAudio *beacon);
 
         bool ToggleBeaconMute();
+        void SetBeaconMute(bool mute);
 
         void Eof(long long id);
 

@@ -41,6 +41,7 @@ private class FakeAudioEngine : AudioEngine {
     override fun createBeacon(location: LngLatAlt, headingOnly: Boolean): Long = 0L
     override fun destroyBeacon(beaconHandle: Long) {}
     override fun toggleBeaconMute(): Boolean = false
+    override fun setBeaconMute(muted: Boolean) {}
 
     override fun createTextToSpeech(
         text: String,
@@ -98,6 +99,7 @@ private class FakeMediaControllableService : MediaControllableService {
     var requestAudioFocusCallCount = 0
 
     override fun routeMute(): Boolean = false
+    override fun unmuteBeacon() {}
     override fun routeSkipNext(): Boolean = false
     override fun routeSkipPrevious(): Boolean = false
     override fun myLocation() {}

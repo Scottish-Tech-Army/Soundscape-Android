@@ -53,6 +53,7 @@ class NativeAudioEngine(val service: SoundscapeService? = null) : AudioEngine {
 
     private external fun destroyNativeBeacon(beaconHandle: Long)
     private external fun toggleNativeBeaconMute(engineHandle: Long): Boolean
+    private external fun setNativeBeaconMute(engineHandle: Long, muted: Boolean)
     external fun createNativeTextToSpeech(
         engineHandle: Long,
         mode: Int,
@@ -323,6 +324,14 @@ class NativeAudioEngine(val service: SoundscapeService? = null) : AudioEngine {
             }
         }
         return false
+    }
+
+    override fun setBeaconMute(muted: Boolean) {
+        synchronized(engineMutex) {
+            if (engineHandle != 0L) {
+                setNativeBeaconMute(engineHandle, muted)
+            }
+        }
     }
 
     override fun createTextToSpeech(

@@ -226,6 +226,7 @@ private class FakeMediaControllableService : MediaControllableService {
     var locationDescriptionToReturn = LocationDescription(location = LngLatAlt())
 
     override fun routeMute(): Boolean = true
+    override fun unmuteBeacon() {}
     override fun routeSkipNext(): Boolean = true
     override fun routeSkipPrevious(): Boolean = true
     override fun myLocation() {}
