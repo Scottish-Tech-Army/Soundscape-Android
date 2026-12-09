@@ -1,6 +1,7 @@
 package org.scottishtecharmy.soundscape.services
 
 import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
@@ -34,6 +35,11 @@ class RoutePlayer(
     private var currentMarker = -1
     private val coroutineScope = CoroutineScope(Job())
     private var locationMonitoringJob: Job? = null
+    private var transitionJob: Job? = null
+    // Transitions run one at a time, in the order they were asked for. A cancelled transition
+    // that had already started runs to completion before the next, so the last waypoint chosen
+    // is always the one whose beacon ends up playing.
+    private val transitionDispatcher = Dispatchers.Default.limitedParallelism(1)
 
     // Flow to return current route data
     private val _currentRouteFlow = MutableStateFlow(RoutePlayerState())
@@ -236,6 +242,7 @@ class RoutePlayer(
     }
 
     private fun endPlayback() {
+        transitionJob?.cancel()
         service.destroyBeacon()
         _currentRouteFlow.update {
             it.copy(
@@ -258,12 +265,7 @@ class RoutePlayer(
                     currentMarker++
                     _currentRouteFlow.update { it.copy(currentWaypoint = currentMarker) }
                     if (userInitiated) logPlayback("skipNext")
-
-                    // Creating the beacon audio can block on the audio engine (WAV decode,
-                    // native lock), so it's dispatched off the caller's thread - callers of
-                    // moveToNext() rely on the Boolean return being available immediately.
-                    val waypoint = currentMarker
-                    coroutineScope.launch { createBeaconAtWaypoint(waypoint, userInitiated) }
+                    transitionToWaypoint(currentMarker, userInitiated)
                     return true
                 }
             }
@@ -278,13 +280,24 @@ class RoutePlayer(
                     currentMarker--
                     _currentRouteFlow.update { it.copy(currentWaypoint = currentMarker) }
                     if (userInitiated) logPlayback("skipPrevious")
-                    val waypoint = currentMarker
-                    coroutineScope.launch { createBeaconAtWaypoint(waypoint, userInitiated) }
+                    transitionToWaypoint(currentMarker, userInitiated)
                     return true
                 }
             }
         }
         return false
+    }
+
+    /**
+     * Move the beacon to another waypoint. Creating the beacon audio can block on the audio
+     * engine (WAV decode, native lock), so it's dispatched off the caller's thread - callers of
+     * moveToNext()/moveToPrevious() rely on their Boolean return being available immediately.
+     */
+    private fun transitionToWaypoint(waypoint: Int, userInitiated: Boolean) {
+        transitionJob?.cancel()
+        transitionJob = coroutineScope.launch(transitionDispatcher) {
+            createBeaconAtWaypoint(waypoint, userInitiated)
+        }
     }
 
     fun isPlaying(): Boolean {

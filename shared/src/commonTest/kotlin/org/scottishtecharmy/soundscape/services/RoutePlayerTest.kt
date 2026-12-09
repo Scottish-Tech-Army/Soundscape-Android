@@ -416,6 +416,23 @@ class RoutePlayerTest {
     }
 
     @Test
+    fun rapidSkips_endOnTheLastWaypointChosen() = runBlocking {
+        val dao = FakeRouteDao()
+        val routeId = dao.createRoute("Loop", listOf(MARKER_A, MARKER_B, MARKER_C))
+        val service = FakeMediaControllableService()
+        val player = RoutePlayer(service, dao)
+        player.startRoute(routeId)
+        waitUntil { service.createBeaconCalls.isNotEmpty() }
+
+        player.moveToNext(userInitiated = true)
+        player.moveToNext(userInitiated = true)
+        waitUntil { service.createBeaconCalls.last().first == MARKER_C.getLngLatAlt() }
+        delay(100)
+        assertEquals(MARKER_C.getLngLatAlt(), service.createBeaconCalls.last().first)
+        assertEquals(2, player.currentRouteFlow.value.currentWaypoint)
+    }
+
+    @Test
     fun moveToNext_and_moveToPrevious_withSingleMarkerRoute_returnFalse() = runBlocking {
         val service = FakeMediaControllableService()
         val player = RoutePlayer(service, FakeRouteDao())

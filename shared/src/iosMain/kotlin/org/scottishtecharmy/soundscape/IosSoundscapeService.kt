@@ -176,6 +176,18 @@ class IosSoundscapeService : GeoEngineListener, MediaControllableService, Servic
     private val _beaconFlow = MutableStateFlow(BeaconState())
     override val beaconFlow: StateFlow<BeaconState> = _beaconFlow.asStateFlow()
     private var beaconHandle: Long? = null
+    // Guards beaconHandle, so that two beacon swaps on different threads (e.g. quick
+    // next/previous presses) can't both destroy the same beacon, or both create one and leak it.
+    private val beaconLock = NSLock()
+
+    private inline fun <T> withBeaconLock(block: () -> T): T {
+        beaconLock.lock()
+        try {
+            return block()
+        } finally {
+            beaconLock.unlock()
+        }
+    }
 
     // Street preview state
     private val _streetPreviewFlow = MutableStateFlow(StreetPreviewState(StreetPreviewEnabled.OFF))
@@ -782,16 +794,20 @@ class IosSoundscapeService : GeoEngineListener, MediaControllableService, Servic
 
     override fun createBeacon(location: LngLatAlt?, headingOnly: Boolean) {
         if (location == null) return
-        val oldBeacon = beaconHandle
-        beaconHandle = audioEngine.createBeacon(location, headingOnly)
-        oldBeacon?.let { audioEngine.destroyBeacon(it) }
+        withBeaconLock {
+            val oldBeacon = beaconHandle
+            beaconHandle = audioEngine.createBeacon(location, headingOnly)
+            oldBeacon?.let { audioEngine.destroyBeacon(it) }
+        }
         _beaconFlow.value = _beaconFlow.value.copy(location = location)
         geoEngine.updateBeaconLocation(location)
     }
 
     override fun destroyBeacon() {
-        beaconHandle?.let { audioEngine.destroyBeacon(it) }
-        beaconHandle = null
+        withBeaconLock {
+            beaconHandle?.let { audioEngine.destroyBeacon(it) }
+            beaconHandle = null
+        }
         geoEngine.updateBeaconLocation(null)
         _beaconFlow.value = BeaconState()
     }
