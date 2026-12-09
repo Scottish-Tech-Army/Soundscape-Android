@@ -84,6 +84,19 @@ class BeaconPlayer(
         scheduleAsset(currentAssetName)
     }
 
+    /**
+     * Start the beacon again after the engine has been stopped and restarted (an interruption,
+     * Siri, a route change). Stopping the engine stops its player nodes, and nothing else would
+     * start this one again, so the beacon stayed silent until a new beacon was created. The
+     * node is stopped first to drop whatever was scheduled before; with it stopped there's no
+     * render time to align to, so scheduleAsset() schedules the loop and plays it at once.
+     */
+    fun restart() {
+        if (!isPlaying) return
+        layer.player.stop()
+        scheduleAsset(currentAssetName)
+    }
+
     fun updateForGeometry(
         listenerLatitude: Double,
         listenerLongitude: Double,

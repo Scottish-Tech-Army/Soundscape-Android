@@ -1147,8 +1147,15 @@ class SoundscapeService : MediaSessionService(), GeoEngineListener, MediaControl
                     mapOf("action" to if (muteState) "mute" else "unmute")
                 )
                 // Update the beacon flow with the new mute state
-                _beaconFlow.value = _beaconFlow.value.copy(muteState = muteState)
-                if (muteState) audioEngine.createEarcon(EARCON_HUSH, AudioType.STANDARD)
+                _beaconFlow.update { it.copy(muteState = muteState) }
+                if (muteState) {
+                    audioEngine.createEarcon(EARCON_HUSH, AudioType.STANDARD)
+                } else {
+                    // Without audio focus the engine plays the beacon at volume 0, and after a
+                    // permanent focus loss nothing asks for it again until something speaks or a
+                    // beacon is created. Unmuting is the user asking to hear the beacon, so ask.
+                    requestAudioFocus()
+                }
             }
         }
         return wasPlaying
