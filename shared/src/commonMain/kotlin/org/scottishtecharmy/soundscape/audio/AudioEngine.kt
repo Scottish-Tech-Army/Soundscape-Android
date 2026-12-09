@@ -11,6 +11,7 @@ interface AudioEngine {
     fun createBeacon(location: LngLatAlt, headingOnly: Boolean): Long
     fun destroyBeacon(beaconHandle: Long)
     fun toggleBeaconMute(): Boolean
+    fun setBeaconMute(muted: Boolean)
     fun createTextToSpeech(
         text: String,
         type: AudioType,

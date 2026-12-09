@@ -42,6 +42,7 @@ import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.collectLatest
 import kotlinx.coroutines.flow.flow
+import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.runBlocking
 import kotlinx.coroutines.withContext
@@ -1151,6 +1152,11 @@ class SoundscapeService : MediaSessionService(), GeoEngineListener, MediaControl
             }
         }
         return wasPlaying
+    }
+
+    override fun unmuteBeacon() {
+        audioEngine.setBeaconMute(false)
+        _beaconFlow.update { it.copy(muteState = false) }
     }
 
     /**

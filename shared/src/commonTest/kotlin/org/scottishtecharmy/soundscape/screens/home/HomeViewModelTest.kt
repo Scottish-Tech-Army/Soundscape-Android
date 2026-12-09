@@ -296,6 +296,7 @@ private class FakeMediaControllableService : MediaControllableService {
         return true
     }
 
+    override fun unmuteBeacon() {}
     override fun routeSkipNext(): Boolean {
         routeSkipNextCalled = true
         return true

@@ -924,6 +924,11 @@ class IosSoundscapeService : GeoEngineListener, MediaControllableService, Servic
         return false
     }
 
+    override fun unmuteBeacon() {
+        audioEngine.setBeaconMute(false)
+        _beaconFlow.value = _beaconFlow.value.copy(muteState = false)
+    }
+
     override fun routeSkipNext(): Boolean {
         return routePlayer.moveToNext(true)
     }

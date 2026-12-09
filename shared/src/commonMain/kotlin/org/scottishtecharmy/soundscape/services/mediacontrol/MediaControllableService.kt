@@ -37,6 +37,9 @@ private val DEFAULT_ACTIVE_CALLOUT_FLOW: StateFlow<TourButton?> =
 interface MediaControllableService {
     // Media control target methods
     fun routeMute(): Boolean
+
+    /** Unmute the beacon, so that a newly started beacon or route is never silent. */
+    fun unmuteBeacon()
     fun routeSkipNext(): Boolean
     fun routeSkipPrevious(): Boolean
     fun myLocation()

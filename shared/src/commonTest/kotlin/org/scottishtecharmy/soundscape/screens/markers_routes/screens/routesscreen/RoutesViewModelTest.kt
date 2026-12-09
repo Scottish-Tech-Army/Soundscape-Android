@@ -145,6 +145,7 @@ private class FakeMediaControllableService : MediaControllableService {
     var routeStartByIdCalledWith: Long? = null
 
     override fun routeMute(): Boolean = false
+    override fun unmuteBeacon() {}
     override fun routeSkipNext(): Boolean = false
     override fun routeSkipPrevious(): Boolean = false
     override fun myLocation() {}

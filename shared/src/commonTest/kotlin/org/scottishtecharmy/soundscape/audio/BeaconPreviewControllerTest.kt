@@ -48,6 +48,7 @@ private class PreviewFakeAudioEngine : AudioEngine {
     }
 
     override fun toggleBeaconMute(): Boolean = false
+    override fun setBeaconMute(muted: Boolean) {}
 
     override fun createTextToSpeech(
         text: String,
@@ -101,6 +102,7 @@ private class PreviewFakeMediaControllableService : MediaControllableService {
     val createBeaconCalls = mutableListOf<Pair<LngLatAlt?, Boolean>>()
 
     override fun routeMute(): Boolean = false
+    override fun unmuteBeacon() {}
     override fun routeSkipNext(): Boolean = false
     override fun routeSkipPrevious(): Boolean = false
     override fun myLocation() {}
