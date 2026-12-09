@@ -12,7 +12,7 @@ Read with [`_common.md`](_common.md).
 ## Status of this file
 
 Slovak was AI-only from 2026-08-21 until **2026-12-09**, when a native speaker
-answered the questionnaire (`docs/translation-questions/questions-sk.md`, Q1–Q9).
+answered the first questionnaire (Q1–Q9). The current sheet, `docs/translation-questions/questions-sk.md` (Q1…Q4), asks what is still open.
 Their answers settled the main terms (callout, beacon, snooze, facing), the
 register and the iOS template. The detail level names are still open (Q7).
 Fixes from that round: `/tmp/translation-review/sk-findings.json`, 111 strings,
@@ -107,7 +107,8 @@ Q1–Q6 and Q8 of the first questionnaire were answered 2026-12-09 (above). Stil
 
 1. **Detail levels (SK-T5):** which pair would you use for Simplified / Essential: «Stredný» / «Základný», «Zjednodušený» / «Len to hlavné», or «Bežný» / «Minimálny»? Or your own?
 2. **Callout verb (SK-T1):** with the noun now «oznámenie», should «Soundscape ohlasuje ulice…», *Miesta na ohlasovanie* and *Ohlásiť navádzač* become «oznamuje / Miesta na oznamovanie / Oznámiť navádzač», or is «ohlasovať» fine as a verb?
-3. **Snooze:** «Stíšené» on the button, but the message still says Soundscape «sa automaticky prebudí» (wakes up). Is that mix OK, or should it be «sa automaticky znova zapne»?
+3. **Snooze:** «Stíšené» on the button, but the message still says Soundscape «sa automaticky prebudí» (wakes up). Is that mix OK, or should it be «sa automaticky znova zapne» (and the button «Zapnúť pri odchode»)?
+4. Anything else.
 
 ## Provenance
 
