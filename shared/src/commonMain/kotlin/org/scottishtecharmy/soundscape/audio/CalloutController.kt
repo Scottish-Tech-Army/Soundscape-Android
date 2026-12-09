@@ -73,7 +73,7 @@ class CalloutController(
         }
         return speakCalloutCommon(
             callout, addModeEarcon, audioEngine, lastGeometry, ruler,
-            relativeDirectionMode = geoEngine.relativeDirectionMode(),
+            directionMode = geoEngine.directionMode(),
         )
     }
 

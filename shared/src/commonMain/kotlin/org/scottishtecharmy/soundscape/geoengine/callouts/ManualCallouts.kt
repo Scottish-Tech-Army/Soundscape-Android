@@ -97,7 +97,7 @@ fun buildBeaconMoreInfoCallout(
     localizedStrings: LocalizedStrings?,
     beaconName: String,
     address: LocationDescription?,
-    directionMode: String = PreferenceDefaults.RELATIVE_DIRECTION,
+    directionMode: String = PreferenceDefaults.DIRECTION_MODE,
 ): TrackedCallout? {
     val beacon = userGeometry.currentBeacon ?: return null
 
@@ -106,7 +106,7 @@ fun buildBeaconMoreInfoCallout(
     val distanceString = formatDistanceAndDirection(
         distance, bearing, localizedStrings,
         userHeading = DirectionMode.hearMySurroundingsHeading(directionMode, userGeometry),
-        relativeDirectionMode = directionMode,
+        directionMode = directionMode,
         speed = userGeometry.speed
     )
     val street = address?.description?.takeIf { it.isNotEmpty() }
@@ -273,7 +273,7 @@ fun buildWhatsAroundMeCallout(
     hasValidLocation: Boolean,
     localizedStrings: LocalizedStrings,
     gridState: GridState,
-    directionMode: String = PreferenceDefaults.RELATIVE_DIRECTION,
+    directionMode: String = PreferenceDefaults.DIRECTION_MODE,
 ): TrackedCallout {
 
     var results: MutableList<PositionedString> = mutableListOf()
@@ -351,7 +351,7 @@ fun buildWhatsAroundMeCallout(
                             userHeading = DirectionMode.hearMySurroundingsHeading(
                                 directionMode, userGeometry
                             ),
-                            relativeDirectionMode = directionMode,
+                            directionMode = directionMode,
                             speed = userGeometry.speed
                         )
                     }"
@@ -382,7 +382,7 @@ fun buildAheadOfMeCallout(
     hasValidLocation: Boolean,
     localizedStrings: LocalizedStrings,
     gridState: GridState,
-    directionMode: String = PreferenceDefaults.RELATIVE_DIRECTION,
+    directionMode: String = PreferenceDefaults.DIRECTION_MODE,
 ): TrackedCallout? {
 
     var results: MutableList<PositionedString> = mutableListOf()
@@ -430,7 +430,7 @@ fun buildAheadOfMeCallout(
                             userHeading = DirectionMode.hearMySurroundingsHeading(
                                 directionMode, userGeometry
                             ),
-                            relativeDirectionMode = directionMode,
+                            directionMode = directionMode,
                             speed = userGeometry.speed
                         )
                     }"
@@ -471,7 +471,7 @@ fun buildNearbyMarkersCallout(
     hasValidLocation: Boolean,
     localizedStrings: LocalizedStrings,
     gridState: GridState,
-    directionMode: String = PreferenceDefaults.RELATIVE_DIRECTION,
+    directionMode: String = PreferenceDefaults.DIRECTION_MODE,
 ): TrackedCallout {
 
     var results: MutableList<PositionedString> = mutableListOf()
@@ -509,7 +509,7 @@ fun buildNearbyMarkersCallout(
                                 userHeading = DirectionMode.hearMySurroundingsHeading(
                                     directionMode, userGeometry
                                 ),
-                                relativeDirectionMode = directionMode,
+                                directionMode = directionMode,
                                 speed = userGeometry.speed
                             )
                         }"

@@ -194,14 +194,14 @@ class GeoEngine {
     private lateinit var preferencesProvider: PreferencesProvider
 
     /** The Directions mode setting: how a callout gives the direction to a place - see DirectionMode. */
-    fun relativeDirectionMode(): String =
+    fun directionMode(): String =
         if (::preferencesProvider.isInitialized) {
             preferencesProvider.getString(
-                PreferenceKeys.RELATIVE_DIRECTION,
-                PreferenceDefaults.RELATIVE_DIRECTION
+                PreferenceKeys.DIRECTION_MODE,
+                PreferenceDefaults.DIRECTION_MODE
             )
         } else {
-            PreferenceDefaults.RELATIVE_DIRECTION
+            PreferenceDefaults.DIRECTION_MODE
         }
 
     lateinit var geocoder: SoundscapeGeocoder
@@ -916,7 +916,7 @@ class GeoEngine {
             hasValidLocation = locationProvider.hasValidLocation(),
             localizedStrings = localizedStrings,
             gridState = gridState,
-            directionMode = relativeDirectionMode(),
+            directionMode = directionMode(),
         )
     }
 
@@ -928,7 +928,7 @@ class GeoEngine {
             hasValidLocation = locationProvider.hasValidLocation(),
             localizedStrings = localizedStrings,
             gridState = gridState,
-            directionMode = relativeDirectionMode(),
+            directionMode = directionMode(),
         )
     }
 
@@ -965,7 +965,7 @@ class GeoEngine {
             localizedStrings = localizedStrings,
             beaconName = beaconName,
             address = getOfflineAddress(beacon),
-            directionMode = relativeDirectionMode(),
+            directionMode = directionMode(),
         )
     }
 
@@ -977,7 +977,7 @@ class GeoEngine {
             hasValidLocation = locationProvider.hasValidLocation(),
             localizedStrings = localizedStrings,
             gridState = gridState,
-            directionMode = relativeDirectionMode(),
+            directionMode = directionMode(),
         )
     }
 
@@ -1159,7 +1159,7 @@ private val BOOLEAN_SETTINGS = setOf(
 private val STRING_SETTINGS = setOf(
     PreferenceKeys.CALLOUT_VERBOSITY,
     PreferenceKeys.PLACES_TO_CALL_OUT,
-    PreferenceKeys.RELATIVE_DIRECTION,
+    PreferenceKeys.DIRECTION_MODE,
     PreferenceKeys.BEACON_TYPE,
     PreferenceKeys.MEASUREMENT_UNITS,
     PreferenceKeys.SEARCH_LANGUAGE,
