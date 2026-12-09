@@ -102,12 +102,23 @@ class FormatDistanceTest {
         )
     }
 
-    /** With no Relative Direction chosen, a callout says left/right rather than a clock position. */
+    /** With no Directions mode chosen (Compass points), a callout given the user's heading says
+     * left/right rather than a clock position. */
     @Test
     fun defaultRelativeDirectionIsLeftRight() {
         assertEquals(
             "DistanceMeters[20](20), RelativeLeftRightDirectionLeft()",
             formatDistanceAndDirection(20.0, 270.0, localized, userHeading = 0.0),
+        )
+    }
+
+    @Test
+    fun compassModeWithAHeadingIsLeftRight() {
+        assertEquals(
+            "DistanceMeters[20](20), RelativeLeftRightDirectionLeft()",
+            formatDistanceAndDirection(
+                20.0, 270.0, localized, userHeading = 0.0, relativeDirectionMode = "Compass"
+            ),
         )
     }
 

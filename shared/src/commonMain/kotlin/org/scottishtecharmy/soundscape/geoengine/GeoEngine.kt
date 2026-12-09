@@ -193,7 +193,7 @@ class GeoEngine {
     private lateinit var localizedStrings: LocalizedStrings
     private lateinit var preferencesProvider: PreferencesProvider
 
-    /** The Relative Direction setting: how a callout says where something is relative to you. */
+    /** The Directions mode setting: how a callout gives the direction to a place - see DirectionMode. */
     fun relativeDirectionMode(): String =
         if (::preferencesProvider.isInitialized) {
             preferencesProvider.getString(
@@ -916,6 +916,7 @@ class GeoEngine {
             hasValidLocation = locationProvider.hasValidLocation(),
             localizedStrings = localizedStrings,
             gridState = gridState,
+            directionMode = relativeDirectionMode(),
         )
     }
 
@@ -927,6 +928,7 @@ class GeoEngine {
             hasValidLocation = locationProvider.hasValidLocation(),
             localizedStrings = localizedStrings,
             gridState = gridState,
+            directionMode = relativeDirectionMode(),
         )
     }
 
@@ -963,6 +965,7 @@ class GeoEngine {
             localizedStrings = localizedStrings,
             beaconName = beaconName,
             address = getOfflineAddress(beacon),
+            directionMode = relativeDirectionMode(),
         )
     }
 
@@ -974,6 +977,7 @@ class GeoEngine {
             hasValidLocation = locationProvider.hasValidLocation(),
             localizedStrings = localizedStrings,
             gridState = gridState,
+            directionMode = relativeDirectionMode(),
         )
     }
 

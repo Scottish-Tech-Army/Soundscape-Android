@@ -54,6 +54,7 @@ import org.scottishtecharmy.soundscape.screens.onboarding.language.getSystemLoca
 import org.scottishtecharmy.soundscape.screens.onboarding.language.indexOfBestLanguageMatch
 import org.scottishtecharmy.soundscape.screens.onboarding.language.supportedLanguages as appSupportedLanguages
 import org.scottishtecharmy.soundscape.geoengine.utils.PoiRankStrategy
+import org.scottishtecharmy.soundscape.geoengine.DirectionMode
 import org.scottishtecharmy.soundscape.platform.isDebugBuild
 import org.scottishtecharmy.soundscape.preferences.PreferenceDefaults
 import org.scottishtecharmy.soundscape.preferences.PreferenceKeys
@@ -106,6 +107,7 @@ import org.scottishtecharmy.soundscape.resources.settings_explanation
 import org.scottishtecharmy.soundscape.resources.settings_media_controls_audio_menu
 import org.scottishtecharmy.soundscape.resources.settings_media_controls_original
 import org.scottishtecharmy.soundscape.resources.settings_relative_directions_clockface
+import org.scottishtecharmy.soundscape.resources.settings_relative_directions_compass
 import org.scottishtecharmy.soundscape.resources.settings_relative_directions_degrees
 import org.scottishtecharmy.soundscape.resources.settings_relative_directions_description
 import org.scottishtecharmy.soundscape.resources.settings_relative_directions_left_right
@@ -229,11 +231,17 @@ fun SharedSettingsScreen(
 
     // Value/description lists for shared list preferences
     val relativeDirectionDescriptions = listOf(
+        stringResource(Res.string.settings_relative_directions_compass),
         stringResource(Res.string.settings_relative_directions_clockface),
         stringResource(Res.string.settings_relative_directions_degrees),
         stringResource(Res.string.settings_relative_directions_left_right),
     )
-    val relativeDirectionValues = listOf("ClockFace", "Degrees", "LeftRight")
+    val relativeDirectionValues = listOf(
+        DirectionMode.COMPASS,
+        DirectionMode.CLOCK_FACE,
+        DirectionMode.DEGREES,
+        DirectionMode.LEFT_RIGHT,
+    )
 
     // In CalloutVerbosity.entries order, which is the order of the slider: quietest left
     val verbosityNames = listOf(

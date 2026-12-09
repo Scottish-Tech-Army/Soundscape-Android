@@ -19,8 +19,8 @@ import org.scottishtecharmy.soundscape.preferences.PreferenceDefaults
  * @param audioEngine The audio engine to play through
  * @param lastGeometry The most recent user geometry (for distance/heading calculations)
  * @param ruler A CheapRuler instance for distance calculations
- * @param relativeDirectionMode How to say where something is relative to the user: the Relative
- *   Direction setting's value (ClockFace, Degrees or LeftRight)
+ * @param relativeDirectionMode How to say where something is relative to the user: the Directions
+ *   mode setting's value - see DirectionMode. Compass gives left/right here.
  * @return The handle of the last queued TTS item, or 0 if nothing was queued
  */
 fun speakCalloutCommon(

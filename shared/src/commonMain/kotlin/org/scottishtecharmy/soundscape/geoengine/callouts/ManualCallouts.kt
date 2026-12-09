@@ -5,6 +5,7 @@ import kotlinx.coroutines.runBlocking
 import kotlinx.coroutines.withContext
 import org.scottishtecharmy.soundscape.audio.AudioType
 import org.scottishtecharmy.soundscape.audio.Earcons
+import org.scottishtecharmy.soundscape.geoengine.DirectionMode
 import org.scottishtecharmy.soundscape.geoengine.GridState
 import org.scottishtecharmy.soundscape.geoengine.PositionedString
 import org.scottishtecharmy.soundscape.geoengine.TreeId
@@ -20,6 +21,7 @@ import org.scottishtecharmy.soundscape.geoengine.utils.getDistanceToFeature
 import org.scottishtecharmy.soundscape.geoengine.utils.getFovTriangle
 import org.scottishtecharmy.soundscape.geoengine.utils.getRelativeDirectionsPolygons
 import org.scottishtecharmy.soundscape.geoengine.utils.getTriangleForDirection
+import org.scottishtecharmy.soundscape.preferences.PreferenceDefaults
 import org.scottishtecharmy.soundscape.geojsonparser.geojson.Feature
 import org.scottishtecharmy.soundscape.i18n.LocalizedStrings
 import org.scottishtecharmy.soundscape.i18n.StringKey
@@ -95,13 +97,17 @@ fun buildBeaconMoreInfoCallout(
     localizedStrings: LocalizedStrings?,
     beaconName: String,
     address: LocationDescription?,
+    directionMode: String = PreferenceDefaults.RELATIVE_DIRECTION,
 ): TrackedCallout? {
     val beacon = userGeometry.currentBeacon ?: return null
 
     val distance = userGeometry.ruler.distance(userGeometry.location, beacon)
     val bearing = userGeometry.ruler.bearing(userGeometry.location, beacon)
     val distanceString = formatDistanceAndDirection(
-        distance, bearing, localizedStrings, speed = userGeometry.speed
+        distance, bearing, localizedStrings,
+        userHeading = DirectionMode.hearMySurroundingsHeading(directionMode, userGeometry),
+        relativeDirectionMode = directionMode,
+        speed = userGeometry.speed
     )
     val street = address?.description?.takeIf { it.isNotEmpty() }
         ?: address?.name?.takeIf { it.isNotEmpty() }
@@ -267,6 +273,7 @@ fun buildWhatsAroundMeCallout(
     hasValidLocation: Boolean,
     localizedStrings: LocalizedStrings,
     gridState: GridState,
+    directionMode: String = PreferenceDefaults.RELATIVE_DIRECTION,
 ): TrackedCallout {
 
     var results: MutableList<PositionedString> = mutableListOf()
@@ -341,6 +348,10 @@ fun buildWhatsAroundMeCallout(
                             poiLocation.distance,
                             poiLocation.heading,
                             localizedStrings,
+                            userHeading = DirectionMode.hearMySurroundingsHeading(
+                                directionMode, userGeometry
+                            ),
+                            relativeDirectionMode = directionMode,
                             speed = userGeometry.speed
                         )
                     }"
@@ -371,6 +382,7 @@ fun buildAheadOfMeCallout(
     hasValidLocation: Boolean,
     localizedStrings: LocalizedStrings,
     gridState: GridState,
+    directionMode: String = PreferenceDefaults.RELATIVE_DIRECTION,
 ): TrackedCallout? {
 
     var results: MutableList<PositionedString> = mutableListOf()
@@ -415,6 +427,10 @@ fun buildAheadOfMeCallout(
                             poiLocation.distance,
                             poiLocation.heading,
                             localizedStrings,
+                            userHeading = DirectionMode.hearMySurroundingsHeading(
+                                directionMode, userGeometry
+                            ),
+                            relativeDirectionMode = directionMode,
                             speed = userGeometry.speed
                         )
                     }"
@@ -455,6 +471,7 @@ fun buildNearbyMarkersCallout(
     hasValidLocation: Boolean,
     localizedStrings: LocalizedStrings,
     gridState: GridState,
+    directionMode: String = PreferenceDefaults.RELATIVE_DIRECTION,
 ): TrackedCallout {
 
     var results: MutableList<PositionedString> = mutableListOf()
@@ -489,6 +506,10 @@ fun buildNearbyMarkersCallout(
                                 markerLocation.distance,
                                 markerLocation.heading,
                                 localizedStrings,
+                                userHeading = DirectionMode.hearMySurroundingsHeading(
+                                    directionMode, userGeometry
+                                ),
+                                relativeDirectionMode = directionMode,
                                 speed = userGeometry.speed
                             )
                         }"
