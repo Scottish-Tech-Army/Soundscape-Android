@@ -12,7 +12,7 @@ permalink: /users/help-markers.html
 
 Značka je miesto, ktoré máte uložené. Môže to byť akékoľvek miesto, ktoré je pre vás dôležité: váš domov, autobusová zastávka, vchod do budovy alebo priechod.
 
-Soundscape ohlasuje vaše značky, keď ich míňate. Na značku môžete nastaviť zvukový maják, pridať ju do trasy alebo si najbližšie značky vypočuť tlačidlom *Značky v okolí*.
+Soundscape ohlasuje vaše značky, keď ich míňate. Na značku môžete nastaviť zvukový navádzač, pridať ju do trasy alebo si najbližšie značky vypočuť tlačidlom *Značky v okolí*.
 
 ## Vytváranie značiek
 

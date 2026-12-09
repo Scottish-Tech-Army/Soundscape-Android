@@ -42,7 +42,7 @@ Quando sei a circa 12 metri, Soundscape te lo dice e rimuove l'audiofaro. Il tel
 Con il telefono in tasca o in borsa, Soundscape ricava la direzione in cui guardi dalla tua direzione di marcia. Quando ti fermi non può più saperlo, quindi l'audiofaro suona come se dessi le spalle al luogo. Riprendi a camminare, oppure punta la parte superiore del telefono nella direzione in cui guardi. Se il telefono è bloccato, o Soundscape non è sullo schermo, tieni anche il telefono in piano.
 
 ### Perché a un incrocio sento due volte il nome di una strada?
-Soundscape nomina ogni strada che esce dall'incrocio, dalla direzione in cui va. Una strada che attraversa la tua va sia a sinistra sia a destra, quindi senti il suo nome due volte. Se senti solo una sinistra e una destra, la tua strada finisce davanti a te.
+Soundscape nomina ogni strada che esce dall'incrocio, dalla direzione in cui va. Una strada che attraversa la tua va sia a sinistra sia a destra, quindi senti il suo nome due volte. Se senti solo una strada a sinistra e una a destra, la tua strada finisce davanti a te.
 
 ### Perché Soundscape non comunica ogni attività commerciale che incontro?
 Soundscape prende i suoi luoghi da OpenStreetMap, una mappa creata da volontari. Se un'attività manca da quella mappa, Soundscape non può annunciarla. Soundscape limita anche le notifiche, perché tu non ne senta troppe. Per sentirne di più, imposta *Dettaglio delle notifiche* su *Dettagliato* e controlla *Luoghi da annunciare*.

@@ -22,7 +22,7 @@ Hnapparnir fjórir neðst á heimaskjánum lýsa umhverfi þínu hvenær sem þ�
 
 ## Hljóðviti
 
-Hljóðviti er hljóð sem berst úr átt að stað sem þú velur. Hann sýnir þér hvar staðurinn er og þú ákveður hvernig þú kemst þangað. Sjá hjálparsíðuna *Hljóðviti*.
+Hljóðviti er hljóð sem berst úr átt staðarins sem þú velur. Hann sýnir þér hvar staðurinn er og þú ákveður hvernig þú kemst þangað. Sjá hjálparsíðuna *Hljóðviti*.
 
 ## Í hvaða átt þú snýrð
 

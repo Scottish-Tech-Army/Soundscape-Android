@@ -29,7 +29,7 @@ Ne. Dok hodate, Soundscape koristi vaš smjer kretanja. Zato telefon može ostat
 Da. Upišite adresu u traku za pretraživanje na početnom zaslonu i odaberite je u rezultatima. Zatim odaberite *Postavi zvučni svjetionik*. Da biste adresu sačuvali za sljedeći put, odaberite *Spremi kao oznaku*.
 
 ### Kako izvući najviše iz zvučnog svjetionika?
-Zamislite svjetionik kao svjetionik za svoje uši. Pokazuje gdje je mjesto zračnom linijom, a ne put do njega. I dalje sami birate kako ćete zaobići zgrade i prijeći ceste.
+Zamislite zvučni svjetionik kao pravi svjetionik, ali za uši. Pokazuje gdje je mjesto zračnom linijom, a ne put do njega. I dalje sami birate kako ćete zaobići zgrade i prijeći ceste.
 
 Svjetionik mijenja zvuk kad gledate prema mjestu. Da biste pronašli taj zvuk, držite telefon vodoravno i polako se okrećite.
 

@@ -42,7 +42,7 @@ Quand vous êtes à environ 12 mètres, Soundscape vous le dit et retire la bali
 Quand votre téléphone est dans une poche ou un sac, Soundscape déduit votre orientation de votre direction de déplacement. Quand vous vous arrêtez, il ne peut plus la connaître. La balise sonne alors comme si vous tourniez le dos au lieu. Remettez-vous en marche, ou pointez le haut de votre téléphone dans la direction à laquelle vous faites face. Si votre téléphone est verrouillé, ou si Soundscape n’est pas à l’écran, tenez aussi votre téléphone à plat.
 
 ### Pourquoi est-ce que j’entends deux fois le nom d’une rue à une intersection?
-Soundscape nomme chaque voie qui part de l’intersection, depuis la direction où elle va. Une rue qui croise la vôtre part à gauche et à droite. Vous entendez donc son nom deux fois. Si vous n’entendez qu’une gauche et une droite, votre rue se termine devant vous.
+Soundscape nomme chaque voie qui part de l’intersection, depuis la direction où elle va. Une rue qui croise la vôtre part à gauche et à droite. Vous entendez donc son nom deux fois. Si vous n’entendez qu’une voie à gauche et une voie à droite, votre rue se termine devant vous.
 
 ### Pourquoi Soundscape n’annonce-t-il pas chaque commerce devant lequel je passe?
 Soundscape tire ses lieux d’OpenStreetMap, une carte construite par des bénévoles. Si un commerce manque sur cette carte, Soundscape ne peut pas l’annoncer. Soundscape limite aussi les annonces pour que vous n’en entendiez pas trop. Pour en entendre plus, réglez *Détail des annonces* sur *Détaillé* et vérifiez *Lieux à annoncer*.

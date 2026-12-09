@@ -22,7 +22,7 @@ I quattro pulsanti in basso nella schermata iniziale descrivono ciò che ti circ
 
 ## Audiofaro
 
-Un audiofaro è un suono che proviene dalla direzione di un luogo scelto da te. Ti mostra dove si trova il luogo, e sei tu a decidere come arrivarci. Consulta la pagina della guida *Audiofaro*.
+Un audiofaro è un suono che proviene dalla direzione di un luogo scelto da te. Ti indica dove si trova il luogo, e sei tu a decidere come arrivarci. Consulta la pagina della guida *Audiofaro*.
 
 ## In che direzione guardi
 

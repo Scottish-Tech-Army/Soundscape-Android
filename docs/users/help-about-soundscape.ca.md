@@ -12,7 +12,7 @@ permalink: /users/help-about-soundscape.html
 
 Soundscape utilitza tecnologia innovadora basada en l'àudio per ajudar les persones a desenvolupar una consciència més rica del seu entorn. Això fa que les persones tinguin més confiança i puguin moure's de manera autònoma.
 
-Soundscape depèn d'aquestes excel·lents biblioteques i dades de tercers. Feu clic als enllaços per veure'n les llicències:
+Soundscape depèn d'aquestes excel·lents biblioteques i dades de tercers. Fes clic als enllaços per veure'n les llicències:
 
 [©Col·laboradors d'OpenStreetMap](https://www.openstreetmap.org/copyright) proporcionen totes les dades geogràfiques per a la cartografia i l'àudio utilitzats a Soundscape.
 

@@ -13,7 +13,7 @@ permalink: /users/help-frequently-asked-questions.html
 ## Despre Soundscape
 
 ### Când ar trebui să folosesc Soundscape?
-Folosește Soundscape ori de câte ori ești în oraș. Rulează în fundal și îți spune pe ce străzi ești și pe lângă ce locuri treci. Te poate ajuta și cu o singură sarcină, de exemplu să urmărești un loc spre care mergi.
+Folosește Soundscape ori de câte ori ieși din casă. Rulează în fundal și îți spune pe ce străzi ești și pe lângă ce locuri treci. Te poate ajuta și cu o singură sarcină, de exemplu să urmărești un loc spre care mergi.
 
 ### Cum se deosebește Soundscape de alte aplicații de hărți?
 Majoritatea aplicațiilor de hărți dau indicații pas cu pas. Soundscape îți spune ce este în jurul tău și redă o baliză din direcția destinației tale. Tu alegi drumul.

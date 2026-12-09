@@ -14,13 +14,13 @@ Soundscape kasutab uuenduslikku helipõhist tehnoloogiat, mis aitab inimestel om
 
 Soundscape tugineb nendele suurepärastele kolmandate osapoolte teekidele ja andmetele. Klõpsa linkidel, et vaadata nende litsentse:
 
-[©OpenStreetMap contributors](https://www.openstreetmap.org/copyright) pakuvad kõiki geoandmeid, mida Soundscape kaartide ja heli jaoks kasutab.
+[©OpenStreetMapi kaastöötajad](https://www.openstreetmap.org/copyright) pakuvad kõiki geoandmeid, mida Soundscape kaartide ja heli jaoks kasutab.
 
 [©OpenMapTiles](https://github.com/openmaptiles/openmaptiles/blob/master/LICENSE.md) abil genereeritakse meie kasutatavad kaardiplaadid.
 
-[Steam Audio library ©Valve Corporation](https://github.com/ValveSoftware/steam-audio) abil genereeritakse 3D-heli ning see on kasutamiseks saadaval [Apache 2.0 litsentsi](https://github.com/ValveSoftware/steam-audio/blob/master/LICENSE.md) alusel.
+[Steam Audio teek ©Valve Corporation](https://github.com/ValveSoftware/steam-audio) abil genereeritakse 3D-heli ning see on kasutamiseks saadaval [Apache 2.0 litsentsi](https://github.com/ValveSoftware/steam-audio/blob/master/LICENSE.md) alusel.
 
-[Oboe library ©The Android Open Source Project](https://github.com/google/oboe) abil esitatakse heli väikese latentsusega ning see on kasutamiseks saadaval [Apache 2.0 litsentsi](https://github.com/google/oboe/blob/main/LICENSE) alusel.
+[Oboe teek ©The Android Open Source Project](https://github.com/google/oboe) abil esitatakse heli väikese latentsusega ning see on kasutamiseks saadaval [Apache 2.0 litsentsi](https://github.com/google/oboe/blob/main/LICENSE) alusel.
 
 [Algne Soundscape'i rakendus ©Microsoft Corporation](https://github.com/microsoft/soundscape) andis helimajaka helid ja paljud tõlked ning see on kasutamiseks saadaval [MIT litsentsi](https://github.com/microsoft/soundscape/blob/main/LICENSE.txt) alusel.
 

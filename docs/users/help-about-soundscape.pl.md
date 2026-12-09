@@ -14,13 +14,13 @@ Soundscape wykorzystuje innowacyjną technologię opartą na dźwięku, aby pom�
 
 Soundscape opiera się na tych znakomitych bibliotekach i danych stron trzecich. Kliknij linki, aby zobaczyć ich licencje:
 
-[©OpenStreetMap contributors](https://www.openstreetmap.org/copyright) dostarczają wszystkie dane geograficzne wykorzystywane do mapowania i generowania dźwięku w Soundscape.
+[© autorzy OpenStreetMap](https://www.openstreetmap.org/copyright) dostarczają wszystkie dane geograficzne wykorzystywane do mapowania i generowania dźwięku w Soundscape.
 
 [©OpenMapTiles](https://github.com/openmaptiles/openmaptiles/blob/master/LICENSE.md) jest używany do generowania kafelków mapy, których używamy.
 
-[Steam Audio library ©Valve Corporation](https://github.com/ValveSoftware/steam-audio) służy do generowania dźwięku 3D i jest udostępniona do użytku na warunkach [licencji Apache 2.0](https://github.com/ValveSoftware/steam-audio/blob/master/LICENSE.md).
+[Biblioteka Steam Audio ©Valve Corporation](https://github.com/ValveSoftware/steam-audio) służy do generowania dźwięku 3D i jest udostępniona do użytku na warunkach [licencji Apache 2.0](https://github.com/ValveSoftware/steam-audio/blob/master/LICENSE.md).
 
-[Oboe library ©The Android Open Source Project](https://github.com/google/oboe) służy do odtwarzania dźwięku z niskim opóźnieniem i jest udostępniona do użytku na warunkach [licencji Apache 2.0](https://github.com/google/oboe/blob/main/LICENSE).
+[Biblioteka Oboe ©The Android Open Source Project](https://github.com/google/oboe) służy do odtwarzania dźwięku z niskim opóźnieniem i jest udostępniona do użytku na warunkach [licencji Apache 2.0](https://github.com/google/oboe/blob/main/LICENSE).
 
 [Oryginalna aplikacja Soundscape ©Microsoft Corporation](https://github.com/microsoft/soundscape) dostarczyła dźwięki naprowadzające i wiele tłumaczeń i jest udostępniona do użytku na warunkach [licencji MIT](https://github.com/microsoft/soundscape/blob/main/LICENSE.txt).
 

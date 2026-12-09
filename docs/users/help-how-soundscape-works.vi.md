@@ -26,7 +26,7 @@ Bốn nút ở cuối màn hình chính mô tả xung quanh bạn bất cứ khi
 
 ## Bạn đang quay mặt về hướng nào
 
-Khi bạn đi bộ, Soundscape dùng hướng di chuyển của bạn. Vì vậy điện thoại có thể nằm trong túi quần hoặc túi xách. Khi bạn đứng yên, hãy hướng cạnh trên của điện thoại về phía bạn đang quay mặt. Khi đó Soundscape dùng điện thoại làm la bàn. Nếu điện thoại đang khóa, hoặc Soundscape không hiện trên màn hình, hãy giữ thêm điện thoại nằm ngang.
+Khi bạn đi bộ, Soundscape dùng hướng di chuyển của bạn. Vì vậy điện thoại có thể nằm trong túi quần hoặc túi xách. Khi bạn đứng yên, hãy hướng cạnh trên của điện thoại về phía bạn đang quay mặt. Khi đó Soundscape dùng điện thoại làm la bàn. Nếu điện thoại đang khóa, hoặc Soundscape không hiện trên màn hình, hãy đồng thời giữ điện thoại nằm phẳng.
 
 ## Tai nghe
 

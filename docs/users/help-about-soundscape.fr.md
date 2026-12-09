@@ -14,13 +14,13 @@ Soundscape utilise une technologie audio innovante pour aider les gens à mieux 
 
 Soundscape s’appuie sur ces excellentes bibliothèques et données tierces. Cliquez sur les liens pour consulter leurs licences :
 
-[©OpenStreetMap contributors](https://www.openstreetmap.org/copyright) fournissent toutes les données géographiques utilisées pour la cartographie et l’audio dans Soundscape.
+[© les contributeurs d’OpenStreetMap](https://www.openstreetmap.org/copyright) fournissent toutes les données géographiques utilisées pour la cartographie et l’audio dans Soundscape.
 
 [©OpenMapTiles](https://github.com/openmaptiles/openmaptiles/blob/master/LICENSE.md) est utilisé pour générer les tuiles cartographiques que nous utilisons.
 
-[Steam Audio library ©Valve Corporation](https://github.com/ValveSoftware/steam-audio) est utilisé pour générer l’audio 3D et est mis à disposition sous la licence [Apache 2.0](https://github.com/ValveSoftware/steam-audio/blob/master/LICENSE.md).
+[Bibliothèque Steam Audio ©Valve Corporation](https://github.com/ValveSoftware/steam-audio) est utilisée pour générer l’audio 3D et est mise à disposition sous la licence [Apache 2.0](https://github.com/ValveSoftware/steam-audio/blob/master/LICENSE.md).
 
-[Oboe library ©The Android Open Source Project](https://github.com/google/oboe) est utilisé pour lire l’audio avec une faible latence et est mis à disposition sous la licence [Apache 2.0](https://github.com/google/oboe/blob/main/LICENSE).
+[Bibliothèque Oboe ©The Android Open Source Project](https://github.com/google/oboe) est utilisée pour lire l’audio avec une faible latence et est mise à disposition sous la licence [Apache 2.0](https://github.com/google/oboe/blob/main/LICENSE).
 
 [L’application Soundscape d’origine ©Microsoft Corporation](https://github.com/microsoft/soundscape) a fourni les sons de la balise sonore et de nombreuses traductions, et est mise à disposition sous la licence [MIT](https://github.com/microsoft/soundscape/blob/main/LICENSE.txt).
 

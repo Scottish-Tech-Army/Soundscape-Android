@@ -1,5 +1,5 @@
 ---
-title: Câu hỏi Thường gặp
+title: Câu hỏi thường gặp
 layout: page
 parent: "Sử dụng Soundscape"
 has_toc: false
@@ -8,7 +8,7 @@ lang: vi
 permalink: /users/help-frequently-asked-questions.html
 ---
 
-# Câu hỏi Thường gặp
+# Câu hỏi thường gặp
 
 ## Giới thiệu về Soundscape
 
@@ -42,7 +42,7 @@ Khi bạn còn cách khoảng 12 mét, Soundscape báo cho bạn và gỡ đèn 
 Khi điện thoại nằm trong túi quần hoặc túi xách, Soundscape suy ra bạn đang quay mặt về hướng nào từ hướng di chuyển của bạn. Khi bạn dừng lại, nó không còn biết được nữa, nên đèn hiệu phát như thể bạn đang quay lưng về phía địa điểm. Hãy đi tiếp, hoặc hướng cạnh trên của điện thoại về phía bạn đang quay mặt. Nếu điện thoại đang khóa, hoặc Soundscape không hiện trên màn hình, hãy giữ thêm điện thoại nằm ngang.
 
 ### Vì sao tôi nghe tên một con đường hai lần ở giao lộ?
-Soundscape nêu tên từng con đường đi ra từ giao lộ, từ hướng con đường đó đi. Con đường cắt ngang đường của bạn đi cả sang trái lẫn sang phải, nên bạn nghe tên nó hai lần. Nếu bạn chỉ nghe một bên trái và một bên phải thì đường của bạn kết thúc ở phía trước.
+Soundscape nêu tên từng con đường đi ra từ giao lộ, từ hướng con đường đó đi. Con đường cắt ngang đường của bạn đi cả sang trái lẫn sang phải, nên bạn nghe tên nó hai lần. Nếu bạn chỉ nghe một đường bên trái và một đường bên phải thì đường của bạn kết thúc ở phía trước.
 
 ### Tại sao Soundscape không thông báo mọi cửa hàng mà tôi đi ngang qua?
 Soundscape lấy địa điểm từ OpenStreetMap, một bản đồ do các tình nguyện viên xây dựng. Nếu một cơ sở kinh doanh không có trên bản đồ đó, Soundscape không thể thông báo nó. Soundscape cũng giới hạn số thông báo để bạn không phải nghe quá nhiều. Để nghe nhiều hơn, hãy đặt *Mức chi tiết thông báo* thành *Chi tiết* và kiểm tra *Địa điểm cần thông báo*.

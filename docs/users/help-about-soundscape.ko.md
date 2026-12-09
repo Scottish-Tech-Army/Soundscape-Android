@@ -18,9 +18,9 @@ Soundscape는 이 훌륭한 타사 라이브러리와 데이터를 기반으로 
 
 [©OpenMapTiles](https://github.com/openmaptiles/openmaptiles/blob/master/LICENSE.md)는 저희가 사용하는 지도 타일을 생성하는 데 사용됩니다.
 
-[Steam Audio library ©Valve Corporation](https://github.com/ValveSoftware/steam-audio)는 3D 오디오를 생성하는 데 사용되며, [Apache 2.0 license](https://github.com/ValveSoftware/steam-audio/blob/master/LICENSE.md)에 따라 사용할 수 있습니다.
+[Steam Audio 라이브러리 ©Valve Corporation](https://github.com/ValveSoftware/steam-audio)는 3D 오디오를 생성하는 데 사용되며, [Apache 2.0 라이선스](https://github.com/ValveSoftware/steam-audio/blob/master/LICENSE.md)에 따라 사용할 수 있습니다.
 
-[Oboe library ©The Android Open Source Project](https://github.com/google/oboe)는 낮은 지연 시간으로 오디오를 재생하는 데 사용되며, [Apache 2.0 license](https://github.com/google/oboe/blob/main/LICENSE)에 따라 사용할 수 있습니다.
+[Oboe 라이브러리 ©The Android Open Source Project](https://github.com/google/oboe)는 낮은 지연 시간으로 오디오를 재생하는 데 사용되며, [Apache 2.0 라이선스](https://github.com/google/oboe/blob/main/LICENSE)에 따라 사용할 수 있습니다.
 
 [원래 Soundscape 앱 ©Microsoft Corporation](https://github.com/microsoft/soundscape)은 오디오 비콘 소리와 많은 번역을 제공했으며, [MIT 라이선스](https://github.com/microsoft/soundscape/blob/main/LICENSE.txt)에 따라 사용할 수 있습니다.
 

@@ -42,5 +42,5 @@ Võid ka pärast rühma peatuda ja Siri küsib, millist valikut soovid. Nii toim
 
 ## Hea teada
 
-Käsklused ilmuvad ka rakenduses Otseteed ja iOS-i rakenduses Seaded jaotises *Siri*. Seal näed kogu loendit ja saad igale käsklusele lisada oma sõnastuse.
+Käsklused ilmuvad ka rakenduses Shortcuts ja iOS-i rakenduses Settings jaotises *Siri*. Seal näed kogu loendit ja saad igale käsklusele lisada oma sõnastuse.
 

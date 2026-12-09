@@ -24,7 +24,7 @@ Soundscape se vraća na početni zaslon i svjetionik počinje. Početni zaslon p
 
 ## Pronalaženje smjera
 
-Svjetionik mijenja zvuk kad gledate prema mjestu ili hodate ravno prema njemu. Da biste pronašli taj zvuk, držite telefon vodoravno i polako se okrećite. Drugi zvuk svjetionika možete odabrati u *Postavke*.
+Svjetionik mijenja zvuk kad gledate prema mjestu ili hodate ravno prema njemu. Da biste pronašli taj zvuk, držite telefon vodoravno i polako se okrećite. Drugi zvuk svjetionika možete odabrati na zaslonu *Postavke*.
 
 ## Utišavanje svjetionika
 

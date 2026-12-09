@@ -16,7 +16,7 @@ Không phải tai nghe nào cũng có đủ ba nút.
 
 Các nút chỉ điều khiển Soundscape khi không có ứng dụng nào khác đang phát âm thanh. Nếu bạn đang nghe nhạc hoặc podcast, các nút sẽ điều khiển ứng dụng đó.
 
-Các nút có thể hoạt động theo hai cách: *Chế độ gốc* hoặc *Menu âm thanh*. Để chọn, hãy mở menu và chọn *Cài đặt*, rồi *Điều khiển Đa phương tiện*.
+Các nút có thể hoạt động theo hai cách: *Chế độ gốc* hoặc *Menu âm thanh*. Để chọn, hãy mở menu và chọn *Cài đặt*, rồi *Điều khiển đa phương tiện*.
 
 ## Chế độ gốc
 
@@ -24,7 +24,7 @@ Các nút có thể hoạt động theo hai cách: *Chế độ gốc* hoặc *M
 
 *Tiếp theo* chuyển đèn hiệu đến điểm dừng tiếp theo khi bạn đang đi theo một lộ trình. Nếu không, nút này thông báo *Xung quanh tôi*.
 
-*Trước* chuyển đèn hiệu đến điểm dừng trước khi bạn đang đi theo một lộ trình. Nếu không, nút này thay đổi *Mức chi tiết thông báo*. Mỗi lần nhấn giảm một mức: *Chi tiết*, *Đơn giản*, *Thiết yếu*, rồi *Im lặng*. Nhấn thêm một lần nữa sẽ quay lại *Chi tiết*. Soundscape đọc tên mức mới.
+*Trước* chuyển đèn hiệu đến điểm dừng trước đó khi bạn đang đi theo một lộ trình. Nếu không, nút này thay đổi *Mức chi tiết thông báo*. Mỗi lần nhấn giảm một mức: *Chi tiết*, *Đơn giản*, *Thiết yếu*, rồi *Im lặng*. Nhấn thêm một lần nữa sẽ quay lại *Chi tiết*. Soundscape đọc tên mức mới.
 
 ## Menu âm thanh
 

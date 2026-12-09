@@ -24,7 +24,7 @@ Os quatro botões na parte inferior da tela inicial descrevem o que está ao seu
 
 Um sinalizador sonoro é um som que vem da direção de um lugar que você escolhe. Ele mostra onde o lugar fica, e você decide como chegar lá. Consulte a página de ajuda *Sinalizador Sonoro*.
 
-## A Direção em Que Você Está de Frente
+## A Direção para a Qual Você Está de Frente
 
 Enquanto você caminha, o Soundscape usa a sua direção de deslocamento. Por isso, o telefone pode ficar em um bolso ou em uma bolsa. Quando não estiver em movimento, aponte a parte de cima do telefone para a sua frente. O Soundscape então usa o telefone como bússola. Se o telefone estiver bloqueado, ou se o Soundscape não estiver na tela, segure também o telefone na horizontal.
 

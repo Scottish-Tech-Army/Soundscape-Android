@@ -44,7 +44,7 @@ Ef þú þekkir mestalla leiðina skaltu slökkva á hljóði hljóðvitans og k
 ### Af hverju heyri ég götuheiti tvisvar við gatnamót?
 Soundscape nefnir hverja götu sem liggur frá gatnamótunum, úr þeirri átt sem hún liggur í. Gata sem liggur þvert á þína liggur bæði til vinstri og hægri, svo þú heyrir heiti hennar tvisvar. Ef þú heyrir aðeins vinstri og hægri endar gatan þín fram undan.
 
-### Hvers vegna segir Soundscape ekki frá öllum stöðum sem ég nálgast?
+### Hvers vegna tilkynnir Soundscape ekki öll fyrirtæki sem ég fer fram hjá?
 Soundscape fær staðina sína úr OpenStreetMap, korti sem sjálfboðaliðar búa til. Ef fyrirtæki vantar á það kort getur Soundscape ekki tilkynnt það. Soundscape takmarkar líka tilkynningar svo að þú heyrir ekki of margar. Til að heyra fleiri skaltu stilla *Nákvæmni tilkynninga* á *Ítarlegt* og athuga *Staðir til að tilkynna*.
 
 ### Hvað breytist þegar ég er í farartæki?

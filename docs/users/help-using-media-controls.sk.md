@@ -20,11 +20,11 @@ Tlačidlá môžu fungovať dvoma spôsobmi: *Pôvodný režim* alebo *Zvukové 
 
 ## Pôvodný režim
 
-*Prehrať/pozastaviť* stlmí maják. Ďalším stlačením maják znova začujete.
+*Prehrať/pozastaviť* stlmí navádzač. Ďalším stlačením navádzač znova začujete.
 
-*Ďalej* presunie maják na ďalší bod trasy, keď idete po trase. Inak ohlási *Okolo mňa*.
+*Ďalej* presunie navádzač na ďalší bod trasy, keď idete po trase. Inak ohlási *Okolo mňa*.
 
-*Predchádzajúce* presunie maják na predchádzajúci bod trasy, keď idete po trase. Inak zmení *Podrobnosť hlásení*. Každé stlačenie prejde o jednu úroveň tichšie: *Podrobný*, *Zjednodušený*, *Základný* a potom *Bez zvuku*. Ďalšie stlačenie sa vráti na *Podrobný*. Soundscape povie názov novej úrovne.
+*Predchádzajúce* presunie navádzač na predchádzajúci bod trasy, keď idete po trase. Inak zmení *Podrobnosť oznámení*. Každé stlačenie prejde o jednu úroveň tichšie: *Podrobný*, *Zjednodušený*, *Základný* a potom *Bez zvuku*. Ďalšie stlačenie sa vráti na *Podrobný*. Soundscape povie názov novej úrovne.
 
 ## Zvukové menu
 
@@ -34,7 +34,7 @@ Zvukové menu vám dáva viac akcií s rovnakými tromi tlačidlami. Soundscape 
 
 *Prehrať/pozastaviť* vyberie možnosť, ktorá práve zaznela.
 
-*Predchádzajúce* zmení *Podrobnosť hlásení*, rovnako ako *Pôvodný režim*.
+*Predchádzajúce* zmení *Podrobnosť oznámení*, rovnako ako *Pôvodný režim*.
 
-Menu sa začína štyrmi skupinami: *Počúvať svoje okolie*, *Ovládanie trasy*, *Spustiť trasu* a *Spustiť zvukový maják*. Vyberte skupinu a začujete jej akcie. *Počúvať svoje okolie* a *Ovládanie trasy* sa končia položkou *Hlavné menu*, ktorá vás vráti k štyrom skupinám.
+Menu sa začína štyrmi skupinami: *Počúvať svoje okolie*, *Ovládanie trasy*, *Spustiť trasu* a *Spustiť zvukový navádzač*. Vyberte skupinu a začujete jej akcie. *Počúvať svoje okolie* a *Ovládanie trasy* sa končia položkou *Hlavné menu*, ktorá vás vráti k štyrom skupinám.
 

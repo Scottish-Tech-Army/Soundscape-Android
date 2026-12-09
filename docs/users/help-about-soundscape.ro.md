@@ -14,13 +14,13 @@ Soundscape folosește tehnologie audio inovatoare pentru a ajuta oamenii să î�
 
 Soundscape se bazează pe aceste biblioteci și date terțe excelente. Apasă pe linkuri pentru a le vedea licențele:
 
-[©OpenStreetMap contributors](https://www.openstreetmap.org/copyright) furnizează toate datele geografice utilizate pentru cartografiere și pentru audio în Soundscape.
+[Contribuitorii ©OpenStreetMap](https://www.openstreetmap.org/copyright) furnizează toate datele geografice utilizate pentru cartografiere și pentru audio în Soundscape.
 
 [©OpenMapTiles](https://github.com/openmaptiles/openmaptiles/blob/master/LICENSE.md) este folosit pentru a genera plăcile de hartă pe care le utilizăm.
 
-[Steam Audio library ©Valve Corporation](https://github.com/ValveSoftware/steam-audio) este folosită pentru generarea audio 3D și este pusă la dispoziție pentru utilizare sub [licența Apache 2.0](https://github.com/ValveSoftware/steam-audio/blob/master/LICENSE.md).
+[Biblioteca Steam Audio ©Valve Corporation](https://github.com/ValveSoftware/steam-audio) este folosită pentru generarea audio 3D și este pusă la dispoziție pentru utilizare sub [licența Apache 2.0](https://github.com/ValveSoftware/steam-audio/blob/master/LICENSE.md).
 
-[Oboe library ©The Android Open Source Project](https://github.com/google/oboe) este folosită pentru redarea audio cu latență redusă și este pusă la dispoziție pentru utilizare sub [licența Apache 2.0](https://github.com/google/oboe/blob/main/LICENSE).
+[Biblioteca Oboe ©The Android Open Source Project](https://github.com/google/oboe) este folosită pentru redarea audio cu latență redusă și este pusă la dispoziție pentru utilizare sub [licența Apache 2.0](https://github.com/google/oboe/blob/main/LICENSE).
 
 [Aplicația Soundscape originală ©Microsoft Corporation](https://github.com/microsoft/soundscape) a furnizat sunetele balizei audio și multe dintre traduceri și este pusă la dispoziție pentru utilizare sub [licența MIT](https://github.com/microsoft/soundscape/blob/main/LICENSE.txt).
 

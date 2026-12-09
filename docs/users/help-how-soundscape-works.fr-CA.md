@@ -22,7 +22,7 @@ Les quatre boutons en bas de l’écran d’accueil décrivent votre environneme
 
 ## Balise sonore
 
-Une balise sonore est un son qui vient de la direction d’un lieu que vous choisissez. Elle vous montre où se trouve le lieu, et vous décidez comment y aller. Consultez la page d’aide *Balise sonore*.
+Une balise sonore est un son qui vient de la direction d’un lieu que vous choisissez. Elle vous indique où se trouve le lieu, et vous décidez comment y aller. Consultez la page d’aide *Balise sonore*.
 
 ## La direction à laquelle vous faites face
 

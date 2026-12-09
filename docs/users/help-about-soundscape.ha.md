@@ -20,7 +20,7 @@ Ana amfani da [©OpenMapTiles](https://github.com/openmaptiles/openmaptiles/blob
 
 Ana amfani da [Laburaren Steam Audio na ©Valve Corporation](https://github.com/ValveSoftware/steam-audio) don samar da sautin 3D, kuma an samar da shi don amfani ƙarƙashin [lasisin Apache 2.0](https://github.com/ValveSoftware/steam-audio/blob/master/LICENSE.md).
 
-Ana amfani da [Laburaren Oboe na ©The Android Open Source Project](https://github.com/google/oboe) don sake kunna sauti da ƙarancin jinkiri, kuma an samar da shi don amfani ƙarƙashin [lasisin Apache 2.0](https://github.com/google/oboe/blob/main/LICENSE).
+Ana amfani da [Laburaren Oboe na ©The Android Open Source Project](https://github.com/google/oboe) don kunna sauti da ƙarancin jinkiri, kuma an samar da shi don amfani ƙarƙashin [lasisin Apache 2.0](https://github.com/google/oboe/blob/main/LICENSE).
 
 [Asalin manhajar Soundscape ©Microsoft Corporation](https://github.com/microsoft/soundscape) ta samar da sautukan Siginar Sauti da yawancin fassarorin, kuma an samar da ita don amfani ƙarƙashin [lasisin MIT](https://github.com/microsoft/soundscape/blob/main/LICENSE.txt).
 

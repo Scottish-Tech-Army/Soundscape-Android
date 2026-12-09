@@ -10,7 +10,7 @@ permalink: /users/help-routes.html
 
 # Trasy
 
-Trasa je zoznam miest, ktoré sa nazývajú body trasy a ktoré navštevujete po poradí. Soundscape nastaví maják na prvý bod trasy. Keď dorazíte, povie vám to a presunie maják na ďalší.
+Trasa je zoznam miest, ktoré sa nazývajú body trasy a ktoré navštevujete po poradí. Soundscape nastaví navádzač na prvý bod trasy. Keď dorazíte, povie vám to a presunie navádzač na ďalší.
 
 Trasu použite, keď sa učíte novú cestu alebo sa chcete udržať na ceste, ktorú poznáte.
 
@@ -26,7 +26,7 @@ Trasu použite, keď sa učíte novú cestu alebo sa chcete udržať na ceste, k
 
 ## Prechádzanie trasy
 
-Vyberte trasu na obrazovke *Trasy* a potom vyberte *Spustiť trasu*. Ak ju chcete prejsť opačným smerom, vyberte *Spustiť trasu opačným smerom*. Na domovskej obrazovke presúvajú *Ďalší bod trasy* a *Predchádzajúci bod trasy* maják po trase. *Zastaviť trasu* ju ukončí.
+Vyberte trasu na obrazovke *Trasy* a potom vyberte *Spustiť trasu*. Ak ju chcete prejsť opačným smerom, vyberte *Spustiť trasu opačným smerom*. Na domovskej obrazovke presúvajú *Ďalší bod trasy* a *Predchádzajúci bod trasy* navádzač po trase. *Zastaviť trasu* ju ukončí.
 
 ## Zmena trasy
 

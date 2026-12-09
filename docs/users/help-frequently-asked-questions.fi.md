@@ -29,7 +29,7 @@ Ei. Kun kävelet, Soundscape käyttää kulkusuuntaasi. Puhelin voi siis olla ta
 Kyllä. Kirjoita osoite aloitusnäytön hakupalkkiin ja valitse se tuloksista. Valitse sitten *Käynnistä äänimajakka*. Jos haluat säilyttää osoitteen seuraavaa kertaa varten, valitse *Tallenna merkitsimenä*.
 
 ### Miten saan majakasta kaiken irti?
-Ajattele majakkaa korviesi majakkana. Se näyttää, missä paikka on linnuntietä, ei reittiä sinne. Valitset edelleen itse, miten kierrät rakennukset ja ylität kadut.
+Ajattele äänimajakkaa majakkana, jota seuraat korvillasi. Se kertoo, missä paikka on linnuntietä, ei reittiä sinne. Valitset edelleen itse, miten kierrät rakennukset ja ylität kadut.
 
 Majakan ääni muuttuu, kun olet kääntynyt paikkaa kohti. Löydät tämän äänen, kun pidät puhelinta vaakatasossa ja käännyt hitaasti.
 

@@ -1,5 +1,5 @@
 ---
-title: Automatické hlásenia
+title: Automatické oznámenia
 layout: page
 parent: "Používanie Soundscape"
 has_toc: false
@@ -8,9 +8,9 @@ lang: sk
 permalink: /users/help-automatic-callouts.html
 ---
 
-# Automatické hlásenia
+# Automatické oznámenia
 
-Keď kráčate, Soundscape ohlasuje, čo je vo vašom okolí. Každý názov počujete zo smeru daného miesta. Hlásenia zahŕňajú ulice, križovatky, obchody, autobusové zastávky, orientačné body a vaše vlastné značky.
+Keď kráčate, Soundscape ohlasuje, čo je vo vašom okolí. Každý názov počujete zo smeru daného miesta. Oznámenia zahŕňajú ulice, križovatky, obchody, autobusové zastávky, orientačné body a vaše vlastné značky.
 
 ## Križovatky
 
@@ -18,7 +18,7 @@ Keď sa blížite ku križovatke, Soundscape menuje každú cestu, ktorá z nej 
 
 ## Koľko toho počujete
 
-Otvorte menu a vyberte *Nastavenia* a potom *Spravovať hlásenia*. *Podrobnosť hlásení* má štyri úrovne.
+Otvorte menu a vyberte *Nastavenia* a potom *Spravovať oznámenia*. *Podrobnosť oznámení* má štyri úrovne.
 
 *Podrobný* ohlasuje všetko v okolí.
 
@@ -26,11 +26,11 @@ Otvorte menu a vyberte *Nastavenia* a potom *Spravovať hlásenia*. *Podrobnosť
 
 *Základný* ohlasuje len ulice, križovatky a orientačné body.
 
-*Bez zvuku* nedáva žiadne automatické hlásenia. Majáky, trasy a tlačidlá na domovskej obrazovke fungujú ďalej.
+*Bez zvuku* nedáva žiadne automatické oznámenia. Navádzače, trasy a tlačidlá na domovskej obrazovke fungujú ďalej.
 
 ## Čo počujete
 
-*Spravovať hlásenia* má ešte dve nastavenia. *Ulice a križovatky* zapína alebo vypína hlásenia ulíc a križovatiek. *Miesta na ohlasovanie* určuje, aké druhy miest počujete, napríklad *Verejná doprava* alebo *Jedlo a nápoje*. Vaše značky sa ohlasujú vždy.
+*Spravovať oznámenia* má ešte dve nastavenia. *Ulice a križovatky* zapína alebo vypína oznámenia ulíc a križovatiek. *Miesta na ohlasovanie* určuje, aké druhy miest počujete, napríklad *Verejná doprava* alebo *Jedlo a nápoje*. Vaše značky sa ohlasujú vždy.
 
 ## Ako Soundscape stíšiť
 
@@ -42,5 +42,5 @@ Vyberte tlačidlo *Spánok* v hornej časti domovskej obrazovky. Soundscape pres
 
 ## Vo vozidle alebo vo vlaku
 
-Soundscape rozpozná, keď sa pohybujete rýchlosťou vozidla. Potom prestane ohlasovať križovatky a obchody v okolí, pretože míňajú príliš rýchlo. Namiesto toho ohlasuje cestu, po ktorej idete, orientačné body, zastávky a stanice, rieky a tunely.
+Soundscape rozpozná, keď sa pohybujete rýchlosťou vozidla. Potom prestane ohlasovať križovatky a obchody v okolí, pretože ich míňate príliš rýchlo. Namiesto toho ohlasuje cestu, po ktorej idete, orientačné body, zastávky a stanice, rieky a tunely.
 

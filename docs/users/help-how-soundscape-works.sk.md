@@ -12,17 +12,17 @@ permalink: /users/help-how-soundscape-works.html
 
 Soundscape opisuje svet okolo vás zvukom. Každé miesto počujete zo smeru, v ktorom leží. Tak sa dozviete, kde veci sú, a nielen, čo to je.
 
-## Automatické hlásenia
+## Automatické oznámenia
 
-Keď kráčate, Soundscape ohlasuje ulice, križovatky a miesta vo vašom okolí. Nemusíte nič robiť. Pozrite si stránku pomocníka *Automatické hlásenia*.
+Keď kráčate, Soundscape ohlasuje ulice, križovatky a miesta vo vašom okolí. Nemusíte nič robiť. Pozrite si stránku pomocníka *Automatické oznámenia*.
 
 ## Tlačidlá polohy a preskúmania
 
 Štyri tlačidlá v dolnej časti domovskej obrazovky opíšu vaše okolie, kedykoľvek o to požiadate. Sú to *Moja poloha*, *Okolo mňa*, *Predo mnou* a *Značky v okolí*.
 
-## Zvukový maják
+## Zvukový navádzač
 
-Zvukový maják je zvuk, ktorý znie zo smeru miesta, ktoré si vyberiete. Ukazuje vám, kde miesto je, a vy rozhodujete, ako sa tam dostanete. Pozrite si stránku pomocníka *Zvukový maják*.
+Zvukový navádzač je zvuk, ktorý znie zo smeru miesta, ktoré si vyberiete. Ukazuje vám, kde miesto je, a vy rozhodujete, ako sa tam dostanete. Pozrite si stránku pomocníka *Zvukový navádzač*.
 
 ## Ktorým smerom stojíte čelom
 

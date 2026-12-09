@@ -29,7 +29,7 @@ Ne. Když jdete, Soundscape používá směr vašeho pohybu. Telefon tedy může
 Ano. Napište adresu do vyhledávacího pole na domovské obrazovce a vyberte ji ve výsledcích. Pak vyberte *Spustit zvukový maják*. Chcete-li si adresu uchovat na příště, vyberte *Uložit jako značku*.
 
 ### Jak z majáku vytěžit co nejvíc?
-Představte si maják jako maják pro vaše uši. Ukazuje, kde místo leží vzdušnou čarou, ne cestu k němu. Jak obejít budovy a přejít ulice, si dál volíte sami.
+Představte si zvukový maják jako maják na pobřeží, jen pro uši. Ukazuje, kde místo leží vzdušnou čarou, ne cestu k němu. Jak obejít budovy a přejít ulice, si dál volíte sami.
 
 Maják změní zvuk, když stojíte čelem k místu. Tento zvuk najdete tak, že držíte telefon naplocho a pomalu se otáčíte.
 

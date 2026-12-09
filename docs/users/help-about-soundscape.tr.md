@@ -14,13 +14,13 @@ Soundscape, insanların çevrelerini daha derinlemesine kavramalarına yardımc�
 
 Soundscape bu harika üçüncü taraf kütüphanelere ve verilere dayanır. Lisanslarını görmek için bağlantılara tıklayın:
 
-[©OpenStreetMap contributors](https://www.openstreetmap.org/copyright) Soundscape'te haritalama ve ses için kullanılan tüm coğrafi verileri sağlar.
+[©OpenStreetMap katkıda bulunanlar](https://www.openstreetmap.org/copyright) Soundscape'te haritalama ve ses için kullanılan tüm coğrafi verileri sağlar.
 
 [©OpenMapTiles](https://github.com/openmaptiles/openmaptiles/blob/master/LICENSE.md) kullandığımız harita karolarını oluşturmak için kullanılır.
 
-[Steam Audio library ©Valve Corporation](https://github.com/ValveSoftware/steam-audio) 3D sesi oluşturmak için kullanılır ve [Apache 2.0 lisansı](https://github.com/ValveSoftware/steam-audio/blob/master/LICENSE.md) kapsamında kullanıma sunulmuştur.
+[Steam Audio kütüphanesi ©Valve Corporation](https://github.com/ValveSoftware/steam-audio) 3D sesi oluşturmak için kullanılır ve [Apache 2.0 lisansı](https://github.com/ValveSoftware/steam-audio/blob/master/LICENSE.md) kapsamında kullanıma sunulmuştur.
 
-[Oboe library ©The Android Open Source Project](https://github.com/google/oboe) sesi düşük gecikmeyle çalmak için kullanılır ve [Apache 2.0 lisansı](https://github.com/google/oboe/blob/main/LICENSE) kapsamında kullanıma sunulmuştur.
+[Oboe kütüphanesi ©The Android Open Source Project](https://github.com/google/oboe) sesi düşük gecikmeyle çalmak için kullanılır ve [Apache 2.0 lisansı](https://github.com/google/oboe/blob/main/LICENSE) kapsamında kullanıma sunulmuştur.
 
 [Orijinal Soundscape uygulaması ©Microsoft Corporation](https://github.com/microsoft/soundscape) sesli işaret seslerini ve çevirilerin çoğunu sağlamıştır ve [MIT lisansı](https://github.com/microsoft/soundscape/blob/main/LICENSE.txt) kapsamında kullanıma sunulmuştur.
 

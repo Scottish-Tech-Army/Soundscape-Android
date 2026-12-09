@@ -22,7 +22,7 @@ Knižnica [Steam Audio © Valve Corporation](https://github.com/ValveSoftware/st
 
 Knižnica [Oboe © The Android Open Source Project](https://github.com/google/oboe) sa používa na prehrávanie zvuku s nízkou latenciou a je dostupná na použitie pod [licenciou Apache 2.0](https://github.com/google/oboe/blob/main/LICENSE).
 
-[Pôvodná aplikácia Soundscape ©Microsoft Corporation](https://github.com/microsoft/soundscape) poskytla zvuky zvukového majáka a mnohé preklady a je dostupná na použitie pod [licenciou MIT](https://github.com/microsoft/soundscape/blob/main/LICENSE.txt).
+[Pôvodná aplikácia Soundscape ©Microsoft Corporation](https://github.com/microsoft/soundscape) poskytla zvuky zvukového navádzača a mnohé preklady a je dostupná na použitie pod [licenciou MIT](https://github.com/microsoft/soundscape/blob/main/LICENSE.txt).
 
 Dobrovoľníci zo [Soundscape Community ©Soundscape Community contributors](https://github.com/soundscape-community/soundscape) vylepšili niekoľko prekladov, ktoré sú dostupné na použitie pod [licenciou MIT](https://github.com/soundscape-community/soundscape/blob/main/LICENSE.txt).
 

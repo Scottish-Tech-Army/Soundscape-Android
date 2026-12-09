@@ -42,5 +42,5 @@ Unaweza pia kuacha baada ya kundi, na Siri atakuuliza unataka chaguo lipi. Kwa h
 
 ## Vizuri Kujua
 
-Amri hizi pia huonekana katika programu ya Njia za Mkato na katika programu ya Mipangilio ya iOS chini ya *Siri*. Huko unaweza kuona orodha nzima na kuongeza maneno yako mwenyewe kwa amri yoyote.
+Amri hizi pia huonekana katika programu ya Shortcuts na katika programu ya Settings ya iOS chini ya *Siri*. Huko unaweza kuona orodha nzima na kuongeza maneno yako mwenyewe kwa amri yoyote.
 

@@ -22,7 +22,7 @@ Når du nærmer deg et veikryss, nevner Soundscape hver vei som går ut fra det.
 
 *Detaljert* leser opp alt i nærheten.
 
-*Forenklet* utelater mindre stier og serviceveier, og gjentar seg mindre.
+*Forenklet* utelater mindre stier og stikkveier, og gjentar seg mindre.
 
 *Grunnleggende* leser bare opp gater, veikryss og landemerker.
 

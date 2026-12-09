@@ -14,13 +14,13 @@ Soundscape käyttää innovatiivista ääniperusteista teknologiaa auttaakseen i
 
 Soundscape nojaa näihin erinomaisiin kolmannen osapuolen kirjastoihin ja tietoihin. Napsauta linkkejä nähdäksesi niiden lisenssit:
 
-[©OpenStreetMap contributors](https://www.openstreetmap.org/copyright) tarjoavat kaikki Soundscape-sovelluksessa kartoituksessa ja ääniin liittyvässä käytössä olevat paikkatiedot.
+[©OpenStreetMapin tekijät](https://www.openstreetmap.org/copyright) tarjoavat kaikki Soundscape-sovelluksessa kartoituksessa ja ääniin liittyvässä käytössä olevat paikkatiedot.
 
 [©OpenMapTiles](https://github.com/openmaptiles/openmaptiles/blob/master/LICENSE.md)ia käytetään niiden karttatiilten tuottamiseen, joita sovelluksemme käyttää.
 
-3D-ääni tuotetaan [Steam Audio library ©Valve Corporation](https://github.com/ValveSoftware/steam-audio) -kirjastolla, joka on saatavilla käytettäväksi [Apache 2.0 -lisenssin](https://github.com/ValveSoftware/steam-audio/blob/master/LICENSE.md) nojalla.
+3D-ääni tuotetaan [Steam Audio -kirjastolla ©Valve Corporation](https://github.com/ValveSoftware/steam-audio), joka on saatavilla käytettäväksi [Apache 2.0 -lisenssin](https://github.com/ValveSoftware/steam-audio/blob/master/LICENSE.md) nojalla.
 
-Ääni toistetaan pienellä viiveellä [Oboe library ©The Android Open Source Project](https://github.com/google/oboe) -kirjastolla, joka on saatavilla käytettäväksi [Apache 2.0 -lisenssin](https://github.com/google/oboe/blob/main/LICENSE) nojalla.
+Ääni toistetaan pienellä viiveellä [Oboe-kirjastolla ©The Android Open Source Project](https://github.com/google/oboe), joka on saatavilla käytettäväksi [Apache 2.0 -lisenssin](https://github.com/google/oboe/blob/main/LICENSE) nojalla.
 
 [Alkuperäinen Soundscape-sovellus ©Microsoft Corporation](https://github.com/microsoft/soundscape) tarjosi äänimajakan äänet ja monet käännöksistä, ja se on saatavilla käytettäväksi [MIT-lisenssin](https://github.com/microsoft/soundscape/blob/main/LICENSE.txt) nojalla.
 

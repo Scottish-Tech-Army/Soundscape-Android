@@ -18,9 +18,9 @@ A Soundscape ezekre a kiváló, harmadik féltől származó könyvtárakra és 
 
 Az [©OpenMapTiles](https://github.com/openmaptiles/openmaptiles/blob/master/LICENSE.md) szolgál az általunk használt térképcsempék előállítására.
 
-A [Steam Audio library ©Valve Corporation](https://github.com/ValveSoftware/steam-audio) szolgál a 3D hang előállítására, és az [Apache 2.0 licenc](https://github.com/ValveSoftware/steam-audio/blob/master/LICENSE.md) alapján érhető el használatra.
+A [Steam Audio könyvtár ©Valve Corporation](https://github.com/ValveSoftware/steam-audio) szolgál a 3D hang előállítására, és az [Apache 2.0 licenc](https://github.com/ValveSoftware/steam-audio/blob/master/LICENSE.md) alapján érhető el használatra.
 
-Az [Oboe library ©The Android Open Source Project](https://github.com/google/oboe) szolgál a hang alacsony késleltetésű lejátszására, és az [Apache 2.0 licenc](https://github.com/google/oboe/blob/main/LICENSE) alapján érhető el használatra.
+Az [Oboe könyvtár ©The Android Open Source Project](https://github.com/google/oboe) szolgál a hang alacsony késleltetésű lejátszására, és az [Apache 2.0 licenc](https://github.com/google/oboe/blob/main/LICENSE) alapján érhető el használatra.
 
 Az [eredeti Soundscape alkalmazás ©Microsoft Corporation](https://github.com/microsoft/soundscape) biztosította az irányjelző hangokat és a fordítások nagy részét, és az [MIT licenc](https://github.com/microsoft/soundscape/blob/main/LICENSE.txt) alapján érhető el használatra.
 

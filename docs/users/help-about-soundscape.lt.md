@@ -14,15 +14,15 @@ Soundscape naudoja naujovišką garsu grįstą technologiją, padedančią žmon
 
 Soundscape remiasi šiomis puikiomis trečiųjų šalių bibliotekomis ir duomenimis. Spustelėkite nuorodas, kad pamatytumėte jų licencijas:
 
-[©OpenStreetMap contributors](https://www.openstreetmap.org/copyright) teikia visus geografinius duomenis, naudojamus Soundscape žemėlapiams ir garsui.
+[©OpenStreetMap bendraautoriai](https://www.openstreetmap.org/copyright) teikia visus geografinius duomenis, naudojamus Soundscape žemėlapiams ir garsui.
 
 [©OpenMapTiles](https://github.com/openmaptiles/openmaptiles/blob/master/LICENSE.md) naudojama mūsų žemėlapio plytelėms generuoti.
 
-[Steam Audio library ©Valve Corporation](https://github.com/ValveSoftware/steam-audio) naudojama erdviniam garsui kurti ir platinama pagal [Apache 2.0 licenciją](https://github.com/ValveSoftware/steam-audio/blob/master/LICENSE.md).
+[Steam Audio biblioteka ©Valve Corporation](https://github.com/ValveSoftware/steam-audio) naudojama erdviniam garsui kurti ir platinama pagal [Apache 2.0 licenciją](https://github.com/ValveSoftware/steam-audio/blob/master/LICENSE.md).
 
-[Oboe library ©The Android Open Source Project](https://github.com/google/oboe) naudojama garsui leisti su maža delsa ir platinama pagal [Apache 2.0 licenciją](https://github.com/google/oboe/blob/main/LICENSE).
+[Oboe biblioteka ©The Android Open Source Project](https://github.com/google/oboe) naudojama garsui leisti su maža delsa ir platinama pagal [Apache 2.0 licenciją](https://github.com/google/oboe/blob/main/LICENSE).
 
-[The original Soundscape app ©Microsoft Corporation](https://github.com/microsoft/soundscape) – iš jos paimti švyturių garsai ir daug vertimų; ji platinama pagal [MIT licenciją](https://github.com/microsoft/soundscape/blob/main/LICENSE.txt).
+[Originali Soundscape programa ©Microsoft Corporation](https://github.com/microsoft/soundscape) – iš jos paimti švyturių garsai ir daug vertimų; ji platinama pagal [MIT licenciją](https://github.com/microsoft/soundscape/blob/main/LICENSE.txt).
 
 [Soundscape Community ©Soundscape Community contributors](https://github.com/soundscape-community/soundscape) savanoriai patobulino kelis vertimus, kurie platinami pagal [MIT licenciją](https://github.com/soundscape-community/soundscape/blob/main/LICENSE.txt).
 

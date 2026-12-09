@@ -22,7 +22,7 @@ Cztery przyciski na dole ekranu głównego opisują twoje otoczenie, kiedy tylko
 
 ## Dźwięk naprowadzający
 
-Dźwięk naprowadzający to dźwięk dobiegający z kierunku miejsca, które wybierzesz. Pokazuje, gdzie jest to miejsce, a ty decydujesz, jak tam dotrzeć. Zobacz stronę pomocy *Dźwięk naprowadzający*.
+Dźwięk naprowadzający to dźwięk dobiegający z kierunku miejsca, które wybierzesz. Wskazuje, gdzie jest to miejsce, a ty decydujesz, jak tam dotrzeć. Zobacz stronę pomocy *Dźwięk naprowadzający*.
 
 ## W którą stronę jesteś zwrócony
 

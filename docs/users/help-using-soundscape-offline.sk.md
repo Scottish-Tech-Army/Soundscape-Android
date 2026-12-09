@@ -26,5 +26,5 @@ Mapy môžu byť veľké, preto podľa možnosti použite Wi-Fi.
 
 ## Bez offline mapy
 
-Hlásenia môžu ďalej fungovať na nedávno navštívených miestach, pretože telefón si časť mapových údajov nejaký čas uchováva. Vyhľadávanie nájde len vaše značky. Všetko sa vráti do normálu, keď bude telefón znova online.
+Oznámenia môžu ďalej fungovať na nedávno navštívených miestach, pretože telefón si časť mapových údajov nejaký čas uchováva. Vyhľadávanie nájde len vaše značky. Všetko sa vráti do normálu, keď bude telefón znova online.
 

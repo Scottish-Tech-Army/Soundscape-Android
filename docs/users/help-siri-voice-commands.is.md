@@ -22,7 +22,7 @@ Notaðu raddskipanir þegar síminn er í vasanum eða þú ert með fullar hend
 
 Allar skipanir eru eins uppbyggðar: *„Soundscape“*, síðan flokkur og síðan valið þitt. Til dæmis *„Soundscape surroundings around me“*.
 
-Þú getur líka stoppað eftir flokkinn og þá spyr Siri hvaða val þú vilt. Hver flokkur virkar því eins og töluð valmynd. Það eru aðeins sjö flokkar til að muna.
+Þú getur líka stoppað eftir flokkinn og þá spyr Siri hvaða val þú vilt. Hver flokkur virkar því eins og töluð valmynd. Aðeins þarf að muna sjö flokka.
 
 ## Hvað þú getur beðið um
 
@@ -42,5 +42,5 @@ Allar skipanir eru eins uppbyggðar: *„Soundscape“*, síðan flokkur og sí�
 
 ## Gott að vita
 
-Skipanirnar birtast líka í forritinu Shortcuts og í iOS-stillingunum undir *Siri*. Þar getur þú séð allan listann og bætt við þínu eigin orðalagi fyrir hvaða skipun sem er.
+Skipanirnar birtast líka í forritinu Shortcuts og í iOS-forritinu Settings undir *Siri*. Þar getur þú séð allan listann og bætt við þínu eigin orðalagi fyrir hvaða skipun sem er.
 
