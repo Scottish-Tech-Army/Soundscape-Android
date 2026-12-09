@@ -84,19 +84,15 @@ The travel-mode user is a blind passenger, never the driver: a second of callout
 vehicle is an awareness gap, not a safety problem, so prefer saying the right road over saying it
 sooner.
 
-These have been decided; don't propose changing them without new evidence such as a user report:
+Before changing junction callouts, read
+[Junction callouts](docs/developers/claude-memories/junction-callouts.md): it covers how the next
+junction is found, pavements and cycle paths, platforms, the footpath-only repeat rules, the
+behaviour that has been decided, and how to test a change (clips first, then every recording).
 
-- Travel-mode junction callouts say "at Junction 17" from up to 500 m ahead, not "approaching".
-- Walking "Ahead Road" / "Ahead Track" callouts for unnamed ways stay.
+Also decided; don't propose changing these without new evidence such as a user report:
+
 - No earcon when the headphone Callout Detail cycle changes level; the level is spoken.
 - A beacon mute lasts across waypoint changes; a newly started beacon or route is always unmuted.
-- Repeated junction callouts are skipped only where every arm is a footpath, never on roads.
-- Mountain bike trails are never named: "Mountain bike trail", "Track to mountain bike trail".
-- Platforms are path destinations ("Path to Platform"), not POIs. Pavements are never
-  destinations.
-- Junction choice: measured from the user, not from their point on the road; unnamed vehicle roads
-  don't score. Before and after any change to junction choice, replay the short junction clips
-  (`MvtTileTest.testJunctionClips`), then all the GPX recordings.
 
 ## Not to reopen unprompted
 
