@@ -199,6 +199,9 @@ class SoundscapeService : MediaSessionService(), GeoEngineListener, MediaControl
     // Audio engine
     var audioEngine = NativeAudioEngine(this)
     private var audioBeacon: Long = 0
+    // Guards audioBeacon, so that two beacon swaps on different threads (e.g. quick
+    // next/previous presses) can't both destroy the same beacon, or both create one and leak it.
+    private val beaconLock = Any()
 
     // Audio menu (navigated via media buttons when no route is active)
     var audioMenu: AudioMenu? = null
@@ -767,8 +770,10 @@ class SoundscapeService : MediaSessionService(), GeoEngineListener, MediaControl
         super.onDestroy()
 
         audioMenu?.destroy()
-        audioEngine.destroyBeacon(audioBeacon)
-        audioBeacon = 0
+        synchronized(beaconLock) {
+            audioEngine.destroyBeacon(audioBeacon)
+            audioBeacon = 0
+        }
         audioEngine.destroy()
 
         headsetBatteryMonitor.stop()
@@ -1018,10 +1023,12 @@ class SoundscapeService : MediaSessionService(), GeoEngineListener, MediaControl
         if (location == null) return
 
         requestAudioFocus()
-        val oldBeacon = audioBeacon
-        audioBeacon = audioEngine.createBeacon(location, headingOnly)
-        if (oldBeacon != 0L) {
-            audioEngine.destroyBeacon(oldBeacon)
+        synchronized(beaconLock) {
+            val oldBeacon = audioBeacon
+            audioBeacon = audioEngine.createBeacon(location, headingOnly)
+            if (oldBeacon != 0L) {
+                audioEngine.destroyBeacon(oldBeacon)
+            }
         }
         // Report any change in beacon back to application
         _beaconFlow.value = _beaconFlow.value.copy(location = location)
@@ -1029,9 +1036,11 @@ class SoundscapeService : MediaSessionService(), GeoEngineListener, MediaControl
     }
 
     override fun destroyBeacon() {
-        if (audioBeacon != 0L) {
-            audioEngine.destroyBeacon(audioBeacon)
-            audioBeacon = 0L
+        synchronized(beaconLock) {
+            if (audioBeacon != 0L) {
+                audioEngine.destroyBeacon(audioBeacon)
+                audioBeacon = 0L
+            }
         }
         // Report any change in beacon back to application
         _beaconFlow.value = _beaconFlow.value.copy(location = null)
