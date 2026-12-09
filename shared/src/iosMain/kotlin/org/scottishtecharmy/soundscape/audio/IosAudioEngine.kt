@@ -145,6 +145,7 @@ class IosAudioEngine : AudioEngine {
     private var interruptionObserver: Any? = null
     private var remoteCommandsRegistered = false
     private var mediaResetObserver: Any? = null
+    private var engineConfigurationObserver: Any? = null
 
     private sealed class PlayerEntry {
         class Discrete(val player: DiscretePlayer, val isTts: Boolean) : PlayerEntry()
@@ -228,6 +229,7 @@ class IosAudioEngine : AudioEngine {
         val started = engine.startAndReturnError(null)
         if (started) {
             engineStarted = true
+            restartBeaconPlayers()
         } else {
             logger.d {
                 "Engine failed to start (sessionActive=$sessionActive); " +
@@ -698,6 +700,9 @@ class IosAudioEngine : AudioEngine {
 
     private fun applyBeaconMute(newState: Boolean) {
         dispatch_async(audioQueue) {
+            // Unmuting is the user asking to hear the beacon. If the engine was stopped and
+            // nothing has started it since, start it (and so the beacons) now.
+            if (!newState) ensureEngineStarted()
             val beacons = withActivePlayersLock {
                 activePlayers.values.filterIsInstance<PlayerEntry.Beacon>()
             }
@@ -833,6 +838,14 @@ class IosAudioEngine : AudioEngine {
         ) { _ ->
             handleMediaServicesReset()
         }
+
+        engineConfigurationObserver = center.addObserverForName(
+            name = platform.AVFAudio.AVAudioEngineConfigurationChangeNotification,
+            `object` = engine,
+            queue = NSOperationQueue.mainQueue
+        ) { _ ->
+            handleEngineConfigurationChange()
+        }
     }
 
     private fun handleInterruption(notification: NSNotification?) {
@@ -855,6 +868,7 @@ class IosAudioEngine : AudioEngine {
                 val restarted = engine.startAndReturnError(null)
                 engineStarted = restarted
                 logger.d { "Engine restart after interruption: $restarted" }
+                if (restarted) restartBeaconPlayers()
             }
 
             // Whoever interrupted us — Siri, a call, another app — took the lock screen
@@ -862,6 +876,32 @@ class IosAudioEngine : AudioEngine {
             // controls belong to someone else, which is what leaves the skip arrows
             // greyed out until the next engine start happens to republish.
             publishNowPlaying()
+        }
+    }
+
+    /**
+     * The engine stops itself when the audio route or format changes, e.g. headphones are
+     * connected or disconnected. Start it again on [audioQueue]; ensureEngineStarted() then
+     * restarts the beacons.
+     */
+    private fun handleEngineConfigurationChange() {
+        logger.d { "Audio engine configuration changed, running=${engine.isRunning()}" }
+        dispatch_async(audioQueue) { ensureEngineStarted() }
+    }
+
+    /**
+     * Starting the engine again doesn't start the player nodes that stopped with it, so every
+     * beacon is restarted. Runs on [audioQueue], as everything touching the players does.
+     */
+    private fun restartBeaconPlayers() {
+        dispatch_async(audioQueue) {
+            val beacons = withActivePlayersLock {
+                activePlayers.values.filterIsInstance<PlayerEntry.Beacon>()
+            }
+            if (beacons.isNotEmpty()) logger.d { "Restarting ${beacons.size} beacon(s)" }
+            for (entry in beacons) {
+                entry.players.forEach { it.restart() }
+            }
         }
     }
 
