@@ -69,5 +69,8 @@ If you would like access to the main Soundscape tile provider for development, g
 * [Test farm]({% link developers/test-farm.md %}) — long-term testing of release builds on physical phones: release upgrades, offline maps, a replayed GPX walk, and crash collection, with iPhones observed rather than driven.
 * [Unit test example]({% link developers/unit-test-example.md %}) — using host-side unit tests with real map data to prototype and debug geo features.
 
+## Claude memories
+* [Claude memories]({% link developers/claude-memories/index.md %}) — the detailed working knowledge behind the code: bugs that shaped it, behaviour decisions, and how past problems were investigated. Started as Claude Code's notes, moved into the repository so that everyone can see them.
+
 ## Reference
 * [Dokka generated docs]({{ "/dokka/index.html" | relative_url }}) — API docs auto-generated from KDoc comments.
