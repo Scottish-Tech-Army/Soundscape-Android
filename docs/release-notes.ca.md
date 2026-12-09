@@ -14,16 +14,40 @@ Soundscape 2.0 és una versió important i ara es troba en beta oberta a Android
 Això vol dir que qualsevol persona pot accedir a la versió beta simplement anant a la Play Store [aquí](https://play.google.com/store/apps/details?id=org.scottishtecharmy.soundscape).
 El canvi principal és
 que ara Soundscape té alguna cosa útil a dir quan viatgeu amb cotxe, autobús o tren, i no només quan
-aneu a peu. També hi ha molta feina de menor abast sobre com es descriuen els llocs, vint llengües
+aneu a peu. També hi ha molta feina de menor abast sobre com es descriuen els llocs, vint-i-una llengües
 noves i una llarga llista de correccions.
 
 Les notes de versions anteriors són a la pàgina
 [Notes de la versió 1.x]({{ "/v1.0-release-notes.html" | relative_url }}).
 
-## Canvis des de la primera versió de producció 2.0.95
+## Canvis des de la 2.0.120
 
-Hem corregit diversos problemes que se'ns han comunicat des de la 2.0.95, i els avisos són més
-fiables i les adreces més precises:
+Aquests canvis són a la beta i arribaran amb la propera versió de producció.
+
+* **Un nou paràmetre, *Mode de direccions***, que substitueix el *Mode de direccions relatives*. El
+  valor per defecte, *Punts cardinals*, funciona com abans: *Al meu voltant*, *Davant meu* i
+  *Marcadors propers* indiquen punts cardinals, i els avisos automàtics fan servir esquerra, dreta i
+  endavant. Si trieu *Hores del rellotge*, *Graus* o *Esquerra/Dreta*, ara també s’aplica a *Al meu
+  voltant*, *Davant meu* i *Marcadors propers*, a més dels avisos automàtics. La direcció en què us
+  desplaceu sempre s’indica com a punt cardinal.
+* **Tornen tres sons de l’aplicació Soundscape original**: un so quan Soundscape s’inicia o es
+  desperta, un so quan silencieu la balisa i un so abans que Soundscape us digui quin carrer teniu
+  davant o per quin carrer us desplaceu.
+* ***La meva ubicació* diu un número de portal o un lloc proper des de la seva direcció**, en lloc
+  de des d’on sou, perquè sentiu a quin costat queda.
+* **Correccions de la balisa.** Una balisa que s’havia quedat en silenci torna a sonar quan en
+  reactiveu el so, o després d’una trucada o d’un canvi d’auriculars. Una balisa o una ruta nova
+  sempre comença sense silenciar, encara que haguéssiu silenciat l’anterior. Prémer de pressa
+  següent o anterior durant una ruta ja no deixa sonant la balisa equivocada, i *Atura la balisa*
+  des d’una drecera o un assistent de veu ara també treu la balisa de la pantalla d’inici.
+* A l’iPhone, obrir la *Configuració* ja no fa que l’aplicació es tanqui després d’haver-hi canviat
+  alguns interruptors.
+* Correccions en moltes traduccions, gràcies a les revisions de parlants nadius.
+
+## Canvis entre la 2.0.95 i la 2.0.120
+
+La 2.0.120 és la versió de producció actual. Hem corregit diversos problemes que se'ns han comunicat
+des de la 2.0.95, i els avisos són més fiables i les adreces més precises:
 
 * Els avisos mentre camineu comencen abans quan baixeu de l'autobús o del cotxe, i Soundscape
   detecta més ràpidament que el vostre tren ha sortit de l'estació.
@@ -36,6 +60,12 @@ fiables i les adreces més precises:
   lloc de tractar-se com la vorera d'una carretera.
 * *La meva ubicació* ja no es queda en silenci amb una connexió de xarxa feble.
 * S'ha corregit un problema en baixar mapes fora de línia.
+* Els carrers d’una cruïlla sempre es descriuen per ordre, d’esquerra a dreta.
+* Els números de portal es troben amb més fiabilitat quan l’adreça escriu el carrer de manera
+  diferent del mapa, per exemple amb accents o sense o en forma abreujada.
+* Els rius cartografiats com una superfície d’aigua s’anomenen amb el nom del riu.
+* S’hi ha afegit el lituà, i moltes traduccions ara descriuen correctament una línia de tren o de
+  tramvia sense nom, en lloc d’anomenar el tren o el tramvia.
 
 Algunes coses funcionen una mica diferent. Ara Soundscape pot fer servir el comptador de passos del
 telèfon per saber quan camineu, de manera que s’adona abans que heu baixat d’un vehicle o us heu
@@ -44,7 +74,10 @@ aturat; quan obriu aquesta versió per primer cop se us demanarà un permís nou
 reprodueix una mostra, i si trieu *Automàtic* s'utilitza la veu predeterminada del vostre idioma.
 L'opció de menú *Comparteix l'enregistrament del trajecte* ha desaparegut: amb *Activa
 l'enregistrament de trajectes* activat, *Contacta amb el suport* us pregunta si voleu incloure el
-trajecte enregistrat, que ara sempre cobreix l'última hora.
+trajecte enregistrat, que ara sempre cobreix l'última hora. Torneu a poder triar l’idioma de
+l’aplicació a la *Configuració*. A l’iPhone, la configuració inicial ara demana d’entrada l’accés a
+la ubicació i el permís nou, i explica com permetre l’accés a la ubicació *Sempre*, que Soundscape
+necessita per continuar funcionant a la butxaca.
 
 ## Novetats de la 2.0
 
@@ -71,7 +104,7 @@ trajecte enregistrat, que ara sempre cobreix l'última hora.
 * **Millors adreces i noms de lloc.** Els llocs sense adreça pròpia ara reben el carrer i la zona on
   són, els números de porta s'associen al costat correcte del carrer, i les parades d'autobús de la
   Gran Bretanya fan servir els seus noms oficials.
-* **Vint llengües noves**, fins a un total de 46. Aquest lloc de documentació també està traduït.
+* **Vint-i-una llengües noves**, fins a un total de 47. Aquest lloc de documentació també està traduït.
 * **Desperta en sortir.** Quan poseu Soundscape en mode de repòs, el nou botó *Desperta en sortir*
   el posa en mode d'espera, i es desperta sol quan deixeu el lloc.
 * **Distàncies més curtes i naturals**, amb unitats més grans quan us desplaceu ràpid.
@@ -233,10 +266,10 @@ S'ha treballat molt perquè Soundscape descrigui els llocs com ho faria una pers
 
 ### Llengües
 
-A la 2.0 s'han afegit vint llengües noves: àrab, bengalí, búlgar, català, croat, txec, haussa,
-hongarès, indonesi, coreà, marathi, serbi, eslovac, eslovè, suahili, tàmil, telugu, tai, urdú i
+A la 2.0 s'han afegit vint-i-una llengües noves: àrab, bengalí, búlgar, català, croat, txec, haussa,
+hongarès, indonesi, coreà, lituà, marathi, serbi, eslovac, eslovè, suahili, tàmil, telugu, tai, urdú i
 vietnamita. Totes aquestes llengües són en fase alfa i ens interessa molt rebre comentaris sobre la
-seva exactitud. En total, Soundscape ja està disponible en 46 llengües, i aquest lloc de documentació
+seva exactitud. En total, Soundscape ja està disponible en 47 llengües, i aquest lloc de documentació
 també s'ha traduït.
 
 L'àrab egipci s'ha integrat a l'àrab i el luganda s'ha retirat, ja que cap dels dos tenia prou text

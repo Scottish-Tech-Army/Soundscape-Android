@@ -15,15 +15,39 @@ Isto significa que qualquer pessoa pode aceder à versão beta simplesmente indo
 A principal
 alteração é que o Soundscape passa a ter algo de útil a dizer quando viaja de carro, autocarro ou
 comboio, e não apenas quando anda a pé. Há também muito trabalho de menor dimensão sobre a forma
-como os locais são descritos, vinte novos idiomas e uma longa lista de correções.
+como os locais são descritos, vinte e um novos idiomas e uma longa lista de correções.
 
 As notas de versões anteriores estão na página
 [Notas de lançamento da 1.x]({{ "/v1.0-release-notes.html" | relative_url }}).
 
-## Alterações desde a primeira versão de produção 2.0.95
+## Alterações desde a 2.0.120
 
-Corrigimos vários problemas comunicados desde a 2.0.95, e os avisos estão mais fiáveis e os
-endereços mais precisos:
+Estas alterações estão na beta e chegarão com a próxima versão de produção.
+
+* **Uma nova definição, *Modo de direções***, que substitui o *Modo de direções relativas*. A
+  predefinição, *Pontos cardeais*, funciona como antes: *Em Meu Redor*, *À Minha Frente* e *Marcos
+  nas Proximidades* indicam pontos cardeais, e os anúncios automáticos usam esquerda, direita e em
+  frente. Se escolher *Mostrador do relógio*, *Graus* ou *Esquerda/Direita*, isso passa agora a
+  aplicar-se também a *Em Meu Redor*, *À Minha Frente* e *Marcos nas Proximidades*, além dos
+  anúncios automáticos. A direção em que se desloca é sempre indicada como ponto cardeal.
+* **Voltam três sons da aplicação Soundscape original**: um som quando o Soundscape arranca ou
+  acorda, um som quando silencia o sinal e um som antes de o Soundscape lhe dizer que rua tem à
+  frente ou ao longo de que rua se desloca.
+* ***A Minha Localização* diz um número de porta ou um local próximo a partir da sua direção**, em
+  vez de a partir de onde está, para que ouça de que lado fica.
+* **Correções do sinal.** Um sinal que tinha ficado em silêncio volta a ouvir-se quando tira o
+  silêncio, ou depois de uma chamada ou de uma troca de auscultadores. Um novo sinal ou percurso
+  começa sempre sem silêncio, mesmo que tenha silenciado o anterior. Premir rapidamente seguinte ou
+  anterior durante um percurso já não deixa a tocar o sinal errado, e *Parar Sinal* a partir de um
+  atalho ou de um assistente de voz passa também a retirar o sinal do ecrã inicial.
+* No iPhone, abrir as *Definições* já não faz a aplicação falhar depois de ter alterado aí alguns
+  interruptores.
+* Correções em muitas traduções, graças às revisões de falantes nativos.
+
+## Alterações entre a 2.0.95 e a 2.0.120
+
+A 2.0.120 é a versão de produção atual. Corrigimos vários problemas comunicados desde a 2.0.95, e os
+avisos estão mais fiáveis e os endereços mais precisos:
 
 * Os avisos a pé começam mais cedo depois de sair do autocarro ou do carro, e o Soundscape
   apercebe-se mais depressa de que o comboio saiu da estação.
@@ -36,6 +60,12 @@ endereços mais precisos:
   neles, em vez de serem tratados como o passeio de uma estrada.
 * *A Minha Localização* já não fica em silêncio com uma ligação de rede fraca.
 * Foi corrigido um problema ao transferir mapas offline.
+* As ruas de um cruzamento são sempre descritas por ordem, da esquerda para a direita.
+* Os números de porta são encontrados com mais fiabilidade quando o endereço escreve a rua de forma
+  diferente do mapa, por exemplo com ou sem acentos ou de forma abreviada.
+* Os rios cartografados como uma superfície de água são designados pelo nome do rio.
+* Foi acrescentado o lituano, e muitas traduções descrevem agora corretamente uma linha ferroviária
+  ou de elétrico sem nome, em vez de nomearem o comboio ou o elétrico.
 
 Algumas coisas funcionam de forma um pouco diferente. O Soundscape pode agora usar o contador de
 passos do telemóvel para saber quando está a andar, pelo que se apercebe mais cedo de que saiu de um
@@ -44,7 +74,10 @@ veículo ou parou; ao abrir esta versão pela primeira vez ser-lhe-á pedida uma
 tocar numa reproduz uma amostra e escolher *Automático* utiliza a voz predefinida do seu idioma. A
 opção de menu *Partilhar a gravação de viagens* desapareceu: com *Ativar a gravação de viagens*
 ligado, *Contactar o apoio ao cliente* pergunta se pretende incluir o seu percurso gravado, que
-agora abrange sempre a última hora.
+agora abrange sempre a última hora. Pode voltar a escolher o idioma da aplicação nas *Definições*.
+No iPhone, a configuração pede agora logo de início o acesso à localização e a nova autorização, e
+explica como permitir o acesso à localização *Sempre*, de que o Soundscape precisa para continuar a
+funcionar no seu bolso.
 
 ## Novidades da versão 2.0
 
@@ -72,7 +105,7 @@ agora abrange sempre a última hora.
 * **Melhores moradas e nomes de locais.** Os locais sem morada própria passam a receber a rua e a
   zona onde se encontram, os números de porta são associados ao lado correto da rua e as paragens de
   autocarro na Grã-Bretanha usam os nomes oficiais.
-* **Vinte novos idiomas**, num total de 46. Este site de documentação também está traduzido.
+* **Vinte e um novos idiomas**, num total de 47. Este site de documentação também está traduzido.
 * **Reativar ao sair.** Quando suspende o Soundscape, o novo botão *Reativar ao sair* coloca-o em
   Modo de Pausa, e ele reativa-se sozinho quando sai do local.
 * **Distâncias mais curtas e naturais**, com unidades maiores quando se desloca depressa.
@@ -235,10 +268,10 @@ Foi dedicado muito trabalho a que o Soundscape descreva os locais como uma pesso
 
 ### Idiomas
 
-Na versão 2.0 foram acrescentados vinte novos idiomas: árabe, bengali, búlgaro, catalão, croata,
-checo, hauçá, húngaro, indonésio, coreano, marata, sérvio, eslovaco, esloveno, suaíli, tâmil,
+Na versão 2.0 foram acrescentados vinte e um novos idiomas: árabe, bengali, búlgaro, catalão, croata,
+checo, hauçá, húngaro, indonésio, coreano, lituano, marata, sérvio, eslovaco, esloveno, suaíli, tâmil,
 telugu, tailandês, urdu e vietnamita. Todos estes idiomas estão em fase alfa e gostaríamos muito de
-receber comentários sobre a sua exatidão. No total, o Soundscape está agora disponível em 46 idiomas
+receber comentários sobre a sua exatidão. No total, o Soundscape está agora disponível em 47 idiomas
 e este site de documentação também foi traduzido.
 
 O árabe egípcio foi integrado no árabe e o luganda foi retirado, pois nenhum deles tinha texto

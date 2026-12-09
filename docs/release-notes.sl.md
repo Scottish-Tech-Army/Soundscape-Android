@@ -15,15 +15,38 @@ To pomeni, da lahko do beta različice dostopa kdor koli, preprosto tako, da obi
 Glavna sprememba je, da ima
 Soundscape zdaj kaj koristnega povedati tudi, ko potujete z avtomobilom, avtobusom ali vlakom, in ne
 le, ko hodite peš. Poleg tega je bilo opravljenega veliko manjšega dela pri tem, kako so opisani
-kraji, dodanih je dvajset novih jezikov in dolg je seznam popravkov.
+kraji, dodanih je enaindvajset novih jezikov in dolg je seznam popravkov.
 
 Opombe za starejše različice so na strani
 [Opombe ob izdajah 1.x]({{ "/v1.0-release-notes.html" | relative_url }}).
 
-## Spremembe od prve produkcijske izdaje 2.0.95
+## Spremembe od različice 2.0.120
 
-Odpravili smo več težav, prijavljenih od različice 2.0.95, zvočna obvestila pa so zanesljivejša in
-naslovi natančnejši:
+Te spremembe so v različici beta in bodo prišle z naslednjo produkcijsko različico.
+
+* **Nova nastavitev *Način smeri***, ki nadomešča *Način relativnih smeri*. Privzeta možnost *Strani
+  neba* deluje kot doslej: *Okoli mene*, *Pred menoj* in *Oznake v bližini* navajajo strani neba,
+  samodejna obvestila pa uporabljajo levo, desno in naravnost. Če izberete *Urna številčnica*,
+  *Stopinje* ali *Levo/desno*, to zdaj velja tudi za *Okoli mene*, *Pred menoj* in *Oznake v
+  bližini*, ne le za samodejna obvestila. Smer, v katero potujete, je vedno podana kot stran neba.
+* **Vrnili so se trije zvoki iz izvirne aplikacije Soundscape**: zvok, ko se Soundscape zažene ali
+  zbudi, zvok, ko utišate svetilnik, in zvok, preden vam Soundscape pove, katera cesta je pred vami
+  ali po kateri cesti potujete.
+* ***Moja lokacija* pove hišno številko ali bližnji kraj iz smeri, v kateri je**, in ne s kraja,
+  kjer stojite, tako da slišite, na kateri strani je.
+* **Popravki svetilnika.** Svetilnik, ki je utihnil, se znova oglasi, ko izklopite utišanje, ali po
+  telefonskem klicu oziroma menjavi slušalk. Nov svetilnik ali pot se vedno začne neutišan, tudi če
+  ste prejšnjega utišali. Hitro pritiskanje na naslednji ali prejšnji med potjo ne pusti več igrati
+  napačnega svetilnika, *Zaustavi svetilnik* iz bližnjice ali glasovnega pomočnika pa zdaj svetilnik
+  odstrani tudi z začetnega zaslona.
+* Na iPhonu se aplikacija ne sesuje več ob odpiranju *Nastavitev*, potem ko ste tam spremenili
+  nekatera stikala.
+* Popravki v številnih prevodih na podlagi pregledov naravnih govorcev.
+
+## Spremembe med različicama 2.0.95 in 2.0.120
+
+Različica 2.0.120 je trenutna produkcijska različica. Odpravili smo več težav, prijavljenih od
+različice 2.0.95, zvočna obvestila pa so zanesljivejša in naslovi natančnejši:
 
 * Zvočna obvestila med hojo se začnejo prej, ko izstopite iz avtobusa ali avtomobila, Soundscape pa
   hitreje opazi, da je vaš vlak odpeljal s postaje.
@@ -36,6 +59,12 @@ naslovi natančnejši:
   kot pločnik ob cesti.
 * *Moja lokacija* ob šibki omrežni povezavi ne molči več.
 * Odpravljena je težava pri prenosu zemljevidov brez povezave.
+* Ceste na križišču so vedno opisane po vrsti od leve proti desni.
+* Hišne številke se najdejo zanesljiveje, kadar naslov ulico zapiše drugače kot zemljevid, na primer
+  s strešicami ali brez njih ali v okrajšani obliki.
+* Reke, ki so na zemljevidu vodna površina, se imenujejo z imenom reke.
+* Dodana je litovščina, številni prevodi pa zdaj pravilno opišejo neimenovano železniško ali
+  tramvajsko progo, namesto da bi imenovali vlak ali tramvaj.
 
 Nekatere stvari delujejo nekoliko drugače. Soundscape lahko zdaj s števcem korakov v telefonu
 prepozna, kdaj hodite, zato prej opazi, da ste izstopili iz vozila ali se ustavili; ob prvem odprtju
@@ -43,7 +72,9 @@ te različice boste naprošeni za novo dovoljenje *Telesna dejavnost* (v iPhonu 
 pripravljenost*). Glasovi so zdaj razvrščeni po jezikih, dotik glasu predvaja vzorec, z možnostjo
 *Samodejno* pa se uporabi privzeti glas za vaš jezik. Menijske možnosti *Deli posnetek poti* ni več:
 ko je vklopljeno *Omogoči snemanje poti*, vas *Stik s podporo* vpraša, ali želite priložiti posneto
-pot, ki zdaj vedno zajema zadnjo uro.
+pot, ki zdaj vedno zajema zadnjo uro. Jezik aplikacije lahko znova izberete v *Nastavitvah*. Na
+iPhonu namestitev zdaj takoj na začetku zaprosi za dostop do lokacije in novo dovoljenje ter
+pojasni, kako dovolite dostop do lokacije *Vedno*, ki ga Soundscape potrebuje, da deluje v žepu.
 
 ## Novosti v različici 2.0
 
@@ -68,7 +99,7 @@ pot, ki zdaj vedno zajema zadnjo uro.
 * **Boljši naslovi in imena krajev.** Kraji brez lastnega naslova zdaj dobijo ulico in območje, na
   katerem so, hišne številke se pripišejo pravi strani ulice, avtobusna postajališča v Veliki
   Britaniji pa uporabljajo svoja uradna imena.
-* **Dvajset novih jezikov**, skupaj torej 46. Prevedeno je tudi to dokumentacijsko spletno mesto.
+* **Enaindvajset novih jezikov**, skupaj torej 47. Prevedeno je tudi to dokumentacijsko spletno mesto.
 * **Prebudi ob odhodu.** Ko Soundscape preklopite v način spanja, ga novi gumb *Prebudi ob odhodu*
   namesto tega preklopi v način dremeža, in aplikacija se sama prebudi, ko odidete.
 * **Krajše, bolj naravne razdalje**, z večjimi enotami, ko se premikate hitro.
@@ -223,11 +254,11 @@ Veliko dela je bilo vloženega v to, da Soundscape opisuje kraje tako, kot bi ji
 
 ### Jeziki
 
-V različici 2.0 je bilo dodanih dvajset novih jezikov: arabščina, bengalščina, bolgarščina,
-katalonščina, hrvaščina, češčina, havščina, madžarščina, indonezijščina, korejščina, maratščina,
+V različici 2.0 je bilo dodanih enaindvajset novih jezikov: arabščina, bengalščina, bolgarščina,
+katalonščina, hrvaščina, češčina, havščina, madžarščina, indonezijščina, korejščina, litovščina, maratščina,
 srbščina, slovaščina, slovenščina, svahili, tamilščina, telugu, tajščina, urdujščina in vietnamščina.
 Vsi ti jeziki so v fazi alfa in zelo si želimo povratnih informacij o njihovi točnosti. Skupno je
-Soundscape zdaj na voljo v 46 jezikih, prevedeno pa je tudi to dokumentacijsko spletno mesto.
+Soundscape zdaj na voljo v 47 jezikih, prevedeno pa je tudi to dokumentacijsko spletno mesto.
 
 Egiptovska arabščina je bila združena z arabščino, luganda pa umaknjena, saj nobena ni imela dovolj
 prevedenega besedila, da bi bila uporabna.

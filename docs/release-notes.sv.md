@@ -15,15 +15,39 @@ Det betyder att vem som helst kan få tillgång till betaversionen genom att hel
 Den
 viktigaste förändringen är att Soundscape nu har något användbart att säga när du reser med bil,
 buss eller tåg, och inte längre bara när du går. Därtill kommer en mängd mindre arbete med hur
-platser beskrivs, tjugo nya språk och en lång lista med rättningar.
+platser beskrivs, tjugoett nya språk och en lång lista med rättningar.
 
 Information om äldre versioner finns på sidan
 [Versionsinformation för 1.x]({{ "/v1.0-release-notes.html" | relative_url }}).
 
-## Ändringar sedan den första produktionsversionen 2.0.95
+## Ändringar sedan 2.0.120
 
-Vi har åtgärdat flera problem som har rapporterats sedan 2.0.95, och informationsljuden är mer
-tillförlitliga och adresserna mer exakta:
+De här ändringarna finns i betaversionen och kommer i nästa produktionsversion.
+
+* **En ny inställning, *Läge för riktningar***, som ersätter *Läge för relativa riktningar*.
+  Standardvalet, *Väderstreck*, fungerar som förut: *Omkring mig*, *Framför mig* och *Platsmarkörer
+  i närheten* anger väderstreck, och de automatiska utropen använder vänster, höger och rakt fram.
+  Väljer du *Klockslag*, *Grader* eller *Vänster/Höger* gäller det nu även för *Omkring mig*,
+  *Framför mig* och *Platsmarkörer i närheten*, inte bara för de automatiska utropen. Riktningen du
+  färdas i anges alltid som ett väderstreck.
+* **Tre ljud från den ursprungliga Soundscape-appen är tillbaka**: ett ljud när Soundscape startar
+  eller vaknar, ett ljud när du tystar ljudfyren och ett ljud innan Soundscape berättar vilken väg
+  som ligger framför dig eller vilken väg du färdas längs.
+* ***Min plats* säger ett husnummer eller en plats i närheten från dess riktning**, i stället för
+  från där du står, så att du hör vilken sida den ligger på.
+* **Rättningar för ljudfyren.** En ljudfyr som hade tystnat kommer tillbaka när du slår på ljudet
+  igen, eller efter ett telefonsamtal eller ett byte av hörlurar. En ny ljudfyr eller rutt startar
+  alltid med ljud, även om du hade tystat den förra. Snabba tryck på nästa eller föregående under en
+  rutt gör inte längre att fel ljudfyr spelas, och *Stoppa ljudfyr* från en genväg eller
+  röstassistent tar nu också bort ljudfyren från startskärmen.
+* På iPhone kraschar appen inte längre när du öppnar *Inställningar* efter att ha ändrat några av
+  reglagen där.
+* Rättningar i många översättningar, tack vare granskningar av personer med språket som modersmål.
+
+## Ändringar mellan 2.0.95 och 2.0.120
+
+2.0.120 är den aktuella produktionsversionen. Vi har åtgärdat flera problem som har rapporterats
+sedan 2.0.95, och informationsljuden är mer tillförlitliga och adresserna mer exakta:
 
 * Informationsljud när du går börjar tidigare efter att du har klivit av bussen eller ur bilen, och
   Soundscape märker snabbare att ditt tåg har lämnat stationen.
@@ -36,6 +60,12 @@ tillförlitliga och adresserna mer exakta:
   som en vägs trottoar.
 * *Min plats* är inte längre tyst vid dålig nätverksanslutning.
 * Ett problem med att ladda ned offlinekartor har åtgärdats.
+* Vägarna i en korsning beskrivs alltid i ordning från vänster till höger.
+* Husnummer hittas mer tillförlitligt när adressen stavar gatan annorlunda än kartan, till exempel
+  med eller utan accenter eller i förkortad form.
+* Floder som är kartlagda som en vattenyta kallas vid flodens namn.
+* Litauiska har lagts till, och många översättningar beskriver nu en namnlös järnvägs- eller
+  spårvägslinje korrekt i stället för att nämna tåget eller spårvagnen.
 
 Vissa saker fungerar lite annorlunda. Soundscape kan nu använda telefonens stegräknare för att veta
 när du går, så att den tidigare märker att du har klivit ur ett fordon eller stannat; du blir ombedd
@@ -43,7 +73,10 @@ att ge en ny behörighet, *Fysisk aktivitet* (*Rörelse och fitness* på iPhone)
 öppnar den här versionen. Rösterna är nu grupperade efter språk, ett tryck på en röst spelar upp ett
 prov, och väljer du *Auto* används standardrösten för ditt språk. Menyalternativet *Dela inspelning
 av resor* har tagits bort: när *Aktivera inspelning av resor* är på frågar *Kontakta supporten* om
-din inspelade resa ska skickas med, och inspelningen täcker nu alltid den senaste timmen.
+din inspelade resa ska skickas med, och inspelningen täcker nu alltid den senaste timmen. Du kan
+återigen välja appens språk under *Inställningar*. På iPhone frågar konfigurationen nu direkt efter
+platsåtkomst och den nya behörigheten, och förklarar hur du ger platsåtkomst *Alltid*, vilket
+Soundscape behöver för att fortsätta fungera i fickan.
 
 ## Nyheter i 2.0
 
@@ -70,7 +103,7 @@ din inspelade resa ska skickas med, och inspelningen täcker nu alltid den senas
 * **Bättre adresser och ortnamn.** Platser utan egen adress får nu den gata och det område de ligger
   i, husnummer kopplas till rätt sida av gatan, och busshållplatser i Storbritannien använder sina
   officiella namn.
-* **Tjugo nya språk**, vilket ger totalt 46. Även den här dokumentationswebbplatsen är översatt.
+* **Tjugoett nya språk**, vilket ger totalt 47. Även den här dokumentationswebbplatsen är översatt.
 * **Väck Soundscape när jag lämnar.** När du försätter Soundscape i viloläge sätter den nya knappen
   *Väck Soundscape när jag lämnar* det i stället i snoozeläge, och det vaknar av sig självt när du
   går.
@@ -229,11 +262,11 @@ Mycket arbete har lagts på att Soundscape ska beskriva platser som en människa
 
 ### Språk
 
-Tjugo nya språk har lagts till i 2.0: arabiska, bengali, bulgariska, katalanska, kroatiska,
-tjeckiska, hausa, ungerska, indonesiska, koreanska, marathi, serbiska, slovakiska, slovenska,
+Tjugoett nya språk har lagts till i 2.0: arabiska, bengali, bulgariska, katalanska, kroatiska,
+tjeckiska, hausa, ungerska, indonesiska, koreanska, litauiska, marathi, serbiska, slovakiska, slovenska,
 swahili, tamil, telugu, thailändska, urdu och vietnamesiska. Alla dessa språk befinner sig i
 alfastadiet och vi vill gärna ha återkoppling på hur korrekta de är. Totalt finns Soundscape nu på
-46 språk, och den här dokumentationswebbplatsen har också översatts.
+47 språk, och den här dokumentationswebbplatsen har också översatts.
 
 Egyptisk arabiska har förts samman med arabiska, och luganda har dragits tillbaka, eftersom ingetdera
 hade tillräckligt med översatt text för att vara användbart.

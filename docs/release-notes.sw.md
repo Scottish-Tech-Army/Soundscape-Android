@@ -15,15 +15,39 @@ Hii inamaanisha kwamba mtu yeyote anaweza kupata toleo la beta kwa kwenda tu kwe
 Badiliko kuu ni
 kwamba sasa Soundscape ina jambo la maana la kusema unaposafiri kwa gari, basi au treni, siyo tu
 unapotembea kwa miguu. Zaidi ya hayo, kuna kazi nyingi ndogo kuhusu jinsi maeneo yanavyoelezwa,
-lugha mpya ishirini, na orodha ndefu ya marekebisho.
+lugha mpya ishirini na moja, na orodha ndefu ya marekebisho.
 
 Maelezo ya matoleo ya zamani yako kwenye ukurasa wa
 [Maelezo ya toleo la 1.x]({{ "/v1.0-release-notes.html" | relative_url }}).
 
-## Mabadiliko tangu toleo la kwanza rasmi 2.0.95
+## Mabadiliko tangu 2.0.120
 
-Tumerekebisha matatizo kadhaa yaliyoripotiwa tangu 2.0.95, na matangazo sasa yanategemewa zaidi na
-anwani ni sahihi zaidi:
+Mabadiliko haya yamo katika toleo la beta na yatakuja katika toleo kuu linalofuata.
+
+* **Mpangilio mpya, *Hali ya maelekezo***, unaochukua nafasi ya *Hali ya maelekezo linganishi*.
+  Chaguo-msingi, *Pande za dira*, linafanya kazi kama awali: *Karibu Nami*, *Mbele Yangu* na *Alama
+  za Karibu* hutaja pande za dira, na matangazo ya kiotomatiki hutumia kushoto, kulia na mbele.
+  Ukichagua *Uso wa Saa*, *Digrii* au *Kushoto/Kulia*, sasa chaguo hilo linatumika pia kwa *Karibu
+  Nami*, *Mbele Yangu* na *Alama za Karibu*, si kwa matangazo ya kiotomatiki tu. Mwelekeo unaosafiri
+  kuelekea hutajwa kila mara kama upande wa dira.
+* **Sauti tatu kutoka programu asili ya Soundscape zimerudi**: sauti Soundscape inapoanza au kuamka,
+  sauti unaponyamazisha beacon, na sauti kabla Soundscape haijakuambia ni barabara gani iliyo mbele
+  yako au unasafiri kwenye barabara gani.
+* ***Mahali Nilipo* hutaja namba ya nyumba au mahali pa karibu kutoka upande kilipo**, badala ya
+  kutoka mahali uliposimama, ili usikie kiko upande gani.
+* **Marekebisho ya beacon.** Beacon iliyokuwa imenyamaza sasa inarudi unapoondoa unyamazishaji, au
+  baada ya simu au kubadilisha vipokea sauti. Beacon au njia mpya huanza kila mara bila
+  kunyamazishwa, hata kama ulinyamazisha ile iliyotangulia. Kubonyeza ifuatayo au iliyotangulia kwa
+  haraka ukifuata njia hakuachi tena beacon isiyo sahihi ikicheza, na *Simamisha Beacon* kutoka kwa
+  njia ya mkato au msaidizi wa sauti sasa huiondoa beacon pia kwenye skrini ya mwanzo.
+* Kwenye iPhone, kufungua *Mipangilio* hakusababishi tena programu kuacha kufanya kazi baada ya
+  kubadilisha baadhi ya swichi humo.
+* Marekebisho katika tafsiri nyingi, kutokana na ukaguzi wa wazungumzaji asilia.
+
+## Mabadiliko kati ya 2.0.95 na 2.0.120
+
+2.0.120 ndilo toleo kuu la sasa. Tumerekebisha matatizo kadhaa yaliyoripotiwa tangu 2.0.95, na
+matangazo sasa yanategemewa zaidi na anwani ni sahihi zaidi:
 
 * Matangazo ya kutembea kwa miguu huanza mapema zaidi baada ya kushuka kutoka kwenye basi au gari,
   na Soundscape hutambua haraka zaidi kwamba treni yako imeondoka kituoni.
@@ -36,6 +60,12 @@ anwani ni sahihi zaidi:
   unapoziingia badala ya kuchukuliwa kama njia ya miguu ya barabara.
 * *Mahali Nilipo* haikai kimya tena muunganisho wa mtandao ukiwa dhaifu.
 * Tatizo la kupakua ramani za nje ya mtandao limerekebishwa.
+* Barabara kwenye makutano hufafanuliwa kila mara kwa mpangilio kutoka kushoto kwenda kulia.
+* Namba za nyumba hupatikana kwa uhakika zaidi anwani inapoandika jina la mtaa tofauti na ramani,
+  kwa mfano kwa au bila alama za lafudhi au kwa ufupisho.
+* Mito iliyochorwa kwenye ramani kama eneo la maji sasa hutajwa kwa jina la mto.
+* Kilithuania kimeongezwa, na tafsiri nyingi sasa hufafanua kwa usahihi njia ya reli au ya tramu
+  isiyo na jina, badala ya kutaja treni au tramu.
 
 Baadhi ya mambo hufanya kazi kwa njia tofauti kidogo. Sasa Soundscape inaweza kutumia kihesabu hatua
 cha simu yako kujua unapotembea, hivyo inatambua mapema kwamba umeshuka kwenye gari au umesimama;
@@ -43,7 +73,10 @@ utaombwa ruhusa mpya ya *Shughuli za kimwili* (*Mwendo na Afya ya Mwili* kwenye 
 toleo hili kwa mara ya kwanza. Sauti sasa zimepangwa kwa lugha, kugusa moja hucheza sampuli yake, na
 kuchagua *Kiotomatiki* hutumia sauti chaguomsingi ya lugha yako. Kipengee cha menyu *Shiriki rekodi
 ya safari* kimeondolewa: *Wezesha kurekodi safari* ikiwa imewashwa, *Wasiliana na Usaidizi* huuliza
-kama ujumuishe safari yako iliyorekodiwa, ambayo sasa daima inahusu saa moja iliyopita.
+kama ujumuishe safari yako iliyorekodiwa, ambayo sasa daima inahusu saa moja iliyopita. Unaweza tena
+kuchagua lugha ya programu katika *Mipangilio*. Kwenye iPhone, usanidi sasa huomba ruhusa ya mahali
+na ruhusa mpya tangu mwanzo, na hueleza jinsi ya kuruhusu ufikiaji wa mahali *Kila Wakati*, ambao
+Soundscape inauhitaji ili iendelee kufanya kazi ukiwa nayo mfukoni.
 
 ## Mapya katika 2.0
 
@@ -69,7 +102,7 @@ kama ujumuishe safari yako iliyorekodiwa, ambayo sasa daima inahusu saa moja ili
 * **Anwani na majina bora ya maeneo.** Maeneo yasiyo na anwani yao sasa hupewa barabara na eneo
   yalipo, namba za nyumba huoanishwa na upande sahihi wa barabara, na vituo vya basi nchini Uingereza
   hutumia majina yao rasmi.
-* **Lugha mpya ishirini**, na hivyo jumla kufikia 46. Tovuti hii ya nyaraka pia imetafsiriwa.
+* **Lugha mpya ishirini na moja**, na hivyo jumla kufikia 47. Tovuti hii ya nyaraka pia imetafsiriwa.
 * **Amka Ukiondoka.** Unapoiweka Soundscape katika Hali ya Kulala, kitufe kipya cha *Amka Ukiondoka*
   kinaiweka badala yake katika Hali ya Kusinzia, nayo huamka yenyewe unapoondoka mahali hapo.
 * **Umbali mfupi na wa asili zaidi**, kwa vipimo vikubwa unaposonga kwa kasi.
@@ -229,11 +262,11 @@ Kazi kubwa imefanyika ili Soundscape ielezee maeneo kama vile mtu angeeleza:
 
 ### Lugha
 
-Lugha mpya ishirini zimeongezwa katika 2.0: Kiarabu, Kibengali, Kibulgaria, Kikatalani, Kikroatia,
-Kicheki, Kihausa, Kihungaria, Kiindonesia, Kikorea, Kimarathi, Kiserbia, Kislovakia, Kislovenia,
+Lugha mpya ishirini na moja zimeongezwa katika 2.0: Kiarabu, Kibengali, Kibulgaria, Kikatalani, Kikroatia,
+Kicheki, Kihausa, Kihungaria, Kiindonesia, Kikorea, Kilithuania, Kimarathi, Kiserbia, Kislovakia, Kislovenia,
 Kiswahili, Kitamil, Kitelugu, Kithai, Kiurdu na Kivietinamu. Lugha hizi zote ziko katika hatua ya
 alpha, na tunapenda sana kupata maoni kuhusu usahihi wake. Kwa jumla Soundscape sasa inapatikana kwa
-lugha 46, na tovuti hii ya nyaraka pia imetafsiriwa.
+lugha 47, na tovuti hii ya nyaraka pia imetafsiriwa.
 
 Kiarabu cha Misri kimeunganishwa na Kiarabu, na Kiluganda kimeondolewa, kwa kuwa hakuna hata kimoja
 kilichokuwa na maandishi ya kutosha yaliyotafsiriwa ili kiwe na manufaa.

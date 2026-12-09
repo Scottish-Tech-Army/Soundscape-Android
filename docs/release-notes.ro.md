@@ -15,15 +15,39 @@ Aceasta înseamnă că oricine poate accesa versiunea beta pur și simplu mergâ
 Principala schimbare
 este că Soundscape are acum ceva util de spus și atunci când călătoriți cu mașina, autobuzul sau
 trenul, nu doar când mergeți pe jos. Există de asemenea multă muncă de mai mică amploare privind modul
-în care sunt descrise locurile, douăzeci de limbi noi și o listă lungă de remedieri.
+în care sunt descrise locurile, douăzeci și una de limbi noi și o listă lungă de remedieri.
 
 Notele pentru versiunile mai vechi se află pe pagina
 [Note de lansare pentru 1.x]({{ "/v1.0-release-notes.html" | relative_url }}).
 
-## Modificări de la prima versiune de producție 2.0.95
+## Modificări de la 2.0.120
 
-Am remediat mai multe probleme raportate de la 2.0.95 încoace, iar anunțurile sunt mai fiabile și
-adresele mai precise:
+Aceste modificări sunt în versiunea beta și vor ajunge în următoarea versiune de producție.
+
+* **O setare nouă, *Mod direcții***, care înlocuiește *Mod direcții relative*. Valoarea implicită,
+  *Puncte cardinale*, funcționează ca înainte: *În jurul meu*, *Înaintea mea* și *Marcaje din
+  apropiere* indică puncte cardinale, iar anunțurile automate folosesc stânga, dreapta și înainte.
+  Dacă alegeți *Cadran de ceas*, *Grade* sau *Stânga/Dreapta*, alegerea se aplică acum și pentru *În
+  jurul meu*, *Înaintea mea* și *Marcaje din apropiere*, nu doar pentru anunțurile automate.
+  Direcția în care vă deplasați este dată întotdeauna ca punct cardinal.
+* **Revin trei sunete din aplicația Soundscape originală**: un sunet când Soundscape pornește sau se
+  trezește, un sunet când opriți sunetul balizei și un sunet înainte ca Soundscape să vă spună ce
+  drum aveți în față sau de-a lungul cărui drum călătoriți.
+* ***Locația mea* rostește un număr de casă sau un loc din apropiere din direcția în care se află**,
+  nu din locul în care stați, ca să auziți de ce parte se află.
+* **Remedieri pentru baliză.** O baliză care amuțise se aude din nou când reporniți sunetul, sau
+  după un apel telefonic ori o schimbare a căștilor. O baliză sau un traseu nou pornește întotdeauna
+  cu sunet, chiar dacă ați oprit sunetul celei anterioare. Apăsarea rapidă pe următorul sau
+  anteriorul pe un traseu nu mai lasă să cânte baliza greșită, iar *Oprește baliza* dintr-o comandă
+  rapidă sau dintr-un asistent vocal elimină acum baliza și de pe ecranul principal.
+* Pe iPhone, deschiderea *Setărilor* nu mai blochează aplicația după ce ați modificat acolo unele
+  comutatoare.
+* Corecturi în multe traduceri, pe baza verificărilor făcute de vorbitori nativi.
+
+## Modificări între 2.0.95 și 2.0.120
+
+2.0.120 este versiunea de producție actuală. Am remediat mai multe probleme raportate de la 2.0.95
+încoace, iar anunțurile sunt mai fiabile și adresele mai precise:
 
 * Anunțurile la mersul pe jos încep mai devreme după ce coborâți din autobuz sau din mașină, iar
   Soundscape observă mai repede că trenul dumneavoastră a plecat din gară.
@@ -36,6 +60,12 @@ adresele mai precise:
   anunțate când intrați pe ele, în loc să fie tratate ca trotuarul unui drum.
 * *Locația mea* nu mai rămâne tăcută la o conexiune slabă la rețea.
 * A fost remediată o problemă la descărcarea hărților offline.
+* Drumurile de la o intersecție sunt descrise întotdeauna în ordine, de la stânga la dreapta.
+* Numerele de casă sunt găsite mai sigur atunci când adresa scrie strada altfel decât harta, de
+  exemplu cu sau fără diacritice sau într-o formă prescurtată.
+* Râurile cartografiate ca suprafață de apă sunt numite cu numele râului.
+* A fost adăugată limba lituaniană, iar multe traduceri descriu acum corect o linie de cale ferată
+  sau de tramvai fără nume, în loc să numească trenul sau tramvaiul.
 
 Unele lucruri funcționează puțin diferit. Soundscape poate folosi acum contorul de pași al
 telefonului pentru a ști când mergeți pe jos, așa că observă mai repede că ați coborât dintr-un
@@ -44,7 +74,10 @@ permisiune, *Activitate fizică* (*Mișcare și fitness* pe iPhone). Vocile sunt
 limbă, atingerea uneia redă o mostră, iar alegerea *Automat* folosește vocea implicită pentru limba
 dvs. Elementul de meniu *Partajează înregistrarea deplasării* a dispărut: cu *Activează
 înregistrarea deplasării* pornit, *Contactează asistența* vă întreabă dacă doriți să includeți
-deplasarea înregistrată, care acoperă acum întotdeauna ultima oră.
+deplasarea înregistrată, care acoperă acum întotdeauna ultima oră. Puteți alege din nou limba
+aplicației în *Setări*. Pe iPhone, configurarea cere acum de la început accesul la locație și noua
+permisiune și explică cum să permiteți accesul la locație *Întotdeauna*, de care Soundscape are
+nevoie ca să funcționeze în buzunar.
 
 ## Noutăți în 2.0
 
@@ -71,7 +104,7 @@ deplasarea înregistrată, care acoperă acum întotdeauna ultima oră.
 * **Adrese și denumiri de locuri mai bune.** Locurile fără adresă proprie primesc acum strada și zona
   în care se află, numerele de casă sunt asociate părții corecte a străzii, iar stațiile de autobuz
   din Marea Britanie folosesc denumirile lor oficiale.
-* **Douăzeci de limbi noi**, ajungând la 46 în total. Și acest site de documentație a fost tradus.
+* **Douăzeci și una de limbi noi**, ajungând la 47 în total. Și acest site de documentație a fost tradus.
 * **Trezire la plecare.** Când puneți Soundscape în modul Repaus, noul buton *Trezire la plecare* îl
   trece în schimb în modul Amânare, iar aplicația se trezește singură când plecați.
 * **Distanțe mai scurte și mai firești**, cu unități mai mari când vă deplasați rapid.
@@ -233,10 +266,10 @@ S-a lucrat mult pentru ca Soundscape să descrie locurile așa cum ar face-o o p
 
 ### Limbi
 
-În 2.0 au fost adăugate douăzeci de limbi noi: arabă, bengaleză, bulgară, catalană, croată, cehă,
-hausa, maghiară, indoneziană, coreeană, marathi, sârbă, slovacă, slovenă, swahili, tamilă, telugu,
+În 2.0 au fost adăugate douăzeci și una de limbi noi: arabă, bengaleză, bulgară, catalană, croată, cehă,
+hausa, maghiară, indoneziană, coreeană, lituaniană, marathi, sârbă, slovacă, slovenă, swahili, tamilă, telugu,
 thailandeză, urdu și vietnameză. Toate aceste limbi sunt în stadiu alfa și ne dorim mult păreri despre
-acuratețea lor. În total, Soundscape este acum disponibil în 46 de limbi, iar acest site de
+acuratețea lor. În total, Soundscape este acum disponibil în 47 de limbi, iar acest site de
 documentație a fost de asemenea tradus.
 
 Araba egipteană a fost integrată în arabă, iar luganda a fost retrasă, întrucât niciuna nu avea

@@ -15,15 +15,39 @@ Tämä tarkoittaa, että kuka tahansa pääsee käyttämään beta-versiota yksi
 Tärkein muutos on,
 että Soundscapella on nyt jotain hyödyllistä sanottavaa myös silloin, kun matkustat autolla, bussilla
 tai junalla, eikä enää vain kävellessäsi. Lisäksi paikkojen kuvaamiseen on tehty paljon pienempää
-työtä, mukana on kaksikymmentä uutta kieltä ja pitkä lista korjauksia.
+työtä, mukana on kaksikymmentäyksi uutta kieltä ja pitkä lista korjauksia.
 
 Vanhempien versioiden tiedot löytyvät sivulta
 [Julkaisutiedot 1.x-versioille]({{ "/v1.0-release-notes.html" | relative_url }}).
 
-## Muutokset ensimmäisen tuotantoversion 2.0.95 jälkeen
+## Muutokset version 2.0.120 jälkeen
 
-Korjasimme useita version 2.0.95 jälkeen raportoituja ongelmia, ja ilmoitukset ovat luotettavampia
-ja osoitteet tarkempia:
+Nämä muutokset ovat beetaversiossa ja tulevat seuraavaan tuotantoversioon.
+
+* **Uusi asetus, *Suuntien tila***, joka korvaa asetuksen *Suhteellisten suuntien tila*. Oletusarvo
+  *Ilmansuunnat* toimii kuten ennenkin: *Lähiympäristö*, *Edessäpäin* ja *Lähiympäristön
+  merkitsimet* kertovat ilmansuunnat, ja automaattiset ilmoitukset käyttävät sanoja vasemmalla,
+  oikealla ja edessä. Jos valitset *Kellotaulu*, *Asteet* tai *Vasen / Oikea*, valinta koskee nyt
+  myös toimintoja *Lähiympäristö*, *Edessäpäin* ja *Lähiympäristön merkitsimet* eikä vain
+  automaattisia ilmoituksia. Kulkusuuntasi kerrotaan aina ilmansuuntana.
+* **Kolme ääntä alkuperäisestä Soundscape-sovelluksesta on palannut**: ääni, kun Soundscape
+  käynnistyy tai herää, ääni, kun mykistät majakan, ja ääni ennen kuin Soundscape kertoo, mikä tie
+  on edessäsi tai mitä tietä pitkin kuljet.
+* ***Oma sijaintini* kertoo talon numeron tai lähellä olevan paikan sen suunnasta**, eikä siitä,
+  missä seisot, joten kuulet, kummalla puolella se on.
+* **Korjauksia majakkaan.** Hiljaiseksi jäänyt majakka palaa kuuluviin, kun poistat mykistyksen, tai
+  puhelun tai kuulokkeiden vaihdon jälkeen. Uusi majakka tai reitti alkaa aina mykistämättömänä,
+  vaikka olisit mykistänyt edellisen. Seuraava- tai edellinen-painikkeen nopea painelu reitillä ei
+  enää jätä väärää majakkaa soimaan, ja *Pysäytä majakka* pikakomennosta tai ääniavustajasta poistaa
+  nyt majakan myös aloitusnäytöltä.
+* iPhonessa *Asetusten* avaaminen ei enää kaada sovellusta sen jälkeen, kun olet muuttanut siellä
+  joitakin kytkimiä.
+* Korjauksia moniin käännöksiin äidinkielisten puhujien tarkistusten ansiosta.
+
+## Muutokset versioiden 2.0.95 ja 2.0.120 välillä
+
+2.0.120 on nykyinen tuotantoversio. Korjasimme useita version 2.0.95 jälkeen raportoituja ongelmia,
+ja ilmoitukset ovat luotettavampia ja osoitteet tarkempia:
 
 * Kävelyn ilmoitukset alkavat aiemmin, kun nouset bussista tai autosta, ja Soundscape huomaa
   nopeammin, että junasi on lähtenyt asemalta.
@@ -36,6 +60,12 @@ ja osoitteet tarkempia:
   tulet niille, eikä niitä enää käsitellä tien jalkakäytävänä.
 * *Oma sijaintini* ei enää jää hiljaiseksi heikolla verkkoyhteydellä.
 * Offline-karttojen lataamisen ongelma on korjattu.
+* Risteyksen tiet kuvataan aina järjestyksessä vasemmalta oikealle.
+* Talonnumerot löytyvät luotettavammin, kun osoitteessa kadun nimi on kirjoitettu eri tavalla kuin
+  kartalla, esimerkiksi tarkkeiden kanssa tai ilman tai lyhennettynä.
+* Vesialueena kartoitetut joet mainitaan joen nimellä.
+* Liettua on lisätty, ja monet käännökset kuvaavat nyt nimettömän rautatie- tai raitiotielinjan
+  oikein junan tai raitiovaunun mainitsemisen sijaan.
 
 Jotkin asiat toimivat hieman eri tavalla. Soundscape voi nyt käyttää puhelimesi askelmittaria
 tunnistaakseen, milloin kävelet, joten se huomaa aiemmin, että olet noussut ajoneuvosta tai
@@ -44,6 +74,9 @@ aktiivisuus* -lupaa (iPhonessa *Liike ja kuntoilu*). Äänet on nyt ryhmitelty k
 napauttamalla kuulet näytteen, ja *Automaattinen* käyttää kielesi oletusääntä. Valikon kohta *Jaa
 matkan tallenne* on poistettu: kun *Ota matkojen tallennus käyttöön* on päällä, *Ota yhteyttä
 tukeen* kysyy, liitetäänkö tallennettu matkasi mukaan, ja tallenne kattaa nyt aina viimeisen tunnin.
+Sovelluksen kielen voi taas valita *Asetuksista*. iPhonessa käyttöönotto pyytää nyt heti alussa
+sijainnin käyttöoikeutta ja uutta lupaa, ja kertoo, miten sijainnin käyttö sallitaan *Aina*, mitä
+Soundscape tarvitsee toimiakseen taskussa.
 
 ## Uutta versiossa 2.0
 
@@ -70,7 +103,7 @@ tukeen* kysyy, liitetäänkö tallennettu matkasi mukaan, ja tallenne kattaa nyt
 * **Paremmat osoitteet ja paikannimet.** Paikat, joilla ei ole omaa osoitetta, saavat nyt kadun ja
   alueen, jolla ne sijaitsevat, talonnumerot yhdistetään kadun oikeaan puoleen, ja bussipysäkit
   Isossa-Britanniassa käyttävät virallisia nimiään.
-* **Kaksikymmentä uutta kieltä**, joten niitä on nyt yhteensä 46. Myös tämä dokumentaatiosivusto on
+* **Kaksikymmentäyksi uutta kieltä**, joten niitä on nyt yhteensä 47. Myös tämä dokumentaatiosivusto on
   käännetty.
 * **Herää kun poistut.** Kun siirrät Soundscapen lepotilaan, uusi *Herää kun poistut* -painike
   siirtää sen sen sijaan odotustilaan, ja se herää itsestään, kun lähdet paikalta.
@@ -232,10 +265,10 @@ Paljon työtä on tehty sen eteen, että Soundscape kuvaa paikkoja niin kuin ihm
 
 ### Kielet
 
-Versioon 2.0 on lisätty kaksikymmentä uutta kieltä: arabia, bengali, bulgaria, katalaani, kroatia,
-tšekki, hausa, unkari, indonesia, korea, marathi, serbia, slovakki, sloveeni, swahili, tamili, telugu,
+Versioon 2.0 on lisätty kaksikymmentäyksi uutta kieltä: arabia, bengali, bulgaria, katalaani, kroatia,
+tšekki, hausa, unkari, indonesia, korea, liettua, marathi, serbia, slovakki, sloveeni, swahili, tamili, telugu,
 thai, urdu ja vietnam. Kaikki nämä kielet ovat alfa-vaiheessa, ja toivomme palautetta niiden
-tarkkuudesta. Kaikkiaan Soundscape on nyt saatavilla 46 kielellä, ja myös tämä dokumentaatiosivusto on
+tarkkuudesta. Kaikkiaan Soundscape on nyt saatavilla 47 kielellä, ja myös tämä dokumentaatiosivusto on
 käännetty.
 
 Egyptin arabia on yhdistetty arabiaan ja luganda on vedetty pois, sillä kummallakaan ei ollut

@@ -15,16 +15,40 @@ Dat betekent dat iedereen toegang heeft tot de bètaversie door simpelweg [hier]
 De belangrijkste
 verandering is dat Soundscape nu ook iets nuttigs te melden heeft wanneer u met de auto, de bus of
 de trein reist, en niet langer alleen wanneer u te voet gaat. Daarnaast is er veel kleiner werk
-verzet aan de manier waarop plaatsen worden beschreven, zijn er twintig nieuwe talen bijgekomen en
+verzet aan de manier waarop plaatsen worden beschreven, zijn er eenentwintig nieuwe talen bijgekomen en
 is er een lange lijst met oplossingen.
 
 Opmerkingen bij oudere versies staan op de pagina
 [Releaseopmerkingen voor 1.x]({{ "/v1.0-release-notes.html" | relative_url }}).
 
-## Wijzigingen sinds de eerste productieversie 2.0.95
+## Wijzigingen sinds 2.0.120
 
-We hebben verschillende problemen opgelost die sinds 2.0.95 zijn gemeld, en de aankondigingen zijn
-betrouwbaarder en de adressen nauwkeuriger:
+Deze wijzigingen zitten in de bèta en komen in de volgende productieversie.
+
+* **Een nieuwe instelling, *Modus voor richtingen***, die de *Modus voor relatieve richtingen*
+  vervangt. De standaardwaarde, *Windrichtingen*, werkt zoals voorheen: *Om me heen*, *Vóór me* en
+  *Markeringen in de buurt* geven windrichtingen, en de automatische meldingen gebruiken links,
+  rechts en rechtdoor. Kiest u *Kloknotatie*, *Graden* of *Links/Rechts*, dan geldt dat nu ook voor
+  *Om me heen*, *Vóór me* en *Markeringen in de buurt*, en niet alleen voor de automatische
+  meldingen. De richting waarin u reist, wordt altijd als windrichting gegeven.
+* **Drie geluiden uit de oorspronkelijke Soundscape-app zijn terug**: een geluid wanneer Soundscape
+  start of ontwaakt, een geluid wanneer u het baken dempt, en een geluid voordat Soundscape u
+  vertelt welke weg er voor u ligt of langs welke weg u reist.
+* ***Mijn locatie* noemt een huisnummer of een plaats in de buurt vanuit de richting waar die
+  ligt**, in plaats van vanaf waar u staat, zodat u hoort aan welke kant het is.
+* **Verbeteringen aan het baken.** Een baken dat stil was gevallen, is weer te horen wanneer u het
+  dempen opheft, of na een telefoongesprek of een wissel van koptelefoon. Een nieuw baken of een
+  nieuwe route begint altijd ongedempt, ook als u het vorige had gedempt. Snel op volgende of vorige
+  drukken tijdens een route laat niet langer het verkeerde baken spelen, en *Baken stoppen* via een
+  snelkoppeling of spraakassistent haalt het baken nu ook van het startscherm.
+* Op de iPhone loopt het openen van *Instellingen* niet meer vast nadat u daar enkele schakelaars
+  hebt gewijzigd.
+* Verbeteringen in veel vertalingen, dankzij beoordelingen door moedertaalsprekers.
+
+## Wijzigingen tussen 2.0.95 en 2.0.120
+
+2.0.120 is de huidige productieversie. We hebben verschillende problemen opgelost die sinds 2.0.95
+zijn gemeld, en de aankondigingen zijn betrouwbaarder en de adressen nauwkeuriger:
 
 * Aankondigingen tijdens het lopen beginnen eerder nadat u uit de bus of auto bent gestapt, en
   Soundscape merkt sneller dat uw trein het station heeft verlaten.
@@ -37,6 +61,12 @@ betrouwbaarder en de adressen nauwkeuriger:
   als stoep van een weg te worden behandeld.
 * *Mijn locatie* blijft niet meer stil bij een slechte netwerkverbinding.
 * Een probleem met het downloaden van offline kaarten is opgelost.
+* De wegen bij een kruising worden altijd op volgorde van links naar rechts beschreven.
+* Huisnummers worden betrouwbaarder gevonden wanneer het adres de straat anders spelt dan de kaart,
+  bijvoorbeeld met of zonder accenten of in afgekorte vorm.
+* Rivieren die als wateroppervlak in kaart zijn gebracht, worden bij de naam van de rivier genoemd.
+* Litouws is toegevoegd, en veel vertalingen beschrijven een naamloze spoor- of tramlijn nu correct
+  in plaats van de trein of tram te noemen.
 
 Sommige dingen werken iets anders. Soundscape kan nu de stappenteller van uw telefoon gebruiken om
 te weten wanneer u loopt, zodat het eerder merkt dat u uit een voertuig bent gestapt of bent blijven
@@ -45,7 +75,9 @@ activiteit* (*Beweging en conditie* op iPhone). Stemmen zijn nu gegroepeerd per 
 stem speelt een voorbeeld af, en met *Automatisch* wordt de standaardstem voor uw taal gebruikt. Het
 menu-item *Reisopname delen* is verdwenen: als *Reisregistratie inschakelen* aanstaat, vraagt
 *Contact opnemen met ondersteuning* of uw opgenomen reis moet worden meegestuurd. Die opname beslaat
-nu altijd het laatste uur.
+nu altijd het laatste uur. U kunt de taal van de app weer kiezen in *Instellingen*. Op de iPhone
+vraagt de installatie nu meteen om locatietoegang en de nieuwe toestemming, en legt uit hoe u
+locatietoegang op *Altijd* zet, wat Soundscape nodig heeft om in uw zak te blijven werken.
 
 ## Nieuw in 2.0
 
@@ -72,7 +104,7 @@ nu altijd het laatste uur.
 * **Betere adressen en plaatsnamen.** Plaatsen zonder eigen adres krijgen nu de straat en de buurt
   waarin ze liggen, huisnummers worden aan de juiste kant van de straat gekoppeld en bushaltes in
   Groot-Brittannië gebruiken hun officiële namen.
-* **Twintig nieuwe talen**, waarmee het totaal op 46 komt. Ook deze documentatiewebsite is vertaald.
+* **Eenentwintig nieuwe talen**, waarmee het totaal op 47 komt. Ook deze documentatiewebsite is vertaald.
 * **Wek bij vertrek.** Wanneer u Soundscape in de slaapstand zet, zet de nieuwe knop *Wek bij
   vertrek* hem in plaats daarvan in de sluimerstand, en hij wordt vanzelf wakker zodra u vertrekt.
 * **Kortere, natuurlijkere afstanden**, met grotere eenheden wanneer u zich snel verplaatst.
@@ -237,10 +269,10 @@ Er is veel werk gestoken in het laten beschrijven van plaatsen zoals een mens da
 
 ### Talen
 
-In 2.0 zijn twintig nieuwe talen toegevoegd: Arabisch, Bengaals, Bulgaars, Catalaans, Kroatisch,
-Tsjechisch, Hausa, Hongaars, Indonesisch, Koreaans, Marathi, Servisch, Slowaaks, Sloveens, Swahili,
+In 2.0 zijn eenentwintig nieuwe talen toegevoegd: Arabisch, Bengaals, Bulgaars, Catalaans, Kroatisch,
+Tsjechisch, Hausa, Hongaars, Indonesisch, Koreaans, Litouws, Marathi, Servisch, Slowaaks, Sloveens, Swahili,
 Tamil, Telugu, Thai, Urdu en Vietnamees. Deze talen bevinden zich allemaal in het alfastadium en we
-horen graag hoe accuraat ze zijn. In totaal is Soundscape nu in 46 talen beschikbaar, en ook deze
+horen graag hoe accuraat ze zijn. In totaal is Soundscape nu in 47 talen beschikbaar, en ook deze
 documentatiewebsite is vertaald.
 
 Egyptisch Arabisch is opgegaan in het Arabisch en Luganda is teruggetrokken, omdat geen van beide

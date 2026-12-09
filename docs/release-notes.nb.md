@@ -14,16 +14,40 @@ Soundscape 2.0 er en stor utgivelse og er nå i åpen beta på Android.
 Det betyr at hvem som helst kan få tilgang til betaversjonen ved ganske enkelt å gå til Play-butikken [her](https://play.google.com/store/apps/details?id=org.scottishtecharmy.soundscape).
 Den viktigste endringen er at
 Soundscape nå har noe nyttig å si når du reiser med bil, buss eller tog, og ikke lenger bare når du
-går. I tillegg kommer mye mindre arbeid med hvordan steder beskrives, tjue nye språk og en lang liste
+går. I tillegg kommer mye mindre arbeid med hvordan steder beskrives, tjueen nye språk og en lang liste
 med feilrettinger.
 
 Merknader for eldre versjoner finnes på siden
 [Versjonsmerknader for 1.x]({{ "/v1.0-release-notes.html" | relative_url }}).
 
-## Endringer siden den første produksjonsutgaven 2.0.95
+## Endringer siden 2.0.120
 
-Vi har rettet flere problemer som er rapportert siden 2.0.95, og meldingene er mer pålitelige og
-adressene mer nøyaktige:
+Disse endringene er i betaversjonen og kommer med neste produksjonsversjon.
+
+* **En ny innstilling, *Modus for retninger***, som erstatter *Modus for relative retninger*.
+  Standardvalget, *Himmelretninger*, virker som før: *Rundt meg*, *Foran meg* og *Markører i
+  nærheten* oppgir himmelretninger, og de automatiske opplesningene bruker venstre, høyre og rett
+  frem. Velger du *Klokke*, *Grader* eller *Venstre/Høyre*, gjelder det nå også for *Rundt meg*,
+  *Foran meg* og *Markører i nærheten*, ikke bare for de automatiske opplesningene. Retningen du
+  beveger deg i, oppgis alltid som en himmelretning.
+* **Tre lyder fra den opprinnelige Soundscape-appen er tilbake**: en lyd når Soundscape starter
+  eller våkner, en lyd når du demper lydsignalet, og en lyd før Soundscape forteller deg hvilken vei
+  som ligger foran deg, eller hvilken vei du reiser langs.
+* ***Min posisjon* sier et husnummer eller et sted i nærheten fra retningen det ligger i**, i stedet
+  for fra der du står, slik at du hører hvilken side det er på.
+* **Rettelser for lydsignalet.** Et lydsignal som hadde blitt stille, kommer tilbake når du slår på
+  lyden igjen, eller etter en telefonsamtale eller et bytte av hodetelefoner. Et nytt lydsignal
+  eller en ny rute starter alltid med lyd, selv om du hadde dempet det forrige. Raske trykk på neste
+  eller forrige under en rute fører ikke lenger til at feil lydsignal spilles, og *Stopp lydsignal*
+  fra en snarvei eller en stemmeassistent fjerner nå også lydsignalet fra startskjermen.
+* På iPhone krasjer ikke appen lenger når du åpner *Innstillinger* etter å ha endret noen av
+  bryterne der.
+* Rettelser i mange oversettelser, takket være gjennomganger fra morsmålsbrukere.
+
+## Endringer mellom 2.0.95 og 2.0.120
+
+2.0.120 er den gjeldende produksjonsversjonen. Vi har rettet flere problemer som er rapportert siden
+2.0.95, og meldingene er mer pålitelige og adressene mer nøyaktige:
 
 * Meldinger når du går, starter tidligere etter at du har gått av bussen eller ut av bilen, og
   Soundscape merker raskere at toget ditt har kjørt fra stasjonen.
@@ -36,6 +60,12 @@ adressene mer nøyaktige:
   behandlet som fortauet til en vei.
 * *Min posisjon* er ikke lenger stille ved dårlig nettverkstilkobling.
 * Et problem med nedlasting av frakoblede kart er rettet.
+* Veiene i et kryss beskrives alltid i rekkefølge fra venstre mot høyre.
+* Husnumre blir funnet mer pålitelig når adressen staver gaten annerledes enn kartet, for eksempel
+  med eller uten aksenter eller i forkortet form.
+* Elver som er kartlagt som et vannområde, omtales med elvens navn.
+* Litauisk er lagt til, og mange oversettelser beskriver nå en navnløs jernbane- eller trikkelinje
+  riktig i stedet for å nevne toget eller trikken.
 
 Noen ting fungerer litt annerledes. Soundscape kan nå bruke skritttelleren på telefonen for å vite
 når du går, slik at den raskere merker at du har gått ut av et kjøretøy eller har stoppet; du blir
@@ -44,7 +74,9 @@ bedt om en ny tillatelse, *Fysisk aktivitet* (*Bevegelse og aktivitet* på iPhon
 prøve, og velger du *Automatisk*, brukes standardstemmen for språket ditt. Menyvalget *Del
 reiseregistrering* er fjernet: når *Aktiver registrering av reiser* er slått på, spør *Kontakt
 brukerstøtte* om den registrerte reisen din skal tas med, og registreringen dekker nå alltid den
-siste timen.
+siste timen. Du kan igjen velge språket i appen under *Innstillinger*. På iPhone spør oppsettet nå
+med en gang om posisjonstilgang og den nye tillatelsen, og forklarer hvordan du gir posisjonstilgang
+*Alltid*, som Soundscape trenger for å fortsette å virke i lommen.
 
 ## Nytt i 2.0
 
@@ -70,7 +102,7 @@ siste timen.
 * **Bedre adresser og stedsnavn.** Steder uten egen adresse får nå gaten og området de ligger i,
   husnumre knyttes til riktig side av gaten, og bussholdeplasser i Storbritannia bruker de offisielle
   navnene sine.
-* **Tjue nye språk**, slik at det nå er 46 til sammen. Også dette dokumentasjonsnettstedet er
+* **Tjueen nye språk**, slik at det nå er 47 til sammen. Også dette dokumentasjonsnettstedet er
   oversatt.
 * **Vekk meg når jeg forlater stedet.** Når du setter Soundscape i dvalemodus, setter den nye
   knappen *Vekk meg når jeg forlater stedet* den i stedet i pausemodus, og den våkner av seg selv
@@ -227,10 +259,10 @@ Det er lagt ned mye arbeid i at Soundscape skal beskrive steder slik et menneske
 
 ### Språk
 
-Tjue nye språk er lagt til i 2.0: arabisk, bengali, bulgarsk, katalansk, kroatisk, tsjekkisk, hausa,
-ungarsk, indonesisk, koreansk, marathi, serbisk, slovakisk, slovensk, swahili, tamil, telugu, thai,
+Tjueen nye språk er lagt til i 2.0: arabisk, bengali, bulgarsk, katalansk, kroatisk, tsjekkisk, hausa,
+ungarsk, indonesisk, koreansk, litauisk, marathi, serbisk, slovakisk, slovensk, swahili, tamil, telugu, thai,
 urdu og vietnamesisk. Alle disse språkene er i alfastadiet, og vi ønsker gjerne tilbakemelding om hvor
-nøyaktige de er. Til sammen er Soundscape nå tilgjengelig på 46 språk, og dette
+nøyaktige de er. Til sammen er Soundscape nå tilgjengelig på 47 språk, og dette
 dokumentasjonsnettstedet er også oversatt.
 
 Egyptisk arabisk er slått sammen med arabisk, og luganda er trukket tilbake, siden ingen av dem hadde

@@ -14,16 +14,40 @@ Soundscape 2.0 er stór útgáfa og er nú í opinni beta-prófun á Android.
 Það þýðir að hver sem er getur nálgast beta-útgáfuna einfaldlega með því að fara í Play Store [hér](https://play.google.com/store/apps/details?id=org.scottishtecharmy.soundscape).
 Stærsta breytingin er sú að nú
 hefur Soundscape eitthvað gagnlegt að segja þegar þú ferðast með bíl, strætó eða lest, ekki bara þegar
-þú gengur. Að auki hefur verið unnið mikið af smærri verkum um það hvernig staðir eru lýstir, tuttugu
-ný tungumál hafa bæst við og langur listi af lagfæringum.
+þú gengur. Að auki hefur verið unnið mikið af smærri verkum um það hvernig staðir eru lýstir, tuttugu og eitt
+nýtt tungumál hefur bæst við og langur listi af lagfæringum.
 
 Nótur fyrir eldri útgáfur eru á síðunni
 [Útgáfunótur fyrir 1.x]({{ "/v1.0-release-notes.html" | relative_url }}).
 
-## Breytingar frá fyrstu almennu útgáfunni 2.0.95
+## Breytingar frá 2.0.120
 
-Við höfum lagað nokkur vandamál sem tilkynnt hefur verið um frá útgáfu 2.0.95, og tilkynningar eru
-áreiðanlegri og heimilisföng nákvæmari:
+Þessar breytingar eru í beta-útgáfunni og koma í næstu almennu útgáfu.
+
+* **Ný stilling, *Framsetning átta***, sem kemur í stað *Afstæðar áttir*. Sjálfgefna stillingin,
+  *Höfuðáttir*, virkar eins og áður: *Í kringum mig*, *Fyrir framan mig* og *Nálæg merki* gefa upp
+  höfuðáttir og sjálfvirkar tilkynningar nota til vinstri, til hægri og beint áfram. Ef þú velur
+  *Klukkustefna*, *Gráður* eða *Vinstri / Hægri* gildir það nú líka um *Í kringum mig*, *Fyrir
+  framan mig* og *Nálæg merki*, ekki bara um sjálfvirkar tilkynningar. Stefnan sem þú ferðast í er
+  alltaf gefin upp sem höfuðátt.
+* **Þrjú hljóð úr upprunalega Soundscape-forritinu eru komin aftur**: hljóð þegar Soundscape ræsist
+  eða vaknar, hljóð þegar þú þaggar niður í hljóðvitanum og hljóð áður en Soundscape segir þér hvaða
+  vegur er fram undan eða eftir hvaða vegi þú ferðast.
+* ***Mín staðsetning* segir húsnúmer eða nálægan stað úr þeirri átt sem hann er í**, í stað þess að
+  segja það frá þeim stað sem þú stendur á, svo þú heyrir hvoru megin hann er.
+* **Lagfæringar á hljóðvita.** Hljóðviti sem hafði þagnað heyrist aftur þegar þú kveikir á hljóðinu,
+  eða eftir símtal eða skipti á heyrnartólum. Nýr hljóðviti eða leið byrjar alltaf með hljóði,
+  jafnvel þótt þú hafir þaggað niður í þeim fyrri. Hröð ýting á næsta eða fyrri á leið lætur ekki
+  lengur rangan hljóðvita spila, og *Slökkva á hljóðvita* úr flýtileið eða raddaðstoð fjarlægir nú
+  hljóðvitann líka af heimaskjánum.
+* Á iPhone hrynur forritið ekki lengur þegar þú opnar *Stillingar* eftir að hafa breytt einhverjum
+  rofum þar.
+* Lagfæringar á mörgum þýðingum, byggðar á yfirlestri móðurmálshafa.
+
+## Breytingar milli 2.0.95 og 2.0.120
+
+2.0.120 er núverandi almenn útgáfa. Við höfum lagað nokkur vandamál sem tilkynnt hefur verið um frá
+útgáfu 2.0.95, og tilkynningar eru áreiðanlegri og heimilisföng nákvæmari:
 
 * Tilkynningar á göngu byrja fyrr eftir að þú ferð út úr strætó eða bíl, og Soundscape tekur fyrr
   eftir því þegar lestin þín er farin af stöðinni.
@@ -36,6 +60,12 @@ Við höfum lagað nokkur vandamál sem tilkynnt hefur verið um frá útgáfu 2
   þess að vera meðhöndlaðir sem gangstétt vegar.
 * *Mín staðsetning* þagnar ekki lengur þegar nettenging er léleg.
 * Vandamál við niðurhal ónettengdra korta hefur verið lagað.
+* Vegunum við gatnamót er alltaf lýst í röð frá vinstri til hægri.
+* Húsnúmer finnast betur þegar heimilisfangið stafar götuna öðruvísi en kortið, til dæmis með eða án
+  kommu yfir staf eða í styttri mynd.
+* Ár sem eru kortlagðar sem vatnsflötur eru nefndar með nafni árinnar.
+* Litháíska hefur bæst við og margar þýðingar lýsa nú ónefndri járnbrautar- eða sporvagnalínu rétt í
+  stað þess að nefna lestina eða sporvagninn.
 
 Sumt virkar aðeins öðruvísi. Soundscape getur nú notað skrefateljara símans til að greina hvenær þú
 ert að ganga, svo það tekur fyrr eftir því að þú ert kominn út úr ökutæki eða hefur stoppað; þegar
@@ -44,7 +74,9 @@ og líkamlegt ástand* á iPhone). Raddirnar eru nú flokkaðar eftir tungumáli
 heyrirðu sýnishorn og ef þú velur *Sjálfvirkt* er sjálfgefin rödd tungumálsins þíns notuð.
 Valmyndaratriðið *Deila ferðaupptöku* er horfið: þegar kveikt er á *Virkja skráningu ferða* spyr
 *Hafa samband við þjónustuver* hvort þú viljir láta skráðu ferðina fylgja með, og hún nær nú alltaf
-yfir síðustu klukkustundina.
+yfir síðustu klukkustundina. Þú getur aftur valið tungumál forritsins í *Stillingum*. Á iPhone biður
+uppsetningin nú strax um aðgang að staðsetningu og nýju heimildina og útskýrir hvernig þú leyfir
+aðgang að staðsetningu *Alltaf*, sem Soundscape þarf til að halda áfram að virka í vasanum.
 
 ## Nýtt í 2.0
 
@@ -69,7 +101,7 @@ yfir síðustu klukkustundina.
 * **Betri heimilisföng og staðarheiti.** Staðir sem hafa ekkert eigið heimilisfang fá nú götuna og
   hverfið sem þeir eru í, húsnúmer eru tengd réttri hlið götunnar og strætóstoppistöðvar í Bretlandi
   nota opinber heiti sín.
-* **Tuttugu ný tungumál**, samtals eru þau nú 46. Þessi skjölunarvefur hefur einnig verið þýddur.
+* **Tuttugu og eitt nýtt tungumál**, samtals eru þau nú 47. Þessi skjölunarvefur hefur einnig verið þýddur.
 * **Vakna við brottför.** Þegar þú setur Soundscape í dvala setur nýi hnappurinn *Vakna við
   brottför* forritið í staðinn í lúra-ham, og það vaknar sjálft þegar þú ferð.
 * **Styttri og eðlilegri vegalengdir**, með stærri einingum þegar þú ferð hratt yfir.
@@ -224,10 +256,10 @@ Mikil vinna hefur farið í að Soundscape lýsi stöðum eins og manneskja mynd
 
 ### Tungumál
 
-Tuttugu ný tungumál bættust við í 2.0: arabíska, bengalska, búlgarska, katalónska, króatíska,
-tékkneska, hása, ungverska, indónesíska, kóreska, maratí, serbneska, slóvakíska, slóvenska, svahílí,
+Tuttugu og eitt nýtt tungumál bættist við í 2.0: arabíska, bengalska, búlgarska, katalónska, króatíska,
+tékkneska, hása, ungverska, indónesíska, kóreska, litháíska, maratí, serbneska, slóvakíska, slóvenska, svahílí,
 tamílska, telúgú, taílenska, úrdú og víetnamska. Öll þessi tungumál eru á alfa-stigi og okkur þætti
-mjög vænt um athugasemdir um nákvæmni þeirra. Alls er Soundscape nú fáanleg á 46 tungumálum og þessi
+mjög vænt um athugasemdir um nákvæmni þeirra. Alls er Soundscape nú fáanleg á 47 tungumálum og þessi
 skjölunarvefur hefur einnig verið þýddur.
 
 Egypsk arabíska var sameinuð arabísku og lúganda var dregin til baka, þar sem hvorugt hafði nægan

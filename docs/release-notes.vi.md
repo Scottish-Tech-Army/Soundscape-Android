@@ -14,16 +14,40 @@ Soundscape 2.0 là một bản phát hành lớn và hiện đang trong giai đo
 Điều này có nghĩa là bất kỳ ai cũng có thể dùng bản beta chỉ bằng cách vào Cửa hàng Play [tại đây](https://play.google.com/store/apps/details?id=org.scottishtecharmy.soundscape).
 Thay đổi nổi bật
 nhất là giờ đây Soundscape có điều gì đó hữu ích để nói khi bạn đi ô tô, xe buýt hoặc tàu hỏa, chứ
-không chỉ khi đi bộ. Bên cạnh đó là rất nhiều công việc nhỏ hơn về cách mô tả địa điểm, hai mươi ngôn
+không chỉ khi đi bộ. Bên cạnh đó là rất nhiều công việc nhỏ hơn về cách mô tả địa điểm, hai mươi mốt ngôn
 ngữ mới và một danh sách dài các bản sửa lỗi.
 
 Ghi chú của các phiên bản cũ hơn nằm ở trang
 [Ghi chú phát hành cho 1.x]({{ "/v1.0-release-notes.html" | relative_url }}).
 
-## Thay đổi kể từ bản phát hành chính thức đầu tiên 2.0.95
+## Thay đổi kể từ 2.0.120
 
-Chúng tôi đã sửa một số lỗi được báo cáo kể từ bản 2.0.95, và các thông báo giờ đáng tin cậy hơn,
-địa chỉ chính xác hơn:
+Những thay đổi này có trong bản beta và sẽ có trong bản phát hành chính thức tiếp theo.
+
+* **Một cài đặt mới, *Chế độ hướng***, thay cho *Chế độ hướng tương đối*. Lựa chọn mặc định, *Hướng
+  la bàn*, hoạt động như trước: *Xung quanh tôi*, *Phía trước tôi* và *Điểm đánh dấu gần đây* cho
+  biết hướng la bàn, còn các thông báo tự động dùng trái, phải và phía trước. Nếu bạn chọn *Mặt đồng
+  hồ*, *Độ* hoặc *Trái/Phải*, lựa chọn đó giờ cũng áp dụng cho *Xung quanh tôi*, *Phía trước tôi* và
+  *Điểm đánh dấu gần đây*, không chỉ cho các thông báo tự động. Hướng bạn đang đi luôn được cho biết
+  theo hướng la bàn.
+* **Ba âm thanh từ ứng dụng Soundscape gốc đã trở lại**: một âm khi Soundscape khởi động hoặc thức
+  dậy, một âm khi bạn tắt tiếng đèn hiệu, và một âm trước khi Soundscape cho bạn biết con đường nào
+  ở phía trước hoặc bạn đang đi dọc con đường nào.
+* ***Vị trí của tôi* đọc số nhà hoặc một địa điểm gần đó từ đúng hướng của nó**, thay vì từ chỗ bạn
+  đứng, để bạn nghe được nó ở phía nào.
+* **Sửa lỗi đèn hiệu.** Đèn hiệu bị im lặng giờ sẽ phát lại khi bạn bật tiếng, hoặc sau một cuộc gọi
+  hay khi đổi tai nghe. Đèn hiệu hoặc lộ trình mới luôn bắt đầu với âm thanh bật, kể cả khi bạn đã
+  tắt tiếng cái trước. Nhấn nhanh tiếp theo hoặc trước đó khi đi theo lộ trình không còn để sai đèn
+  hiệu phát nữa, và *Tắt đèn hiệu* từ phím tắt hoặc trợ lý giọng nói giờ cũng xóa đèn hiệu khỏi màn
+  hình chính.
+* Trên iPhone, mở *Cài đặt* không còn làm ứng dụng bị treo sau khi bạn đã thay đổi một số công tắc ở
+  đó.
+* Sửa nhiều bản dịch, nhờ các bài đánh giá của người bản ngữ.
+
+## Thay đổi giữa 2.0.95 và 2.0.120
+
+2.0.120 là bản phát hành chính thức hiện tại. Chúng tôi đã sửa một số lỗi được báo cáo kể từ bản
+2.0.95, và các thông báo giờ đáng tin cậy hơn, địa chỉ chính xác hơn:
 
 * Thông báo khi đi bộ bắt đầu sớm hơn sau khi bạn xuống xe buýt hoặc ô tô, và Soundscape nhận ra
   nhanh hơn khi tàu của bạn đã rời ga.
@@ -36,6 +60,12 @@ Chúng tôi đã sửa một số lỗi được báo cáo kể từ bản 2.0.9
   vỉa hè của một con đường.
 * *Vị trí của tôi* không còn im lặng khi kết nối mạng yếu.
 * Đã sửa một lỗi khi tải bản đồ ngoại tuyến.
+* Các con đường tại một giao lộ luôn được mô tả theo thứ tự từ trái sang phải.
+* Số nhà được tìm thấy đáng tin cậy hơn khi địa chỉ viết tên đường khác với bản đồ, ví dụ có hoặc
+  không có dấu, hoặc ở dạng viết tắt.
+* Các con sông được lập bản đồ dưới dạng mặt nước giờ được gọi bằng tên sông.
+* Đã thêm tiếng Litva, và nhiều bản dịch giờ mô tả đúng một tuyến đường sắt hoặc xe điện không tên,
+  thay vì gọi tên tàu hỏa hoặc xe điện.
 
 Một số thứ hoạt động hơi khác. Giờ đây Soundscape có thể dùng bộ đếm bước của điện thoại để biết khi
 nào bạn đang đi bộ, nhờ đó nhận ra sớm hơn rằng bạn đã xuống xe hoặc dừng lại; khi mở phiên bản này
@@ -43,7 +73,10 @@ lần đầu, bạn sẽ được yêu cầu cấp quyền mới *Hoạt động
 iPhone). Các giọng đọc giờ được nhóm theo ngôn ngữ, chạm vào một giọng sẽ phát mẫu, và chọn *Tự
 động* sẽ dùng giọng mặc định cho ngôn ngữ của bạn. Mục menu *Chia sẻ bản ghi hành trình* đã bị bỏ:
 khi *Bật ghi lại hành trình di chuyển* đang bật, *Liên hệ hỗ trợ* sẽ hỏi có đính kèm hành trình đã
-ghi của bạn không, và bản ghi này giờ luôn bao gồm một giờ gần nhất.
+ghi của bạn không, và bản ghi này giờ luôn bao gồm một giờ gần nhất. Bạn lại có thể chọn ngôn ngữ
+của ứng dụng trong *Cài đặt*. Trên iPhone, phần thiết lập giờ hỏi quyền truy cập vị trí và quyền mới
+ngay từ đầu, đồng thời giải thích cách cho phép truy cập vị trí *Luôn luôn*, điều Soundscape cần để
+tiếp tục hoạt động khi ở trong túi bạn.
 
 ## Có gì mới trong 2.0
 
@@ -69,7 +102,7 @@ ghi của bạn không, và bản ghi này giờ luôn bao gồm một giờ g�
 * **Địa chỉ và tên địa điểm tốt hơn.** Những nơi không có địa chỉ riêng giờ được gắn với con phố và
   khu vực nơi chúng tọa lạc, số nhà được khớp với đúng bên đường, và các điểm dừng xe buýt ở Vương
   quốc Anh dùng tên chính thức của chúng.
-* **Hai mươi ngôn ngữ mới**, nâng tổng số lên 46. Trang tài liệu này cũng đã được dịch.
+* **Hai mươi mốt ngôn ngữ mới**, nâng tổng số lên 47. Trang tài liệu này cũng đã được dịch.
 * **Thức dậy khi rời đi.** Khi bạn đưa Soundscape vào Chế độ Ngủ, nút *Thức dậy khi rời đi* mới sẽ
   chuyển ứng dụng sang Chế độ Tạm nghỉ, và ứng dụng tự thức dậy khi bạn rời đi.
 * **Khoảng cách ngắn gọn, tự nhiên hơn**, dùng đơn vị lớn hơn khi bạn di chuyển nhanh.
@@ -227,10 +260,10 @@ Rất nhiều công sức đã bỏ ra để Soundscape mô tả địa điểm 
 
 ### Ngôn ngữ
 
-Hai mươi ngôn ngữ mới đã được thêm vào 2.0: tiếng Ả Rập, Bengal, Bulgaria, Catalan, Croatia, Séc,
-Hausa, Hungary, Indonesia, Hàn, Marathi, Serbia, Slovakia, Slovenia, Swahili, Tamil, Telugu, Thái,
+Hai mươi mốt ngôn ngữ mới đã được thêm vào 2.0: tiếng Ả Rập, Bengal, Bulgaria, Catalan, Croatia, Séc,
+Hausa, Hungary, Indonesia, Hàn, Litva, Marathi, Serbia, Slovakia, Slovenia, Swahili, Tamil, Telugu, Thái,
 Urdu và Việt. Tất cả những ngôn ngữ này đều đang ở giai đoạn alpha, và chúng tôi rất mong nhận được
-phản hồi về độ chính xác của chúng. Tổng cộng Soundscape hiện có sẵn bằng 46 ngôn ngữ, và trang tài
+phản hồi về độ chính xác của chúng. Tổng cộng Soundscape hiện có sẵn bằng 47 ngôn ngữ, và trang tài
 liệu này cũng đã được dịch.
 
 Tiếng Ả Rập Ai Cập đã được gộp vào tiếng Ả Rập, còn tiếng Luganda đã được rút lại, vì cả hai đều không

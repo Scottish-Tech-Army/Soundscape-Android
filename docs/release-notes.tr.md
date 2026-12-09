@@ -14,16 +14,40 @@ Soundscape 2.0 büyük bir sürüm ve artık Android'de açık beta aşamasında
 Bu, herkesin Play Store'a [buradan](https://play.google.com/store/apps/details?id=org.scottishtecharmy.soundscape) giderek beta sürümüne kolayca erişebileceği anlamına geliyor.
 En önemli değişiklik, Soundscape'in
 artık yalnızca yürürken değil, arabayla, otobüsle veya trenle yolculuk ederken de söyleyecek yararlı
-bir şeyinin olması. Bunun yanında yerlerin nasıl tarif edildiğine dair pek çok küçük çalışma, yirmi
+bir şeyinin olması. Bunun yanında yerlerin nasıl tarif edildiğine dair pek çok küçük çalışma, yirmi bir
 yeni dil ve uzun bir düzeltme listesi var.
 
 Daha eski sürümlerin notları
 [1.x sürüm notları]({{ "/v1.0-release-notes.html" | relative_url }}) sayfasında.
 
-## İlk kararlı sürüm 2.0.95'ten bu yana değişiklikler
+## 2.0.120'den bu yana yapılan değişiklikler
 
-2.0.95'ten bu yana bildirilen birkaç sorunu düzelttik; anonslar daha güvenilir, adresler de daha
-doğru:
+Bu değişiklikler beta sürümünde yer alıyor ve bir sonraki kararlı sürümle gelecek.
+
+* ***Göreli Yön Modu*'nun yerini alan yeni bir *Yön Modu* ayarı.** Varsayılan seçenek olan *Pusula
+  Yönleri* eskisi gibi çalışır: *Etrafımda*, *Önümde* ve *Yakındaki Kayıtlı Noktalar* pusula
+  yönlerini söyler, otomatik bildirimler ise sol, sağ ve düz ileri ifadelerini kullanır. *Saat
+  Kadranı*, *Derece* veya *Sol/Sağ* seçildiğinde bu artık otomatik bildirimlerin yanı sıra
+  *Etrafımda*, *Önümde* ve *Yakındaki Kayıtlı Noktalar* için de geçerlidir. Gittiğiniz yön her zaman
+  pusula yönü olarak söylenir.
+* **Orijinal Soundscape uygulamasından üç ses geri döndü**: Soundscape başladığında veya uyandığında
+  bir ses, işareti sessize aldığınızda bir ses ve Soundscape önünüzdeki yolu ya da hangi yol boyunca
+  ilerlediğinizi söylemeden önce bir ses.
+* ***Konumum*, bir kapı numarasını veya yakındaki bir yeri bulunduğu yönden söyler**; durduğunuz
+  yerden değil. Böylece hangi tarafta olduğunu duyarsınız.
+* **İşaret düzeltmeleri.** Sessizleşmiş bir işaret, sesini açtığınızda ya da bir telefon
+  görüşmesinden veya kulaklık değişikliğinden sonra yeniden duyulur. Yeni bir işaret veya rota,
+  öncekini sessize almış olsanız bile her zaman sesli başlar. Bir rotada ileri veya geri düğmesine
+  hızlıca basmak artık yanlış işaretin çalmasına yol açmaz ve bir kısayoldan ya da sesli asistandan
+  *İşareti Durdur* artık işareti ana ekrandan da kaldırır.
+* iPhone'da, oradaki bazı anahtarları değiştirdikten sonra *Ayarlar*'ı açmak artık uygulamanın
+  çökmesine yol açmıyor.
+* Ana dili konuşanların incelemeleri sayesinde birçok çeviride düzeltmeler.
+
+## 2.0.95 ile 2.0.120 arasındaki değişiklikler
+
+2.0.120, şu anki kararlı sürümdür. 2.0.95'ten bu yana bildirilen birkaç sorunu düzelttik; anonslar
+daha güvenilir, adresler de daha doğru:
 
 * Yürüyüş anonsları otobüsten veya arabadan indikten sonra daha erken başlıyor ve Soundscape
   treninizin istasyondan ayrıldığını daha çabuk fark ediyor.
@@ -35,6 +59,12 @@ doğru:
   alınmak yerine, üzerlerine çıktığınızda anons ediliyor.
 * *Konumum* artık zayıf ağ bağlantısında sessiz kalmıyor.
 * Çevrimdışı harita indirmeyle ilgili bir sorun düzeltildi.
+* Bir kavşaktaki yollar her zaman soldan sağa doğru sırayla tarif edilir.
+* Adres, sokağı haritadakinden farklı yazdığında, örneğin aksanlı ya da aksansız veya kısaltılmış
+  biçimde, kapı numaraları daha güvenilir şekilde bulunur.
+* Su alanı olarak haritalanan nehirler, nehrin adıyla anılır.
+* Litvanca eklendi ve birçok çeviri artık adsız bir demiryolu veya tramvay hattını treni ya da
+  tramvayı adlandırmak yerine doğru şekilde tarif ediyor.
 
 Bazı şeyler biraz farklı çalışıyor. Soundscape artık yürüdüğünüzü anlamak için telefonunuzun adım
 sayarını kullanabiliyor; böylece bir araçtan indiğinizi ya da durduğunuzu daha erken fark ediyor. Bu
@@ -43,6 +73,9 @@ Kondisyon*). Sesler artık dile göre gruplandırılıyor, bir sese dokunmak ör
 *Otomatik* seçeneği dilinizin varsayılan sesini kullanıyor. *Seyahat kaydını paylaş* menü öğesi
 kaldırıldı: *Seyahat kaydını etkinleştir* açıkken *Destek ile iletişime geç*, kaydedilen
 yolculuğunuzun eklenip eklenmeyeceğini soruyor; bu kayıt artık her zaman son bir saati kapsıyor.
+Uygulamanın dilini yeniden *Ayarlar*'dan seçebilirsiniz. iPhone'da kurulum artık konum erişimini ve
+yeni izni en başta istiyor ve Soundscape'in cebinizde çalışmaya devam etmesi için gereken *Her
+Zaman* konum erişimine nasıl izin verileceğini açıklıyor.
 
 ## 2.0'daki yenilikler
 
@@ -70,7 +103,7 @@ yolculuğunuzun eklenip eklenmeyeceğini soruyor; bu kayıt artık her zaman son
 * **Daha iyi adresler ve yer adları.** Kendi adresi olmayan yerler artık bulundukları sokağı ve
   bölgeyi alıyor, kapı numaraları sokağın doğru tarafıyla eşleştiriliyor ve Büyük Britanya'daki otobüs
   durakları resmi adlarını kullanıyor.
-* **Yirmi yeni dil**, böylece toplam 46 oldu. Bu belge sitesi de çevrildi.
+* **Yirmi bir yeni dil**, böylece toplam 47 oldu. Bu belge sitesi de çevrildi.
 * **Ayrıldığımda Uyandır.** Soundscape'i Uyku Modu'na aldığınızda, yeni *Ayrıldığımda Uyandır*
   düğmesi onu bunun yerine Erteleme Modu'na alır ve oradan ayrıldığınızda kendiliğinden uyanır.
 * **Daha kısa, daha doğal mesafeler**, hızlı hareket ederken daha büyük birimlerle.
@@ -229,10 +262,10 @@ Soundscape'in yerleri bir insanın tarif edeceği gibi tarif etmesi için çok �
 
 ### Diller
 
-2.0'da yirmi yeni dil eklendi: Arapça, Bengalce, Bulgarca, Katalanca, Hırvatça, Çekçe, Hausa dili,
-Macarca, Endonezce, Korece, Marathi, Sırpça, Slovakça, Slovence, Svahili, Tamilce, Telugu, Tayca, Urduca
+2.0'da yirmi bir yeni dil eklendi: Arapça, Bengalce, Bulgarca, Katalanca, Hırvatça, Çekçe, Hausa dili,
+Macarca, Endonezce, Korece, Litvanca, Marathi, Sırpça, Slovakça, Slovence, Svahili, Tamilce, Telugu, Tayca, Urduca
 ve Vietnamca. Bu dillerin tamamı alfa aşamasındadır ve doğrulukları hakkında geri bildirim almayı çok
-isteriz. Toplamda Soundscape artık 46 dilde kullanılabiliyor ve bu belge sitesi de çevrildi.
+isteriz. Toplamda Soundscape artık 47 dilde kullanılabiliyor ve bu belge sitesi de çevrildi.
 
 Mısır Arapçası Arapçaya dahil edildi ve Luganda geri çekildi; ikisinde de yararlı olacak kadar çevrilmiş
 metin yoktu.

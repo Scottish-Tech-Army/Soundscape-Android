@@ -14,16 +14,40 @@ Soundscape 2.0 er en stor udgivelse og er nu i åben beta på Android.
 Det betyder, at alle kan få adgang til betaversionen ved blot at gå til Play Butik [her](https://play.google.com/store/apps/details?id=org.scottishtecharmy.soundscape).
 Den vigtigste ændring er, at
 Soundscape nu har noget nyttigt at sige, når du rejser med bil, bus eller tog, og ikke længere kun
-når du går. Dertil kommer en mængde mindre arbejde med, hvordan steder beskrives, tyve nye sprog og
+når du går. Dertil kommer en mængde mindre arbejde med, hvordan steder beskrives, enogtyve nye sprog og
 en lang liste af rettelser.
 
 Noter til ældre versioner findes på siden
 [Udgivelsesnoter for 1.x]({{ "/v1.0-release-notes.html" | relative_url }}).
 
-## Ændringer siden den første produktionsudgave 2.0.95
+## Ændringer siden 2.0.120
 
-Vi har rettet flere problemer, som er blevet rapporteret siden 2.0.95, og lydbeskederne er mere
-pålidelige og adresserne mere præcise:
+Disse ændringer er i betaversionen og kommer med den næste produktionsversion.
+
+* **En ny indstilling, *Tilstand for retninger***, der erstatter *Tilstand for relative retninger*.
+  Standardindstillingen, *Verdenshjørner*, virker som før: *Omkring mig*, *Foran mig* og *Mærker i
+  nærheden* angiver verdenshjørner, og de automatiske meddelelser bruger venstre, højre og ligeud.
+  Vælger du *Urskive*, *Grader* eller *Venstre/Højre*, gælder det nu også for *Omkring mig*, *Foran
+  mig* og *Mærker i nærheden* og ikke kun for de automatiske meddelelser. Den retning, du bevæger
+  dig i, angives altid som et verdenshjørne.
+* **Tre lyde fra den oprindelige Soundscape-app er tilbage**: en lyd, når Soundscape starter eller
+  vågner, en lyd, når du slår lyden fra på lydfyret, og en lyd, før Soundscape fortæller dig,
+  hvilken vej der ligger foran dig, eller hvilken vej du kører ad.
+* ***Min placering* siger et husnummer eller et sted i nærheden fra dets retning**, i stedet for fra
+  der, hvor du står, så du kan høre, hvilken side det ligger på.
+* **Rettelser til lydfyret.** Et lydfyr, der var blevet tavst, kommer tilbage, når du slår lyden til
+  igen, eller efter et telefonopkald eller et skift af hovedtelefoner. Et nyt lydfyr eller en ny
+  rute starter altid med lyd, også selvom du havde slået lyden fra på det forrige. Hurtige tryk på
+  næste eller forrige under en rute får ikke længere det forkerte lydfyr til at spille, og *Stop
+  lydfyr* fra en genvej eller en stemmeassistent fjerner nu også lydfyret fra startskærmen.
+* På iPhone går appen ikke længere ned, når du åbner *Indstillinger*, efter at du har ændret nogle
+  af kontakterne der.
+* Rettelser i mange oversættelser, takket være gennemlæsninger fra modersmålstalere.
+
+## Ændringer mellem 2.0.95 og 2.0.120
+
+2.0.120 er den aktuelle produktionsversion. Vi har rettet flere problemer, som er blevet rapporteret
+siden 2.0.95, og lydbeskederne er mere pålidelige og adresserne mere præcise:
 
 * Lydbeskeder, mens du går, starter hurtigere, når du står af bussen eller ud af bilen, og
   Soundscape opdager hurtigere, når dit tog er kørt fra stationen.
@@ -36,6 +60,12 @@ pålidelige og adresserne mere præcise:
   at blive behandlet som en vejs fortov.
 * *Min placering* forbliver ikke længere tavs ved en dårlig netværksforbindelse.
 * Et problem med at downloade offlinekort er rettet.
+* Vejene ved et kryds beskrives altid i rækkefølge fra venstre mod højre.
+* Husnumre findes mere pålideligt, når adressen staver gaden anderledes end kortet, for eksempel med
+  eller uden accenter eller i forkortet form.
+* Floder, der er kortlagt som et vandområde, nævnes ved flodens navn.
+* Litauisk er kommet til, og mange oversættelser beskriver nu en unavngiven jernbane- eller
+  sporvognslinje korrekt i stedet for at nævne toget eller sporvognen.
 
 Nogle ting fungerer lidt anderledes. Soundscape kan nu bruge din telefons skridttæller til at
 registrere, hvornår du går, så den hurtigere opdager, at du er steget ud af et køretøj eller er
@@ -44,6 +74,9 @@ du åbner denne version første gang. Stemmerne er nu grupperet efter sprog, et 
 afspiller en prøve, og vælger du *Automatisk*, bruges standardstemmen for dit sprog. Menupunktet
 *Del optagelse af rejse* er fjernet: når *Aktivér optagelse af rejser* er slået til, spørger
 *Kontakt support*, om din optagede rejse skal med, og optagelsen dækker nu altid den seneste time.
+Du kan igen vælge appens sprog under *Indstillinger*. På iPhone beder opsætningen nu straks om
+adgang til placering og om den nye tilladelse og forklarer, hvordan du giver adgang til placering
+*Altid*, som Soundscape skal bruge for at blive ved med at virke i lommen.
 
 ## Nyt i 2.0
 
@@ -69,7 +102,7 @@ afspiller en prøve, og vælger du *Automatisk*, bruges standardstemmen for dit 
 * **Bedre adresser og stednavne.** Steder uden egen adresse får nu den gade og det område, de ligger
   i, husnumre knyttes til den rigtige side af gaden, og busstoppesteder i Storbritannien bruger deres
   officielle navne.
-* **Tyve nye sprog**, så der nu er 46 i alt. Også dette dokumentationswebsted er oversat.
+* **Enogtyve nye sprog**, så der nu er 47 i alt. Også dette dokumentationswebsted er oversat.
 * **Væk, når jeg forlader stedet.** Når du sætter Soundscape i dvale, kan den nye knap *Væk, når jeg
   forlader stedet* i stedet sætte den i slumretilstand, så den vågner af sig selv, når du går.
 * **Kortere, mere naturlige afstande**, med større enheder når du bevæger dig hurtigt.
@@ -224,10 +257,10 @@ Der er lagt meget arbejde i, at Soundscape beskriver steder, som et menneske vil
 
 ### Sprog
 
-Tyve nye sprog er kommet til i 2.0: arabisk, bengali, bulgarsk, catalansk, kroatisk, tjekkisk,
-hausa, ungarsk, indonesisk, koreansk, marathi, serbisk, slovakisk, slovensk, swahili, tamil, telugu,
+Enogtyve nye sprog er kommet til i 2.0: arabisk, bengali, bulgarsk, catalansk, kroatisk, tjekkisk,
+hausa, ungarsk, indonesisk, koreansk, litauisk, marathi, serbisk, slovakisk, slovensk, swahili, tamil, telugu,
 thai, urdu og vietnamesisk. Disse sprog er alle i alfa-stadiet, og vi vil meget gerne have
-tilbagemeldinger om, hvor præcise de er. I alt er Soundscape nu tilgængelig på 46 sprog, og dette
+tilbagemeldinger om, hvor præcise de er. I alt er Soundscape nu tilgængelig på 47 sprog, og dette
 dokumentationswebsted er også oversat.
 
 Egyptisk arabisk er lagt sammen med arabisk, og luganda er trukket tilbage, da ingen af dem havde

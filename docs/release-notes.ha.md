@@ -15,16 +15,39 @@ Wannan yana nufin kowa zai iya samun sakin beta ta hanyar zuwa Play Store kawai 
 Babban
 canjin shi ne cewa yanzu Soundscape yana da abin da zai fada mai amfani lokacin da kake tafiya da
 mota, bas ko jirgin kasa, ba kawai lokacin da kake tafiya a kafa ba. Bugu da kari, an yi aiki mai
-yawa amma karami kan yadda ake bayyana wurare, an kara sabbin harsuna ashirin, kuma akwai dogon
+yawa amma karami kan yadda ake bayyana wurare, an kara sabbin harsuna ashirin da daya, kuma akwai dogon
 jerin gyare-gyare.
 
 Bayanan sigogin da suka gabata suna shafin
 [Bayanan sakin sigar 1.x]({{ "/v1.0-release-notes.html" | relative_url }}).
 
-## Canje-canje tun bayan sakin farko na 2.0.95
+## Canje-canje tun daga 2.0.120
 
-Mun gyara matsaloli da dama da aka ba da rahotonsu tun daga 2.0.95, kuma sanarwa ta fi dogaro,
-adireshi kuma sun fi daidai:
+Wadannan canje-canje suna cikin sigar beta kuma za su zo a sigar samarwa ta gaba.
+
+* **Sabon saiti, *Yanayin alkibla***, wanda ya maye gurbin *Yanayin alkiblar dangi*. Tsohon zabi,
+  *Kusurwoyin duniya*, yana aiki kamar da: *Kewaye da Ni*, *Gaba da Ni* da *Alamomi na Kusa* suna
+  fadin kusurwoyin duniya, kuma sanarwar kai-tsaye tana amfani da hagu, dama da gaba. Idan ka zabi
+  *Fuskar Agogo*, *Digiri* ko *Hagu/Dama*, yanzu hakan yana aiki ga *Kewaye da Ni*, *Gaba da Ni* da
+  *Alamomi na Kusa* ma, ba sanarwar kai-tsaye kadai ba. Alkiblar da kake tafiya a kanta ana fadin ta
+  kullum a matsayin kusurwar duniya.
+* **Sautuka uku daga ainihin manhajar Soundscape sun dawo**: sauti lokacin da Soundscape ta fara ko
+  ta farka, sauti lokacin da ka yi wa sigina shiru, da sauti kafin Soundscape ta gaya maka wace
+  hanya ce a gabanka ko wace hanya kake bi.
+* ***Wurina* yana fadin lambar gida ko wuri na kusa daga alkiblar da yake**, maimakon daga inda kake
+  tsaye, don ka ji a wane gefe yake.
+* **Gyare-gyaren sigina.** Siginar da ta yi shiru yanzu tana dawowa idan ka cire shiru, ko bayan
+  kiran waya ko canza belun kunne. Sabuwar sigina ko hanya kullum tana farawa ba tare da shiru ba,
+  ko da ka yi wa ta baya shiru. Danna na gaba ko na baya da sauri yayin bin hanya ba ya barin
+  siginar da ba daidai ba tana kara, kuma *Tsayar da Sigina* daga gajeriyar hanya ko mataimakin
+  murya yanzu yana cire siginar daga allon gida ma.
+* A iPhone, bude *Saitunan* ba ya sa manhajar ta daina aiki bayan ka canza wasu maballai a ciki.
+* Gyare-gyare a fassarori da yawa, bisa bitar masu magana da harshen a matsayin harshen uwa.
+
+## Canje-canje tsakanin 2.0.95 da 2.0.120
+
+2.0.120 ita ce sigar samarwa ta yanzu. Mun gyara matsaloli da dama da aka ba da rahotonsu tun daga
+2.0.95, kuma sanarwa ta fi dogaro, adireshi kuma sun fi daidai:
 
 * Sanarwar tafiya a kafa tana farawa da wuri bayan ka sauka daga bas ko mota, kuma Soundscape yana
   gane da sauri cewa jirgin kasanka ya bar tasha.
@@ -37,6 +60,12 @@ adireshi kuma sun fi daidai:
   ruwa, ana sanar da su lokacin da ka shiga su maimakon a ɗauke su a matsayin gefen titi.
 * *Wurina* ba ya ƙara yin shiru idan haɗin intanet ba shi da ƙarfi.
 * An gyara wata matsala wajen sauke taswirori don amfani ba tare da intanet ba.
+* Ana bayyana hanyoyin da ke mahadar hanya kullum bisa tsari daga hagu zuwa dama.
+* Ana samun lambobin gida da kyau idan adireshin ya rubuta sunan titi daban da taswira, misali da
+  alamomin lafazi ko babu, ko a gajarce.
+* Koguna da aka zana a taswira a matsayin fadin ruwa yanzu ana kiran su da sunan kogin.
+* An kara harshen Lithuaniya, kuma fassarori da yawa yanzu suna bayyana layin jirgin kasa ko na tram
+  mara suna daidai, maimakon ambaton jirgin kasa ko tram.
 
 Wasu abubuwa suna aiki da ɗan bambanci. Yanzu Soundscape na iya amfani da ma’aunin matakai na
 wayarka don sanin lokacin da kake tafiya da ƙafa, don haka zai lura da wuri cewa ka sauka daga abin
@@ -44,7 +73,10 @@ hawa ko ka tsaya; za a nemi sabon izini na *Motsa jiki* (*Motsi da Lafiyar Jiki*
 da ka fara buɗe wannan sigar. Yanzu an haɗa muryoyi bisa harshe, taɓa ɗaya yana kunna samfurinta,
 kuma zaɓen *Atomatik* yana amfani da muryar asali ta harshenka. An cire abin menu *Raba rikodin
 tafiya*: idan *Kunna rikodin tafiya* yana kunne, *Tuntuɓi Tallafi* zai tambaye ka ko a haɗa
-tafiyarka da aka rikodi, wanda yanzu koyaushe yana ƙunshe da sa’a ɗaya ta ƙarshe.
+tafiyarka da aka rikodi, wanda yanzu koyaushe yana ƙunshe da sa’a ɗaya ta ƙarshe. Za ka iya sake
+zabar harshen manhajar a *Saitunan*. A iPhone, saitin farko yanzu yana neman izinin wuri da sabon
+izinin tun daga farko, kuma yana bayyana yadda za ka ba da izinin wuri *Koyaushe*, wanda Soundscape
+ke bukata don ci gaba da aiki a aljihunka.
 
 ## Sabbin abubuwa a 2.0
 
@@ -68,7 +100,7 @@ tafiyarka da aka rikodi, wanda yanzu koyaushe yana ƙunshe da sa’a ɗaya ta ƙ
 * **Adireshi da sunayen wurare mafi kyau.** Wuraren da ba su da nasu adireshin yanzu suna samun
   titin da yankin da suke ciki, ana daidaita lambobin gidaje da bangaren titi da ya dace, kuma
   tashoshin bas a Biritaniya suna amfani da sunayensu na hukuma.
-* **Sabbin harsuna ashirin**, wanda ya kai jimillar 46. An kuma fassara wannan gidan yanar gizon
+* **Sabbin harsuna ashirin da daya**, wanda ya kai jimillar 47. An kuma fassara wannan gidan yanar gizon
   takardun.
 * **Farka Idan Na Tafi.** Idan ka sa Soundscape a Yanayin Barci, sabon maɓallin *Farka Idan Na Tafi*
   zai sa shi a Yanayin Jinkirtawa maimakon haka, kuma zai farka da kansa idan ka bar wurin.
@@ -229,10 +261,10 @@ An yi aiki mai yawa domin Soundscape ya bayyana wurare yadda mutum zai yi:
 
 ### Harsuna
 
-An kara sabbin harsuna ashirin a 2.0: Larabci, Bengali, Bulgariya, Katalan, Kuroshiya, Czech, Hausa,
-Hungariya, Indonesiya, Koriya, Marathi, Serbiya, Slovakiya, Sloveniya, Swahili, Tamil, Telugu,
+An kara sabbin harsuna ashirin da daya a 2.0: Larabci, Bengali, Bulgariya, Katalan, Kuroshiya, Czech, Hausa,
+Hungariya, Indonesiya, Koriya, Lithuaniya, Marathi, Serbiya, Slovakiya, Sloveniya, Swahili, Tamil, Telugu,
 Thai, Urdu da Vietnam. Dukkan wadannan harsuna suna matakin alpha, kuma muna matukar son samun ra'ayi
-kan daidaiton su. Gaba daya, yanzu Soundscape yana samuwa a harsuna 46, kuma an fassara wannan gidan
+kan daidaiton su. Gaba daya, yanzu Soundscape yana samuwa a harsuna 47, kuma an fassara wannan gidan
 yanar gizon takardun.
 
 An hade Larabcin Masar cikin Larabci, kuma an janye Luganda, saboda babu daya daga cikinsu da ke da

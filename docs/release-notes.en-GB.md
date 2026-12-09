@@ -14,14 +14,36 @@ release simply by going to [Soundscape on the Play Store](https://play.google.co
 The headline change is that
 Soundscape now has something useful to say when you're travelling by car, bus or train, rather than
 only when you're on foot. However, there's also a great deal of smaller work on how places are described,
-twenty new languages, and a long list of fixes.
+twenty-one new languages, and a long list of fixes.
 
 Notes for older versions are on the [Release notes for 1.x]({% link v1.0-release-notes.md %}) page.
 
-## Changes since initial production release 2.0.95
+## Changes since 2.0.120
 
-We've fixed several problems that were reported since 2.0.95, with callouts being more dependable
-and addresses more accurate:
+These changes are in the beta and will be in the next production release.
+
+* **A new *Directions mode* setting**, which replaces *Relative directions mode*. The default,
+  *Compass points*, works as before: *Around Me*, *Ahead of Me* and *Nearby Markers* give compass
+  points, and the automatic callouts use left, right and ahead. Choosing *Clock face*, *Degrees* or
+  *Left/Right* now uses that for *Around Me*, *Ahead of Me* and *Nearby Markers* as well as for the
+  automatic callouts. The direction you're travelling in is always given as a compass point.
+* **Three sounds from the original Soundscape app are back**: a sound when Soundscape starts or
+  wakes up, a sound when you mute the beacon, and a sound before Soundscape tells you which road is
+  ahead of you, or which road you're travelling along.
+* ***My Location* says a house number or nearby place from its direction**, rather than from where
+  you're standing, so you can hear which side it's on.
+* **Beacon fixes.** A beacon that had gone silent now comes back when you unmute it, or after a
+  phone call or a change of headphones. A new beacon or route always starts unmuted, even if you
+  muted the previous one. Pressing next or previous quickly while following a route no longer leaves
+  the wrong beacon playing, and *Stop Beacon* from a shortcut or voice assistant now removes the
+  beacon from the home screen too.
+* On iPhone, opening *Settings* no longer crashes after you've changed some of the switches there.
+* Corrections to many translations, from native speakers' reviews.
+
+## Changes between 2.0.95 and 2.0.120
+
+2.0.120 is the current production release. We've fixed several problems that were reported since
+2.0.95, with callouts being more dependable and addresses more accurate:
 
 * Walking callouts start sooner after you get off a bus or out of a car, and Soundscape is quicker
   to notice when your train has pulled out of a station.
@@ -34,6 +56,12 @@ and addresses more accurate:
   pavement.
 * *My Location* no longer goes silent on a poor network connection.
 * A problem with downloading offline maps has been fixed.
+* The roads at an intersection are always described in order from left to right.
+* House numbers are found more reliably when the address spells the street differently from the map,
+  for example with or without accents, as a shortened name, or with *1st* written as *First*.
+* Rivers that are mapped as an area of water are called by the river's name.
+* Lithuanian has been added, and many translations now describe an unnamed railway or tram line
+  correctly rather than naming the train or tram.
 
 Some things work a little differently. Soundscape can now use your phone's step counter to tell when
 you're walking, so it notices sooner that you've got out of a vehicle or stopped; you'll be asked
@@ -41,7 +69,9 @@ for a new *Physical activity* permission (*Motion & Fitness* on iPhone) when you
 version. Voices are now grouped by language, tapping one plays a sample, and choosing *Auto* uses
 the default voice for your language. The *Share recording of travel* menu item has gone: with
 *Enable recording of travel* turned on, *Contact support* asks whether to include your recorded
-journey, which now always covers the last hour.
+journey, which now always covers the last hour. You can choose the app's language in *Settings*
+again. On iPhone, setup now asks for location access and the new permission up front, and explains
+how to allow location access *Always*, which Soundscape needs to keep working in your pocket.
 
 ## What's new in 2.0
 
@@ -65,7 +95,7 @@ journey, which now always covers the last hour.
 * **Better addresses and place names.** Places that have no address of their own now get the street
   and area they're in, house numbers are matched to the correct side of the street, and bus stops
   in Great Britain use their official names.
-* **Twenty new languages**, bringing the total to 46. The documentation website is translated too.
+* **Twenty-one new languages**, bringing the total to 47. The documentation website is translated too.
 * **Wake On Leave.** When you put Soundscape to sleep, a new *Wake On Leave* button snoozes it
   instead, and it wakes up by itself when you leave.
 * **Shorter, more natural distances**, using larger units when you're moving quickly.
@@ -228,10 +258,10 @@ A lot of work has gone into Soundscape describing places the way a person would:
 
 ### Languages
 
-Twenty new languages have been added in 2.0: Arabic, Bengali, Bulgarian, Catalan, Croatian, Czech,
-Hausa, Hungarian, Indonesian, Korean, Marathi, Serbian, Slovak, Slovenian, Swahili, Tamil, Telugu,
+Twenty-one new languages have been added in 2.0: Arabic, Bengali, Bulgarian, Catalan, Croatian, Czech,
+Hausa, Hungarian, Indonesian, Korean, Lithuanian, Marathi, Serbian, Slovak, Slovenian, Swahili, Tamil, Telugu,
 Thai, Urdu and Vietnamese. These languages are all in alpha, and we're keen to get feedback on
-their accuracy. In total Soundscape is now available in 46 languages, and this documentation
+their accuracy. In total Soundscape is now available in 47 languages, and this documentation
 website has been translated too.
 
 Egyptian Arabic has been folded into Arabic, and Luganda has been withdrawn, as neither had enough

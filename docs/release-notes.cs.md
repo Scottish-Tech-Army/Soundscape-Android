@@ -15,15 +15,38 @@ To znamená, že k beta verzi se může dostat kdokoli, stačí přejít do Obch
 Hlavní změnou je,
 že Soundscape má nyní co užitečného říci i tehdy, když cestujete autem, autobusem nebo vlakem, a
 nejen když jdete pěšky. Přibyla také spousta drobnější práce na tom, jak jsou popisována místa,
-dvacet nových jazyků a dlouhý seznam oprav.
+dvacet jedna nových jazyků a dlouhý seznam oprav.
 
 Poznámky ke starším verzím najdete na stránce
 [Poznámky k vydání pro 1.x]({{ "/v1.0-release-notes.html" | relative_url }}).
 
-## Změny od prvního produkčního vydání 2.0.95
+## Změny od verze 2.0.120
 
-Opravili jsme několik problémů nahlášených od verze 2.0.95 a hlášení jsou spolehlivější a adresy
-přesnější:
+Tyto změny jsou v betaverzi a přijdou s příští produkční verzí.
+
+* **Nové nastavení *Režim směrů***, které nahrazuje *Režim relativních směrů*. Výchozí volba
+  *Světové strany* funguje jako dřív: *Kolem mě*, *Přede mnou* a *Značky v okolí* udávají světové
+  strany a automatická hlášení používají vlevo, vpravo a rovně. Když zvolíte *Ciferník hodin*,
+  *Stupně* nebo *Vlevo/vpravo*, platí to nyní i pro *Kolem mě*, *Přede mnou* a *Značky v okolí*,
+  nejen pro automatická hlášení. Směr, kterým se pohybujete, se vždy udává jako světová strana.
+* **Vrátily se tři zvuky z původní aplikace Soundscape**: zvuk při spuštění nebo probuzení
+  Soundscape, zvuk při ztlumení majáku a zvuk předtím, než vám Soundscape řekne, která cesta je před
+  vámi nebo po které cestě jedete.
+* ***Moje poloha* oznamuje číslo domu nebo místo v okolí ze směru, kde se nachází**, a ne z místa,
+  kde stojíte, takže uslyšíte, na které straně je.
+* **Opravy majáku.** Maják, který utichl, se znovu ozve, když zrušíte ztlumení, nebo po telefonním
+  hovoru či výměně sluchátek. Nový maják nebo trasa vždy začíná neztlumená, i když jste ten
+  předchozí ztlumili. Rychlé mačkání tlačítek další nebo předchozí na trase už nenechá hrát špatný
+  maják a *Zastavit maják* ze zkratky nebo hlasového asistenta nyní maják odstraní i z domovské
+  obrazovky.
+* Na iPhonu už aplikace nespadne při otevření *Nastavení* poté, co jste tam změnili některé
+  přepínače.
+* Opravy v mnoha překladech díky kontrolám rodilými mluvčími.
+
+## Změny mezi verzemi 2.0.95 a 2.0.120
+
+Verze 2.0.120 je aktuální produkční verze. Opravili jsme několik problémů nahlášených od verze
+2.0.95 a hlášení jsou spolehlivější a adresy přesnější:
 
 * Hlášení při chůzi začínají dříve, když vystoupíte z autobusu nebo z auta, a Soundscape rychleji
   pozná, že váš vlak odjel ze stanice.
@@ -36,6 +59,12 @@ přesnější:
   braly jako chodník u silnice.
 * *Moje poloha* už při slabém připojení k síti nemlčí.
 * Opravili jsme problém se stahováním offline map.
+* Cesty na křižovatce se vždy popisují popořadě zleva doprava.
+* Čísla domů se najdou spolehlivěji, když adresa píše ulici jinak než mapa, například s diakritikou
+  nebo bez ní nebo ve zkrácené podobě.
+* Řeky zmapované jako vodní plocha se uvádějí názvem řeky.
+* Přibyla litevština a mnoho překladů nyní správně popisuje nepojmenovanou železniční nebo
+  tramvajovou trať, místo aby jmenovaly vlak nebo tramvaj.
 
 Některé věci fungují trochu jinak. Soundscape teď může pomocí krokoměru ve vašem telefonu poznat,
 kdy jdete pěšky, takže dříve zjistí, že jste vystoupili z vozidla nebo se zastavili; při prvním
@@ -43,7 +72,9 @@ otevření této verze budete požádáni o nové oprávnění *Fyzická aktivit
 kondice*). Hlasy jsou nyní seskupené podle jazyka, klepnutím na hlas přehrajete ukázku a volba
 *Automaticky* použije výchozí hlas pro váš jazyk. Položka nabídky *Sdílet záznam cesty* zmizela:
 když je zapnuto *Povolit záznam cesty*, *Kontaktovat podporu* se zeptá, zda připojit vaši
-zaznamenanou cestu, která teď vždy pokrývá poslední hodinu.
+zaznamenanou cestu, která teď vždy pokrývá poslední hodinu. Jazyk aplikace si opět můžete zvolit v
+*Nastavení*. Na iPhonu nastavení nyní hned na začátku žádá o přístup k poloze a nové oprávnění a
+vysvětluje, jak povolit přístup k poloze *Vždy*, který Soundscape potřebuje, aby fungoval v kapse.
 
 ## Novinky ve verzi 2.0
 
@@ -69,7 +100,7 @@ zaznamenanou cestu, která teď vždy pokrývá poslední hodinu.
 * **Lepší adresy a názvy míst.** Místa bez vlastní adresy nyní dostávají ulici a oblast, v níž leží,
   čísla popisná jsou přiřazena ke správné straně ulice a autobusové zastávky ve Velké Británii
   používají své oficiální názvy.
-* **Dvacet nových jazyků**, celkem tedy 46. Přeložen byl i tento dokumentační web.
+* **Dvacet jedna nových jazyků**, celkem tedy 47. Přeložen byl i tento dokumentační web.
 * **Probudit při odchodu.** Když Soundscape přepnete do režimu spánku, nové tlačítko *Probudit při
   odchodu* jej místo toho přepne do režimu dřímání a aplikace se sama probudí, jakmile odejdete.
 * **Kratší, přirozenější vzdálenosti**, s většími jednotkami, když se pohybujete rychle.
@@ -220,11 +251,11 @@ Hodně práce bylo vloženo do toho, aby Soundscape popisoval místa tak, jak by
 
 ### Jazyky
 
-Ve verzi 2.0 přibylo dvacet nových jazyků: arabština, bengálština, bulharština, katalánština,
-chorvatština, čeština, hauština, maďarština, indonéština, korejština, maráthština, srbština,
+Ve verzi 2.0 přibylo dvacet jedna nových jazyků: arabština, bengálština, bulharština, katalánština,
+chorvatština, čeština, hauština, maďarština, indonéština, korejština, litevština, maráthština, srbština,
 slovenština, slovinština, svahilština, tamilština, telugština, thajština, urdština a vietnamština.
 Všechny tyto jazyky jsou ve fázi alfa a velmi stojíme o zpětnou vazbu k jejich přesnosti. Celkem je
-nyní Soundscape dostupný ve 46 jazycích a přeložen byl i tento dokumentační web.
+nyní Soundscape dostupný ve 47 jazycích a přeložen byl i tento dokumentační web.
 
 Egyptská arabština byla sloučena s arabštinou a lugandština byla stažena, protože ani jedna neměla
 dost přeloženého textu, aby byla užitečná.
