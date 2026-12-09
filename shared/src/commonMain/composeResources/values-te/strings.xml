@@ -24,8 +24,9 @@
     <string name="settings_search_online">ఆన్‌లైన్</string>
     <string name="settings_search_offline">ఆఫ్‌లైన్</string>
     <string name="settings_search_auto">ఆటో</string>
-    <string name="settings_relative_directions_text">సాపేక్ష దిశల మోడ్</string>
-    <string name="settings_relative_directions_description">సాపేక్ష దిశలు ఎలా వివరించబడతాయో మార్చండి.</string>
+    <string name="settings_relative_directions_text">దిశల మోడ్</string>
+    <string name="settings_relative_directions_description">ఒక ప్రదేశానికి దిశ ఎలా వివరించబడుతుందో మార్చండి. మీరు ప్రయాణిస్తున్న దిశ ఎల్లప్పుడూ దిక్సూచి దిశగా చెప్పబడుతుంది.</string>
+    <string name="settings_relative_directions_compass">దిక్సూచి దిశలు</string>
     <string name="settings_relative_directions_clockface">గడియార ముఖం</string>
     <string name="settings_relative_directions_degrees">డిగ్రీలు</string>
     <string name="settings_relative_directions_left_right">ఎడమ/కుడి</string>

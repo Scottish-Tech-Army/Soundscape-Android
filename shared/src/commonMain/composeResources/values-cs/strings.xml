@@ -756,8 +756,9 @@
     <string name="settings_search_online">Online</string>
     <string name="settings_search_offline">Offline</string>
     <string name="settings_search_auto">Automaticky</string>
-    <string name="settings_relative_directions_text">Režim relativních směrů</string>
-    <string name="settings_relative_directions_description">Změňte způsob, jakým jsou popisovány relativní směry.</string>
+    <string name="settings_relative_directions_text">Režim směrů</string>
+    <string name="settings_relative_directions_description">Změňte způsob, jakým je popisován směr k místu. Směr, kterým se pohybujete, je vždy uveden jako světová strana.</string>
+    <string name="settings_relative_directions_compass">Světové strany</string>
     <string name="settings_relative_directions_clockface">Ciferník hodin</string>
     <string name="settings_relative_directions_degrees">Stupně</string>
     <string name="settings_relative_directions_left_right">Vlevo/vpravo</string>

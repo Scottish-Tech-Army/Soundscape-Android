@@ -1429,8 +1429,9 @@
     <string name="route_detail_edit_no_waypoints">मार्ग शुरू करने से पहले मार्ग बिंदु जोड़ें।</string>
     <string name="callouts_no_nearby_markers">पास के मार्कर नहीं हैं</string>
     <string name="stationary_on_way">%1$s पर गतिहीन</string>
-    <string name="settings_relative_directions_text">सापेक्ष दिशा मोड</string>
-    <string name="settings_relative_directions_description">सापेक्ष दिशाओं के वर्णन के तरीके को बदलें।</string>
+    <string name="settings_relative_directions_text">दिशा मोड</string>
+    <string name="settings_relative_directions_description">किसी स्थान की दिशा के वर्णन का तरीका बदलें। आप जिस दिशा में जा रहे हैं, वह हमेशा कम्पास दिशा के रूप में बताई जाती है।</string>
+    <string name="settings_relative_directions_compass">कम्पास दिशाएँ</string>
     <string name="settings_relative_directions_clockface">घड़ी की दिशा</string>
     <string name="settings_relative_directions_degrees">डिग्री</string>
     <string name="settings_relative_directions_left_right">बाएँ/दाएँ</string>

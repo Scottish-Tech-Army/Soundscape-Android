@@ -45,8 +45,9 @@
     <string name="settings_search_online">Võrgus</string>
     <string name="settings_search_offline">Võrguühenduseta</string>
     <string name="settings_search_auto">Automaatne</string>
-    <string name="settings_relative_directions_text">Suhteliste suundade režiim</string>
-    <string name="settings_relative_directions_description">Muuda, kuidas suhtelisi suundi kirjeldatakse.</string>
+    <string name="settings_relative_directions_text">Suundade režiim</string>
+    <string name="settings_relative_directions_description">Muuda, kuidas kirjeldatakse suunda mingi kohani. Sinu liikumissuund antakse alati ilmakaarena.</string>
+    <string name="settings_relative_directions_compass">Ilmakaared</string>
     <string name="settings_relative_directions_clockface">Kella numbrilaud</string>
     <string name="settings_relative_directions_degrees">Kraadid</string>
     <string name="settings_relative_directions_left_right">Vasak/Parem</string>

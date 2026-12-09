@@ -24,8 +24,9 @@
     <string name="settings_search_online">ஆன்லைன்</string>
     <string name="settings_search_offline">ஆஃப்லைன்</string>
     <string name="settings_search_auto">தானியங்கி</string>
-    <string name="settings_relative_directions_text">சார்பு திசைகள் முறை</string>
-    <string name="settings_relative_directions_description">சார்பு திசைகள் விவரிக்கப்படும் விதத்தை மாற்றவும்.</string>
+    <string name="settings_relative_directions_text">திசைகள் முறை</string>
+    <string name="settings_relative_directions_description">ஓர் இடத்தின் திசை விவரிக்கப்படும் விதத்தை மாற்றவும். நீங்கள் செல்லும் திசை எப்போதும் திசைகாட்டி திசையாகவே சொல்லப்படும்.</string>
+    <string name="settings_relative_directions_compass">திசைகாட்டி திசைகள்</string>
     <string name="settings_relative_directions_clockface">கடிகார முகம்</string>
     <string name="settings_relative_directions_degrees">பாகைகள்</string>
     <string name="settings_relative_directions_left_right">இடது/வலது</string>

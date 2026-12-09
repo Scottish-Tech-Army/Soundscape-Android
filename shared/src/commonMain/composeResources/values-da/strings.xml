@@ -1429,8 +1429,9 @@ Bliv endelig ved med at rapportere eventuelle problemer, uanset hvor små de er,
     <string name="route_detail_edit_no_waypoints">Tilføj vejpunkter, før du starter ruten.</string>
     <string name="callouts_no_nearby_markers">Der er ingen mærker i nærheden</string>
     <string name="stationary_on_way">Ikke i bevægelse på %1$s</string>
-    <string name="settings_relative_directions_text">Tilstand for relative retninger</string>
-    <string name="settings_relative_directions_description">Ændr, hvordan relative retninger beskrives.</string>
+    <string name="settings_relative_directions_text">Tilstand for retninger</string>
+    <string name="settings_relative_directions_description">Ændr, hvordan retningen til et sted beskrives. Den retning, du bevæger dig i, angives altid som et verdenshjørne.</string>
+    <string name="settings_relative_directions_compass">Verdenshjørner</string>
     <string name="settings_relative_directions_clockface">Urskive</string>
     <string name="settings_relative_directions_degrees">Grader</string>
     <string name="settings_relative_directions_left_right">Venstre/Højre</string>

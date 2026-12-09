@@ -1430,8 +1430,9 @@
     <string name="route_detail_edit_no_waypoints">قبل از شروع مسیر، نقاط بین‌راهی اضافه کنید.</string>
     <string name="callouts_no_nearby_markers">در نزدیکی شما هیچ نشانه‌ای وجود ندارد</string>
     <string name="stationary_on_way">در %1$s حرکت نمی‌کنید</string>
-    <string name="settings_relative_directions_text">حالت جهت‌های نسبی</string>
-    <string name="settings_relative_directions_description">نحوهٔ توصیف جهت‌های نسبی را تغییر دهید.</string>
+    <string name="settings_relative_directions_text">حالت جهت‌ها</string>
+    <string name="settings_relative_directions_description">نحوهٔ توصیف جهت یک مکان را تغییر دهید. جهت حرکت شما همیشه با جهت‌های جغرافیایی گفته می‌شود.</string>
+    <string name="settings_relative_directions_compass">جهت‌های جغرافیایی</string>
     <string name="settings_relative_directions_clockface">نمای ساعت</string>
     <string name="settings_relative_directions_degrees">درجه</string>
     <string name="settings_relative_directions_left_right">چپ/راست</string>

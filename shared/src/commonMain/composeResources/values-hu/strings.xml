@@ -754,8 +754,9 @@
     <string name="settings_search_online">Online</string>
     <string name="settings_search_offline">Offline</string>
     <string name="settings_search_auto">Automatikus</string>
-    <string name="settings_relative_directions_text">Relatív irányok módja</string>
-    <string name="settings_relative_directions_description">Módosítsa, hogyan legyenek megadva a relatív irányok.</string>
+    <string name="settings_relative_directions_text">Irányok módja</string>
+    <string name="settings_relative_directions_description">Módosítsa, hogyan legyen megadva egy hely iránya. A haladási irányát mindig égtájként adjuk meg.</string>
+    <string name="settings_relative_directions_compass">Égtájak</string>
     <string name="settings_relative_directions_clockface">Óraszámlap</string>
     <string name="settings_relative_directions_degrees">Fokok</string>
     <string name="settings_relative_directions_left_right">Bal/Jobb</string>

@@ -1437,8 +1437,9 @@ Prosimy o dalsze zgłaszanie wszelkich problemów, nawet najmniejszych, za pomoc
     <string name="route_detail_edit_no_waypoints">Przed rozpoczęciem trasy dodaj punkty trasy.</string>
     <string name="callouts_no_nearby_markers">W pobliżu nie ma żadnych znaczników</string>
     <string name="stationary_on_way">Nie poruszasz się na %1$s</string>
-    <string name="settings_relative_directions_text">Tryb kierunków względnych</string>
-    <string name="settings_relative_directions_description">Zmień sposób opisywania kierunków względnych.</string>
+    <string name="settings_relative_directions_text">Tryb kierunków</string>
+    <string name="settings_relative_directions_description">Zmień sposób opisywania kierunku do miejsca. Kierunek, w którym się poruszasz, jest zawsze podawany jako strona świata.</string>
+    <string name="settings_relative_directions_compass">Strony świata</string>
     <string name="settings_relative_directions_clockface">Tarcza zegara</string>
     <string name="settings_relative_directions_degrees">Stopnie</string>
     <string name="settings_relative_directions_left_right">Lewo/Prawo</string>

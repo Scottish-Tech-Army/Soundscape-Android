@@ -380,8 +380,9 @@
     <string name="settings_search_online">Онлајн</string>
     <string name="settings_search_offline">Офлајн</string>
     <string name="settings_search_auto">Аутоматски</string>
-    <string name="settings_relative_directions_text">Режим релативних смерова</string>
-    <string name="settings_relative_directions_description">Промените начин на који се описују релативни смерови.</string>
+    <string name="settings_relative_directions_text">Режим смерова</string>
+    <string name="settings_relative_directions_description">Промените начин на који се описује смер ка месту. Смер у ком се крећете увек се наводи као страна света.</string>
+    <string name="settings_relative_directions_compass">Стране света</string>
     <string name="settings_relative_directions_clockface">Циферблат сата</string>
     <string name="settings_relative_directions_degrees">Степени</string>
     <string name="settings_relative_directions_left_right">Лево/десно</string>

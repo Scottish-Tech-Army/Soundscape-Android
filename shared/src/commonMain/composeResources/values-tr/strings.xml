@@ -1429,8 +1429,9 @@ Ne kadar küçük olursa olsun karşılaştığınız sorunları lütfen ana men
     <string name="route_detail_edit_no_waypoints">Rotayı başlatmadan önce ara noktalar ekleyin.</string>
     <string name="callouts_no_nearby_markers">Yakınınızda kayıtlı nokta yok</string>
     <string name="stationary_on_way">%1$s üzerinde hareketsiz</string>
-    <string name="settings_relative_directions_text">Göreli Yön Modu</string>
-    <string name="settings_relative_directions_description">Göreli yönlerin nasıl anlatıldığını değiştirin.</string>
+    <string name="settings_relative_directions_text">Yön Modu</string>
+    <string name="settings_relative_directions_description">Bir yerin yönünün nasıl anlatıldığını değiştirin. Gittiğiniz yön her zaman pusula yönüyle belirtilir.</string>
+    <string name="settings_relative_directions_compass">Pusula Yönleri</string>
     <string name="settings_relative_directions_clockface">Saat Kadranı</string>
     <string name="settings_relative_directions_degrees">Derece</string>
     <string name="settings_relative_directions_left_right">Sol/Sağ</string>

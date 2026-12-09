@@ -1047,8 +1047,9 @@
     <string name="settings_search_online">অনলাইন</string>
     <string name="settings_search_offline">অফলাইন</string>
     <string name="settings_search_auto">স্বয়ংক্রিয়</string>
-    <string name="settings_relative_directions_text">আপেক্ষিক দিকনির্দেশ মোড</string>
-    <string name="settings_relative_directions_description">আপেক্ষিক দিকনির্দেশ কীভাবে বর্ণনা করা হয় তা পরিবর্তন করুন।</string>
+    <string name="settings_relative_directions_text">দিকনির্দেশ মোড</string>
+    <string name="settings_relative_directions_description">কোনো স্থানের দিক কীভাবে বর্ণনা করা হয় তা পরিবর্তন করুন। আপনি যে দিকে যাচ্ছেন তা সবসময় কম্পাসের দিক হিসেবে বলা হয়।</string>
+    <string name="settings_relative_directions_compass">কম্পাসের দিক</string>
     <string name="settings_relative_directions_clockface">ঘড়ির ডায়াল</string>
     <string name="settings_relative_directions_degrees">ডিগ্রি</string>
     <string name="settings_relative_directions_left_right">বাম/ডান</string>

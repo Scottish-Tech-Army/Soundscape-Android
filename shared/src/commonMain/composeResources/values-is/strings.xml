@@ -1429,8 +1429,9 @@ Vinsamlegast haltu áfram að láta okkur vita af öllum vandamálum, sama hvers
     <string name="route_detail_edit_no_waypoints">Bættu við leiðarpunktum áður en leiðin hefst.</string>
     <string name="callouts_no_nearby_markers">Engin nálæg merki</string>
     <string name="stationary_on_way">Kyrrstaða á %1$s</string>
-    <string name="settings_relative_directions_text">Afstæðar áttir</string>
-    <string name="settings_relative_directions_description">Breyta hvernig afstæðum áttum er lýst.</string>
+    <string name="settings_relative_directions_text">Framsetning átta</string>
+    <string name="settings_relative_directions_description">Breyta hvernig stefnu að stað er lýst. Ferðastefna þín er alltaf gefin upp sem höfuðátt.</string>
+    <string name="settings_relative_directions_compass">Höfuðáttir</string>
     <string name="settings_relative_directions_clockface">Klukkustefna</string>
     <string name="settings_relative_directions_degrees">Gráður</string>
     <string name="settings_relative_directions_left_right">Vinstri / Hægri</string>

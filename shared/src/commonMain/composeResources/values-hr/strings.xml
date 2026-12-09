@@ -755,8 +755,9 @@
     <string name="settings_search_online">Mrežno</string>
     <string name="settings_search_offline">Izvanmrežno</string>
     <string name="settings_search_auto">Automatski</string>
-    <string name="settings_relative_directions_text">Način relativnih smjerova</string>
-    <string name="settings_relative_directions_description">Promijenite način opisivanja relativnih smjerova.</string>
+    <string name="settings_relative_directions_text">Način smjerova</string>
+    <string name="settings_relative_directions_description">Promijenite način opisivanja smjera prema mjestu. Smjer kretanja uvijek se navodi kao strana svijeta.</string>
+    <string name="settings_relative_directions_compass">Strane svijeta</string>
     <string name="settings_relative_directions_clockface">Brojčanik sata</string>
     <string name="settings_relative_directions_degrees">Stupnjevi</string>
     <string name="settings_relative_directions_left_right">Lijevo/Desno</string>

@@ -202,8 +202,9 @@
     <string name="settings_search_online">Kan Layi</string>
     <string name="settings_search_offline">Ba Kan Layi Ba</string>
     <string name="settings_search_auto">Ta Kansa</string>
-    <string name="settings_relative_directions_text">Yanayin alkiblar dangi</string>
-    <string name="settings_relative_directions_description">Canza yadda ake bayyana alkiblar dangi.</string>
+    <string name="settings_relative_directions_text">Yanayin alkibla</string>
+    <string name="settings_relative_directions_description">Canza yadda ake bayyana alkiblar wuri. Ana faɗin alkiblar da kake tafiya koyaushe da kusurwoyin duniya.</string>
+    <string name="settings_relative_directions_compass">Kusurwoyin duniya</string>
     <string name="settings_relative_directions_clockface">Fuskar Agogo</string>
     <string name="settings_relative_directions_degrees">Digiri</string>
     <string name="settings_relative_directions_left_right">Hagu/Dama</string>

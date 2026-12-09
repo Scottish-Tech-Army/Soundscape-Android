@@ -520,8 +520,9 @@
     <string name="settings_search_online">عبر الإنترنت</string>
     <string name="settings_search_offline">بدون اتصال</string>
     <string name="settings_search_auto">تلقائي</string>
-    <string name="settings_relative_directions_text">وضع الاتجاهات النسبية</string>
-    <string name="settings_relative_directions_description">غيّر طريقة وصف الاتجاهات النسبية.</string>
+    <string name="settings_relative_directions_text">وضع الاتجاهات</string>
+    <string name="settings_relative_directions_description">غيّر طريقة وصف الاتجاه إلى مكان ما. يُذكر اتجاه سيرك دائمًا بالجهات الأصلية.</string>
+    <string name="settings_relative_directions_compass">الجهات الأصلية</string>
     <string name="settings_relative_directions_clockface">وجه الساعة</string>
     <string name="settings_relative_directions_degrees">درجات</string>
     <string name="settings_relative_directions_left_right">يسار/يمين</string>

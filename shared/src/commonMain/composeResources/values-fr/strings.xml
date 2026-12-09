@@ -1433,8 +1433,9 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="route_detail_edit_no_waypoints">Ajoutez des étapes avant de démarrer l’itinéraire.</string>
     <string name="callouts_no_nearby_markers">Aucun marqueur à proximité</string>
     <string name="stationary_on_way">Immobile {fr:sur %1$s}</string>
-    <string name="settings_relative_directions_text">Mode des directions relatives</string>
-    <string name="settings_relative_directions_description">Modifier la façon dont les directions relatives sont décrites.</string>
+    <string name="settings_relative_directions_text">Mode des directions</string>
+    <string name="settings_relative_directions_description">Modifier la façon dont la direction d’un lieu est décrite. Votre direction de déplacement est toujours donnée en points cardinaux.</string>
+    <string name="settings_relative_directions_compass">Points cardinaux</string>
     <string name="settings_relative_directions_clockface">Cadran (heures)</string>
     <string name="settings_relative_directions_degrees">Degrés</string>
     <string name="settings_relative_directions_left_right">Gauche/Droite</string>

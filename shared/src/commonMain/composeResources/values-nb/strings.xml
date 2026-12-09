@@ -1429,8 +1429,9 @@ Fortsett gjerne å rapportere eventuelle problemer, uansett hvor små de er, via
     <string name="route_detail_edit_no_waypoints">Legg til veipunkter før du starter ruten.</string>
     <string name="callouts_no_nearby_markers">Det er ingen markører i nærheten</string>
     <string name="stationary_on_way">Ikke i bevegelse på %1$s</string>
-    <string name="settings_relative_directions_text">Modus for relative retninger</string>
-    <string name="settings_relative_directions_description">Endre hvordan relative retninger beskrives.</string>
+    <string name="settings_relative_directions_text">Modus for retninger</string>
+    <string name="settings_relative_directions_description">Endre hvordan retningen til et sted beskrives. Retningen du beveger deg i, oppgis alltid som himmelretning.</string>
+    <string name="settings_relative_directions_compass">Himmelretninger</string>
     <string name="settings_relative_directions_clockface">Klokke</string>
     <string name="settings_relative_directions_degrees">Grader</string>
     <string name="settings_relative_directions_left_right">Venstre/Høyre</string>
