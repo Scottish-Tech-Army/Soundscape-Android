@@ -47,7 +47,12 @@ private fun createSoundscapePreferenceFlow(
     val flow = MutableStateFlow(userDefaults.readSoundscapePreferences())
     @OptIn(DelicateCoroutinesApi::class)
     GlobalScope.launch(Dispatchers.Main.immediate) {
-        flow.drop(1).collect { userDefaults.writeSoundscapePreferences(it) }
+        var known = flow.value.asMap()
+        flow.drop(1).collect {
+            val desired = it.asMap()
+            userDefaults.applyPreferenceEdits(preferenceEdits(known, desired))
+            known = desired
+        }
     }
     return flow
 }
@@ -69,31 +74,34 @@ private fun NSUserDefaults.readSoundscapePreferences(): Preferences {
     )
 }
 
-private fun NSUserDefaults.writeSoundscapePreferences(preferences: Preferences) {
-    val bundleId = NSBundle.mainBundle.bundleIdentifier ?: return
-    // setPersistentDomain replaces the entire domain, so re-read it now and
-    // keep any foreign keys (Firebase Crashlytics's cached remote settings
-    // dictionary, etc.) that we cannot represent in a Preferences map, plus
-    // the legacy app's keys, which have to survive verbatim.
-    @Suppress("UNCHECKED_CAST")
-    val foreign =
-        ((persistentDomainForName(bundleId) as? Map<String, Any>).orEmpty())
-            .filter { (key, value) -> key.isLegacyKey() || value.toPreferenceValueOrNull() == null }
-    val converted =
-        preferences.asMap().mapValues { (_, mapValue) ->
-            @Suppress("CAST_NEVER_SUCCEEDS")
-            when (mapValue) {
-                is Boolean -> mapValue as NSNumber
-                is Int -> mapValue as NSNumber
-                is Float -> mapValue as NSNumber
-                is String -> mapValue as NSString
-                is Set<*> ->
-                    @Suppress("UNCHECKED_CAST")
-                    (mapValue as Set<String>).map { it as NSString } as NSArray
-                else -> throw IllegalArgumentException("Unsupported type for value $mapValue")
-            }
+/**
+ * Writes what the Settings screen changed, a key at a time.
+ *
+ * Only the changed keys are touched, the way Android does it (see [preferenceEdits]), so values
+ * this screen merely read - another SDK's, the legacy app's GDA keys, StoreKit's timestamp that
+ * a Float round-trip would round - are left exactly as they were.
+ *
+ * Booleans go through setBool, which stores a real property-list boolean. Handing a Kotlin
+ * Boolean to NSUserDefaults inside a Kotlin collection doesn't: Kotlin/Native boxes it as its own
+ * NSNumber subclass rather than CFBoolean, the property list writer saves that as the integer 1
+ * or 0, and after the next launch the setting reads back as an Int - which crashed any Settings
+ * switch that cast it to a Boolean.
+ */
+internal fun NSUserDefaults.applyPreferenceEdits(edits: PreferenceEdits) {
+    for (key in edits.removed) removeObjectForKey(key)
+    for ((key, value) in edits.changed) {
+        @Suppress("CAST_NEVER_SUCCEEDS")
+        when (value) {
+            is Boolean -> setBool(value, forKey = key)
+            is Int -> setInteger(value.toLong(), forKey = key)
+            is Float -> setFloat(value, forKey = key)
+            is String -> setObject(value, forKey = key)
+            is Set<*> ->
+                @Suppress("UNCHECKED_CAST")
+                setObject((value as Set<String>).map { it as NSString } as NSArray, forKey = key)
+            else -> throw IllegalArgumentException("Unsupported type for value $value")
         }
-    setPersistentDomain(converted + foreign, bundleId)
+    }
 }
 
 // The legacy iOS app's settings, which LegacyMigrator translates once on
@@ -110,14 +118,23 @@ private fun String.isLegacyKey(): Boolean = startsWith("GDA")
 // elements, etc.) are skipped by returning null. The read path drops
 // them from the exposed Preferences; the write path preserves them so
 // the SDK's cache is not lost.
-private fun Any.toPreferenceValueOrNull(): Any? {
+//
+// An integer of 0 or 1 is read as a Boolean. The app keeps no Int settings, and builds before
+// applyPreferenceEdits saved every Boolean as one of those, so this is what lets a phone carrying
+// those values open Settings again; the next change made there writes them back as Booleans.
+internal fun Any.toPreferenceValueOrNull(): Any? {
     @Suppress("CAST_NEVER_SUCCEEDS")
     return when (this) {
         is NSNumber ->
             @OptIn(ExperimentalForeignApi::class)
             when (objCType?.toKString()) {
                 "c", "C", "B" -> boolValue
-                "i", "I", "s", "S", "l", "L", "q", "Q" -> intValue
+                "i", "I", "s", "S", "l", "L", "q", "Q" ->
+                    when (longLongValue) {
+                        0L -> false
+                        1L -> true
+                        else -> intValue
+                    }
                 "f", "d" -> floatValue
                 else -> null
             }
