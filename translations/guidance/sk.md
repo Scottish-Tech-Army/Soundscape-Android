@@ -4,30 +4,34 @@
 |---|---|
 | Weblate component | `androidkmp` |
 | Corpus at last sweep | 1522 units (2026-09-24) |
-| Last native-speaker input | **none yet** |
-| Register | Formal «vy» (vykanie), `unconfirmed` |
+| Last native-speaker input | 2026-12-09 (questionnaire answers Q1–Q9, via Dave) |
+| Register | Formal «vy» (vykanie), `confirmed` 2026-12-09 |
 
 Read with [`_common.md`](_common.md).
 
 ## Status of this file
 
-**No native speaker has reviewed Slovak.** It has been AI-only since
-2026-08-21. There are two `agreed` defects: the C9 dead-end case, and an
-iOS-only VoiceOver template that doesn't fit the hints (SK-B1, the case
-that produced rule C13). Questions: `docs/translation-questions/questions-sk.md` (Q1…Q9).
+Slovak was AI-only from 2026-08-21 until **2026-12-09**, when a native speaker
+answered the questionnaire (`docs/translation-questions/questions-sk.md`, Q1–Q9).
+Their answers settled the main terms (callout, beacon, snooze, facing), the
+register and the iOS template. The detail level names are still open (Q7).
+Fixes from that round: `/tmp/translation-review/sk-findings.json`, 111 strings,
+**not yet applied**.
 
 ## Glossary
 
 | English | Slovak | Status | Note |
 |---|---|---|---|
-| Callout | hlásenie | `unconfirmed` | Consistent |
-| Audio Beacon | zvukový maják | `unconfirmed` | |
+| Callout | oznámenie | `agreed` 2026-12-09 | Was «hlásenie». See SK-T1 |
+| Audio Beacon | zvukový navádzač (short: navádzač) | `agreed` 2026-12-09 | Was «zvukový maják». See SK-T2. «Maják» stays for `osm_lighthouse` |
 | Marker | značka | `unconfirmed` | |
 | Waypoint | bod trasy | `unconfirmed` | |
 | Landmarks | orientačné body | `unconfirmed` | |
 | Intersection | križovatka | `unconfirmed` | |
-| Sleep / Snooze | Spánok / Spí ; Drieme | `unconfirmed` | |
-| Detailed / Simplified / Essential / Silent | Podrobný / Zjednodušený / Základný / Bez zvuku | `unconfirmed` | English renamed 2026-09-30 (C22), names retranslated to match. Was Podrobný / Vyvážený / Tichý / Bez zvuku |
+| Sleep / Snooze | Spánok / Spí ; Stíšené | `agreed` 2026-12-09 (Snooze); Sleep `unconfirmed` | Snooze was «Drieme». See SK-T3 |
+| Detailed / Simplified / Essential / Silent | Podrobný / Zjednodušený / Základný / Bez zvuku | `unconfirmed`, middle two need new names (SK-T5) | English renamed 2026-09-30 (C22), names retranslated to match. Was Podrobný / Vyvážený / Tichý / Bez zvuku |
+| Facing (north) | Smerom na (sever) | `agreed` 2026-12-09 | Was «Čelom na», before that masculine «Otočený na». See SK-T4 |
+| Crosswalk | priechod pre chodcov | `agreed` 2026-12-09 (Dave: keep the official term) | Reporter asked for «prechod», rejected. See Rejected |
 | dead end | slepá ulica | `unconfirmed` word; case fixed 2026-09-24. See SK-G1 |
 
 ## Rules
@@ -38,7 +42,10 @@ that produced rule C13). Questions: `docs/translation-questions/questions-sk.md`
 
 Rule C9, and Slovak is on its list. One string.
 
-### SK-B1 — VoiceOver template needs a frame for infinitives (`agreed` defect, `unconfirmed` wording)
+### SK-B1 — VoiceOver template needs a frame for infinitives (`agreed` 2026-12-09)
+
+**Reporter (Q1):** *"«Ak chcete stlmiť zvukový navádzač, dvakrát ťuknite» (or «Dvojitým ťuknutím môžete stlmiť zvukový navádzač») works much better. The current wording with the infinitive sounds unnatural in Slovak."*
+Decision: `talkback_double_tap_template` → «Ak chcete %1$s, dvakrát ťuknite», the reporter's first choice. The original analysis follows.
 
 The hints are infinitives («stlmiť zvukový maják», «vypočuť…»), which suits
 Android, where TalkBack supplies the frame. The iOS template «Dvojitým
@@ -47,9 +54,41 @@ says «Dvojitým ťuknutím stlmiť zvukový maják». Fix the **template only**
 (C13): «Ak chcete %1$s, dvakrát ťuknite» or «Dvojitým ťuknutím môžete %1$s».
 One string, iOS-only.
 
-### SK-R1 — «Ste pripravení!» is plural (`unconfirmed`)
+### SK-R1 — Don't give the user a gender, not even the plural (`agreed` 2026-12-09)
 
-The same question as CS-R1.
+**Reporter (Q3):** *"«Všetko je pripravené!» is definitely better. It fits the end of the initial setup naturally and avoids assuming the user's gender."*
+`first_launch_prompt_title` → «Všetko je pripravené!». Sweep: the message beneath it began with the same «Ste pripravení», now «Všetko je pripravené na vašu prvú prechádzku…». `ios_permission_motion` «smeru, ktorým ste otočení» → «ktorým sa pozeráte». Phrase things around the situation («všetko je…») or use a finite verb, not an adjective or participle that agrees with «vy». Things («značky a trasy sú pripravené») are fine.
+
+### SK-R2 — Vykanie (`confirmed` 2026-12-09)
+
+**Reporter (Q5):** *"Using the polite/formal form (vykanie) is completely fine and is the standard, respectful tone for apps in Slovak."*
+
+### SK-T1 — Callout is «oznámenie» (`agreed` 2026-12-09)
+
+**Reporter (Q2):** *"«Hlásenie» sounds too official and bureaucratic, like a train station announcement. «Upozornenie» / «Automatické upozornenia» or «Oznámenie» / «Automatické oznamovanie» would sound much more natural in an app."*
+Chose **«oznámenie»**: «Upozornenia» is already Android's word for notifications (`first_launch_permissions_notification`), so a setting called «Automatické upozornenia» would sound like push notifications. Kept the plural noun («Automatické oznámenia») rather than «Automatické oznamovanie», so the setting, the help page title and every *…* reference to them stay the same word. Both nouns are neuter -ie, so the endings swap one for one (hlásení → oznámení, hláseniami → oznámeniami). 27 strings, including `siri_type_callout` (rerun `scripts/generate-ios-siri-strings.py` after applying).
+**Not changed:** the verb «ohlasovať / ohlásiť» («Soundscape ohlasuje ulice», *Miesta na ohlasovanie*, *Ohlásiť navádzač*). The reporter didn't mention it. Asked.
+
+### SK-T2 — Audio Beacon is «zvukový navádzač» (`agreed` 2026-12-09)
+
+**Reporter (Q6):** *"Instead of «Zvukový maják», I strongly recommend «Zvukový navádzač». It is much clearer, more direct, and immediately tells the user that it guides them by sound."*
+Both are masculine inanimate, so the adjectives don't change. The forms: maják/navádzač, majáka/navádzača, majáku → **navádzaču** after «k» (dative), **navádzači** after «o» (locative), majáky/navádzače. 73 strings, including the iOS Siri shortcut titles (rerun the Siri generator). Must stay «maják»: `osm_lighthouse` (a real lighthouse), `osm_beacon` «Navigačný maják» (a physical navigation beacon), and the FAQ's lighthouse metaphor («Predstavte si navádzač ako maják pre vaše uši»). Collision: the verb «navádzať» (`location_detail_action_beacon_hint` «navádzať vás zvukom») now sits beside the noun, which only helps.
+
+### SK-T3 — Snooze is «Stíšené» (`agreed` 2026-12-09)
+
+**Reporter (Q4):** *"Instead of «Drieme», I would use «Stíšené» (or «Dočasne stíšené»). In Slovak, «Drieme» sounds too vague, whereas «Stíšené» clearly works like a 'Do Not Disturb' mode."*
+`sleep_snoozing` → «Stíšené». The message `sleep_sleeping_wake_on_leave_message` used «drieme» and «Driemanie», now rewritten around «je stíšená» (agrees with «aplikácia»). «Prebudiť pri odchode» and the «Spí / Spánok» terms for Sleep stay as they are. The reporter didn't comment on them.
+Collision, accepted: «stíšiť» also appears in the help as "make quieter" (`help_callouts_quiet_heading` «Ako Soundscape stíšiť»). That heading covers the detail levels, not snooze, but it's the same verb.
+
+### SK-T4 — Facing is «Smerom na …» (`agreed` 2026-12-09)
+
+**Reporter (Q8):** *"«Smerom na sever» (or «Mierite na sever») sounds much more natural than «Čelom na sever» (which feels a bit stiff or military) while still completely avoiding the masculine gender of «Otočený na sever»."*
+The 16 `directions_facing_*` and `directions_along_facing_*` strings. The help/FAQ phrase «stojíte čelom k miestu» is a full sentence, not the callout, and isn't gendered. Left alone.
+
+### SK-T5 — Simplified vs Essential are too close by ear (`unconfirmed`)
+
+**Reporter (Q7):** *"«Podrobný» and «Bez zvuku» are clear, but «Zjednodušený» and «Základný» are very close in meaning when listening quickly in street noise. A clearer distinction between the two middle levels would help."*
+They didn't suggest names. Nothing changed. Asked with candidates. If the names change, they appear in 7 strings: the two names plus `help_text_automatic_callouts_when_2`, `help_text_automatic_callouts_how_1`, `help_text_remote_control_original`, `callouts_verbosity_description` and `action_no_such_callout_detail`.
 
 ### SK-C1 — Siri phrases stay in English (`agreed`)
 
@@ -57,20 +96,18 @@ See PL-C1.
 
 ## Rejected
 
-Nothing yet.
+### «prechod pre chodcov» for Crosswalk (`rejected` 2026-12-09)
+
+**Reporter (Q9):** *"In the app/examples, I noticed «priechod pre chodcov» for pedestrian crossing. In Slovak, the proper and standard term is «prechod pre chodcov» (without the «i»)."*
+Not applied. «Priechod pre chodcov» is the term in the Slovak road traffic act (zákon 8/2009 Z. z.) and in codified Slovak: «priechod» is the place, «prechod» is the act of crossing. «Prechod pre chodcov» is the everyday form, and it's close to Czech «přechod pro chodce». Strings affected if this is ever reversed: `osm_crossing`, `osm_unmanaged_crossing`, `help_text_markers_content_1` («alebo priechod»). The `directions_crossing_*` «Prechod nad …» strings are the act of crossing and are right as they are. **Dave, 2026-12-09: keep the official term.** Not asked back.
 
 ## Open questions
 
-1. VoiceOver: «Ak chcete stlmiť zvukový maják, dvakrát ťuknite» or
-   «Dvojitým ťuknutím môžete stlmiť zvukový maják»? (SK-B1)
-2. Callout «hlásenie»: natural?
-3. «Ste pripravení!»: OK, or «Všetko je pripravené!»? (SK-R1)
-4. Snooze «Drieme»: clear?
-5. Is vykanie right?
-6. Beacon «zvukový maják»: natural? (AI-only term, asked for confirmation)
-7. **The four detail levels** (Podrobný / Zjednodušený / Základný / Bez zvuku), renamed 2026-09-30 (C22) and retranslated literally: distinct by ear? Better names for the middle two?
-8. Gender-free facing callouts «Čelom na sever» (was masculine «Otočený na sever», C15; applied 2026-12-07, AI choice): natural?
-9. Anything else.
+Q1–Q6 and Q8 of the first questionnaire were answered 2026-12-09 (above). Still open:
+
+1. **Detail levels (SK-T5):** which pair would you use for Simplified / Essential: «Stredný» / «Základný», «Zjednodušený» / «Len to hlavné», or «Bežný» / «Minimálny»? Or your own?
+2. **Callout verb (SK-T1):** with the noun now «oznámenie», should «Soundscape ohlasuje ulice…», *Miesta na ohlasovanie* and *Ohlásiť navádzač* become «oznamuje / Miesta na oznamovanie / Oznámiť navádzač», or is «ohlasovať» fine as a verb?
+3. **Snooze:** «Stíšené» on the button, but the message still says Soundscape «sa automaticky prebudí» (wakes up). Is that mix OK, or should it be «sa automaticky znova zapne»?
 
 ## Provenance
 
@@ -95,3 +132,5 @@ Held for a person: `talkback_double_tap_template` (reviewer: candidate).
 **2026-11-27 — unnamed train/tram line (C30), no speaker involved.** `directions_generic_train` / `directions_generic_tram` named the vehicle; now «železničnej trati» / «električkovej trati», the line, as the English comment asks. Checked against this language's «On %1$s» and «along %1$s» templates (and the grammar markers, where they apply). AI choice, `unconfirmed`.
 
 **2026-12-07 — full review (1697 units), no speaker involved.** 44 fixes in `4295da99e`: junction callouts declined after «pri» («pri križovatke 15»); 16 facing callouts «Otočený» → gender-free «Čelom na» (C15, asked in Q8); iOS voices help uses Apple's «Vylepšené», «Čítanie a rozprávanie», «Predčítanie obsahu», with the read-aloud «(Enhanced)» gloss gone; «Lokalizačné služby» → «Polohové služby»; «míňajú» ("spend") → «ich míňate» in the vehicle help; «v časti *Nastavenia*» before bare labels (C28); `confect_name_joins` → «medzi» (C10); shop names that named a factory or tea room (dairy, cheese, tea), pools («Bazén»), key cutter, water tank, 9-pin «Kolky», rugby league, ambulance station. Swimming and swimming pool share «Bazén», ice skating and ice rink share «Klzisko»: same places.
+
+**2026-12-09 — first native-speaker input (questionnaire Q1–Q9).** Agreed: callout «oznámenie» (SK-T1), beacon «zvukový navádzač» (SK-T2), snooze «Stíšené» (SK-T3), facing «Smerom na» (SK-T4), template «Ak chcete %1$s, dvakrát ťuknite» (SK-B1), «Všetko je pripravené!» (SK-R1). Vykanie confirmed (SK-R2). Crosswalk «prechod» rejected: Dave chose to keep the official «priechod». Detail level names still open (SK-T5). 111 fixes in `/tmp/translation-review/sk-findings.json`, not applied.

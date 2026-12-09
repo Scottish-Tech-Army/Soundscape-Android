@@ -782,7 +782,7 @@
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Maják"
+            "value": "Navádzač"
           }
         },
         "sl": {
@@ -1068,7 +1068,7 @@
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Informácie o majáku"
+            "value": "Informácie o navádzači"
           }
         },
         "sl": {
@@ -1354,7 +1354,7 @@
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ohlásiť maják"
+            "value": "Ohlásiť navádzač"
           }
         },
         "sl": {
@@ -1640,7 +1640,7 @@
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hlásenie"
+            "value": "Oznámenie"
           }
         },
         "sl": {
@@ -1926,7 +1926,7 @@
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Podrobnosť hlásení"
+            "value": "Podrobnosť oznámení"
           }
         },
         "sl": {
@@ -5930,7 +5930,7 @@
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Stlmiť maják"
+            "value": "Stlmiť navádzač"
           }
         },
         "sl": {
@@ -8790,7 +8790,7 @@
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nastaví zvukový maják na niektorú z vašich uložených značiek."
+            "value": "Nastaví zvukový navádzač na niektorú z vašich uložených značiek."
           }
         },
         "sl": {
@@ -9934,7 +9934,7 @@
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Preskakuje body trasy, stlmí maják alebo zastaví trasu."
+            "value": "Preskakuje body trasy, stlmí navádzač alebo zastaví trasu."
           }
         },
         "sl": {
@@ -10506,7 +10506,7 @@
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Spustiť maják"
+            "value": "Spustiť navádzač"
           }
         },
         "sl": {
@@ -11650,7 +11650,7 @@
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zastaviť maják"
+            "value": "Zastaviť navádzač"
           }
         },
         "sl": {
@@ -12222,7 +12222,7 @@
         "sk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Vypne zvukový maják."
+            "value": "Vypne zvukový navádzač."
           }
         },
         "sl": {
