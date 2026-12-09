@@ -14,16 +14,39 @@ Soundscape 2.0 je veľké vydanie a teraz je v otvorenej beta verzii pre Android
 To znamená, že k beta verzii sa môže dostať ktokoľvek, stačí prejsť do Obchodu Play [tu](https://play.google.com/store/apps/details?id=org.scottishtecharmy.soundscape).
 Hlavnou zmenou je, že
 Soundscape má teraz čo užitočné povedať aj vtedy, keď cestujete autom, autobusom alebo vlakom, a nie
-len keď idete pešo. Pribudlo aj množstvo menších úprav v tom, ako sa opisujú miesta, dvadsať nových
+len keď idete pešo. Pribudlo aj množstvo menších úprav v tom, ako sa opisujú miesta, dvadsaťjeden nových
 jazykov a dlhý zoznam opráv.
 
 Poznámky k starším verziám nájdete na stránke
 [Poznámky k vydaniu pre 1.x]({{ "/v1.0-release-notes.html" | relative_url }}).
 
-## Zmeny od prvého produkčného vydania 2.0.95
+## Zmeny od verzie 2.0.120
 
-Opravili sme niekoľko problémov nahlásených od verzie 2.0.95 a hlásenia sú spoľahlivejšie a adresy
-presnejšie:
+Tieto zmeny sú v beta verzii a prídu s ďalšou produkčnou verziou.
+
+* **Nové nastavenie *Režim smerov***, ktoré nahrádza *Režim relatívnych smerov*. Predvolená možnosť
+  *Svetové strany* funguje ako doteraz: *Okolo mňa*, *Predo mnou* a *Značky v okolí* udávajú svetové
+  strany a automatické hlásenia používajú vľavo, vpravo a rovno. Keď zvolíte *Ciferník hodín*,
+  *Stupne* alebo *Vľavo/vpravo*, platí to teraz aj pre *Okolo mňa*, *Predo mnou* a *Značky v okolí*,
+  nielen pre automatické hlásenia. Smer, ktorým sa pohybujete, sa vždy udáva ako svetová strana.
+* **Vrátili sa tri zvuky z pôvodnej aplikácie Soundscape**: zvuk pri spustení alebo prebudení
+  Soundscape, zvuk pri stlmení navádzača a zvuk predtým, ako vám Soundscape povie, ktorá cesta je
+  pred vami alebo po ktorej ceste idete.
+* ***Moja poloha* oznamuje číslo domu alebo miesto v okolí zo smeru, kde sa nachádza**, a nie z
+  miesta, kde stojíte, takže počujete, na ktorej strane je.
+* **Opravy navádzača.** Navádzač, ktorý stíchol, sa znova ozve, keď zrušíte stlmenie, alebo po
+  telefonickom hovore či výmene slúchadiel. Nový navádzač alebo trasa vždy začína nestlmená, aj keď
+  ste ten predchádzajúci stlmili. Rýchle stláčanie tlačidiel ďalší alebo predchádzajúci na trase už
+  nenechá hrať nesprávny navádzač a *Zastaviť navádzač* zo skratky alebo hlasového asistenta teraz
+  odstráni navádzač aj z domovskej obrazovky.
+* Na iPhone už aplikácia nespadne pri otvorení *Nastavení* potom, čo ste tam zmenili niektoré
+  prepínače.
+* Opravy v mnohých prekladoch vďaka kontrolám rodenými hovoriacimi.
+
+## Zmeny medzi verziami 2.0.95 a 2.0.120
+
+Verzia 2.0.120 je aktuálna produkčná verzia. Opravili sme niekoľko problémov nahlásených od verzie
+2.0.95 a hlásenia sú spoľahlivejšie a adresy presnejšie:
 
 * Hlásenia pri chôdzi sa začínajú skôr, keď vystúpite z autobusu alebo z auta, a Soundscape
   rýchlejšie zistí, že váš vlak odišiel zo stanice.
@@ -36,6 +59,12 @@ presnejšie:
   namiesto toho, aby sa brali ako chodník pri ceste.
 * *Moja poloha* už pri slabom pripojení k sieti nemlčí.
 * Opravili sme problém so sťahovaním offline máp.
+* Cesty na križovatke sa vždy opisujú postupne zľava doprava.
+* Čísla domov sa nájdu spoľahlivejšie, keď adresa píše ulicu inak ako mapa, napríklad s diakritikou
+  alebo bez nej alebo v skrátenej podobe.
+* Rieky zmapované ako vodná plocha sa uvádzajú názvom rieky.
+* Pribudla litovčina a mnohé preklady teraz správne opisujú nepomenovanú železničnú alebo
+  električkovú trať namiesto toho, aby menovali vlak alebo električku.
 
 Niektoré veci fungujú trochu inak. Soundscape teraz môže pomocou krokomeru v telefóne rozpoznať,
 kedy kráčate, takže skôr zistí, že ste vystúpili z vozidla alebo sa zastavili; pri prvom otvorení
@@ -43,7 +72,9 @@ tejto verzie budete požiadaní o nové povolenie *Fyzická aktivita* (na iPhone
 Hlasy sú teraz zoskupené podľa jazyka, ťuknutím na hlas prehráte ukážku a voľba *Automaticky*
 použije predvolený hlas pre váš jazyk. Položka ponuky *Zdieľať záznam cesty* zmizla: keď je zapnuté
 *Povoliť nahrávanie cesty*, *Kontaktovať podporu* sa opýta, či pripojiť vašu zaznamenanú cestu,
-ktorá teraz vždy pokrýva poslednú hodinu.
+ktorá teraz vždy pokrýva poslednú hodinu. Jazyk aplikácie si opäť môžete zvoliť v *Nastaveniach*. Na
+iPhone nastavenie teraz hneď na začiatku žiada o prístup k polohe a nové povolenie a vysvetľuje, ako
+povoliť prístup k polohe *Vždy*, ktorý Soundscape potrebuje, aby fungoval vo vrecku.
 
 ## Novinky vo verzii 2.0
 
@@ -70,7 +101,7 @@ ktorá teraz vždy pokrýva poslednú hodinu.
 * **Lepšie adresy a názvy miest.** Miesta bez vlastnej adresy teraz dostávajú ulicu a oblasť, v
   ktorej ležia, súpisné čísla sa priraďujú k správnej strane ulice a autobusové zastávky vo Veľkej
   Británii používajú svoje oficiálne názvy.
-* **Dvadsať nových jazykov**, teda spolu 46. Preložený bol aj tento dokumentačný web.
+* **Dvadsaťjeden nových jazykov**, teda spolu 47. Preložený bol aj tento dokumentačný web.
 * **Prebudiť pri odchode.** Keď Soundscape prepnete do Režimu spánku, nové tlačidlo *Prebudiť pri
   odchode* ho namiesto toho prepne do režimu Driemanie a aplikácia sa sama prebudí, keď odídete.
 * **Kratšie, prirodzenejšie vzdialenosti**, s väčšími jednotkami, keď sa pohybujete rýchlo.
@@ -225,11 +256,11 @@ Veľa práce bolo vložené do toho, aby Soundscape opisoval miesta tak, ako by 
 
 ### Jazyky
 
-Vo verzii 2.0 pribudlo dvadsať nových jazykov: arabčina, bengálčina, bulharčina, katalánčina,
-chorvátčina, čeština, hauština, maďarčina, indonézština, kórejčina, maráthčina, srbčina, slovenčina,
+Vo verzii 2.0 pribudlo dvadsaťjeden nových jazykov: arabčina, bengálčina, bulharčina, katalánčina,
+chorvátčina, čeština, hauština, maďarčina, indonézština, kórejčina, litovčina, maráthčina, srbčina, slovenčina,
 slovinčina, swahilčina, tamilčina, telugčina, thajčina, urdčina a vietnamčina. Všetky tieto jazyky sú
 vo fáze alfa a veľmi nám záleží na spätnej väzbe k ich presnosti. Celkovo je teraz Soundscape
-dostupný v 46 jazykoch a preložený bol aj tento dokumentačný web.
+dostupný v 47 jazykoch a preložený bol aj tento dokumentačný web.
 
 Egyptská arabčina bola zlúčená s arabčinou a lugandčina bola stiahnutá, keďže ani jedna nemala dosť
 preloženého textu, aby bola užitočná.

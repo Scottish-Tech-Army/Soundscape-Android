@@ -15,15 +15,39 @@ See tähendab, et beetaversiooni saab igaüks lihtsalt Play poest [siit](https:/
 Kõige olulisem muudatus on see, et
 nüüd on Soundscape'il midagi kasulikku öelda ka siis, kui sõidad autoga, bussiga või rongiga, mitte
 üksnes jalgsi liikudes. Lisaks on tehtud palju väiksemat tööd kohtade kirjeldamise osas, lisandunud on
-kakskümmend uut keelt ja pikk paranduste loend.
+kakskümmend üks uut keelt ja pikk paranduste loend.
 
 Vanemate versioonide märkmed on lehel
 [1.x väljalaskemärkmed]({{ "/v1.0-release-notes.html" | relative_url }}).
 
-## Muudatused pärast esimest tootmisversiooni 2.0.95
+## Muudatused alates 2.0.120
 
-Parandasime mitu pärast versiooni 2.0.95 teatatud probleemi ning häälteated on usaldusväärsemad ja
-aadressid täpsemad:
+Need muudatused on beetaversioonis ja jõuavad järgmisse tootmisversiooni.
+
+* **Uus seadistus *Suundade režiim***, mis asendab seadistuse *Suhteliste suundade režiim*.
+  Vaikimisi valik *Ilmakaared* töötab nagu varem: *Minu ümber*, *Minu ees* ja *Lähedal asuvad
+  markerid* annavad ilmakaared ning automaatsed teadaanded kasutavad vasakul, paremal ja otse. Kui
+  valite *Kella numbrilaud*, *Kraadid* või *Vasak/Parem*, kehtib see nüüd ka funktsioonidele *Minu
+  ümber*, *Minu ees* ja *Lähedal asuvad markerid*, mitte ainult automaatsetele teadaannetele. Teie
+  liikumissuund antakse alati ilmakaarena.
+* **Kolm heli algsest Soundscape'i rakendusest on tagasi**: heli, kui Soundscape käivitub või ärkab,
+  heli, kui vaigistate majaka, ja heli enne, kui Soundscape ütleb, milline tee on teie ees või mööda
+  millist teed te liigute.
+* ***Minu asukoht* ütleb majanumbri või läheduses oleva koha selle suunast**, mitte sealt, kus te
+  seisate, nii et kuulete, kummal pool see asub.
+* **Majaka parandused.** Vaikseks jäänud majakas kostab taas, kui vaigistuse tühistate, või pärast
+  telefonikõnet või kõrvaklappide vahetust. Uus majakas või marsruut algab alati vaigistamata, isegi
+  kui vaigistasite eelmise. Kiire vajutamine nupule järgmine või eelmine marsruudil ei jäta enam
+  valet majakat mängima ning *Peata majakas* otsetee või häälassistendi kaudu eemaldab nüüd majaka
+  ka avakuvalt.
+* iPhone'is ei jookse rakendus enam kokku, kui avate *Seadistused* pärast seda, kui olete seal mõnda
+  lülitit muutnud.
+* Parandused paljudes tõlgetes emakeelsete kõnelejate ülevaatuste põhjal.
+
+## Muudatused versioonide 2.0.95 ja 2.0.120 vahel
+
+2.0.120 on praegune tootmisversioon. Parandasime mitu pärast versiooni 2.0.95 teatatud probleemi
+ning häälteated on usaldusväärsemad ja aadressid täpsemad:
 
 * Kõndimise häälteated algavad varem, kui oled bussist või autost väljunud, ja Soundscape märkab
   kiiremini, et sinu rong on jaamast lahkunud.
@@ -36,6 +60,12 @@ aadressid täpsemad:
   asemel et käsitleda neid tee kõnniteena.
 * *Minu asukoht* ei jää enam nõrga võrguühenduse korral vait.
 * Parandatud on probleem võrguühenduseta kaartide allalaadimisel.
+* Ristmiku teed kirjeldatakse alati järjekorras vasakult paremale.
+* Majanumbrid leitakse usaldusväärsemalt, kui aadressis on tänava nimi kirjutatud teisiti kui
+  kaardil, näiteks täppidega või ilma või lühendatud kujul.
+* Veealana kaardistatud jõgesid nimetatakse jõe nimega.
+* Lisandus leedu keel ning paljud tõlked kirjeldavad nüüd nimetut raudtee- või trammiliini õigesti,
+  selle asemel et nimetada rongi või trammi.
 
 Mõni asi toimib veidi teisiti. Soundscape saab nüüd kasutada su telefoni sammuloendurit, et teada,
 millal sa kõnnid, nii et ta märkab varem, et oled sõidukist väljunud või peatunud; selle versiooni
@@ -43,7 +73,9 @@ esmakordsel avamisel küsitakse sinult uut luba *Kehaline aktiivsus* (iPhone’i
 vormisolek*). Hääled on nüüd rühmitatud keele järgi, häälel toksamine esitab näidise ja valik
 *Automaatne* kasutab sinu keele vaikehäält. Menüüvalik *Jaga reisi salvestust* on kadunud: kui *Luba
 reisi salvestamine* on sisse lülitatud, küsib *Võta ühendust toega*, kas lisada sinu salvestatud
-teekond, mis hõlmab nüüd alati viimast tundi.
+teekond, mis hõlmab nüüd alati viimast tundi. Rakenduse keelt saab taas valida *Seadistustes*.
+iPhone'is küsib seadistamine nüüd kohe alguses asukohale juurdepääsu ja uut luba ning selgitab,
+kuidas lubada asukohale juurdepääs *Alati*, mida Soundscape vajab, et taskus edasi töötada.
 
 ## Mis on uut versioonis 2.0
 
@@ -68,7 +100,7 @@ teekond, mis hõlmab nüüd alati viimast tundi.
 * **Paremad aadressid ja kohanimed.** Ilma oma aadressita kohad saavad nüüd tänava ja piirkonna, kus
   nad asuvad, majanumbrid seotakse tänava õige poolega ning Suurbritannia bussipeatused kasutavad oma
   ametlikke nimesid.
-* **Kakskümmend uut keelt**, kokku on neid nüüd 46. Ka see dokumentatsioonisait on tõlgitud.
+* **Kakskümmend üks uut keelt**, kokku on neid nüüd 47. Ka see dokumentatsioonisait on tõlgitud.
 * **Ärka lahkumisel.** Kui lülitad Soundscape'i unerežiimi, paneb uus nupp *Ärka lahkumisel* selle
   hoopis uinakurežiimi ja see ärkab ise, kui sa lahkud.
 * **Lühemad, loomulikumad vahemaad**, suuremate ühikutega, kui liigud kiiresti.
@@ -224,10 +256,10 @@ Palju tööd on tehtud selleks, et Soundscape kirjeldaks kohti nii, nagu inimene
 
 ### Keeled
 
-Versioonis 2.0 lisandus kakskümmend uut keelt: araabia, bengali, bulgaaria, katalaani, horvaadi,
-tšehhi, hausa, ungari, indoneesia, korea, marathi, serbia, slovaki, sloveeni, suahiili, tamili,
+Versioonis 2.0 lisandus kakskümmend üks uut keelt: araabia, bengali, bulgaaria, katalaani, horvaadi,
+tšehhi, hausa, ungari, indoneesia, korea, leedu, marathi, serbia, slovaki, sloveeni, suahiili, tamili,
 telugu, tai, urdu ja vietnami. Kõik need keeled on alfajärgus ja ootame väga tagasisidet nende
-täpsuse kohta. Kokku on Soundscape nüüd saadaval 46 keeles ning ka see dokumentatsioonisait on
+täpsuse kohta. Kokku on Soundscape nüüd saadaval 47 keeles ning ka see dokumentatsioonisait on
 tõlgitud.
 
 Egiptuse araabia keel liideti araabia keelega ja luganda võeti tagasi, sest kummalgi polnud piisavalt

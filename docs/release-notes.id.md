@@ -15,16 +15,40 @@ Artinya, siapa pun dapat mengakses rilis beta cukup dengan membuka Play Store [d
 Perubahan paling
 menonjol adalah kini Soundscape punya sesuatu yang berguna untuk dikatakan ketika Anda bepergian
 dengan mobil, bus, atau kereta, bukan hanya ketika berjalan kaki. Selain itu ada banyak pekerjaan
-yang lebih kecil pada cara tempat dideskripsikan, dua puluh bahasa baru, dan daftar perbaikan yang
+yang lebih kecil pada cara tempat dideskripsikan, dua puluh satu bahasa baru, dan daftar perbaikan yang
 panjang.
 
 Catatan untuk versi lama ada di halaman
 [Catatan rilis untuk 1.x]({{ "/v1.0-release-notes.html" | relative_url }}).
 
-## Perubahan sejak rilis produksi pertama 2.0.95
+## Perubahan sejak 2.0.120
 
-Kami telah memperbaiki beberapa masalah yang dilaporkan sejak 2.0.95, dan pemberitahuan kini lebih
-andal serta alamat lebih akurat:
+Perubahan ini ada di versi beta dan akan hadir di rilis produksi berikutnya.
+
+* **Pengaturan baru, *Mode arah***, yang menggantikan *Mode arah relatif*. Pilihan bawaan, *Arah
+  mata angin*, bekerja seperti sebelumnya: *Di Sekitar Saya*, *Di Depan Saya*, dan *Penanda
+  Terdekat* menyebutkan arah mata angin, sedangkan pengumuman otomatis memakai kiri, kanan, dan
+  lurus. Jika Anda memilih *Posisi jam*, *Derajat*, atau *Kiri/Kanan*, pilihan itu kini juga berlaku
+  untuk *Di Sekitar Saya*, *Di Depan Saya*, dan *Penanda Terdekat*, tidak hanya untuk pengumuman
+  otomatis. Arah perjalanan Anda selalu disebutkan sebagai arah mata angin.
+* **Tiga suara dari aplikasi Soundscape asli kembali**: suara saat Soundscape dimulai atau bangun,
+  suara saat Anda membisukan suar, dan suara sebelum Soundscape memberi tahu jalan mana yang ada di
+  depan Anda atau jalan mana yang sedang Anda lalui.
+* ***Lokasi Saya* menyebutkan nomor rumah atau tempat terdekat dari arah tempat itu berada**, bukan
+  dari tempat Anda berdiri, sehingga Anda dapat mendengar di sisi mana letaknya.
+* **Perbaikan suar.** Suar yang sempat senyap kini terdengar lagi ketika Anda membatalkan bisu, atau
+  setelah panggilan telepon atau pergantian headphone. Suar atau rute baru selalu dimulai tanpa
+  bisu, meskipun Anda membisukan yang sebelumnya. Menekan berikutnya atau sebelumnya dengan cepat
+  saat mengikuti rute tidak lagi membuat suar yang salah berbunyi, dan *Hentikan Suar* dari pintasan
+  atau asisten suara kini juga menghapus suar dari layar utama.
+* Di iPhone, membuka *Pengaturan* tidak lagi membuat aplikasi mogok setelah Anda mengubah beberapa
+  sakelar di sana.
+* Perbaikan pada banyak terjemahan, berkat tinjauan penutur asli.
+
+## Perubahan antara 2.0.95 dan 2.0.120
+
+2.0.120 adalah rilis produksi saat ini. Kami telah memperbaiki beberapa masalah yang dilaporkan
+sejak 2.0.95, dan pemberitahuan kini lebih andal serta alamat lebih akurat:
 
 * Pemberitahuan saat berjalan kaki dimulai lebih cepat setelah Anda turun dari bus atau mobil, dan
   Soundscape lebih cepat menyadari bahwa kereta Anda telah meninggalkan stasiun.
@@ -37,6 +61,12 @@ andal serta alamat lebih akurat:
   dianggap sebagai trotoar sebuah jalan.
 * *Lokasi Saya* tidak lagi diam saat koneksi jaringan lemah.
 * Masalah saat mengunduh peta offline telah diperbaiki.
+* Jalan-jalan di persimpangan selalu dijelaskan berurutan dari kiri ke kanan.
+* Nomor rumah ditemukan dengan lebih andal ketika alamat menulis nama jalan secara berbeda dari
+  peta, misalnya dengan atau tanpa tanda aksen atau dalam bentuk singkatan.
+* Sungai yang dipetakan sebagai area perairan kini disebut dengan nama sungainya.
+* Bahasa Lituania telah ditambahkan, dan banyak terjemahan kini menjelaskan jalur kereta atau trem
+  tanpa nama dengan benar, bukan menyebut kereta atau tremnya.
 
 Beberapa hal kini bekerja sedikit berbeda. Soundscape kini dapat menggunakan penghitung langkah di
 ponsel Anda untuk mengetahui kapan Anda berjalan, sehingga lebih cepat menyadari bahwa Anda turun
@@ -45,7 +75,10 @@ dari kendaraan atau berhenti; saat pertama kali membuka versi ini, Anda akan dim
 mengetuk salah satunya memutar contoh, dan memilih *Otomatis* memakai suara bawaan untuk bahasa
 Anda. Item menu *Bagikan rekaman perjalanan* telah dihapus: saat *Aktifkan perekaman perjalanan*
 menyala, *Hubungi Dukungan* menanyakan apakah perjalanan yang terekam akan disertakan, dan rekaman
-itu kini selalu mencakup satu jam terakhir.
+itu kini selalu mencakup satu jam terakhir. Anda dapat kembali memilih bahasa aplikasi di
+*Pengaturan*. Di iPhone, penyiapan kini langsung meminta akses lokasi dan izin baru di awal, serta
+menjelaskan cara mengizinkan akses lokasi *Selalu*, yang diperlukan Soundscape agar tetap berfungsi
+di saku Anda.
 
 ## Yang baru di 2.0
 
@@ -72,7 +105,7 @@ itu kini selalu mencakup satu jam terakhir.
 * **Alamat dan nama tempat yang lebih baik.** Tempat yang tidak punya alamat sendiri kini mendapat
   nama jalan dan kawasan tempatnya berada, nomor rumah dicocokkan dengan sisi jalan yang benar, dan
   halte bus di Britania Raya memakai nama resminya.
-* **Dua puluh bahasa baru**, sehingga totalnya menjadi 46. Situs dokumentasi ini juga diterjemahkan.
+* **Dua puluh satu bahasa baru**, sehingga totalnya menjadi 47. Situs dokumentasi ini juga diterjemahkan.
 * **Bangun Saat Pergi.** Saat Anda memasukkan Soundscape ke Mode Tidur, tombol baru *Bangun Saat
   Pergi* akan memasukkannya ke Mode Tunda, dan Soundscape bangun sendiri ketika Anda pergi.
 * **Jarak yang lebih ringkas dan wajar**, dengan satuan lebih besar saat Anda bergerak cepat.
@@ -235,10 +268,10 @@ Banyak upaya dicurahkan agar Soundscape mendeskripsikan tempat sebagaimana manus
 
 ### Bahasa
 
-Dua puluh bahasa baru ditambahkan di 2.0: Arab, Bengali, Bulgaria, Katalan, Kroasia, Ceko, Hausa,
-Hungaria, Indonesia, Korea, Marathi, Serbia, Slovakia, Slovenia, Swahili, Tamil, Telugu, Thai, Urdu,
+Dua puluh satu bahasa baru ditambahkan di 2.0: Arab, Bengali, Bulgaria, Katalan, Kroasia, Ceko, Hausa,
+Hungaria, Indonesia, Korea, Lituania, Marathi, Serbia, Slovakia, Slovenia, Swahili, Tamil, Telugu, Thai, Urdu,
 dan Vietnam. Semua bahasa ini masih dalam tahap alfa, dan kami sangat ingin mendapat masukan tentang
-ketepatannya. Secara keseluruhan Soundscape kini tersedia dalam 46 bahasa, dan situs dokumentasi ini
+ketepatannya. Secara keseluruhan Soundscape kini tersedia dalam 47 bahasa, dan situs dokumentasi ini
 juga telah diterjemahkan.
 
 Bahasa Arab Mesir digabungkan ke dalam bahasa Arab, dan bahasa Luganda ditarik, karena keduanya tidak

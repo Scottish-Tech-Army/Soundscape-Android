@@ -15,15 +15,40 @@ Ez azt jelenti, hogy a bétaverzióhoz bárki hozzáférhet, egyszerűen a Play 
 A legfontosabb változás, hogy
 a Soundscape mostantól akkor is tud valami hasznosat mondani, amikor autóval, busszal vagy vonattal
 utazik, nem csupán gyaloglás közben. Emellett sok kisebb munka történt azon, ahogyan a helyeket
-leírja, húsz új nyelv került be, és hosszú a javítások listája.
+leírja, huszonegy új nyelv került be, és hosszú a javítások listája.
 
 A korábbi verziók megjegyzései a
 [Kiadási megjegyzések az 1.x-hez]({{ "/v1.0-release-notes.html" | relative_url }}) oldalon találhatók.
 
-## Változások az első éles kiadás, a 2.0.95 óta
+## Változások a 2.0.120 óta
 
-Kijavítottunk több, a 2.0.95 óta jelentett hibát, és a bemondások megbízhatóbbak, a címek pedig
-pontosabbak lettek:
+Ezek a változások a béta verzióban vannak, és a következő éles verzióval érkeznek.
+
+* **Új beállítás: *Irányok módja***, amely a *Relatív irányok módja* helyébe lép. Az alapértelmezett
+  *Égtájak* a korábbiak szerint működik: a *Körülöttem*, az *Előttem* és a *Közeli jelölők*
+  égtájakat mond, az automatikus bemondások pedig a balra, jobbra és egyenesen irányokat használják.
+  Ha az *Óraszámlap*, a *Fokok* vagy a *Bal/Jobb* lehetőséget választja, az mostantól a
+  *Körülöttem*, az *Előttem* és a *Közeli jelölők* funkcióra is vonatkozik, nem csak az automatikus
+  bemondásokra. A haladási irányát mindig égtájként mondja meg.
+* **Visszatért három hang az eredeti Soundscape alkalmazásból**: egy hang, amikor a Soundscape
+  elindul vagy felébred, egy hang, amikor elnémítja az irányjelző hangot, és egy hang, mielőtt a
+  Soundscape megmondja, melyik út van Ön előtt, vagy melyik úton halad.
+* **A *Saját helyzetem* egy házszámot vagy közeli helyet abból az irányból mond be, ahol az van**,
+  nem onnan, ahol Ön áll, így hallja, melyik oldalon van.
+* **Javítások az irányjelző hangnál.** Az elhallgatott irányjelző hang újra megszólal, amikor
+  megszünteti a némítást, illetve egy telefonhívás vagy fejhallgatócsere után. Egy új irányjelző
+  hang vagy útvonal mindig némítás nélkül indul, akkor is, ha az előzőt elnémította. A következő
+  vagy előző gomb gyors nyomkodása útvonal közben már nem hagyja szólni a rossz irányjelző hangot,
+  és az *Irányjelző hang leállítása* egy parancsikonból vagy hangasszisztensből most a
+  kezdőképernyőről is eltávolítja azt.
+* iPhone-on a *Beállítások* megnyitása már nem okoz összeomlást, miután ott módosított néhány
+  kapcsolót.
+* Javítások sok fordításban, anyanyelvi lektorok átnézése alapján.
+
+## Változások a 2.0.95 és a 2.0.120 között
+
+A 2.0.120 a jelenlegi éles verzió. Kijavítottunk több, a 2.0.95 óta jelentett hibát, és a bemondások
+megbízhatóbbak, a címek pedig pontosabbak lettek:
 
 * A gyalogos bemondások hamarabb elindulnak, miután leszállt a buszról vagy kiszállt az autóból, és
   a Soundscape gyorsabban észreveszi, ha a vonata kigördült az állomásról.
@@ -36,6 +61,12 @@ pontosabbak lettek:
   hogy egy út járdájaként kezelné őket.
 * A *Saját helyzetem* már nem marad néma gyenge hálózati kapcsolatnál.
 * Kijavítottunk egy hibát az offline térképek letöltésében.
+* A kereszteződés útjait mindig sorrendben, balról jobbra írja le.
+* A házszámokat megbízhatóbban találja meg, ha a cím másképp írja az utcát, mint a térkép, például
+  ékezettel vagy anélkül, vagy rövidített formában.
+* A vízfelületként térképezett folyókat a folyó nevével nevezi meg.
+* Bekerült a litván nyelv, és sok fordítás most helyesen írja le a név nélküli vasúti vagy
+  villamosvonalat, ahelyett, hogy a vonatot vagy a villamost nevezné meg.
 
 Néhány dolog kicsit másképp működik. A Soundscape mostantól a telefonja lépésszámlálóját is
 használhatja annak felismerésére, hogy mikor sétál, így hamarabb észreveszi, ha kiszállt egy
@@ -44,7 +75,11 @@ kér Öntől (iPhone-on *Mozgás és fittség*). A hangok mostantól nyelv szeri
 egy hangra koppintva meghallgathat egy mintát, az *Automatikus* választásával pedig az Ön nyelvének
 alapértelmezett hangja szól. Az *Utazás felvételének megosztása* menüpont megszűnt: ha az *Utazás
 rögzítésének engedélyezése* be van kapcsolva, a *Kapcsolatfelvétel az ügyfélszolgálattal*
-megkérdezi, csatolja-e a rögzített útját, amely mostantól mindig az utolsó órát fedi le.
+megkérdezi, csatolja-e a rögzített útját, amely mostantól mindig az utolsó órát fedi le. Az
+alkalmazás nyelvét ismét kiválaszthatja a *Beállítások* között. iPhone-on a beállítás most már
+rögtön az elején kéri a helyhozzáférést és az új engedélyt, és elmagyarázza, hogyan engedélyezze a
+helyhozzáférést *Mindig* értékre, amire a Soundscape-nek szüksége van ahhoz, hogy a zsebben is
+működjön.
 
 ## Újdonságok a 2.0-ban
 
@@ -73,7 +108,7 @@ megkérdezi, csatolja-e a rögzített útját, amely mostantól mindig az utols�
 * **Jobb címek és helynevek.** A saját címmel nem rendelkező helyek mostantól megkapják az utcát és a
   területet, ahol vannak, a házszámok az utca megfelelő oldalához társulnak, a nagy-britanniai
   buszmegállók pedig a hivatalos nevüket használják.
-* **Húsz új nyelv**, így összesen 46. Ez a dokumentációs webhely is lefordításra került.
+* **Huszonegy új nyelv**, így összesen 47. Ez a dokumentációs webhely is lefordításra került.
 * **Felébredés távozáskor.** Amikor Alvó módba teszi a Soundscape-et, az új *Felébredés távozáskor*
   gomb helyette Szundi módba állítja, és az alkalmazás magától felébred, amikor elhagyja a helyet.
 * **Rövidebb, természetesebb távolságok**, nagyobb mértékegységekkel, amikor gyorsan halad.
@@ -236,10 +271,10 @@ Sok munka ment abba, hogy a Soundscape úgy írja le a helyeket, ahogyan egy emb
 
 ### Nyelvek
 
-A 2.0-ban húsz új nyelv került be: arab, bengáli, bolgár, katalán, horvát, cseh, hausza, magyar,
-indonéz, koreai, maráthi, szerb, szlovák, szlovén, szuahéli, tamil, telugu, thai, urdu és vietnámi.
+A 2.0-ban huszonegy új nyelv került be: arab, bengáli, bolgár, katalán, horvát, cseh, hausza, magyar,
+indonéz, koreai, litván, maráthi, szerb, szlovák, szlovén, szuahéli, tamil, telugu, thai, urdu és vietnámi.
 Ezek a nyelvek mind alfa állapotban vannak, és nagyon várjuk a visszajelzéseket a pontosságukról.
-Összesen a Soundscape mostantól 46 nyelven érhető el, és ez a dokumentációs webhely is lefordításra
+Összesen a Soundscape mostantól 47 nyelven érhető el, és ez a dokumentációs webhely is lefordításra
 került.
 
 Az egyiptomi arab beolvadt az arabba, a luganda pedig visszavonásra került, mivel egyiknek sem volt

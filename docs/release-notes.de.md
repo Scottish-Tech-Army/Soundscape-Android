@@ -14,16 +14,43 @@ Soundscape 2.0 ist eine große Veröffentlichung und befindet sich nun auf Andro
 Das bedeutet, dass alle die Beta-Version nutzen können, indem sie einfach [hier](https://play.google.com/store/apps/details?id=org.scottishtecharmy.soundscape) den Play Store aufrufen.
 Die wichtigste Neuerung ist, dass Soundscape nun auch dann etwas Nützliches zu sagen hat, wenn
 Sie mit dem Auto, dem Bus oder der Bahn unterwegs sind, und nicht mehr nur zu Fuß. Hinzu kommen viele
-kleinere Verbesserungen bei der Beschreibung von Orten, zwanzig neue Sprachen und eine lange Liste
+kleinere Verbesserungen bei der Beschreibung von Orten, einundzwanzig neue Sprachen und eine lange Liste
 von Fehlerbehebungen.
 
 Hinweise zu älteren Versionen finden Sie auf der Seite
 [Versionshinweise für 1.x]({{ "/v1.0-release-notes.html" | relative_url }}).
 
-## Änderungen seit der ersten Produktionsversion 2.0.95
+## Änderungen seit 2.0.120
 
-Wir haben mehrere Probleme behoben, die seit 2.0.95 gemeldet wurden. Die Ansagen sind zuverlässiger
-und die Adressen genauer:
+Diese Änderungen sind in der Beta enthalten und kommen mit der nächsten Produktionsversion.
+
+* **Eine neue Einstellung *Modus für Richtungsangaben***, die den *Modus für relative
+  Richtungsangaben* ersetzt. Die Standardeinstellung *Himmelsrichtungen* funktioniert wie bisher:
+  *Um mich herum*, *Vor mir* und *Markierungen in der Nähe* nennen Himmelsrichtungen, und die
+  automatischen Ansagen verwenden links, rechts und geradeaus. Wenn Sie *Zifferblatt*, *Grad* oder
+  *Links/Rechts* wählen, gilt das jetzt auch für *Um mich herum*, *Vor mir* und *Markierungen in der
+  Nähe*, nicht nur für die automatischen Ansagen. Die Richtung, in die Sie unterwegs sind, wird
+  immer als Himmelsrichtung angegeben.
+* **Drei Klänge aus der ursprünglichen Soundscape-App sind zurück**: ein Klang, wenn Soundscape
+  startet oder aufwacht, ein Klang, wenn Sie das Beacon stummschalten, und ein Klang, bevor
+  Soundscape Ihnen sagt, welche Straße vor Ihnen liegt oder auf welcher Straße Sie unterwegs sind.
+* ***Mein Standort* sagt eine Hausnummer oder einen Ort in der Nähe aus dessen Richtung an**, statt
+  von Ihrem Standpunkt aus, sodass Sie hören, auf welcher Seite er liegt.
+* **Korrekturen am Beacon.** Ein verstummtes Beacon ist wieder zu hören, wenn Sie die Stummschaltung
+  aufheben, sowie nach einem Telefonat oder einem Wechsel der Kopfhörer. Ein neues Beacon oder eine
+  neue Route beginnt immer mit Ton, auch wenn Sie das vorherige Beacon stummgeschaltet hatten.
+  Schnelles Drücken von Weiter oder Zurück auf einer Route lässt nicht mehr das falsche Beacon
+  spielen, und *Beacon stoppen* über eine Verknüpfung oder einen Sprachassistenten entfernt das
+  Beacon jetzt auch vom Startbildschirm.
+* Auf dem iPhone stürzt das Öffnen der *Einstellungen* nicht mehr ab, nachdem Sie dort einige
+  Schalter geändert haben.
+* Korrekturen an vielen Übersetzungen, dank der Durchsicht durch Muttersprachlerinnen und
+  Muttersprachler.
+
+## Änderungen zwischen 2.0.95 und 2.0.120
+
+2.0.120 ist die aktuelle Produktionsversion. Wir haben mehrere Probleme behoben, die seit 2.0.95
+gemeldet wurden. Die Ansagen sind zuverlässiger und die Adressen genauer:
 
 * Ansagen beim Gehen beginnen früher, nachdem Sie aus einem Bus oder Auto ausgestiegen sind, und
   Soundscape bemerkt schneller, dass Ihr Zug aus dem Bahnhof ausgefahren ist.
@@ -36,6 +63,12 @@ und die Adressen genauer:
   gelangen, statt als Gehweg einer Straße behandelt zu werden.
 * *Mein Standort* bleibt bei schlechter Netzverbindung nicht mehr stumm.
 * Ein Problem beim Herunterladen von Offline-Karten wurde behoben.
+* Die Straßen an einer Kreuzung werden immer der Reihe nach von links nach rechts beschrieben.
+* Hausnummern werden zuverlässiger gefunden, wenn die Adresse die Straße anders schreibt als die
+  Karte, zum Beispiel mit oder ohne Akzente oder abgekürzt.
+* Flüsse, die als Wasserfläche kartiert sind, werden mit dem Namen des Flusses genannt.
+* Litauisch ist hinzugekommen, und viele Übersetzungen beschreiben eine unbenannte Bahn- oder
+  Straßenbahnstrecke jetzt korrekt, statt den Zug oder die Straßenbahn zu nennen.
 
 Manches funktioniert etwas anders. Soundscape kann jetzt den Schrittzähler Ihres Telefons nutzen, um
 zu erkennen, wann Sie gehen, und bemerkt dadurch früher, dass Sie aus einem Fahrzeug ausgestiegen
@@ -45,7 +78,10 @@ nach Sprache gruppiert, ein Tippen auf eine Stimme spielt eine Hörprobe ab, und
 wird die Standardstimme für Ihre Sprache verwendet. Der Menüpunkt *Reiseaufzeichnung teilen* ist
 entfallen: Wenn *Aufzeichnung von Reisen aktivieren* eingeschaltet ist, fragt *Support
 kontaktieren*, ob Ihre aufgezeichnete Reise mitgeschickt werden soll. Die Aufzeichnung umfasst jetzt
-immer die letzte Stunde.
+immer die letzte Stunde. Die Sprache der App lässt sich wieder in den *Einstellungen* wählen. Auf
+dem iPhone fragt die Einrichtung jetzt gleich zu Beginn nach dem Standortzugriff und der neuen
+Berechtigung und erklärt, wie Sie den Standortzugriff auf *Immer* stellen, den Soundscape braucht,
+um in der Tasche weiterzuarbeiten.
 
 ## Was ist neu in 2.0
 
@@ -74,7 +110,7 @@ immer die letzte Stunde.
 * **Bessere Adressen und Ortsnamen.** Orte ohne eigene Adresse erhalten nun die Straße und das
   Gebiet, in dem sie liegen, Hausnummern werden der richtigen Straßenseite zugeordnet, und
   Bushaltestellen in Großbritannien verwenden ihre offiziellen Namen.
-* **Zwanzig neue Sprachen**, womit es nun insgesamt 46 sind. Auch diese Dokumentationswebsite wurde
+* **Einundzwanzig neue Sprachen**, womit es nun insgesamt 47 sind. Auch diese Dokumentationswebsite wurde
   übersetzt.
 * **Beim Verlassen aufwecken.** Wenn Sie Soundscape in den Ruhemodus versetzen, schaltet die neue
   Schaltfläche *Beim Verlassen aufwecken* stattdessen in den Standbymodus, und Soundscape wacht von
@@ -247,11 +283,11 @@ Es wurde viel daran gearbeitet, dass Soundscape Orte so beschreibt, wie ein Mens
 
 ### Sprachen
 
-In 2.0 sind zwanzig neue Sprachen hinzugekommen: Arabisch, Bengalisch, Bulgarisch, Katalanisch,
-Kroatisch, Tschechisch, Hausa, Ungarisch, Indonesisch, Koreanisch, Marathi, Serbisch, Slowakisch,
+In 2.0 sind einundzwanzig neue Sprachen hinzugekommen: Arabisch, Bengalisch, Bulgarisch, Katalanisch,
+Kroatisch, Tschechisch, Hausa, Ungarisch, Indonesisch, Koreanisch, Litauisch, Marathi, Serbisch, Slowakisch,
 Slowenisch, Suaheli, Tamil, Telugu, Thailändisch, Urdu und Vietnamesisch. Diese Sprachen befinden
 sich alle im Alpha-Stadium, und wir freuen uns über Rückmeldungen zu ihrer Genauigkeit. Insgesamt
-ist Soundscape nun in 46 Sprachen verfügbar, und auch diese Dokumentationswebsite wurde übersetzt.
+ist Soundscape nun in 47 Sprachen verfügbar, und auch diese Dokumentationswebsite wurde übersetzt.
 
 Ägyptisches Arabisch wurde in Arabisch überführt und Luganda zurückgezogen, da beide nicht genug
 übersetzten Text hatten, um nützlich zu sein.

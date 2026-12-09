@@ -14,16 +14,40 @@ Soundscape 2.0 veliko je izdanje i sada je u otvorenoj beta verziji na Androidu.
 To znači da beta izdanju može pristupiti svatko, jednostavnim odlaskom u Trgovinu Play [ovdje](https://play.google.com/store/apps/details?id=org.scottishtecharmy.soundscape).
 Glavna je promjena to što
 Soundscape sada ima nešto korisno za reći i kada putujete automobilom, autobusom ili vlakom, a ne samo
-kada hodate. Uz to je obavljeno mnogo manjih zahvata u načinu opisivanja mjesta, dodano je dvadeset
-novih jezika i dug je popis ispravaka.
+kada hodate. Uz to je obavljeno mnogo manjih zahvata u načinu opisivanja mjesta, dodan je dvadeset i jedan
+novi jezik i dug je popis ispravaka.
 
 Bilješke za starija izdanja nalaze se na stranici
 [Bilješke o izdanjima 1.x]({{ "/v1.0-release-notes.html" | relative_url }}).
 
-## Promjene od prvog produkcijskog izdanja 2.0.95
+## Promjene od verzije 2.0.120
 
-Ispravili smo nekoliko problema prijavljenih od verzije 2.0.95, a najave su pouzdanije i adrese
-točnije:
+Ove su promjene u beta verziji i stići će sa sljedećom produkcijskom verzijom.
+
+* **Nova postavka *Način smjerova***, koja zamjenjuje *Način relativnih smjerova*. Zadana mogućnost
+  *Strane svijeta* radi kao i dosad: *Oko mene*, *Ispred mene* i *Oznake u blizini* navode strane
+  svijeta, a automatske obavijesti koriste lijevo, desno i ravno. Ako odaberete *Brojčanik sata*,
+  *Stupnjevi* ili *Lijevo/Desno*, to sada vrijedi i za *Oko mene*, *Ispred mene* i *Oznake u
+  blizini*, a ne samo za automatske obavijesti. Smjer u kojem putujete uvijek se navodi kao strana
+  svijeta.
+* **Vratila su se tri zvuka iz izvorne aplikacije Soundscape**: zvuk kad se Soundscape pokrene ili
+  probudi, zvuk kad utišate svjetionik i zvuk prije nego što vam Soundscape kaže koja je cesta
+  ispred vas ili kojom cestom putujete.
+* ***Moja lokacija* izgovara kućni broj ili obližnje mjesto iz smjera u kojem se nalazi**, a ne s
+  mjesta na kojem stojite, pa čujete s koje je strane.
+* **Ispravci svjetionika.** Svjetionik koji je utihnuo ponovno se čuje kad isključite utišavanje,
+  ili nakon telefonskog poziva ili promjene slušalica. Novi svjetionik ili ruta uvijek počinje bez
+  utišavanja, čak i ako ste prethodni utišali. Brzo pritiskanje sljedećeg ili prethodnog na ruti
+  više ne ostavlja da svira pogrešan svjetionik, a *Zaustavi svjetionik* iz prečaca ili glasovnog
+  pomoćnika sada uklanja svjetionik i s početnog zaslona.
+* Na iPhoneu se aplikacija više ne ruši pri otvaranju *Postavki* nakon što ste ondje promijenili
+  neke prekidače.
+* Ispravci u mnogim prijevodima, na temelju pregleda izvornih govornika.
+
+## Promjene između verzija 2.0.95 i 2.0.120
+
+Verzija 2.0.120 trenutačna je produkcijska verzija. Ispravili smo nekoliko problema prijavljenih od
+verzije 2.0.95, a najave su pouzdanije i adrese točnije:
 
 * Najave tijekom hodanja počinju ranije nakon što izađete iz autobusa ili automobila, a Soundscape
   brže primijeti da je vaš vlak krenuo sa stanice.
@@ -36,6 +60,12 @@ točnije:
   da se tretiraju kao nogostup uz cestu.
 * *Moja lokacija* više ne šuti pri slaboj mrežnoj vezi.
 * Ispravljen je problem s preuzimanjem izvanmrežnih karata.
+* Ceste na raskrižju uvijek se opisuju redom slijeva nadesno.
+* Kućni brojevi pronalaze se pouzdanije kad adresa piše ulicu drukčije nego karta, primjerice s
+  dijakritičkim znakovima ili bez njih ili u skraćenom obliku.
+* Rijeke ucrtane kao vodena površina nazivaju se imenom rijeke.
+* Dodan je litavski, a mnogi prijevodi sada ispravno opisuju neimenovanu željezničku ili tramvajsku
+  prugu umjesto da imenuju vlak ili tramvaj.
 
 Neke stvari rade malo drukčije. Soundscape sada može koristiti brojač koraka na vašem telefonu kako
 bi prepoznao kada hodate, pa ranije primjećuje da ste izašli iz vozila ili stali; kada prvi put
@@ -43,7 +73,10 @@ otvorite ovu verziju, zatražit će se od vas nova dozvola *Tjelesna aktivnost* 
 i fitness*). Glasovi su sada grupirani po jeziku, dodirom glasa reproducira se primjer, a odabirom
 opcije *Automatski* koristi se zadani glas za vaš jezik. Stavka izbornika *Podijeli snimku
 putovanja* više ne postoji: kada je uključeno *Omogući snimanje putovanja*, *Kontaktiraj podršku*
-pita želite li priložiti snimljeno putovanje, koje sada uvijek obuhvaća posljednji sat.
+pita želite li priložiti snimljeno putovanje, koje sada uvijek obuhvaća posljednji sat. Jezik
+aplikacije ponovno možete odabrati u *Postavkama*. Na iPhoneu postavljanje sada odmah na početku
+traži pristup lokaciji i novo dopuštenje te objašnjava kako dopustiti pristup lokaciji *Uvijek*,
+koji je Soundscapeu potreban da bi radio u džepu.
 
 ## Novosti u verziji 2.0
 
@@ -69,7 +102,7 @@ pita želite li priložiti snimljeno putovanje, koje sada uvijek obuhvaća poslj
 * **Bolje adrese i nazivi mjesta.** Mjesta bez vlastite adrese sada dobivaju ulicu i područje u kojem
   se nalaze, kućni brojevi pridružuju se ispravnoj strani ulice, a autobusna stajališta u Velikoj
   Britaniji koriste svoje službene nazive.
-* **Dvadeset novih jezika**, čime ih je ukupno 46. Prevedeno je i ovo dokumentacijsko web-mjesto.
+* **Dvadeset i jedan novi jezik**, čime ih je ukupno 47. Prevedeno je i ovo dokumentacijsko web-mjesto.
 * **Probudi pri odlasku.** Kada Soundscape stavite u način rada Mirovanje, novi gumb *Probudi pri
   odlasku* umjesto toga ga prebacuje u način rada Odgoda, pa se sam probudi kada odete s mjesta.
 * **Kraće, prirodnije udaljenosti**, s većim jedinicama kada se krećete brzo.
@@ -223,10 +256,10 @@ Mnogo je rada uloženo u to da Soundscape opisuje mjesta onako kako bi to učini
 
 ### Jezici
 
-U verziji 2.0 dodano je dvadeset novih jezika: arapski, bengalski, bugarski, katalonski, hrvatski,
-češki, hausa, mađarski, indonezijski, korejski, marathi, srpski, slovački, slovenski, svahili,
+U verziji 2.0 dodan je dvadeset i jedan novi jezik: arapski, bengalski, bugarski, katalonski, hrvatski,
+češki, hausa, mađarski, indonezijski, korejski, litavski, marathi, srpski, slovački, slovenski, svahili,
 tamilski, telugu, tajlandski, urdu i vijetnamski. Svi su ti jezici u alfa fazi i vrlo nam je stalo do
-povratnih informacija o njihovoj točnosti. Ukupno je Soundscape sada dostupan na 46 jezika, a
+povratnih informacija o njihovoj točnosti. Ukupno je Soundscape sada dostupan na 47 jezika, a
 prevedeno je i ovo dokumentacijsko web-mjesto.
 
 Egipatski arapski spojen je s arapskim, a luganda je povučena jer nijedan nije imao dovoljno

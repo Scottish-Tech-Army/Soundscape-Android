@@ -15,15 +15,38 @@ Oznacza to, że każdy może uzyskać dostęp do wersji beta, po prostu przechod
 Najważniejsza zmiana polega na tym,
 że Soundscape ma teraz coś użytecznego do powiedzenia, gdy podróżujesz samochodem, autobusem lub
 pociągiem, a nie tylko wtedy, gdy idziesz pieszo. Doszło też wiele mniejszych prac nad tym, jak
-opisywane są miejsca, dwadzieścia nowych języków oraz długa lista poprawek.
+opisywane są miejsca, dwadzieścia jeden nowych języków oraz długa lista poprawek.
 
 Informacje o starszych wersjach znajdują się na stronie
 [Informacje o wersjach 1.x]({{ "/v1.0-release-notes.html" | relative_url }}).
 
-## Zmiany od pierwszego wydania produkcyjnego 2.0.95
+## Zmiany od wersji 2.0.120
 
-Naprawiliśmy kilka problemów zgłoszonych od wersji 2.0.95, a komunikaty są bardziej niezawodne, a
-adresy dokładniejsze:
+Te zmiany są w wersji beta i trafią do następnej wersji produkcyjnej.
+
+* **Nowe ustawienie *Tryb kierunków***, które zastępuje *Tryb kierunków względnych*. Domyślne
+  *Strony świata* działa jak dotąd: *Wokół mnie*, *Przede mną* i *Bliskie znaczniki* podają strony
+  świata, a automatyczne komunikaty używają kierunków w lewo, w prawo i na wprost. Wybranie *Tarcza
+  zegara*, *Stopnie* lub *Lewo/Prawo* działa teraz także w *Wokół mnie*, *Przede mną* i *Bliskie
+  znaczniki*, a nie tylko w automatycznych komunikatach. Kierunek, w którym się poruszasz, zawsze
+  jest podawany jako strona świata.
+* **Wróciły trzy dźwięki z oryginalnej aplikacji Soundscape**: dźwięk przy uruchomieniu lub
+  wybudzeniu Soundscape, dźwięk przy wyciszeniu naprowadzania oraz dźwięk przed informacją, jaka
+  droga jest przed Tobą lub wzdłuż jakiej drogi jedziesz.
+* ***Moja lokalizacja* podaje numer domu lub pobliskie miejsce z kierunku, w którym się znajduje**,
+  a nie z miejsca, w którym stoisz, więc słyszysz, po której stronie jest.
+* **Poprawki naprowadzania.** Naprowadzanie, które ucichło, wraca po wyłączeniu wyciszenia albo po
+  rozmowie telefonicznej lub zmianie słuchawek. Nowe naprowadzanie lub trasa zawsze startuje bez
+  wyciszenia, nawet jeśli poprzednie zostało wyciszone. Szybkie naciskanie przycisków następny lub
+  poprzedni na trasie nie zostawia już grającego niewłaściwego naprowadzania, a *Zatrzymaj
+  naprowadzanie* ze skrótu lub asystenta głosowego usuwa je teraz także z ekranu głównego.
+* Na iPhonie otwarcie *Ustawień* nie powoduje już awarii po zmianie niektórych przełączników.
+* Poprawki w wielu tłumaczeniach, dzięki recenzjom rodzimych użytkowników języka.
+
+## Zmiany między wersjami 2.0.95 a 2.0.120
+
+2.0.120 to obecna wersja produkcyjna. Naprawiliśmy kilka problemów zgłoszonych od wersji 2.0.95, a
+komunikaty są bardziej niezawodne, a adresy dokładniejsze:
 
 * Komunikaty podczas chodzenia zaczynają się wcześniej po wyjściu z autobusu lub samochodu, a
   Soundscape szybciej zauważa, że twój pociąg odjechał ze stacji.
@@ -36,6 +59,12 @@ adresy dokładniejsze:
   wchodzisz, zamiast być traktowane jak chodnik przy drodze.
 * *Moja lokalizacja* nie milknie już przy słabym połączeniu z siecią.
 * Naprawiono problem z pobieraniem map offline.
+* Drogi na skrzyżowaniu są zawsze opisywane po kolei, od lewej do prawej.
+* Numery domów są znajdowane pewniej, gdy adres zapisuje ulicę inaczej niż mapa, na przykład ze
+  znakami diakrytycznymi lub bez nich albo w formie skróconej.
+* Rzeki oznaczone na mapie jako obszar wody są nazywane nazwą rzeki.
+* Dodano język litewski, a wiele tłumaczeń poprawnie opisuje teraz nienazwaną linię kolejową lub
+  tramwajową, zamiast nazywać pociąg lub tramwaj.
 
 Niektóre rzeczy działają nieco inaczej. Soundscape może teraz korzystać z krokomierza w telefonie,
 aby rozpoznać, kiedy idziesz, dzięki czemu szybciej zauważa, że wysiadłeś z pojazdu lub się
@@ -44,7 +73,9 @@ fizyczna* (na iPhonie *Ruch i aktywność fizyczna*). Głosy są teraz pogrupowa
 dotknięcie głosu odtwarza próbkę, a opcja *Automatyczny* używa domyślnego głosu dla twojego języka.
 Pozycja menu *Udostępnij zapis podróży* zniknęła: gdy *Włącz rejestrowanie podróży* jest włączone,
 *Kontakt z pomocą techniczną* pyta, czy dołączyć zapis twojej podróży, który obejmuje teraz zawsze
-ostatnią godzinę.
+ostatnią godzinę. Język aplikacji można znów wybrać w *Ustawieniach*. Na iPhonie konfiguracja od
+razu prosi teraz o dostęp do lokalizacji i nowe uprawnienie oraz wyjaśnia, jak zezwolić na dostęp do
+lokalizacji *Zawsze*, którego Soundscape potrzebuje, aby działać w kieszeni.
 
 ## Nowości w wersji 2.0
 
@@ -70,7 +101,7 @@ ostatnią godzinę.
 * **Lepsze adresy i nazwy miejsc.** Miejsca bez własnego adresu otrzymują teraz ulicę i okolicę, w
   której się znajdują, numery domów są przypisywane do właściwej strony ulicy, a przystanki autobusowe
   w Wielkiej Brytanii używają swoich oficjalnych nazw.
-* **Dwadzieścia nowych języków**, co daje łącznie 46. Ta witryna z dokumentacją również została
+* **Dwadzieścia jeden nowych języków**, co daje łącznie 47. Ta witryna z dokumentacją również została
   przetłumaczona.
 * **Obudź mnie, gdy opuszczę to miejsce.** Gdy usypiasz Soundscape, nowy przycisk *Obudź mnie, gdy
   opuszczę to miejsce* przełącza aplikację w Tryb drzemki, a ta budzi się sama, gdy odejdziesz.
@@ -231,10 +262,10 @@ Włożono wiele pracy w to, aby Soundscape opisywał miejsca tak, jak zrobiłby 
 
 ### Języki
 
-W wersji 2.0 dodano dwadzieścia nowych języków: arabski, bengalski, bułgarski, kataloński, chorwacki,
-czeski, hausa, węgierski, indonezyjski, koreański, marathi, serbski, słowacki, słoweński, suahili,
+W wersji 2.0 dodano dwadzieścia jeden nowych języków: arabski, bengalski, bułgarski, kataloński, chorwacki,
+czeski, hausa, węgierski, indonezyjski, koreański, litewski, marathi, serbski, słowacki, słoweński, suahili,
 tamilski, telugu, tajski, urdu i wietnamski. Wszystkie te języki są w fazie alfa i bardzo zależy nam
-na opiniach o ich poprawności. Łącznie Soundscape jest teraz dostępny w 46 językach, a ta witryna z
+na opiniach o ich poprawności. Łącznie Soundscape jest teraz dostępny w 47 językach, a ta witryna z
 dokumentacją również została przetłumaczona.
 
 Egipski arabski został połączony z arabskim, a luganda wycofana, ponieważ żaden z nich nie miał

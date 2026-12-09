@@ -14,34 +14,68 @@ Soundscape 2.0 – didelė versija, kuri dabar „Android“ sistemoje yra atvir
 versiją gali gauti bet kas, tiesiog atidarę [Soundscape Play parduotuvėje](https://play.google.com/store/apps/details?id=org.scottishtecharmy.soundscape).
 Svarbiausias pokytis – Soundscape dabar turi ką naudingo pasakyti ir tada, kai važiuojate automobiliu, autobusu ar
 traukiniu, o ne tik einant pėsčiomis. Be to, daug smulkesnio darbo atlikta aprašant vietas, pridėta
-dvidešimt naujų kalbų ir ištaisyta daugybė klaidų.
+dvidešimt viena nauja kalba ir ištaisyta daugybė klaidų.
 
 Senesnių versijų aprašai pateikti puslapyje
 [1.x versijų aprašai]({{ "/v1.0-release-notes.html" | relative_url }}).
 
-## Pakeitimai nuo pirmosios oficialios versijos 2.0.95
+## Pakeitimai nuo 2.0.120
 
-Ištaisėme kelias problemas, apie kurias buvo pranešta po 2.0.95 versijos, todėl pranešimai patikimesni, o
-adresai tikslesni:
+Šie pakeitimai yra beta versijoje ir pateks į kitą gamybinę versiją.
 
-* Pėsčiųjų pranešimai prasideda greičiau, kai išlipate iš autobuso ar automobilio, o Soundscape greičiau
-  pastebi, kad jūsų traukinys išvažiavo iš stoties.
+* **Naujas nustatymas *Krypčių režimas***, kuris pakeičia *Santykinių krypčių režimą*. Numatytasis
+  *Pasaulio šalys* veikia kaip anksčiau: *Aplink mane*, *Priešais mane* ir *Artimiausios žymės*
+  nurodo pasaulio šalis, o automatiniai pranešimai naudoja kairėje, dešinėje ir tiesiai. Pasirinkus
+  *Laikrodžio ciferblatas*, *Laipsniai* arba *Kairė ir dešinė*, šis pasirinkimas dabar taikomas ir
+  *Aplink mane*, *Priešais mane* bei *Artimiausios žymės*, o ne tik automatiniams pranešimams.
+  Kryptis, kuria judate, visada nurodoma pasaulio šalimi.
+* **Grįžo trys garsai iš originalios Soundscape programėlės**: garsas, kai Soundscape paleidžiama
+  arba pabunda, garsas, kai nutildote švyturį, ir garsas prieš Soundscape pasakant, kuris kelias yra
+  priešais jus arba kuriuo keliu keliaujate.
+* ***Mano vieta* pasako namo numerį ar netoliese esančią vietą iš tos krypties, kurioje ji yra**, o
+  ne iš ten, kur stovite, todėl girdite, kurioje pusėje ji yra.
+* **Švyturio pataisymai.** Nutilęs švyturys vėl pasigirsta, kai įjungiate garsą, arba po telefono
+  skambučio ar ausinių pakeitimo. Naujas švyturys ar maršrutas visada pradedamas su garsu, net jei
+  buvote nutildę ankstesnį. Greitai spaudžiant kitas arba ankstesnis maršrute nebegroja ne tas
+  švyturys, o *Išjungti švyturį* iš sparčiosios komandos ar balso asistento dabar pašalina švyturį
+  ir iš pradžios ekrano.
+* iPhone telefone programėlė nebeužstringa atidarius *Nustatymus*, kai ten pakeitėte kai kuriuos
+  jungiklius.
+* Daugelio vertimų pataisymai, atsižvelgiant į gimtakalbių peržiūras.
+
+## Pakeitimai tarp 2.0.95 ir 2.0.120
+
+2.0.120 yra dabartinė gamybinė versija. Ištaisėme kelias problemas, apie kurias buvo pranešta po
+2.0.95 versijos, todėl pranešimai patikimesni, o adresai tikslesni:
+
+* Pėsčiųjų pranešimai prasideda greičiau, kai išlipate iš autobuso ar automobilio, o Soundscape
+  greičiau pastebi, kad jūsų traukinys išvažiavo iš stoties.
 * Pranešimai apie sankryžas aiškesni ir tikslesni, taip pat kai einate šaligatviu, kuris žemėlapyje
-  pažymėtas atskirai nuo kelio. Apie dvi kelių metrų atstumu viena nuo kitos esančias sankryžas, vedančias
-  į tą pačią vietą, dabar pranešama tik vieną kartą.
+  pažymėtas atskirai nuo kelio. Apie dvi kelių metrų atstumu viena nuo kitos esančias sankryžas,
+  vedančias į tą pačią vietą, dabar pranešama tik vieną kartą.
 * Soundscape praneša, kai kelias baigiasi vartais, pro kuriuos negalite praeiti.
-* Takai prie stočių aprašomi geriau, pavyzdžiui, *Takas, veda į: Peronas*, o bendro naudojimo takai, tokie kaip
-  takai palei kanalus, paskelbiami jums į juos įėjus, užuot laikius juos kelio šaligatviu.
+* Takai prie stočių aprašomi geriau, pavyzdžiui, *Takas, veda į: Peronas*, o bendro naudojimo takai,
+  tokie kaip takai palei kanalus, paskelbiami jums į juos įėjus, užuot laikius juos kelio
+  šaligatviu.
 * *Mano vieta* nebenutyla esant prastam interneto ryšiui.
 * Ištaisyta žemėlapių be interneto atsisiuntimo problema.
+* Sankryžos keliai visada aprašomi iš eilės, iš kairės į dešinę.
+* Namų numeriai randami patikimiau, kai adrese gatvės pavadinimas parašytas kitaip nei žemėlapyje,
+  pavyzdžiui, su diakritiniais ženklais ar be jų arba sutrumpintai.
+* Upės, pažymėtos kaip vandens plotas, vadinamos upės pavadinimu.
+* Pridėta lietuvių kalba, o daugelis vertimų dabar teisingai apibūdina bevardę geležinkelio ar
+  tramvajaus liniją, užuot minėję traukinį ar tramvajų.
 
 Kai kas veikia šiek tiek kitaip. Soundscape dabar gali naudoti telefono žingsniamatį, kad nustatytų,
 kada einate, todėl greičiau pastebi, kad išlipote iš transporto priemonės ar sustojote; pirmą kartą
-atidarius šią versiją, bus paprašyta naujo leidimo *Fizinis aktyvumas* (iPhone – *Judėjimas ir fizinis
-aktyvumas*). Balsai dabar sugrupuoti pagal kalbą, palietus balsą grojamas pavyzdys, o pasirinkus
-*Automatiškai* naudojamas numatytasis jūsų kalbos balsas. Meniu punkto *Share recording of travel* nebeliko:
-kai įjungtas nustatymas *Įjungti kelionės įrašymą*, *Kreiptis pagalbos* paklausia, ar pridėti įrašytą
-kelionę, kuri dabar visada apima paskutinę valandą.
+atidarius šią versiją, bus paprašyta naujo leidimo *Fizinis aktyvumas* (iPhone – *Judėjimas ir
+fizinis aktyvumas*). Balsai dabar sugrupuoti pagal kalbą, palietus balsą grojamas pavyzdys, o
+pasirinkus *Automatiškai* naudojamas numatytasis jūsų kalbos balsas. Meniu punkto *Share recording
+of travel* nebeliko: kai įjungtas nustatymas *Įjungti kelionės įrašymą*, *Kreiptis pagalbos*
+paklausia, ar pridėti įrašytą kelionę, kuri dabar visada apima paskutinę valandą. Programėlės kalbą
+vėl galite pasirinkti *Nustatymuose*. iPhone telefone sąranka dabar iš karto prašo prieigos prie
+vietos ir naujojo leidimo bei paaiškina, kaip leisti prieigą prie vietos *Visada*, kurios Soundscape
+reikia, kad veiktų kišenėje.
 
 ## Kas naujo 2.0 versijoje
 
@@ -65,7 +99,7 @@ kelionę, kuri dabar visada apima paskutinę valandą.
 * **Geresni adresai ir vietų pavadinimai.** Vietos, neturinčios savo adreso, dabar gauna gatvę ir
   vietovę, kurioje yra, namų numeriai priskiriami teisingai gatvės pusei, o autobusų stotelės
   Didžiojoje Britanijoje vadinamos oficialiais pavadinimais.
-* **Dvidešimt naujų kalbų**, iš viso jų 46. Išverstas ir dokumentacijos tinklalapis.
+* **Dvidešimt viena nauja kalba**, iš viso jų 47. Išverstas ir dokumentacijos tinklalapis.
 * **Pažadinti išėjus.** Kai užmigdote Soundscape, naujas mygtukas *Pažadinti išėjus* programėlę
   tik užsnūdina, ir ji pati pabunda, kai išeinate.
 * **Trumpesni, natūralesni atstumai**, didesniais vienetais, kai judate greitai.
@@ -221,10 +255,10 @@ Daug darbo skirta tam, kad Soundscape aprašytų vietas taip, kaip tai darytų �
 
 ### Kalbos
 
-2.0 versijoje pridėta dvidešimt naujų kalbų: arabų, bengalų, bulgarų, katalonų, kroatų, čekų, hausų,
-vengrų, indoneziečių, korėjiečių, maratų, serbų, slovakų, slovėnų, suahilių, tamilų, telugų, tajų, urdu ir
+2.0 versijoje pridėta dvidešimt viena nauja kalba: arabų, bengalų, bulgarų, katalonų, kroatų, čekų, hausų,
+vengrų, indoneziečių, korėjiečių, lietuvių, maratų, serbų, slovakų, slovėnų, suahilių, tamilų, telugų, tajų, urdu ir
 vietnamiečių. Visos šios kalbos yra alfa etape, ir labai laukiame atsiliepimų apie jų tikslumą. Iš viso
-Soundscape dabar prieinama 46 kalbomis, išverstas ir šis dokumentacijos tinklalapis.
+Soundscape dabar prieinama 47 kalbomis, išverstas ir šis dokumentacijos tinklalapis.
 
 Egipto arabų kalba sujungta su arabų kalba, o ugandų (luganda) kalba pašalinta, nes nė vienoje nebuvo
 pakankamai išversto teksto, kad būtų naudinga.
