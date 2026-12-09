@@ -78,11 +78,11 @@ class FormatDistanceTest {
     fun clockPositionIsLocalizedWord() {
         assertEquals(
             "DistanceMeters[20](20), RelativeClockDirection(RelativeClockHour9())",
-            formatDistanceAndDirection(20.0, 270.0, localized, userHeading = 0.0, relativeDirectionMode = "ClockFace"),
+            formatDistanceAndDirection(20.0, 270.0, localized, userHeading = 0.0, directionMode = "ClockFace"),
         )
         assertEquals(
             "DistanceMeters[20](20), RelativeClockDirection(RelativeClockHour12())",
-            formatDistanceAndDirection(20.0, 5.0, localized, userHeading = 0.0, relativeDirectionMode = "ClockFace"),
+            formatDistanceAndDirection(20.0, 5.0, localized, userHeading = 0.0, directionMode = "ClockFace"),
         )
     }
 
@@ -94,18 +94,18 @@ class FormatDistanceTest {
     fun degreesSelectPluralOnTheAngle() {
         assertEquals(
             "DistanceMeters[20](20), RelativeDegreesDirection[45](45)",
-            formatDistanceAndDirection(20.0, 45.0, localized, userHeading = 0.0, relativeDirectionMode = "Degrees"),
+            formatDistanceAndDirection(20.0, 45.0, localized, userHeading = 0.0, directionMode = "Degrees"),
         )
         assertEquals(
             "DistanceMeters[20](20), RelativeDegreesDirection[0](0)",
-            formatDistanceAndDirection(20.0, 2.0, localized, userHeading = 0.0, relativeDirectionMode = "Degrees"),
+            formatDistanceAndDirection(20.0, 2.0, localized, userHeading = 0.0, directionMode = "Degrees"),
         )
     }
 
     /** With no Directions mode chosen (Compass points), a callout given the user's heading says
      * left/right rather than a clock position. */
     @Test
-    fun defaultRelativeDirectionIsLeftRight() {
+    fun defaultDirectionModeIsLeftRightGivenAHeading() {
         assertEquals(
             "DistanceMeters[20](20), RelativeLeftRightDirectionLeft()",
             formatDistanceAndDirection(20.0, 270.0, localized, userHeading = 0.0),
@@ -117,7 +117,7 @@ class FormatDistanceTest {
         assertEquals(
             "DistanceMeters[20](20), RelativeLeftRightDirectionLeft()",
             formatDistanceAndDirection(
-                20.0, 270.0, localized, userHeading = 0.0, relativeDirectionMode = "Compass"
+                20.0, 270.0, localized, userHeading = 0.0, directionMode = "Compass"
             ),
         )
     }

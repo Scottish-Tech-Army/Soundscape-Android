@@ -24,11 +24,11 @@
     <string name="settings_search_online">ऑनलाइन</string>
     <string name="settings_search_offline">ऑफलाइन</string>
     <string name="settings_search_auto">स्वयं</string>
-    <string name="settings_relative_directions_text">दिशा मोड</string>
-    <string name="settings_relative_directions_description">एखाद्या ठिकाणाची दिशा कशी वर्णन केली जाते ते बदला. तुम्ही ज्या दिशेने जात आहात ती नेहमी होकायंत्राच्या दिशेने सांगितली जाते.</string>
-    <string name="settings_relative_directions_compass">होकायंत्र दिशा</string>
-    <string name="settings_relative_directions_clockface">घड्याळाची तबकडी</string>
-    <string name="settings_relative_directions_degrees">अंश</string>
+    <string name="settings_direction_mode_text">दिशा मोड</string>
+    <string name="settings_direction_mode_description">एखाद्या ठिकाणाची दिशा कशी वर्णन केली जाते ते बदला. तुम्ही ज्या दिशेने जात आहात ती नेहमी होकायंत्राच्या दिशेने सांगितली जाते.</string>
+    <string name="settings_direction_mode_compass">होकायंत्र दिशा</string>
+    <string name="settings_direction_mode_clockface">घड्याळाची तबकडी</string>
+    <string name="settings_direction_mode_degrees">अंश</string>
     <string name="osm_optician">चष्म्यांचे दुकान</string>
     <string name="osm_confectionery">मिठाईचे दुकान</string>
     <string name="osm_bunker">बंकर</string>
@@ -1067,7 +1067,7 @@
     <string name="osm_fire_hose">अग्निशमन नळी</string>
     <string name="osm_fire_flapper">अग्निशमन फडके</string>
     <string name="osm_information_point">माहिती केंद्र</string>
-    <string name="settings_relative_directions_left_right">डावीकडे/उजवीकडे</string>
+    <string name="settings_direction_mode_left_right">डावीकडे/उजवीकडे</string>
     <string name="settings_collapse_section">विभाग आकुंचित करण्या</string>
     <string name="settings_expand_section">विभाग विस्तारित करण्या</string>
     <string name="settings_collapsed">आकुंचित</string>

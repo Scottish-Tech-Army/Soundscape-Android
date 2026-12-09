@@ -392,7 +392,7 @@ def flags_for(prefs, report_rows, defaults, app_version, latest_version):
         out.append(("INFO", "Travel recording is on: ask for the travel.gpx if it wasn't sent"))
     if get("MeasurementUnits") not in (None, "Auto"):
         out.append(("INFO", f"Units forced to {get('MeasurementUnits')}"))
-    if get("RelativeDirectionMode") not in (None, "LeftRight"):
+    if get("RelativeDirectionMode") not in (None, "Compass"):
         out.append(("INFO", f"Directions as {get('RelativeDirectionMode')}"))
     if prefs.get("sleep_resume_active") == "true" or prefs.get("service_sleeping") == "true":
         out.append(("HIGH", "App was left in sleep mode (service_sleeping / sleep_resume_active)"))

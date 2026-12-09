@@ -71,7 +71,9 @@ object PreferenceKeys {
      */
     const val DISTANCE_TO_INTERSECTION = "DistanceToIntersection"
     const val POSITION_INCLUDES_HEADING_AND_DISTANCE = "PositionTextDescription"
-    const val RELATIVE_DIRECTION = "RelativeDirectionMode"
+    // The stored name predates the Compass points mode, when this was "Relative directions mode":
+    // it stays, so that existing users keep their choice.
+    const val DIRECTION_MODE = "RelativeDirectionMode"
 
     const val BEACON_TYPE = "BeaconType"
     const val SPEECH_RATE = "SpeechRate"
@@ -138,7 +140,7 @@ object PreferenceDefaults {
     // convention is taught in orientation and mobility training in some countries but is
     // unfamiliar in others, and in Swahili the hour count itself differs (saa tatu is 9 o'clock).
     // See DirectionMode.
-    const val RELATIVE_DIRECTION = DirectionMode.COMPASS
+    const val DIRECTION_MODE = DirectionMode.COMPASS
 
     const val BEACON_TYPE = "Classic"
     const val SPEECH_RATE = 1.0f

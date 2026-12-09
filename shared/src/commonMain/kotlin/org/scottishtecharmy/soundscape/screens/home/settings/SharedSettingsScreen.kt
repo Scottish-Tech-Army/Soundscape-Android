@@ -106,12 +106,12 @@ import org.scottishtecharmy.soundscape.resources.settings_debug_heading
 import org.scottishtecharmy.soundscape.resources.settings_explanation
 import org.scottishtecharmy.soundscape.resources.settings_media_controls_audio_menu
 import org.scottishtecharmy.soundscape.resources.settings_media_controls_original
-import org.scottishtecharmy.soundscape.resources.settings_relative_directions_clockface
-import org.scottishtecharmy.soundscape.resources.settings_relative_directions_compass
-import org.scottishtecharmy.soundscape.resources.settings_relative_directions_degrees
-import org.scottishtecharmy.soundscape.resources.settings_relative_directions_description
-import org.scottishtecharmy.soundscape.resources.settings_relative_directions_left_right
-import org.scottishtecharmy.soundscape.resources.settings_relative_directions_text
+import org.scottishtecharmy.soundscape.resources.settings_direction_mode_clockface
+import org.scottishtecharmy.soundscape.resources.settings_direction_mode_compass
+import org.scottishtecharmy.soundscape.resources.settings_direction_mode_degrees
+import org.scottishtecharmy.soundscape.resources.settings_direction_mode_description
+import org.scottishtecharmy.soundscape.resources.settings_direction_mode_left_right
+import org.scottishtecharmy.soundscape.resources.settings_direction_mode_text
 import org.scottishtecharmy.soundscape.resources.settings_reset_button
 import org.scottishtecharmy.soundscape.resources.settings_reset_button_hint
 import org.scottishtecharmy.soundscape.resources.settings_reset_dialog_message
@@ -230,13 +230,13 @@ fun SharedSettingsScreen(
     val expandedSectionModifier = Modifier.background(MaterialTheme.colorScheme.surfaceVariant)
 
     // Value/description lists for shared list preferences
-    val relativeDirectionDescriptions = listOf(
-        stringResource(Res.string.settings_relative_directions_compass),
-        stringResource(Res.string.settings_relative_directions_clockface),
-        stringResource(Res.string.settings_relative_directions_degrees),
-        stringResource(Res.string.settings_relative_directions_left_right),
+    val directionModeDescriptions = listOf(
+        stringResource(Res.string.settings_direction_mode_compass),
+        stringResource(Res.string.settings_direction_mode_clockface),
+        stringResource(Res.string.settings_direction_mode_degrees),
+        stringResource(Res.string.settings_direction_mode_left_right),
     )
-    val relativeDirectionValues = listOf(
+    val directionModeValues = listOf(
         DirectionMode.COMPASS,
         DirectionMode.CLOCK_FACE,
         DirectionMode.DEGREES,
@@ -414,29 +414,29 @@ fun SharedSettingsScreen(
                     enabled = { allowCallouts },
                 )
                 listPreference(
-                    key = PreferenceKeys.RELATIVE_DIRECTION,
-                    defaultValue = PreferenceDefaults.RELATIVE_DIRECTION,
-                    values = relativeDirectionValues,
+                    key = PreferenceKeys.DIRECTION_MODE,
+                    defaultValue = PreferenceDefaults.DIRECTION_MODE,
+                    values = directionModeValues,
                     modifier = expandedSectionModifier,
                     title = {
-                        SettingTitle(Res.string.settings_relative_directions_text, textColor)
+                        SettingTitle(Res.string.settings_direction_mode_text, textColor)
                     },
                     item = { value, currentValue, onClick ->
                         ListPreferenceItem(
-                            relativeDirectionDescriptions[relativeDirectionValues.indexOf(
+                            directionModeDescriptions[directionModeValues.indexOf(
                                 value
                             )],
                             value,
                             currentValue,
                             onClick,
-                            relativeDirectionValues.indexOf(value),
-                            relativeDirectionValues.size
+                            directionModeValues.indexOf(value),
+                            directionModeValues.size
                         )
                     },
                     summary = {
                         SettingDescriptionAndOption(
-                            Res.string.settings_relative_directions_description,
-                            relativeDirectionDescriptions[relativeDirectionValues.indexOf(it)],
+                            Res.string.settings_direction_mode_description,
+                            directionModeDescriptions[directionModeValues.indexOf(it)],
                             textColor
                         )
                     },

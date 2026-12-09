@@ -51,17 +51,17 @@
     <!-- The option for setting the search to automatically pick the best engine based on network and device capabilities -->
     <string name="settings_search_auto">Auto</string>
     <!-- The setting for how the direction to a place is described: as a compass point, a clock position, an angle in degrees, or left/right. The direction the user is travelling is always given as a compass point, whatever this is set to. -->
-    <string name="settings_relative_directions_text">Directions mode</string>
-    <!-- The longer description for the Directions mode setting (`settings_relative_directions_text`) -->
-    <string name="settings_relative_directions_description">Change how the direction to a place is described. The direction you are travelling is always given as a compass point.</string>
-    <!-- The default Directions mode (`settings_relative_directions_text`): places you ask about are given as compass points, e.g. "200 metres, north", and other callouts use left, right and ahead -->
-    <string name="settings_relative_directions_compass">Compass points</string>
-    <!-- Clock face relative direction mode e.g. at 2 o'clock -->
-    <string name="settings_relative_directions_clockface">Clock face</string>
-    <!-- Degrees relative direction mode e.g. at 45 degrees -->
-    <string name="settings_relative_directions_degrees">Degrees</string>
-    <!-- Left/Right relative direction mode e.g. Left, or Right or Behind -->
-    <string name="settings_relative_directions_left_right">Left/Right</string>
+    <string name="settings_direction_mode_text">Directions mode</string>
+    <!-- The longer description for the Directions mode setting (`settings_direction_mode_text`) -->
+    <string name="settings_direction_mode_description">Change how the direction to a place is described. The direction you are travelling is always given as a compass point.</string>
+    <!-- The default Directions mode (`settings_direction_mode_text`): places you ask about are given as compass points, e.g. "200 metres, north", and other callouts use left, right and ahead -->
+    <string name="settings_direction_mode_compass">Compass points</string>
+    <!-- Clock face Directions mode (`settings_direction_mode_text`) e.g. at 2 o'clock -->
+    <string name="settings_direction_mode_clockface">Clock face</string>
+    <!-- Degrees Directions mode (`settings_direction_mode_text`) e.g. at 45 degrees -->
+    <string name="settings_direction_mode_degrees">Degrees</string>
+    <!-- Left/Right Directions mode (`settings_direction_mode_text`) e.g. Left, or Right or Behind -->
+    <string name="settings_direction_mode_left_right">Left/Right</string>
     <!-- Hint for Settings sections to indicate what tapping on the section will do when it is expanded -->
     <string name="settings_collapse_section">collapse section</string>
     <!-- Hint for Settings sections to indicate what tapping on the section will do when it is collapsed -->

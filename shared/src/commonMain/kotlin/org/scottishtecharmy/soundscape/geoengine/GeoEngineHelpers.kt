@@ -101,7 +101,7 @@ fun nearestSettlement(
 }
 
 /**
- * The values of the Directions mode setting (PreferenceKeys.RELATIVE_DIRECTION), which says how a
+ * The values of the Directions mode setting (PreferenceKeys.DIRECTION_MODE), which says how a
  * callout gives the direction to a place.
  *
  * The direction the user is travelling or facing ("Heading north along Main Street") is always a
@@ -164,7 +164,7 @@ fun formatDistanceAndDirection(
     heading: Double?,
     localized: LocalizedStrings?,
     userHeading: Double? = null,
-    relativeDirectionMode: String = PreferenceDefaults.RELATIVE_DIRECTION,
+    directionMode: String = PreferenceDefaults.DIRECTION_MODE,
     forAccessibility: Boolean = false,
     speed: Double = 0.0,
     abbreviatedDirection: Boolean = false
@@ -233,7 +233,7 @@ fun formatDistanceAndDirection(
         } else {
             // COMPASS gives left/right here: a caller that wants a compass point in that mode
             // passes no userHeading - see DirectionMode.
-            when (relativeDirectionMode) {
+            when (directionMode) {
                 DirectionMode.CLOCK_FACE -> {
                     val timeHeading = getRelativeClockTime(heading.toInt(), userHeading.toInt())
                     headingText = ", " +
