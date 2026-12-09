@@ -101,6 +101,39 @@ fun nearestSettlement(
 }
 
 /**
+ * The values of the Directions mode setting (PreferenceKeys.RELATIVE_DIRECTION), which says how a
+ * callout gives the direction to a place.
+ *
+ * The direction the user is travelling or facing ("Heading north along Main Street") is always a
+ * compass point, whatever the mode. The modes only decide how a place is placed relative to that:
+ *
+ *  COMPASS    | the default. Hear My Surroundings (Around Me, Ahead of Me, Nearby Markers, the
+ *             | beacon's More Info) gives compass points - "200 metres, north" - and the
+ *             | automatic callouts give left/right, as LEFT_RIGHT does.
+ *  CLOCK_FACE | "at 2 o'clock", everywhere a place is given relative to the user
+ *  DEGREES    | "at 45 degrees", likewise
+ *  LEFT_RIGHT | "ahead left", likewise
+ *
+ * Before COMPASS existed the setting was "Relative directions mode", and only the automatic
+ * callouts followed it. The stored values are unchanged, so a user who never chose a mode keeps
+ * exactly the old behaviour, and one who did now hears that mode in Hear My Surroundings too.
+ */
+object DirectionMode {
+    const val COMPASS = "Compass"
+    const val CLOCK_FACE = "ClockFace"
+    const val DEGREES = "Degrees"
+    const val LEFT_RIGHT = "LeftRight"
+
+    /**
+     * The heading to give formatDistanceAndDirection for a Hear My Surroundings callout: null in
+     * COMPASS mode, so that it says a compass point. Also null when there is no heading, as "on
+     * your left" means nothing without one, so those always fall back to compass points.
+     */
+    fun hearMySurroundingsHeading(mode: String, userGeometry: UserGeometry): Double? =
+        if (mode == COMPASS) null else userGeometry.heading()
+}
+
+/**
  * Distances are rounded so that they're as short as possible to read out, because every syllable
  * spoken is time the user isn't hearing the next callout:
  *
@@ -198,8 +231,10 @@ fun formatDistanceAndDirection(
                 headingText = ", " + localized.get(key)
             }
         } else {
+            // COMPASS gives left/right here: a caller that wants a compass point in that mode
+            // passes no userHeading - see DirectionMode.
             when (relativeDirectionMode) {
-                "ClockFace" -> {
+                DirectionMode.CLOCK_FACE -> {
                     val timeHeading = getRelativeClockTime(heading.toInt(), userHeading.toInt())
                     headingText = ", " +
                             (localized?.get(
@@ -209,7 +244,7 @@ fun formatDistanceAndDirection(
                                 ?: "at $timeHeading o'clock")
                 }
 
-                "Degrees" -> {
+                DirectionMode.DEGREES -> {
                     val relativeHeading = (heading - userHeading)
                     val degrees = normalizeHeading(((relativeHeading / 5.0).roundToInt() * 5))
                     headingText = ", " +
@@ -217,7 +252,7 @@ fun formatDistanceAndDirection(
                                 ?: "at $degrees degrees")
                 }
 
-                "LeftRight" -> {
+                else -> {
                     val labelKey = getRelativeLeftRightLabel((heading - userHeading).toInt())
                     headingText = ", " + (localized?.get(labelKey) ?: when (labelKey) {
                         StringKey.RelativeLeftRightDirectionAhead -> "Ahead"

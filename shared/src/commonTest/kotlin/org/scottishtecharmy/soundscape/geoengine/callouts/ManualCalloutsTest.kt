@@ -4,6 +4,7 @@ package org.scottishtecharmy.soundscape.geoengine.callouts
 
 import org.scottishtecharmy.soundscape.audio.AudioType
 import org.scottishtecharmy.soundscape.audio.Earcons
+import org.scottishtecharmy.soundscape.geoengine.DirectionMode
 import org.scottishtecharmy.soundscape.geoengine.GridState
 import org.scottishtecharmy.soundscape.geoengine.TreeId
 import org.scottishtecharmy.soundscape.geoengine.UserGeometry
@@ -436,5 +437,160 @@ class ManualCalloutsTest {
         assertEquals(1, callout.positionedStrings.size)
         assertEquals(strings.get(StringKey.CalloutsNoBeaconActive), callout.positionedStrings[0].text)
         assertEquals(AudioType.STANDARD, callout.positionedStrings[0].type)
+    }
+
+    // ---- Directions mode -----------------------------------------------------------------
+    // Hear My Surroundings gives compass points in the default mode, and the chosen mode
+    // otherwise. Facing east throughout, so that north is on the left, not ahead.
+
+    private fun aroundMeNorthText(directionMode: String): String {
+        val origin = LngLatAlt(-2.657, 51.430)
+        val collection = FeatureCollection().apply {
+            addFeature(landmark("North Point", getDestinationCoordinate(origin, 0.0, 100.0)))
+        }
+        val gridState = GridState()
+        gridState.featureTrees[TreeId.PLACES_AND_LANDMARKS.id] = FeatureTree(collection)
+        val callout = buildWhatsAroundMeCallout(
+            userGeometry = UserGeometry(location = origin, phoneHeading = 90.0),
+            hasValidLocation = true,
+            localizedStrings = strings,
+            gridState = gridState,
+            directionMode = directionMode,
+        )
+        assertEquals(1, callout.positionedStrings.size)
+        return callout.positionedStrings[0].text
+    }
+
+    @Test
+    fun aroundMe_defaultMode_givesCompassPoints() {
+        val origin = LngLatAlt(-2.657, 51.430)
+        val collection = FeatureCollection().apply {
+            addFeature(landmark("North Point", getDestinationCoordinate(origin, 0.0, 100.0)))
+        }
+        val gridState = GridState()
+        gridState.featureTrees[TreeId.PLACES_AND_LANDMARKS.id] = FeatureTree(collection)
+        val callout = buildWhatsAroundMeCallout(
+            userGeometry = UserGeometry(location = origin, phoneHeading = 90.0),
+            hasValidLocation = true,
+            localizedStrings = strings,
+            gridState = gridState,
+        )
+        assertTrue(callout.positionedStrings[0].text.endsWith(", DirectionsCardinalNorth()"))
+    }
+
+    @Test
+    fun aroundMe_compassMode_givesCompassPoints() {
+        assertTrue(aroundMeNorthText(DirectionMode.COMPASS).endsWith(", DirectionsCardinalNorth()"))
+    }
+
+    @Test
+    fun aroundMe_leftRightMode_givesLeftRight() {
+        assertTrue(
+            aroundMeNorthText(DirectionMode.LEFT_RIGHT)
+                .endsWith(", RelativeLeftRightDirectionLeft()")
+        )
+    }
+
+    @Test
+    fun aroundMe_clockFaceMode_givesClockPosition() {
+        assertTrue(
+            aroundMeNorthText(DirectionMode.CLOCK_FACE).contains(", RelativeClockDirection(")
+        )
+    }
+
+    @Test
+    fun aheadOfMe_degreesMode_givesDegrees() {
+        val origin = LngLatAlt(-2.657, 51.430)
+        val collection = FeatureCollection().apply {
+            addFeature(landmark("East Point", getDestinationCoordinate(origin, 90.0, 200.0)))
+        }
+        val gridState = GridState()
+        gridState.featureTrees[TreeId.PLACES_AND_LANDMARKS.id] = FeatureTree(collection)
+        val callout = buildAheadOfMeCallout(
+            userGeometry = UserGeometry(location = origin, phoneHeading = 90.0),
+            hasValidLocation = true,
+            localizedStrings = strings,
+            gridState = gridState,
+            directionMode = DirectionMode.DEGREES,
+        )
+        assertNotNull(callout)
+        assertTrue(callout.positionedStrings[0].text.endsWith(", RelativeDegreesDirection(0)"))
+    }
+
+    /** "On your left" means nothing without a heading, so that falls back to a compass point. */
+    @Test
+    fun aheadOfMe_noHeading_leftRightMode_fallsBackToCompassPoints() {
+        val origin = LngLatAlt(-2.657, 51.430)
+        val collection = FeatureCollection().apply {
+            addFeature(landmark("East Point", getDestinationCoordinate(origin, 90.0, 200.0)))
+        }
+        val gridState = GridState()
+        gridState.featureTrees[TreeId.PLACES_AND_LANDMARKS.id] = FeatureTree(collection)
+        val callout = buildAheadOfMeCallout(
+            userGeometry = UserGeometry(location = origin),
+            hasValidLocation = true,
+            localizedStrings = strings,
+            gridState = gridState,
+            directionMode = DirectionMode.LEFT_RIGHT,
+        )
+        assertNotNull(callout)
+        assertTrue(callout.positionedStrings[0].text.endsWith(", DirectionsCardinalEast()"))
+    }
+
+    @Test
+    fun nearbyMarkers_leftRightMode_givesLeftRight() {
+        val origin = LngLatAlt(-2.657, 51.430)
+        val gridState = GridState()
+        gridState.markerTree = FeatureTree(FeatureCollection().apply {
+            addFeature(marker("North Marker", getDestinationCoordinate(origin, 0.0, 50.0)))
+        })
+        val userGeometry = UserGeometry(location = origin, phoneHeading = 90.0)
+
+        val compass = buildNearbyMarkersCallout(
+            userGeometry, true, strings, gridState, DirectionMode.COMPASS
+        )
+        assertTrue(compass.positionedStrings[0].text.endsWith(", DirectionsCardinalNorth()"))
+
+        val leftRight = buildNearbyMarkersCallout(
+            userGeometry, true, strings, gridState, DirectionMode.LEFT_RIGHT
+        )
+        assertTrue(
+            leftRight.positionedStrings[0].text.endsWith(", RelativeLeftRightDirectionLeft()")
+        )
+    }
+
+    @Test
+    fun beaconMoreInfo_followsDirectionsMode() {
+        val origin = LngLatAlt(-2.657, 51.430)
+        val beacon = getDestinationCoordinate(origin, 0.0, 100.0)
+        val userGeometry =
+            UserGeometry(location = origin, phoneHeading = 90.0, currentBeacon = beacon)
+
+        val compass = buildBeaconMoreInfoCallout(userGeometry, strings, "Library", null)
+        assertNotNull(compass)
+        assertTrue(compass.positionedStrings[0].text.contains("DirectionsCardinalNorth()"))
+
+        val leftRight = buildBeaconMoreInfoCallout(
+            userGeometry, strings, "Library", null, DirectionMode.LEFT_RIGHT
+        )
+        assertNotNull(leftRight)
+        assertTrue(
+            leftRight.positionedStrings[0].text.contains("RelativeLeftRightDirectionLeft()")
+        )
+    }
+
+    /** The direction of travel is always a compass point - My Location has no mode to follow. */
+    @Test
+    fun myLocation_facingDirectionIsAlwaysACompassPoint() {
+        val userGeometry = UserGeometry(location = LngLatAlt(-2.657, 51.430), phoneHeading = 90.0)
+        val callout = buildMyLocationCallout(
+            userGeometry = userGeometry,
+            hasValidLocation = true,
+            geocoder = FakeGeocoder(null),
+            localizedStrings = strings,
+            gridState = GridState(),
+        )
+        assertNotNull(callout)
+        assertEquals(strings.get(StringKey.DirectionsFacingE), callout.positionedStrings[0].text)
     }
 }

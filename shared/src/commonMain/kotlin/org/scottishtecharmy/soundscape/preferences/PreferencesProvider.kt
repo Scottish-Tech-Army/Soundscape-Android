@@ -1,5 +1,7 @@
 package org.scottishtecharmy.soundscape.preferences
 
+import org.scottishtecharmy.soundscape.geoengine.DirectionMode
+
 /**
  * Platform-neutral key/value preferences lookup. Android backs this with
  * `SharedPreferences`; iOS will back it with `NSUserDefaults`.
@@ -131,10 +133,12 @@ object PreferenceDefaults {
     const val CALLOUT_VERBOSITY = "Detailed"
     const val DISTANCE_TO_INTERSECTION = true
     const val POSITION_INCLUDES_HEADING_AND_DISTANCE = false
-    // Left/right rather than clock positions: the clock convention is taught in orientation and
-    // mobility training in some countries but is unfamiliar in others, and in Swahili the hour
-    // count itself differs (saa tatu is 9 o'clock).
-    const val RELATIVE_DIRECTION = "LeftRight"
+    // Compass points for the places the user asks about (Around Me, Ahead of Me, Nearby
+    // Markers), and left/right rather than clock positions in the automatic callouts: the clock
+    // convention is taught in orientation and mobility training in some countries but is
+    // unfamiliar in others, and in Swahili the hour count itself differs (saa tatu is 9 o'clock).
+    // See DirectionMode.
+    const val RELATIVE_DIRECTION = DirectionMode.COMPASS
 
     const val BEACON_TYPE = "Classic"
     const val SPEECH_RATE = 1.0f
