@@ -1429,8 +1429,9 @@ Meld eventuele problemen, hoe klein ook, via “Contact opnemen met ondersteunin
     <string name="route_detail_edit_no_waypoints">Voeg routepunten toe voordat u de route start.</string>
     <string name="callouts_no_nearby_markers">Er zijn geen markeringen in de buurt</string>
     <string name="stationary_on_way">U beweegt niet op %1$s</string>
-    <string name="settings_relative_directions_text">Modus voor relatieve richtingen</string>
-    <string name="settings_relative_directions_description">Wijzig hoe relatieve richtingen worden beschreven.</string>
+    <string name="settings_relative_directions_text">Modus voor richtingen</string>
+    <string name="settings_relative_directions_description">Wijzig hoe de richting naar een plek wordt beschreven. De richting waarin u zich verplaatst, wordt altijd als windrichting gegeven.</string>
+    <string name="settings_relative_directions_compass">Windrichtingen</string>
     <string name="settings_relative_directions_clockface">Kloknotatie</string>
     <string name="settings_relative_directions_degrees">Graden</string>
     <string name="settings_relative_directions_left_right">Links/Rechts</string>

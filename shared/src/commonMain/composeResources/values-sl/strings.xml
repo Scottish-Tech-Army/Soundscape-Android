@@ -24,8 +24,9 @@
     <string name="settings_search_online">S povezavo</string>
     <string name="settings_search_offline">Brez povezave</string>
     <string name="settings_search_auto">Samodejno</string>
-    <string name="settings_relative_directions_text">Način relativnih smeri</string>
-    <string name="settings_relative_directions_description">Spremenite način opisovanja relativnih smeri.</string>
+    <string name="settings_relative_directions_text">Način smeri</string>
+    <string name="settings_relative_directions_description">Spremenite način opisovanja smeri do kraja. Smer, v katero se premikate, je vedno podana kot stran neba.</string>
+    <string name="settings_relative_directions_compass">Strani neba</string>
     <string name="settings_relative_directions_clockface">Urna številčnica</string>
     <string name="settings_relative_directions_degrees">Stopinje</string>
     <string name="settings_relative_directions_left_right">Levo/desno</string>

@@ -1425,8 +1425,9 @@
     <string name="route_detail_edit_no_waypoints">ルートを開始する前にウェイポイントを追加してください。</string>
     <string name="callouts_no_nearby_markers">近くにマーカーはありません</string>
     <string name="stationary_on_way">%1$s 上で移動していません</string>
-    <string name="settings_relative_directions_text">相対方向モード</string>
-    <string name="settings_relative_directions_description">相対方向の表現方法を変更します。</string>
+    <string name="settings_relative_directions_text">方向の表現モード</string>
+    <string name="settings_relative_directions_description">場所の方向の表現方法を変更します。進行方向は常に方角で伝えます。</string>
+    <string name="settings_relative_directions_compass">方角</string>
     <string name="settings_relative_directions_clockface">時計式</string>
     <string name="settings_relative_directions_degrees">度</string>
     <string name="settings_relative_directions_left_right">左右</string>

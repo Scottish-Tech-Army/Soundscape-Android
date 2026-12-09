@@ -1433,8 +1433,9 @@ Sigue informándonos de cualquier problema, por pequeño que sea, a través de �
     <string name="route_detail_edit_no_waypoints">Agrega puntos de ruta antes de iniciar la ruta.</string>
     <string name="callouts_no_nearby_markers">No hay marcadores cercanos</string>
     <string name="stationary_on_way">Sin movimiento {es:en %1$s}</string>
-    <string name="settings_relative_directions_text">Modo de direcciones relativas</string>
-    <string name="settings_relative_directions_description">Cambia la forma en que se describen las direcciones relativas.</string>
+    <string name="settings_relative_directions_text">Modo de direcciones</string>
+    <string name="settings_relative_directions_description">Cambia la forma en que se describe la dirección hacia un lugar. La dirección en la que te desplazas siempre se indica con un punto cardinal.</string>
+    <string name="settings_relative_directions_compass">Puntos cardinales</string>
     <string name="settings_relative_directions_clockface">Reloj</string>
     <string name="settings_relative_directions_degrees">Grados</string>
     <string name="settings_relative_directions_left_right">Izquierda/Derecha</string>

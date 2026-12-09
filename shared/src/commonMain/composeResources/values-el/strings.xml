@@ -1429,8 +1429,9 @@
     <string name="route_detail_edit_no_waypoints">Προσθέστε σημεία πορείας πριν ξεκινήσετε τη διαδρομή.</string>
     <string name="callouts_no_nearby_markers">Δεν υπάρχουν κοντινοί δείκτες</string>
     <string name="stationary_on_way">Χωρίς κίνηση στην %1$s</string>
-    <string name="settings_relative_directions_text">Λειτουργία σχετικών κατευθύνσεων</string>
-    <string name="settings_relative_directions_description">Αλλάξτε τον τρόπο περιγραφής των σχετικών κατευθύνσεων.</string>
+    <string name="settings_relative_directions_text">Λειτουργία κατευθύνσεων</string>
+    <string name="settings_relative_directions_description">Αλλάξτε τον τρόπο περιγραφής της κατεύθυνσης προς ένα μέρος. Η κατεύθυνση στην οποία κινείστε δίνεται πάντα ως σημείο του ορίζοντα.</string>
+    <string name="settings_relative_directions_compass">Σημεία του ορίζοντα</string>
     <string name="settings_relative_directions_clockface">Όψη ρολογιού</string>
     <string name="settings_relative_directions_degrees">Μοίρες</string>
     <string name="settings_relative_directions_left_right">Αριστερά/Δεξιά</string>

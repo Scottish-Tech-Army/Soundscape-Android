@@ -24,8 +24,9 @@
     <string name="settings_search_online">ऑनलाइन</string>
     <string name="settings_search_offline">ऑफलाइन</string>
     <string name="settings_search_auto">स्वयं</string>
-    <string name="settings_relative_directions_text">सापेक्ष दिशा मोड</string>
-    <string name="settings_relative_directions_description">सापेक्ष दिशा कशा वर्णन केल्या जातात ते बदला.</string>
+    <string name="settings_relative_directions_text">दिशा मोड</string>
+    <string name="settings_relative_directions_description">एखाद्या ठिकाणाची दिशा कशी वर्णन केली जाते ते बदला. तुम्ही ज्या दिशेने जात आहात ती नेहमी होकायंत्राच्या दिशेने सांगितली जाते.</string>
+    <string name="settings_relative_directions_compass">होकायंत्र दिशा</string>
     <string name="settings_relative_directions_clockface">घड्याळाची तबकडी</string>
     <string name="settings_relative_directions_degrees">अंश</string>
     <string name="osm_optician">चष्म्यांचे दुकान</string>

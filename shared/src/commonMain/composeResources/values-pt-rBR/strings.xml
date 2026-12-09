@@ -1433,8 +1433,9 @@ Continue relatando quaisquer problemas, por menores que sejam, por meio de “Co
     <string name="route_detail_edit_no_waypoints">Adicione localizadores antes de iniciar a rota.</string>
     <string name="callouts_no_nearby_markers">Não há favoritos nas proximidades</string>
     <string name="stationary_on_way">Sem movimento {pt:em %1$s}</string>
-    <string name="settings_relative_directions_text">Modo de direções relativas</string>
-    <string name="settings_relative_directions_description">Altere como as direções relativas são descritas.</string>
+    <string name="settings_relative_directions_text">Modo de direções</string>
+    <string name="settings_relative_directions_description">Altere como a direção para um local é descrita. A direção em que você está se deslocando é sempre informada como ponto cardeal.</string>
+    <string name="settings_relative_directions_compass">Pontos cardeais</string>
     <string name="settings_relative_directions_clockface">Mostrador do relógio</string>
     <string name="settings_relative_directions_degrees">Graus</string>
     <string name="settings_relative_directions_left_right">Esquerda/Direita</string>

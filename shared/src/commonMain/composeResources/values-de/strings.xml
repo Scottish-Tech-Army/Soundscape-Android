@@ -1429,8 +1429,9 @@ Bitte melden Sie weiterhin alle Probleme, egal wie klein, über „Support konta
     <string name="route_detail_edit_no_waypoints">Fügen Sie Wegpunkte hinzu, bevor Sie die Route starten.</string>
     <string name="callouts_no_nearby_markers">Derzeit gibt es keine Markierungen in der Nähe</string>
     <string name="stationary_on_way">Nicht in Bewegung auf %1$s</string>
-    <string name="settings_relative_directions_text">Modus für relative Richtungsangaben</string>
-    <string name="settings_relative_directions_description">Ändern Sie, wie relative Richtungsangaben beschrieben werden.</string>
+    <string name="settings_relative_directions_text">Modus für Richtungsangaben</string>
+    <string name="settings_relative_directions_description">Ändern Sie, wie die Richtung zu einem Ort beschrieben wird. Ihre Bewegungsrichtung wird immer als Himmelsrichtung angegeben.</string>
+    <string name="settings_relative_directions_compass">Himmelsrichtungen</string>
     <string name="settings_relative_directions_clockface">Zifferblatt</string>
     <string name="settings_relative_directions_degrees">Grad</string>
     <string name="settings_relative_directions_left_right">Links/Rechts</string>

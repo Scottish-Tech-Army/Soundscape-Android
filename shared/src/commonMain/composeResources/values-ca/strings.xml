@@ -24,8 +24,9 @@
     <string name="settings_search_online">En línia</string>
     <string name="settings_search_offline">Fora de línia</string>
     <string name="settings_search_auto">Automàtic</string>
-    <string name="settings_relative_directions_text">Mode de direccions relatives</string>
-    <string name="settings_relative_directions_description">Canvia com es descriuen les direccions relatives.</string>
+    <string name="settings_relative_directions_text">Mode de direccions</string>
+    <string name="settings_relative_directions_description">Canvia com es descriu la direcció cap a un lloc. La direcció en què et desplaces sempre es dona com a punt cardinal.</string>
+    <string name="settings_relative_directions_compass">Punts cardinals</string>
     <string name="settings_relative_directions_clockface">Hores del rellotge</string>
     <string name="settings_relative_directions_degrees">Graus</string>
     <string name="settings_relative_directions_left_right">Esquerra/Dreta</string>

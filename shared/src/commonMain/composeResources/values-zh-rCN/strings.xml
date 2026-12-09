@@ -1425,8 +1425,9 @@
     <string name="route_detail_edit_no_waypoints">请在开始路线之前添加航点。</string>
     <string name="callouts_no_nearby_markers">附近没有标记点</string>
     <string name="stationary_on_way">在%1$s上未移动</string>
-    <string name="settings_relative_directions_text">相对方向模式</string>
-    <string name="settings_relative_directions_description">更改相对方向的描述方式。</string>
+    <string name="settings_relative_directions_text">方向模式</string>
+    <string name="settings_relative_directions_description">更改描述某地方向的方式。您的行进方向始终以罗盘方位表示。</string>
+    <string name="settings_relative_directions_compass">罗盘方位</string>
     <string name="settings_relative_directions_clockface">点钟方向</string>
     <string name="settings_relative_directions_degrees">角度</string>
     <string name="settings_relative_directions_left_right">左/右</string>

@@ -810,8 +810,9 @@
     <string name="settings_search_online">Mtandaoni</string>
     <string name="settings_search_offline">Nje ya Mtandao</string>
     <string name="settings_search_auto">Kiotomatiki</string>
-    <string name="settings_relative_directions_text">Hali ya maelekezo linganishi</string>
-    <string name="settings_relative_directions_description">Badilisha jinsi maelekezo linganishi yanavyoelezwa.</string>
+    <string name="settings_relative_directions_text">Hali ya maelekezo</string>
+    <string name="settings_relative_directions_description">Badilisha jinsi mwelekeo wa mahali unavyoelezwa. Mwelekeo unaosafiri hutajwa kila mara kwa pande za dira.</string>
+    <string name="settings_relative_directions_compass">Pande za dira</string>
     <string name="settings_relative_directions_clockface">Uso wa Saa</string>
     <string name="settings_relative_directions_degrees">Digrii</string>
     <string name="settings_relative_directions_left_right">Kushoto/Kulia</string>
