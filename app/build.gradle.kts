@@ -527,6 +527,11 @@ tasks.withType<Test>().configureEach {
         systemProperty("farmTrack", rootProject.file(it).absolutePath)
         outputs.upToDateWhen { false }
     }
+    // OsmStringCoverageReport only runs when -PosmStringReport names the extracts ("all" for all).
+    (project.findProperty("osmStringReport") as String?)?.let {
+        systemProperty("osmStringReport", it)
+        outputs.upToDateWhen { false }
+    }
     for (property in listOf("farmTrackSeed", "farmTrackJourneys")) {
         (project.findProperty(property) as String?)?.let { systemProperty(property, it) }
     }
