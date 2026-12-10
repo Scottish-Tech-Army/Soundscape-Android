@@ -473,6 +473,7 @@
     <string name="user_activity_save_marker_title">Сачувај маркер</string>
     <string name="routes_title">Руте</string>
     <string name="routes_action_deleted">Рута обрисана</string>
+    <string name="routes_action_created">Рута направљена</string>
     <string name="routes_no_routes_title">Почетак рада са рутама</string>
     <string name="routes_no_routes_hint_1">Направите руту за себе или за некога другог. Користите дугме „Ново“ у горњем десном углу екрана, а затим додајте скуп маркера као путне тачке да бисте саставили руту.</string>
     <string name="routes_no_routes_hint_2">Док пролазите својом рутом, Soundscape ће најавити сваку путну тачку када до ње стигнете. Звучни бакен ће затим аутоматски прећи на следећу путну тачку.</string>

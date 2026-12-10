@@ -30,6 +30,7 @@ import org.scottishtecharmy.soundscape.network.DownloadStateCommon
 import org.scottishtecharmy.soundscape.preferences.PreferenceKeys
 import org.scottishtecharmy.soundscape.preferences.PreferencesProvider
 import org.scottishtecharmy.soundscape.resources.Res
+import org.scottishtecharmy.soundscape.resources.general_error_add_marker_error
 import org.scottishtecharmy.soundscape.resources.markers_marker_created
 import org.scottishtecharmy.soundscape.resources.universal_links_marker_share_message
 import org.scottishtecharmy.soundscape.screens.home.HomeState
@@ -478,6 +479,8 @@ fun SharedNavHost(
                     heading = homeState.heading,
                     getCurrentLocationDescription = callbacks.onGetCurrentLocationDescription,
                     onNavigateUp = { navController.navigateBack() },
+                    onShowSuccess = callbacks.onSpeak,
+                    onShowError = callbacks.onSpeak,
                     onSaveComplete = { navOnFinish(navController) },
                     onDeleteComplete = { navOnFinish(navController) },
                 )
@@ -502,6 +505,8 @@ fun SharedNavHost(
                     heading = homeState.heading,
                     getCurrentLocationDescription = callbacks.onGetCurrentLocationDescription,
                     onNavigateUp = { navController.navigateBack() },
+                    onShowSuccess = callbacks.onSpeak,
+                    onShowError = callbacks.onSpeak,
                     onSaveComplete = {
                         navController.popBackStack(
                             SharedRoutes.ROUTES,
@@ -572,6 +577,7 @@ fun SharedNavHost(
                 val holder = viewModel { placesFactory() }
                 val uiState by holder.uiState.collectAsState()
                 val createdMessage = stringResource(Res.string.markers_marker_created)
+                val failedMessage = stringResource(Res.string.general_error_add_marker_error)
                 SharedAddMarkerScreen(
                     placesNearbyUiState = uiState,
                     userLocation = homeState.location,
@@ -582,8 +588,9 @@ fun SharedNavHost(
                     onClickBack = { holder.onClickBack() },
                     onCancel = { navController.navigateBack() },
                     onSave = { desc ->
-                        callbacks.onSaveMarker(desc)
-                        callbacks.onSpeak(createdMessage)
+                        callbacks.onSaveMarker(desc) { saved ->
+                            callbacks.onSpeak(if (saved) createdMessage else failedMessage)
+                        }
                         navController.navigateBack()
                     },
                 )
@@ -594,6 +601,8 @@ fun SharedNavHost(
             val homeState by flows.homeState?.collectAsState()
                 ?: remember { mutableStateOf(HomeState()) }
             val desc = remember(entry.id) { navStateHolder.selectedLocationFor(entry.id) }
+            val createdMessage = stringResource(Res.string.markers_marker_created)
+            val failedMessage = stringResource(Res.string.general_error_add_marker_error)
             if (desc != null) {
                 SharedSaveAndEditMarkerScreen(
                     locationDescription = desc,
@@ -602,7 +611,16 @@ fun SharedNavHost(
                     preferencesProvider = preferencesProvider,
                     onCancel = { navController.navigateBack() },
                     onSave = { updated ->
-                        callbacks.onSaveMarker(updated)
+                        // Like the original iOS app, only a new marker says "Marker created"; an
+                        // edit is silent unless it fails.
+                        val isNew = updated.databaseId == 0L
+                        callbacks.onSaveMarker(updated) { saved ->
+                            if (!saved) {
+                                callbacks.onSpeak(failedMessage)
+                            } else if (isNew) {
+                                callbacks.onSpeak(createdMessage)
+                            }
+                        }
                         navController.popBackStack(SharedRoutes.HOME, inclusive = false)
                     },
                     onDelete = { markerId ->

@@ -117,6 +117,7 @@
     <string name="user_activity_save_marker_title">குறிப்பானைச் சேமி</string>
     <string name="routes_title">பாதைகள்</string>
     <string name="routes_action_deleted">பாதை நீக்கப்பட்டது</string>
+    <string name="routes_action_created">பாதை உருவாக்கப்பட்டது</string>
     <string name="routes_no_routes_title">பாதைகளுடன் தொடங்குதல்</string>
     <string name="routes_no_routes_hint_1">உங்களுக்காக அல்லது வேறு ஒருவருக்காக ஒரு பாதையை உருவாக்கவும். திரையின் மேல்-வலது மூலையில் உள்ள “புதியது” பொத்தானைப் பயன்படுத்தி, பின்னர் பாதையை உருவாக்க குறிப்பான்களை வழிப்புள்ளிகளாகச் சேர்க்கவும்.</string>
     <string name="routes_no_routes_hint_2">நீங்கள் உங்கள் பாதையில் நடக்கும்போது, ஒவ்வொரு வழிப்புள்ளியை அடையும்போதும் Soundscape அதை அறிவிக்கும். பின்னர் ஒலி பீக்கன் தானாகவே அடுத்த வழிப்புள்ளிக்கு நகரும்.</string>

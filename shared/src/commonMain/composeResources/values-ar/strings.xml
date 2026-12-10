@@ -613,6 +613,7 @@
     <string name="user_activity_save_marker_title">حفظ العلامة</string>
     <string name="routes_title">المسارات</string>
     <string name="routes_action_deleted">تم حذف المسار</string>
+    <string name="routes_action_created">تم إنشاء المسار</string>
     <string name="routes_no_routes_title">البدء مع المسارات</string>
     <string name="routes_no_routes_hint_1">أنشئ مسارًا لنفسك أو لشخص آخر. استخدم زر «جديد» في الزاوية العلوية اليسرى من الشاشة، ثم أضف مجموعة من العلامات كنقاط مسار لبناء المسار.</string>
     <string name="routes_no_routes_hint_2">أثناء سيرك في مسارك، سيعلن Soundscape عن كل نقطة مسار عند وصولك إليها. ثم تنتقل المنارة الصوتية تلقائيًا إلى نقطة المسار التالية.</string>

@@ -69,6 +69,7 @@
     <string name="user_activity_save_marker_title">Guardar marcador</string>
     <string name="routes_title">Rutas</string>
     <string name="routes_action_deleted">Ruta eliminada</string>
+    <string name="routes_action_created">Ruta creada</string>
     <string name="routes_no_routes_title">Introducción a las rutas</string>
     <string name="routes_no_routes_hint_1">Crea una ruta para ti o para otra persona. Usa el botón «Nuevo» de la esquina superior derecha de la pantalla y, después, agrega un conjunto de marcadores como puntos de referencia para formar la ruta.</string>
     <string name="routes_no_routes_hint_2">Mientras recorres tu ruta, Soundscape anunciará cada punto de ruta cuando llegues a él. Después, la señal de audio pasará automáticamente al siguiente punto de ruta.</string>

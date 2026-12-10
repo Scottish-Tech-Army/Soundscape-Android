@@ -69,6 +69,7 @@
     <string name="user_activity_save_marker_title">Enregistrer le marqueur</string>
     <string name="routes_title">Itinéraires</string>
     <string name="routes_action_deleted">Itinéraire supprimé</string>
+    <string name="routes_action_created">Itinéraire créé</string>
     <string name="routes_no_routes_title">Premiers pas avec les itinéraires</string>
     <string name="routes_no_routes_hint_1">Créez un itinéraire pour vous-même ou pour une autre personne. Utilisez le bouton « Nouveau » dans le coin supérieur droit de l’écran, puis ajoutez un ensemble de marqueurs comme étapes pour composer l’itinéraire.</string>
     <string name="routes_no_routes_hint_2">Pendant que vous parcourez votre itinéraire, Soundscape annonce chaque étape lorsque vous y arrivez. La balise sonore passe ensuite automatiquement à l’étape suivante.</string>

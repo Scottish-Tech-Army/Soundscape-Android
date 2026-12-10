@@ -117,6 +117,7 @@
     <string name="user_activity_save_marker_title">Desa el marcador</string>
     <string name="routes_title">Rutes</string>
     <string name="routes_action_deleted">Ruta suprimida</string>
+    <string name="routes_action_created">Ruta creada</string>
     <string name="routes_no_routes_title">Primers passos amb les rutes</string>
     <string name="routes_no_routes_hint_1">Crea una ruta per a tu o per a una altra persona. Utilitza el botó «Nou» a la cantonada superior dreta de la pantalla i, tot seguit, afegeix un conjunt de marcadors com a punts de ruta per construir-la.</string>
     <string name="routes_no_routes_hint_2">Mentre fas la teva ruta, Soundscape anunciarà cada punt de ruta quan hi arribis. Després, la balisa sonora passarà automàticament al punt de ruta següent.</string>

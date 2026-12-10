@@ -69,6 +69,7 @@
     <string name="user_activity_save_marker_title">Salvar Favorito</string>
     <string name="routes_title">Rotas</string>
     <string name="routes_action_deleted">Rota excluída</string>
+    <string name="routes_action_created">Rota criada</string>
     <string name="routes_no_routes_title">Introdução às rotas</string>
     <string name="routes_no_routes_hint_1">Crie uma rota para você mesmo ou para outra pessoa. Use o botão “Novo” no canto superior direito da tela e, em seguida, adicione um conjunto de favoritos como localizadores para montar a rota.</string>
     <string name="routes_no_routes_hint_2">Enquanto você percorre sua rota, o Soundscape anuncia cada localizador ao chegar nele. Em seguida, o Sinalizador Sonoro avança automaticamente para o localizador seguinte.</string>

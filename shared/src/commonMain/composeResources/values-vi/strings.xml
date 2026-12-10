@@ -726,6 +726,7 @@ Vui lòng tiếp tục báo cáo bất kỳ vấn đề nào bạn gặp phải,
     <string name="user_activity_save_marker_title">Lưu điểm đánh dấu</string>
     <string name="routes_title">Lộ trình</string>
     <string name="routes_action_deleted">Đã xóa lộ trình</string>
+    <string name="routes_action_created">Đã tạo lộ trình</string>
     <string name="routes_no_routes_title">Bắt đầu với lộ trình</string>
     <string name="routes_no_routes_hint_1">Tạo một lộ trình cho bản thân hoặc cho người khác. Dùng nút “Tạo mới” ở góc trên bên phải màn hình, sau đó thêm các điểm đánh dấu làm điểm dừng để tạo nên lộ trình.</string>
     <string name="routes_no_routes_hint_2">Khi bạn đi trên lộ trình của mình, Soundscape sẽ thông báo mỗi khi bạn đến một điểm dừng. Sau đó đèn hiệu âm thanh sẽ tự động chuyển sang điểm dừng tiếp theo.</string>

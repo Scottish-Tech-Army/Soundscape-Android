@@ -60,7 +60,11 @@ data class AppCallbacks(
     val onCalloutBeacon: () -> Unit = {},
     val onBeaconMoreInfo: () -> Unit = {},
     val onSearch: (String) -> Unit = {},
-    val onSaveMarker: (LocationDescription) -> Unit = {},
+    /**
+     * Save a marker. `onResult` is called with true once it is written, or false if the save
+     * failed, so the caller can say "Marker created" or the error.
+     */
+    val onSaveMarker: (LocationDescription, onResult: (Boolean) -> Unit) -> Unit = { _, _ -> },
     val onDeleteMarker: (Long) -> Unit = {},
     val onSaveRoute: (String, String, List<LocationDescription>) -> Unit = { _, _, _ -> },
     val onDeleteRoute: (Long) -> Unit = {},

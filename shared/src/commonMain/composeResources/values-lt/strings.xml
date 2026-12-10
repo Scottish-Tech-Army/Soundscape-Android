@@ -142,6 +142,7 @@
     <string name="user_activity_save_marker_title">Išsaugoti žymę</string>
     <string name="routes_title">Maršrutai</string>
     <string name="routes_action_deleted">Maršrutas ištrintas</string>
+    <string name="routes_action_created">Maršrutas sukurtas</string>
     <string name="routes_no_routes_title">Kaip pradėti naudoti maršrutus</string>
     <string name="routes_no_routes_hint_1">Sukurkite maršrutą sau arba kam nors kitam. Paspauskite mygtuką „Kurti“ ekrano viršuje dešinėje, tada pridėkite žymių kaip maršruto taškų.</string>
     <string name="routes_no_routes_hint_2">Kai eisite maršrutu, Soundscape praneš apie kiekvieną maršruto tašką, kai jį pasieksite. Tada švyturys pats persikels į kitą tašką.</string>

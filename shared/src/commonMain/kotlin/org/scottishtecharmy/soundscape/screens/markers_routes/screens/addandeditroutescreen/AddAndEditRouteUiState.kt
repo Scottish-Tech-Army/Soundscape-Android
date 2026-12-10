@@ -3,7 +3,7 @@ package org.scottishtecharmy.soundscape.screens.markers_routes.screens.addandedi
 import org.scottishtecharmy.soundscape.screens.home.data.LocationDescription
 
 enum class ActionType {
-    UPDATE, DELETE, NONE
+    CREATE, UPDATE, DELETE, NONE
 }
 
 data class AddAndEditRouteUiState(

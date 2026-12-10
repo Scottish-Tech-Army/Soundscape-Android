@@ -206,9 +206,11 @@ fun MainViewController() = ComposeUIViewController {
                 onCalloutBeacon = { service.calloutBeacon() },
                 onBeaconMoreInfo = { service.beaconMoreInfo() },
                 onSearch = { query -> homeViewModel.onTriggerSearch(query) },
-                onSaveMarker = { desc ->
-                    service.saveMarker(desc)
-                    audioTour.onMarkerCreateDone()
+                onSaveMarker = { desc, onResult ->
+                    service.saveMarker(desc) { saved ->
+                        if (saved) audioTour.onMarkerCreateDone()
+                        onResult(saved)
+                    }
                 },
                 onDeleteMarker = { markerId -> service.deleteMarker(markerId) },
                 onSaveRoute = { name, desc, waypoints -> service.saveRoute(name, desc, waypoints) },

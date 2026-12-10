@@ -903,6 +903,7 @@
     <string name="user_activity_save_marker_title">Hifadhi Alama</string>
     <string name="routes_title">Njia</string>
     <string name="routes_action_deleted">Njia imefutwa</string>
+    <string name="routes_action_created">Njia imeundwa</string>
     <string name="routes_no_routes_title">Anza na Njia</string>
     <string name="routes_no_routes_hint_1">Unda njia kwa ajili yako au kwa mtu mwingine. Tumia kitufe cha “Mpya” kilichopo kona ya juu kulia ya skrini, kisha ongeza kundi la alama kama vituo ili kujenga njia hiyo.</string>
     <string name="routes_no_routes_hint_2">Unapotembea kwenye njia yako, Soundscape itatangaza kila kituo unapofika. Kisha Beacon ya Sauti itahamia kiotomatiki hadi kituo kinachofuata.</string>

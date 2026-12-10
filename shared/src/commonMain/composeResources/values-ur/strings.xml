@@ -710,6 +710,7 @@
     <string name="user_activity_save_marker_title">مارکر محفوظ کریں</string>
     <string name="routes_title">روٹس</string>
     <string name="routes_action_deleted">روٹ حذف کر دیا گیا</string>
+    <string name="routes_action_created">روٹ بنا دیا گیا</string>
     <string name="routes_no_routes_title">روٹس کے ساتھ آغاز کریں</string>
     <string name="routes_no_routes_hint_1">اپنے لیے یا کسی اور کے لیے ایک روٹ بنائیں۔ اسکرین کے اوپری بائیں کونے میں موجود “نیا” بٹن استعمال کریں، پھر روٹ تشکیل دینے کے لیے مارکرز کو ویپوائنٹس کے طور پر شامل کریں۔</string>
     <string name="routes_no_routes_hint_2">جب آپ اپنے روٹ پر چل رہے ہوں گے تو Soundscape آپ کو ہر ویپوائنٹ پر پہنچنے کی اطلاع دے گا۔ اس کے بعد آڈیو بیکن خود بخود اگلے ویپوائنٹ کی طرف بڑھ جائے گا۔</string>

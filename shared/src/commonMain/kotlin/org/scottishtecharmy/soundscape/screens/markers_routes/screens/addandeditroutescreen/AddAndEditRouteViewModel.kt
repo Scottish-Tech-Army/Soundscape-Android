@@ -228,7 +228,7 @@ open class AddAndEditRouteViewModel(
                 )
                 _uiState.value = _uiState.value.copy(
                     doneActionCompleted = true,
-                    actionType = ActionType.UPDATE,
+                    actionType = if (routeData.routeId == 0L) ActionType.CREATE else ActionType.UPDATE,
                 )
             } catch (e: Exception) {
                 logger.e(e) { "Error saving route" }

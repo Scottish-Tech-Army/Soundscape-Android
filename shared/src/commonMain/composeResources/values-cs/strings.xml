@@ -849,6 +849,7 @@
     <string name="user_activity_save_marker_title">Uložit značku</string>
     <string name="routes_title">Trasy</string>
     <string name="routes_action_deleted">Trasa byla odstraněna</string>
+    <string name="routes_action_created">Trasa byla vytvořena</string>
     <string name="routes_no_routes_title">Začínáme s trasami</string>
     <string name="routes_no_routes_hint_1">Vytvořte trasu pro sebe nebo pro někoho jiného. Použijte tlačítko „Nová“ v pravém horním rohu obrazovky a poté přidejte sadu značek jako trasové body a sestavte z nich trasu.</string>
     <string name="routes_no_routes_hint_2">Když půjdete po své trase, Soundscape oznámí každý trasový bod, jakmile k němu dorazíte. Zvukový maják se poté automaticky přesune na další trasový bod.</string>

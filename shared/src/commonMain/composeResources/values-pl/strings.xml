@@ -77,6 +77,7 @@
     <string name="user_activity_save_marker_title">Zapisz znacznik</string>
     <string name="routes_title">Zapisane trasy</string>
     <string name="routes_action_deleted">Trasa usunięta</string>
+    <string name="routes_action_created">Trasa utworzona</string>
     <string name="routes_no_routes_title">Pierwsze kroki z trasami</string>
     <string name="routes_no_routes_hint_1">Utwórz trasę dla siebie lub dla kogoś innego. Użyj przycisku „Nowy” w prawym górnym rogu ekranu, a następnie dodaj zestaw znaczników jako punkty trasy, aby ją zbudować.</string>
     <string name="routes_no_routes_hint_2">Gdy pokonujesz swoją trasę, Soundscape powiadamia o każdym punkcie trasy w momencie dotarcia do niego. Dźwięk naprowadzający automatycznie przełącza się wtedy na następny punkt trasy.</string>

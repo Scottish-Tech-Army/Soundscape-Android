@@ -69,6 +69,7 @@
     <string name="user_activity_save_marker_title">Markering opslaan</string>
     <string name="routes_title">Routes</string>
     <string name="routes_action_deleted">Route verwijderd</string>
+    <string name="routes_action_created">Route gemaakt</string>
     <string name="routes_no_routes_title">Aan de slag met routes</string>
     <string name="routes_no_routes_hint_1">Maak een route voor uzelf of voor iemand anders. Gebruik de knop ‘Nieuw’ rechtsboven in het scherm en voeg daarna een set markeringen als routepunten toe om de route samen te stellen.</string>
     <string name="routes_no_routes_hint_2">Terwijl u uw route loopt, kondigt Soundscape elk routepunt aan zodra u er aankomt. Het audiobaken gaat daarna automatisch naar het volgende routepunt.</string>
