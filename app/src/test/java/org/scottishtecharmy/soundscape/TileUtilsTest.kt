@@ -103,40 +103,40 @@ class TileUtilsTest {
                 "Tehran", tehranTestLocation,
                 TileCounts(
                     crossings = 288, paths = 799, intersections = 1979, entrances = 12,
-                    pois = 1444, mobility = 471, objects = 13, information = 1, places = 688,
+                    pois = 1450, mobility = 472, objects = 13, information = 1, places = 693,
                     landmarks = 225, safety = 12,
                 )
             ),
             CityTile(
                 "San Salvador", sanSalvadorTestLocation,
                 TileCounts(
-                    crossings = 159, paths = 1007, intersections = 2530, entrances = 53,
-                    pois = 1450, mobility = 309, objects = 131, information = 1, places = 573,
+                    crossings = 159, paths = 1007, intersections = 2531, entrances = 53,
+                    pois = 1451, mobility = 308, objects = 131, information = 1, places = 575,
                     landmarks = 267, safety = 86,
                 )
             ),
             CityTile(
                 "Paris", parisTestLocation,
                 TileCounts(
-                    crossings = 962, paths = 7002, intersections = 6677, entrances = 288,
-                    pois = 8072, mobility = 1390, objects = 743, information = 150, places = 4211,
-                    landmarks = 1172, safety = 175,
+                    crossings = 962, paths = 7052, intersections = 6719, entrances = 294,
+                    pois = 8088, mobility = 1390, objects = 747, information = 150, places = 4221,
+                    landmarks = 1175, safety = 175,
                 )
             ),
             CityTile(
                 "Buenos Aires", buenosAiresTestLocation,
                 TileCounts(
-                    crossings = 98, paths = 1009, intersections = 1313, entrances = 86,
-                    pois = 3092, mobility = 570, objects = 114, information = 1, places = 1530,
-                    landmarks = 617, safety = 142,
+                    crossings = 98, paths = 1011, intersections = 1314, entrances = 89,
+                    pois = 3107, mobility = 571, objects = 114, information = 1, places = 1543,
+                    landmarks = 617, safety = 143,
                 )
             ),
             CityTile(
                 "Osaka", osakaTestLocation,
                 TileCounts(
-                    crossings = 699, paths = 5512, intersections = 6165, entrances = 338,
-                    pois = 7410, mobility = 1067, objects = 472, information = 158, places = 4402,
-                    landmarks = 687, safety = 420,
+                    crossings = 702, paths = 5605, intersections = 6255, entrances = 356,
+                    pois = 7580, mobility = 1073, objects = 517, information = 167, places = 4495,
+                    landmarks = 695, safety = 425,
                 )
             ),
         )

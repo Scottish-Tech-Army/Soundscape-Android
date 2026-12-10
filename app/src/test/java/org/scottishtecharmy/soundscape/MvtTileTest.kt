@@ -1109,7 +1109,11 @@ class MvtTileTest {
         val stops = gridState.getFeatureTree(TreeId.TRANSIT_STOPS).getAllCollection().features
             .filterIsInstance<MvtFeature>()
 
-        val stance2 = stops.find { it.name == "Buchanan Bus Station (Stance 2)" }
+        // The stances are all named just "Buchanan Bus Station" in OSM, with the stance in
+        // naptan:Indicator
+        val stance2 = stops.find {
+            it.name == "Buchanan Bus Station" && it.properties?.get("naptanIndicator") == "Stance 2"
+        }
         assertNotNull("Expected the Buchanan Bus Station Stance 2 stop", stance2)
         assertNull(
             "Expected this stop to have no naptanLocalityName",
