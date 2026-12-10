@@ -36,9 +36,10 @@ indistinguishable from this run's. `fetch` deletes its own outputs before writin
    ```
    python3 .claude/skills/translate/scripts/strings_sync.py fetch --all --out-dir <dir>
    ```
-   or `fetch --lang <code> [<code> ...] --out-dir <dir>` for a subset. It refuses to run
-   while translation files have uncommitted changes, because the stale check reads git
-   history — commit or stash them first.
+   or `fetch --lang <code> [<code> ...] --out-dir <dir>` for a subset. It reads the
+   working tree, so an English string that isn't committed yet is translated like any
+   other, and its translations can go in the same commit as the code that uses it. A
+   translation with uncommitted changes counts as made from the current English.
 
    It writes, per language, `<code>-untranslated.json` (the work: every pending unit,
    with `kind` = `untranslated` or `stale`) and `<code>-translated.json` (everything
@@ -118,11 +119,12 @@ indistinguishable from this run's. `fetch` deletes its own outputs before writin
 
 7. Check the diff (`git diff --stat`, and spot-read a few languages), then run the
    truncation check from the Notes. Commit on main, one commit for the pass, describing
-   what was translated. Don't push — the user does that ([[commit-directly-on-main]],
+   what was translated; when the pass is for strings a code change adds, commit them with
+   that change instead. Don't push — the user does that ([[commit-directly-on-main]],
    [[never-push-upstream]]).
 
 8. Confirm with `strings_sync.py languages`: the languages you did should now read 0
-   (the stale check only sees committed changes). Report a short table: language,
+   (committed or not). Report a short table: language,
    untranslated/stale strings done, anything skipped or acknowledged.
 
 9. **If you acknowledged anything, clear Weblate's "needs editing" marks.** Weblate flags
