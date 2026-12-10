@@ -327,6 +327,14 @@ open class MvtFeature : Feature() {
     }
 
     /**
+     * A farmyard with no name of its own, and no place=farm within it to lend it one. It's called
+     * "Farm": listed in Places Nearby, found by search and called out when walking. It's left out
+     * of Around Me, Ahead of Me and the naming of paths, where "Farm" says nothing about which
+     * one. Travel mode never calls it out: that only announces landmarks with real names.
+     */
+    fun isUnnamedFarmyard(): Boolean = (featureClass == "farmyard") && (name == null)
+
+    /**
      * A name more specific than the class's, for the classes whose subclass says more. The
      * class names are broad - every pitch is a "Sports Field", and OpenMapTiles puts artworks,
      * galleries and arts centres all in "art_gallery" - so a skate park and a mural would

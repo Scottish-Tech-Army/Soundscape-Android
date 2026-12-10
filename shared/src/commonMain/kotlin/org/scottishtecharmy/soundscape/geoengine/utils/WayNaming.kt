@@ -127,6 +127,10 @@ fun addSidewalk(
 private fun isUnnamedBridge(feature: Feature): Boolean =
     (feature as? MvtFeature)?.let { (it.featureClass == "bridge") && (it.name == null) } == true
 
+// An unnamed farmyard is called "Farm", which says nothing about where a path leads
+private fun isUnnamedFarmyard(feature: Feature): Boolean =
+    (feature as? MvtFeature)?.isUnnamedFarmyard() == true
+
 fun checkNearbyPoi(
     tree: FeatureTree,
     location: LngLatAlt,
@@ -251,10 +255,10 @@ fun addPoiDestinations(
     val platformTree = gridState.getFeatureTree(TreeId.PLATFORMS)
     val polygonStartPoi = platformTree.getContainingPolygons(startLocation).features.firstOrNull()
         ?: poiTree.getContainingPolygons(startLocation).features
-            .firstOrNull { !isUnnamedBridge(it) }
+            .firstOrNull { !isUnnamedBridge(it) && !isUnnamedFarmyard(it) }
     val polygonEndPoi = platformTree.getContainingPolygons(endLocation).features.firstOrNull()
         ?: poiTree.getContainingPolygons(endLocation).features
-            .firstOrNull { !isUnnamedBridge(it) }
+            .firstOrNull { !isUnnamedBridge(it) && !isUnnamedFarmyard(it) }
     if ((polygonEndPoi != null) || (polygonStartPoi != null)) {
         if (polygonEndPoi != polygonStartPoi) {
             // The way crosses across a polygon boundary

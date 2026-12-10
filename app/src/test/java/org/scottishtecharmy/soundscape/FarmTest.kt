@@ -17,6 +17,12 @@ import org.scottishtecharmy.soundscape.geoengine.utils.geocoders.TileSearch
 import org.scottishtecharmy.soundscape.geoengine.utils.getXYTile
 import org.scottishtecharmy.soundscape.geoengine.utils.pmtiles.PmTilesReader
 import org.scottishtecharmy.soundscape.geojsonparser.geojson.LngLatAlt
+import org.scottishtecharmy.soundscape.geoengine.utils.ResourceMapper
+import org.scottishtecharmy.soundscape.i18n.LocalizedStrings
+import org.scottishtecharmy.soundscape.i18n.PluralKey
+import org.scottishtecharmy.soundscape.i18n.StringKey
+import org.scottishtecharmy.soundscape.screens.home.placesnearby.PlacesNearbyUiState
+import org.scottishtecharmy.soundscape.screens.home.placesnearby.filterLocations
 import org.scottishtecharmy.soundscape.utils.process
 import kotlin.test.assertEquals
 import kotlin.test.assertNotNull
@@ -116,5 +122,42 @@ class FarmTest {
         assertEquals("Tower Farm", search("tower farm").first().name)
         // A place=farm, also beyond the grid, within an unnamed farmyard
         assertEquals("Lochfauld Farm", search("lochfauld farm").first().name)
+    }
+
+    // Names a feature class by its resource name ("osm_farm"), so that a list shows which string
+    // each place would be given
+    private class ResourceNameStrings : LocalizedStrings {
+        override fun get(key: StringKey, vararg args: Any?) = key.name
+        override fun getOrNull(key: StringKey, vararg args: Any?) = key.name
+        override fun getPlural(key: PluralKey, quantity: Int, vararg args: Any?) = key.name
+        override fun resolveFeatureClass(key: String) = ResourceMapper.getStringResource(key)?.key
+    }
+
+    @Test
+    @OptIn(ExperimentalCoroutinesApi::class)
+    fun anUnnamedFarmyardIsAFarmButNotInAroundMe() {
+        // South of Backwell, near Bristol, three farmyards with no name and no place=farm within
+        // them. Places Nearby lists them as farms and the callouts as you walk can announce them,
+        // but Around Me and Ahead of Me leave them out.
+        val location = LngLatAlt(-2.75, 51.40)
+        val gridState = getGridStateForLocation(location, MAX_ZOOM_LEVEL, GRID_SIZE)
+        fun tree(id: TreeId) = runBlocking {
+            kotlinx.coroutines.withContext(gridState.treeContext) {
+                gridState.getFeatureTree(id).getAllCollection()
+            }
+        }
+        val pois = tree(TreeId.POIS)
+        val unnamed = pois.features.map { it as MvtFeature }.filter { it.isUnnamedFarmyard() }
+        assertTrue(unnamed.isNotEmpty())
+
+        val listed = filterLocations(
+            PlacesNearbyUiState(userLocation = location, nearbyPlaces = pois),
+            ResourceNameStrings()
+        )
+        val names = listed.map { it.featureName?.text }
+        assertTrue(names.count { it == "Osm_farm" } >= unnamed.size, names.toString())
+
+        assertTrue(tree(TreeId.SELECTED_SUPER_CATEGORIES).features.any { (it as MvtFeature).isUnnamedFarmyard() })
+        assertTrue(tree(TreeId.PLACES_AND_LANDMARKS).features.none { (it as MvtFeature).isUnnamedFarmyard() })
     }
 }
