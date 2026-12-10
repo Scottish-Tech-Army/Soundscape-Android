@@ -385,6 +385,43 @@ class CalloutCategorySettingsTest {
         return grid
     }
 
+    /** A grid holding one named farmyard, a place POI, 20m north of [userLocation]. */
+    private fun farmGrid(): GridState {
+        val grid = GridState().apply { validateContext = false }
+        val farm = poi("Kettlehill Farm", SuperCategoryId.PLACE).apply {
+            featureClass = "farmyard"
+            geometry = Point(getDestinationCoordinate(userLocation, 0.0, 20.0))
+        }
+        grid.featureTrees[TreeId.PLACE_POIS.id] =
+            FeatureTree(FeatureCollection().apply { addFeature(farm) })
+        return grid
+    }
+
+    private fun farmCalloutOn(roadClass: String?): List<String> {
+        val fix = UserGeometry(
+            location = userLocation,
+            phoneHeading = 0.0,
+            speed = 15.0,
+            timestampMilliseconds = 1000L,
+            mapMatchedWay = roadClass?.let { Way().apply { featureValue = it } },
+        )
+        return AutoCallout(null, FakePreferences()).updateLocation(fix, farmGrid(), GridState())
+            ?.positionedStrings?.map { it.text } ?: emptyList()
+    }
+
+    /**
+     * A named farm is a landmark from a car on a smaller road, but not on a motorway or trunk
+     * road, which pass them too fast and too far away, nor where the road isn't known.
+     */
+    @Test
+    fun aNamedFarmIsAVehicleLandmarkOnSmallerRoadsOnly() {
+        assertTrue(farmCalloutOn("secondary").any { it.contains("Kettlehill Farm") })
+        for (roadClass in listOf("motorway", "trunk", null)) {
+            val spoken = farmCalloutOn(roadClass)
+            assertTrue(spoken.none { it.contains("Kettlehill Farm") }, "$roadClass: $spoken")
+        }
+    }
+
     /** A grid holding one named place POI, 5m north of [userLocation] and well within range. */
     private fun poiGrid(railway: Way? = null): GridState {
         val grid = GridState().apply { validateContext = false }

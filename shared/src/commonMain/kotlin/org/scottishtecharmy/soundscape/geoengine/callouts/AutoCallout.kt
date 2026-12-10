@@ -153,6 +153,11 @@ class AutoCallout(
     // large and travel is fast.
     private val vehicleLandmarkPassingDistanceMetres = 150.0
 
+    // The roads too fast for a farm to be a landmark: on recorded motorway journeys one came
+    // within range every three or four minutes, nearly all of them 115-150m away at over 100 km/h,
+    // gone before they could be named. See namedFarmyardsAreLandmarks.
+    private val roadClassesWithoutFarmLandmarks = setOf("motorway", "trunk")
+
     /**
      * How long after last confidently detecting a train (see UserGeometry.probablyOnTrain) we
      * keep suppressing pedestrian-style intersection callouts.
@@ -475,7 +480,8 @@ class AutoCallout(
 
     /**
      * Announces large points of interest (see TreeId.LANDMARK_POIS - stadiums, parks, hospitals,
-     * malls etc.) as they're passed while travelling by car/bus. This is layered on top of, not
+     * malls etc.), and named farms on smaller roads (see namedFarmyardsAreLandmarks), as they're
+     * passed while travelling by car/bus. This is layered on top of, not
      * instead of, buildCalloutForRoadSense's periodic road/settlement description - see also the
      * major/minor junction selection in travellingReverseGeocodeName, which shares
      * notableVehicleEventTracker with this so a quiet stretch of neither can fall back to
@@ -512,9 +518,22 @@ class AutoCallout(
 
         vehicleLandmarkFilter.update(userGeometry)
 
-        val nearestLandmark = gridState.getFeatureTree(TreeId.LANDMARK_POIS).getNearestFeature(
+        val landmark = gridState.getFeatureTree(TreeId.LANDMARK_POIS).getNearestFeature(
             userGeometry.location, gridState.ruler, vehicleLandmarkPassingDistanceMetres
-        ) as? MvtFeature ?: return null
+        ) as? MvtFeature
+        val farm = if (namedFarmyardsAreLandmarks(userGeometry))
+            gridState.getFeatureTree(TreeId.PLACE_POIS).getNearestCollection(
+                userGeometry.location,
+                vehicleLandmarkPassingDistanceMetres,
+                1,
+                gridState.ruler,
+                include = { (it as MvtFeature).featureClass == "farmyard" && (it.name != null) }
+            ).features.firstOrNull() as? MvtFeature
+        else
+            null
+        val nearestLandmark = listOfNotNull(landmark, farm).minByOrNull {
+            getDistanceToFeature(userGeometry.location, it, userGeometry.ruler).distance
+        } ?: return null
 
         val name = nearestLandmark.getText(localized)
         if (name.generic || name.text.isEmpty()) {
@@ -549,6 +568,18 @@ class AutoCallout(
         vehicleLandmarkCalloutHistory.add(callout)
         notableVehicleEventTracker.recordEvent(userGeometry.timestampMilliseconds)
         return callout
+    }
+
+    /**
+     * A named farm is a landmark from a car or bus on a country road, though it's a place rather
+     * than a TreeId.LANDMARK_POIS one: there's often nothing else out there to say where you are.
+     * Not on a motorway or trunk road, which pass them too fast and too far away, and not where
+     * the road isn't known. Trains never get here - see the probablyOnTrain check above. An
+     * unnamed farmyard is never one: it says nothing about where you are.
+     */
+    private fun namedFarmyardsAreLandmarks(userGeometry: UserGeometry): Boolean {
+        val roadClass = userGeometry.mapMatchedWay?.featureValue ?: return false
+        return roadClass !in roadClassesWithoutFarmLandmarks
     }
 
     // How far ahead a transit stop is announced while travelling by vehicle. Far enough to be of
