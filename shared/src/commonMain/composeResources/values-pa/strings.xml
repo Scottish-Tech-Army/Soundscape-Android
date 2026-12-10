@@ -246,6 +246,14 @@
     <string name="directions_name_goes_right">%1$s, ਸੱਜੇ ਪਾਸੇ ਜਾਂਦੀ ਹੈ</string>
     <string name="directions_name_continues_ahead">%1$s, ਅੱਗੇ ਜਾਰੀ ਰਹਿੰਦੀ ਹੈ</string>
     <string name="directions_ahead_road">%1$s ਅੱਗੇ</string>
+    <string name="directions_ahead_road_heading_n">%1$s ਅੱਗੇ, ਉੱਤਰ ਵੱਲ ਤੁਰਦੇ ਹੋਏ</string>
+    <string name="directions_ahead_road_heading_ne">%1$s ਅੱਗੇ, ਉੱਤਰ-ਪੂਰਬ ਵੱਲ ਤੁਰਦੇ ਹੋਏ</string>
+    <string name="directions_ahead_road_heading_e">%1$s ਅੱਗੇ, ਪੂਰਬ ਵੱਲ ਤੁਰਦੇ ਹੋਏ</string>
+    <string name="directions_ahead_road_heading_se">%1$s ਅੱਗੇ, ਦੱਖਣ-ਪੂਰਬ ਵੱਲ ਤੁਰਦੇ ਹੋਏ</string>
+    <string name="directions_ahead_road_heading_s">%1$s ਅੱਗੇ, ਦੱਖਣ ਵੱਲ ਤੁਰਦੇ ਹੋਏ</string>
+    <string name="directions_ahead_road_heading_sw">%1$s ਅੱਗੇ, ਦੱਖਣ-ਪੱਛਮ ਵੱਲ ਤੁਰਦੇ ਹੋਏ</string>
+    <string name="directions_ahead_road_heading_w">%1$s ਅੱਗੇ, ਪੱਛਮ ਵੱਲ ਤੁਰਦੇ ਹੋਏ</string>
+    <string name="directions_ahead_road_heading_nw">%1$s ਅੱਗੇ, ਉੱਤਰ-ਪੱਛਮ ਵੱਲ ਤੁਰਦੇ ਹੋਏ</string>
     <string name="directions_near_road_and_settlement">%1$s ਦੇ ਨੇੜੇ ਅਤੇ %2$s ਦੇ ਕੋਲ</string>
     <string name="directions_junction_with_ref">ਜੰਕਸ਼ਨ %1$s</string>
     <string name="directions_junction_with_ref_and_name">ਜੰਕਸ਼ਨ %1$s, %2$s</string>

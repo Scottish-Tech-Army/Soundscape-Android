@@ -595,6 +595,14 @@
     <string name="directions_name_goes_right">%1$s, inaelekea kulia</string>
     <string name="directions_name_continues_ahead">%1$s, inaendelea mbele</string>
     <string name="directions_ahead_road">Mbele %1$s</string>
+    <string name="directions_ahead_road_heading_n">Mbele %1$s, unatembea kuelekea kaskazini</string>
+    <string name="directions_ahead_road_heading_ne">Mbele %1$s, unatembea kuelekea kaskazini mashariki</string>
+    <string name="directions_ahead_road_heading_e">Mbele %1$s, unatembea kuelekea mashariki</string>
+    <string name="directions_ahead_road_heading_se">Mbele %1$s, unatembea kuelekea kusini mashariki</string>
+    <string name="directions_ahead_road_heading_s">Mbele %1$s, unatembea kuelekea kusini</string>
+    <string name="directions_ahead_road_heading_sw">Mbele %1$s, unatembea kuelekea kusini magharibi</string>
+    <string name="directions_ahead_road_heading_w">Mbele %1$s, unatembea kuelekea magharibi</string>
+    <string name="directions_ahead_road_heading_nw">Mbele %1$s, unatembea kuelekea kaskazini magharibi</string>
     <string name="directions_near_road_and_settlement">Karibu na %1$s na si mbali na %2$s</string>
     <string name="directions_junction_with_ref">Njia panda %1$s</string>
     <string name="directions_junction_with_ref_and_name">Njia panda %1$s, %2$s</string>

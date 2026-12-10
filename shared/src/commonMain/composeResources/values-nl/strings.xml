@@ -123,6 +123,14 @@
     <string name="directions_name_goes_right">%1$s, gaat naar rechts</string>
     <string name="directions_name_continues_ahead">%1$s, gaat rechtdoor</string>
     <string name="directions_ahead_road">Vóór u %1$s</string>
+    <string name="directions_ahead_road_heading_n">Vóór u %1$s, u loopt naar het noorden</string>
+    <string name="directions_ahead_road_heading_ne">Vóór u %1$s, u loopt naar het noordoosten</string>
+    <string name="directions_ahead_road_heading_e">Vóór u %1$s, u loopt naar het oosten</string>
+    <string name="directions_ahead_road_heading_se">Vóór u %1$s, u loopt naar het zuidoosten</string>
+    <string name="directions_ahead_road_heading_s">Vóór u %1$s, u loopt naar het zuiden</string>
+    <string name="directions_ahead_road_heading_sw">Vóór u %1$s, u loopt naar het zuidwesten</string>
+    <string name="directions_ahead_road_heading_w">Vóór u %1$s, u loopt naar het westen</string>
+    <string name="directions_ahead_road_heading_nw">Vóór u %1$s, u loopt naar het noordwesten</string>
     <string name="directions_traveling_n">U rijdt naar het noorden</string>
     <string name="directions_traveling_ne">U rijdt naar het noordoosten</string>
     <string name="directions_traveling_e">U rijdt naar het oosten</string>

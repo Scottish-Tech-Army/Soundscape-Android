@@ -246,6 +246,14 @@
     <string name="directions_name_goes_right">%1$s, veda į dešinę</string>
     <string name="directions_name_continues_ahead">%1$s, tęsiasi tiesiai</string>
     <string name="directions_ahead_road">Priekyje %1$s</string>
+    <string name="directions_ahead_road_heading_n">Priekyje %1$s, einate į šiaurę</string>
+    <string name="directions_ahead_road_heading_ne">Priekyje %1$s, einate į šiaurės rytus</string>
+    <string name="directions_ahead_road_heading_e">Priekyje %1$s, einate į rytus</string>
+    <string name="directions_ahead_road_heading_se">Priekyje %1$s, einate į pietryčius</string>
+    <string name="directions_ahead_road_heading_s">Priekyje %1$s, einate į pietus</string>
+    <string name="directions_ahead_road_heading_sw">Priekyje %1$s, einate į pietvakarius</string>
+    <string name="directions_ahead_road_heading_w">Priekyje %1$s, einate į vakarus</string>
+    <string name="directions_ahead_road_heading_nw">Priekyje %1$s, einate į šiaurės vakarus</string>
     <string name="directions_near_road_and_settlement">Netoli: %1$s, greta: %2$s</string>
     <string name="directions_junction_with_ref">Sankryža %1$s</string>
     <string name="directions_junction_with_ref_and_name">Sankryža %1$s, %2$s</string>

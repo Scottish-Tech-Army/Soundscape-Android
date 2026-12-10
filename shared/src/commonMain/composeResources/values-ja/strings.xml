@@ -123,6 +123,14 @@
     <string name="directions_name_goes_right">右へ行くと%1$s</string>
     <string name="directions_name_continues_ahead">直進すると%1$s</string>
     <string name="directions_ahead_road">前方に%1$s</string>
+    <string name="directions_ahead_road_heading_n">前方に%1$s、北方向へ</string>
+    <string name="directions_ahead_road_heading_ne">前方に%1$s、北東方向へ</string>
+    <string name="directions_ahead_road_heading_e">前方に%1$s、東方向へ</string>
+    <string name="directions_ahead_road_heading_se">前方に%1$s、南東方向へ</string>
+    <string name="directions_ahead_road_heading_s">前方に%1$s、南方向へ</string>
+    <string name="directions_ahead_road_heading_sw">前方に%1$s、南西方向へ</string>
+    <string name="directions_ahead_road_heading_w">前方に%1$s、西方向へ</string>
+    <string name="directions_ahead_road_heading_nw">前方に%1$s、北西方向へ</string>
     <string name="directions_traveling_n">北へ走行中</string>
     <string name="directions_traveling_ne">北東へ走行中</string>
     <string name="directions_traveling_e">東へ走行中</string>

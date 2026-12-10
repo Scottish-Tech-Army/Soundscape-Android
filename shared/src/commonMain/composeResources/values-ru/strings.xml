@@ -129,6 +129,14 @@
     <string name="directions_name_goes_right">%1$s, поворачивает направо</string>
     <string name="directions_name_continues_ahead">%1$s, продолжается вперёд</string>
     <string name="directions_ahead_road">Впереди %1$s</string>
+    <string name="directions_ahead_road_heading_n">Впереди %1$s, идёте на север</string>
+    <string name="directions_ahead_road_heading_ne">Впереди %1$s, идёте на северо-восток</string>
+    <string name="directions_ahead_road_heading_e">Впереди %1$s, идёте на восток</string>
+    <string name="directions_ahead_road_heading_se">Впереди %1$s, идёте на юго-восток</string>
+    <string name="directions_ahead_road_heading_s">Впереди %1$s, идёте на юг</string>
+    <string name="directions_ahead_road_heading_sw">Впереди %1$s, идёте на юго-запад</string>
+    <string name="directions_ahead_road_heading_w">Впереди %1$s, идёте на запад</string>
+    <string name="directions_ahead_road_heading_nw">Впереди %1$s, идёте на северо-запад</string>
     <string name="directions_near_road_and_settlement">Рядом с %1$s и близко к %2$s</string>
     <string name="directions_traveling_n">Движется на север</string>
     <string name="directions_traveling_ne">Движется на северо-восток</string>

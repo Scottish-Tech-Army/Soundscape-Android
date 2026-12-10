@@ -1238,6 +1238,14 @@
     <string name="directions_name_goes_right">%1$s，右转</string>
     <string name="directions_name_continues_ahead">%1$s，直行</string>
     <string name="directions_ahead_road">前方 %1$s</string>
+    <string name="directions_ahead_road_heading_n">前方 %1$s，向北前行</string>
+    <string name="directions_ahead_road_heading_ne">前方 %1$s，向东北前行</string>
+    <string name="directions_ahead_road_heading_e">前方 %1$s，向东前行</string>
+    <string name="directions_ahead_road_heading_se">前方 %1$s，向东南前行</string>
+    <string name="directions_ahead_road_heading_s">前方 %1$s，向南前行</string>
+    <string name="directions_ahead_road_heading_sw">前方 %1$s，向西南前行</string>
+    <string name="directions_ahead_road_heading_w">前方 %1$s，向西前行</string>
+    <string name="directions_ahead_road_heading_nw">前方 %1$s，向西北前行</string>
     <string name="directions_near_road_and_settlement">靠近%1$s，接近%2$s</string>
     <string name="directions_traveling_n">向北行驶</string>
     <string name="directions_traveling_ne">向东北行驶</string>

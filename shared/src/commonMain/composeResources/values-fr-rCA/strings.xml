@@ -123,6 +123,14 @@
     <string name="directions_name_goes_right">%1$s, à droite</string>
     <string name="directions_name_continues_ahead">%1$s, tout droit</string>
     <string name="directions_ahead_road">Face à vous %1$s</string>
+    <string name="directions_ahead_road_heading_n">Face à vous %1$s, en direction du nord</string>
+    <string name="directions_ahead_road_heading_ne">Face à vous %1$s, en direction du nord-est</string>
+    <string name="directions_ahead_road_heading_e">Face à vous %1$s, en direction de l’est</string>
+    <string name="directions_ahead_road_heading_se">Face à vous %1$s, en direction du sud-est</string>
+    <string name="directions_ahead_road_heading_s">Face à vous %1$s, en direction du sud</string>
+    <string name="directions_ahead_road_heading_sw">Face à vous %1$s, en direction du sud-ouest</string>
+    <string name="directions_ahead_road_heading_w">Face à vous %1$s, en direction de l’ouest</string>
+    <string name="directions_ahead_road_heading_nw">Face à vous %1$s, en direction du nord-ouest</string>
     <string name="directions_traveling_n">Voyageant vers le nord</string>
     <string name="directions_traveling_ne">Voyageant vers le nord-est</string>
     <string name="directions_traveling_e">Se déplaçant vers l’est</string>

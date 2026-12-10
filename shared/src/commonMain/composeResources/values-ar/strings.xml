@@ -923,6 +923,14 @@
     <string name="directions_name_goes_right">%1$s، يتجه يمينًا</string>
     <string name="directions_name_continues_ahead">%1$s، يستمر للأمام</string>
     <string name="directions_ahead_road">للأمام %1$s</string>
+    <string name="directions_ahead_road_heading_n">للأمام %1$s، تسير نحو الشمال</string>
+    <string name="directions_ahead_road_heading_ne">للأمام %1$s، تسير نحو الشمال الشرقي</string>
+    <string name="directions_ahead_road_heading_e">للأمام %1$s، تسير نحو الشرق</string>
+    <string name="directions_ahead_road_heading_se">للأمام %1$s، تسير نحو الجنوب الشرقي</string>
+    <string name="directions_ahead_road_heading_s">للأمام %1$s، تسير نحو الجنوب</string>
+    <string name="directions_ahead_road_heading_sw">للأمام %1$s، تسير نحو الجنوب الغربي</string>
+    <string name="directions_ahead_road_heading_w">للأمام %1$s، تسير نحو الغرب</string>
+    <string name="directions_ahead_road_heading_nw">للأمام %1$s، تسير نحو الشمال الغربي</string>
     <string name="directions_near_road_and_settlement">بالقرب من %1$s وقريبًا من %2$s</string>
     <string name="directions_junction_with_ref">مفرق %1$s</string>
     <string name="directions_junction_with_ref_and_name">مفرق %1$s، %2$s</string>

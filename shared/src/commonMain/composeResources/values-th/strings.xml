@@ -566,6 +566,14 @@
     <string name="directions_name_goes_right">%1$s, ไปทางขวา</string>
     <string name="directions_name_continues_ahead">%1$s, ตรงไปข้างหน้า</string>
     <string name="directions_ahead_road">ข้างหน้า %1$s</string>
+    <string name="directions_ahead_road_heading_n">ข้างหน้า %1$s มุ่งหน้าไปทางทิศเหนือ</string>
+    <string name="directions_ahead_road_heading_ne">ข้างหน้า %1$s มุ่งหน้าไปทางทิศตะวันออกเฉียงเหนือ</string>
+    <string name="directions_ahead_road_heading_e">ข้างหน้า %1$s มุ่งหน้าไปทางทิศตะวันออก</string>
+    <string name="directions_ahead_road_heading_se">ข้างหน้า %1$s มุ่งหน้าไปทางทิศตะวันออกเฉียงใต้</string>
+    <string name="directions_ahead_road_heading_s">ข้างหน้า %1$s มุ่งหน้าไปทางทิศใต้</string>
+    <string name="directions_ahead_road_heading_sw">ข้างหน้า %1$s มุ่งหน้าไปทางทิศตะวันตกเฉียงใต้</string>
+    <string name="directions_ahead_road_heading_w">ข้างหน้า %1$s มุ่งหน้าไปทางทิศตะวันตก</string>
+    <string name="directions_ahead_road_heading_nw">ข้างหน้า %1$s มุ่งหน้าไปทางทิศตะวันตกเฉียงเหนือ</string>
     <string name="directions_near_road_and_settlement">ใกล้ %1$s และใกล้ %2$s</string>
     <string name="directions_junction_with_ref">ทางแยก %1$s</string>
     <string name="directions_junction_with_ref_and_name">ทางแยก %1$s, %2$s</string>

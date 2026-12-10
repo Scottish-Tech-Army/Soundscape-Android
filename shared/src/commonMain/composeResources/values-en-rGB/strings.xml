@@ -123,6 +123,14 @@
     <string name="directions_name_goes_right">%1$s, goes right</string>
     <string name="directions_name_continues_ahead">%1$s, continues ahead</string>
     <string name="directions_ahead_road">Ahead %1$s</string>
+    <string name="directions_ahead_road_heading_n">Ahead %1$s, heading north</string>
+    <string name="directions_ahead_road_heading_ne">Ahead %1$s, heading northeast</string>
+    <string name="directions_ahead_road_heading_e">Ahead %1$s, heading east</string>
+    <string name="directions_ahead_road_heading_se">Ahead %1$s, heading southeast</string>
+    <string name="directions_ahead_road_heading_s">Ahead %1$s, heading south</string>
+    <string name="directions_ahead_road_heading_sw">Ahead %1$s, heading southwest</string>
+    <string name="directions_ahead_road_heading_w">Ahead %1$s, heading west</string>
+    <string name="directions_ahead_road_heading_nw">Ahead %1$s, heading northwest</string>
     <string name="directions_traveling_n">Travelling north</string>
     <string name="directions_traveling_ne">Travelling northeast</string>
     <string name="directions_traveling_e">Travelling east</string>

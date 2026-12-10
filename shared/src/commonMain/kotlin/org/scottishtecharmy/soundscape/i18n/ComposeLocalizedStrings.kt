@@ -117,6 +117,14 @@ import org.scottishtecharmy.soundscape.resources.directions_transit_stop_street_
 import org.scottishtecharmy.soundscape.resources.directions_transit_stop_common_name_bound
 import org.scottishtecharmy.soundscape.resources.directions_transit_stop_with_landmark
 import org.scottishtecharmy.soundscape.resources.directions_ahead_road
+import org.scottishtecharmy.soundscape.resources.directions_ahead_road_heading_n
+import org.scottishtecharmy.soundscape.resources.directions_ahead_road_heading_ne
+import org.scottishtecharmy.soundscape.resources.directions_ahead_road_heading_e
+import org.scottishtecharmy.soundscape.resources.directions_ahead_road_heading_se
+import org.scottishtecharmy.soundscape.resources.directions_ahead_road_heading_s
+import org.scottishtecharmy.soundscape.resources.directions_ahead_road_heading_sw
+import org.scottishtecharmy.soundscape.resources.directions_ahead_road_heading_w
+import org.scottishtecharmy.soundscape.resources.directions_ahead_road_heading_nw
 import org.scottishtecharmy.soundscape.resources.directions_facing_e
 import org.scottishtecharmy.soundscape.resources.directions_facing_n
 import org.scottishtecharmy.soundscape.resources.directions_facing_ne
@@ -310,6 +318,14 @@ class ComposeLocalizedStrings : LocalizedStrings {
             Res.string.directions_name_is_currently_street_address
         StringKey.DirectionsAtPoi -> Res.string.directions_at_poi
         StringKey.DirectionsAheadRoad -> Res.string.directions_ahead_road
+        StringKey.DirectionsAheadRoadHeadingN -> Res.string.directions_ahead_road_heading_n
+        StringKey.DirectionsAheadRoadHeadingNE -> Res.string.directions_ahead_road_heading_ne
+        StringKey.DirectionsAheadRoadHeadingE -> Res.string.directions_ahead_road_heading_e
+        StringKey.DirectionsAheadRoadHeadingSE -> Res.string.directions_ahead_road_heading_se
+        StringKey.DirectionsAheadRoadHeadingS -> Res.string.directions_ahead_road_heading_s
+        StringKey.DirectionsAheadRoadHeadingSW -> Res.string.directions_ahead_road_heading_sw
+        StringKey.DirectionsAheadRoadHeadingW -> Res.string.directions_ahead_road_heading_w
+        StringKey.DirectionsAheadRoadHeadingNW -> Res.string.directions_ahead_road_heading_nw
         StringKey.IntersectionApproachingIntersection -> Res.string.intersection_approaching_intersection
         StringKey.IntersectionApproachingIntersectionDistance -> Res.string.intersection_approaching_intersection_distance
         StringKey.DirectionsNameGoesLeft -> Res.string.directions_name_goes_left

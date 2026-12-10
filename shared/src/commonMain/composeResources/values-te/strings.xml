@@ -1017,6 +1017,14 @@
     <string name="directions_name_goes_right">%1$s, కుడివైపుకు వెళ్తుంది</string>
     <string name="directions_name_continues_ahead">%1$s, ముందుకు కొనసాగుతుంది</string>
     <string name="directions_ahead_road">%1$s ముందు</string>
+    <string name="directions_ahead_road_heading_n">%1$s ముందు, ఉత్తరం వైపు నడుస్తున్నారు</string>
+    <string name="directions_ahead_road_heading_ne">%1$s ముందు, ఈశాన్యం వైపు నడుస్తున్నారు</string>
+    <string name="directions_ahead_road_heading_e">%1$s ముందు, తూర్పు వైపు నడుస్తున్నారు</string>
+    <string name="directions_ahead_road_heading_se">%1$s ముందు, ఆగ్నేయం వైపు నడుస్తున్నారు</string>
+    <string name="directions_ahead_road_heading_s">%1$s ముందు, దక్షిణం వైపు నడుస్తున్నారు</string>
+    <string name="directions_ahead_road_heading_sw">%1$s ముందు, నైరుతి వైపు నడుస్తున్నారు</string>
+    <string name="directions_ahead_road_heading_w">%1$s ముందు, పడమర వైపు నడుస్తున్నారు</string>
+    <string name="directions_ahead_road_heading_nw">%1$s ముందు, వాయువ్యం వైపు నడుస్తున్నారు</string>
     <string name="directions_near_road_and_settlement">%1$s సమీపంలో మరియు %2$sకి దగ్గరలో</string>
     <string name="directions_junction_with_ref">జంక్షన్ %1$s</string>
     <string name="directions_junction_with_ref_and_name">జంక్షన్ %1$s, %2$s</string>

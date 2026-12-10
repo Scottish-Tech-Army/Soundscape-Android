@@ -141,3 +141,22 @@ fun getCompassLabelFacingDirectionAlong(
         }
     }
 }
+
+/**
+ * The walking callout of the road ahead, with the compass direction the user is going along it:
+ * "Ahead Moor Road, heading north". One whole sentence per direction, rather than a direction word
+ * dropped into a template, because many languages inflect the direction ("na północ").
+ */
+fun getAheadRoadHeading(localized: LocalizedStrings?, degrees: Int, roadName: String): String {
+    val key = when (normalizeHeading(degrees)) {
+        in 23..67 -> StringKey.DirectionsAheadRoadHeadingNE
+        in 68..112 -> StringKey.DirectionsAheadRoadHeadingE
+        in 113..157 -> StringKey.DirectionsAheadRoadHeadingSE
+        in 158..202 -> StringKey.DirectionsAheadRoadHeadingS
+        in 203..247 -> StringKey.DirectionsAheadRoadHeadingSW
+        in 248..292 -> StringKey.DirectionsAheadRoadHeadingW
+        in 293..337 -> StringKey.DirectionsAheadRoadHeadingNW
+        else -> StringKey.DirectionsAheadRoadHeadingN
+    }
+    return localized?.get(key, roadName) ?: "Ahead $roadName, heading ${compassWordFallback(degrees)}"
+}

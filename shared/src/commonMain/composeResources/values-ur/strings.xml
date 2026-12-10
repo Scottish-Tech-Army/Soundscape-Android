@@ -1197,6 +1197,14 @@
     <string name="directions_name_goes_right">%1$s، دائیں جاتی ہے</string>
     <string name="directions_name_continues_ahead">%1$s، سیدھی جاری رہتی ہے</string>
     <string name="directions_ahead_road">%1$s آگے</string>
+    <string name="directions_ahead_road_heading_n">%1$s آگے، شمال کی جانب گامزن</string>
+    <string name="directions_ahead_road_heading_ne">%1$s آگے، شمال مشرق کی جانب گامزن</string>
+    <string name="directions_ahead_road_heading_e">%1$s آگے، مشرق کی جانب گامزن</string>
+    <string name="directions_ahead_road_heading_se">%1$s آگے، جنوب مشرق کی جانب گامزن</string>
+    <string name="directions_ahead_road_heading_s">%1$s آگے، جنوب کی جانب گامزن</string>
+    <string name="directions_ahead_road_heading_sw">%1$s آگے، جنوب مغرب کی جانب گامزن</string>
+    <string name="directions_ahead_road_heading_w">%1$s آگے، مغرب کی جانب گامزن</string>
+    <string name="directions_ahead_road_heading_nw">%1$s آگے، شمال مغرب کی جانب گامزن</string>
     <string name="directions_near_road_and_settlement">%1$s کے قریب اور %2$s کے نزدیک</string>
     <string name="directions_junction_with_ref">جنکشن %1$s</string>
     <string name="directions_junction_with_ref_and_name">جنکشن %1$s، %2$s</string>
