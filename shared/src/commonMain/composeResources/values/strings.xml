@@ -2255,6 +2255,50 @@ Please continue to report any problems, however small, through “Contact suppor
     <string name="osm_tobacco">Tobacco Shop</string>
     <!-- OpenStreetMap term e_cigarette. Retail shop selling electronic cigarettes and vaping supplies.-->
     <string name="osm_e_cigarette">Vape Shop</string>
+    <!-- OpenStreetMap term childcare. Nursery or daycare center looking after young children during the day.-->
+    <string name="osm_childcare">Daycare</string>
+    <!-- OpenStreetMap term sports_hall. Indoor hall for sports such as basketball, badminton or gymnastics.-->
+    <string name="osm_sports_hall">Sports Hall</string>
+    <!-- OpenStreetMap term prep_school. School giving extra lessons or exam preparation outside regular school, such as a Japanese juku.-->
+    <string name="osm_prep_school">Tutoring Center</string>
+    <!-- OpenStreetMap term public_bath. Public bathhouse, such as a Japanese sento or onsen, or a Turkish hammam.-->
+    <string name="osm_public_bath">Public Bath</string>
+    <!-- OpenStreetMap term fashion_accessories. Retail shop selling fashion accessories such as handbags, scarves, belts and jewelry.-->
+    <string name="osm_fashion_accessories">Fashion Accessories Shop</string>
+    <!-- OpenStreetMap term mine. Mine where minerals or coal are extracted, working or historic.-->
+    <string name="osm_mine">Mine</string>
+    <!-- OpenStreetMap term pet_grooming. Business that washes, trims and grooms pets.-->
+    <string name="osm_pet_grooming">Pet Groomer</string>
+    <!-- OpenStreetMap term vehicle_inspection. Government-approved station where vehicles are tested for roadworthiness.-->
+    <string name="osm_vehicle_inspection">Vehicle Inspection Center</string>
+    <!-- OpenStreetMap term reception_desk. Reception or front desk where visitors check in, for example at a hospital or campsite.-->
+    <string name="osm_reception_desk">Reception Desk</string>
+    <!-- OpenStreetMap term love_hotel. Short-stay hotel with rooms rented by the hour, common in Japan.-->
+    <string name="osm_love_hotel">Love Hotel</string>
+    <!-- OpenStreetMap term appliance. Retail shop selling household appliances such as washing machines, fridges and ovens.-->
+    <string name="osm_appliance">Appliance Shop</string>
+    <!-- OpenStreetMap term repair. Shop repairing everyday items such as electronics, phones or household goods.-->
+    <string name="osm_repair">Repair Shop</string>
+    <!-- OpenStreetMap term sewing. Retail shop selling sewing supplies such as fabric, thread and sewing machines.-->
+    <string name="osm_sewing">Sewing Shop</string>
+    <!-- OpenStreetMap term post_depot. Postal depot where mail is sorted and from which it is delivered. Not open to the public like a post office.-->
+    <string name="osm_post_depot">Mail Depot</string>
+    <!-- OpenStreetMap term payment_centre. Office where people pay utility and other bills in person.-->
+    <string name="osm_payment_centre">Payment Center</string>
+    <!-- OpenStreetMap term karaoke_box. Karaoke venue with private rooms rented by the hour.-->
+    <string name="osm_karaoke_box">Karaoke</string>
+    <!-- OpenStreetMap term party. Retail shop selling party supplies such as balloons, decorations and costumes.-->
+    <string name="osm_party">Party Supply Shop</string>
+    <!-- OpenStreetMap term motorcycle_repair. Garage repairing and servicing motorcycles.-->
+    <string name="osm_motorcycle_repair">Motorcycle Repair</string>
+    <!-- OpenStreetMap term tiles. Retail shop selling wall and floor tiles.-->
+    <string name="osm_tiles">Tile Shop</string>
+    <!-- OpenStreetMap term flooring. Retail shop selling flooring such as carpet, laminate and wood floors.-->
+    <string name="osm_flooring">Flooring Shop</string>
+    <!-- OpenStreetMap term money_transfer. Business for sending money to other people, often abroad.-->
+    <string name="osm_money_transfer">Money Transfer</string>
+    <!-- OpenStreetMap term tool_hire. Business renting out tools and equipment.-->
+    <string name="osm_tool_hire">Tool Rental</string>
     <!-- OpenStreetMap term video. Retail store renting or selling videos and DVDs.-->
     <string name="osm_video">Video Shop</string>
     <!-- OpenStreetMap term car_repair. Garage offering vehicle repair and maintenance services.-->
