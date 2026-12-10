@@ -2254,7 +2254,7 @@ Please continue to report any problems, however small, through “Contact suppor
     <!-- OpenStreetMap term tobacco. Retail shop selling tobacco products.-->
     <string name="osm_tobacco">Tobacco Shop</string>
     <!-- OpenStreetMap term e_cigarette. Retail shop selling electronic cigarettes and vaping supplies.-->
-    <string name="osm_e_cigarette">E-Cigarette Shop</string>
+    <string name="osm_e_cigarette">Vape Shop</string>
     <!-- OpenStreetMap term video. Retail store renting or selling videos and DVDs.-->
     <string name="osm_video">Video Shop</string>
     <!-- OpenStreetMap term car_repair. Garage offering vehicle repair and maintenance services.-->

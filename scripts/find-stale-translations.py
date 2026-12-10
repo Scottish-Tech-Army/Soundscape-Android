@@ -246,10 +246,13 @@ def main() -> int:
         if len(wanted) != 1:
             sys.exit("--acknowledge needs exactly one --lang")
         lang = wanted[0]
+        # The working-tree English, so that a change to it can be acknowledged before it's
+        # committed - the translate skill reads the working tree, and the two go in one commit
+        english = read_worktree(ENGLISH)
         for key in args.acknowledge:
-            if key not in english_now:
+            if key not in english:
                 sys.exit(f"No English string {key}")
-            acks.setdefault(lang, {})[key] = fingerprint(english_now[key])
+            acks.setdefault(lang, {})[key] = fingerprint(english[key])
         ACK_FILE.write_text(json.dumps(acks, indent=1, sort_keys=True, ensure_ascii=False) + "\n")
         print(f"Acknowledged {len(args.acknowledge)} string(s) for {lang} in {ACK_FILE.relative_to(REPO)}")
         return 0

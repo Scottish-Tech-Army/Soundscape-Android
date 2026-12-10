@@ -1491,7 +1491,13 @@ open class GridState(
         featureCollections[TreeId.SETTLEMENT_HAMLET.id] = category ?: FeatureCollection()
 
         // Create a merged collection of places and landmarks, as used by whatsAroundMe and aheadOfMe
-        featureCollections[TreeId.PLACES_AND_LANDMARKS.id] += featureCollections[TreeId.PLACE_POIS.id]
+        // and to name the paths leading to them. Unnamed farmyards are left out of it - see
+        // MvtFeature.isUnnamedFarmyard.
+        featureCollections[TreeId.PLACES_AND_LANDMARKS.id] += FeatureCollection().apply {
+            for (feature in featureCollections[TreeId.PLACE_POIS.id].features) {
+                if (!(feature as MvtFeature).isUnnamedFarmyard()) addFeature(feature)
+            }
+        }
         featureCollections[TreeId.PLACES_AND_LANDMARKS.id] += featureCollections[TreeId.LANDMARK_POIS.id]
 
         featureCollections[TreeId.SELECTED_SUPER_CATEGORIES.id] =

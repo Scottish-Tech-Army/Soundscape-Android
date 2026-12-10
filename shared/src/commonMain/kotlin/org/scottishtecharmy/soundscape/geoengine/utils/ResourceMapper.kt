@@ -1134,6 +1134,8 @@ class ResourceMapper {
                 put("american_football", Res.string.osm_american_football)
                 put("travel_agency", Res.string.osm_travel_agency)
                 put("tobacco", Res.string.osm_tobacco)
+                // The tiles' class is OSM's own shop=e-cigarette, with a hyphen
+                put("e-cigarette", Res.string.osm_e_cigarette)
                 put("e_cigarette", Res.string.osm_e_cigarette)
                 put("video", Res.string.osm_video)
                 put("car_repair", Res.string.osm_car_repair)
@@ -1261,6 +1263,8 @@ class ResourceMapper {
                 put("music_school", Res.string.osm_music_school)
                 put("bar", Res.string.osm_bar)
                 put("farm", Res.string.osm_farm)
+                // landuse=farmyard, the farm buildings and the yard around them
+                put("farmyard", Res.string.osm_farm)
                 put("bicycle", Res.string.osm_bicycle)
                 put("tailor", Res.string.osm_tailor)
                 put("locksmith", Res.string.osm_locksmith)
