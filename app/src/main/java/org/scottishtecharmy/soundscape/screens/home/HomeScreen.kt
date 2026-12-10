@@ -291,10 +291,13 @@ fun HomeScreen(
             },
             // Marker / route persistence callbacks used by EDIT_MARKER and
             // ROUTE_DETAILS in the shared graph.
-            onSaveMarker = { desc ->
+            onSaveMarker = { desc, onResult ->
                 callbackScope.launch {
-                    org.scottishtecharmy.soundscape.database.saveMarker(desc, routeDao)
-                    audioTour.onMarkerCreateDone()
+                    val saved = runCatching {
+                        org.scottishtecharmy.soundscape.database.saveMarker(desc, routeDao)
+                    }.isSuccess
+                    if (saved) audioTour.onMarkerCreateDone()
+                    onResult(saved)
                 }
             },
             onDeleteMarker = { markerId ->

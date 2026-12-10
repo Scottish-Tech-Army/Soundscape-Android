@@ -69,6 +69,7 @@
     <string name="user_activity_save_marker_title">Tallenna merkitsin</string>
     <string name="routes_title">Reitit</string>
     <string name="routes_action_deleted">Reitti poistettu</string>
+    <string name="routes_action_created">Reitti luotu</string>
     <string name="routes_no_routes_title">Reittien käytön aloittaminen</string>
     <string name="routes_no_routes_hint_1">Luo reitti itsellesi tai jollekulle toiselle. Käytä näytön oikeassa yläkulmassa olevaa ”Uusi”-painiketta ja lisää sitten joukko merkitsimiä reittipisteiksi, niin reitti muodostuu.</string>
     <string name="routes_no_routes_hint_2">Kun kuljet reittiäsi, Soundscape ilmoittaa jokaisesta reittipisteestä, kun saavut sille. Tämän jälkeen äänimajakka siirtyy automaattisesti seuraavaan reittipisteeseen.</string>

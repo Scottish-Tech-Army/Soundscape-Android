@@ -117,6 +117,7 @@
     <string name="user_activity_save_marker_title">Запази маркер</string>
     <string name="routes_title">Маршрути</string>
     <string name="routes_action_deleted">Маршрутът е изтрит</string>
+    <string name="routes_action_created">Маршрутът е създаден</string>
     <string name="routes_no_routes_title">Първи стъпки с маршрутите</string>
     <string name="routes_no_routes_hint_1">Създайте маршрут за себе си или за някой друг. Използвайте бутона „Нов“ в горния десен ъгъл на екрана, след което добавете набор от маркери като пътни точки, за да изградите маршрута.</string>
     <string name="routes_no_routes_hint_2">Докато вървите по маршрута си, Soundscape ще съобщава всяка пътна точка при пристигането Ви. След това аудио маякът автоматично ще се премести към следващата пътна точка.</string>

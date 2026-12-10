@@ -117,6 +117,7 @@
     <string name="user_activity_save_marker_title">Shrani oznako</string>
     <string name="routes_title">Poti</string>
     <string name="routes_action_deleted">Pot izbrisana</string>
+    <string name="routes_action_created">Pot ustvarjena</string>
     <string name="routes_no_routes_title">Prvi koraki s potmi</string>
     <string name="routes_no_routes_hint_1">Ustvarite pot zase ali za nekoga drugega. Uporabite gumb »Nova« v zgornjem desnem kotu zaslona, nato dodajte niz oznak kot točke poti in tako sestavite pot.</string>
     <string name="routes_no_routes_hint_2">Ko hodite po svoji poti, bo Soundscape napovedal vsako točko poti, ko boste prispeli. Zvočni svetilnik se nato samodejno premakne na naslednjo točko poti.</string>

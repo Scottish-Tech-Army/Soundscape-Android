@@ -69,6 +69,7 @@
     <string name="user_activity_save_marker_title">Lagre markør</string>
     <string name="routes_title">Ruter</string>
     <string name="routes_action_deleted">Ruten er slettet</string>
+    <string name="routes_action_created">Ruten er opprettet</string>
     <string name="routes_no_routes_title">Kom i gang med ruter</string>
     <string name="routes_no_routes_hint_1">Opprett en rute for deg selv eller for noen andre. Bruk knappen «Ny» øverst til høyre på skjermen, og legg deretter til et sett med markører som veipunkter for å bygge opp ruten.</string>
     <string name="routes_no_routes_hint_2">Mens du går ruten din, kunngjør Soundscape hvert veipunkt når du kommer frem. Lydsignalet flytter seg deretter automatisk til neste veipunkt.</string>

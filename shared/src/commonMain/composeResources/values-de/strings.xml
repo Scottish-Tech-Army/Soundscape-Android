@@ -69,6 +69,7 @@
     <string name="user_activity_save_marker_title">Markierung speichern</string>
     <string name="routes_title">Routen</string>
     <string name="routes_action_deleted">Route gelöscht</string>
+    <string name="routes_action_created">Route erstellt</string>
     <string name="routes_no_routes_title">Erste Schritte mit Routen</string>
     <string name="routes_no_routes_hint_1">Erstellen Sie eine Route für sich selbst oder für jemand anderen. Verwenden Sie die Schaltfläche „Neu“ oben rechts auf dem Bildschirm und fügen Sie dann eine Reihe von Markierungen als Wegpunkte hinzu, um die Route aufzubauen.</string>
     <string name="routes_no_routes_hint_2">Während Sie Ihrer Route folgen, kündigt Soundscape jeden Wegpunkt an, sobald Sie ihn erreichen. Das Audiobeacon wechselt dann automatisch zum nächsten Wegpunkt.</string>

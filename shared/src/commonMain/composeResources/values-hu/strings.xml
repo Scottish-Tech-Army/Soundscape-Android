@@ -847,6 +847,7 @@
     <string name="user_activity_save_marker_title">Jelölő mentése</string>
     <string name="routes_title">Útvonalak</string>
     <string name="routes_action_deleted">Útvonal törölve</string>
+    <string name="routes_action_created">Útvonal létrehozva</string>
     <string name="routes_no_routes_title">Első lépések az útvonalakkal</string>
     <string name="routes_no_routes_hint_1">Hozzon létre egy útvonalat saját magának vagy másnak. Használja a képernyő jobb felső sarkában lévő „Új” gombot, majd adjon hozzá jelölőket útvonalpontként, így épül fel az útvonal.</string>
     <string name="routes_no_routes_hint_2">Ahogy végigjárja az útvonalát, a Soundscape minden útvonalpontot bemond, amikor odaér. Az irányjelző hang ezután automatikusan a következő útvonalpontra vált.</string>

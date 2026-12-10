@@ -142,6 +142,7 @@
     <string name="user_activity_save_marker_title">ਮਾਰਕਰ ਸੇਵ ਕਰੋ</string>
     <string name="routes_title">ਰੂਟ</string>
     <string name="routes_action_deleted">ਰੂਟ ਮਿਟਾਇਆ ਗਿਆ</string>
+    <string name="routes_action_created">ਰੂਟ ਬਣਾਇਆ ਗਿਆ</string>
     <string name="routes_no_routes_title">ਰੂਟਾਂ ਨਾਲ ਸ਼ੁਰੂਆਤ</string>
     <string name="routes_no_routes_hint_1">ਆਪਣੇ ਲਈ ਜਾਂ ਕਿਸੇ ਹੋਰ ਲਈ ਰੂਟ ਬਣਾਓ। ਸਕ੍ਰੀਨ ਦੇ ਉੱਪਰ ਸੱਜੇ ਕੋਨੇ ਵਿੱਚ “ਨਵਾਂ” ਬਟਨ ਵਰਤੋ, ਫਿਰ ਰੂਟ ਬਣਾਉਣ ਲਈ ਕੁਝ ਮਾਰਕਰਾਂ ਨੂੰ ਮਾਰਗ ਬਿੰਦੂਆਂ ਵਜੋਂ ਜੋੜੋ।</string>
     <string name="routes_no_routes_hint_2">ਜਦੋਂ ਤੁਸੀਂ ਆਪਣੇ ਰੂਟ 'ਤੇ ਤੁਰਦੇ ਹੋ, ਤਾਂ ਹਰ ਮਾਰਗ ਬਿੰਦੂ 'ਤੇ ਪਹੁੰਚਣ 'ਤੇ Soundscape ਉਸ ਦੀ ਘੋਸ਼ਣਾ ਕਰੇਗਾ। ਫਿਰ ਆਡੀਓ ਬੀਕਨ ਆਪਣੇ ਆਪ ਅਗਲੇ ਮਾਰਗ ਬਿੰਦੂ 'ਤੇ ਚਲਾ ਜਾਵੇਗਾ।</string>

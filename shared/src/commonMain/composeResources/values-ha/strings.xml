@@ -295,6 +295,7 @@
     <string name="user_activity_save_marker_title">Ajiye Alama</string>
     <string name="routes_title">Tafarkuna</string>
     <string name="routes_action_deleted">An share tafarki</string>
+    <string name="routes_action_created">An ƙirƙiri tafarki</string>
     <string name="routes_no_routes_title">Fara Amfani da Tafarkuna</string>
     <string name="routes_no_routes_hint_1">Ƙirƙiri tafarki don kanka ko don wani. Yi amfani da maɓallin “Sabo” da ke a saman dama na allo, sannan ka ƙara jerin alamomi a matsayin matsayai domin gina tafarkin.</string>
     <string name="routes_no_routes_hint_2">Yayin da kake tafiya a tafarkinka, Soundscape zai sanar da kowane matsayi idan ka isa gare shi. Sannan siginar sauti za ta koma matsayi na gaba kai tsaye.</string>

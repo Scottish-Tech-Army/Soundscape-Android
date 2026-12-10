@@ -69,6 +69,7 @@
     <string name="user_activity_save_marker_title">マーカーを保存</string>
     <string name="routes_title">ルート</string>
     <string name="routes_action_deleted">ルート削除済み</string>
+    <string name="routes_action_created">ルートを作成しました</string>
     <string name="routes_no_routes_title">ルートの使い方</string>
     <string name="routes_no_routes_hint_1">自分自身のため、または誰かのためにルートを作成できます。画面右上の「新規」ボタンを使用し、マーカーのセットをウェイポイントとして追加して、ルートを組み立ててください。</string>
     <string name="routes_no_routes_hint_2">ルートを歩いていると、各ウェイポイントに到着するたびに Soundscape が読み上げます。その後、音声ビーコンは自動的に次のウェイポイントへ移動します。</string>

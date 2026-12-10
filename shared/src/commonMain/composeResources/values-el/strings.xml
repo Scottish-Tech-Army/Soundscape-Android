@@ -69,6 +69,7 @@
     <string name="user_activity_save_marker_title">Αποθήκευση δείκτη</string>
     <string name="routes_title">Διαδρομές</string>
     <string name="routes_action_deleted">Η διαδρομή διαγράφηκε</string>
+    <string name="routes_action_created">Η διαδρομή δημιουργήθηκε</string>
     <string name="routes_no_routes_title">Ξεκινώντας με τις διαδρομές</string>
     <string name="routes_no_routes_hint_1">Δημιουργήστε μια διαδρομή για τον εαυτό σας ή για κάποιον άλλο. Χρησιμοποιήστε το κουμπί «Νέο» στην πάνω δεξιά γωνία της οθόνης και, στη συνέχεια, προσθέστε ένα σύνολο δεικτών ως σημεία πορείας για να συνθέσετε τη διαδρομή.</string>
     <string name="routes_no_routes_hint_2">Καθώς περπατάτε τη διαδρομή σας, το Soundscape θα ανακοινώνει κάθε σημείο πορείας μόλις φτάνετε σε αυτό. Στη συνέχεια, το ηχητικό σήμα θα μετακινείται αυτόματα στο επόμενο σημείο πορείας.</string>

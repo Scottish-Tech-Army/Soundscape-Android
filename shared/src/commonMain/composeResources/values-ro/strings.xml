@@ -96,6 +96,7 @@
     <string name="user_activity_save_marker_title">Salvează marcaj</string>
     <string name="routes_title">Rute</string>
     <string name="routes_action_deleted">Rută ștearsă</string>
+    <string name="routes_action_created">Rută creată</string>
     <string name="routes_no_routes_title">Primii pași cu rutele</string>
     <string name="routes_no_routes_hint_1">Creează o rută pentru tine sau pentru altcineva. Folosește butonul „Nou” din colțul din dreapta sus al ecranului, apoi adaugă un set de marcaje ca puncte de traseu pentru a construi ruta.</string>
     <string name="routes_no_routes_hint_2">Pe măsură ce parcurgi ruta, Soundscape va anunța fiecare punct de traseu când ajungi la el. Apoi baliza audio va trece automat la următorul punct de traseu.</string>

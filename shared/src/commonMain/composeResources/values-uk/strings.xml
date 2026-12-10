@@ -76,6 +76,7 @@
     <string name="user_activity_save_marker_title">Зберегти мітку</string>
     <string name="routes_title">Маршрути</string>
     <string name="routes_action_deleted">Маршрут видалено</string>
+    <string name="routes_action_created">Маршрут створено</string>
     <string name="routes_no_routes_title">Почніть зі створення маршрутів</string>
     <string name="routes_no_routes_hint_1">Створіть маршрут для себе чи для когось іншого. Натисніть кнопку «Створити» у верхньому правому куті екрана, а потім додавайте мітки як зупинки, щоб скласти маршрут.</string>
     <string name="routes_no_routes_hint_2">Коли ви йдете своїм маршрутом, Soundscape повідомлятиме вас про прибуття до кожної зупинки. Після цього звуковий маячок автоматично переміститься до наступної зупинки.</string>

@@ -286,7 +286,7 @@ class AddAndEditRouteViewModelTest {
         testDispatcher.scheduler.advanceUntilIdle()
 
         assertTrue(vm.uiState.value.doneActionCompleted)
-        assertEquals(ActionType.UPDATE, vm.uiState.value.actionType)
+        assertEquals(ActionType.CREATE, vm.uiState.value.actionType)
         assertEquals(1, dao.routesFlow.value.size)
         assertEquals("New route", dao.routesFlow.value[0].name)
         assertEquals(1, dao.markersFlow.value.size)

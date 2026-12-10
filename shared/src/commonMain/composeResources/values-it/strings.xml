@@ -69,6 +69,7 @@
     <string name="user_activity_save_marker_title">Salva indicatore</string>
     <string name="routes_title">Percorsi</string>
     <string name="routes_action_deleted">Percorso eliminato</string>
+    <string name="routes_action_created">Percorso creato</string>
     <string name="routes_no_routes_title">Introduzione ai percorsi</string>
     <string name="routes_no_routes_hint_1">Crea un percorso per te o per qualcun altro. Usa il pulsante «Nuovo» nell'angolo in alto a destra dello schermo, poi aggiungi una serie di indicatori come waypoint per comporre il percorso.</string>
     <string name="routes_no_routes_hint_2">Mentre percorri il tuo percorso, Soundscape annuncia ogni waypoint quando lo raggiungi. L'audiofaro passa poi automaticamente al waypoint successivo.</string>

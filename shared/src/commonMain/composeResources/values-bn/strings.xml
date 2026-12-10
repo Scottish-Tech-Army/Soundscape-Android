@@ -1140,6 +1140,7 @@
     <string name="user_activity_save_marker_title">মার্কার সংরক্ষণ করুন</string>
     <string name="routes_title">রুট</string>
     <string name="routes_action_deleted">রুট মুছে ফেলা হয়েছে</string>
+    <string name="routes_action_created">রুট তৈরি করা হয়েছে</string>
     <string name="routes_no_routes_title">রুট দিয়ে শুরু করা</string>
     <string name="routes_no_routes_hint_1">নিজের জন্য বা অন্য কারো জন্য একটি রুট তৈরি করুন। স্ক্রিনের উপরের ডান কোণে থাকা “নতুন” বোতাম ব্যবহার করুন, তারপর রুটটি গড়ে তুলতে মার্কারের একটি সেট ওয়েপয়েন্ট হিসেবে যোগ করুন।</string>
     <string name="routes_no_routes_hint_2">আপনি যখন আপনার রুট ধরে হাঁটবেন, প্রতিটি ওয়েপয়েন্টে পৌঁছানোর সময় Soundscape সেটি ঘোষণা করবে। এরপর অডিও বীকন স্বয়ংক্রিয়ভাবে পরবর্তী ওয়েপয়েন্টে চলে যাবে।</string>

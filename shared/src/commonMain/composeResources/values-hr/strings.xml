@@ -848,6 +848,7 @@
     <string name="user_activity_save_marker_title">Spremi oznaku</string>
     <string name="routes_title">Rute</string>
     <string name="routes_action_deleted">Ruta izbrisana</string>
+    <string name="routes_action_created">Ruta izrađena</string>
     <string name="routes_no_routes_title">Početak rada s rutama</string>
     <string name="routes_no_routes_hint_1">Izradite rutu za sebe ili za nekog drugog. Upotrijebite gumb „Nova” u gornjem desnom kutu zaslona, a zatim dodajte skup oznaka kao putne točke kako biste sastavili rutu.</string>
     <string name="routes_no_routes_hint_2">Dok hodate svojom rutom, Soundscape će najaviti svaku putnu točku kada do nje dođete. Zvučni svjetionik zatim automatski prelazi na sljedeću putnu točku.</string>

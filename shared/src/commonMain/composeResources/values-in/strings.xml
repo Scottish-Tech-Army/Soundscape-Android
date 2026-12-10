@@ -904,6 +904,7 @@ Silakan terus laporkan masalah apa pun, sekecil apa pun itu, melalui “Hubungi 
     <string name="user_activity_save_marker_title">Simpan Penanda</string>
     <string name="routes_title">Rute</string>
     <string name="routes_action_deleted">Rute dihapus</string>
+    <string name="routes_action_created">Rute dibuat</string>
     <string name="routes_no_routes_title">Memulai dengan Rute</string>
     <string name="routes_no_routes_hint_1">Buat rute untuk diri Anda sendiri atau untuk orang lain. Gunakan tombol “Baru” di pojok kanan atas layar, lalu tambahkan sekumpulan penanda sebagai titik rute untuk menyusun rute tersebut.</string>
     <string name="routes_no_routes_hint_2">Saat Anda menyusuri rute Anda, Soundscape akan mengumumkan setiap titik rute ketika Anda tiba. Suar Audio kemudian otomatis berpindah ke titik rute berikutnya.</string>

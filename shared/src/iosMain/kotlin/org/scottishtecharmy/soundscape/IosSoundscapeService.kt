@@ -8,6 +8,7 @@ import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
 import org.jetbrains.compose.resources.getString
 import org.scottishtecharmy.soundscape.actions.ActionResult
 import org.scottishtecharmy.soundscape.actions.SoundscapeAction
@@ -738,18 +739,22 @@ class IosSoundscapeService : GeoEngineListener, MediaControllableService, Servic
 
     // --- Markers ---
 
-    fun saveMarker(locationDescription: LocationDescription) {
+    /** Save a marker, then call [onResult] on the main thread with whether it was written. */
+    fun saveMarker(locationDescription: LocationDescription, onResult: (Boolean) -> Unit = {}) {
         scope.launch {
-            try {
+            val saved = try {
                 org.scottishtecharmy.soundscape.database.saveMarker(locationDescription, routeDao)
                 markersOrRoutesChanged()
                 audioEngine.createEarcon(
                     "file:///android_asset/Sounds/sense_poi.wav",
                     org.scottishtecharmy.soundscape.audio.AudioType.STANDARD
                 )
+                true
             } catch (e: Exception) {
                 logger.e(e) { "Failed to save marker" }
+                false
             }
+            withContext(Dispatchers.Main) { onResult(saved) }
         }
     }
 

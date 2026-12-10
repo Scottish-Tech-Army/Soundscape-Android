@@ -70,7 +70,7 @@ import org.scottishtecharmy.soundscape.resources.route_detail_edit_remove_waypoi
 import org.scottishtecharmy.soundscape.resources.route_detail_edit_waypoints_button
 import org.scottishtecharmy.soundscape.resources.route_name_description_hint
 import org.scottishtecharmy.soundscape.resources.route_update_success_title
-import org.scottishtecharmy.soundscape.resources.routes_action_deleted
+import org.scottishtecharmy.soundscape.resources.routes_action_created
 import org.scottishtecharmy.soundscape.resources.settings_reset_dialog_title
 import org.scottishtecharmy.soundscape.resources.ui_continue
 import org.scottishtecharmy.soundscape.resources.waypoint_title
@@ -145,15 +145,18 @@ fun SharedAddAndEditRouteScreen(
             val actionType = uiState.actionType
             holder.resetDoneActionState()
             when (actionType) {
+                ActionType.CREATE -> {
+                    onShowSuccess(getString(Res.string.routes_action_created))
+                    onSaveComplete()
+                }
+
                 ActionType.UPDATE -> {
                     onShowSuccess(getString(Res.string.route_update_success_title))
                     onSaveComplete()
                 }
 
-                ActionType.DELETE -> {
-                    onShowSuccess(getString(Res.string.routes_action_deleted))
-                    onDeleteComplete()
-                }
+                // Deleting is silent, as deleting a marker is.
+                ActionType.DELETE -> onDeleteComplete()
 
                 else -> Unit
             }

@@ -96,6 +96,7 @@
     <string name="user_activity_save_marker_title">保存标记点</string>
     <string name="routes_title">路线</string>
     <string name="routes_action_deleted">路线已删除</string>
+    <string name="routes_action_created">路线已创建</string>
     <string name="routes_no_routes_title">开始使用路线</string>
     <string name="routes_no_routes_hint_1">为自己或他人创建路线。使用屏幕右上角的“新建”按钮，然后将标记点添加为航点即可构成路线。</string>
     <string name="routes_no_routes_hint_2">当您沿路线行走时，每到达一个航点，Soundscape 都会提示您。随后音频信标会自动前进到下一个航点。</string>

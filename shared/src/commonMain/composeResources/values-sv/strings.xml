@@ -69,6 +69,7 @@
     <string name="user_activity_save_marker_title">Spara platsmarkör</string>
     <string name="routes_title">Rutter</string>
     <string name="routes_action_deleted">Rutten har tagits bort</string>
+    <string name="routes_action_created">Rutten har skapats</string>
     <string name="routes_no_routes_title">Kom i gång med rutter</string>
     <string name="routes_no_routes_hint_1">Skapa en rutt åt dig själv eller åt någon annan. Använd knappen ”Ny” uppe till höger på skärmen och lägg sedan till en uppsättning platsmarkörer som brytpunkter för att bygga upp rutten.</string>
     <string name="routes_no_routes_hint_2">När du går din rutt läser Soundscape upp varje brytpunkt när du kommer fram. Ljudfyren flyttas sedan automatiskt till nästa brytpunkt.</string>
