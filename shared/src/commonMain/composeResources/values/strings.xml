@@ -2299,6 +2299,34 @@ Please continue to report any problems, however small, through “Contact suppor
     <string name="osm_money_transfer">Money Transfer</string>
     <!-- OpenStreetMap term tool_hire. Business renting out tools and equipment.-->
     <string name="osm_tool_hire">Tool Rental</string>
+    <!-- OpenStreetMap term cannabis. Retail store selling cannabis and cannabis products.-->
+    <string name="osm_cannabis">Cannabis Shop</string>
+    <!-- OpenStreetMap term indoor_play. Indoor play center for young children, with padded climbing frames, ball pits and slides.-->
+    <string name="osm_indoor_play">Indoor Playground</string>
+    <!-- OpenStreetMap term escape_game. Venue where groups solve puzzles to escape from a themed room within a time limit.-->
+    <string name="osm_escape_game">Escape Room</string>
+    <!-- OpenStreetMap term resort. Holiday resort, a place offering lodging and leisure facilities for vacations.-->
+    <string name="osm_resort">Resort</string>
+    <!-- OpenStreetMap term folly. Historic ornamental building, such as a mock tower or ruin, built for decoration rather than use.-->
+    <string name="osm_folly">Folly</string>
+    <!-- OpenStreetMap term agrarian. Retail store selling supplies for farmers, such as seed, animal feed and tools.-->
+    <string name="osm_agrarian">Farm Supply Shop</string>
+    <!-- OpenStreetMap term hairdresser_supply. Retail store selling hair and beauty supplies to hairdressers and the public.-->
+    <string name="osm_hairdresser_supply">Salon Supply Shop</string>
+    <!-- OpenStreetMap term doors. Retail store selling doors, and often windows.-->
+    <string name="osm_doors">Door Shop</string>
+    <!-- OpenStreetMap term collector. Retail store selling collectibles, such as coins, stamps or trading cards.-->
+    <string name="osm_collector">Collectibles Shop</string>
+    <!-- OpenStreetMap term catalogue. Retail store where goods are chosen from a catalog and collected at a counter.-->
+    <string name="osm_catalogue">Catalog Showroom</string>
+    <!-- OpenStreetMap term rice. Retail store selling rice.-->
+    <string name="osm_rice">Rice Shop</string>
+    <!-- OpenStreetMap term outpost. Place where online orders are collected, run by the online store.-->
+    <string name="osm_outpost">Pickup Point</string>
+    <!-- OpenStreetMap term exhibition_centre. Large building or venue for exhibitions and trade fairs.-->
+    <string name="osm_exhibition_centre">Exhibition Center</string>
+    <!-- OpenStreetMap term training. Place offering training courses, such as adult education or job skills, rather than a school.-->
+    <string name="osm_training">Training Center</string>
     <!-- OpenStreetMap term video. Retail store renting or selling videos and DVDs.-->
     <string name="osm_video">Video Shop</string>
     <!-- OpenStreetMap term car_repair. Garage offering vehicle repair and maintenance services.-->

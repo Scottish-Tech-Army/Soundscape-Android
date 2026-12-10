@@ -257,6 +257,20 @@ import org.scottishtecharmy.soundscape.resources.osm_tiles
 import org.scottishtecharmy.soundscape.resources.osm_flooring
 import org.scottishtecharmy.soundscape.resources.osm_money_transfer
 import org.scottishtecharmy.soundscape.resources.osm_tool_hire
+import org.scottishtecharmy.soundscape.resources.osm_cannabis
+import org.scottishtecharmy.soundscape.resources.osm_indoor_play
+import org.scottishtecharmy.soundscape.resources.osm_escape_game
+import org.scottishtecharmy.soundscape.resources.osm_resort
+import org.scottishtecharmy.soundscape.resources.osm_folly
+import org.scottishtecharmy.soundscape.resources.osm_agrarian
+import org.scottishtecharmy.soundscape.resources.osm_hairdresser_supply
+import org.scottishtecharmy.soundscape.resources.osm_doors
+import org.scottishtecharmy.soundscape.resources.osm_collector
+import org.scottishtecharmy.soundscape.resources.osm_catalogue
+import org.scottishtecharmy.soundscape.resources.osm_rice
+import org.scottishtecharmy.soundscape.resources.osm_outpost
+import org.scottishtecharmy.soundscape.resources.osm_exhibition_centre
+import org.scottishtecharmy.soundscape.resources.osm_training
 import org.scottishtecharmy.soundscape.resources.osm_embassy
 import org.scottishtecharmy.soundscape.resources.osm_employment_agency
 import org.scottishtecharmy.soundscape.resources.osm_energy
@@ -1185,6 +1199,24 @@ class ResourceMapper {
                 put("flooring", Res.string.osm_flooring)
                 put("money_transfer", Res.string.osm_money_transfer)
                 put("tool_hire", Res.string.osm_tool_hire)
+                put("cannabis", Res.string.osm_cannabis)
+                put("indoor_play", Res.string.osm_indoor_play)
+                put("bowling_alley", Res.string.osm_10pin)
+                put("escape_game", Res.string.osm_escape_game)
+                put("resort", Res.string.osm_resort)
+                put("folly", Res.string.osm_folly)
+                put("agrarian", Res.string.osm_agrarian)
+                put("hairdresser_supply", Res.string.osm_hairdresser_supply)
+                put("doors", Res.string.osm_doors)
+                put("collector", Res.string.osm_collector)
+                put("catalogue", Res.string.osm_catalogue)
+                put("rice", Res.string.osm_rice)
+                put("outpost", Res.string.osm_outpost)
+                put("exhibition_centre", Res.string.osm_exhibition_centre)
+                put("training", Res.string.osm_training)
+                put("dancing_school", Res.string.osm_dance)
+                put("printing", Res.string.osm_copyshop)
+                put("social_club", Res.string.osm_social_centre)
                 put("video", Res.string.osm_video)
                 put("car_repair", Res.string.osm_car_repair)
                 put("hifi", Res.string.osm_hifi)
