@@ -194,6 +194,14 @@
     <string name="directions_name_goes_right">%1$s, va cap a la dreta</string>
     <string name="directions_name_continues_ahead">%1$s, continua endavant</string>
     <string name="directions_ahead_road">Endavant %1$s</string>
+    <string name="directions_ahead_road_heading_n">Endavant %1$s, caminant cap al nord</string>
+    <string name="directions_ahead_road_heading_ne">Endavant %1$s, caminant cap al nord-est</string>
+    <string name="directions_ahead_road_heading_e">Endavant %1$s, caminant cap a l'est</string>
+    <string name="directions_ahead_road_heading_se">Endavant %1$s, caminant cap al sud-est</string>
+    <string name="directions_ahead_road_heading_s">Endavant %1$s, caminant cap al sud</string>
+    <string name="directions_ahead_road_heading_sw">Endavant %1$s, caminant cap al sud-oest</string>
+    <string name="directions_ahead_road_heading_w">Endavant %1$s, caminant cap a l'oest</string>
+    <string name="directions_ahead_road_heading_nw">Endavant %1$s, caminant cap al nord-oest</string>
     <string name="directions_near_road_and_settlement">Prop de %1$s i a prop de %2$s</string>
     <string name="directions_junction_with_ref">la sortida %1$s</string>
     <string name="directions_junction_with_ref_and_name">la sortida %1$s, %2$s</string>

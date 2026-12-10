@@ -123,6 +123,14 @@
     <string name="directions_name_goes_right">%1$s, a la derecha</string>
     <string name="directions_name_continues_ahead">%1$s, continúa hacia adelante</string>
     <string name="directions_ahead_road">Adelante %1$s</string>
+    <string name="directions_ahead_road_heading_n">Adelante %1$s, caminando hacia el norte</string>
+    <string name="directions_ahead_road_heading_ne">Adelante %1$s, caminando hacia el nordeste</string>
+    <string name="directions_ahead_road_heading_e">Adelante %1$s, caminando hacia el este</string>
+    <string name="directions_ahead_road_heading_se">Adelante %1$s, caminando hacia el sudeste</string>
+    <string name="directions_ahead_road_heading_s">Adelante %1$s, caminando hacia el sur</string>
+    <string name="directions_ahead_road_heading_sw">Adelante %1$s, caminando hacia el suroeste</string>
+    <string name="directions_ahead_road_heading_w">Adelante %1$s, caminando hacia el oeste</string>
+    <string name="directions_ahead_road_heading_nw">Adelante %1$s, caminando hacia el noroeste</string>
     <string name="directions_traveling_n">Viajando al norte</string>
     <string name="directions_traveling_ne">Viajando al nordeste</string>
     <string name="directions_traveling_e">Viajando al este</string>

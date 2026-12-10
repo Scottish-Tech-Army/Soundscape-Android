@@ -129,6 +129,12 @@ accepted, and not suppressed.
 These were weighed against their effect across all the recorded walks. Change them only with new
 evidence, such as a user report.
 
+* Walking along a way, once no junction is ahead to describe, the callout is "Ahead Moor Road,
+  heading north": the road first, as before, then the compass direction along it, from the
+  heading snapped to the way. The original app said "Heading north along Moor Road"; keeping the
+  road first was a choice. Standing still, or with no heading, it is plain "Ahead Moor Road".
+  Repeats are judged on the "Ahead" text alone, so a winding road isn't announced again as its
+  direction changes (`addIntersectionCalloutFromDescription` in `IntersectionUtils.kt`).
 * Unnamed ways with nothing more specific to say are still called out with their class:
   "Ahead Road", "Ahead Track". In one full replay that was about 10% of "Ahead" callouts. Dropping
   them, or keeping them only when the class changes, was considered and not taken.

@@ -962,6 +962,14 @@
     <string name="directions_name_goes_right">%1$s, vede doprava</string>
     <string name="directions_name_continues_ahead">%1$s, pokračuje rovně</string>
     <string name="directions_ahead_road">Vpředu %1$s</string>
+    <string name="directions_ahead_road_heading_n">Vpředu %1$s, jdete na sever</string>
+    <string name="directions_ahead_road_heading_ne">Vpředu %1$s, jdete na severovýchod</string>
+    <string name="directions_ahead_road_heading_e">Vpředu %1$s, jdete na východ</string>
+    <string name="directions_ahead_road_heading_se">Vpředu %1$s, jdete na jihovýchod</string>
+    <string name="directions_ahead_road_heading_s">Vpředu %1$s, jdete na jih</string>
+    <string name="directions_ahead_road_heading_sw">Vpředu %1$s, jdete na jihozápad</string>
+    <string name="directions_ahead_road_heading_w">Vpředu %1$s, jdete na západ</string>
+    <string name="directions_ahead_road_heading_nw">Vpředu %1$s, jdete na severozápad</string>
     <string name="directions_near_road_and_settlement">Poblíž %1$s a blízko %2$s</string>
     <string name="directions_junction_with_ref">sjezdu %1$s</string>
     <string name="directions_junction_with_ref_and_name">sjezdu %1$s, %2$s</string>

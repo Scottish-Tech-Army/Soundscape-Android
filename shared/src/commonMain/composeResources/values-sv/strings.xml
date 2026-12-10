@@ -123,6 +123,14 @@
     <string name="directions_name_goes_right">%1$s, går åt höger</string>
     <string name="directions_name_continues_ahead">%1$s, fortsätter framåt</string>
     <string name="directions_ahead_road">Rakt fram %1$s</string>
+    <string name="directions_ahead_road_heading_n">Rakt fram %1$s, på väg norrut</string>
+    <string name="directions_ahead_road_heading_ne">Rakt fram %1$s, på väg mot nordost</string>
+    <string name="directions_ahead_road_heading_e">Rakt fram %1$s, på väg österut</string>
+    <string name="directions_ahead_road_heading_se">Rakt fram %1$s, på väg mot sydost</string>
+    <string name="directions_ahead_road_heading_s">Rakt fram %1$s, på väg söderut</string>
+    <string name="directions_ahead_road_heading_sw">Rakt fram %1$s, på väg mot sydväst</string>
+    <string name="directions_ahead_road_heading_w">Rakt fram %1$s, på väg västerut</string>
+    <string name="directions_ahead_road_heading_nw">Rakt fram %1$s, på väg mot nordväst</string>
     <string name="directions_traveling_n">Reser norrut</string>
     <string name="directions_traveling_ne">Reser mot nordost</string>
     <string name="directions_traveling_e">Reser österut</string>

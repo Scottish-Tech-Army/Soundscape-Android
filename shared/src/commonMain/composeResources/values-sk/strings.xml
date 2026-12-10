@@ -962,6 +962,14 @@
     <string name="directions_name_goes_right">%1$s, vedie doprava</string>
     <string name="directions_name_continues_ahead">%1$s, pokračuje priamo</string>
     <string name="directions_ahead_road">Vpredu %1$s</string>
+    <string name="directions_ahead_road_heading_n">Vpredu %1$s, smerujete na sever</string>
+    <string name="directions_ahead_road_heading_ne">Vpredu %1$s, smerujete na severovýchod</string>
+    <string name="directions_ahead_road_heading_e">Vpredu %1$s, smerujete na východ</string>
+    <string name="directions_ahead_road_heading_se">Vpredu %1$s, smerujete na juhovýchod</string>
+    <string name="directions_ahead_road_heading_s">Vpredu %1$s, smerujete na juh</string>
+    <string name="directions_ahead_road_heading_sw">Vpredu %1$s, smerujete na juhozápad</string>
+    <string name="directions_ahead_road_heading_w">Vpredu %1$s, smerujete na západ</string>
+    <string name="directions_ahead_road_heading_nw">Vpredu %1$s, smerujete na severozápad</string>
     <string name="directions_near_road_and_settlement">Blízko %1$s a neďaleko %2$s</string>
     <string name="directions_junction_with_ref">križovatke %1$s</string>
     <string name="directions_junction_with_ref_and_name">križovatke %1$s, %2$s</string>

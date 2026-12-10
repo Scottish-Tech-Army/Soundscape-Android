@@ -161,6 +161,14 @@
     <string name="directions_name_goes_right">%1$s, continuă la dreapta</string>
     <string name="directions_name_continues_ahead">%1$s, continuă înainte</string>
     <string name="directions_ahead_road">Înainte %1$s</string>
+    <string name="directions_ahead_road_heading_n">Înainte %1$s, te îndrepți spre nord</string>
+    <string name="directions_ahead_road_heading_ne">Înainte %1$s, te îndrepți spre nord-est</string>
+    <string name="directions_ahead_road_heading_e">Înainte %1$s, te îndrepți spre est</string>
+    <string name="directions_ahead_road_heading_se">Înainte %1$s, te îndrepți spre sud-est</string>
+    <string name="directions_ahead_road_heading_s">Înainte %1$s, te îndrepți spre sud</string>
+    <string name="directions_ahead_road_heading_sw">Înainte %1$s, te îndrepți spre sud-vest</string>
+    <string name="directions_ahead_road_heading_w">Înainte %1$s, te îndrepți spre vest</string>
+    <string name="directions_ahead_road_heading_nw">Înainte %1$s, te îndrepți spre nord-vest</string>
     <string name="directions_near_road_and_settlement">Lângă %1$s și aproape de %2$s</string>
     <string name="directions_traveling_n">Deplasare spre nord</string>
     <string name="directions_traveling_ne">Deplasare spre nord-est</string>

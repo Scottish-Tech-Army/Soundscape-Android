@@ -16,6 +16,7 @@ import org.scottishtecharmy.soundscape.geoengine.mvttranslation.WayType
 import org.scottishtecharmy.soundscape.geoengine.utils.bearingFromTwoPoints
 import org.scottishtecharmy.soundscape.geoengine.utils.Direction
 import org.scottishtecharmy.soundscape.geoengine.utils.FeatureTree
+import org.scottishtecharmy.soundscape.geoengine.utils.getAheadRoadHeading
 import org.scottishtecharmy.soundscape.geoengine.utils.IntersectionAhead
 import org.scottishtecharmy.soundscape.geoengine.utils.Triangle
 import org.scottishtecharmy.soundscape.geoengine.utils.WayCursor
@@ -910,13 +911,26 @@ fun addIntersectionCalloutFromDescription(
                 val roadName = nearestRoad.getName(direction, gridState, localized)
                 // A template, not "ahead" + " " + name, so each language can put the name where
                 // its word order needs it ("Moor Road ileride").
-                val calloutText = localized?.get(StringKey.DirectionsAheadRoad, roadName)
+                val aheadText = localized?.get(StringKey.DirectionsAheadRoad, roadName)
                     ?: "Ahead $roadName"
+                // While walking, add which way along the road the user is going, as the original
+                // app did ("Heading north along Moor Road"), but keeping the road first:
+                // "Ahead Moor Road, heading north". The heading is the road's own once it's
+                // snapped to it, so a straight road doesn't flicker between north and northeast.
+                val heading = description.userGeometry.snappedHeading()
+                val calloutText =
+                    if ((heading != null) && description.userGeometry.inMotion())
+                        getAheadRoadHeading(localized, heading.toInt(), roadName)
+                    else
+                        aheadText
 
                 val trackedCallout = TrackedCallout(
                     description.userGeometry,
                     calloutText,
                     LngLatAlt(),
+                    // Repeats are judged on the road alone, as before the direction was added: a
+                    // winding road would otherwise be announced again each time it changed.
+                    dedupText = aheadText,
                     positionedStrings = List(1) {
                         PositionedString(
                             text = calloutText,

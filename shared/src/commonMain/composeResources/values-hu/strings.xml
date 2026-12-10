@@ -960,6 +960,14 @@
     <string name="directions_name_goes_right">%1$s, jobbra tart</string>
     <string name="directions_name_continues_ahead">%1$s, egyenesen folytatódik</string>
     <string name="directions_ahead_road">Ön előtt: %1$s</string>
+    <string name="directions_ahead_road_heading_n">Ön előtt: %1$s, észak felé halad</string>
+    <string name="directions_ahead_road_heading_ne">Ön előtt: %1$s, északkelet felé halad</string>
+    <string name="directions_ahead_road_heading_e">Ön előtt: %1$s, kelet felé halad</string>
+    <string name="directions_ahead_road_heading_se">Ön előtt: %1$s, délkelet felé halad</string>
+    <string name="directions_ahead_road_heading_s">Ön előtt: %1$s, dél felé halad</string>
+    <string name="directions_ahead_road_heading_sw">Ön előtt: %1$s, délnyugat felé halad</string>
+    <string name="directions_ahead_road_heading_w">Ön előtt: %1$s, nyugat felé halad</string>
+    <string name="directions_ahead_road_heading_nw">Ön előtt: %1$s, északnyugat felé halad</string>
     <string name="directions_near_road_and_settlement">%1$s közelében és %2$s mellett</string>
     <string name="directions_junction_with_ref">Csomópont: %1$s</string>
     <string name="directions_junction_with_ref_and_name">Csomópont: %1$s, %2$s</string>
