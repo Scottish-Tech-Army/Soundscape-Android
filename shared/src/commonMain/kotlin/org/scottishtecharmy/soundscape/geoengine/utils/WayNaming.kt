@@ -138,8 +138,8 @@ fun checkNearbyPoi(
     ruler: Ruler
 ): Feature? {
 
-    // Get the nearest few features so that we can exclude polygonPoiToCompare and an unnamed
-    // bridge. Otherwise we never find features within other Polygons like parks.
+    // Get the nearest few features so that we can exclude polygonPoiToCompare, an unnamed
+    // bridge and an unnamed farmyard. Otherwise we never find features within other Polygons like parks.
     val nearbyPois = tree.getNearestCollection(
         location = location,
         distance = 20.0,
@@ -148,7 +148,7 @@ fun checkNearbyPoi(
     )
     for (poi in nearbyPois) {
         // Return the startPoi so long as we haven't matched against the polygonEndPoi
-        if ((poi != polygonPoiToCompare) && !isUnnamedBridge(poi)) {
+        if ((poi != polygonPoiToCompare) && !isUnnamedBridge(poi) && !isUnnamedFarmyard(poi)) {
             return poi
         }
     }

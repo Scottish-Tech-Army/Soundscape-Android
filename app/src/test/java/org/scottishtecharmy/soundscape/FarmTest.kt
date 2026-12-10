@@ -135,10 +135,10 @@ class FarmTest {
 
     @Test
     @OptIn(ExperimentalCoroutinesApi::class)
-    fun anUnnamedFarmyardIsAFarmButNotInAroundMe() {
+    fun anUnnamedFarmyardIsAFarm() {
         // South of Backwell, near Bristol, three farmyards with no name and no place=farm within
-        // them. Places Nearby lists them as farms and the callouts as you walk can announce them,
-        // but Around Me and Ahead of Me leave them out.
+        // them. Places Nearby lists them as farms, the callouts as you walk can announce them,
+        // and Around Me and Ahead of Me include them, as farms.
         val location = LngLatAlt(-2.75, 51.40)
         val gridState = getGridStateForLocation(location, MAX_ZOOM_LEVEL, GRID_SIZE)
         fun tree(id: TreeId) = runBlocking {
@@ -158,6 +158,9 @@ class FarmTest {
         assertTrue(names.count { it == "Osm_farm" } >= unnamed.size, names.toString())
 
         assertTrue(tree(TreeId.SELECTED_SUPER_CATEGORIES).features.any { (it as MvtFeature).isUnnamedFarmyard() })
-        assertTrue(tree(TreeId.PLACES_AND_LANDMARKS).features.none { (it as MvtFeature).isUnnamedFarmyard() })
+        val aroundMe = tree(TreeId.PLACES_AND_LANDMARKS).features.map { it as MvtFeature }
+            .filter { it.isUnnamedFarmyard() }
+        assertEquals(unnamed.size, aroundMe.size)
+        assertTrue(aroundMe.all { it.getText(ResourceNameStrings()).text == "Osm_farm" })
     }
 }
