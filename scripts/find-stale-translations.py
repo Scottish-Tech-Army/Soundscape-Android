@@ -112,6 +112,12 @@ def parse_strings(data: bytes) -> dict[str, str]:
     return out
 
 
+def read_worktree(path: str) -> dict[str, str]:
+    """Strings in the working-tree copy of `path` (relative to the repo), or {} if it's missing."""
+    file = REPO / path
+    return parse_strings(file.read_bytes()) if file.exists() else {}
+
+
 def normalise(text: str) -> str:
     text = text.replace('\\"', "").replace('"', "").replace("\\'", "'")
     text = text.replace(" ", " ").replace(" ", " ")
@@ -156,7 +162,13 @@ class EnglishTimeline:
 
 
 def stale_for(lang: str, blobs: BlobReader, timeline: EnglishTimeline,
-              english_now: dict[str, str]) -> dict:
+              english_now: dict[str, str], worktree: bool = False) -> dict:
+    """Stale and untranslated strings for one language.
+
+    With `worktree`, the language's strings come from the working tree rather than HEAD (pass
+    the working-tree English as `english_now` too). A translation whose text differs from its
+    last commit was made against the English as it is now, so it is never stale.
+    """
     path = f"{RES}/values-{lang}/strings.xml"
     # key -> (commit, author time) where its translation last really changed
     last_change: dict[str, tuple[str, int]] = {}
@@ -170,13 +182,16 @@ def stale_for(lang: str, blobs: BlobReader, timeline: EnglishTimeline,
             if previous.get(key) != norm:
                 previous[key] = norm
                 last_change[key] = (commit, authored)
-    current = blobs.parsed(f"HEAD:{path}")
+    committed = blobs.parsed(f"HEAD:{path}")
+    current = read_worktree(path) if worktree else committed
 
     stale, untranslated = [], []
     for key, english in english_now.items():
         if key not in current:
             untranslated.append(key)
             continue
+        if worktree and normalise(current[key]) != normalise(committed.get(key, "")):
+            continue  # translated since the last commit, from the current English
         commit, authored = last_change.get(key, (None, 0))
         if commit is None:
             seen = None

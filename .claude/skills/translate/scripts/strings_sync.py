@@ -21,8 +21,10 @@ translation for one must be an object with exactly the quantities the language u
 
 Language codes are Weblate's (pt_BR, zh_Hans, nb_NO, id), matching translations/guidance.
 
-`apply` edits the working tree and does not commit. Commit afterwards: the stale check reads
-git history, so an applied translation only stops showing as stale once it is committed.
+Everything reads the working tree, so a new or changed English string can be translated before
+it is committed, and the translations committed together with the code that uses it. A
+translation that differs from its last commit counts as made from the current English. `apply`
+edits the working tree and does not commit.
 """
 import argparse
 import importlib.util
@@ -100,25 +102,19 @@ def parse(path: Path) -> dict[str, dict[str, Any]]:
     return out
 
 
-def dirty_files() -> list[str]:
-    out = subprocess.run(["git", "status", "--porcelain", "--", str(RES)],
-                         cwd=REPO, capture_output=True, text=True).stdout
-    return [line[3:] for line in out.splitlines() if line.endswith("strings.xml")]
-
-
 # --- languages / fetch -------------------------------------------------------------------
 
 def pending(codes: list[str]) -> dict[str, dict[str, Any]]:
     """For each code: {"stale": {key: was}, "untranslated": [keys]}, acknowledgements applied."""
     fst = _load_stale_module()
     blobs = fst.BlobReader()
-    english_now = blobs.parsed(f"HEAD:{fst.ENGLISH}")
+    english_now = fst.read_worktree(fst.ENGLISH)
     timeline = fst.EnglishTimeline(blobs)
     acks = fst.load_acks()
     result = {}
     for code in codes:
         d = VALUES_DIR.get(code, code)
-        r = fst.stale_for(d, blobs, timeline, english_now)
+        r = fst.stale_for(d, blobs, timeline, english_now, worktree=True)
         acked = acks.get(d, {})
         stale = {s["key"]: s["was"] for s in r["stale"]
                  if acked.get(s["key"]) != fst.fingerprint(s["now"])}
@@ -133,11 +129,6 @@ def cmd_languages(args: argparse.Namespace) -> None:
 
 
 def cmd_fetch(args: argparse.Namespace) -> None:
-    dirty = dirty_files()
-    if dirty:
-        print("Uncommitted changes to translation files - commit them first, since the stale "
-              "check reads git history:\n  " + "\n  ".join(dirty), file=sys.stderr)
-        sys.exit(1)
     out_dir = Path(args.out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
     codes = all_codes() if args.all else args.lang
@@ -346,7 +337,7 @@ def cmd_apply(args: argparse.Namespace) -> None:
     for code, file in jobs:
         replaced, added = apply_language(code, json.loads(file.read_text()))
         print(f"{code:10s} replaced={replaced} added={added}  {values_path(code).relative_to(REPO)}")
-    print("\nApplied to the working tree. Commit to make the stale check see it.")
+    print("\nApplied to the working tree (not committed).")
 
 
 def main() -> None:
