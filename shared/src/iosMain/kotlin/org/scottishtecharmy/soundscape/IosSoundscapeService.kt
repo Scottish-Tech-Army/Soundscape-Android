@@ -556,9 +556,9 @@ class IosSoundscapeService : GeoEngineListener, MediaControllableService, Servic
     }
 
     /**
-     * The original app's launch earcon. Played on the launch start only - not when Street
-     * Preview restarts the engine - and, when the splash clip or onboarding held the start
-     * back, only once they have finished so that it doesn't play over them.
+     * The original app's launch earcon. Played on the launch start and on waking from sleep -
+     * not when Street Preview restarts the engine - and, when the splash clip or onboarding held
+     * the start back, only once they have finished so that it doesn't play over them.
      */
     private fun playAppLaunchEarcon() {
         audioEngine.createEarcon(EARCON_APP_LAUNCH, AudioType.STANDARD)
@@ -1033,6 +1033,9 @@ class IosSoundscapeService : GeoEngineListener, MediaControllableService, Servic
             audioEngine.clearTextToSpeechQueue()
             destroyBeacon()
         } else {
+            // Android plays the launch earcon when its service restarts on waking; iOS keeps the
+            // engine running through sleep, so play it here. Ahead of the beacon and callouts.
+            playAppLaunchEarcon()
             iosLocationProvider.start()
             directionProvider.start()
             // Sleep only silenced the beacon: RoutePlayer still has the route or beacon and the
