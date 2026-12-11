@@ -191,4 +191,25 @@ class CompassFacingDirectionsTest {
             getCompassLabelFacingDirectionAlong(fake, 225, "the highway", inMotion = true, inVehicle = true),
         )
     }
+
+    @Test
+    fun aheadRoadHeadingPicksTheDirectionsKey() {
+        assertEquals(
+            "${StringKey.DirectionsAheadRoadHeadingN.name}(Moor Road)",
+            getAheadRoadHeading(fake, 350, "Moor Road"),
+        )
+        assertEquals(
+            "${StringKey.DirectionsAheadRoadHeadingSE.name}(Moor Road)",
+            getAheadRoadHeading(fake, 135, "Moor Road"),
+        )
+        assertEquals(
+            "${StringKey.DirectionsAheadRoadHeadingNW.name}(Moor Road)",
+            getAheadRoadHeading(fake, -45, "Moor Road"),
+        )
+    }
+
+    @Test
+    fun aheadRoadHeadingEnglishFallback() {
+        assertEquals("Ahead Moor Road, heading west", getAheadRoadHeading(null, 270, "Moor Road"))
+    }
 }

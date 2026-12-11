@@ -327,6 +327,15 @@ open class MvtFeature : Feature() {
     }
 
     /**
+     * A farmyard with no name of its own, and no place=farm within it to lend it one. It's called
+     * "Farm": listed in Places Nearby, found by search, called out when walking and included in
+     * Around Me and Ahead of Me. It's left out of the naming of paths, where "Path to Farm" says
+     * nothing about which one. Travel mode never calls it out: that only announces landmarks with
+     * real names.
+     */
+    fun isUnnamedFarmyard(): Boolean = (featureClass == "farmyard") && (name == null)
+
+    /**
      * A name more specific than the class's, for the classes whose subclass says more. The
      * class names are broad - every pitch is a "Sports Field", and OpenMapTiles puts artworks,
      * galleries and arts centres all in "art_gallery" - so a skate park and a mural would
@@ -353,6 +362,10 @@ open class MvtFeature : Feature() {
         // planetiler puts the information tag in the subclass. Values without a name of their own
         // stay "Information": a raw "office" or "terminal" would be mistaken for something else.
         "information" -> ResourceMapper.qualifiedKey("information", featureSubClass)
+        // OpenMapTiles' attraction class covers viewpoints, zoos, aquariums, theme parks... and the
+        // subclass says which: an unnamed viewpoint is "Viewpoint", not "Attraction". A subclass with
+        // no word of its own falls back to the class.
+        "attraction" -> featureSubClass
         // A platform mapped as an area is class path, subclass platform - see isPlatform. By its
         // class it would be a "Path", and a path leading onto it "Path to Path".
         "path" -> if (featureSubClass == "platform") "platform" else null

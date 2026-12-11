@@ -127,6 +127,10 @@ fun addSidewalk(
 private fun isUnnamedBridge(feature: Feature): Boolean =
     (feature as? MvtFeature)?.let { (it.featureClass == "bridge") && (it.name == null) } == true
 
+// An unnamed farmyard is called "Farm", which says nothing about where a path leads
+private fun isUnnamedFarmyard(feature: Feature): Boolean =
+    (feature as? MvtFeature)?.isUnnamedFarmyard() == true
+
 fun checkNearbyPoi(
     tree: FeatureTree,
     location: LngLatAlt,
@@ -134,8 +138,8 @@ fun checkNearbyPoi(
     ruler: Ruler
 ): Feature? {
 
-    // Get the nearest few features so that we can exclude polygonPoiToCompare and an unnamed
-    // bridge. Otherwise we never find features within other Polygons like parks.
+    // Get the nearest few features so that we can exclude polygonPoiToCompare, an unnamed
+    // bridge and an unnamed farmyard. Otherwise we never find features within other Polygons like parks.
     val nearbyPois = tree.getNearestCollection(
         location = location,
         distance = 20.0,
@@ -144,7 +148,7 @@ fun checkNearbyPoi(
     )
     for (poi in nearbyPois) {
         // Return the startPoi so long as we haven't matched against the polygonEndPoi
-        if ((poi != polygonPoiToCompare) && !isUnnamedBridge(poi)) {
+        if ((poi != polygonPoiToCompare) && !isUnnamedBridge(poi) && !isUnnamedFarmyard(poi)) {
             return poi
         }
     }
@@ -251,10 +255,10 @@ fun addPoiDestinations(
     val platformTree = gridState.getFeatureTree(TreeId.PLATFORMS)
     val polygonStartPoi = platformTree.getContainingPolygons(startLocation).features.firstOrNull()
         ?: poiTree.getContainingPolygons(startLocation).features
-            .firstOrNull { !isUnnamedBridge(it) }
+            .firstOrNull { !isUnnamedBridge(it) && !isUnnamedFarmyard(it) }
     val polygonEndPoi = platformTree.getContainingPolygons(endLocation).features.firstOrNull()
         ?: poiTree.getContainingPolygons(endLocation).features
-            .firstOrNull { !isUnnamedBridge(it) }
+            .firstOrNull { !isUnnamedBridge(it) && !isUnnamedFarmyard(it) }
     if ((polygonEndPoi != null) || (polygonStartPoi != null)) {
         if (polygonEndPoi != polygonStartPoi) {
             // The way crosses across a polygon boundary

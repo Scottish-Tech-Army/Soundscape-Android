@@ -18,7 +18,7 @@ The tests have grown organically and as always there are improvements that could
 Most unit tests create grids of geo data just like the app. These are 2x2 grids of decoded map tiles at the maximum zoom level surrounding the current location. The map data is taken from pmtiles found in `offlineExtractPath` which is currently set to `src/test/res/org/scottishtecharmy/soundscape`. The unit tests use 9 separate map extracts and a manifest which can be downloaded from Cloudflare. Two are in the UK (Bristol and Glasgow) and five cover places elsewhere in the world (Tehran, San Salvador, Paris, Buenos Aires and Osaka Prefecture) so that non-Latin scripts, Japanese text with no spaces between words, accents, other address conventions and both hemispheres get tested too. The last two are small areas cut out of bigger extracts rather than whole ones: Ede in the Netherlands from the Eindhoven extract, and Earl's Court from the London one:
 
 ```
-base=https://pub-0a3501283b024ab3bbfbb6d1e217f5d0.r2.dev/November2026-update
+base=https://pub-0a3501283b024ab3bbfbb6d1e217f5d0.r2.dev/December2026-update
 for extract in bristol-gb glasgow-gb tehran-ir san-salvador-sv paris-fr buenos-aires-ar osaka-prefecture-jp ede-nl london-gb; do
   wget $base/$extract.pmtiles -O app/src/test/res/org/scottishtecharmy/soundscape/$extract.pmtiles
 done
