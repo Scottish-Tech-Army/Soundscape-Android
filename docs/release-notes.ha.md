@@ -42,6 +42,9 @@ Wadannan canje-canje suna cikin sigar beta kuma za su zo a sigar samarwa ta gaba
   siginar da ba daidai ba tana kara, kuma *Tsayar da Sigina* daga gajeriyar hanya ko mataimakin
   murya yanzu yana cire siginar daga allon gida ma.
 * A iPhone, bude *Saitunan* ba ya sa manhajar ta daina aiki bayan ka canza wasu maballai a ciki.
+* **Sunayen wurare.** Ana kiran wuri da sunansa a harshenku, sannan da sunansa na Turanci idan ana
+  rubuta harshenku da haruffan Latin, in ba haka ba kuma da sunansa na gida. Ba a ƙara amfani da
+  rubutun haruffan Latin da kwamfuta ta ƙirƙira.
 * Gyare-gyare a fassarori da yawa, bisa bitar masu magana da harshen a matsayin harshen uwa.
 
 ## Canje-canje tsakanin 2.0.95 da 2.0.120

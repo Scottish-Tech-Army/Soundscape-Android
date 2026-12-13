@@ -41,6 +41,9 @@ Te zmiany są w wersji beta i trafią do następnej wersji produkcyjnej.
   poprzedni na trasie nie zostawia już grającego niewłaściwego naprowadzania, a *Zatrzymaj
   naprowadzanie* ze skrótu lub asystenta głosowego usuwa je teraz także z ekranu głównego.
 * Na iPhonie otwarcie *Ustawień* nie powoduje już awarii po zmianie niektórych przełączników.
+* **Nazwy miejsc.** Miejsce jest nazywane swoją nazwą w twoim języku, potem nazwą angielską, jeśli
+  twój język zapisuje się alfabetem łacińskim, a w przeciwnym razie nazwą lokalną. Komputerowo
+  generowane zapisy alfabetem łacińskim nie są już używane.
 * Poprawki w wielu tłumaczeniach, dzięki recenzjom rodzimych użytkowników języka.
 
 ## Zmiany między wersjami 2.0.95 a 2.0.120

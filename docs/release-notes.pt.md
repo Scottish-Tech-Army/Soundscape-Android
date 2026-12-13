@@ -42,6 +42,9 @@ Estas alterações estão na beta e chegarão com a próxima versão de produç�
   atalho ou de um assistente de voz passa também a retirar o sinal do ecrã inicial.
 * No iPhone, abrir as *Definições* já não faz a aplicação falhar depois de ter alterado aí alguns
   interruptores.
+* **Nomes de locais.** Um local é designado pelo nome no seu idioma, depois pelo nome em inglês se o
+  seu idioma se escrever em letras latinas e, caso contrário, pelo nome local. Já não são usadas
+  grafias em letras latinas geradas automaticamente.
 * Correções em muitas traduções, graças às revisões de falantes nativos.
 
 ## Alterações entre a 2.0.95 e a 2.0.120

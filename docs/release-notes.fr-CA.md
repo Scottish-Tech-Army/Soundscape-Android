@@ -44,6 +44,9 @@ Ces changements sont dans la bêta et seront dans la prochaine version de produc
   de l’écran d’accueil.
 * Sur iPhone, l’ouverture des *Réglages* ne plante plus après que vous y avez modifié certains
   interrupteurs.
+* **Noms de lieux.** Un lieu est désigné par son nom dans votre langue, puis par son nom anglais si
+  votre langue s'écrit en lettres latines, et sinon par son nom local. Les graphies en lettres
+  latines générées automatiquement ne sont plus utilisées.
 * Corrections de nombreuses traductions, grâce aux relectures de locuteurs natifs.
 
 ## Changements entre la 2.0.95 et la 2.0.120

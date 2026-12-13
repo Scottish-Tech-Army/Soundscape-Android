@@ -43,6 +43,9 @@ Estas mudanças estão no beta e chegarão com a próxima versão de produção.
   remove o sinalizador da tela inicial.
 * No iPhone, abrir os *Ajustes* não faz mais o aplicativo fechar depois de você ter mudado alguns
   interruptores ali.
+* **Nomes de lugares.** Um lugar é chamado pelo nome no seu idioma, depois pelo nome em inglês se o
+  seu idioma for escrito em letras latinas e, caso contrário, pelo nome local. Grafias em letras
+  latinas geradas automaticamente não são mais usadas.
 * Correções em muitas traduções, graças às revisões de falantes nativos.
 
 ## Mudanças entre a 2.0.95 e a 2.0.120

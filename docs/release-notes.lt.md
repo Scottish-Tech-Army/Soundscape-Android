@@ -41,6 +41,9 @@ Senesnių versijų aprašai pateikti puslapyje
   ir iš pradžios ekrano.
 * iPhone telefone programėlė nebeužstringa atidarius *Nustatymus*, kai ten pakeitėte kai kuriuos
   jungiklius.
+* **Vietovardžiai.** Vieta vadinama jos pavadinimu jūsų kalba, tada – angliškuoju pavadinimu, jei
+  jūsų kalba rašoma lotyniškais rašmenimis, o kitu atveju – vietiniu pavadinimu. Kompiuterio
+  sugeneruotos rašybos lotyniškais rašmenimis nebenaudojamos.
 * Daugelio vertimų pataisymai, atsižvelgiant į gimtakalbių peržiūras.
 
 ## Pakeitimai tarp 2.0.95 ir 2.0.120

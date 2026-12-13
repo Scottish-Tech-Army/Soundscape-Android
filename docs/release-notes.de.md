@@ -44,6 +44,10 @@ Diese Änderungen sind in der Beta enthalten und kommen mit der nächsten Produk
   Beacon jetzt auch vom Startbildschirm.
 * Auf dem iPhone stürzt das Öffnen der *Einstellungen* nicht mehr ab, nachdem Sie dort einige
   Schalter geändert haben.
+* **Ortsnamen.** Ein Ort wird mit seinem Namen in Ihrer Sprache genannt, danach mit seinem
+  englischen Namen, wenn Ihre Sprache in lateinischen Buchstaben geschrieben wird, und sonst mit
+  seinem örtlichen Namen. Computergenerierte Schreibweisen in lateinischen Buchstaben werden nicht
+  mehr verwendet.
 * Korrekturen an vielen Übersetzungen, dank der Durchsicht durch Muttersprachlerinnen und
   Muttersprachler.
 

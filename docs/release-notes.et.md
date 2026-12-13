@@ -42,6 +42,9 @@ Need muudatused on beetaversioonis ja jõuavad järgmisse tootmisversiooni.
   ka avakuvalt.
 * iPhone'is ei jookse rakendus enam kokku, kui avate *Seadistused* pärast seda, kui olete seal mõnda
   lülitit muutnud.
+* **Kohanimed.** Kohta nimetatakse selle nimega sinu keeles, seejärel ingliskeelse nimega, kui sinu
+  keelt kirjutatakse ladina tähtedega, ja muidu kohaliku nimega. Arvuti loodud ladinatähelisi
+  kirjapilte enam ei kasutata.
 * Parandused paljudes tõlgetes emakeelsete kõnelejate ülevaatuste põhjal.
 
 ## Muudatused versioonide 2.0.95 ja 2.0.120 vahel

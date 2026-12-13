@@ -42,6 +42,9 @@ Aquests canvis són a la beta i arribaran amb la propera versió de producció.
   des d’una drecera o un assistent de veu ara també treu la balisa de la pantalla d’inici.
 * A l’iPhone, obrir la *Configuració* ja no fa que l’aplicació es tanqui després d’haver-hi canviat
   alguns interruptors.
+* **Noms de llocs.** Un lloc s'anomena pel seu nom en la teva llengua, després pel seu nom en anglès
+  si la teva llengua s'escriu amb lletres llatines, i si no, pel seu nom local. Ja no es fan servir
+  les grafies en lletres llatines generades automàticament.
 * Correccions en moltes traduccions, gràcies a les revisions de parlants nadius.
 
 ## Canvis entre la 2.0.95 i la 2.0.120

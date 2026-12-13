@@ -42,6 +42,9 @@ Nótur fyrir eldri útgáfur eru á síðunni
   hljóðvitann líka af heimaskjánum.
 * Á iPhone hrynur forritið ekki lengur þegar þú opnar *Stillingar* eftir að hafa breytt einhverjum
   rofum þar.
+* **Staðanöfn.** Staður er nefndur nafni sínu á þínu tungumáli, síðan enska nafninu ef tungumálið
+  þitt er skrifað með latneskum stöfum, og annars nafninu á staðarmálinu. Tölvugerðar umritanir með
+  latneskum stöfum eru ekki lengur notaðar.
 * Lagfæringar á mörgum þýðingum, byggðar á yfirlestri móðurmálshafa.
 
 ## Breytingar milli 2.0.95 og 2.0.120

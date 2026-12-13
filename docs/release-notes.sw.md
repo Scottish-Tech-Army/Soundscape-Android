@@ -42,6 +42,9 @@ Mabadiliko haya yamo katika toleo la beta na yatakuja katika toleo kuu linalofua
   njia ya mkato au msaidizi wa sauti sasa huiondoa beacon pia kwenye skrini ya mwanzo.
 * Kwenye iPhone, kufungua *Mipangilio* hakusababishi tena programu kuacha kufanya kazi baada ya
   kubadilisha baadhi ya swichi humo.
+* **Majina ya mahali.** Mahali huitwa kwa jina lake katika lugha yako, kisha kwa jina lake la
+  Kiingereza ikiwa lugha yako huandikwa kwa herufi za Kilatini, na vinginevyo kwa jina lake la
+  kienyeji. Maendelezo ya herufi za Kilatini yanayotengenezwa na kompyuta hayatumiki tena.
 * Marekebisho katika tafsiri nyingi, kutokana na ukaguzi wa wazungumzaji asilia.
 
 ## Mabadiliko kati ya 2.0.95 na 2.0.120

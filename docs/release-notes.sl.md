@@ -41,6 +41,9 @@ Te spremembe so v različici beta in bodo prišle z naslednjo produkcijsko razli
   odstrani tudi z začetnega zaslona.
 * Na iPhonu se aplikacija ne sesuje več ob odpiranju *Nastavitev*, potem ko ste tam spremenili
   nekatera stikala.
+* **Imena krajev.** Kraj se imenuje z imenom v vašem jeziku, nato z angleškim imenom, če se vaš
+  jezik piše z latinico, sicer pa s krajevnim imenom. Samodejno ustvarjeni zapisi v latinici se ne
+  uporabljajo več.
 * Popravki v številnih prevodih na podlagi pregledov naravnih govorcev.
 
 ## Spremembe med različicama 2.0.95 in 2.0.120

@@ -42,6 +42,9 @@ De här ändringarna finns i betaversionen och kommer i nästa produktionsversio
   röstassistent tar nu också bort ljudfyren från startskärmen.
 * På iPhone kraschar appen inte längre när du öppnar *Inställningar* efter att ha ändrat några av
   reglagen där.
+* **Ortnamn.** En plats kallas vid sitt namn på ditt språk, sedan vid sitt engelska namn om ditt
+  språk skrivs med latinska bokstäver, och annars vid sitt lokala namn. Datorgenererade stavningar
+  med latinska bokstäver används inte längre.
 * Rättningar i många översättningar, tack vare granskningar av personer med språket som modersmål.
 
 ## Ändringar mellan 2.0.95 och 2.0.120

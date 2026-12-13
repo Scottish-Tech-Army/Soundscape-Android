@@ -42,6 +42,9 @@ Aceste modificări sunt în versiunea beta și vor ajunge în următoarea versiu
   rapidă sau dintr-un asistent vocal elimină acum baliza și de pe ecranul principal.
 * Pe iPhone, deschiderea *Setărilor* nu mai blochează aplicația după ce ați modificat acolo unele
   comutatoare.
+* **Numele locurilor.** Un loc este numit după numele său în limba ta, apoi după numele în engleză
+  dacă limba ta se scrie cu litere latine, iar altfel după numele local. Grafiile cu litere latine
+  generate automat nu mai sunt folosite.
 * Corecturi în multe traduceri, pe baza verificărilor făcute de vorbitori nativi.
 
 ## Modificări între 2.0.95 și 2.0.120

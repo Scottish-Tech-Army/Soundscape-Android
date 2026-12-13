@@ -43,6 +43,9 @@ Ezek a változások a béta verzióban vannak, és a következő éles verzióva
   kezdőképernyőről is eltávolítja azt.
 * iPhone-on a *Beállítások* megnyitása már nem okoz összeomlást, miután ott módosított néhány
   kapcsolót.
+* **Helynevek.** A Soundscape egy helyet az Ön nyelvén használt nevén nevez meg, ezután az angol
+  nevén, ha az Ön nyelvét latin betűkkel írják, egyébként pedig a helyi nevén. A számítógéppel
+  előállított latin betűs átírásokat már nem használja.
 * Javítások sok fordításban, anyanyelvi lektorok átnézése alapján.
 
 ## Változások a 2.0.95 és a 2.0.120 között
