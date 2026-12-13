@@ -10,10 +10,14 @@ package org.scottishtecharmy.soundscape.geoengine.mvttranslation
  * name:zh is whichever the mapper happened to use. Norwegian Bokmål is tagged both as name:nb and,
  * more often, as the macrolanguage name:no.
  *
- * A language written in the Latin alphabet falls back to name:latin, the romanised name, before
- * the local one: most places have no translation, and "Daimaru Umedaten" is more use to someone
- * reading English than 大丸梅田店. Where the local name is already in Latin letters, name:latin is
- * just a copy of it.
+ * A language written in the Latin alphabet falls back to name:en, which is mapped far more often
+ * than any other translation, before the local name.
+ *
+ * OpenMapTiles' name:latin is never used. Where a feature has no Latin-script name it's ICU's
+ * Any-Latin transliteration, which a TTS engine can't say properly: Japanese kanji come out as
+ * Mandarin (梅田 is "méi tián"), Arabic without its vowels (مصطفى سنتر is "mṣṭfy̱ sntr"), Cyrillic
+ * in ISO 9 (Київ is "Kií̈v", площа "ploŝa"). The local name is better, and is what the app gives
+ * someone using it in that script's language.
  */
 fun nameKeysForLanguage(language: String?, region: String?): List<String> {
     val keys = when (language) {
@@ -26,7 +30,7 @@ fun nameKeysForLanguage(language: String?, region: String?): List<String> {
         "nb" -> listOf("name:nb", "name:no")
         else -> listOf("name:$language")
     }
-    return if (language in latinScriptLanguages) keys + "name:latin" else keys
+    return if ((language in latinScriptLanguages) && (language != "en")) keys + "name:en" else keys
 }
 
 private val traditionalChineseRegions = setOf("TW", "HK", "MO")
