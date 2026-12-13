@@ -42,6 +42,9 @@ Nämä muutokset ovat beetaversiossa ja tulevat seuraavaan tuotantoversioon.
   nyt majakan myös aloitusnäytöltä.
 * iPhonessa *Asetusten* avaaminen ei enää kaada sovellusta sen jälkeen, kun olet muuttanut siellä
   joitakin kytkimiä.
+* **Paikannimet.** Paikasta käytetään sen nimeä kielelläsi, sitten sen englanninkielistä nimeä, jos
+  kielesi kirjoitetaan latinalaisin kirjaimin, ja muuten sen paikallista nimeä. Tietokoneen
+  tuottamia latinalaisin kirjaimin kirjoitettuja muotoja ei enää käytetä.
 * Korjauksia moniin käännöksiin äidinkielisten puhujien tarkistusten ansiosta.
 
 ## Muutokset versioiden 2.0.95 ja 2.0.120 välillä

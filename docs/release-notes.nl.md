@@ -43,6 +43,9 @@ Deze wijzigingen zitten in de bèta en komen in de volgende productieversie.
   snelkoppeling of spraakassistent haalt het baken nu ook van het startscherm.
 * Op de iPhone loopt het openen van *Instellingen* niet meer vast nadat u daar enkele schakelaars
   hebt gewijzigd.
+* **Plaatsnamen.** Een plaats wordt genoemd bij de naam in uw taal, daarna bij de Engelse naam als
+  uw taal in Latijnse letters wordt geschreven, en anders bij de plaatselijke naam. Door de computer
+  gemaakte spellingen in Latijnse letters worden niet meer gebruikt.
 * Verbeteringen in veel vertalingen, dankzij beoordelingen door moedertaalsprekers.
 
 ## Wijzigingen tussen 2.0.95 en 2.0.120

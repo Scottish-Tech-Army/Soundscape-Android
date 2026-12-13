@@ -41,6 +41,9 @@ Tyto změny jsou v betaverzi a přijdou s příští produkční verzí.
   obrazovky.
 * Na iPhonu už aplikace nespadne při otevření *Nastavení* poté, co jste tam změnili některé
   přepínače.
+* **Názvy míst.** Místo se nazývá svým názvem ve vašem jazyce, potom anglickým názvem, pokud se váš
+  jazyk píše latinkou, a jinak místním názvem. Automaticky vytvořené přepisy do latinky se už
+  nepoužívají.
 * Opravy v mnoha překladech díky kontrolám rodilými mluvčími.
 
 ## Změny mezi verzemi 2.0.95 a 2.0.120

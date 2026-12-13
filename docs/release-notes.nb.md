@@ -42,6 +42,9 @@ Disse endringene er i betaversjonen og kommer med neste produksjonsversjon.
   fra en snarvei eller en stemmeassistent fjerner nå også lydsignalet fra startskjermen.
 * På iPhone krasjer ikke appen lenger når du åpner *Innstillinger* etter å ha endret noen av
   bryterne der.
+* **Stedsnavn.** Et sted kalles ved navnet sitt på ditt språk, deretter ved det engelske navnet hvis
+  språket ditt skrives med latinske bokstaver, og ellers ved det lokale navnet. Datagenererte
+  stavemåter med latinske bokstaver brukes ikke lenger.
 * Rettelser i mange oversettelser, takket være gjennomganger fra morsmålsbrukere.
 
 ## Endringer mellom 2.0.95 og 2.0.120

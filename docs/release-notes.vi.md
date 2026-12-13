@@ -42,6 +42,9 @@ Những thay đổi này có trong bản beta và sẽ có trong bản phát hà
   hình chính.
 * Trên iPhone, mở *Cài đặt* không còn làm ứng dụng bị treo sau khi bạn đã thay đổi một số công tắc ở
   đó.
+* **Tên địa điểm.** Một địa điểm được gọi bằng tên trong ngôn ngữ của bạn, sau đó bằng tên tiếng Anh
+  nếu ngôn ngữ của bạn viết bằng chữ Latinh, và nếu không thì bằng tên địa phương. Các cách viết
+  bằng chữ Latinh do máy tính tự tạo không còn được dùng nữa.
 * Sửa nhiều bản dịch, nhờ các bài đánh giá của người bản ngữ.
 
 ## Thay đổi giữa 2.0.95 và 2.0.120

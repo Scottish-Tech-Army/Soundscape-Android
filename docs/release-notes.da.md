@@ -42,6 +42,9 @@ Disse ændringer er i betaversionen og kommer med den næste produktionsversion.
   lydfyr* fra en genvej eller en stemmeassistent fjerner nu også lydfyret fra startskærmen.
 * På iPhone går appen ikke længere ned, når du åbner *Indstillinger*, efter at du har ændret nogle
   af kontakterne der.
+* **Stednavne.** Et sted kaldes ved sit navn på dit sprog, derefter ved sit engelske navn, hvis dit
+  sprog skrives med latinske bogstaver, og ellers ved sit lokale navn. Computergenererede stavemåder
+  med latinske bogstaver bruges ikke længere.
 * Rettelser i mange oversættelser, takket være gennemlæsninger fra modersmålstalere.
 
 ## Ændringer mellem 2.0.95 og 2.0.120

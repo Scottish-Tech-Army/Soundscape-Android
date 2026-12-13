@@ -42,6 +42,9 @@ Ove su promjene u beta verziji i stići će sa sljedećom produkcijskom verzijom
   pomoćnika sada uklanja svjetionik i s početnog zaslona.
 * Na iPhoneu se aplikacija više ne ruši pri otvaranju *Postavki* nakon što ste ondje promijenili
   neke prekidače.
+* **Nazivi mjesta.** Mjesto se naziva svojim nazivom na vašem jeziku, zatim engleskim nazivom ako se
+  vaš jezik piše latinicom, a inače lokalnim nazivom. Računalno stvoreni zapisi latinicom više se ne
+  koriste.
 * Ispravci u mnogim prijevodima, na temelju pregleda izvornih govornika.
 
 ## Promjene između verzija 2.0.95 i 2.0.120

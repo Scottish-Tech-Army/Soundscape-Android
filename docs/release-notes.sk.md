@@ -41,6 +41,9 @@ Tieto zmeny sú v beta verzii a prídu s ďalšou produkčnou verziou.
   odstráni navádzač aj z domovskej obrazovky.
 * Na iPhone už aplikácia nespadne pri otvorení *Nastavení* potom, čo ste tam zmenili niektoré
   prepínače.
+* **Názvy miest.** Miesto sa nazýva svojím názvom vo vašom jazyku, potom anglickým názvom, ak sa váš
+  jazyk píše latinkou, a inak miestnym názvom. Automaticky vytvorené prepisy do latinky sa už
+  nepoužívajú.
 * Opravy v mnohých prekladoch vďaka kontrolám rodenými hovoriacimi.
 
 ## Zmeny medzi verziami 2.0.95 a 2.0.120

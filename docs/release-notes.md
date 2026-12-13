@@ -31,6 +31,9 @@ These changes are in the beta and will be in the next production release.
   leaves the wrong beacon playing, and *Stop Beacon* from a shortcut or voice assistant now removes
   the beacon from the home screen too.
 * On iPhone, opening *Settings* no longer crashes after you've changed some of the switches there.
+* **Place names.** A place is called by its name in your language, then by its English name if
+  your language is written in Latin letters, and otherwise by its local name. Computer-generated
+  spellings in Latin letters are no longer used.
 * Corrections to many translations, from native speakers' reviews.
 
 ## Changes between 2.0.95 and 2.0.120

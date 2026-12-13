@@ -43,6 +43,9 @@ Perubahan ini ada di versi beta dan akan hadir di rilis produksi berikutnya.
   atau asisten suara kini juga menghapus suar dari layar utama.
 * Di iPhone, membuka *Pengaturan* tidak lagi membuat aplikasi mogok setelah Anda mengubah beberapa
   sakelar di sana.
+* **Nama tempat.** Sebuah tempat disebut dengan namanya dalam bahasa Anda, lalu dengan nama bahasa
+  Inggrisnya jika bahasa Anda ditulis dengan huruf Latin, dan jika tidak, dengan nama lokalnya.
+  Ejaan huruf Latin buatan komputer tidak lagi digunakan.
 * Perbaikan pada banyak terjemahan, berkat tinjauan penutur asli.
 
 ## Perubahan antara 2.0.95 dan 2.0.120

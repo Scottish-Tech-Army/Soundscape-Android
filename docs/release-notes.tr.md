@@ -42,6 +42,9 @@ Bu değişiklikler beta sürümünde yer alıyor ve bir sonraki kararlı sürüm
   *İşareti Durdur* artık işareti ana ekrandan da kaldırır.
 * iPhone'da, oradaki bazı anahtarları değiştirdikten sonra *Ayarlar*'ı açmak artık uygulamanın
   çökmesine yol açmıyor.
+* **Yer adları.** Bir yer, dilinizdeki adıyla, ardından diliniz Latin harfleriyle yazılıyorsa
+  İngilizce adıyla, aksi halde yerel adıyla anılır. Bilgisayarın otomatik olarak ürettiği Latin
+  harfli yazımlar artık kullanılmıyor.
 * Ana dili konuşanların incelemeleri sayesinde birçok çeviride düzeltmeler.
 
 ## 2.0.95 ile 2.0.120 arasındaki değişiklikler

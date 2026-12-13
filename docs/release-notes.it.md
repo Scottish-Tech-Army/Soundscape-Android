@@ -43,6 +43,9 @@ Queste modifiche sono nella beta e arriveranno con la prossima versione di produ
   dalla schermata principale.
 * Su iPhone, aprire *Impostazioni* non provoca più un arresto anomalo dopo che vi hai modificato
   alcuni interruttori.
+* **Nomi dei luoghi.** Un luogo viene chiamato con il suo nome nella tua lingua, poi con il nome
+  inglese se la tua lingua si scrive in caratteri latini, e altrimenti con il nome locale. Le grafie
+  in caratteri latini generate automaticamente non vengono più usate.
 * Correzioni a molte traduzioni, grazie alle revisioni di madrelingua.
 
 ## Modifiche tra la 2.0.95 e la 2.0.120

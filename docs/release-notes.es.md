@@ -42,6 +42,9 @@ Estos cambios están en la beta y llegarán con la próxima versión de producci
   un atajo o un asistente de voz ahora también quita la señal de la pantalla de inicio.
 * En iPhone, abrir *Ajustes* ya no hace que la aplicación se cierre después de haber cambiado allí
   algunos interruptores.
+* **Nombres de lugares.** Un lugar se nombra por su nombre en tu idioma, después por su nombre en
+  inglés si tu idioma se escribe con letras latinas y, si no, por su nombre local. Ya no se usan las
+  grafías en letras latinas generadas automáticamente.
 * Correcciones en muchas traducciones, gracias a las revisiones de hablantes nativos.
 
 ## Cambios entre la 2.0.95 y la 2.0.120
