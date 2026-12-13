@@ -34,7 +34,7 @@ class MvtNameTranslationTest {
             Tile.Value(string_value = localShopName),
             Tile.Value(string_value = "Daimaru Umeda (name_en)"),
             Tile.Value(string_value = "Daimaru Umeda (name_int)"),
-            Tile.Value(string_value = "Daimaru Umedaten"),
+            Tile.Value(string_value = "Daimaru Umeda (name:latin)"),
         )
         val shop = Tile.Feature(
             id = 10L,
@@ -108,20 +108,56 @@ class MvtNameTranslationTest {
     }
 
     @Test
-    fun aLatinScriptLanguageWithoutATranslationGetsTheRomanisedName() {
+    fun aLatinScriptLanguageWithoutATranslationGetsTheEnglishName() {
         val features = parse(nameKeysForLanguage("de", "DE"))
 
         val shop = features.shop()
-        assertEquals("Daimaru Umedaten", shop.translatedName)
-        assertEquals("Daimaru Umedaten", shop.getText(null).text)
-        // Which is only a fallback - English has a translation of its own
-        assertEquals("Daimaru Umeda", parse(nameKeysForLanguage("en", "GB")).shop().translatedName)
+        assertEquals("Daimaru Umeda", shop.translatedName)
+        assertEquals("Daimaru Umeda", shop.getText(null).text)
         features.assertNoNameTranslationProperties()
+    }
+
+    /** A lone shop with the local [name] and the given name:xx tags. */
+    private fun parseShop(name: String, translations: List<Pair<String, String>>, nameKeys: List<String>): MvtFeature {
+        val keys = listOf("class", "name") + translations.map { it.first }
+        val values = (listOf("shop", name) + translations.map { it.second }).map { Tile.Value(string_value = it) }
+        val shop = Tile.Feature(
+            id = 30L,
+            tags = keys.indices.flatMap { listOf(it, it) },
+            type = Tile.GeomType.POINT,
+            geometry = listOf(9, 200, 200),
+        )
+        val tile = Tile(listOf(Tile.Layer(version = 2, name = "poi", features = listOf(shop), keys = keys, values = values, extent = 4096)))
+        return vectorTileToGeoJson(
+            8000, 5000, tile, hashMapOf(), hashMapOf(), true, 14, nameKeys = nameKeys
+        ).flatMap { it.features }.map { it as MvtFeature }.single { it.name == name }
+    }
+
+    @Test
+    fun theTransliteratedNameIsNeverUsed() {
+        // name:latin is ICU's transliteration where there's no Latin-script name, which a TTS
+        // engine can't say properly - the local name is used instead
+        for ((local, latin) in listOf(
+            "مصطفى سنتر" to "mṣṭfy̱ sntr",
+            "梅田" to "méi tián",
+            "Київ" to "Kií̈v",
+        )) {
+            val shop = parseShop(local, listOf("name:latin" to latin), nameKeysForLanguage("en", "GB"))
+            assertNull(shop.translatedName)
+            assertEquals(local, shop.getText(null).text)
+        }
+        // A real English name is still used
+        val shop = parseShop(
+            "مصطفى سنتر",
+            listOf("name:latin" to "mṣṭfy̱ sntr", "name:en" to "Mustafa Center"),
+            nameKeysForLanguage("tr", "TR")
+        )
+        assertEquals("Mustafa Center", shop.translatedName)
     }
 
     @Test
     fun theLocalNameIsUsedWithoutATranslation() {
-        // Korean has no name:ko here, and isn't written in Latin letters to want name:latin
+        // Korean has no name:ko here, and isn't written in Latin letters to want name:en
         val features = parse(nameKeysForLanguage("ko", "KR"))
 
         val shop = features.shop()
@@ -154,11 +190,11 @@ class MvtNameTranslationTest {
     @Test
     fun nameKeysForEachLanguage() {
         assertEquals(emptyList(), nameKeysForLanguage(null, null))
-        assertEquals(listOf("name:en", "name:latin"), nameKeysForLanguage("en", "GB"))
-        assertEquals(listOf("name:pt", "name:latin"), nameKeysForLanguage("pt", "BR"))
+        assertEquals(listOf("name:en"), nameKeysForLanguage("en", "GB"))
+        assertEquals(listOf("name:pt", "name:en"), nameKeysForLanguage("pt", "BR"))
         assertEquals(listOf("name:zh-Hans", "name:zh"), nameKeysForLanguage("zh", "CN"))
         assertEquals(listOf("name:zh-Hant", "name:zh"), nameKeysForLanguage("zh", "HK"))
-        assertEquals(listOf("name:nb", "name:no", "name:latin"), nameKeysForLanguage("nb", "NO"))
+        assertEquals(listOf("name:nb", "name:no", "name:en"), nameKeysForLanguage("nb", "NO"))
         assertEquals(listOf("name:ja"), nameKeysForLanguage("ja", "JP"))
         assertEquals(listOf("name:sr"), nameKeysForLanguage("sr", "RS"))
     }
