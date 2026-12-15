@@ -99,6 +99,8 @@ class NativeAudioEngine(val service: SoundscapeService? = null) : AudioEngine {
     private external fun getListOfBeacons(): Array<String>
     private external fun setHrtfEnabled(engineHandle: Long, enabled: Boolean)
     private external fun setSuppressRestart(engineHandle: Long, suppress: Boolean)
+    // Debug builds only (SOUNDSCAPE_TEST_HOOKS): see simulateDisconnectForTest.
+    private external fun simulateDisconnect(engineHandle: Long, delayMicros: Int)
 
     private var _ttsRunningStateChange = MutableStateFlow(false)
     val ttsRunningStateChange = _ttsRunningStateChange.asStateFlow()
@@ -507,6 +509,18 @@ class NativeAudioEngine(val service: SoundscapeService? = null) : AudioEngine {
         synchronized(engineMutex) {
             if (engineHandle != 0L)
                 setSuppressRestart(engineHandle, suppress)
+        }
+    }
+
+    /**
+     * For the instrumented audio stress tests: reports a disconnect of the output stream the way
+     * Oboe does, on a native thread of its own after [delayMicros]. The native hook is compiled
+     * into debug builds only; in a release build this throws UnsatisfiedLinkError.
+     */
+    fun simulateDisconnectForTest(delayMicros: Int = 0) {
+        synchronized(engineMutex) {
+            if (engineHandle != 0L)
+                simulateDisconnect(engineHandle, delayMicros)
         }
     }
 

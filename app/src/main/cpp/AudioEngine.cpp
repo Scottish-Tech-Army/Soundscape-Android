@@ -827,3 +827,20 @@ Java_org_scottishtecharmy_soundscape_audio_NativeAudioEngine_audioConfigTextToSp
         ae->UpdateAudioConfig(id_string, sample_rate, format, channel_count);
     }
 }
+
+#ifdef SOUNDSCAPE_TEST_HOOKS
+// Debug builds only: see AudioMixer::simulateDisconnect. A release build has no such symbol, so
+// calling NativeAudioEngine.simulateDisconnectForTest there throws UnsatisfiedLinkError.
+extern "C"
+JNIEXPORT void JNICALL
+Java_org_scottishtecharmy_soundscape_audio_NativeAudioEngine_simulateDisconnect(
+        JNIEnv *env MAYBE_UNUSED,
+        jobject thiz MAYBE_UNUSED,
+        jlong engine_handle,
+        jint delay_us) {
+    auto *ae = reinterpret_cast<soundscape::AudioEngine *>(engine_handle);
+    if (ae) {
+        ae->SimulateDisconnect(delay_us);
+    }
+}
+#endif
