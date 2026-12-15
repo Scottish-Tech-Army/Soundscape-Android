@@ -39,6 +39,11 @@ add_library(${CMAKE_PROJECT_NAME} SHARED
         AudioMixer.cpp
         SupportLog.cpp)
 
+# Test hooks for the instrumented audio stress tests (AudioMixer::simulateDisconnect), compiled
+# into debug builds only.
+target_compile_definitions(${CMAKE_PROJECT_NAME} PRIVATE
+        $<$<CONFIG:Debug>:SOUNDSCAPE_TEST_HOOKS>)
+
 target_include_directories(${CMAKE_PROJECT_NAME} PRIVATE
         ${CMAKE_CURRENT_SOURCE_DIR}
 )

@@ -6,6 +6,10 @@
 #include <cstdint>
 #include <cstdarg>
 #include <cstdio>
+#ifdef SOUNDSCAPE_TEST_HOOKS
+#include <thread>
+#include <unistd.h>
+#endif
 
 namespace soundscape {
 
@@ -30,7 +34,7 @@ namespace soundscape {
                 ->setUsage(oboe::Usage::Media)
                 ->setContentType(oboe::ContentType::Music)
                 ->setDataCallback(this)
-                ->setErrorCallback(this);
+                ->setErrorCallback(m_ErrorForwarder);
 
         auto result = builder.openStream(m_Stream);
         if (result != oboe::Result::OK) {
@@ -39,22 +43,42 @@ namespace soundscape {
             return false;
         }
 
-        m_SampleRate = m_Stream->getSampleRate();
+        int rate = m_Stream->getSampleRate();
         SUPPORT_LOG("AudioMixer: stream opened (deviceId=%d, api=%s, rate=%d, channels=%d, "
                     "sharing=%s, framesPerCallback=%d, bufferCapacity=%d)",
                     m_Stream->getDeviceId(), oboe::convertToText(m_Stream->getAudioApi()),
-                    m_SampleRate, m_Stream->getChannelCount(),
+                    rate, m_Stream->getChannelCount(),
                     oboe::convertToText(m_Stream->getSharingMode()),
                     m_Stream->getFramesPerCallback(), m_Stream->getBufferCapacityInFrames());
         setDescription("deviceId=%d, api=%s, rate=%d, channels=%d, sharing=%s, "
                        "framesPerCallback=%d, bufferCapacity=%d",
                        m_Stream->getDeviceId(), oboe::convertToText(m_Stream->getAudioApi()),
-                       m_SampleRate, m_Stream->getChannelCount(),
+                       rate, m_Stream->getChannelCount(),
                        oboe::convertToText(m_Stream->getSharingMode()),
                        m_Stream->getFramesPerCallback(), m_Stream->getBufferCapacityInFrames());
 
-        m_Spatializer = std::make_unique<SteamAudioSpatializer>(m_SampleRate, FRAME_SIZE);
-        if (!m_Spatializer->isInitialized()) {
+        auto spatializer = std::make_unique<SteamAudioSpatializer>(rate, FRAME_SIZE);
+        bool spatializerOk = spatializer->isInitialized();
+        {
+            // One critical section, so that a source added or removed on the game thread sees
+            // either the old spatializer and effect ids or the new ones, never a mix.
+            std::lock_guard<std::mutex> guard(m_SourcesMutex);
+            int prevRate = m_SampleRate.exchange(rate);
+            bool rateChanged = (rate != prevRate);
+            if (rateChanged && m_Restarts.load() > 0)
+                SUPPORT_LOG("AudioMixer: sample rate changed %d -> %d on restart", prevRate, rate);
+            m_Spatializer = spatializerOk ? std::move(spatializer) : nullptr;
+            // Re-register existing sources (none on the first start). If the spatializer
+            // failed, their effect ids belonged to the old one, so drop them.
+            for (auto &ms: m_Sources) {
+                if (rateChanged)
+                    ms.source->setDeviceSampleRate(rate);
+                ms.effectId = (ms.source->needsSpatialize && m_Spatializer)
+                              ? m_Spatializer->createSourceEffect()
+                              : -1;
+            }
+        }
+        if (!spatializerOk) {
             SUPPORT_LOG("AudioMixer: spatializer init failed");
             setDescription("spatializer init failed, no audio output");
             m_Stream->close();
@@ -83,6 +107,9 @@ namespace soundscape {
     }
 
     bool AudioMixer::start() {
+        std::lock_guard<std::mutex> guard(m_StreamMutex);
+        m_Stopped = false;
+        m_ErrorForwarder = std::make_shared<StreamErrorForwarder>(this);
         if (!openStream())
             return false;
 
@@ -90,6 +117,22 @@ namespace soundscape {
     }
 
     void AudioMixer::stop() {
+        // Detach first, without m_StreamMutex: it waits for an error callback that is restarting
+        // the stream, and that restart takes m_StreamMutex.
+        std::shared_ptr<StreamErrorForwarder> forwarder;
+        {
+            std::lock_guard<std::mutex> streamGuard(m_StreamMutex);
+            forwarder = m_ErrorForwarder;
+        }
+        if (forwarder)
+            forwarder->detach();
+
+        std::lock_guard<std::mutex> streamGuard(m_StreamMutex);
+        if (m_Stopped)
+            return;
+        m_Stopped = true;
+        m_RestartPending.store(false);
+
         if (m_Stream) {
             m_Stream->requestStop();
             m_Stream->close();
@@ -105,69 +148,51 @@ namespace soundscape {
                 }
             }
             m_Sources.clear();
+            m_Spatializer.reset();
         }
 
-        m_Spatializer.reset();
         SUPPORT_LOG("AudioMixer: stopped");
     }
 
     void AudioMixer::addSource(AudioSourceBase *source) {
-        source->setDeviceSampleRate(m_SampleRate);
-
         MixerSource ms;
         ms.source = source;
 
+        // Under the lock: a restart replaces m_Spatializer and m_SampleRate on another thread.
+        // This also keeps SteamAudioSpatializer::m_Effects, which has no lock of its own, from
+        // changing while onAudioReady looks effects up in it.
+        std::lock_guard<std::mutex> guard(m_SourcesMutex);
+        source->setDeviceSampleRate(m_SampleRate);
         if (source->needsSpatialize && m_Spatializer) {
             ms.effectId = m_Spatializer->createSourceEffect();
         }
-        {
-            std::lock_guard<std::mutex> guard(m_SourcesMutex);
-            m_Sources.push_back(ms);
-        }
+        m_Sources.push_back(ms);
     }
 
     void AudioMixer::removeSource(AudioSourceBase *source) {
-        int effectId = -1;
-        {
-            std::lock_guard<std::mutex> guard(m_SourcesMutex);
-
-            for (auto it = m_Sources.begin(); it != m_Sources.end(); ++it) {
-                if (it->source == source) {
-                    if (it->effectId >= 0 && m_Spatializer)
-                        effectId = it->effectId;
-                    m_Sources.erase(it);
-                    break;
-                }
+        // Under the lock: a restart replaces m_Spatializer on another thread.
+        std::lock_guard<std::mutex> guard(m_SourcesMutex);
+        for (auto it = m_Sources.begin(); it != m_Sources.end(); ++it) {
+            if (it->source == source) {
+                if (it->effectId >= 0 && m_Spatializer)
+                    m_Spatializer->removeSourceEffect(it->effectId);
+                m_Sources.erase(it);
+                break;
             }
         }
-        if (effectId != -1)
-            m_Spatializer->removeSourceEffect(effectId);
     }
 
     bool AudioMixer::restart() {
+        if (m_Stopped)
+            return false;
         SUPPORT_LOG("AudioMixer: restarting after disconnect");
         m_Restarts.fetch_add(1);
         // Stream is already closed by Oboe before onErrorAfterClose fires; just drop the handle.
         m_Stream.reset();
 
-        int prevRate = m_SampleRate;
+        // openStream re-registers the existing sources with the new spatializer.
         if (!openStream())
             return false;
-
-        // Re-register all existing sources with the new spatializer.
-        bool rateChanged = (m_SampleRate != prevRate);
-        if (rateChanged)
-            SUPPORT_LOG("AudioMixer: sample rate changed %d -> %d on restart", prevRate, m_SampleRate);
-        {
-            std::lock_guard<std::mutex> guard(m_SourcesMutex);
-            for (auto &ms: m_Sources) {
-                if (rateChanged)
-                    ms.source->setDeviceSampleRate(m_SampleRate);
-                ms.effectId = ms.source->needsSpatialize
-                              ? m_Spatializer->createSourceEffect()
-                              : -1;
-            }
-        }
 
         // Allow the audio sink (e.g. Bluetooth A2DP) to stabilise before
         // mixing real audio. ~400 ms of silence at the device sample rate.
@@ -201,9 +226,16 @@ namespace soundscape {
         return result;
     }
 
-    void AudioMixer::onErrorAfterClose(oboe::AudioStream * /*stream*/, oboe::Result result) {
+    void AudioMixer::onErrorAfterClose(oboe::AudioStream *stream, oboe::Result result) {
         SUPPORT_LOG("AudioMixer: onErrorAfterClose: %s", oboe::convertToText(result));
         if (result == oboe::Result::ErrorDisconnected) {
+            std::lock_guard<std::mutex> guard(m_StreamMutex);
+            if (stream != m_Stream.get()) {
+                // Already replaced by a restart, or closed by stop(): restarting would drop the
+                // current stream.
+                SUPPORT_LOG("AudioMixer: disconnect of a stream no longer in use, ignored");
+                return;
+            }
             if (m_SuppressRestart.load()) {
                 SUPPORT_LOG("AudioMixer: restart suppressed (SCO active), deferring");
                 m_RestartPending.store(true);
@@ -217,10 +249,57 @@ namespace soundscape {
         }
     }
 
+    void StreamErrorForwarder::detach() {
+        std::lock_guard<std::mutex> guard(m_Mutex);
+        m_Mixer = nullptr;
+    }
+
+    void StreamErrorForwarder::onErrorAfterClose(oboe::AudioStream *stream, oboe::Result result) {
+        std::lock_guard<std::mutex> guard(m_Mutex);
+        if (m_Mixer)
+            m_Mixer->onErrorAfterClose(stream, result);
+        else
+            SUPPORT_LOG("AudioMixer: onErrorAfterClose after the mixer stopped: %s",
+                        oboe::convertToText(result));
+    }
+
+#ifdef SOUNDSCAPE_TEST_HOOKS
+    void AudioMixer::simulateDisconnect(int delayUs) {
+        std::shared_ptr<oboe::AudioStream> stream;
+        {
+            std::lock_guard<std::mutex> guard(m_StreamMutex);
+            stream = m_Stream;
+        }
+        if (!stream)
+            return;
+
+        // The same steps as Oboe's error thread (oboe_aaudio_error_thread_proc_common in
+        // AudioStreamAAudio.cpp): a detached thread holding only the stream calls the stream's
+        // own error callback, so this exercises whatever the mixer registered with the builder.
+        std::thread([stream, delayUs]() {
+            if (delayUs > 0)
+                usleep(delayUs);
+            auto *callback = stream->getErrorCallback();
+            if (!callback)
+                return;
+            auto error = oboe::Result::ErrorDisconnected;
+            if (callback->onError(stream.get(), error))
+                return;
+            stream->requestStop();
+            callback->onErrorBeforeClose(stream.get(), error);
+            stream->close();
+            callback->onErrorAfterClose(stream.get(), error);
+        }).detach();
+    }
+#endif
+
     void AudioMixer::setSuppressRestart(bool suppress) {
         SUPPORT_LOG("AudioMixer: setSuppressRestart(%s)", suppress ? "true" : "false");
         m_SuppressRestart.store(suppress);
-        if (!suppress && m_RestartPending.exchange(false)) {
+        if (suppress)
+            return;
+        std::lock_guard<std::mutex> guard(m_StreamMutex);
+        if (m_RestartPending.exchange(false)) {
             SUPPORT_LOG("AudioMixer: executing deferred restart");
             if (!restart())
                 SUPPORT_LOG("AudioMixer: deferred restart failed, no audio output until the engine is recreated");

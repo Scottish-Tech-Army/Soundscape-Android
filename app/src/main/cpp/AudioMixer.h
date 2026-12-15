@@ -12,8 +12,28 @@
 
 namespace soundscape {
 
-    class AudioMixer : public oboe::AudioStreamDataCallback,
-                       public oboe::AudioStreamErrorCallback {
+    class AudioMixer;
+
+    // Oboe reports a disconnect on a detached thread that holds only the stream, so the mixer
+    // can be destroyed (the service stopping) before onErrorAfterClose runs. The stream holds this
+    // forwarder by shared_ptr, so it outlives the stream, and once detach() has returned no
+    // callback reaches the mixer.
+    class StreamErrorForwarder : public oboe::AudioStreamErrorCallback {
+    public:
+        explicit StreamErrorForwarder(AudioMixer *mixer) : m_Mixer(mixer) {}
+
+        // Waits for a callback already in progress, so the mixer can be destroyed afterwards.
+        void detach();
+
+        // Called by Oboe on its error thread.
+        void onErrorAfterClose(oboe::AudioStream *stream, oboe::Result result) override;
+
+    private:
+        std::mutex m_Mutex;
+        AudioMixer *m_Mixer;
+    };
+
+    class AudioMixer : public oboe::AudioStreamDataCallback {
     public:
         AudioMixer();
 
@@ -45,23 +65,33 @@ namespace soundscape {
         // or why there's no output, and how often it has been restarted.
         std::string describe();
 
-        SteamAudioSpatializer *getSpatializer() { return m_Spatializer.get(); }
-
         // Oboe callbacks
         oboe::DataCallbackResult onAudioReady(
                 oboe::AudioStream *stream, void *audioData, int32_t numFrames) override;
 
-        void onErrorAfterClose(oboe::AudioStream *stream, oboe::Result result) override;
+        // Called by StreamErrorForwarder.
+        void onErrorAfterClose(oboe::AudioStream *stream, oboe::Result result);
+
+#ifdef SOUNDSCAPE_TEST_HOOKS
+        // Debug builds only, for the instrumented stress tests: reports a disconnect of the
+        // current stream the way Oboe does, on a detached thread after delayUs.
+        void simulateDisconnect(int delayUs);
+#endif
 
     private:
         bool openStream();      // open, init spatializer and get ready to playback
         bool startStream();     // start the stream
-        bool restart();
+        bool restart();         // m_StreamMutex must be held
 
         static constexpr int FRAME_SIZE = 1024;
 
-        int m_SampleRate = 48000;
+        std::atomic<int> m_SampleRate{48000};  // written under m_SourcesMutex
+        // Guards m_Stream and m_Spatializer replacement: a restart runs on Oboe's error thread or
+        // the JNI thread (deferred SCO restart), and stop() on the thread destroying the engine.
+        std::mutex m_StreamMutex;
         std::shared_ptr<oboe::AudioStream> m_Stream;
+        std::shared_ptr<StreamErrorForwarder> m_ErrorForwarder;
+        bool m_Stopped = false;  // guarded by m_StreamMutex
 
         std::unique_ptr<SteamAudioSpatializer> m_Spatializer;
 

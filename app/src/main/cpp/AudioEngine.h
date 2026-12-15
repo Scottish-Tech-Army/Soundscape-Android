@@ -112,6 +112,13 @@ namespace soundscape {
                 m_pMixer->setSuppressRestart(suppress);
         }
 
+#ifdef SOUNDSCAPE_TEST_HOOKS
+        void SimulateDisconnect(int delayUs) {
+            if (m_pMixer)
+                m_pMixer->simulateDisconnect(delayUs);
+        }
+#endif
+
         void UpdateAudioConfig(std::string &utterance_id,
                                int sample_rate,
                                int audio_format,
