@@ -508,4 +508,44 @@ class FusedGeocoderTest {
 
         assertEquals(3000, currentTime)
     }
+
+    @Test
+    fun getAddressFromLngLat_platformStreetNumber_doesNotWaitForPhoton() = runTest {
+        // A house number from the platform geocoder is the answer whatever Photon says, so a slow
+        // Photon mustn't hold it up. Waiting for it kept My Location silent until MultiGeocoder's
+        // timeout, which then dropped the platform's answer too.
+        val platformResult = LocationDescription(
+            name = "Platform House",
+            location = origin,
+            locationType = LocationType.StreetNumber,
+        )
+        val fused = FusedGeocoder(
+            buildGridState(),
+            photonGeocoderReturningNothing(delayMs = 60_000),
+            FakePlatformGeocoder(lngLatResult = platformResult, delayMs = 200),
+        )
+
+        val result = fused.getAddressFromLngLat(UserGeometry(location = origin), null, false)
+
+        assertSame(platformResult, result)
+        assertEquals(200, currentTime)
+    }
+
+    @Test
+    fun getAddressFromLngLat_platformWithoutStreetNumber_stillWaitsForPhoton() = runTest {
+        val platformResult = LocationDescription(
+            name = "Some Road",
+            location = origin,
+            locationType = LocationType.Street,
+        )
+        val fused = FusedGeocoder(
+            buildGridState(),
+            photonGeocoderReturningNothing(delayMs = 3000),
+            FakePlatformGeocoder(lngLatResult = platformResult, delayMs = 200),
+        )
+
+        fused.getAddressFromLngLat(UserGeometry(location = origin), null, false)
+
+        assertEquals(3000, currentTime)
+    }
 }

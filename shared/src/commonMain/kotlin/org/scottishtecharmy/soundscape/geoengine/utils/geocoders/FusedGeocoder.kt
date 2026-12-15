@@ -21,8 +21,8 @@ private val logger = AppLog.tag("FusedGeocoder")
  */
 class FusedGeocoder(
     val gridState: GridState,
-    photonGeocoder: PhotonGeocoder,
-    platformGeocoder: SoundscapeGeocoder? = null,
+    private val photonGeocoder: PhotonGeocoder,
+    private val platformGeocoder: SoundscapeGeocoder? = null,
 ) : SoundscapeGeocoder() {
 
     private val geocoderList: List<SoundscapeGeocoder> =
@@ -123,25 +123,25 @@ class FusedGeocoder(
         localizedStrings: LocalizedStrings?,
         ignoreHouseNumbers: Boolean
     ): LocationDescription? {
-        // One scope around all of the lookups, so that they run at the same time: a scope each
-        // would wait for the first geocoder to finish before starting the next
-        val geocoderResults = coroutineScope {
-            geocoderList.map { geocoder ->
-                async {
-                    geocoder.getAddressFromLngLat(
-                        userGeometry,
-                        localizedStrings,
-                        ignoreHouseNumbers
-                    )
-                }
-            }.awaitAll()
-        }
-
-        val platformResult = if (geocoderList.size > 1) geocoderResults[0] else null
-        val result = if (platformResult?.locationType == LocationType.StreetNumber) {
-            platformResult
-        } else {
-            if (geocoderList.size > 1) geocoderResults[1] else geocoderResults[0]
+        // Both lookups start at once. A house number from the platform geocoder is always the
+        // answer, so when it has one Photon is cancelled rather than waited for: a slow Photon
+        // used to hold My Location until MultiGeocoder's timeout, which then threw the platform's
+        // answer away along with it.
+        val result = coroutineScope {
+            val photonLookup = async {
+                photonGeocoder.getAddressFromLngLat(userGeometry, localizedStrings, ignoreHouseNumbers)
+            }
+            val platformResult = platformGeocoder?.getAddressFromLngLat(
+                userGeometry,
+                localizedStrings,
+                ignoreHouseNumbers
+            )
+            if (platformResult?.locationType == LocationType.StreetNumber) {
+                photonLookup.cancel()
+                platformResult
+            } else {
+                photonLookup.await()
+            }
         }
         // A network geocoder's house can be further down the street - the platform one picks
         // whichever of its answers is on the map matched road, and an address range is placed
