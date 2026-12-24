@@ -212,6 +212,12 @@ namespace soundscape {
             m_jBeaconListener = nullptr;
             return;
         }
+        m_jMethodId_onQueueStalled = env->GetMethodID(listener_class, "onQueueStalled", "()V");
+        if (m_jMethodId_onQueueStalled == nullptr) {
+            // Without it a stalled queue is still cleared here, just not in the TTS service.
+            env->ExceptionClear();
+            TRACE("AudioEngine::SetBeaconEventsListener - Failed to get method ID for onQueueStalled");
+        }
         TRACE("AudioEngine::SetBeaconEventsListener - Successfully set up listener.");
     }
 
@@ -221,14 +227,14 @@ namespace soundscape {
             m_jBeaconListener = nullptr;
             m_pJvm = nullptr;
             m_jMethodId_onAllBeaconsCleared = nullptr;
+            m_jMethodId_onQueueStalled = nullptr;
             TRACE("AudioEngine::ClearBeaconEventsListener - Listener cleared.");
         }
     }
 
-    void AudioEngine::NotifyAllBeaconsCleared(int line) {
-        if (m_pJvm == nullptr || m_jBeaconListener == nullptr ||
-            m_jMethodId_onAllBeaconsCleared == nullptr) {
-            TRACE("NotifyAllBeaconsCleared: JNI listener not set up, cannot notify Kotlin.");
+    void AudioEngine::CallListener(jmethodID method, const char *name, int line) {
+        if (m_pJvm == nullptr || m_jBeaconListener == nullptr || method == nullptr) {
+            TRACE("%s: JNI listener not set up, cannot notify Kotlin.", name);
             return;
         }
 
@@ -238,21 +244,21 @@ namespace soundscape {
 
         if (getEnvStat == JNI_EDETACHED) {
             if (m_pJvm->AttachCurrentThread(&env, nullptr) != 0) {
-                TRACE("NotifyAllBeaconsCleared: Failed to attach current thread to JVM");
+                TRACE("%s: Failed to attach current thread to JVM", name);
                 return;
             }
             didAttach = true;
         } else if (getEnvStat == JNI_EVERSION) {
-            TRACE("NotifyAllBeaconsCleared: JNI version not supported");
+            TRACE("%s: JNI version not supported", name);
             return;
         } else if (getEnvStat == JNI_OK) {
             // Already attached
         }
 
-        env->CallVoidMethod(m_jBeaconListener, m_jMethodId_onAllBeaconsCleared);
+        env->CallVoidMethod(m_jBeaconListener, method);
 
         if (env->ExceptionCheck()) {
-            TRACE("NotifyAllBeaconsCleared: Exception occurred calling Kotlin method");
+            TRACE("%s: Exception occurred calling Kotlin method", name);
             env->ExceptionDescribe();
             env->ExceptionClear();
         }
@@ -260,7 +266,15 @@ namespace soundscape {
         if (didAttach) {
             m_pJvm->DetachCurrentThread();
         }
-        TRACE("NotifyAllBeaconsCleared from %d: Kotlin notified.", line);
+        TRACE("%s from %d: Kotlin notified.", name, line);
+    }
+
+    void AudioEngine::NotifyAllBeaconsCleared(int line) {
+        CallListener(m_jMethodId_onAllBeaconsCleared, "NotifyAllBeaconsCleared", line);
+    }
+
+    void AudioEngine::NotifyQueueStalled(int line) {
+        CallListener(m_jMethodId_onQueueStalled, "NotifyQueueStalled", line);
     }
 
     void
@@ -331,6 +345,7 @@ namespace soundscape {
                                       proximityNear);
                 ++it;
             }
+            ClearStalledQueue();
             if (!m_QueuedBeacons.empty()) {
                 auto queued_beacon = *m_QueuedBeacons.begin();
                 if (start_next && queued_beacon->CanStart()) {
@@ -372,6 +387,51 @@ namespace soundscape {
         }
         m_QueuedBeacons.clear();
         m_QueuedBeaconPlaying = false;
+    }
+
+    // Normal speech starts within about a second of being queued (1.3 s at worst in a field log).
+    // The timeout only runs while the item is at the head of the queue with nothing playing.
+    static constexpr auto QUEUE_HEAD_START_TIMEOUT = std::chrono::seconds(10);
+
+    // Clears the whole queue if its head has waited too long for the TTS engine to start it. The
+    // utterance may still be held in the system TTS service, which runs one queue for every app,
+    // and then everything queued behind it would stall too. So rather than drop just the head,
+    // this does what a button press does: clear the queue here, and have Kotlin stop the TTS
+    // service's speech for this app.
+    void AudioEngine::ClearStalledQueue() {
+        std::lock_guard<std::recursive_mutex> guard(m_BeaconsMutex);
+        if (m_QueuedBeaconPlaying || m_QueuedBeacons.empty()) {
+            m_WaitingHeadHandle = 0;
+            return;
+        }
+        auto head = m_QueuedBeacons.front();
+        if (head->CanStart()) {
+            m_WaitingHeadHandle = 0;
+            return;
+        }
+        auto now = std::chrono::steady_clock::now();
+        if (head->m_Handle != m_WaitingHeadHandle) {
+            m_WaitingHeadHandle = head->m_Handle;
+            m_WaitingHeadSince = now;
+            return;
+        }
+        if (now - m_WaitingHeadSince < QUEUE_HEAD_START_TIMEOUT)
+            return;
+
+        SUPPORT_LOG("Queue start timeout: clearing %zu queued, as the TTS engine didn't begin "
+                    "speech %s within %llds", m_QueuedBeacons.size(), head->m_UtteranceId.c_str(),
+                    static_cast<long long>(QUEUE_HEAD_START_TIMEOUT.count()));
+        m_WaitingHeadHandle = 0;
+        // Nothing in the queue has started (m_QueuedBeaconPlaying is false), so none of it is in
+        // m_Beacons and ClearQueue deletes it all.
+        for (auto queued: m_QueuedBeacons) {
+            queued->Abandon();
+        }
+        ClearQueue();
+        if (m_Beacons.empty()) {
+            NotifyAllBeaconsCleared(__LINE__);
+        }
+        NotifyQueueStalled(__LINE__);
     }
 
     unsigned int AudioEngine::GetQueueDepth() {

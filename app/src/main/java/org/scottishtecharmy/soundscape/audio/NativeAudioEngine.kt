@@ -533,6 +533,22 @@ class NativeAudioEngine(val service: SoundscapeService? = null) : AudioEngine {
     }
 
     /**
+     * Called from JNI when the audio engine has cleared its queue because the speech at its head
+     * never started. The utterance may still be held in the system TTS service, holding up all
+     * of this app's speech behind it, so stop the service's speech too, as a button press does.
+     * This runs on the audio engine's update thread with its lock held, so the stop is launched
+     * rather than made here.
+     */
+    @Suppress("unused")
+    fun onQueueStalled() {
+        engineCoroutineScope.launch {
+            if (::ttsEngine.isInitialized && ttsEngine.checkTextToSpeechInitialization(false)) {
+                ttsEngine.stop()
+            }
+        }
+    }
+
+    /**
      * Sets up this NativeAudioEngine instance as a listener for beacon events in the C++ AudioEngine.
      */
     private external fun setBeaconEventsListener(nativeHandle: Long)

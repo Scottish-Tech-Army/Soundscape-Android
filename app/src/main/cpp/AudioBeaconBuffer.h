@@ -60,6 +60,9 @@ namespace soundscape {
             return !isFinished() && !muted.load() && m_Mode.load() != TOO_FAR_MODE;
         }
 
+        // The source is being dropped without ever having played.
+        virtual void Abandon() {}
+
         void UpdateAudioConfig(int sample_rate, int audio_format, int channel_count) {
             m_SrcSampleRate = sample_rate;
             m_SrcAudioFormat = audio_format;
@@ -120,6 +123,10 @@ namespace soundscape {
                        int channelCount);
 
         ~TtsAudioSource() override;
+
+        // Shuts the socket down, so that if the TTS engine does start the utterance later its
+        // writes fail and it reports an error, rather than blocking on a socket nobody reads.
+        void Abandon() override;
 
         // AudioSourceBase interface
         int readPcm(float *outMono, int numFrames) override;

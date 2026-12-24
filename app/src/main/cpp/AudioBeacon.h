@@ -51,6 +51,9 @@ namespace soundscape {
 
         virtual bool CanStart() = 0;
 
+        // Called on queued audio that is being dropped before it ever started.
+        void Abandon();
+
         void UpdateAudioConfig(int sample_rate, int audio_format, int channel_count);
 
         AudioEngine *m_pEngine;

@@ -3,6 +3,7 @@
 #include <cassert>
 #include <android/log.h>
 #include <fcntl.h>
+#include <sys/socket.h>
 #include <cmath>
 #include <jni.h>
 #include <cstring>
@@ -248,6 +249,10 @@ TtsAudioSource::TtsAudioSource(PositionedAudio *parent,
 
 TtsAudioSource::~TtsAudioSource() {
     close(m_TtsSocket);
+}
+
+void TtsAudioSource::Abandon() {
+    shutdown(m_TtsSocket, SHUT_RDWR);
 }
 
 int TtsAudioSource::readPcm(float *outMono, int numFrames) {
