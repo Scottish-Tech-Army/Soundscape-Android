@@ -142,6 +142,11 @@ there:
   without one` bracket a stretch with no fixes at all, which otherwise leaves nothing in the log -
   summaries are only written as fixes arrive, so a gap also stretches the next one's period
   (`Callouts in last 279s`). Not checked during Street Preview.
+  `audio busy` near 60 every minute while Soundscape says nothing means the audio queue was
+  stuck: up to 2.0.125, speech the TTS engine never began (a `speakCallout` with no
+  `OnBeginSynthesis` after it) blocked every automatic callout until a button press cleared
+  the queue. Later builds clear the queue after 10s, as a button press does, and log
+  `Queue start timeout: clearing N queued ...`.
   Fixes all stationary: the user was standing still, or the detector thought so. Fixes moving
   but produced 0: the settings had nothing to say there. `Setting changed: key = value` catches a
   change mid-walk, e.g. the headphone button stepping Callout Detail down to Silent.

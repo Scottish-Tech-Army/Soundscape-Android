@@ -1,5 +1,6 @@
 #pragma once
 
+#include <chrono>
 #include <set>
 #include <list>
 #include <thread>
@@ -140,15 +141,26 @@ namespace soundscape {
         std::list<PositionedAudio *> m_QueuedBeacons;
         bool m_QueuedBeaconPlaying = false;
 
+        // The queue head that is waiting to start, and since when. Speech can't start until the
+        // TTS engine has begun synthesising it, and an engine that never does would otherwise
+        // block the queue, and with it every automatic callout, until something clears it.
+        uint64_t m_WaitingHeadHandle = 0;
+        std::chrono::steady_clock::time_point m_WaitingHeadSince;
+
+        void ClearStalledQueue();
+
         bool m_BeaconMute = false;
 
         // For JNI callbacks
         JavaVM *m_pJvm = nullptr;
         jobject m_jBeaconListener = nullptr;
         jmethodID m_jMethodId_onAllBeaconsCleared = nullptr;
+        jmethodID m_jMethodId_onQueueStalled = nullptr;
 
-        // Helper to notify Kotlin
+        // Helpers to notify Kotlin
+        void CallListener(jmethodID method, const char *name, int line);
         void NotifyAllBeaconsCleared(int line);
+        void NotifyQueueStalled(int line);
     };
 
 } // soundscape

@@ -85,6 +85,12 @@ void PositionedAudio::Init(double degrees_off_axis,
     m_pEngine->AddBeacon(this, queued);
 }
 
+void PositionedAudio::Abandon() {
+    if (m_pAudioSource) {
+        m_pAudioSource->Abandon();
+    }
+}
+
 void PositionedAudio::PlayNow() {
     RegisterWithMixer();
 }

@@ -26,6 +26,7 @@
 # Ensure that we can callback from the AudioEngine
 -keep class org.scottishtecharmy.soundscape.audio.NativeAudioEngine {
     public void onAllBeaconsCleared();
+    public void onQueueStalled();
     public static void nativeLog(java.lang.String);
 }
 
