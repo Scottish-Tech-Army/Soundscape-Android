@@ -43,12 +43,11 @@ Each Android phone loops through a **cycle**:
 5. It collects crashes and ANRs (from Android's dropbox), logcat, memory (PSS),
    battery and the app process's uptime.
 
-Throughout, it follows the app's audio engine in logcat and records an
-`audio_stall` event whenever the engine clears its queue because the TTS engine
-never started its speech. The app recovers by itself, so this doesn't fail the
-cycle; the summary page counts them for each phone. Release builds send Kotlin
-logging to logcat only from Warn up, but the C++ `SUPPORT_LOG` lines are always
-there.
+Throughout, it follows the app's log live and saves it as `app.log` in the
+cycle's folder. It records an `audio_stall` event, with the log lines that led up
+to it, whenever the audio engine clears its queue because the TTS engine never
+started its speech. The app recovers by itself, so this doesn't fail the cycle;
+the summary page counts them for each phone.
 
 Results go into `test-farm/farm.db`, with a summary page at
 `test-farm/report.html` that refreshes every minute.
@@ -77,6 +76,10 @@ because its iOS driver needs Xcode on a Mac. Instead the farm uses
 
 The farm doesn't use any debug-only hooks:
 
+- **Logging:** release builds only send Kotlin warnings and errors to logcat.
+  `adb shell setprop log.tag.Soundscape VERBOSE` makes the app send everything,
+  once it's restarted, until the phone reboots. It works on any phone with adb,
+  not just the farm's. The log includes the user's location.
 - **Analytics:** setting `firebase.test.lab` makes `MainActivity` use dummy
   analytics, as it does in Firebase Test Lab.
 - **Location:** a small mock location helper app (`test-farm/mock-location/`,

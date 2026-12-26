@@ -18,6 +18,7 @@ Results go into farm.db and report.html next to this script. See README.md.
 """
 
 import argparse
+import collections
 import bisect
 import contextlib
 import datetime as dt
@@ -325,6 +326,12 @@ def installed_version(serial):
     return int(m.group(1)) if m else None
 
 
+def app_uid(serial):
+    out = shell(serial, f"cmd package list packages -U {PACKAGE}", timeout=15)
+    m = re.search(rf"^package:{re.escape(PACKAGE)} uid:(\d+)", out, re.M)
+    return int(m.group(1)) if m else None
+
+
 def find_aapt2():
     sdk = os.environ.get("ANDROID_HOME") or os.path.expanduser("~/Android/Sdk")
     tools = sorted(glob.glob(os.path.join(sdk, "build-tools", "*", "aapt2")))
@@ -592,45 +599,71 @@ class LocationFeeder(threading.Thread):
 
 
 # Written by AudioEngine::ClearStalledQueue in AudioEngine.cpp (2.0.126 on), straight to logcat
-# from C++, so release builds have it although their Kotlin logging only reaches logcat from
-# Warn up. test_farm.py checks that the C++ still says this.
+# from C++. test_farm.py checks that the C++ still says this. The tag is matched too, because
+# with the app's full log on, Kotlin repeats each C++ line under its own tag.
 QUEUE_STALL_TEXT = "Queue start timeout: clearing"
+QUEUE_STALL_RE = re.compile(r" AudioEngine\s*: " + QUEUE_STALL_TEXT)
 LOGCAT_TIME_RE = re.compile(r"^(\d\d-\d\d \d\d:\d\d:\d\d\.\d{3}) ")
+# SoundscapeApplication sends the app's whole log to logcat when this is VERBOSE; release builds
+# otherwise only send warnings and errors.
+VERBOSE_LOG_PROP = "log.tag.Soundscape"
 
 
 class LogWatcher(threading.Thread):
-    """Follows the app's audio engine in logcat and records an `audio_stall` event each time it
+    """Follows everything the app writes to logcat. Saves it as app.log in the cycle's folder, and
+    records an `audio_stall` event, with the lines that led up to it, each time the audio engine
     clears its queue because the TTS engine never started its speech.
 
-    Followed live rather than looked for in the logcat saved at the end of a cycle: some phones'
-    log buffers only go back a few minutes, and a cycle takes an hour.
+    Followed live rather than taken from the logcat saved at the end of a cycle: some phones' log
+    buffers only go back a few minutes, and a cycle takes an hour.
     """
 
     def __init__(self, serial, db, alive):
         super().__init__(daemon=True)
         self.serial, self.db, self.alive = serial, db, alive
         self.since = None  # phone time of the last line read, to carry on from
-        self.seen = set()  # stalls already recorded: logcat -T repeats lines at `since`
+        self.at_since = set()  # the lines read with that time
+        self.repeats = set()  # lines logcat -T sends again when carrying on
+        self.recent = collections.deque(maxlen=200)  # the lines before a stall
         self.proc = None
+        self.file = None
+        self.file_lock = threading.Lock()
+
+    def save_to(self, folder):
+        """Saves the log in `folder` from now on, until the next cycle gives another."""
+        with self.file_lock:
+            if self.file:
+                self.file.close()
+            self.file = open(os.path.join(folder, "app.log"), "a", buffering=1)
 
     def handle(self, line):
-        line = line.strip()
+        line = line.rstrip()
         m = LOGCAT_TIME_RE.match(line)
-        if not m:
+        if not m or line in self.repeats:
             return
-        self.since = m.group(1)
-        if QUEUE_STALL_TEXT in line and line not in self.seen:
-            self.seen.add(line)
-            self.db.event(self.serial, "audio_stall", installed_version(self.serial), line)
+        if m.group(1) != self.since:
+            self.since, self.at_since = m.group(1), set()
+        self.at_since.add(line)
+        with self.file_lock:
+            if self.file:
+                self.file.write(line + "\n")
+        if QUEUE_STALL_RE.search(line):
+            self.db.event(self.serial, "audio_stall", installed_version(self.serial),
+                          "\n".join([line, "", "Before it:", *self.recent]))
+        self.recent.append(line)
 
-    def follow(self):
+    def follow(self, uid):
         """Reads the log until logcat ends, which it does when the phone is unplugged."""
+        self.repeats = set(self.at_since)
+        # Picked out by uid, which stays the same when the app restarts, and on the phone, to keep
+        # everything else in the log off the USB. logcat's own --uid needs Android 13.
+        command = (f"logcat -v threadtime -v uid -T '{self.since}' "
+                   f"| grep --line-buffered -E '^.{{18}} +{uid} '")
         with children_lock:
             if stop_event.is_set() or not self.alive.is_set():
                 return
             self.proc = proc = subprocess.Popen(
-                ["adb", "-s", self.serial, "logcat", "-v", "threadtime", "-T", self.since,
-                 "-s", "AudioEngine:I"],
+                ["adb", "-s", self.serial, "shell", command], stdin=subprocess.DEVNULL,
                 stdout=subprocess.PIPE, stderr=subprocess.DEVNULL, text=True, errors="replace")
             children.add(proc)
         try:
@@ -650,15 +683,20 @@ class LogWatcher(threading.Thread):
                     # The phone's own clock, which may not agree with this computer's.
                     now = shell(self.serial, "date '+%m-%d %H:%M:%S'", timeout=15)
                     self.since = f"{now}.000" if LOGCAT_TIME_RE.match(f"{now}.000 ") else None
-                if self.since is not None:
-                    self.follow()
+                uid = app_uid(self.serial)
+                if self.since is not None and uid is not None:
+                    self.follow(uid)
             except Exception as e:  # keep watching; a gap is better than none at all
                 log(self.serial, f"log watcher: {e!r}")
             stop_event.wait(5)
+        with self.file_lock:
+            if self.file:
+                self.file.close()
+                self.file = None
 
-    def stop(self):
-        """Call after clearing `alive`. A logcat started while the phone is away waits for it to
-        come back, and would then record each stall alongside the new worker's watcher."""
+    def restart(self):
+        """Ends the logcat being read. The thread starts another, unless `alive` is cleared: then
+        it finishes, rather than wait for the phone and record alongside a new worker's watcher."""
         with children_lock:
             if self.proc is not None:
                 self.proc.kill()
@@ -942,6 +980,7 @@ class Worker(threading.Thread):
         adb(s, "logcat", "-G", "16M")
         self.log_watcher = LogWatcher(s, self.db, self.alive)
         self.log_watcher.start()
+        self.verbose_app_log()
         self.quieten()
         self.set_sensors()
         lock_shade(s)
@@ -953,6 +992,17 @@ class Worker(threading.Thread):
             self.feeder = LocationFeeder(s, gpx, self.cfg["default_location"],
                                          self.cfg["replay_speed_mps"], self.db, self.alive)
             self.feeder.start()
+
+    def verbose_app_log(self):
+        """Has the app send its whole log to logcat (see SoundscapeApplication), for LogWatcher.
+        The property lasts until the phone reboots. The app only reads it as it starts, so stop
+        it if it was running without; the first flow starts it again."""
+        s = self.serial
+        if shell(s, f"getprop {VERBOSE_LOG_PROP}") == "VERBOSE":
+            return
+        shell(s, f"setprop {VERBOSE_LOG_PROP} VERBOSE")
+        if shell(s, f"pidof {PACKAGE}"):
+            shell(s, f"am force-stop {PACKAGE}")
 
     def set_sensors(self):
         """Puts the sensor service into the mode the phone's `sensors` setting
@@ -1136,6 +1186,8 @@ class Worker(threading.Thread):
         kind = "upgrade" if upgrade and before else "install"
         if ok:
             self.db.execute("INSERT OR REPLACE INTO installs VALUES(?,?)", (s, self.last_update()))
+            if self.log_watcher:
+                self.log_watcher.restart()  # a fresh install has a new uid
         self.db.event(s, kind if ok else "error", build["version_code"],
                       f"{kind} {before} -> {build['version_name']} ({build['version_code']})"
                       + ("" if ok else "\n" + out))
@@ -1602,6 +1654,8 @@ class Worker(threading.Thread):
             stop_event.wait(300)
             return
         os.makedirs(cycle_dir, exist_ok=True)
+        if self.log_watcher:
+            self.log_watcher.save_to(cycle_dir)
 
         device_since = shell(s, "date '+%Y-%m-%d %H:%M:%S'")
         adb(s, "logcat", "-c")
@@ -1752,7 +1806,7 @@ class Worker(threading.Thread):
         finally:
             self.alive.clear()
             if self.log_watcher:
-                self.log_watcher.stop()
+                self.log_watcher.restart()
             set_state(self.serial, "disconnected")
 
 
