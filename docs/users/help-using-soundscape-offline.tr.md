@@ -24,6 +24,8 @@ Soundscape normalde siz hareket ettikçe harita verilerini indirir. İnternet ba
 
 Haritalar büyük olabilir, bu yüzden mümkünse Wi-Fi kullanın.
 
+Çevrimdışı harita indiremiyorsanız, indirebilen biri size harita dosyasını gönderebilir, örneğin bir mesajlaşma uygulamasıyla. Yüklemek için *Çevrimdışı haritalar* bölümünü açın, *Dosyadan çevrimdışı harita içe aktar* seçeneğini seçin ve dosyayı seçin.
+
 ## Çevrimdışı harita olmadan
 
 Anonslar yakın zamanda ziyaret ettiğiniz yerlerde hâlâ çalışabilir, çünkü telefonunuz bazı harita verilerini bir süre saklar. Arama yalnızca kayıtlı noktalarınızı bulur. Telefonunuz yeniden çevrimiçi olduğunda her şey normale döner.

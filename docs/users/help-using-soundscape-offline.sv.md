@@ -24,6 +24,8 @@ Soundscape laddar normalt ned kartdata medan du rör dig. Utan internetanslutnin
 
 Kartor kan vara stora, så använd wifi om du kan.
 
+Om du inte kan ladda ned en offlinekarta kan någon som kan skicka kartfilen till dig, till exempel i en meddelandeapp. Installera den genom att öppna *Offlinekartor*, välja *Importera offlinekarta från fil* och välja filen.
+
 ## Utan offlinekarta
 
 Informationsljud kan fortfarande fungera på platser du nyligen har besökt, eftersom telefonen sparar en del kartdata en tid. Sökningen hittar bara dina platsmarkörer. Allt blir som vanligt när telefonen är online igen.

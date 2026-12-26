@@ -24,6 +24,8 @@ Soundscape télécharge normalement les données cartographiques au fil de vos d
 
 Les cartes peuvent être volumineuses. Utilisez le Wi-Fi si possible.
 
+Si vous ne pouvez pas télécharger une carte hors ligne, une personne qui le peut peut vous envoyer le fichier de la carte, par exemple dans une application de messagerie. Pour l'installer, ouvrez *Cartes hors ligne*, sélectionnez *Importer une carte hors ligne depuis un fichier* et choisissez le fichier.
+
 ## Sans carte hors ligne
 
 Les annonces peuvent encore fonctionner dans les lieux que vous avez visités récemment, car votre téléphone garde certaines données cartographiques pendant un moment. La recherche ne trouve que vos marqueurs. Tout redevient normal quand votre téléphone est de nouveau en ligne.

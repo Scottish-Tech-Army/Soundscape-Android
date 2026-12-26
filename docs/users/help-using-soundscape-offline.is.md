@@ -24,6 +24,8 @@ Soundscape hleður venjulega niður kortagögnum á meðan þú ert á ferð. Á
 
 Kort geta verið stór, svo notaðu Wi-Fi ef þú getur.
 
+Ef þú getur ekki hlaðið niður ónettengdu korti getur einhver sem getur það sent þér kortaskrána, til dæmis í skilaboðaforriti. Til að setja það upp skaltu opna *Ónettengd kort*, velja *Flytja inn ónettengt kort úr skrá* og velja skrána.
+
 ## Án ónettengds korts
 
 Tilkynningar geta enn virkað á stöðum sem þú heimsóttir nýlega, því síminn geymir sum kortagögn um tíma. Leit finnur aðeins merkin þín. Allt verður eðlilegt aftur þegar síminn er kominn aftur á netið.

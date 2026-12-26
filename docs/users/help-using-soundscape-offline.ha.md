@@ -24,6 +24,8 @@ A al'ada Soundscape yana sauke bayanan taswira yayin da kuke motsawa. Idan babu 
 
 Taswirori na iya zama manya, don haka ku yi amfani da Wi-Fi idan za ku iya.
 
+Idan ba za ku iya zazzage taswirar offline ba, wani da zai iya na iya aiko muku da fayil ɗin taswirar, misali a manhajar aika saƙonni. Don shigar da ita, ku buɗe *Taswirorin Offline*, ku zaɓi *Shigo da Taswirar Offline daga Fayil* sannan ku zaɓi fayil ɗin.
+
 ## Idan babu taswirar offline
 
 Sanarwowi na iya ci gaba da aiki a wuraren da kuka ziyarta kwanan nan, domin wayarku tana ajiye wasu bayanan taswira na ɗan lokaci. Bincike yana samun alamominku kawai. Komai yana komawa daidai idan wayarku ta dawo kan intanet.

@@ -24,6 +24,8 @@ Normalmente, o Soundscape baixa os dados do mapa conforme você se desloca. Sem 
 
 Os mapas podem ser grandes, então use Wi-Fi se puder.
 
+Se você não consegue baixar um mapa offline, alguém que consiga pode enviar o arquivo do mapa para você, por exemplo em um aplicativo de mensagens. Para instalá-lo, abra *Mapas Offline*, selecione *Importar mapa offline de um arquivo* e escolha o arquivo.
+
 ## Sem um mapa offline
 
 As notificações ainda podem funcionar em lugares que você visitou há pouco tempo, porque o telefone guarda alguns dados do mapa por um tempo. A pesquisa encontra apenas os seus favoritos. Tudo volta ao normal quando o telefone estiver online de novo.

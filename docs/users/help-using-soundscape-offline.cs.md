@@ -24,6 +24,8 @@ Soundscape obvykle stahuje mapová data, když se pohybujete. Bez připojení k 
 
 Mapy mohou být velké, proto pokud možno použijte Wi-Fi.
 
+Pokud offline mapu stáhnout nemůžete, může vám soubor s mapou poslat někdo, kdo to dokáže, například v aplikaci pro zasílání zpráv. Mapu nainstalujete tak, že otevřete *Offline mapy*, vyberete *Importovat offline mapu ze souboru* a zvolíte soubor.
+
 ## Bez offline mapy
 
 Hlášení mohou dál fungovat na nedávno navštívených místech, protože telefon si část mapových dat nějakou dobu uchovává. Hledání najde jen vaše značky. Vše se vrátí do normálu, až bude telefon znovu online.

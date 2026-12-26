@@ -24,6 +24,8 @@ Soundscape obično preuzima podatke karte dok se krećete. Bez internetske veze 
 
 Karte mogu biti velike, pa koristite Wi-Fi ako možete.
 
+Ako ne možete preuzeti izvanmrežnu kartu, netko tko može može vam poslati datoteku karte, na primjer u aplikaciji za poruke. Da biste je instalirali, otvorite *Izvanmrežne karte*, odaberite *Uvezi izvanmrežnu kartu iz datoteke* i odaberite datoteku.
+
 ## Bez izvanmrežne karte
 
 Najave možda i dalje rade na mjestima koja ste nedavno posjetili, jer telefon neko vrijeme čuva dio podataka karte. Pretraživanje pronalazi samo vaše oznake. Sve se vraća u normalu kad je telefon ponovno na mreži.

@@ -24,6 +24,8 @@ Normaal downloadt Soundscape kaartgegevens terwijl u onderweg bent. Zonder inter
 
 Kaarten kunnen groot zijn, dus gebruik wifi als dat kan.
 
+Als je geen offline kaart kunt downloaden, kan iemand die dat wel kan je het kaartbestand sturen, bijvoorbeeld in een berichtenapp. Om de kaart te installeren, open je *Offline kaarten*, selecteer je *Offline kaart importeren uit bestand* en kies je het bestand.
+
 ## Zonder offline kaart
 
 Aankondigingen werken mogelijk nog op plaatsen waar u pas bent geweest, omdat uw telefoon sommige kaartgegevens een tijdje bewaart. Zoeken vindt alleen uw markeringen. Alles werkt weer normaal zodra uw telefoon weer online is.

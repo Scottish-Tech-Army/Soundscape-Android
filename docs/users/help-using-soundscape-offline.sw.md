@@ -24,6 +24,8 @@ Kwa kawaida Soundscape inapakua data ya ramani kadiri unavyosogea. Bila muungani
 
 Ramani zinaweza kuwa kubwa, kwa hiyo tumia Wi-Fi ukiweza.
 
+Ikiwa huwezi kupakua ramani ya nje ya mtandao, mtu anayeweza anaweza kukutumia faili ya ramani, kwa mfano kwenye programu ya ujumbe. Ili kuisakinisha, fungua *Ramani za Nje ya Mtandao*, chagua *Ingiza ramani ya nje ya mtandao kutoka kwenye faili* kisha uchague faili.
+
 ## Bila ramani ya nje ya mtandao
 
 Matangazo yanaweza kuendelea kufanya kazi katika sehemu ulizotembelea hivi karibuni, kwa sababu simu yako huhifadhi baadhi ya data ya ramani kwa muda. Utafutaji unapata alama zako tu. Kila kitu kinarudi kawaida simu yako inaporudi mtandaoni.

@@ -24,6 +24,8 @@ Soundscape lataa karttatietoja tavallisesti sitä mukaa kuin liikut. Ilman inter
 
 Kartat voivat olla suuria, joten käytä Wi-Fiä, jos voit.
 
+Jos et voi ladata offline-karttaa, joku, joka voi, voi lähettää sinulle karttatiedoston esimerkiksi viestisovelluksessa. Asenna se avaamalla *Offline-kartat*, valitsemalla *Tuo offline-kartta tiedostosta* ja valitsemalla tiedosto.
+
 ## Ilman offline-karttaa
 
 Ilmoitukset voivat silti toimia paikoissa, joissa kävit äskettäin, koska puhelin säilyttää osan karttatiedoista jonkin aikaa. Haku löytää vain merkitsimesi. Kaikki palaa ennalleen, kun puhelin on taas verkossa.

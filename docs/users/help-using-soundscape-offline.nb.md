@@ -24,6 +24,8 @@ Soundscape laster vanligvis ned kartdata mens du beveger deg. Uten internettforb
 
 Kart kan være store, så bruk Wi-Fi hvis du kan.
 
+Hvis du ikke kan laste ned et offlinekart, kan noen som kan, sende deg kartfilen, for eksempel i en meldingsapp. For å installere det åpner du *Offline-kart*, velger *Importer offlinekart fra fil* og velger filen.
+
 ## Uten offlinekart
 
 Meldinger kan fortsatt fungere på steder du nylig har besøkt, fordi telefonen beholder noe kartdata en stund. Søk finner bare markørene dine. Alt blir som normalt når telefonen er på nett igjen.

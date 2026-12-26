@@ -24,6 +24,8 @@ permalink: /users/help-using-soundscape-offline.html
 
 Hărțile pot fi mari, așa că folosește Wi-Fi dacă poți.
 
+Dacă nu poți descărca o hartă offline, cineva care poate îți poate trimite fișierul hărții, de exemplu într-o aplicație de mesagerie. Ca s-o instalezi, deschide *Hărți offline*, selectează *Importă o hartă offline dintr-un fișier* și alege fișierul.
+
 ## Fără o hartă offline
 
 Anunțurile pot funcționa în continuare în locurile vizitate recent, deoarece telefonul păstrează o vreme unele date ale hărții. Căutarea găsește doar marcajele tale. Totul revine la normal când telefonul este din nou online.

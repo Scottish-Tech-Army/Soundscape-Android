@@ -24,6 +24,8 @@ Soundscape običajno prenaša podatke zemljevida med vašim gibanjem. Brez inter
 
 Zemljevidi so lahko veliki, zato po možnosti uporabite Wi-Fi.
 
+Če zemljevida brez povezave ne morete prenesti, vam lahko datoteko zemljevida pošlje nekdo, ki to zmore, na primer v aplikaciji za sporočanje. Za namestitev odprite *Zemljevidi brez povezave*, izberite *Uvozi zemljevid brez povezave iz datoteke* in izberite datoteko.
+
 ## Brez zemljevida brez povezave
 
 Zvočna obvestila morda še delujejo na krajih, ki ste jih nedavno obiskali, ker telefon nekaj časa hrani del podatkov zemljevida. Iskanje najde samo vaše oznake. Vse se vrne v običajno stanje, ko je telefon spet povezan.

@@ -24,6 +24,8 @@ Normalmente, o Soundscape transfere os dados do mapa à medida que se desloca. S
 
 Os mapas podem ser grandes, por isso use Wi-Fi se puder.
 
+Se não conseguir transferir um mapa offline, alguém que consiga pode enviar-lhe o ficheiro do mapa, por exemplo numa aplicação de mensagens. Para o instalar, abra *Mapas offline*, selecione *Importar mapa offline a partir de ficheiro* e escolha o ficheiro.
+
 ## Sem um mapa offline
 
 Os avisos podem continuar a funcionar em locais onde esteve há pouco tempo, porque o telemóvel guarda alguns dados do mapa durante algum tempo. A pesquisa encontra apenas os seus marcos. Tudo volta ao normal quando o telemóvel estiver de novo online.

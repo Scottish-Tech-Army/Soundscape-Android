@@ -24,6 +24,8 @@ Soundscape normalmente descarga los datos del mapa mientras te mueves. Sin conex
 
 Los mapas pueden ocupar mucho, así que usa wifi si puedes.
 
+Si no puedes descargar un mapa sin conexión, alguien que pueda hacerlo te puede enviar el archivo del mapa, por ejemplo en una aplicación de mensajería. Para instalarlo, abre *Mapas sin conexión*, selecciona *Importar mapa sin conexión desde un archivo* y elige el archivo.
+
 ## Sin un mapa sin conexión
 
 Los avisos pueden seguir funcionando en lugares que has visitado hace poco, porque tu teléfono guarda algunos datos del mapa durante un tiempo. La búsqueda solo encuentra tus marcadores. Todo vuelve a la normalidad cuando tu teléfono recupera la conexión.

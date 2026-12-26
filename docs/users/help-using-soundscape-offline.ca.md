@@ -24,6 +24,8 @@ Normalment Soundscape descarrega les dades del mapa mentre et mous. Sense connex
 
 Els mapes poden ocupar molt, així que fes servir Wi-Fi si pots.
 
+Si no pots descarregar un mapa fora de línia, algú que sí que pugui te'n pot enviar el fitxer, per exemple en una aplicació de missatgeria. Per instal·lar-lo, obre *Mapes fora de línia*, selecciona *Importa un mapa fora de línia des d'un fitxer* i tria el fitxer.
+
 ## Sense un mapa fora de línia
 
 Els avisos de veu poden continuar funcionant als llocs que has visitat fa poc, perquè el telèfon conserva algunes dades del mapa durant un temps. La cerca només troba els teus marcadors. Tot torna a la normalitat quan el telèfon torna a tenir connexió.

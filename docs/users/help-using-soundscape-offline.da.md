@@ -24,6 +24,8 @@ Soundscape downloader normalt kortdata, mens du bevæger dig. Uden internetforbi
 
 Kort kan fylde meget, så brug Wi-Fi, hvis du kan.
 
+Hvis du ikke kan downloade et offline-kort, kan en, der kan, sende dig kortfilen, for eksempel i en beskedapp. Du installerer det ved at åbne *Offline-kort*, vælge *Importér offline-kort fra fil* og vælge filen.
+
 ## Uden et offline-kort
 
 Lydbeskeder virker måske stadig på steder, du har besøgt for nylig, fordi telefonen gemmer nogle kortdata i et stykke tid. Søgning finder kun dine mærker. Alt bliver normalt igen, når telefonen er online igen.

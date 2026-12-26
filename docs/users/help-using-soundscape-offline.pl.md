@@ -24,6 +24,8 @@ Soundscape zwykle pobiera dane mapy, gdy się przemieszczasz. Bez połączenia z
 
 Mapy mogą być duże, więc w miarę możliwości korzystaj z Wi-Fi.
 
+Jeśli nie możesz pobrać mapy offline, ktoś, kto może, może przesłać ci plik mapy, na przykład w komunikatorze. Aby ją zainstalować, otwórz *Mapy offline*, wybierz *Importuj mapę offline z pliku* i wskaż plik.
+
 ## Bez mapy offline
 
 Powiadomienia mogą nadal działać w niedawno odwiedzonych miejscach, bo telefon przez pewien czas przechowuje część danych mapy. Wyszukiwanie znajduje tylko twoje znaczniki. Wszystko wraca do normy, gdy telefon znów jest online.
