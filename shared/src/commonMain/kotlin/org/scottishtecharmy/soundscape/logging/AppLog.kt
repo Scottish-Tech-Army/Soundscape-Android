@@ -10,17 +10,17 @@ import co.touchlab.kermit.platformLogWriter
  *
  * Call sites get a tagged logger via [AppLog.tag], mirroring the per-class `TAG` constant
  * convention this codebase already used for android.util.Log. [initialize] wires up two
- * writers: the platform console (Logcat/os_log), gated by [isDebugBuild] since there's
- * otherwise no severity gating at all, and [SupportLogBuffer], which always records
+ * writers: the platform console (Logcat/os_log), which only gets warnings and errors unless
+ * verboseConsole is set (debug builds, and phones that ask for it), and [SupportLogBuffer], which always records
  * everything so a release-build user's Contact Support email still has useful detail.
  */
 object AppLog {
     fun tag(tag: String): Logger = Logger.withTag(tag)
 
-    fun initialize(isDebugBuild: Boolean) {
+    fun initialize(verboseConsole: Boolean) {
         // The floor stays open; each writer below does its own severity gating.
         Logger.setMinSeverity(Severity.Verbose)
-        val consoleMinSeverity = if (isDebugBuild) Severity.Verbose else Severity.Warn
+        val consoleMinSeverity = if (verboseConsole) Severity.Verbose else Severity.Warn
         Logger.setLogWriters(
             SupportLogBuffer,
             SeverityGatedLogWriter(platformLogWriter(), consoleMinSeverity),

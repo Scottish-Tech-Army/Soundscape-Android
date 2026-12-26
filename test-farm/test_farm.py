@@ -346,10 +346,13 @@ class TimedTrackTest(unittest.TestCase):
         self.assertLess(max(steps), 30)
 
 
-class LogWatcherTest(unittest.TestCase):
-    STALL = ("12-26 11:10:35.140 12612 12651 I AudioEngine: Queue start timeout: clearing 3 "
+class LogWatcherTest(ShellTestCase):
+    STALL = ("12-26 11:10:35.140 16930 12612 12651 I AudioEngine: Queue start timeout: clearing 3 "
              "queued, as the TTS engine didn't begin speech 41 within 10s")
-    OTHER = "12-26 11:10:37.200 12612 12641 I AudioEngine: AudioMixer: stream started"
+    ECHO = ("12-26 11:10:35.141 16930 12612 12651 I NativeAudioEngine: Native: Queue start "
+            "timeout: clearing 3 queued, as the TTS engine didn't begin speech 41 within 10s")
+    BEFORE = "12-26 11:10:24.900 16930 12612 12641 D NativeAudioEngine: speakCallout"
+    AFTER = "12-26 11:10:37.200 16930 12612 12641 I AudioEngine: AudioMixer: stream started"
 
     def setUp(self):
         self.events = []
@@ -361,16 +364,45 @@ class LogWatcherTest(unittest.TestCase):
     def event(self, *args):  # stands in for Db.event
         self.events.append(args)
 
-    def test_stall_is_recorded_once(self):
-        for line in ("--------- beginning of main", self.STALL, self.OTHER, self.STALL):
+    def handle(self, *lines):
+        for line in lines:
             self.watcher.handle(line + "\n")
-        self.assertEqual(self.events, [("S", "audio_stall", 1126, self.STALL)])
 
-    def test_carries_on_from_the_last_line(self):
-        self.watcher.handle(self.STALL)
-        self.watcher.handle(self.OTHER)
-        self.watcher.handle("logcat: Unexpected EOF!")
+    def test_stall_is_recorded_once_with_what_led_to_it(self):
+        self.handle("--------- beginning of main", self.BEFORE, self.STALL, self.ECHO, self.AFTER)
+        self.assertEqual(self.events, [
+            ("S", "audio_stall", 1126, f"{self.STALL}\n\nBefore it:\n{self.BEFORE}")])
+
+    def test_carrying_on_skips_the_lines_sent_again(self):
+        self.handle(self.BEFORE, self.STALL)
+        self.assertEqual(self.watcher.since, "12-26 11:10:35.140")
+        self.watcher.repeats = set(self.watcher.at_since)  # as follow() does
+        self.handle(self.STALL, self.AFTER)
+        self.assertEqual(len(self.events), 1)
         self.assertEqual(self.watcher.since, "12-26 11:10:37.200")
+
+    def test_saves_the_log_in_each_cycles_folder(self):
+        with tempfile.TemporaryDirectory() as one, tempfile.TemporaryDirectory() as two:
+            self.watcher.save_to(one)
+            self.handle(self.BEFORE)
+            self.watcher.save_to(two)
+            self.handle(self.AFTER)
+            self.watcher.file.close()
+            for folder, line in ((one, self.BEFORE), (two, self.AFTER)):
+                with open(os.path.join(folder, "app.log")) as f:
+                    self.assertEqual(f.read(), line + "\n")
+
+    def test_app_uid_ignores_packages_that_only_start_the_same(self):
+        self.fake_shell({"list packages": f"package:{farm.PACKAGE}.test uid:10001\n"
+                                          f"package:{farm.PACKAGE} uid:10002"})
+        self.assertEqual(farm.app_uid("S"), 10002)
+
+    def test_app_reads_the_verbose_log_property(self):
+        app = os.path.join(farm.REPO_DIR, "app", "src", "main", "java", "org", "scottishtecharmy",
+                           "soundscape", "SoundscapeApplication.kt")
+        tag = farm.VERBOSE_LOG_PROP.removeprefix("log.tag.")
+        with open(app) as f:
+            self.assertIn(f'Log.isLoggable("{tag}", Log.VERBOSE)', f.read())
 
     def test_app_still_logs_this_text(self):
         cpp = os.path.join(farm.REPO_DIR, "app", "src", "main", "cpp", "AudioEngine.cpp")

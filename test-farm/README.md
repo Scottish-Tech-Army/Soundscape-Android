@@ -33,10 +33,11 @@ plugged into this PC. Each phone loops forever:
    and how long the app process has been up (`app_uptime_s`; a value that
    resets without a crash means something else restarted the app).
 
-All the while, `LogWatcher` follows the `AudioEngine` tag in logcat and records
-an `audio_stall` event each time the app clears its audio queue because the TTS
-engine never started its speech (2.0.126 on). It's followed live because some
-phones' log buffers hold only a few minutes. A stall doesn't fail the cycle.
+All the while, `LogWatcher` follows everything the app writes to logcat, saves it
+as `app.log` in the cycle's folder, and records an `audio_stall` event, with the
+lines before it, each time the app clears its audio queue because the TTS engine
+never started its speech (2.0.126 on). It's followed live because some phones'
+log buffers hold only a few minutes. A stall doesn't fail the cycle.
 
 Flow results are recorded by kind: `flow` (set-up suite), `setup`
 (FarmSettings, DownloadExtract, ShowMap), `roam`, `monkey`, `restore` and
@@ -67,6 +68,10 @@ python3 -m unittest discover -s test-farm -v
 
 ## How release builds are made testable
 
+- **Logging:** the farm sets `log.tag.Soundscape` to `VERBOSE`, which makes a
+  release build send its whole log to logcat rather than only warnings and
+  errors. The app reads it as it starts, so the farm stops the app once after
+  setting it. Releases from before the app read it (2.0.126 and earlier) ignore it.
 - **Analytics:** the farm sets `settings put system firebase.test.lab true`, which
   makes `MainActivity` use dummy analytics, as it does in Firebase Test Lab.
 - **Location:** release builds don't have the debug `REPLAY_GPX` intent, so
