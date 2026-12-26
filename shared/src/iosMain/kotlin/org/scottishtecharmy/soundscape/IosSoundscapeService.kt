@@ -168,6 +168,9 @@ class IosSoundscapeService : GeoEngineListener, MediaControllableService, Servic
             extractBaseUrl = EXTRACT_PROVIDER_URL,
         )
     }
+    val offlineMapImporter by lazy {
+        org.scottishtecharmy.soundscape.utils.IosOfflineMapImporter(offlineMapManager, scope)
+    }
 
     // Grid state flow for UI
     private val _gridStateFlow = MutableStateFlow<GridState?>(null)
@@ -217,6 +220,7 @@ class IosSoundscapeService : GeoEngineListener, MediaControllableService, Servic
             is IncomingIntent.StartRouteByName -> "intentStartRoute"
             is IncomingIntent.PerformAction -> "intentAction"
             is IncomingIntent.ImportRoute -> "intentJsonImport"
+            IncomingIntent.OpenOfflineMaps -> "intentOfflineMapImport"
         }
         analytics.logEvent(event, null)
         _pendingIntent.value = intent

@@ -1372,6 +1372,7 @@
     <string name="help_offline_description">Обикновено Soundscape изтегля данните за картата, докато се движите. Без интернет връзка не може да го прави. За да продължи всичко да работи, изтеглете офлайн карта, преди да тръгнете.</string>
     <string name="help_offline_limitations_heading">Изтегляне на офлайн карта</string>
     <string name="help_offline_limitations_description">1. Отворете менюто и изберете *Офлайн карти*.\n\n2. Изберете карта от *Офлайн карти наблизо*.\n\n3. Изберете *Изтегли офлайн картата*.\n\nКартите може да са големи, затова използвайте Wi-Fi, ако можете.</string>
+    <string name="help_offline_import_description">Ако не можете да изтеглите офлайн карта, някой, който може, да ви изпрати файла с картата, например в приложение за съобщения. За да я инсталирате, отворете *Офлайн карти*, изберете *Импортиране на офлайн карта от файл* и изберете файла.</string>
     <string name="help_offline_troubleshooting_heading">Без офлайн карта</string>
     <string name="help_offline_troubleshooting_description">Аудио съобщенията може все още да работят на места, които сте посетили наскоро, защото телефонът пази част от данните за картата известно време. Търсенето намира само Вашите маркери. Всичко се връща към нормалното, когато телефонът отново е онлайн.</string>
     <string name="help_orient_page_title">Около мен</string>
@@ -1595,6 +1596,11 @@
     <string name="offline_maps_nearby">Офлайн карти наблизо</string>
     <string name="offline_maps_loading_manifest">Зареждане на списъка с офлайн карти</string>
     <string name="offline_maps_manifest_failed">Неуспешно изтегляне на данните за офлайн картата</string>
+    <string name="offline_maps_import">Импортиране на офлайн карта от файл</string>
+    <string name="offline_maps_importing">Импортиране на офлайн картата</string>
+    <string name="offline_maps_import_done">Офлайн картата %1$s е импортирана</string>
+    <string name="offline_maps_import_not_a_map">Този файл не е офлайн карта на Soundscape или е повреден.</string>
+    <string name="offline_maps_import_failed">Офлайн картата не можа да бъде импортирана. Проверете дали телефонът има достатъчно свободно място.</string>
     <string name="offline_map_details_delete">Изтрий офлайн картата</string>
     <string name="offline_map_details_download">Изтегли офлайн картата</string>
     <string name="offline_map_details_size_on_phone">Размер в телефона: %1$s</string>

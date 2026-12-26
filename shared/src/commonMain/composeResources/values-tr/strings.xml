@@ -320,6 +320,7 @@
     <string name="help_offline_description">Soundscape normalde siz hareket ettikçe harita verilerini indirir. İnternet bağlantısı olmadan bunu yapamaz. Her şeyin çalışmaya devam etmesi için yola çıkmadan önce bir çevrimdışı harita indirin.</string>
     <string name="help_offline_limitations_heading">Çevrimdışı harita indirme</string>
     <string name="help_offline_limitations_description">1. Menüyü açın ve *Çevrimdışı haritalar* seçeneğini seçin.\n\n2. *Yakındaki çevrimdışı haritalar* bölümünden bir harita seçin.\n\n3. *Çevrimdışı haritayı indir* seçeneğini seçin.\n\nHaritalar büyük olabilir, bu yüzden mümkünse Wi-Fi kullanın.</string>
+    <string name="help_offline_import_description">Çevrimdışı harita indiremiyorsanız, indirebilen biri size harita dosyasını gönderebilir, örneğin bir mesajlaşma uygulamasıyla. Yüklemek için *Çevrimdışı haritalar* bölümünü açın, *Dosyadan çevrimdışı harita içe aktar* seçeneğini seçin ve dosyayı seçin.</string>
     <string name="help_offline_troubleshooting_heading">Çevrimdışı harita olmadan</string>
     <string name="help_offline_troubleshooting_description">Anonslar yakın zamanda ziyaret ettiğiniz yerlerde hâlâ çalışabilir, çünkü telefonunuz bazı harita verilerini bir süre saklar. Arama yalnızca kayıtlı noktalarınızı bulur. Telefonunuz yeniden çevrimiçi olduğunda her şey normale döner.</string>
     <string name="help_orient_page_title">Etrafımda</string>
@@ -489,6 +490,11 @@
     <string name="offline_maps_nearby">Yakındaki çevrimdışı haritalar</string>
     <string name="offline_maps_loading_manifest">Çevrimdışı harita listesi yükleniyor</string>
     <string name="offline_maps_manifest_failed">Çevrimdışı harita verisi indirilemedi</string>
+    <string name="offline_maps_import">Dosyadan çevrimdışı harita içe aktar</string>
+    <string name="offline_maps_importing">Çevrimdışı harita içe aktarılıyor</string>
+    <string name="offline_maps_import_done">Çevrimdışı harita içe aktarıldı: %1$s</string>
+    <string name="offline_maps_import_not_a_map">Bu dosya bir Soundscape çevrimdışı haritası değil veya hasarlı.</string>
+    <string name="offline_maps_import_failed">Çevrimdışı harita içe aktarılamadı. Telefonda yeterli boş alan olup olmadığını kontrol edin.</string>
     <string name="offline_map_details_delete">Çevrimdışı haritayı sil</string>
     <string name="offline_map_details_download">Çevrimdışı haritayı indir</string>
     <string name="offline_map_details_size_on_phone">Telefondaki boyutu: %1$s</string>

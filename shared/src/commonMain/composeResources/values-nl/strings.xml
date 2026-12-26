@@ -233,6 +233,7 @@
     <string name="help_offline_description">Normaal downloadt Soundscape kaartgegevens terwijl u onderweg bent. Zonder internetverbinding lukt dat niet. Download een offline kaart voordat u op reis gaat, dan blijft alles werken.</string>
     <string name="help_offline_limitations_heading">Een offline kaart downloaden</string>
     <string name="help_offline_limitations_description">1. Open het menu en selecteer *Offline kaarten*.\n\n2. Selecteer een kaart bij *Offline kaarten in de buurt*.\n\n3. Selecteer *Offline kaart downloaden*.\n\nKaarten kunnen groot zijn, dus gebruik wifi als dat kan.</string>
+    <string name="help_offline_import_description">Als je geen offline kaart kunt downloaden, kan iemand die dat wel kan je het kaartbestand sturen, bijvoorbeeld in een berichtenapp. Om de kaart te installeren, open je *Offline kaarten*, selecteer je *Offline kaart importeren uit bestand* en kies je het bestand.</string>
     <string name="help_offline_troubleshooting_heading">Zonder offline kaart</string>
     <string name="help_offline_troubleshooting_description">Aankondigingen werken mogelijk nog op plaatsen waar u pas bent geweest, omdat uw telefoon sommige kaartgegevens een tijdje bewaart. Zoeken vindt alleen uw markeringen. Alles werkt weer normaal zodra uw telefoon weer online is.</string>
     <string name="help_orient_page_title">Om me heen</string>
@@ -585,6 +586,11 @@
     <string name="home_screen_title">Soundscape-startscherm</string>
     <string name="about_soundscape">Soundscape gebruikt innovatieve, op audio gebaseerde technologie om mensen te helpen een rijker bewustzijn van hun omgeving op te bouwen. Hierdoor worden mensen zelfverzekerder en kunnen ze zich zelfstandig verplaatsen.</string>
     <string name="offline_maps_manifest_failed">Het downloaden van offline kaartgegevens is mislukt</string>
+    <string name="offline_maps_import">Offline kaart importeren uit bestand</string>
+    <string name="offline_maps_importing">Offline kaart importeren</string>
+    <string name="offline_maps_import_done">Offline kaart %1$s geïmporteerd</string>
+    <string name="offline_maps_import_not_a_map">Dit bestand is geen offline kaart van Soundscape, of het is beschadigd.</string>
+    <string name="offline_maps_import_failed">De offline kaart kon niet worden geïmporteerd. Controleer of de telefoon genoeg vrije ruimte heeft.</string>
     <string name="settings_reset_button">Instellingen terugzetten naar standaardwaarden</string>
     <string name="settings_reset_button_hint">de instellingen terugzetten naar de standaardwaarden en daarna de app opnieuw starten.</string>
     <string name="settings_reset_dialog_title">Weet u het zeker?</string>

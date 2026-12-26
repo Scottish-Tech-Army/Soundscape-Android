@@ -233,6 +233,7 @@
     <string name="help_offline_description">Soundscape downloader normalt kortdata, mens du bevæger dig. Uden internetforbindelse kan den ikke det. Download et offline-kort, før du rejser, så bliver alt ved med at virke.</string>
     <string name="help_offline_limitations_heading">Download af et offline-kort</string>
     <string name="help_offline_limitations_description">1. Åbn menuen, og vælg *Offline-kort*.\n\n2. Vælg et kort under *Offline-kort i nærheden*.\n\n3. Vælg *Download offline-kort*.\n\nKort kan fylde meget, så brug Wi-Fi, hvis du kan.</string>
+    <string name="help_offline_import_description">Hvis du ikke kan downloade et offline-kort, kan en, der kan, sende dig kortfilen, for eksempel i en beskedapp. Du installerer det ved at åbne *Offline-kort*, vælge *Importér offline-kort fra fil* og vælge filen.</string>
     <string name="help_offline_troubleshooting_heading">Uden et offline-kort</string>
     <string name="help_offline_troubleshooting_description">Lydbeskeder virker måske stadig på steder, du har besøgt for nylig, fordi telefonen gemmer nogle kortdata i et stykke tid. Søgning finder kun dine mærker. Alt bliver normalt igen, når telefonen er online igen.</string>
     <string name="help_orient_page_title">Omkring mig</string>
@@ -585,6 +586,11 @@
     <string name="home_screen_title">Soundscape-startskærm</string>
     <string name="about_soundscape">Soundscape bruger innovativ lydbaseret teknologi til at hjælpe folk med at opbygge en rigere bevidsthed om deres omgivelser. Det gør folk mere selvsikre og bedre i stand til at færdes på egen hånd.</string>
     <string name="offline_maps_manifest_failed">Download af offline-kortdata mislykkedes</string>
+    <string name="offline_maps_import">Importér offline-kort fra fil</string>
+    <string name="offline_maps_importing">Importerer offline-kort</string>
+    <string name="offline_maps_import_done">Offline-kortet %1$s er importeret</string>
+    <string name="offline_maps_import_not_a_map">Filen er ikke et Soundscape-offline-kort, eller den er beskadiget.</string>
+    <string name="offline_maps_import_failed">Offline-kortet kunne ikke importeres. Tjek, at telefonen har nok ledig plads.</string>
     <string name="settings_reset_button">Gendan standardindstillinger</string>
     <string name="settings_reset_button_hint">gendanne standardindstillingerne og genstarte appen.</string>
     <string name="settings_reset_dialog_title">Er du sikker?</string>

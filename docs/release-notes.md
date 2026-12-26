@@ -34,6 +34,10 @@ These changes are in the beta and will be in the next production release.
 * **Place names.** A place is called by its name in your language, then by its English name if
   your language is written in Latin letters, and otherwise by its local name. Computer-generated
   spellings in Latin letters are no longer used.
+* **Offline maps can be imported from a file.** If you can't download an offline map yourself,
+  someone who can may send you the map file, for example in a messaging app. To install it, select
+  *Import offline map from file* on the *Offline maps* screen. On Android you can also open the
+  file with Soundscape.
 * Corrections to many translations, from native speakers' reviews.
 
 ## Changes between 2.0.95 and 2.0.120

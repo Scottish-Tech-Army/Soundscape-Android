@@ -786,6 +786,11 @@
     <string name="offline_maps_nearby">సమీప ఆఫ్‌లైన్ మ్యాప్‌లు</string>
     <string name="offline_maps_loading_manifest">ఆఫ్‌లైన్ మ్యాప్‌ల జాబితా లోడ్ అవుతోంది</string>
     <string name="offline_maps_manifest_failed">ఆఫ్‌లైన్ మ్యాప్ డేటాను డౌన్‌లోడ్ చేయడంలో విఫలమైంది</string>
+    <string name="offline_maps_import">ఫైల్ నుండి ఆఫ్‌లైన్ మ్యాప్‌ను దిగుమతి చేయండి</string>
+    <string name="offline_maps_importing">ఆఫ్‌లైన్ మ్యాప్‌ను దిగుమతి చేస్తోంది</string>
+    <string name="offline_maps_import_done">ఆఫ్‌లైన్ మ్యాప్ %1$s దిగుమతి అయింది</string>
+    <string name="offline_maps_import_not_a_map">ఈ ఫైల్ Soundscape ఆఫ్‌లైన్ మ్యాప్ కాదు, లేదా అది పాడైంది.</string>
+    <string name="offline_maps_import_failed">ఆఫ్‌లైన్ మ్యాప్‌ను దిగుమతి చేయడం సాధ్యపడలేదు. ఫోన్‌లో తగినంత ఖాళీ స్థలం ఉందో లేదో తనిఖీ చేయండి.</string>
     <string name="offline_map_details_delete">ఆఫ్‌లైన్ మ్యాప్‌ను తొలగించండి</string>
     <string name="offline_map_details_download">ఆఫ్‌లైన్ మ్యాప్‌ను డౌన్‌లోడ్ చేయండి</string>
     <string name="offline_map_details_size_on_phone">ఫోన్‌లో పరిమాణం: %1$s</string>
@@ -1232,6 +1237,7 @@
     <string name="help_offline_description">Soundscape సాధారణంగా మీరు కదులుతున్నప్పుడు మ్యాప్ డేటాను డౌన్‌లోడ్ చేస్తుంది. ఇంటర్నెట్ కనెక్షన్ లేకుండా అది అలా చేయలేదు. అన్నీ పని చేస్తూ ఉండాలంటే, ప్రయాణానికి ముందు ఒక ఆఫ్‌లైన్ మ్యాప్‌ను డౌన్‌లోడ్ చేయండి.</string>
     <string name="help_offline_limitations_heading">ఆఫ్‌లైన్ మ్యాప్‌ను డౌన్‌లోడ్ చేయడం</string>
     <string name="help_offline_limitations_description">1. మెనూ తెరిచి *ఆఫ్‌లైన్ మ్యాప్‌లు* ఎంచుకోండి.\n\n2. *సమీప ఆఫ్‌లైన్ మ్యాప్‌లు* నుండి ఒక మ్యాప్‌ను ఎంచుకోండి.\n\n3. *ఆఫ్‌లైన్ మ్యాప్‌ను డౌన్‌లోడ్ చేయండి* ఎంచుకోండి.\n\nమ్యాప్‌లు పెద్దవిగా ఉండవచ్చు, కాబట్టి వీలైతే Wi-Fi ఉపయోగించండి.</string>
+    <string name="help_offline_import_description">మీరు ఆఫ్‌లైన్ మ్యాప్‌ను డౌన్‌లోడ్ చేయలేకపోతే, చేయగలిగిన వారు మ్యాప్ ఫైల్‌ను మీకు పంపవచ్చు, ఉదాహరణకు మెసేజింగ్ యాప్‌లో. దాన్ని ఇన్‌స్టాల్ చేయడానికి *ఆఫ్‌లైన్ మ్యాప్‌లు* తెరిచి, *ఫైల్ నుండి ఆఫ్‌లైన్ మ్యాప్‌ను దిగుమతి చేయండి* ఎంచుకుని, ఫైల్‌ను ఎంచుకోండి.</string>
     <string name="help_offline_troubleshooting_heading">ఆఫ్‌లైన్ మ్యాప్ లేకుండా</string>
     <string name="help_offline_troubleshooting_description">మీరు ఇటీవల వెళ్లిన చోట్ల కాలౌట్‌లు ఇంకా పని చేయవచ్చు, ఎందుకంటే మీ ఫోన్ కొంత మ్యాప్ డేటాను కొంతకాలం ఉంచుకుంటుంది. శోధనలో మీ మార్కర్‌లు మాత్రమే దొరుకుతాయి. ఫోన్ మళ్లీ ఆన్‌లైన్‌లోకి వచ్చినప్పుడు అన్నీ మామూలు స్థితికి వస్తాయి.</string>
     <string name="help_orient_page_title">నా చుట్టూ</string>

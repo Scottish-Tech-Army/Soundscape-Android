@@ -409,6 +409,7 @@
     <string name="help_offline_description">Soundscape பொதுவாக நீங்கள் நகரும்போதே வரைபடத் தரவைப் பதிவிறக்குகிறது. இணைய இணைப்பு இல்லாமல் அதனால் அதைச் செய்ய முடியாது. எல்லாம் தொடர்ந்து இயங்க, பயணத்துக்கு முன் ஓர் ஆஃப்லைன் வரைபடத்தைப் பதிவிறக்கவும்.</string>
     <string name="help_offline_limitations_heading">ஆஃப்லைன் வரைபடத்தைப் பதிவிறக்குதல்</string>
     <string name="help_offline_limitations_description">1. மெனுவைத் திறந்து *ஆஃப்லைன் வரைபடங்கள்* என்பதைத் தேர்ந்தெடுக்கவும்.\n\n2. *அருகிலுள்ள ஆஃப்லைன் வரைபடங்கள்* என்பதிலிருந்து ஒரு வரைபடத்தைத் தேர்ந்தெடுக்கவும்.\n\n3. *ஆஃப்லைன் வரைபடத்தைப் பதிவிறக்கு* என்பதைத் தேர்ந்தெடுக்கவும்.\n\nவரைபடங்கள் பெரியதாக இருக்கலாம், எனவே முடிந்தால் Wi-Fi பயன்படுத்தவும்.</string>
+    <string name="help_offline_import_description">ஆஃப்லைன் வரைபடத்தை உங்களால் பதிவிறக்க முடியாவிட்டால், பதிவிறக்கக்கூடிய ஒருவர் அந்த வரைபடக் கோப்பை உங்களுக்கு அனுப்பலாம், உதாரணமாக ஒரு செய்தியிடல் செயலியில். அதை நிறுவ, *ஆஃப்லைன் வரைபடங்கள்* என்பதைத் திறந்து, *கோப்பிலிருந்து ஆஃப்லைன் வரைபடத்தை இறக்குமதி செய்* என்பதைத் தேர்ந்தெடுத்து, கோப்பைத் தேர்வு செய்யவும்.</string>
     <string name="help_offline_troubleshooting_heading">ஆஃப்லைன் வரைபடம் இல்லாமல்</string>
     <string name="help_offline_troubleshooting_description">நீங்கள் சமீபத்தில் சென்ற இடங்களில் அறிவிப்புகள் இன்னும் செயல்படலாம், ஏனெனில் தொலைபேசி சில வரைபடத் தரவைச் சிறிது காலம் வைத்திருக்கும். தேடலில் உங்கள் குறிப்பான்கள் மட்டுமே கிடைக்கும். தொலைபேசி மீண்டும் ஆன்லைனுக்கு வந்ததும் எல்லாம் இயல்புநிலைக்குத் திரும்பும்.</string>
     <string name="help_orient_page_title">எனைச் சுற்றி</string>
@@ -444,6 +445,11 @@
     <string name="offline_maps_nearby">அருகிலுள்ள ஆஃப்லைன் வரைபடங்கள்</string>
     <string name="offline_maps_loading_manifest">ஆஃப்லைன் வரைபடங்களின் பட்டியல் ஏற்றப்படுகிறது</string>
     <string name="offline_maps_manifest_failed">ஆஃப்லைன் வரைபட தரவைப் பதிவிறக்க முடியவில்லை</string>
+    <string name="offline_maps_import">கோப்பிலிருந்து ஆஃப்லைன் வரைபடத்தை இறக்குமதி செய்</string>
+    <string name="offline_maps_importing">ஆஃப்லைன் வரைபடம் இறக்குமதி செய்யப்படுகிறது</string>
+    <string name="offline_maps_import_done">ஆஃப்லைன் வரைபடம் %1$s இறக்குமதி செய்யப்பட்டது</string>
+    <string name="offline_maps_import_not_a_map">இந்தக் கோப்பு Soundscape ஆஃப்லைன் வரைபடம் அல்ல, அல்லது அது சேதமடைந்துள்ளது.</string>
+    <string name="offline_maps_import_failed">ஆஃப்லைன் வரைபடத்தை இறக்குமதி செய்ய முடியவில்லை. ஃபோனில் போதுமான இடம் உள்ளதா எனச் சரிபார்க்கவும்.</string>
     <string name="offline_map_details_delete">ஆஃப்லைன் வரைபடத்தை நீக்கு</string>
     <string name="offline_map_details_download">ஆஃப்லைன் வரைபடத்தைப் பதிவிறக்கு</string>
     <string name="offline_map_details_size_on_phone">மொபைலில் உள்ள அளவு: %1$s</string>

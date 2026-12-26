@@ -27,6 +27,12 @@ sealed class IncomingIntent {
 
     data class ImportRoute(val route: RouteWithMarkers) : IncomingIntent()
 
+    /**
+     * Show the Offline maps screen, where an offline map file opened from another app is being
+     * imported.
+     */
+    data object OpenOfflineMaps : IncomingIntent()
+
     data class StartRouteByName(val name: String) : IncomingIntent()
 
     /**

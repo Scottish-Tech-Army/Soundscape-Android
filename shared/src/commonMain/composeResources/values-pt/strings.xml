@@ -237,6 +237,7 @@
     <string name="help_offline_description">Normalmente, o Soundscape transfere os dados do mapa à medida que se desloca. Sem ligação à Internet não o consegue fazer. Para que tudo continue a funcionar, transfira um mapa offline antes de viajar.</string>
     <string name="help_offline_limitations_heading">Transferir um mapa offline</string>
     <string name="help_offline_limitations_description">1. Abra o menu e selecione *Mapas offline*.\n\n2. Selecione um mapa em *Mapas offline nas proximidades*.\n\n3. Selecione *Transferir mapa offline*.\n\nOs mapas podem ser grandes, por isso use Wi-Fi se puder.</string>
+    <string name="help_offline_import_description">Se não conseguir transferir um mapa offline, alguém que consiga pode enviar-lhe o ficheiro do mapa, por exemplo numa aplicação de mensagens. Para o instalar, abra *Mapas offline*, selecione *Importar mapa offline a partir de ficheiro* e escolha o ficheiro.</string>
     <string name="help_offline_troubleshooting_heading">Sem um mapa offline</string>
     <string name="help_offline_troubleshooting_description">Os avisos podem continuar a funcionar em locais onde esteve há pouco tempo, porque o telemóvel guarda alguns dados do mapa durante algum tempo. A pesquisa encontra apenas os seus marcos. Tudo volta ao normal quando o telemóvel estiver de novo online.</string>
     <string name="help_orient_page_title">Em Meu Redor</string>
@@ -589,6 +590,11 @@
     <string name="route_waypoint_progress">Rota %1$s, ponto de passagem %2$s de %3$s</string>
     <string name="home_screen_title">Ecrã Principal do Soundscape</string>
     <string name="offline_maps_manifest_failed">Não foi possível transferir os dados do mapa offline</string>
+    <string name="offline_maps_import">Importar mapa offline a partir de ficheiro</string>
+    <string name="offline_maps_importing">A importar mapa offline</string>
+    <string name="offline_maps_import_done">Mapa offline %1$s importado</string>
+    <string name="offline_maps_import_not_a_map">Esse ficheiro não é um mapa offline do Soundscape, ou está danificado.</string>
+    <string name="offline_maps_import_failed">Não foi possível importar o mapa offline. Verifique se o telefone tem espaço livre suficiente.</string>
     <string name="settings_reset_button">Repor as definições para os valores predefinidos</string>
     <string name="settings_reset_button_hint">repor as definições para os seus valores predefinidos e reiniciar a aplicação.</string>
     <string name="settings_reset_dialog_title">Tem a certeza?</string>

@@ -237,6 +237,7 @@
     <string name="help_offline_description">Di norma Soundscape scarica i dati delle mappe mentre ti sposti. Senza connessione a Internet non può farlo. Perché tutto continui a funzionare, scarica una mappa offline prima di partire.</string>
     <string name="help_offline_limitations_heading">Scaricare una mappa offline</string>
     <string name="help_offline_limitations_description">1. Apri il menu e seleziona *Mappe offline*.\n\n2. Seleziona una mappa in *Mappe offline nelle vicinanze*.\n\n3. Seleziona *Scarica la mappa offline*.\n\nLe mappe possono essere grandi, quindi usa il Wi-Fi se puoi.</string>
+    <string name="help_offline_import_description">Se non riesci a scaricare una mappa offline, qualcuno che può farlo può inviarti il file della mappa, ad esempio in un'app di messaggistica. Per installarla, apri *Mappe offline*, seleziona *Importa mappa offline da file* e scegli il file.</string>
     <string name="help_offline_troubleshooting_heading">Senza una mappa offline</string>
     <string name="help_offline_troubleshooting_description">Le notifiche possono funzionare ancora nei luoghi che hai visitato di recente, perché il telefono conserva alcuni dati delle mappe per un po'. La ricerca trova solo i tuoi indicatori. Tutto torna normale quando il telefono è di nuovo online.</string>
     <string name="help_orient_page_title">Intorno a me</string>
@@ -589,6 +590,11 @@
     <string name="route_waypoint_progress">Percorso %1$s al waypoint %2$s di %3$s</string>
     <string name="home_screen_title">Schermata iniziale di Soundscape</string>
     <string name="offline_maps_manifest_failed">Impossibile scaricare i dati della mappa offline</string>
+    <string name="offline_maps_import">Importa mappa offline da file</string>
+    <string name="offline_maps_importing">Importazione della mappa offline</string>
+    <string name="offline_maps_import_done">Mappa offline %1$s importata</string>
+    <string name="offline_maps_import_not_a_map">Questo file non è una mappa offline di Soundscape, oppure è danneggiato.</string>
+    <string name="offline_maps_import_failed">Impossibile importare la mappa offline. Controlla che il telefono abbia abbastanza spazio libero.</string>
     <string name="settings_reset_button">Ripristina impostazioni predefinite</string>
     <string name="settings_reset_button_hint">ripristinare le impostazioni ai valori predefiniti e riavviare l'app.</string>
     <string name="settings_reset_dialog_title">Confermi?</string>

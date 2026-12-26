@@ -467,6 +467,7 @@
     <string name="help_offline_description">Soundscape ਆਮ ਤੌਰ 'ਤੇ ਤੁਹਾਡੇ ਚੱਲਣ ਦੇ ਨਾਲ-ਨਾਲ ਨਕਸ਼ੇ ਦਾ ਡਾਟਾ ਡਾਊਨਲੋਡ ਕਰਦਾ ਹੈ। ਇੰਟਰਨੈੱਟ ਕਨੈਕਸ਼ਨ ਤੋਂ ਬਿਨਾਂ ਇਹ ਅਜਿਹਾ ਨਹੀਂ ਕਰ ਸਕਦਾ। ਸਭ ਕੁਝ ਚੱਲਦਾ ਰੱਖਣ ਲਈ ਸਫ਼ਰ ਤੋਂ ਪਹਿਲਾਂ ਇੱਕ ਆਫ਼ਲਾਈਨ ਨਕਸ਼ਾ ਡਾਊਨਲੋਡ ਕਰੋ।</string>
     <string name="help_offline_limitations_heading">ਆਫ਼ਲਾਈਨ ਨਕਸ਼ਾ ਡਾਊਨਲੋਡ ਕਰਨਾ</string>
     <string name="help_offline_limitations_description">1. ਮੀਨੂ ਖੋਲ੍ਹੋ ਅਤੇ *ਆਫ਼ਲਾਈਨ ਨਕਸ਼ੇ* ਚੁਣੋ।\n\n2. *ਨੇੜਲੇ ਆਫ਼ਲਾਈਨ ਨਕਸ਼ੇ* ਵਿੱਚੋਂ ਇੱਕ ਨਕਸ਼ਾ ਚੁਣੋ।\n\n3. *ਆਫ਼ਲਾਈਨ ਨਕਸ਼ਾ ਡਾਊਨਲੋਡ ਕਰੋ* ਚੁਣੋ।\n\nਨਕਸ਼ੇ ਵੱਡੇ ਹੋ ਸਕਦੇ ਹਨ, ਇਸ ਲਈ ਹੋ ਸਕੇ ਤਾਂ Wi-Fi ਵਰਤੋ।</string>
+    <string name="help_offline_import_description">ਜੇ ਤੁਸੀਂ ਆਫ਼ਲਾਈਨ ਨਕਸ਼ਾ ਡਾਊਨਲੋਡ ਨਹੀਂ ਕਰ ਸਕਦੇ, ਤਾਂ ਜੋ ਕਰ ਸਕਦਾ ਹੈ ਉਹ ਤੁਹਾਨੂੰ ਨਕਸ਼ੇ ਦੀ ਫ਼ਾਈਲ ਭੇਜ ਸਕਦਾ ਹੈ, ਜਿਵੇਂ ਕਿਸੇ ਮੈਸੇਜਿੰਗ ਐਪ ਵਿੱਚ। ਇਸਨੂੰ ਇੰਸਟਾਲ ਕਰਨ ਲਈ *ਆਫ਼ਲਾਈਨ ਨਕਸ਼ੇ* ਖੋਲ੍ਹੋ, *ਫ਼ਾਈਲ ਤੋਂ ਆਫ਼ਲਾਈਨ ਨਕਸ਼ਾ ਇੰਪੋਰਟ ਕਰੋ* ਚੁਣੋ ਅਤੇ ਫ਼ਾਈਲ ਚੁਣੋ।</string>
     <string name="help_offline_troubleshooting_heading">ਆਫ਼ਲਾਈਨ ਨਕਸ਼ੇ ਤੋਂ ਬਿਨਾਂ</string>
     <string name="help_offline_troubleshooting_description">ਜਿਨ੍ਹਾਂ ਥਾਵਾਂ 'ਤੇ ਤੁਸੀਂ ਹਾਲ ਹੀ ਵਿੱਚ ਗਏ ਸੀ, ਉੱਥੇ ਘੋਸ਼ਣਾਵਾਂ ਅਜੇ ਵੀ ਕੰਮ ਕਰ ਸਕਦੀਆਂ ਹਨ, ਕਿਉਂਕਿ ਤੁਹਾਡਾ ਫ਼ੋਨ ਨਕਸ਼ੇ ਦਾ ਕੁਝ ਡਾਟਾ ਕੁਝ ਸਮੇਂ ਲਈ ਰੱਖਦਾ ਹੈ। ਖੋਜ ਵਿੱਚ ਸਿਰਫ਼ ਤੁਹਾਡੇ ਮਾਰਕਰ ਮਿਲਦੇ ਹਨ। ਫ਼ੋਨ ਦੇ ਮੁੜ ਆਨਲਾਈਨ ਹੋਣ 'ਤੇ ਸਭ ਕੁਝ ਆਮ ਵਾਂਗ ਹੋ ਜਾਂਦਾ ਹੈ।</string>
     <string name="help_orient_page_title">ਮੇਰੇ ਆਲੇ-ਦੁਆਲੇ</string>
@@ -707,6 +708,11 @@
     <string name="offline_maps_nearby">ਨੇੜਲੇ ਆਫ਼ਲਾਈਨ ਨਕਸ਼ੇ</string>
     <string name="offline_maps_loading_manifest">ਆਫ਼ਲਾਈਨ ਨਕਸ਼ਿਆਂ ਦੀ ਸੂਚੀ ਲੋਡ ਹੋ ਰਹੀ ਹੈ</string>
     <string name="offline_maps_manifest_failed">ਆਫ਼ਲਾਈਨ ਨਕਸ਼ੇ ਦਾ ਡਾਟਾ ਡਾਊਨਲੋਡ ਨਹੀਂ ਹੋ ਸਕਿਆ</string>
+    <string name="offline_maps_import">ਫ਼ਾਈਲ ਤੋਂ ਆਫ਼ਲਾਈਨ ਨਕਸ਼ਾ ਇੰਪੋਰਟ ਕਰੋ</string>
+    <string name="offline_maps_importing">ਆਫ਼ਲਾਈਨ ਨਕਸ਼ਾ ਇੰਪੋਰਟ ਹੋ ਰਿਹਾ ਹੈ</string>
+    <string name="offline_maps_import_done">ਆਫ਼ਲਾਈਨ ਨਕਸ਼ਾ %1$s ਇੰਪੋਰਟ ਹੋ ਗਿਆ</string>
+    <string name="offline_maps_import_not_a_map">ਇਹ ਫ਼ਾਈਲ Soundscape ਦਾ ਆਫ਼ਲਾਈਨ ਨਕਸ਼ਾ ਨਹੀਂ ਹੈ, ਜਾਂ ਇਹ ਖਰਾਬ ਹੈ।</string>
+    <string name="offline_maps_import_failed">ਆਫ਼ਲਾਈਨ ਨਕਸ਼ਾ ਇੰਪੋਰਟ ਨਹੀਂ ਹੋ ਸਕਿਆ। ਦੇਖੋ ਕਿ ਫ਼ੋਨ ਵਿੱਚ ਕਾਫ਼ੀ ਖਾਲੀ ਥਾਂ ਹੈ।</string>
     <string name="offline_map_details_delete">ਆਫ਼ਲਾਈਨ ਨਕਸ਼ਾ ਮਿਟਾਓ</string>
     <string name="offline_map_details_download">ਆਫ਼ਲਾਈਨ ਨਕਸ਼ਾ ਡਾਊਨਲੋਡ ਕਰੋ</string>
     <string name="offline_map_details_size_on_phone">ਫ਼ੋਨ 'ਤੇ ਆਕਾਰ: %1$s</string>

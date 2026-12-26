@@ -407,6 +407,11 @@
     <string name="offline_maps_nearby">قریبی آف لائن نقشے</string>
     <string name="offline_maps_loading_manifest">آف لائن نقشوں کی فہرست لوڈ ہو رہی ہے</string>
     <string name="offline_maps_manifest_failed">آف لائن نقشے کا ڈیٹا ڈاؤن لوڈ کرنے میں ناکامی</string>
+    <string name="offline_maps_import">فائل سے آف لائن نقشہ امپورٹ کریں</string>
+    <string name="offline_maps_importing">آف لائن نقشہ امپورٹ ہو رہا ہے</string>
+    <string name="offline_maps_import_done">آف لائن نقشہ %1$s امپورٹ ہو گیا</string>
+    <string name="offline_maps_import_not_a_map">یہ فائل Soundscape کا آف لائن نقشہ نہیں ہے، یا خراب ہے۔</string>
+    <string name="offline_maps_import_failed">آف لائن نقشہ امپورٹ نہیں ہو سکا۔ دیکھیں کہ فون میں کافی خالی جگہ ہے۔</string>
     <string name="offline_map_details_delete">آف لائن نقشہ حذف کریں</string>
     <string name="offline_map_details_download">آف لائن نقشہ ڈاؤن لوڈ کریں</string>
     <string name="offline_map_details_size_on_phone">فون پر حجم: %1$s</string>
@@ -1412,6 +1417,7 @@
     <string name="help_offline_description">Soundscape عام طور پر آپ کے حرکت کرنے کے ساتھ ساتھ نقشے کا ڈیٹا ڈاؤن لوڈ کرتا ہے۔ انٹرنیٹ کنکشن کے بغیر یہ ایسا نہیں کر سکتا۔ سب کچھ چلتا رکھنے کے لیے سفر سے پہلے ایک آف لائن نقشہ ڈاؤن لوڈ کریں۔</string>
     <string name="help_offline_limitations_heading">آف لائن نقشہ ڈاؤن لوڈ کرنا</string>
     <string name="help_offline_limitations_description">1. مینو کھولیں اور *آف لائن نقشے* منتخب کریں۔\n\n2. *قریبی آف لائن نقشے* میں سے ایک نقشہ منتخب کریں۔\n\n3. *آف لائن نقشہ ڈاؤن لوڈ کریں* منتخب کریں۔\n\nنقشے بڑے ہو سکتے ہیں، اس لیے ممکن ہو تو Wi-Fi استعمال کریں۔</string>
+    <string name="help_offline_import_description">اگر آپ آف لائن نقشہ ڈاؤن لوڈ نہیں کر سکتے تو جو کر سکتا ہے وہ آپ کو نقشے کی فائل بھیج سکتا ہے، مثلاً کسی میسجنگ ایپ میں۔ اسے انسٹال کرنے کے لیے *آف لائن نقشے* کھولیں، *فائل سے آف لائن نقشہ امپورٹ کریں* منتخب کریں اور فائل چنیں۔</string>
     <string name="help_offline_troubleshooting_heading">آف لائن نقشے کے بغیر</string>
     <string name="help_offline_troubleshooting_description">کالآؤٹس ان جگہوں پر اب بھی کام کر سکتے ہیں جہاں آپ حال ہی میں گئے تھے، کیونکہ آپ کا فون نقشے کا کچھ ڈیٹا کچھ دیر تک محفوظ رکھتا ہے۔ تلاش میں صرف آپ کے مارکرز ملتے ہیں۔ جب فون دوبارہ آن لائن ہوتا ہے تو سب کچھ معمول پر آ جاتا ہے۔</string>
     <string name="help_orient_page_title">میرے اردگرد</string>

@@ -233,6 +233,7 @@
     <string name="help_offline_description">Το Soundscape συνήθως κατεβάζει δεδομένα χάρτη καθώς μετακινείστε. Χωρίς σύνδεση στο διαδίκτυο δεν μπορεί να το κάνει. Για να συνεχίσουν όλα να λειτουργούν, κατεβάστε έναν χάρτη εκτός σύνδεσης πριν ταξιδέψετε.</string>
     <string name="help_offline_limitations_heading">Λήψη χάρτη εκτός σύνδεσης</string>
     <string name="help_offline_limitations_description">1. Ανοίξτε το μενού και επιλέξτε *Χάρτες εκτός σύνδεσης*.\n\n2. Επιλέξτε έναν χάρτη από το *Κοντινοί χάρτες εκτός σύνδεσης*.\n\n3. Επιλέξτε *Λήψη χάρτη εκτός σύνδεσης*.\n\nΟι χάρτες μπορεί να είναι μεγάλοι, γι’ αυτό χρησιμοποιήστε Wi-Fi αν μπορείτε.</string>
+    <string name="help_offline_import_description">Αν δεν μπορείτε να κατεβάσετε χάρτη εκτός σύνδεσης, κάποιος που μπορεί ίσως σας στείλει το αρχείο του χάρτη, για παράδειγμα σε μια εφαρμογή ανταλλαγής μηνυμάτων. Για να τον εγκαταστήσετε, ανοίξτε το *Χάρτες εκτός σύνδεσης*, επιλέξτε *Εισαγωγή χάρτη εκτός σύνδεσης από αρχείο* και διαλέξτε το αρχείο.</string>
     <string name="help_offline_troubleshooting_heading">Χωρίς χάρτη εκτός σύνδεσης</string>
     <string name="help_offline_troubleshooting_description">Οι επεξηγήσεις μπορεί να λειτουργούν ακόμη σε μέρη που επισκεφθήκατε πρόσφατα, επειδή το τηλέφωνό σας κρατά ορισμένα δεδομένα χάρτη για λίγο. Η αναζήτηση βρίσκει μόνο τους δείκτες σας. Όλα επανέρχονται στο κανονικό όταν το τηλέφωνό σας συνδεθεί ξανά.</string>
     <string name="help_orient_page_title">Γύρω μου</string>
@@ -585,6 +586,11 @@
     <string name="home_screen_title">Αρχική οθόνη Soundscape</string>
     <string name="about_soundscape">Το Soundscape χρησιμοποιεί καινοτόμο τεχνολογία βασισμένη στον ήχο για να βοηθήσει τους ανθρώπους να αποκτήσουν πληρέστερη αντίληψη του περιβάλλοντός τους. Αυτό κάνει τους ανθρώπους πιο σίγουρους και ικανούς να μετακινούνται αυτόνομα.</string>
     <string name="offline_maps_manifest_failed">Αποτυχία λήψης των δεδομένων του χάρτη εκτός σύνδεσης</string>
+    <string name="offline_maps_import">Εισαγωγή χάρτη εκτός σύνδεσης από αρχείο</string>
+    <string name="offline_maps_importing">Εισαγωγή χάρτη εκτός σύνδεσης</string>
+    <string name="offline_maps_import_done">Ο χάρτης εκτός σύνδεσης %1$s εισήχθη</string>
+    <string name="offline_maps_import_not_a_map">Αυτό το αρχείο δεν είναι χάρτης εκτός σύνδεσης του Soundscape ή είναι κατεστραμμένο.</string>
+    <string name="offline_maps_import_failed">Δεν ήταν δυνατή η εισαγωγή του χάρτη εκτός σύνδεσης. Ελέγξτε ότι το τηλέφωνο έχει αρκετό ελεύθερο χώρο.</string>
     <string name="settings_reset_button">Επαναφορά ρυθμίσεων στις προεπιλεγμένες τιμές</string>
     <string name="settings_reset_button_hint">επαναφέρετε τις ρυθμίσεις στις προεπιλεγμένες τιμές και να επανεκκινήσετε την εφαρμογή.</string>
     <string name="settings_reset_dialog_title">Είστε βέβαιοι;</string>

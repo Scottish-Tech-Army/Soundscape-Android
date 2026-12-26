@@ -1186,4 +1186,137 @@ class OfflineMapManagerTest {
 
         assertTrue(manager.downloadedExtracts.value.isEmpty())
     }
+
+    // ----- importExtract() -----
+
+    /** A manager with no manifest, as when the extract server can't be reached. */
+    private fun offlineManager() = OfflineMapManager(
+        manifestClient(HttpStatusCode.NotFound, ByteArray(0)),
+        noopDownloader(),
+        tempDir.toString(),
+        "https://example.test/extracts",
+    )
+
+    private fun copying(bytes: ByteArray): suspend (String, (Long) -> Unit) -> Unit =
+        { destPath, onBytesCopied ->
+            systemFileSystem.write(destPath.toPath()) { write(bytes) }
+            onBytesCopied(bytes.size.toLong())
+        }
+
+    @Test
+    fun importExtract_withoutManifest_installsTheFileWithMetadataFromItsHeader() = runBlocking<Unit> {
+        val manager = offlineManager()
+
+        manager.importExtract(
+            "20261201-1354-glasgow-gb (1).pmtiles",
+            validExtract.size.toLong(),
+            copying(validExtract),
+        )
+        waitUntil { manager.importResult.value !is ExtractImportResult.InProgress }
+
+        assertEquals(ExtractImportResult.Imported("glasgow-gb"), manager.importResult.value)
+        assertEquals(DownloadStateCommon.Success, manager.downloadState.value)
+        val path = assertNotNull(downloadedFile("glasgow-gb"))
+        assertEquals(listOf(path), manager.downloadedExtracts.value)
+        assertTrue(downloadingFiles().isEmpty())
+        // Read from the sidecar: the downloaded list formats the size through Compose
+        // resources, which host tests can't load.
+        val sidecar = assertNotNull(
+            GeoJsonParser.parseFeature(systemFileSystem.read("$path.geojson".toPath()) { readUtf8() })
+        )
+        assertEquals("glasgow-gb", sidecar.properties?.get("name"))
+        assertEquals(path.substringAfterLast('/'), sidecar.properties?.get("filename"))
+        assertNotNull(sidecar.geometry, "an imported extract needs an area for location checks")
+    }
+
+    @Test
+    fun importExtract_withManifestEntry_takesTheManifestMetadata() = runBlocking<Unit> {
+        val json = manifestJson(
+            squareFeatureJson("Glasgow", "20261201-1354-glasgow-gb.pmtiles", -4.3, 55.8, -4.2, 55.9),
+        )
+        val manager = OfflineMapManager(
+            manifestClient(HttpStatusCode.OK, gzip(json)),
+            noopDownloader(),
+            tempDir.toString(),
+            "https://example.test/extracts",
+        )
+        manager.refresh()
+        waitUntil { manager.nearbyExtractsState.value !is NearbyExtractsState.Loading }
+
+        manager.importExtract("glasgow-gb.pmtiles", null, copying(validExtract))
+        waitUntil { manager.importResult.value !is ExtractImportResult.InProgress }
+
+        assertEquals(ExtractImportResult.Imported("Glasgow"), manager.importResult.value)
+        val path = assertNotNull(downloadedFile("glasgow-gb"))
+        val sidecar = assertNotNull(
+            GeoJsonParser.parseFeature(systemFileSystem.read("$path.geojson".toPath()) { readUtf8() })
+        )
+        assertEquals("Glasgow", sidecar.properties?.get("name"))
+    }
+
+    @Test
+    fun importExtract_notAnExtract_isRejectedAndLeavesNothingBehind() = runBlocking<Unit> {
+        val manager = offlineManager()
+
+        manager.importExtract("holiday.jpg", null, copying("not a map".encodeToByteArray()))
+        waitUntil { manager.importResult.value !is ExtractImportResult.InProgress }
+
+        assertEquals(ExtractImportResult.NotAnExtract, manager.importResult.value)
+        assertTrue(systemFileSystem.list(tempDir).isEmpty())
+        assertTrue(manager.downloadedExtracts.value.isEmpty())
+    }
+
+    @Test
+    fun importExtract_copyFails_reportsFailureAndDeletesTheTempFile() = runBlocking<Unit> {
+        val manager = offlineManager()
+
+        manager.importExtract("glasgow-gb.pmtiles", null) { destPath, _ ->
+            systemFileSystem.write(destPath.toPath()) { writeUtf8("partial") }
+            throw IOException("No space left on device")
+        }
+        waitUntil { manager.importResult.value !is ExtractImportResult.InProgress }
+
+        assertEquals(ExtractImportResult.Failed, manager.importResult.value)
+        assertTrue(systemFileSystem.list(tempDir).isEmpty())
+    }
+
+    @Test
+    fun importExtract_replacesAnEarlierCopyOfTheSameExtract() = runBlocking<Unit> {
+        val manager = offlineManager()
+        writeFile("glasgow-gb.v1.pmtiles", "old")
+
+        manager.importExtract("glasgow-gb.pmtiles", null, copying(validExtract))
+        waitUntil { manager.importResult.value !is ExtractImportResult.InProgress }
+
+        assertFalse(fileExists("glasgow-gb.v1.pmtiles"))
+        assertNotNull(downloadedFile("glasgow-gb"))
+    }
+
+    @Test
+    fun clearImportResult_keepsAnImportInProgress() = runBlocking<Unit> {
+        val manager = offlineManager()
+        val release = kotlinx.coroutines.CompletableDeferred<Unit>()
+
+        manager.importExtract("glasgow-gb.pmtiles", null) { destPath, _ ->
+            release.await()
+            systemFileSystem.write(destPath.toPath()) { write(validExtract) }
+        }
+        manager.clearImportResult()
+        assertEquals(ExtractImportResult.InProgress, manager.importResult.value)
+
+        release.complete(Unit)
+        waitUntil { manager.importResult.value !is ExtractImportResult.InProgress }
+        manager.clearImportResult()
+        assertNull(manager.importResult.value)
+    }
+
+    @Test
+    fun importedExtractName_reducesTheReceivedNameToTheExtract() {
+        assertEquals("glasgow-gb", importedExtractName("20261201-1354-glasgow-gb.pmtiles"))
+        assertEquals("glasgow-gb", importedExtractName("glasgow-gb (2).pmtiles"))
+        assertEquals("tehran-ir", importedExtractName("tehran-ir.v1766000000000.pmtiles"))
+        assertEquals("my-map", importedExtractName("my map.pmtiles"))
+        assertEquals("imported", importedExtractName(null))
+        assertEquals("imported", importedExtractName("/.pmtiles"))
+    }
 }

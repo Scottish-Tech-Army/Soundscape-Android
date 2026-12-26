@@ -592,6 +592,11 @@
     <string name="offline_maps_nearby">Taswirorin Offline da ke Kusa</string>
     <string name="offline_maps_loading_manifest">Ana Ɗorawa Jerin Taswirorin Offline</string>
     <string name="offline_maps_manifest_failed">An Kasa Zazzage Bayanan Taswirar Offline</string>
+    <string name="offline_maps_import">Shigo da Taswirar Offline daga Fayil</string>
+    <string name="offline_maps_importing">Ana shigo da taswirar offline</string>
+    <string name="offline_maps_import_done">An shigo da taswirar offline %1$s</string>
+    <string name="offline_maps_import_not_a_map">Wannan fayil ba taswirar offline ta Soundscape ba ce, ko kuma ta lalace.</string>
+    <string name="offline_maps_import_failed">Ba a iya shigo da taswirar offline ba. Ku duba ko akwai isasshen sarari a wayar.</string>
     <string name="offline_map_details_delete">Share Taswirar Offline</string>
     <string name="offline_map_details_download">Zazzage Taswirar Offline</string>
     <string name="offline_map_details_size_on_phone">Girma a Wayar: %1$s</string>
@@ -1232,6 +1237,7 @@ Da fatan za a ci gaba da ba da rahoton duk wata matsala, ko da ƙarama ce, ta ha
     <string name="help_offline_description">A al'ada Soundscape yana sauke bayanan taswira yayin da kuke motsawa. Idan babu haɗin intanet ba zai iya yin haka ba. Don komai ya ci gaba da aiki, ku sauke taswirar offline kafin ku yi tafiya.</string>
     <string name="help_offline_limitations_heading">Sauke taswirar offline</string>
     <string name="help_offline_limitations_description">1. Ku buɗe menu sannan ku zaɓi *Taswirorin Offline*.\n\n2. Ku zaɓi taswira daga *Taswirorin Offline da ke Kusa*.\n\n3. Ku zaɓi *Zazzage Taswirar Offline*.\n\nTaswirori na iya zama manya, don haka ku yi amfani da Wi-Fi idan za ku iya.</string>
+    <string name="help_offline_import_description">Idan ba za ku iya zazzage taswirar offline ba, wani da zai iya na iya aiko muku da fayil ɗin taswirar, misali a manhajar aika saƙonni. Don shigar da ita, ku buɗe *Taswirorin Offline*, ku zaɓi *Shigo da Taswirar Offline daga Fayil* sannan ku zaɓi fayil ɗin.</string>
     <string name="help_offline_troubleshooting_heading">Idan babu taswirar offline</string>
     <string name="help_offline_troubleshooting_description">Sanarwowi na iya ci gaba da aiki a wuraren da kuka ziyarta kwanan nan, domin wayarku tana ajiye wasu bayanan taswira na ɗan lokaci. Bincike yana samun alamominku kawai. Komai yana komawa daidai idan wayarku ta dawo kan intanet.</string>
     <string name="help_orient_page_title">Kewaye da Ni</string>

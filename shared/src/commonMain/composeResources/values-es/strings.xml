@@ -237,6 +237,7 @@
     <string name="help_offline_description">Soundscape normalmente descarga los datos del mapa mientras te mueves. Sin conexión a Internet no puede hacerlo. Para que todo siga funcionando, descarga un mapa sin conexión antes de viajar.</string>
     <string name="help_offline_limitations_heading">Descargar un mapa sin conexión</string>
     <string name="help_offline_limitations_description">1. Abre el menú y selecciona *Mapas sin conexión*.\n\n2. Selecciona un mapa en *Mapas sin conexión cercanos*.\n\n3. Selecciona *Descargar mapa sin conexión*.\n\nLos mapas pueden ocupar mucho, así que usa wifi si puedes.</string>
+    <string name="help_offline_import_description">Si no puedes descargar un mapa sin conexión, alguien que pueda hacerlo te puede enviar el archivo del mapa, por ejemplo en una aplicación de mensajería. Para instalarlo, abre *Mapas sin conexión*, selecciona *Importar mapa sin conexión desde un archivo* y elige el archivo.</string>
     <string name="help_offline_troubleshooting_heading">Sin un mapa sin conexión</string>
     <string name="help_offline_troubleshooting_description">Los avisos pueden seguir funcionando en lugares que has visitado hace poco, porque tu teléfono guarda algunos datos del mapa durante un tiempo. La búsqueda solo encuentra tus marcadores. Todo vuelve a la normalidad cuando tu teléfono recupera la conexión.</string>
     <string name="help_orient_page_title">Alrededor de mí</string>
@@ -589,6 +590,11 @@
     <string name="route_waypoint_progress">Ruta %1$s en el punto de ruta %2$s de %3$s</string>
     <string name="home_screen_title">Inicio de Soundscape</string>
     <string name="offline_maps_manifest_failed">Error al descargar los datos del mapa sin conexión</string>
+    <string name="offline_maps_import">Importar mapa sin conexión desde un archivo</string>
+    <string name="offline_maps_importing">Importando mapa sin conexión</string>
+    <string name="offline_maps_import_done">Mapa sin conexión %1$s importado</string>
+    <string name="offline_maps_import_not_a_map">Ese archivo no es un mapa sin conexión de Soundscape, o está dañado.</string>
+    <string name="offline_maps_import_failed">No se ha podido importar el mapa sin conexión. Comprueba que el teléfono tenga suficiente espacio libre.</string>
     <string name="settings_reset_button">Restablecer los ajustes a los valores predeterminados</string>
     <string name="settings_reset_button_hint">restablecer los ajustes a sus valores predeterminados y, a continuación, reiniciar la aplicación.</string>
     <string name="settings_reset_dialog_title">¿Estás seguro?</string>

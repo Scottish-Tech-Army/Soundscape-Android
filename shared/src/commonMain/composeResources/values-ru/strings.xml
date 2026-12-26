@@ -422,6 +422,7 @@
     <string name="help_offline_page_title">Использование Soundscape без интернета</string>
     <string name="help_offline_description">Обычно Soundscape загружает данные карты по мере вашего движения. Без подключения к интернету это невозможно. Чтобы всё продолжало работать, загрузите офлайн-карту перед поездкой.</string>
     <string name="help_offline_limitations_description">1. Откройте меню и выберите *Офлайн‑карты*.\n\n2. Выберите карту в разделе *Ближайшие офлайн‑карты*.\n\n3. Выберите *Загрузить офлайн-карту*.\n\nКарты могут быть большими, поэтому по возможности используйте Wi-Fi.</string>
+    <string name="help_offline_import_description">Если вы не можете загрузить офлайн-карту, тот, кто может, может прислать вам файл карты, например в мессенджере. Чтобы установить её, откройте *Офлайн‑карты*, выберите *Импортировать офлайн-карту из файла* и укажите файл.</string>
     <string name="help_offline_troubleshooting_heading">Без офлайн-карты</string>
     <string name="help_offline_troubleshooting_description">Уточнения могут по-прежнему работать в местах, где вы недавно побывали, потому что телефон какое-то время хранит часть данных карты. Поиск находит только ваши отметки. Всё вернётся в норму, когда телефон снова будет в сети.</string>
     <string name="help_remote_page_title">Использование элементов управления мультимедиа</string>
@@ -593,6 +594,11 @@
     <string name="route_waypoint_progress">Маршрут %1$s: путевая точка %2$s из %3$s</string>
     <string name="home_screen_title">Главный экран Soundscape</string>
     <string name="offline_maps_manifest_failed">Не удалось загрузить данные офлайн‑карт</string>
+    <string name="offline_maps_import">Импортировать офлайн-карту из файла</string>
+    <string name="offline_maps_importing">Импорт офлайн-карты</string>
+    <string name="offline_maps_import_done">Офлайн-карта импортирована: %1$s</string>
+    <string name="offline_maps_import_not_a_map">Этот файл не является офлайн-картой Soundscape или повреждён.</string>
+    <string name="offline_maps_import_failed">Не удалось импортировать офлайн-карту. Проверьте, достаточно ли свободного места на телефоне.</string>
     <string name="settings_reset_button">Сбросить настройки до значений по умолчанию</string>
     <string name="settings_reset_button_hint">сбросить настройки до значений по умолчанию, а затем перезапустить приложение.</string>
     <string name="settings_reset_dialog_title">Вы уверены?</string>

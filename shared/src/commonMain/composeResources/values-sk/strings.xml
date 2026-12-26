@@ -1207,6 +1207,7 @@
     <string name="help_offline_description">Soundscape zvyčajne sťahuje mapové údaje, keď sa pohybujete. Bez pripojenia na internet to nejde. Aby všetko fungovalo ďalej, stiahnite si pred cestou offline mapu.</string>
     <string name="help_offline_limitations_heading">Stiahnutie offline mapy</string>
     <string name="help_offline_limitations_description">1. Otvorte menu a vyberte *Offline mapy*.\n\n2. Vyberte mapu v časti *Offline mapy v okolí*.\n\n3. Vyberte *Stiahnuť offline mapu*.\n\nMapy môžu byť veľké, preto podľa možnosti použite Wi-Fi.</string>
+    <string name="help_offline_import_description">Ak offline mapu stiahnuť nemôžete, môže vám súbor s mapou poslať niekto, kto to dokáže, napríklad v aplikácii na posielanie správ. Mapu nainštalujete tak, že otvoríte *Offline mapy*, vyberiete *Importovať offline mapu zo súboru* a zvolíte súbor.</string>
     <string name="help_offline_troubleshooting_heading">Bez offline mapy</string>
     <string name="help_offline_troubleshooting_description">Oznámenia môžu ďalej fungovať na nedávno navštívených miestach, pretože telefón si časť mapových údajov nejaký čas uchováva. Vyhľadávanie nájde len vaše značky. Všetko sa vráti do normálu, keď bude telefón znova online.</string>
     <string name="help_orient_page_title">Okolo mňa</string>
@@ -1430,6 +1431,11 @@
     <string name="offline_maps_nearby">Offline mapy v okolí</string>
     <string name="offline_maps_loading_manifest">Načítava sa zoznam offline máp</string>
     <string name="offline_maps_manifest_failed">Stiahnutie údajov offline mapy zlyhalo</string>
+    <string name="offline_maps_import">Importovať offline mapu zo súboru</string>
+    <string name="offline_maps_importing">Importuje sa offline mapa</string>
+    <string name="offline_maps_import_done">Offline mapa %1$s bola importovaná</string>
+    <string name="offline_maps_import_not_a_map">Tento súbor nie je offline mapa Soundscape alebo je poškodený.</string>
+    <string name="offline_maps_import_failed">Offline mapu sa nepodarilo importovať. Skontrolujte, či má telefón dosť voľného miesta.</string>
     <string name="offline_map_details_delete">Odstrániť offline mapu</string>
     <string name="offline_map_details_download">Stiahnuť offline mapu</string>
     <string name="offline_map_details_size_on_phone">Veľkosť v telefóne: %1$s</string>

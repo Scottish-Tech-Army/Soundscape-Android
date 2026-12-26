@@ -810,6 +810,7 @@
     <string name="help_offline_description">Kwa kawaida Soundscape inapakua data ya ramani kadiri unavyosogea. Bila muunganisho wa intaneti haiwezi kufanya hivyo. Ili kila kitu kiendelee kufanya kazi, pakua ramani ya nje ya mtandao kabla ya kusafiri.</string>
     <string name="help_offline_limitations_heading">Kupakua ramani ya nje ya mtandao</string>
     <string name="help_offline_limitations_description">1. Fungua menyu na uchague *Ramani za Nje ya Mtandao*.\n\n2. Chagua ramani kutoka *Ramani za nje ya mtandao zilizo karibu*.\n\n3. Chagua *Pakua ramani ya nje ya mtandao*.\n\nRamani zinaweza kuwa kubwa, kwa hiyo tumia Wi-Fi ukiweza.</string>
+    <string name="help_offline_import_description">Ikiwa huwezi kupakua ramani ya nje ya mtandao, mtu anayeweza anaweza kukutumia faili ya ramani, kwa mfano kwenye programu ya ujumbe. Ili kuisakinisha, fungua *Ramani za Nje ya Mtandao*, chagua *Ingiza ramani ya nje ya mtandao kutoka kwenye faili* kisha uchague faili.</string>
     <string name="help_offline_troubleshooting_heading">Bila ramani ya nje ya mtandao</string>
     <string name="help_offline_troubleshooting_description">Matangazo yanaweza kuendelea kufanya kazi katika sehemu ulizotembelea hivi karibuni, kwa sababu simu yako huhifadhi baadhi ya data ya ramani kwa muda. Utafutaji unapata alama zako tu. Kila kitu kinarudi kawaida simu yako inaporudi mtandaoni.</string>
     <string name="help_orient_page_title">Karibu Nami</string>
@@ -1030,6 +1031,11 @@
     <string name="offline_maps_nearby">Ramani za nje ya mtandao zilizo karibu</string>
     <string name="offline_maps_loading_manifest">Inapakia orodha ya ramani za nje ya mtandao</string>
     <string name="offline_maps_manifest_failed">Imeshindwa kupakua data ya ramani ya nje ya mtandao</string>
+    <string name="offline_maps_import">Ingiza ramani ya nje ya mtandao kutoka kwenye faili</string>
+    <string name="offline_maps_importing">Inaingiza ramani ya nje ya mtandao</string>
+    <string name="offline_maps_import_done">Ramani ya nje ya mtandao %1$s imeingizwa</string>
+    <string name="offline_maps_import_not_a_map">Faili hiyo si ramani ya nje ya mtandao ya Soundscape, au imeharibika.</string>
+    <string name="offline_maps_import_failed">Imeshindwa kuingiza ramani ya nje ya mtandao. Hakikisha simu ina nafasi ya kutosha.</string>
     <string name="offline_map_details_delete">Futa ramani ya nje ya mtandao</string>
     <string name="offline_map_details_download">Pakua ramani ya nje ya mtandao</string>
     <string name="offline_map_details_size_on_phone">Ukubwa kwenye simu: %1$s</string>

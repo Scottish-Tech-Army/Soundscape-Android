@@ -12,8 +12,10 @@ import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.stateIn
+import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 import okio.Path.Companion.toPath
+import org.scottishtecharmy.soundscape.geoengine.utils.pmtiles.PmTilesReader
 import org.scottishtecharmy.soundscape.geoengine.utils.polygonContainsCoordinates
 import org.scottishtecharmy.soundscape.geojsonparser.geojson.Feature
 import org.scottishtecharmy.soundscape.geojsonparser.geojson.FeatureCollection
@@ -503,6 +505,125 @@ class OfflineMapManager(
     }
 
     /**
+     * Install an extract from a file the user picked or opened, rather than from the server: for
+     * people who can't reach the extract server, the file can be downloaded by someone who can
+     * and passed on.
+     *
+     * [displayName] is the name the file came with; it identifies the extract the same way a
+     * download's filename does, so importing "20261201-1354-glasgow-gb.pmtiles" replaces a
+     * downloaded Glasgow, and picks up its manifest entry when there is one. [copyTo] is the
+     * platform's copy of the file into the path it is given, reporting the bytes copied so far;
+     * [sourceSize] is the file's size, when the platform knows it, for the progress bar.
+     *
+     * Runs as the manager's download job, so the screen shows its progress and Cancel stops it.
+     * The outcome is published on [importResult].
+     */
+    fun importExtract(
+        displayName: String?,
+        sourceSize: Long?,
+        copyTo: suspend (destPath: String, onBytesCopied: (Long) -> Unit) -> Unit,
+    ) {
+        val previousJob = downloadJob
+        if (previousJob?.isActive == true) return
+
+        val extractName = importedExtractName(displayName)
+        val basePath = extractBasePath
+        val outputPath = "$basePath/$extractName.v${currentTimeMillis()}.pmtiles"
+        logOfflineMap("import", extractName)
+        _importResult.value = ExtractImportResult.InProgress
+
+        downloadJob = scope.launch {
+            previousJob?.join()
+            val tempPath = "$outputPath.downloading"
+            try {
+                systemFileSystem.createDirectories(basePath.toPath())
+                _downloadState.value = DownloadStateCommon.Downloading(0)
+                copyTo(tempPath) { copied ->
+                    if (sourceSize != null && sourceSize > 0) {
+                        val perMil = (copied * 1000 / sourceSize).toInt().coerceIn(0, 1000)
+                        _downloadState.value = DownloadStateCommon.Downloading(perMil)
+                    }
+                }
+                if (!isPmtilesUsable(tempPath)) {
+                    deleteQuietly(tempPath)
+                    _importResult.value = ExtractImportResult.NotAnExtract
+                    _downloadState.value = DownloadStateCommon.Error("Not a usable extract")
+                    logOfflineMap("importRejected", extractName)
+                    return@launch
+                }
+                val metadata = _manifest.value.entryForLogicalName(extractName)
+                    ?: importedExtractMetadata(tempPath, extractName, outputPath)
+                systemFileSystem.atomicMove(tempPath.toPath(), outputPath.toPath())
+                writeExtractMetadata(outputPath, metadata)
+                deleteOtherVersionsOf(outputPath)
+                refreshDownloaded()
+                notifyExtractsChanged()
+                _importResult.value = ExtractImportResult.Imported(
+                    (metadata.properties?.get("name") as? String) ?: extractName
+                )
+                _downloadState.value = DownloadStateCommon.Success
+                logOfflineMap("imported", extractName)
+            } catch (e: CancellationException) {
+                deleteQuietly(tempPath)
+                _importResult.value = null
+                _downloadState.value = DownloadStateCommon.Canceled
+            } catch (e: Exception) {
+                logger.e(e) { "Error importing extract" }
+                deleteQuietly(tempPath)
+                _importResult.value = ExtractImportResult.Failed
+                _downloadState.value = DownloadStateCommon.Error(e.message ?: "Import failed")
+                logOfflineMap("importFailed", extractName)
+            }
+        }
+    }
+
+    private val _importResult = MutableStateFlow<ExtractImportResult?>(null)
+
+    /**
+     * The state of the last [importExtract]: in progress, or how it ended, for the screen to
+     * announce. Null when there is nothing to show.
+     */
+    val importResult: StateFlow<ExtractImportResult?> = _importResult.asStateFlow()
+
+    /** Called once the screen has told the user how an import ended. */
+    fun clearImportResult() {
+        _importResult.update { if (it == ExtractImportResult.InProgress) it else null }
+    }
+
+    /**
+     * Metadata for an imported extract that the manifest doesn't know, or that was imported
+     * without one (the server being unreachable is the usual reason to import at all): its area
+     * comes from the bounds in the file's own header, so "Nearby" and location checks still work.
+     */
+    private fun importedExtractMetadata(tempPath: String, extractName: String, outputPath: String): Feature {
+        val bounds = PmTilesReader(tempPath.toPath()).use { it.bounds }
+        val (west, south, east, north) = bounds.toList()
+        val ring = arrayListOf(
+            LngLatAlt(west, south),
+            LngLatAlt(east, south),
+            LngLatAlt(east, north),
+            LngLatAlt(west, north),
+            LngLatAlt(west, south),
+        )
+        return Feature().apply {
+            geometry = Polygon(ring)
+            properties = hashMapOf(
+                "name" to extractName,
+                "filename" to outputPath.substringAfterLast('/'),
+                "extract-size" to (systemFileSystem.metadata(tempPath.toPath()).size ?: 0L),
+                "schema" to readExtractSchema(tempPath),
+            )
+        }
+    }
+
+    private fun deleteQuietly(path: String) {
+        try {
+            systemFileSystem.delete(path.toPath())
+        } catch (_: Exception) {
+        }
+    }
+
+    /**
      * Back off before retrying a download the server isn't ready to give us yet. It caches at
      * around 10MB/sec, so the first wait is estimated from the extract's size; after that we
      * poll every 15 seconds.
@@ -591,4 +712,32 @@ internal fun featureContainsLocation(feature: Feature, location: LngLatAlt): Boo
 
         else -> false
     }
+}
+
+/** Where an [OfflineMapManager.importExtract] has got to, or how it ended. */
+sealed class ExtractImportResult {
+    /** Still copying and checking the file. */
+    data object InProgress : ExtractImportResult()
+
+    /** Installed; [name] is what the downloaded list calls it. */
+    data class Imported(val name: String) : ExtractImportResult()
+
+    /** The file isn't an offline map, or is damaged or truncated. */
+    data object NotAnExtract : ExtractImportResult()
+
+    /** Copying the file failed, e.g. the storage is full. */
+    data object Failed : ExtractImportResult()
+}
+
+/**
+ * The logical name to file an imported extract under, from the name it arrived with. Messaging
+ * apps and browsers add " (1)" to a name they have seen before, and a picked file can be called
+ * anything, so the name is reduced to characters that are safe in a filename.
+ */
+internal fun importedExtractName(displayName: String?): String {
+    val logical = logicalExtractName(displayName ?: "")
+        .replace(Regex("""\s*\(\d+\)$"""), "")
+        .replace(Regex("""[^\p{L}\p{N}._-]+"""), "-")
+        .trim('-', '.')
+    return logical.ifEmpty { "imported" }
 }

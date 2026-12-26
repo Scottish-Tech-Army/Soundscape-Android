@@ -237,6 +237,7 @@
     <string name="help_offline_description">Soundscape télécharge normalement les données cartographiques au fil de vos déplacements. Sans connexion Internet, il ne peut pas le faire. Pour que tout continue de fonctionner, téléchargez une carte hors ligne avant de partir.</string>
     <string name="help_offline_limitations_heading">Télécharger une carte hors ligne</string>
     <string name="help_offline_limitations_description">1. Ouvrez le menu et sélectionnez *Cartes hors ligne*.\n\n2. Sélectionnez une carte dans *Cartes hors ligne à proximité*.\n\n3. Sélectionnez *Télécharger la carte hors ligne*.\n\nLes cartes peuvent être volumineuses. Utilisez le Wi-Fi si possible.</string>
+    <string name="help_offline_import_description">Si vous ne pouvez pas télécharger une carte hors ligne, une personne qui le peut peut vous envoyer le fichier de la carte, par exemple dans une application de messagerie. Pour l'installer, ouvrez *Cartes hors ligne*, sélectionnez *Importer une carte hors ligne depuis un fichier* et choisissez le fichier.</string>
     <string name="help_offline_troubleshooting_heading">Sans carte hors ligne</string>
     <string name="help_offline_troubleshooting_description">Les annonces peuvent encore fonctionner dans les lieux que vous avez visités récemment, car votre téléphone garde certaines données cartographiques pendant un moment. La recherche ne trouve que vos marqueurs. Tout redevient normal quand votre téléphone est de nouveau en ligne.</string>
     <string name="help_orient_page_title">Autour de moi</string>
@@ -589,6 +590,11 @@
     <string name="route_waypoint_progress">Itinéraire %1$s, étape %2$s sur %3$s</string>
     <string name="home_screen_title">Accueil Soundscape</string>
     <string name="offline_maps_manifest_failed">Échec du téléchargement des données de la carte hors ligne</string>
+    <string name="offline_maps_import">Importer une carte hors ligne depuis un fichier</string>
+    <string name="offline_maps_importing">Importation de la carte hors ligne</string>
+    <string name="offline_maps_import_done">Carte hors ligne %1$s importée</string>
+    <string name="offline_maps_import_not_a_map">Ce fichier n'est pas une carte hors ligne Soundscape, ou il est endommagé.</string>
+    <string name="offline_maps_import_failed">Impossible d'importer la carte hors ligne. Vérifiez que le téléphone dispose de suffisamment d'espace libre.</string>
     <string name="settings_reset_button">Réinitialiser les réglages par défaut</string>
     <string name="settings_reset_button_hint">réinitialiser les réglages aux valeurs par défaut et redémarrer l’appli.</string>
     <string name="settings_reset_dialog_title">Réinitialiser les réglages?</string>

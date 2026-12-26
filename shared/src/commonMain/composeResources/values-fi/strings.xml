@@ -233,6 +233,7 @@
     <string name="help_offline_description">Soundscape lataa karttatietoja tavallisesti sitä mukaa kuin liikut. Ilman internetyhteyttä se ei onnistu. Lataa offline-kartta ennen matkaa, niin kaikki toimii edelleen.</string>
     <string name="help_offline_limitations_heading">Offline-kartan lataaminen</string>
     <string name="help_offline_limitations_description">1. Avaa valikko ja valitse *Offline-kartat*.\n\n2. Valitse kartta kohdasta *Lähellä olevat offline-kartat*.\n\n3. Valitse *Lataa offline-kartta*.\n\nKartat voivat olla suuria, joten käytä Wi-Fiä, jos voit.</string>
+    <string name="help_offline_import_description">Jos et voi ladata offline-karttaa, joku, joka voi, voi lähettää sinulle karttatiedoston esimerkiksi viestisovelluksessa. Asenna se avaamalla *Offline-kartat*, valitsemalla *Tuo offline-kartta tiedostosta* ja valitsemalla tiedosto.</string>
     <string name="help_offline_troubleshooting_heading">Ilman offline-karttaa</string>
     <string name="help_offline_troubleshooting_description">Ilmoitukset voivat silti toimia paikoissa, joissa kävit äskettäin, koska puhelin säilyttää osan karttatiedoista jonkin aikaa. Haku löytää vain merkitsimesi. Kaikki palaa ennalleen, kun puhelin on taas verkossa.</string>
     <string name="help_orient_page_title">Lähiympäristö</string>
@@ -585,6 +586,11 @@
     <string name="home_screen_title">Soundscapen aloitusnäyttö</string>
     <string name="about_soundscape">Soundscape käyttää innovatiivista ääniperusteista teknologiaa auttaakseen ihmisiä muodostamaan rikkaamman käsityksen ympäristöstään. Tämä tekee ihmisistä itsevarmempia ja auttaa heitä liikkumaan itsenäisesti.</string>
     <string name="offline_maps_manifest_failed">Offline-karttatietojen lataus epäonnistui</string>
+    <string name="offline_maps_import">Tuo offline-kartta tiedostosta</string>
+    <string name="offline_maps_importing">Tuodaan offline-karttaa</string>
+    <string name="offline_maps_import_done">Offline-kartta %1$s tuotu</string>
+    <string name="offline_maps_import_not_a_map">Tiedosto ei ole Soundscapen offline-kartta, tai se on viallinen.</string>
+    <string name="offline_maps_import_failed">Offline-karttaa ei voitu tuoda. Tarkista, että puhelimessa on tarpeeksi vapaata tilaa.</string>
     <string name="settings_reset_button">Palauta oletusasetukset</string>
     <string name="settings_reset_button_hint">palauttaaksesi asetukset oletusarvoihin ja käynnistääksesi sovelluksen uudelleen.</string>
     <string name="settings_reset_dialog_title">Oletko varma?</string>

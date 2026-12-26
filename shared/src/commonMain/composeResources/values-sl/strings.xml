@@ -1404,6 +1404,7 @@ Prosimo, da nam še naprej sporočate vse težave, ne glede na to, kako majhne s
     <string name="help_offline_description">Soundscape običajno prenaša podatke zemljevida med vašim gibanjem. Brez internetne povezave tega ne more. Da bo vse delovalo naprej, pred potjo prenesite zemljevid brez povezave.</string>
     <string name="help_offline_limitations_heading">Prenos zemljevida brez povezave</string>
     <string name="help_offline_limitations_description">1. Odprite meni in izberite *Zemljevidi brez povezave*.\n\n2. Izberite zemljevid v razdelku *Zemljevidi brez povezave v bližini*.\n\n3. Izberite *Prenesi zemljevid brez povezave*.\n\nZemljevidi so lahko veliki, zato po možnosti uporabite Wi-Fi.</string>
+    <string name="help_offline_import_description">Če zemljevida brez povezave ne morete prenesti, vam lahko datoteko zemljevida pošlje nekdo, ki to zmore, na primer v aplikaciji za sporočanje. Za namestitev odprite *Zemljevidi brez povezave*, izberite *Uvozi zemljevid brez povezave iz datoteke* in izberite datoteko.</string>
     <string name="help_offline_troubleshooting_heading">Brez zemljevida brez povezave</string>
     <string name="help_offline_troubleshooting_description">Zvočna obvestila morda še delujejo na krajih, ki ste jih nedavno obiskali, ker telefon nekaj časa hrani del podatkov zemljevida. Iskanje najde samo vaše oznake. Vse se vrne v običajno stanje, ko je telefon spet povezan.</string>
     <string name="help_orient_page_title">Okoli mene</string>
@@ -1627,6 +1628,11 @@ Prosimo, da nam še naprej sporočate vse težave, ne glede na to, kako majhne s
     <string name="offline_maps_nearby">Zemljevidi brez povezave v bližini</string>
     <string name="offline_maps_loading_manifest">Nalaganje seznama zemljevidov brez povezave</string>
     <string name="offline_maps_manifest_failed">Prenos podatkov zemljevida brez povezave ni uspel</string>
+    <string name="offline_maps_import">Uvozi zemljevid brez povezave iz datoteke</string>
+    <string name="offline_maps_importing">Uvažanje zemljevida brez povezave</string>
+    <string name="offline_maps_import_done">Zemljevid brez povezave %1$s je uvožen</string>
+    <string name="offline_maps_import_not_a_map">Ta datoteka ni zemljevid brez povezave za Soundscape ali pa je poškodovana.</string>
+    <string name="offline_maps_import_failed">Zemljevida brez povezave ni bilo mogoče uvoziti. Preverite, ali ima telefon dovolj prostega prostora.</string>
     <string name="offline_map_details_delete">Izbriši zemljevid brez povezave</string>
     <string name="offline_map_details_download">Prenesi zemljevid brez povezave</string>
     <string name="offline_map_details_size_on_phone">Velikost na telefonu: %1$s</string>

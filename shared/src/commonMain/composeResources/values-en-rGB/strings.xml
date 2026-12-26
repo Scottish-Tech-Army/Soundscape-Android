@@ -233,6 +233,7 @@
     <string name="help_offline_description">Soundscape normally downloads map data as you move. Without an internet connection it cannot do that. To keep everything working, download an offline map before you travel.</string>
     <string name="help_offline_limitations_heading">Downloading an offline map</string>
     <string name="help_offline_limitations_description">1. Open the menu and select *Offline maps*.\n\n2. Select a map from *Nearby offline maps*.\n\n3. Select *Download offline map*.\n\nMaps can be large, so use Wi-Fi if you can.</string>
+    <string name="help_offline_import_description">If you can't download an offline map, someone who can may send you the map file, for example in a messaging app. To install it, open *Offline maps*, select *Import offline map from file* and choose the file.</string>
     <string name="help_offline_troubleshooting_heading">Without an offline map</string>
     <string name="help_offline_troubleshooting_description">Callouts may still work in places you visited recently, because your phone keeps some map data for a while. Search finds only your markers. Everything returns to normal when your phone is back online.</string>
     <string name="help_orient_page_title">Around Me</string>
@@ -585,6 +586,11 @@
     <string name="offline_maps_caching">Server is preparing %1$s for download. This can take a few minutes and then the download will start automatically.</string>
     <string name="offline_map_wifi_only">Use WiFi only for map download</string>
     <string name="offline_maps_manifest_failed">Failed to download offline map data</string>
+    <string name="offline_maps_import">Import offline map from file</string>
+    <string name="offline_maps_importing">Importing offline map</string>
+    <string name="offline_maps_import_done">Offline map %1$s imported</string>
+    <string name="offline_maps_import_not_a_map">That file is not a Soundscape offline map, or it is damaged.</string>
+    <string name="offline_maps_import_failed">The offline map could not be imported. Check that the phone has enough free space.</string>
     <string name="settings_reset_button">Reset settings to defaults</string>
     <string name="settings_reset_button_hint">reset the settings to their defaults and then restart the app.</string>
     <string name="settings_reset_dialog_title">Are you sure?</string>

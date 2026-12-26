@@ -233,6 +233,7 @@
     <string name="help_offline_description">Soundscape laddar normalt ned kartdata medan du rör dig. Utan internetanslutning går det inte. Ladda ned en offlinekarta innan du reser, så fortsätter allt att fungera.</string>
     <string name="help_offline_limitations_heading">Ladda ned en offlinekarta</string>
     <string name="help_offline_limitations_description">1. Öppna menyn och välj *Offlinekartor*.\n\n2. Välj en karta under *Offlinekartor i närheten*.\n\n3. Välj *Ladda ned offlinekarta*.\n\nKartor kan vara stora, så använd wifi om du kan.</string>
+    <string name="help_offline_import_description">Om du inte kan ladda ned en offlinekarta kan någon som kan skicka kartfilen till dig, till exempel i en meddelandeapp. Installera den genom att öppna *Offlinekartor*, välja *Importera offlinekarta från fil* och välja filen.</string>
     <string name="help_offline_troubleshooting_heading">Utan offlinekarta</string>
     <string name="help_offline_troubleshooting_description">Informationsljud kan fortfarande fungera på platser du nyligen har besökt, eftersom telefonen sparar en del kartdata en tid. Sökningen hittar bara dina platsmarkörer. Allt blir som vanligt när telefonen är online igen.</string>
     <string name="help_orient_page_title">Omkring mig</string>
@@ -585,6 +586,11 @@
     <string name="route_waypoint_progress">Rutt %1$s vid brytpunkt %2$s av %3$s</string>
     <string name="home_screen_title">Soundscape startskärm</string>
     <string name="offline_maps_manifest_failed">Det gick inte att ladda ned offlinekartdata</string>
+    <string name="offline_maps_import">Importera offlinekarta från fil</string>
+    <string name="offline_maps_importing">Importerar offlinekarta</string>
+    <string name="offline_maps_import_done">Offlinekartan %1$s har importerats</string>
+    <string name="offline_maps_import_not_a_map">Filen är inte en offlinekarta för Soundscape, eller så är den skadad.</string>
+    <string name="offline_maps_import_failed">Det gick inte att importera offlinekartan. Kontrollera att telefonen har tillräckligt med ledigt utrymme.</string>
     <string name="settings_reset_button">Återställ inställningarna till standard</string>
     <string name="settings_reset_button_hint">återställa inställningarna till standardvärden och sedan starta om appen.</string>
     <string name="settings_reset_dialog_title">Är du säker?</string>

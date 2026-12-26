@@ -70,6 +70,8 @@ fun HomeScreen(
     val markersAndRoutesIo: org.scottishtecharmy.soundscape.utils.MarkersAndRoutesIo = koinInject()
     val prefsProvider: PreferencesProvider = koinInject()
     val offlineMaps: org.scottishtecharmy.soundscape.network.OfflineMapManager = koinInject()
+    val offlineMapImporter: org.scottishtecharmy.soundscape.utils.AndroidOfflineMapImporter =
+        koinInject()
 
     val audioTourRunningFlow = remember(audioTour) { MutableStateFlow(audioTour.isRunning()) }
     LaunchedEffect(audioTour) {
@@ -149,13 +151,14 @@ fun HomeScreen(
             offlineMapsNearbyExtractsState = offlineMaps.nearbyExtractsState,
             offlineMapsDownloadedFc = offlineMaps.downloadedExtractsFc,
             offlineMapsDownloadState = offlineMaps.downloadState,
+            offlineMapsImportResult = offlineMaps.importResult,
         )
     }
 
     val callbacks = remember(
         viewModel, audioTour, activity, rateSoundscape, contactSupport,
         serviceConnection, routeDao, markersAndRoutesIo,
-        prefsProvider, callbackScope, offlineMaps,
+        prefsProvider, callbackScope, offlineMaps, offlineMapImporter,
     ) {
         AppCallbacks(
             onStartBeacon = { lat, lng, name ->
@@ -337,6 +340,8 @@ fun HomeScreen(
             onOfflineMapsDownload = { _, feature -> offlineMaps.startDownload(feature) },
             onOfflineMapsDelete = { feature -> offlineMaps.deleteExtractByFeature(feature) },
             onOfflineMapsCancelDownload = { offlineMaps.cancelDownload() },
+            onOfflineMapsImport = { offlineMapImporter.pick() },
+            onOfflineMapsImportResultShown = { offlineMaps.clearImportResult() },
             onResetSettings = {
                 // Android supplies its own settingsContent below, so SharedNavGraph's
                 // clearAll()-wrapping lambda is never built for this platform - clear here

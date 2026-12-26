@@ -1048,6 +1048,11 @@
     <string name="offline_maps_nearby">附近的离线地图</string>
     <string name="offline_maps_loading_manifest">正在加载离线地图列表</string>
     <string name="offline_maps_manifest_failed">下载离线地图数据失败</string>
+    <string name="offline_maps_import">从文件导入离线地图</string>
+    <string name="offline_maps_importing">正在导入离线地图</string>
+    <string name="offline_maps_import_done">已导入离线地图 %1$s</string>
+    <string name="offline_maps_import_not_a_map">该文件不是 Soundscape 离线地图，或者已损坏。</string>
+    <string name="offline_maps_import_failed">无法导入离线地图。请检查手机是否有足够的可用空间。</string>
     <string name="offline_map_details_delete">删除离线地图</string>
     <string name="offline_map_details_download">下载离线地图</string>
     <string name="offline_map_details_size_on_phone">手机上的大小：%1$s</string>
@@ -1370,6 +1375,7 @@
     <string name="help_offline_description">Soundscape 通常会在您移动时下载地图数据。没有网络连接时就无法下载。为了让一切照常工作，请在出行前下载离线地图。</string>
     <string name="help_offline_limitations_heading">下载离线地图</string>
     <string name="help_offline_limitations_description">1. 打开菜单并选择*离线地图*。\n\n2. 从*附近的离线地图*中选择一张地图。\n\n3. 选择*下载离线地图*。\n\n地图可能很大，请尽量使用 Wi-Fi。</string>
+    <string name="help_offline_import_description">如果您无法下载离线地图，能下载的人可以把地图文件发给您，例如通过聊天应用。要安装它，请打开*离线地图*，选择*从文件导入离线地图*，然后选择该文件。</string>
     <string name="help_offline_troubleshooting_heading">没有离线地图时</string>
     <string name="help_offline_troubleshooting_description">在您最近去过的地方，提示可能仍然有效，因为手机会把一部分地图数据保留一段时间。搜索只能找到您的标记点。手机重新联网后，一切都会恢复正常。</string>
     <string name="help_orient_page_title">周围</string>

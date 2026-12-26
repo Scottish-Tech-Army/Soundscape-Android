@@ -297,6 +297,7 @@
     <string name="help_offline_description">Soundscape आमतौर पर आपके चलने के साथ-साथ मानचित्र डेटा डाउनलोड करता है। इंटरनेट कनेक्शन के बिना यह ऐसा नहीं कर सकता। सब कुछ चलता रहे, इसके लिए यात्रा से पहले एक ऑफ़लाइन मानचित्र डाउनलोड करें।</string>
     <string name="help_offline_limitations_heading">ऑफ़लाइन मानचित्र डाउनलोड करना</string>
     <string name="help_offline_limitations_description">1. मेनू खोलें और *ऑफ़लाइन मानचित्र* चुनें।\n\n2. *पास के ऑफ़लाइन मानचित्र* में से एक मानचित्र चुनें।\n\n3. *ऑफ़लाइन मानचित्र डाउनलोड करें* चुनें।\n\nमानचित्र बड़े हो सकते हैं, इसलिए हो सके तो Wi-Fi इस्तेमाल करें।</string>
+    <string name="help_offline_import_description">अगर आप ऑफ़लाइन मानचित्र डाउनलोड नहीं कर सकते, तो जो कर सकता है वह आपको मानचित्र की फ़ाइल भेज सकता है, जैसे किसी मैसेजिंग ऐप में। इसे इंस्टॉल करने के लिए *ऑफ़लाइन मानचित्र* खोलें, *फ़ाइल से ऑफ़लाइन मानचित्र आयात करें* चुनें और फ़ाइल चुनें।</string>
     <string name="help_offline_troubleshooting_heading">ऑफ़लाइन मानचित्र के बिना</string>
     <string name="help_offline_troubleshooting_description">जिन जगहों पर आप हाल में गए थे, वहाँ कॉलआउट अब भी काम कर सकते हैं, क्योंकि आपका फ़ोन कुछ मानचित्र डेटा कुछ समय तक रखता है। खोज में सिर्फ़ आपके मार्कर मिलते हैं। फ़ोन के फिर से ऑनलाइन होने पर सब कुछ सामान्य हो जाता है।</string>
     <string name="help_orient_page_title">मेरे आसपास</string>
@@ -483,6 +484,11 @@
     <string name="offline_maps_nearby">पास के ऑफ़लाइन मानचित्र</string>
     <string name="offline_maps_loading_manifest">ऑफ़लाइन मानचित्रों की सूची लोड हो रही है</string>
     <string name="offline_maps_manifest_failed">ऑफ़लाइन मानचित्र डेटा डाउनलोड करने में विफल</string>
+    <string name="offline_maps_import">फ़ाइल से ऑफ़लाइन मानचित्र आयात करें</string>
+    <string name="offline_maps_importing">ऑफ़लाइन मानचित्र आयात हो रहा है</string>
+    <string name="offline_maps_import_done">ऑफ़लाइन मानचित्र %1$s आयात हो गया</string>
+    <string name="offline_maps_import_not_a_map">यह फ़ाइल Soundscape का ऑफ़लाइन मानचित्र नहीं है, या यह क्षतिग्रस्त है।</string>
+    <string name="offline_maps_import_failed">ऑफ़लाइन मानचित्र आयात नहीं हो सका। देखें कि फ़ोन में पर्याप्त खाली जगह है।</string>
     <string name="offline_map_details_delete">ऑफ़लाइन मानचित्र हटाएँ</string>
     <string name="offline_map_details_download">ऑफ़लाइन मानचित्र डाउनलोड करें</string>
     <string name="offline_map_details_size_on_phone">फ़ोन पर आकार: %1$s</string>

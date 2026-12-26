@@ -20,6 +20,7 @@ import org.scottishtecharmy.soundscape.screens.onboarding.accessibility.Accessib
 import org.scottishtecharmy.soundscape.screens.onboarding.offlinestorage.OffscreenStorageOnboardingViewModel
 import org.scottishtecharmy.soundscape.services.ServiceConnection
 import org.scottishtecharmy.soundscape.utils.AndroidMarkersAndRoutesIo
+import org.scottishtecharmy.soundscape.utils.AndroidOfflineMapImporter
 import org.scottishtecharmy.soundscape.network.OfflineMapManager
 import org.scottishtecharmy.soundscape.utils.createAndroidOfflineMapManager
 import org.scottishtecharmy.soundscape.utils.MarkersAndRoutesIo
@@ -62,7 +63,7 @@ val appModule = module {
     }
 
     single { IntentEventBus() }
-    single { SoundscapeIntents(get()) }
+    single { SoundscapeIntents(get(), get()) }
 
     // ViewModels — only the ones still injected via Koin in Android-only
     // composables. Shared per-screen ViewModels are constructed by SharedNavGraph
@@ -74,6 +75,7 @@ val appModule = module {
     viewModelOf(::OffscreenStorageOnboardingViewModel)
 
     single<OfflineMapManager> { createAndroidOfflineMapManager(androidContext(), get()) }
+    single { AndroidOfflineMapImporter(androidContext(), get()) }
 
     single { AndroidMarkersAndRoutesIo(androidContext()) }
     single<MarkersAndRoutesIo> { get<AndroidMarkersAndRoutesIo>() }

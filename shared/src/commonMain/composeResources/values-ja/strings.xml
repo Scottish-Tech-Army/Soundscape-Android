@@ -229,6 +229,7 @@
     <string name="help_offline_description">Soundscape は通常、移動に合わせて地図データをダウンロードします。インターネットに接続していないと、それができません。すべての機能を使い続けられるように、出かける前にオフラインマップをダウンロードしてください。</string>
     <string name="help_offline_limitations_heading">オフラインマップをダウンロードする</string>
     <string name="help_offline_limitations_description">1. メニューを開いて *オフラインマップ* を選択します。\n\n2. *近くのオフラインマップ* から地図を選択します。\n\n3. *オフラインマップをダウンロードする* を選択します。\n\n地図は大きいことがあるので、できれば Wi-Fi を使ってください。</string>
+    <string name="help_offline_import_description">オフラインマップをダウンロードできない場合は、ダウンロードできる人にマップのファイルを送ってもらうことができます（メッセージアプリなど）。インストールするには、*オフラインマップ* を開いて *ファイルからオフラインマップをインポート* を選択し、ファイルを選びます。</string>
     <string name="help_offline_troubleshooting_heading">オフラインマップがない場合</string>
     <string name="help_offline_troubleshooting_description">最近訪れた場所では、コールアウトが引き続き動作することがあります。スマートフォンが一部の地図データをしばらく保持しているためです。検索で見つかるのは自分のマーカーだけです。スマートフォンがオンラインに戻ると、すべて元どおりになります。</string>
     <string name="help_orient_page_title">周辺</string>
@@ -581,6 +582,11 @@
     <string name="home_screen_title">Soundscape ホーム</string>
     <string name="about_soundscape">Soundscape は、革新的な音声ベースの技術を用いて、人々が周囲の環境に対するより豊かな認識を築けるように支援します。これにより、人々はより自信を持ち、自立して移動できるようになります。</string>
     <string name="offline_maps_manifest_failed">オフラインマップデータのダウンロードに失敗しました</string>
+    <string name="offline_maps_import">ファイルからオフラインマップをインポート</string>
+    <string name="offline_maps_importing">オフラインマップをインポートしています</string>
+    <string name="offline_maps_import_done">オフラインマップ「%1$s」をインポートしました</string>
+    <string name="offline_maps_import_not_a_map">このファイルは Soundscape のオフラインマップではないか、破損しています。</string>
+    <string name="offline_maps_import_failed">オフラインマップをインポートできませんでした。電話の空き容量が十分にあるか確認してください。</string>
     <string name="settings_reset_button">設定をデフォルトに戻す</string>
     <string name="settings_reset_button_hint">設定をデフォルトに戻し、アプリを再起動します。</string>
     <string name="settings_reset_dialog_title">よろしいですか?</string>

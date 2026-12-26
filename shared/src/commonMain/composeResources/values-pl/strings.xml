@@ -271,6 +271,7 @@
     <string name="help_offline_description">Soundscape zwykle pobiera dane mapy, gdy się przemieszczasz. Bez połączenia z internetem nie może tego robić. Aby wszystko działało dalej, pobierz mapę offline przed podróżą.</string>
     <string name="help_offline_limitations_heading">Pobieranie mapy offline</string>
     <string name="help_offline_limitations_description">1. Otwórz menu i wybierz *Mapy offline*.\n\n2. Wybierz mapę z listy *Mapy offline w pobliżu*.\n\n3. Wybierz *Pobierz mapę offline*.\n\nMapy mogą być duże, więc w miarę możliwości korzystaj z Wi-Fi.</string>
+    <string name="help_offline_import_description">Jeśli nie możesz pobrać mapy offline, ktoś, kto może, może przesłać ci plik mapy, na przykład w komunikatorze. Aby ją zainstalować, otwórz *Mapy offline*, wybierz *Importuj mapę offline z pliku* i wskaż plik.</string>
     <string name="help_offline_troubleshooting_heading">Bez mapy offline</string>
     <string name="help_offline_troubleshooting_description">Powiadomienia mogą nadal działać w niedawno odwiedzonych miejscach, bo telefon przez pewien czas przechowuje część danych mapy. Wyszukiwanie znajduje tylko twoje znaczniki. Wszystko wraca do normy, gdy telefon znów jest online.</string>
     <string name="help_orient_page_title">Wokół mnie</string>
@@ -593,6 +594,11 @@
     <string name="route_waypoint_progress">Trasa %1$s, punkt trasy %2$s z %3$s</string>
     <string name="home_screen_title">Soundscape - Ekran główny</string>
     <string name="offline_maps_manifest_failed">Nie udało się pobrać danych map offline</string>
+    <string name="offline_maps_import">Importuj mapę offline z pliku</string>
+    <string name="offline_maps_importing">Importowanie mapy offline</string>
+    <string name="offline_maps_import_done">Zaimportowano mapę offline %1$s</string>
+    <string name="offline_maps_import_not_a_map">Ten plik nie jest mapą offline Soundscape albo jest uszkodzony.</string>
+    <string name="offline_maps_import_failed">Nie udało się zaimportować mapy offline. Sprawdź, czy w telefonie jest wystarczająco dużo wolnego miejsca.</string>
     <string name="settings_reset_button">Przywróć ustawienia domyślne</string>
     <string name="settings_reset_button_hint">przywrócić ustawienia do wartości domyślnych, a następnie uruchomić aplikację ponownie.</string>
     <string name="settings_reset_dialog_title">Czy na pewno?</string>

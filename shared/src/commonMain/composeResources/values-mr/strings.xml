@@ -893,6 +893,11 @@
     <string name="offline_maps_nearby">जवळपासचे ऑफलाइन नकाशे</string>
     <string name="offline_maps_loading_manifest">ऑफलाइन नकाशांची यादी लोड होत आहे</string>
     <string name="offline_maps_manifest_failed">ऑफलाइन नकाशा डेटा डाउनलोड करण्यात अयशस्वी</string>
+    <string name="offline_maps_import">फाइलमधून ऑफलाइन नकाशा इंपोर्ट करा</string>
+    <string name="offline_maps_importing">ऑफलाइन नकाशा इंपोर्ट होत आहे</string>
+    <string name="offline_maps_import_done">ऑफलाइन नकाशा %1$s इंपोर्ट झाला</string>
+    <string name="offline_maps_import_not_a_map">ही फाइल Soundscape चा ऑफलाइन नकाशा नाही, किंवा ती खराब झाली आहे.</string>
+    <string name="offline_maps_import_failed">ऑफलाइन नकाशा इंपोर्ट करता आला नाही. फोनमध्ये पुरेशी मोकळी जागा आहे का ते तपासा.</string>
     <string name="offline_map_details_delete">ऑफलाइन नकाशा हटवा</string>
     <string name="offline_map_details_download">ऑफलाइन नकाशा डाउनलोड करा</string>
     <string name="offline_map_details_size_on_phone">फोनवरील आकार: %1$s</string>
@@ -1483,6 +1488,7 @@
     <string name="help_offline_description">Soundscape सहसा तुम्ही पुढे जात असताना नकाशाचा डेटा डाउनलोड करते. इंटरनेट कनेक्शनशिवाय ते हे करू शकत नाही. सर्व काही चालू राहावे म्हणून प्रवासाआधी एक ऑफलाइन नकाशा डाउनलोड करा.</string>
     <string name="help_offline_limitations_heading">ऑफलाइन नकाशा डाउनलोड करणे</string>
     <string name="help_offline_limitations_description">1. मेनू उघडा आणि *ऑफलाइन नकाशे* निवडा.\n\n2. *जवळपासचे ऑफलाइन नकाशे* मधून एक नकाशा निवडा.\n\n3. *ऑफलाइन नकाशा डाउनलोड करा* निवडा.\n\nनकाशे मोठे असू शकतात, म्हणून शक्य असल्यास Wi-Fi वापरा.</string>
+    <string name="help_offline_import_description">तुम्हाला ऑफलाइन नकाशा डाउनलोड करता येत नसल्यास, ज्यांना करता येतो ते तुम्हाला नकाशाची फाइल पाठवू शकतात, उदाहरणार्थ एखाद्या मेसेजिंग अ‍ॅपमध्ये. तो इंस्टॉल करण्यासाठी *ऑफलाइन नकाशे* उघडा, *फाइलमधून ऑफलाइन नकाशा इंपोर्ट करा* निवडा आणि फाइल निवडा.</string>
     <string name="help_offline_troubleshooting_heading">ऑफलाइन नकाशाशिवाय</string>
     <string name="help_offline_troubleshooting_description">तुम्ही अलीकडे गेलेल्या ठिकाणी ध्वनी सूचना अजूनही काम करू शकतात, कारण फोन नकाशाचा काही डेटा काही काळ ठेवतो. शोधात फक्त तुमचे मार्कर सापडतात. फोन पुन्हा ऑनलाइन झाल्यावर सर्व काही पूर्ववत होते.</string>
     <string name="help_orient_page_title">माझ्याभोवती</string>

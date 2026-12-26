@@ -15,6 +15,7 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.rounded.Download
+import androidx.compose.material.icons.rounded.FileOpen
 import androidx.compose.material.icons.rounded.Warning
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.HorizontalDivider
@@ -47,6 +48,7 @@ import org.jetbrains.compose.resources.stringResource
 import org.scottishtecharmy.soundscape.geojsonparser.geojson.Feature
 import org.scottishtecharmy.soundscape.i18n.resolveGrammarMarkers
 import org.scottishtecharmy.soundscape.network.DownloadStateCommon
+import org.scottishtecharmy.soundscape.network.ExtractImportResult
 import org.scottishtecharmy.soundscape.resources.Res
 import org.scottishtecharmy.soundscape.resources.general_alert_cancel
 import org.scottishtecharmy.soundscape.resources.offline_map_details_title
@@ -55,6 +57,11 @@ import org.scottishtecharmy.soundscape.resources.offline_maps_caching
 import org.scottishtecharmy.soundscape.resources.offline_maps_downloading
 import org.scottishtecharmy.soundscape.resources.offline_maps_extract_damaged
 import org.scottishtecharmy.soundscape.resources.offline_maps_extract_outdated
+import org.scottishtecharmy.soundscape.resources.offline_maps_import
+import org.scottishtecharmy.soundscape.resources.offline_maps_import_done
+import org.scottishtecharmy.soundscape.resources.offline_maps_import_failed
+import org.scottishtecharmy.soundscape.resources.offline_maps_import_not_a_map
+import org.scottishtecharmy.soundscape.resources.offline_maps_importing
 import org.scottishtecharmy.soundscape.resources.offline_maps_loading_manifest
 import org.scottishtecharmy.soundscape.resources.offline_maps_manifest_failed
 import org.scottishtecharmy.soundscape.resources.offline_maps_nearby
@@ -77,6 +84,8 @@ fun SharedOfflineMapsScreen(
     onDelete: (Feature) -> Unit,
     onCancelDownload: () -> Unit,
     preferencesProvider: org.scottishtecharmy.soundscape.preferences.PreferencesProvider? = null,
+    importResult: ExtractImportResult? = null,
+    onImport: (() -> Unit)? = null,
     modifier: Modifier = Modifier,
 ) {
     val progress = remember { mutableIntStateOf(0) }
@@ -140,6 +149,8 @@ fun SharedOfflineMapsScreen(
         onDelete = onDelete,
         onCancelDownload = onCancelDownload,
         preferencesProvider = preferencesProvider,
+        importResult = importResult,
+        onImport = onImport,
         modifier = modifier,
     )
 }
@@ -156,6 +167,8 @@ fun OfflineMapsScreenContent(
     onDelete: (Feature) -> Unit,
     onCancelDownload: () -> Unit,
     preferencesProvider: org.scottishtecharmy.soundscape.preferences.PreferencesProvider? = null,
+    importResult: ExtractImportResult? = null,
+    onImport: (() -> Unit)? = null,
     modifier: Modifier = Modifier,
 ) {
     val extractDetailsFeature = remember { mutableStateOf<Feature?>(null) }
@@ -223,7 +236,9 @@ fun OfflineMapsScreenContent(
                     verticalArrangement = Arrangement.Center,
                 ) {
                     Text(
-                        text = resolveGrammarMarkers(
+                        text = if (importResult == ExtractImportResult.InProgress) {
+                            stringResource(Res.string.offline_maps_importing)
+                        } else resolveGrammarMarkers(
                             stringResource(
                                 if (caching) Res.string.offline_maps_caching
                                 else Res.string.offline_maps_downloading,
@@ -252,6 +267,8 @@ fun OfflineMapsScreenContent(
             else -> {
                 OfflineMapsList(
                     uiState = uiState,
+                    importResult = importResult,
+                    onImport = onImport,
                     onSelectDownloaded = { feature ->
                         extractDetailsFeature.value = feature
                         localExtractDetails.value = true
@@ -273,6 +290,8 @@ fun OfflineMapsScreenContent(
 @Composable
 private fun OfflineMapsList(
     uiState: OfflineMapsUiState,
+    importResult: ExtractImportResult?,
+    onImport: (() -> Unit)?,
     onSelectDownloaded: (Feature) -> Unit,
     onSelectNearby: (Feature) -> Unit,
     modifier: Modifier = Modifier,
@@ -297,6 +316,29 @@ private fun OfflineMapsList(
                         .mediumPadding(),
                 )
             }
+        }
+
+        // The outcome of the last import, spoken as it appears.
+        val importMessage = when (importResult) {
+            is ExtractImportResult.Imported ->
+                stringResource(Res.string.offline_maps_import_done, importResult.name)
+            ExtractImportResult.NotAnExtract ->
+                stringResource(Res.string.offline_maps_import_not_a_map)
+            ExtractImportResult.Failed -> stringResource(Res.string.offline_maps_import_failed)
+            ExtractImportResult.InProgress, null -> null
+        }
+        if (importMessage != null) {
+            Text(
+                text = importMessage,
+                style = MaterialTheme.typography.bodyLarge,
+                color = if (importResult is ExtractImportResult.Imported)
+                    MaterialTheme.colorScheme.onSurface
+                else MaterialTheme.colorScheme.error,
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .talkbackLive()
+                    .mediumPadding(),
+            )
         }
 
         val downloaded = uiState.downloadedExtracts
@@ -373,6 +415,20 @@ private fun OfflineMapsList(
                     }
                 }
             }
+        }
+        // For anyone who can't reach the extract server: install a map file someone else
+        // downloaded and passed on.
+        if (onImport != null) {
+            HorizontalDivider(modifier = Modifier.padding(spacing.small))
+            IconWithTextButton(
+                icon = Icons.Rounded.FileOpen,
+                text = stringResource(Res.string.offline_maps_import),
+                color = MaterialTheme.colorScheme.onSurface,
+                modifier = Modifier
+                    .defaultMinSize(minHeight = spacing.targetSize)
+                    .testTag("offlineMapsImport"),
+                onClick = onImport,
+            )
         }
     }
 }
