@@ -14,6 +14,7 @@ import org.scottishtecharmy.soundscape.intents.IntentParser
 import org.scottishtecharmy.soundscape.logging.AppLog
 import org.scottishtecharmy.soundscape.screens.home.data.LocationDescription
 import org.scottishtecharmy.soundscape.utils.AnalyticsProvider
+import org.scottishtecharmy.soundscape.utils.AndroidOfflineMapImporter
 import java.io.IOException
 import java.net.HttpURLConnection
 import java.net.URL
@@ -21,6 +22,7 @@ import java.net.URLDecoder
 
 class SoundscapeIntents(
     private val bus: IntentEventBus,
+    private val offlineMapImporter: AndroidOfflineMapImporter,
 ) {
     private lateinit var geocoder: Geocoder
 
@@ -240,7 +242,8 @@ class SoundscapeIntents(
             }
 
             is IncomingIntent.StartRoute,
-            is IncomingIntent.ImportRoute -> {
+            is IncomingIntent.ImportRoute,
+            IncomingIntent.OpenOfflineMaps -> {
                 bus.publish(intent)
             }
         }
@@ -249,6 +252,14 @@ class SoundscapeIntents(
     private fun importContentUri(intent: Intent, mainActivity: MainActivity) {
         val uri = intent.data ?: return
         logger.d { "Import data from content ${uri.path}" }
+        // An offline map passed on by someone who could download it. Checked by content, not
+        // by MIME type: messaging apps and file managers send it as application/octet-stream.
+        if (AndroidOfflineMapImporter.isPmtiles(mainActivity, uri)) {
+            AnalyticsProvider.getInstance().logEvent("intentOfflineMapImport", null)
+            offlineMapImporter.importUri(uri)
+            bus.publish(IncomingIntent.OpenOfflineMaps)
+            return
+        }
         try {
             val input = mainActivity.contentResolver.openInputStream(uri) ?: return
             input.use { stream ->

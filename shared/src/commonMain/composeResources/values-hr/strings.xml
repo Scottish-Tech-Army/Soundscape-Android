@@ -1191,6 +1191,7 @@
     <string name="help_offline_description">Soundscape obično preuzima podatke karte dok se krećete. Bez internetske veze to ne može. Da bi sve i dalje radilo, preuzmite izvanmrežnu kartu prije puta.</string>
     <string name="help_offline_limitations_heading">Preuzimanje izvanmrežne karte</string>
     <string name="help_offline_limitations_description">1. Otvorite izbornik i odaberite *Izvanmrežne karte*.\n\n2. Odaberite kartu u odjeljku *Izvanmrežne karte u blizini*.\n\n3. Odaberite *Preuzmi izvanmrežnu kartu*.\n\nKarte mogu biti velike, pa koristite Wi-Fi ako možete.</string>
+    <string name="help_offline_import_description">Ako ne možete preuzeti izvanmrežnu kartu, netko tko može može vam poslati datoteku karte, na primjer u aplikaciji za poruke. Da biste je instalirali, otvorite *Izvanmrežne karte*, odaberite *Uvezi izvanmrežnu kartu iz datoteke* i odaberite datoteku.</string>
     <string name="help_offline_troubleshooting_heading">Bez izvanmrežne karte</string>
     <string name="help_offline_troubleshooting_description">Najave možda i dalje rade na mjestima koja ste nedavno posjetili, jer telefon neko vrijeme čuva dio podataka karte. Pretraživanje pronalazi samo vaše oznake. Sve se vraća u normalu kad je telefon ponovno na mreži.</string>
     <string name="help_orient_page_title">Oko mene</string>
@@ -1414,6 +1415,11 @@
     <string name="offline_maps_nearby">Izvanmrežne karte u blizini</string>
     <string name="offline_maps_loading_manifest">Učitavanje popisa izvanmrežnih karata</string>
     <string name="offline_maps_manifest_failed">Preuzimanje podataka o izvanmrežnim kartama nije uspjelo</string>
+    <string name="offline_maps_import">Uvezi izvanmrežnu kartu iz datoteke</string>
+    <string name="offline_maps_importing">Uvoz izvanmrežne karte</string>
+    <string name="offline_maps_import_done">Izvanmrežna karta %1$s je uvezena</string>
+    <string name="offline_maps_import_not_a_map">Ta datoteka nije izvanmrežna karta za Soundscape ili je oštećena.</string>
+    <string name="offline_maps_import_failed">Izvanmrežnu kartu nije moguće uvesti. Provjerite ima li telefon dovoljno slobodnog prostora.</string>
     <string name="offline_map_details_delete">Izbriši izvanmrežnu kartu</string>
     <string name="offline_map_details_download">Preuzmi izvanmrežnu kartu</string>
     <string name="offline_map_details_size_on_phone">Veličina na telefonu: %1$s</string>

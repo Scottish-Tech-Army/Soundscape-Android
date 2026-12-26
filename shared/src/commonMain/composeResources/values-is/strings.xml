@@ -263,6 +263,7 @@
     <string name="help_offline_description">Soundscape hleður venjulega niður kortagögnum á meðan þú ert á ferð. Án nettengingar getur það ekki gert það. Hladdu niður ónettengdu korti áður en þú ferð af stað, þannig virkar allt áfram.</string>
     <string name="help_offline_limitations_heading">Að hlaða niður ónettengdu korti</string>
     <string name="help_offline_limitations_description">1. Opnaðu valmyndina og veldu *Ónettengd kort*.\n\n2. Veldu kort undir *Nálæg ónettengd kort*.\n\n3. Veldu *Hlaða niður korti*.\n\nKort geta verið stór, svo notaðu Wi-Fi ef þú getur.</string>
+    <string name="help_offline_import_description">Ef þú getur ekki hlaðið niður ónettengdu korti getur einhver sem getur það sent þér kortaskrána, til dæmis í skilaboðaforriti. Til að setja það upp skaltu opna *Ónettengd kort*, velja *Flytja inn ónettengt kort úr skrá* og velja skrána.</string>
     <string name="help_offline_troubleshooting_heading">Án ónettengds korts</string>
     <string name="help_offline_troubleshooting_description">Tilkynningar geta enn virkað á stöðum sem þú heimsóttir nýlega, því síminn geymir sum kortagögn um tíma. Leit finnur aðeins merkin þín. Allt verður eðlilegt aftur þegar síminn er kominn aftur á netið.</string>
     <string name="help_orient_page_title">Í kringum mig</string>
@@ -585,6 +586,11 @@
     <string name="home_screen_title">Heimaskjár Soundscape</string>
     <string name="about_soundscape">Soundscape notar nýstárlega hljóðtækni til að hjálpa fólki að byggja upp ríkari meðvitund um umhverfi sitt. Þetta eykur sjálfstraust fólks og gerir því kleift að ferðast sjálfstætt.</string>
     <string name="offline_maps_manifest_failed">Mistókst að hlaða niður ónettengdum kortagögnum</string>
+    <string name="offline_maps_import">Flytja inn ónettengt kort úr skrá</string>
+    <string name="offline_maps_importing">Flyt inn ónettengt kort</string>
+    <string name="offline_maps_import_done">Ónettengda kortið %1$s hefur verið flutt inn</string>
+    <string name="offline_maps_import_not_a_map">Þessi skrá er ekki ónettengt kort frá Soundscape, eða hún er skemmd.</string>
+    <string name="offline_maps_import_failed">Ekki tókst að flytja inn ónettengda kortið. Athugaðu hvort nóg laust pláss sé í símanum.</string>
     <string name="settings_reset_button">Endurstilla stillingar í sjálfgefið ástand</string>
     <string name="settings_reset_button_hint">endurstilla stillingarnar í sjálfgefið ástand og endurræsa forritið.</string>
     <string name="settings_reset_dialog_title">Ertu viss?</string>

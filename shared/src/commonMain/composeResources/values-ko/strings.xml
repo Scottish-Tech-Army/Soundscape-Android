@@ -394,6 +394,7 @@
     <string name="help_offline_description">Soundscape는 보통 이동하는 동안 지도 데이터를 다운로드합니다. 인터넷에 연결되어 있지 않으면 그렇게 할 수 없습니다. 모든 기능이 계속 작동하도록 출발하기 전에 오프라인 지도를 다운로드하세요.</string>
     <string name="help_offline_limitations_heading">오프라인 지도 다운로드하기</string>
     <string name="help_offline_limitations_description">1. 메뉴를 열고 *오프라인 지도*를 선택합니다.\n\n2. *주변 오프라인 지도*에서 지도를 선택합니다.\n\n3. *오프라인 지도 다운로드*를 선택합니다.\n\n지도는 용량이 클 수 있으니 가능하면 Wi-Fi를 사용하세요.</string>
+    <string name="help_offline_import_description">오프라인 지도를 다운로드할 수 없다면, 다운로드할 수 있는 사람이 메시지 앱 등으로 지도 파일을 보내 줄 수 있습니다. 설치하려면 *오프라인 지도*를 열고 *파일에서 오프라인 지도 가져오기*를 선택한 다음 파일을 고르세요.</string>
     <string name="help_offline_troubleshooting_heading">오프라인 지도가 없을 때</string>
     <string name="help_offline_troubleshooting_description">최근에 다녀온 곳에서는 안내가 계속 작동할 수 있습니다. 휴대폰이 일부 지도 데이터를 한동안 보관하기 때문입니다. 검색에서는 내 마커만 찾을 수 있습니다. 휴대폰이 다시 온라인이 되면 모든 것이 정상으로 돌아옵니다.</string>
     <string name="help_orient_page_title">내 주변</string>
@@ -617,6 +618,11 @@
     <string name="offline_maps_nearby">주변 오프라인 지도</string>
     <string name="offline_maps_loading_manifest">오프라인 지도 목록을 불러오는 중</string>
     <string name="offline_maps_manifest_failed">오프라인 지도 데이터를 다운로드하지 못했습니다</string>
+    <string name="offline_maps_import">파일에서 오프라인 지도 가져오기</string>
+    <string name="offline_maps_importing">오프라인 지도를 가져오는 중</string>
+    <string name="offline_maps_import_done">오프라인 지도 %1$s을(를) 가져왔습니다</string>
+    <string name="offline_maps_import_not_a_map">이 파일은 Soundscape 오프라인 지도가 아니거나 손상되었습니다.</string>
+    <string name="offline_maps_import_failed">오프라인 지도를 가져오지 못했습니다. 휴대폰에 여유 공간이 충분한지 확인하세요.</string>
     <string name="offline_map_details_delete">오프라인 지도 삭제</string>
     <string name="offline_map_details_download">오프라인 지도 다운로드</string>
     <string name="offline_map_details_size_on_phone">휴대폰에 저장된 크기: %1$s</string>

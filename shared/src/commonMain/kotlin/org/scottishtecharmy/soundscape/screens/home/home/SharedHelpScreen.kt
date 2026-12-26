@@ -137,6 +137,7 @@ import org.scottishtecharmy.soundscape.resources.help_offline_limitations_descri
 import org.scottishtecharmy.soundscape.resources.help_offline_limitations_heading
 import org.scottishtecharmy.soundscape.resources.help_offline_page_title
 import org.scottishtecharmy.soundscape.resources.help_offline_troubleshooting_description
+import org.scottishtecharmy.soundscape.resources.help_offline_import_description
 import org.scottishtecharmy.soundscape.resources.help_offline_troubleshooting_heading
 import org.scottishtecharmy.soundscape.resources.help_orient_page_title
 import org.scottishtecharmy.soundscape.resources.help_remote_page_title
@@ -469,6 +470,7 @@ val helpPages = listOf(
             Section(Res.string.help_offline_description, SectionType.Paragraph),
             Section(Res.string.help_offline_limitations_heading, SectionType.Title),
             Section(Res.string.help_offline_limitations_description, SectionType.Paragraph),
+            Section(Res.string.help_offline_import_description, SectionType.Paragraph),
             Section(Res.string.help_offline_troubleshooting_heading, SectionType.Title),
             Section(Res.string.help_offline_troubleshooting_description, SectionType.Paragraph),
         )

@@ -534,6 +534,11 @@
     <string name="offline_maps_nearby">Lähedal asuvad võrguühenduseta kaardid</string>
     <string name="offline_maps_loading_manifest">Võrguühenduseta kaartide loendi laadimine</string>
     <string name="offline_maps_manifest_failed">Võrguühenduseta kaardi andmete allalaadimine ebaõnnestus</string>
+    <string name="offline_maps_import">Impordi võrguühenduseta kaart failist</string>
+    <string name="offline_maps_importing">Võrguühenduseta kaardi importimine</string>
+    <string name="offline_maps_import_done">Võrguühenduseta kaart %1$s on imporditud</string>
+    <string name="offline_maps_import_not_a_map">See fail ei ole Soundscape'i võrguühenduseta kaart või on see rikutud.</string>
+    <string name="offline_maps_import_failed">Võrguühenduseta kaarti ei õnnestunud importida. Kontrolli, kas telefonis on piisavalt vaba ruumi.</string>
     <string name="offline_map_details_delete">Kustuta võrguühenduseta kaart</string>
     <string name="offline_map_details_download">Laadi alla võrguühenduseta kaart</string>
     <string name="offline_map_details_size_on_phone">Suurus telefonis: %1$s</string>
@@ -1480,6 +1485,7 @@ Palun anna edaspidigi kõigist probleemidest teada, olgu need kui tahes väikese
     <string name="help_offline_description">Tavaliselt laadib Soundscape kaardiandmeid alla sinu liikumise ajal. Ilma internetiühenduseta ei saa see seda teha. Et kõik edasi töötaks, laadi enne reisi alla võrguühenduseta kaart.</string>
     <string name="help_offline_limitations_heading">Võrguühenduseta kaardi allalaadimine</string>
     <string name="help_offline_limitations_description">1. Ava menüü ja vali *Võrguühenduseta kaardid*.\n\n2. Vali kaart jaotisest *Lähedal asuvad võrguühenduseta kaardid*.\n\n3. Vali *Laadi alla võrguühenduseta kaart*.\n\nKaardid võivad olla suured, seega kasuta võimaluse korral Wi-Fit.</string>
+    <string name="help_offline_import_description">Kui sa ei saa võrguühenduseta kaarti alla laadida, võib keegi, kes saab, saata sulle kaardifaili, näiteks sõnumirakenduses. Selle installimiseks ava *Võrguühenduseta kaardid*, vali *Impordi võrguühenduseta kaart failist* ja vali fail.</string>
     <string name="help_offline_troubleshooting_heading">Ilma võrguühenduseta kaardita</string>
     <string name="help_offline_troubleshooting_description">Häälteated võivad endiselt töötada kohtades, kus sa hiljuti käisid, sest telefon hoiab osa kaardiandmeid mõnda aega alles. Otsing leiab ainult sinu markerid. Kõik on jälle tavapärane, kui telefon on uuesti võrgus.</string>
     <string name="help_orient_page_title">Minu ümber</string>

@@ -259,6 +259,7 @@
     <string name="help_offline_description">ساند‌اسکیپ معمولاً داده‌های نقشه را هنگام حرکت شما دانلود می‌کند. بدون اتصال اینترنت نمی‌تواند این کار را انجام دهد. برای اینکه همه‌چیز همچنان کار کند، پیش از سفر یک نقشه‌ی آفلاین دانلود کنید.</string>
     <string name="help_offline_limitations_heading">دانلود نقشه‌ی آفلاین</string>
     <string name="help_offline_limitations_description">1. منو را باز کنید و *نقشه‌های آفلاین* را انتخاب کنید.\n\n2. از *نقشه‌های آفلاین نزدیک* یک نقشه را انتخاب کنید.\n\n3. *دانلود نقشه‌ی آفلاین* را انتخاب کنید.\n\nنقشه‌ها ممکن است حجیم باشند، پس اگر می‌توانید از Wi-Fi استفاده کنید.</string>
+    <string name="help_offline_import_description">اگر نمی‌توانید نقشه‌ی آفلاین را دانلود کنید، کسی که می‌تواند ممکن است فایل نقشه را برایتان بفرستد، مثلاً در یک پیام‌رسان. برای نصب آن، *نقشه‌های آفلاین* را باز کنید، *وارد کردن نقشه‌ی آفلاین از فایل* را انتخاب کنید و فایل را برگزینید.</string>
     <string name="help_offline_troubleshooting_heading">بدون نقشه‌ی آفلاین</string>
     <string name="help_offline_troubleshooting_description">اعلان‌ها ممکن است در جاهایی که به‌تازگی رفته‌اید همچنان کار کنند، چون گوشی بخشی از داده‌های نقشه را مدتی نگه می‌دارد. جستجو فقط نشانه‌های شما را پیدا می‌کند. وقتی گوشی دوباره آنلاین شود، همه‌چیز به حالت عادی برمی‌گردد.</string>
     <string name="help_orient_page_title">اطراف من</string>
@@ -586,6 +587,11 @@
     <string name="route_waypoint_progress">در مسیر %1$s، نقطه‌ی بین‌راهی %2$s از %3$s</string>
     <string name="home_screen_title">صفحه‌ی اصلی ساند‌اسکیپ</string>
     <string name="offline_maps_manifest_failed">دانلود داده‌های نقشه‌ی آفلاین با شکست مواجه شد</string>
+    <string name="offline_maps_import">وارد کردن نقشه‌ی آفلاین از فایل</string>
+    <string name="offline_maps_importing">در حال وارد کردن نقشه‌ی آفلاین</string>
+    <string name="offline_maps_import_done">نقشه‌ی آفلاین %1$s وارد شد</string>
+    <string name="offline_maps_import_not_a_map">این فایل نقشه‌ی آفلاین ساند‌اسکیپ نیست، یا خراب است.</string>
+    <string name="offline_maps_import_failed">نقشه‌ی آفلاین وارد نشد. بررسی کنید که گوشی فضای خالی کافی داشته باشد.</string>
     <string name="settings_reset_button">بازنشانی تنظیمات به حالت پیش‌فرض</string>
     <string name="settings_reset_button_hint">تنظیمات را به حالت پیش‌فرض بازنشانی کرده و سپس اپلیکیشن را مجدداً راه‌اندازی کنید.</string>
     <string name="settings_reset_dialog_title">آیا مطمئن هستید؟</string>

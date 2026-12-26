@@ -816,6 +816,7 @@
     <string name="help_offline_description">Soundscape обично преузима податке мапе док се крећете. Без интернет везе то не може. Да би све и даље радило, преузмите офлајн мапу пре пута.</string>
     <string name="help_offline_limitations_heading">Преузимање офлајн мапе</string>
     <string name="help_offline_limitations_description">1. Отворите мени и изаберите *Офлајн мапе*.\n\n2. Изаберите мапу у одељку *Оближње офлајн мапе*.\n\n3. Изаберите *Преузми офлајн мапу*.\n\nМапе могу бити велике, па користите Wi-Fi ако можете.</string>
+    <string name="help_offline_import_description">Ако не можете да преузмете офлајн мапу, неко ко може може да вам пошаље датотеку мапе, на пример у апликацији за поруке. Да бисте је инсталирали, отворите *Офлајн мапе*, изаберите *Увези офлајн мапу из датотеке* и изаберите датотеку.</string>
     <string name="help_offline_troubleshooting_heading">Без офлајн мапе</string>
     <string name="help_offline_troubleshooting_description">Најаве можда и даље раде на местима која сте недавно посетили, јер телефон неко време чува део података мапе. Претрага проналази само ваше маркере. Све се враћа у нормалу када је телефон поново на мрежи.</string>
     <string name="help_orient_page_title">Око мене</string>
@@ -1414,6 +1415,11 @@
     <string name="offline_maps_nearby">Оближње офлајн мапе</string>
     <string name="offline_maps_loading_manifest">Учитавање листе офлајн мапа</string>
     <string name="offline_maps_manifest_failed">Преузимање података о офлајн мапама није успело</string>
+    <string name="offline_maps_import">Увези офлајн мапу из датотеке</string>
+    <string name="offline_maps_importing">Увоз офлајн мапе</string>
+    <string name="offline_maps_import_done">Офлајн мапа %1$s је увезена</string>
+    <string name="offline_maps_import_not_a_map">Ова датотека није офлајн мапа за Soundscape или је оштећена.</string>
+    <string name="offline_maps_import_failed">Офлајн мапу није могуће увести. Проверите да ли телефон има довољно слободног простора.</string>
     <string name="offline_map_details_delete">Обриши офлајн мапу</string>
     <string name="offline_map_details_download">Преузми офлајн мапу</string>
     <string name="offline_map_details_size_on_phone">Величина на телефону: %1$s</string>

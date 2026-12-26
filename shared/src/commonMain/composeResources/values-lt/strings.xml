@@ -497,6 +497,7 @@
     <string name="help_offline_description">Paprastai Soundscape siunčiasi žemėlapio duomenis jums judant. Be interneto ryšio to padaryti negali. Kad viskas veiktų, prieš kelionę parsisiųskite žemėlapį darbui be interneto.</string>
     <string name="help_offline_limitations_heading">Kaip parsisiųsti žemėlapį</string>
     <string name="help_offline_limitations_description">1. Atidarykite meniu ir pasirinkite *Žemėlapiai be interneto*.\n\n2. Pasirinkite žemėlapį iš sąrašo *Netoliese esantys žemėlapiai*.\n\n3. Pasirinkite *Parsisiųsti žemėlapį*.\n\nŽemėlapiai gali būti dideli, todėl, jei galite, naudokite Wi-Fi.</string>
+    <string name="help_offline_import_description">Jei negalite parsisiųsti žemėlapio, kas nors, kas gali, gali atsiųsti jums žemėlapio failą, pavyzdžiui, žinučių programėle. Norėdami jį įdiegti, atidarykite *Žemėlapiai be interneto*, pasirinkite *Importuoti žemėlapį iš failo* ir pasirinkite failą.</string>
     <string name="help_offline_troubleshooting_heading">Jei žemėlapio neparsisiuntėte</string>
     <string name="help_offline_troubleshooting_description">Pranešimai dar gali veikti vietose, kuriose neseniai lankėtės, nes telefonas kurį laiką saugo dalį žemėlapio duomenų. Paieška randa tik jūsų žymes. Viskas grįžta į įprastą būseną, kai telefonas vėl prisijungia prie interneto.</string>
     <string name="help_orient_page_title">Aplink mane</string>
@@ -737,6 +738,11 @@
     <string name="offline_maps_nearby">Netoliese esantys žemėlapiai</string>
     <string name="offline_maps_loading_manifest">Įkeliamas žemėlapių sąrašas</string>
     <string name="offline_maps_manifest_failed">Nepavyko parsisiųsti žemėlapių duomenų</string>
+    <string name="offline_maps_import">Importuoti žemėlapį iš failo</string>
+    <string name="offline_maps_importing">Importuojamas žemėlapis</string>
+    <string name="offline_maps_import_done">Žemėlapis %1$s importuotas</string>
+    <string name="offline_maps_import_not_a_map">Šis failas nėra Soundscape žemėlapis be interneto arba yra sugadintas.</string>
+    <string name="offline_maps_import_failed">Žemėlapio importuoti nepavyko. Patikrinkite, ar telefone pakanka laisvos vietos.</string>
     <string name="offline_map_details_delete">Ištrinti žemėlapį</string>
     <string name="offline_map_details_download">Parsisiųsti žemėlapį</string>
     <string name="offline_map_details_size_on_phone">Dydis telefone: %1$s</string>

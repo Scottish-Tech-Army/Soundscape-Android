@@ -863,6 +863,11 @@
     <string name="offline_maps_nearby">الخرائط بدون اتصال القريبة</string>
     <string name="offline_maps_loading_manifest">جارٍ تحميل قائمة الخرائط بدون اتصال</string>
     <string name="offline_maps_manifest_failed">فشل تنزيل بيانات الخريطة بدون اتصال</string>
+    <string name="offline_maps_import">استيراد خريطة بدون اتصال من ملف</string>
+    <string name="offline_maps_importing">جارٍ استيراد الخريطة بدون اتصال</string>
+    <string name="offline_maps_import_done">تم استيراد الخريطة بدون اتصال: %1$s</string>
+    <string name="offline_maps_import_not_a_map">هذا الملف ليس خريطة Soundscape بدون اتصال، أو أنه تالف.</string>
+    <string name="offline_maps_import_failed">تعذّر استيراد الخريطة بدون اتصال. تأكد من وجود مساحة خالية كافية على الهاتف.</string>
     <string name="offline_map_details_delete">حذف الخريطة بدون اتصال</string>
     <string name="offline_map_details_download">تنزيل الخريطة بدون اتصال</string>
     <string name="offline_map_details_size_on_phone">الحجم على الهاتف: %1$s</string>
@@ -1545,6 +1550,7 @@
     <string name="help_offline_description">ينزّل Soundscape بيانات الخريطة عادةً أثناء تنقلك. وبدون اتصال بالإنترنت لا يستطيع ذلك. ليستمر كل شيء في العمل، نزّل خريطة بدون اتصال قبل أن تسافر.</string>
     <string name="help_offline_limitations_heading">تنزيل خريطة بدون اتصال</string>
     <string name="help_offline_limitations_description">1. افتح القائمة واختر *خرائط بدون اتصال*.\n\n2. اختر خريطة من *الخرائط بدون اتصال القريبة*.\n\n3. اختر *تنزيل الخريطة بدون اتصال*.\n\nقد تكون الخرائط كبيرة، فاستخدم Wi-Fi إن أمكن.</string>
+    <string name="help_offline_import_description">إذا لم تتمكن من تنزيل خريطة بدون اتصال، فقد يرسل لك شخص يستطيع ذلك ملف الخريطة، مثلاً عبر تطبيق مراسلة. لتثبيتها، افتح *خرائط بدون اتصال*، واختر *استيراد خريطة بدون اتصال من ملف*، ثم اختر الملف.</string>
     <string name="help_offline_troubleshooting_heading">بدون خريطة بدون اتصال</string>
     <string name="help_offline_troubleshooting_description">قد تستمر النداءات الصوتية في العمل في الأماكن التي زرتها مؤخرًا، لأن هاتفك يحتفظ ببعض بيانات الخريطة لفترة. والبحث يعثر على علاماتك فقط. يعود كل شيء إلى طبيعته عندما يتصل هاتفك بالإنترنت من جديد.</string>
     <string name="help_orient_page_title">حولي</string>

@@ -48,6 +48,21 @@ The `maplibre` code can work directly from a `.pmtiles` file, but it can only ha
 
 Our own audio code which parses `.pmtiles` can use multiple sources, though there may be a small performance hit.
 
+### Importing an extract from a file
+Some users can't reach the extract server at all: from Iran, requests to it time out. For
+them, *Import offline map from file* on the Offline maps screen installs a
+`.pmtiles` file that someone else downloaded and passed on. On Android, opening such a file from a
+messaging app or file manager also imports it: `SoundscapeIntents` recognises it by its `PMTiles`
+magic bytes, not by MIME type, because those apps send it as `application/octet-stream`.
+
+`OfflineMapManager.importExtract` follows the same steps as a download. It copies the file to a
+`.downloading` temp file, checks it with `isPmtilesUsable`, moves it to
+`<logical name>.v<timestamp>.pmtiles`, writes the sidecar and deletes other versions. The logical
+name comes from the file's name (`importedExtractName` drops the " (1)" that messaging apps add),
+so importing `20261201-1354-glasgow-gb.pmtiles` replaces a downloaded Glasgow. The sidecar is the
+manifest entry when the manifest is loaded and has that name. Otherwise it is built from the
+file's header bounds, with the logical name as its name.
+
 ## Map updates
 Whenever we rebuild the planet wide map we should regenerate all of the extracts. Users don't have to download new extracts just because the OpenStreetMap data is fresher. However, when we add data to the maps that new app features rely on, users need new offline maps for those features to work, and the app tells them so.
 

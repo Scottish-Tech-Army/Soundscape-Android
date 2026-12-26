@@ -886,6 +886,8 @@
     <string name="help_offline_limitations_heading">Downloading an offline map</string>
     <!-- Help content: numbered steps to download an offline map. UI names: *Offline maps* is `offline_maps_title`; *Nearby offline maps* is `offline_maps_nearby`; *Download offline map* is `offline_map_details_download`. -->
     <string name="help_offline_limitations_description">1. Open the menu and select *Offline maps*.\n\n2. Select a map from *Nearby offline maps*.\n\n3. Select *Download offline map*.\n\nMaps can be large, so use Wi-Fi if you can.</string>
+    <!-- Help content: installing an offline map from a file instead of downloading it, for people who can't reach the download server. UI names: *Offline maps* is `offline_maps_title`; *Import offline map from file* is `offline_maps_import`. -->
+    <string name="help_offline_import_description">If you can't download an offline map, someone who can may send you the map file, for example in a messaging app. To install it, open *Offline maps*, select *Import offline map from file* and choose the file.</string>
     <!-- Heading above the description of what still works offline when no offline map has been downloaded -->
     <string name="help_offline_troubleshooting_heading">Without an offline map</string>
     <!-- Help content: what works offline when there is no offline map -->
@@ -1366,6 +1368,16 @@
     <string name="offline_maps_loading_manifest">Loading list of offline maps</string>
     <!-- Offscreen maps text shown when downloading the manifest failed -->
     <string name="offline_maps_manifest_failed">Failed to download offline map data</string>
+    <!-- Offline maps screen button that opens the phone's file picker to install an offline map from a .pmtiles file, e.g. one received from another person in a messaging app, instead of downloading it -->
+    <string name="offline_maps_import">Import offline map from file</string>
+    <!-- Offline maps screen title shown, with a progress bar, while an offline map file chosen by the user is being copied into the app -->
+    <string name="offline_maps_importing">Importing offline map</string>
+    <!-- Offline maps screen message once an offline map file has been installed. %1$s is the name of the map, e.g. "glasgow-gb" -->
+    <string name="offline_maps_import_done">Offline map %1$s imported</string>
+    <!-- Offline maps screen message when the file the user chose to import is not an offline map, or is damaged -->
+    <string name="offline_maps_import_not_a_map">That file is not a Soundscape offline map, or it is damaged.</string>
+    <!-- Offline maps screen message when copying the chosen offline map file failed, most often because the phone is short of space -->
+    <string name="offline_maps_import_failed">The offline map could not be imported. Check that the phone has enough free space.</string>
     <!-- Offscreen map details screen delete downloaded map -->
     <string name="offline_map_details_delete">Delete offline map</string>
     <!-- Offscreen map details screen download map from cloud -->

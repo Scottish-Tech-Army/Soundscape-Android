@@ -424,6 +424,7 @@
     <string name="help_offline_description">Normalment Soundscape descarrega les dades del mapa mentre et mous. Sense connexió a Internet no ho pot fer. Perquè tot continuï funcionant, descarrega un mapa fora de línia abans de viatjar.</string>
     <string name="help_offline_limitations_heading">Descarregar un mapa fora de línia</string>
     <string name="help_offline_limitations_description">1. Obre el menú i selecciona *Mapes fora de línia*.\n\n2. Selecciona un mapa a *Mapes fora de línia propers*.\n\n3. Selecciona *Descarrega el mapa fora de línia*.\n\nEls mapes poden ocupar molt, així que fes servir Wi-Fi si pots.</string>
+    <string name="help_offline_import_description">Si no pots descarregar un mapa fora de línia, algú que sí que pugui te'n pot enviar el fitxer, per exemple en una aplicació de missatgeria. Per instal·lar-lo, obre *Mapes fora de línia*, selecciona *Importa un mapa fora de línia des d'un fitxer* i tria el fitxer.</string>
     <string name="help_offline_troubleshooting_heading">Sense un mapa fora de línia</string>
     <string name="help_offline_troubleshooting_description">Els avisos de veu poden continuar funcionant als llocs que has visitat fa poc, perquè el telèfon conserva algunes dades del mapa durant un temps. La cerca només troba els teus marcadors. Tot torna a la normalitat quan el telèfon torna a tenir connexió.</string>
     <string name="help_orient_page_title">Al meu voltant</string>
@@ -647,6 +648,11 @@
     <string name="offline_maps_nearby">Mapes fora de línia propers</string>
     <string name="offline_maps_loading_manifest">S'està carregant la llista de mapes fora de línia</string>
     <string name="offline_maps_manifest_failed">No s'han pogut descarregar les dades del mapa fora de línia</string>
+    <string name="offline_maps_import">Importa un mapa fora de línia des d'un fitxer</string>
+    <string name="offline_maps_importing">S'està important el mapa fora de línia</string>
+    <string name="offline_maps_import_done">S'ha importat el mapa fora de línia %1$s</string>
+    <string name="offline_maps_import_not_a_map">Aquest fitxer no és un mapa fora de línia de Soundscape, o està malmès.</string>
+    <string name="offline_maps_import_failed">No s'ha pogut importar el mapa fora de línia. Comprova que el telèfon tingui prou espai lliure.</string>
     <string name="offline_map_details_delete">Suprimeix el mapa fora de línia</string>
     <string name="offline_map_details_download">Descarrega el mapa fora de línia</string>
     <string name="offline_map_details_size_on_phone">Mida al telèfon: %1$s</string>

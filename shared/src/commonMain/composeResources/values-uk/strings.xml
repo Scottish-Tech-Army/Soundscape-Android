@@ -265,6 +265,7 @@
     <string name="help_offline_description">Зазвичай Soundscape завантажує дані карти під час вашого руху. Без підключення до інтернету це неможливо. Щоб усе працювало й далі, завантажте офлайн-карту перед поїздкою.</string>
     <string name="help_offline_limitations_heading">Завантаження офлайн-карти</string>
     <string name="help_offline_limitations_description">1. Відкрийте меню й виберіть *Офлайн‑карти*.\n\n2. Виберіть карту в розділі *Офлайн-карти поблизу*.\n\n3. Виберіть *Завантажити офлайн-карту*.\n\nКарти можуть бути великими, тому за можливості користуйтеся Wi-Fi.</string>
+    <string name="help_offline_import_description">Якщо ви не можете завантажити офлайн-карту, той, хто може, може надіслати вам файл карти, наприклад у месенджері. Щоб установити її, відкрийте *Офлайн‑карти*, виберіть *Імпортувати офлайн-карту з файлу* й укажіть файл.</string>
     <string name="help_offline_troubleshooting_heading">Без офлайн-карти</string>
     <string name="help_offline_troubleshooting_description">Оголошення можуть і далі працювати в місцях, де ви нещодавно побували, бо телефон якийсь час зберігає частину даних карти. Пошук знаходить лише ваші мітки. Усе повернеться до норми, коли телефон знову буде в мережі.</string>
     <string name="help_orient_page_title">Навколо мене</string>
@@ -593,6 +594,11 @@
     <string name="route_waypoint_progress">Маршрут %1$s, зупинка %2$s з %3$s</string>
     <string name="home_screen_title">Головний екран Soundscape</string>
     <string name="offline_maps_manifest_failed">Не вдалося завантажити дані офлайн-карти</string>
+    <string name="offline_maps_import">Імпортувати офлайн-карту з файлу</string>
+    <string name="offline_maps_importing">Імпорт офлайн-карти</string>
+    <string name="offline_maps_import_done">Офлайн-карту імпортовано: %1$s</string>
+    <string name="offline_maps_import_not_a_map">Цей файл не є офлайн-картою Soundscape або пошкоджений.</string>
+    <string name="offline_maps_import_failed">Не вдалося імпортувати офлайн-карту. Перевірте, чи достатньо вільного місця на телефоні.</string>
     <string name="settings_reset_button">Скинути налаштування до початкових</string>
     <string name="settings_reset_button_hint">скинути налаштування до початкових і перезапустити програму.</string>
     <string name="settings_reset_dialog_title">Ви впевнені?</string>

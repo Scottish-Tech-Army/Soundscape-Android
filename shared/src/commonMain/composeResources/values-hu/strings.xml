@@ -1175,6 +1175,7 @@
     <string name="help_offline_description">A Soundscape általában mozgás közben tölti le a térképadatokat. Internetkapcsolat nélkül ez nem megy. Ahhoz, hogy minden tovább működjön, utazás előtt töltsön le egy offline térképet.</string>
     <string name="help_offline_limitations_heading">Offline térkép letöltése</string>
     <string name="help_offline_limitations_description">1. Nyissa meg a menüt, és válassza az *Offline térképek* lehetőséget.\n\n2. Válasszon egy térképet a *Közeli offline térképek* közül.\n\n3. Válassza az *Offline térkép letöltése* lehetőséget.\n\nA térképek nagyok lehetnek, ezért ha lehet, használjon Wi-Fit.</string>
+    <string name="help_offline_import_description">Ha nem tud offline térképet letölteni, valaki, aki igen, elküldheti Önnek a térképfájlt, például egy üzenetküldő alkalmazásban. A telepítéshez nyissa meg az *Offline térképek* menüpontot, válassza az *Offline térkép importálása fájlból* lehetőséget, majd válassza ki a fájlt.</string>
     <string name="help_offline_troubleshooting_heading">Offline térkép nélkül</string>
     <string name="help_offline_troubleshooting_description">A bemondások a nemrég felkeresett helyeken még működhetnek, mert a telefon egy ideig megőriz néhány térképadatot. A keresés csak a jelölőit találja meg. Minden visszaáll a megszokottra, amikor a telefon újra online van.</string>
     <string name="help_orient_page_title">Körülöttem</string>
@@ -1398,6 +1399,11 @@
     <string name="offline_maps_nearby">Közeli offline térképek</string>
     <string name="offline_maps_loading_manifest">Offline térképek listájának betöltése</string>
     <string name="offline_maps_manifest_failed">Az offline térképadatok letöltése sikertelen</string>
+    <string name="offline_maps_import">Offline térkép importálása fájlból</string>
+    <string name="offline_maps_importing">Offline térkép importálása folyamatban</string>
+    <string name="offline_maps_import_done">Offline térkép importálva: %1$s</string>
+    <string name="offline_maps_import_not_a_map">Ez a fájl nem Soundscape offline térkép, vagy sérült.</string>
+    <string name="offline_maps_import_failed">Az offline térképet nem sikerült importálni. Ellenőrizze, hogy van-e elég szabad hely a telefonon.</string>
     <string name="offline_map_details_delete">Offline térkép törlése</string>
     <string name="offline_map_details_download">Offline térkép letöltése</string>
     <string name="offline_map_details_size_on_phone">Méret a telefonon: %1$s</string>

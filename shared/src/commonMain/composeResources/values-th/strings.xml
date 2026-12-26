@@ -766,6 +766,7 @@
     <string name="help_offline_description">ปกติแล้ว Soundscape จะดาวน์โหลดข้อมูลแผนที่ขณะที่คุณเคลื่อนที่ หากไม่มีการเชื่อมต่ออินเทอร์เน็ตก็จะทำเช่นนั้นไม่ได้ เพื่อให้ทุกอย่างยังใช้งานได้ ให้ดาวน์โหลดแผนที่ออฟไลน์ก่อนออกเดินทาง</string>
     <string name="help_offline_limitations_heading">การดาวน์โหลดแผนที่ออฟไลน์</string>
     <string name="help_offline_limitations_description">1. เปิดเมนูแล้วเลือก *แผนที่ออฟไลน์*\n\n2. เลือกแผนที่จาก *แผนที่ออฟไลน์ใกล้เคียง*\n\n3. เลือก *ดาวน์โหลดแผนที่ออฟไลน์*\n\nแผนที่อาจมีขนาดใหญ่ จึงควรใช้ Wi-Fi หากทำได้</string>
+    <string name="help_offline_import_description">หากคุณดาวน์โหลดแผนที่ออฟไลน์ไม่ได้ คนที่ดาวน์โหลดได้สามารถส่งไฟล์แผนที่ให้คุณ เช่น ทางแอปส่งข้อความ หากต้องการติดตั้ง ให้เปิด *แผนที่ออฟไลน์* เลือก *นำเข้าแผนที่ออฟไลน์จากไฟล์* แล้วเลือกไฟล์</string>
     <string name="help_offline_troubleshooting_heading">เมื่อไม่มีแผนที่ออฟไลน์</string>
     <string name="help_offline_troubleshooting_description">การแจ้งเตือนอาจยังใช้งานได้ในที่ที่คุณเพิ่งไปมา เพราะโทรศัพท์เก็บข้อมูลแผนที่บางส่วนไว้ระยะหนึ่ง การค้นหาจะพบเฉพาะหมุดของคุณ ทุกอย่างจะกลับเป็นปกติเมื่อโทรศัพท์ออนไลน์อีกครั้ง</string>
     <string name="help_orient_page_title">รอบตัวฉัน</string>
@@ -801,6 +802,11 @@
     <string name="offline_maps_nearby">แผนที่ออฟไลน์ใกล้เคียง</string>
     <string name="offline_maps_loading_manifest">กำลังโหลดรายการแผนที่ออฟไลน์</string>
     <string name="offline_maps_manifest_failed">ดาวน์โหลดข้อมูลแผนที่ออฟไลน์ไม่สำเร็จ</string>
+    <string name="offline_maps_import">นำเข้าแผนที่ออฟไลน์จากไฟล์</string>
+    <string name="offline_maps_importing">กำลังนำเข้าแผนที่ออฟไลน์</string>
+    <string name="offline_maps_import_done">นำเข้าแผนที่ออฟไลน์ %1$s แล้ว</string>
+    <string name="offline_maps_import_not_a_map">ไฟล์นี้ไม่ใช่แผนที่ออฟไลน์ของ Soundscape หรือไฟล์เสียหาย</string>
+    <string name="offline_maps_import_failed">นำเข้าแผนที่ออฟไลน์ไม่สำเร็จ ตรวจสอบว่าโทรศัพท์มีพื้นที่ว่างเพียงพอ</string>
     <string name="offline_map_details_delete">ลบแผนที่ออฟไลน์</string>
     <string name="offline_map_details_download">ดาวน์โหลดแผนที่ออฟไลน์</string>
     <string name="offline_map_details_size_on_phone">ขนาดในโทรศัพท์: %1$s</string>

@@ -4,6 +4,7 @@ import org.scottishtecharmy.soundscape.components.LocationListActions
 import androidx.compose.foundation.lazy.LazyListScope
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -116,6 +117,7 @@ fun SharedNavHost(
             }
 
             is IncomingIntent.StartRouteByName -> callbacks.onStartRouteByName(intent.name)
+            IncomingIntent.OpenOfflineMaps -> navController.navigate(SharedRoutes.OFFLINE_MAPS)
             is IncomingIntent.PerformAction -> callbacks.onPerformAction(intent.action)
         }
         flows.onPendingIntentHandled?.invoke()
@@ -395,9 +397,18 @@ fun SharedNavHost(
                     mutableStateOf(org.scottishtecharmy.soundscape.geojsonparser.geojson.FeatureCollection())
                 }
 
+            val importResult by flows.offlineMapsImportResult?.collectAsState()
+                ?: remember {
+                    mutableStateOf<org.scottishtecharmy.soundscape.network.ExtractImportResult?>(null)
+                }
+
             // Refresh the manifest on every entry so the nearby list is
             // populated regardless of how the user reached this screen.
             LaunchedEffect(Unit) { callbacks.onOfflineMapsRefresh() }
+            // An import's outcome is for the visit it happened in, not for the next one.
+            DisposableEffect(Unit) {
+                onDispose { callbacks.onOfflineMapsImportResultShown() }
+            }
 
             // Prefer the location the user navigated from (e.g. a place from
             // location details) so "Nearby offline maps" reflects that place
@@ -447,6 +458,8 @@ fun SharedNavHost(
                 onDelete = { feature -> callbacks.onOfflineMapsDelete(feature) },
                 onCancelDownload = { callbacks.onOfflineMapsCancelDownload() },
                 preferencesProvider = preferencesProvider,
+                importResult = importResult,
+                onImport = callbacks.onOfflineMapsImport,
             )
         }
 

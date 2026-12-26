@@ -233,6 +233,7 @@
     <string name="help_offline_description">Soundscape laster vanligvis ned kartdata mens du beveger deg. Uten internettforbindelse går ikke det. Last ned et offlinekart før du reiser, så fortsetter alt å fungere.</string>
     <string name="help_offline_limitations_heading">Laste ned et offlinekart</string>
     <string name="help_offline_limitations_description">1. Åpne menyen og velg *Offline-kart*.\n\n2. Velg et kart under *Offlinekart i nærheten*.\n\n3. Velg *Last ned offlinekart*.\n\nKart kan være store, så bruk Wi-Fi hvis du kan.</string>
+    <string name="help_offline_import_description">Hvis du ikke kan laste ned et offlinekart, kan noen som kan, sende deg kartfilen, for eksempel i en meldingsapp. For å installere det åpner du *Offline-kart*, velger *Importer offlinekart fra fil* og velger filen.</string>
     <string name="help_offline_troubleshooting_heading">Uten offlinekart</string>
     <string name="help_offline_troubleshooting_description">Meldinger kan fortsatt fungere på steder du nylig har besøkt, fordi telefonen beholder noe kartdata en stund. Søk finner bare markørene dine. Alt blir som normalt når telefonen er på nett igjen.</string>
     <string name="help_orient_page_title">Rundt meg</string>
@@ -585,6 +586,11 @@
     <string name="home_screen_title">Soundscape-startskjerm</string>
     <string name="about_soundscape">Soundscape bruker nyskapende lydbasert teknologi for å hjelpe folk med å få en rikere bevissthet om omgivelsene sine. Dette gjør folk mer selvsikre og i stand til å ta seg rundt på egen hånd.</string>
     <string name="offline_maps_manifest_failed">Kunne ikke laste ned data for offline-kart</string>
+    <string name="offline_maps_import">Importer offlinekart fra fil</string>
+    <string name="offline_maps_importing">Importerer offlinekart</string>
+    <string name="offline_maps_import_done">Offlinekartet %1$s er importert</string>
+    <string name="offline_maps_import_not_a_map">Filen er ikke et offlinekart for Soundscape, eller den er skadet.</string>
+    <string name="offline_maps_import_failed">Offlinekartet kunne ikke importeres. Sjekk at telefonen har nok ledig plass.</string>
     <string name="settings_reset_button">Tilbakestill innstillingene til standard</string>
     <string name="settings_reset_button_hint">tilbakestille innstillingene til standard og starte appen på nytt.</string>
     <string name="settings_reset_dialog_title">Er du sikker?</string>

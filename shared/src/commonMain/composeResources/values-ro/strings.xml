@@ -301,6 +301,7 @@
     <string name="help_offline_description">În mod normal, Soundscape descarcă datele hărții pe măsură ce te deplasezi. Fără conexiune la internet nu poate face asta. Pentru ca totul să funcționeze în continuare, descarcă o hartă offline înainte de călătorie.</string>
     <string name="help_offline_limitations_heading">Descărcarea unei hărți offline</string>
     <string name="help_offline_limitations_description">1. Deschide meniul și selectează *Hărți offline*.\n\n2. Selectează o hartă din *Hărți offline din apropiere*.\n\n3. Selectează *Descarcă harta offline*.\n\nHărțile pot fi mari, așa că folosește Wi-Fi dacă poți.</string>
+    <string name="help_offline_import_description">Dacă nu poți descărca o hartă offline, cineva care poate îți poate trimite fișierul hărții, de exemplu într-o aplicație de mesagerie. Ca s-o instalezi, deschide *Hărți offline*, selectează *Importă o hartă offline dintr-un fișier* și alege fișierul.</string>
     <string name="help_offline_troubleshooting_heading">Fără o hartă offline</string>
     <string name="help_offline_troubleshooting_description">Anunțurile pot funcționa în continuare în locurile vizitate recent, deoarece telefonul păstrează o vreme unele date ale hărții. Căutarea găsește doar marcajele tale. Totul revine la normal când telefonul este din nou online.</string>
     <string name="help_orient_page_title">În jurul meu</string>
@@ -487,6 +488,11 @@
     <string name="offline_maps_nearby">Hărți offline din apropiere</string>
     <string name="offline_maps_loading_manifest">Se încarcă lista hărților offline</string>
     <string name="offline_maps_manifest_failed">Descărcarea datelor hărții offline a eșuat</string>
+    <string name="offline_maps_import">Importă o hartă offline dintr-un fișier</string>
+    <string name="offline_maps_importing">Se importă harta offline</string>
+    <string name="offline_maps_import_done">Harta offline %1$s a fost importată</string>
+    <string name="offline_maps_import_not_a_map">Acest fișier nu este o hartă offline Soundscape sau este deteriorat.</string>
+    <string name="offline_maps_import_failed">Harta offline nu a putut fi importată. Verifică dacă telefonul are suficient spațiu liber.</string>
     <string name="offline_map_details_delete">Șterge harta offline</string>
     <string name="offline_map_details_download">Descarcă harta offline</string>
     <string name="offline_map_details_size_on_phone">Dimensiune pe telefon: %1$s</string>
