@@ -30,6 +30,7 @@ import org.scottishtecharmy.soundscape.platform.systemFileSystem
 import org.scottishtecharmy.soundscape.screens.home.offlinemaps.NearbyExtractsState
 import org.scottishtecharmy.soundscape.utils.findExtractPaths
 import org.scottishtecharmy.soundscape.utils.formatBytes
+import org.scottishtecharmy.soundscape.utils.hasLocalVersion
 import org.scottishtecharmy.soundscape.utils.isExtractOutdated
 import org.scottishtecharmy.soundscape.utils.isPmtilesUsable
 import org.scottishtecharmy.soundscape.utils.logicalExtractName
@@ -52,6 +53,8 @@ private val logger = AppLog.tag("OfflineMapManager")
  * @param onExtractsChanged called once an extract has been published or deleted, so the geo
  * engine can pick up the change straight away instead of the next time the user walks out of the
  * current tile grid.
+ * @param formatSize turns an extract's size in bytes into text, for the screen or, when its second
+ * argument is true, for a screen reader. Replaced in host tests, which can't load the app's strings.
  */
 class OfflineMapManager(
     private val manifestClient: ManifestClient,
@@ -59,6 +62,7 @@ class OfflineMapManager(
     private val extractBasePathProvider: () -> String,
     private val extractBaseUrl: String,
     private val onExtractsChanged: () -> Unit = {},
+    private val formatSize: (Long, Boolean) -> String = ::localizedSize,
 ) {
     constructor(
         manifestClient: ManifestClient,
@@ -66,7 +70,15 @@ class OfflineMapManager(
         extractBasePath: String,
         extractBaseUrl: String,
         onExtractsChanged: () -> Unit = {},
-    ) : this(manifestClient, fileDownloader, { extractBasePath }, extractBaseUrl, onExtractsChanged)
+        formatSize: (Long, Boolean) -> String = ::localizedSize,
+    ) : this(
+        manifestClient,
+        fileDownloader,
+        { extractBasePath },
+        extractBaseUrl,
+        onExtractsChanged,
+        formatSize,
+    )
 
     private val extractBasePath: String get() = extractBasePathProvider()
 
@@ -180,6 +192,9 @@ class OfflineMapManager(
                 if (attempt < MANIFEST_ATTEMPTS) delay(MANIFEST_RETRY_DELAY_MS)
             }
             if (fc != null) {
+                // Before publishing the manifest, which is what makes downloadedExtractsFc read
+                // the sidecars again.
+                completeImportedMetadata(fc)
                 _manifest.value = fc
                 _nearbyExtractsState.value = NearbyExtractsState.Loaded(fc)
             } else {
@@ -245,10 +260,8 @@ class OfflineMapManager(
             ?: return this
         val props = HashMap<String, Any?>(properties ?: emptyMap())
         val sizeLong = sizeBytes.toLong()
-        val localized = ComposeLocalizedStrings()
-        props["extract-size-string"] = formatBytes(sizeLong, localized)
-        props["extract-size-a11y-string"] =
-            formatBytes(sizeLong, localized, forAccessibility = true)
+        props["extract-size-string"] = formatSize(sizeLong, false)
+        props["extract-size-a11y-string"] = formatSize(sizeLong, true)
         properties = props
         return this
     }
@@ -552,6 +565,7 @@ class OfflineMapManager(
                     return@launch
                 }
                 val metadata = _manifest.value.entryForLogicalName(extractName)
+                    ?.withSizeOf(tempPath)
                     ?: importedExtractMetadata(tempPath, extractName, outputPath)
                 systemFileSystem.atomicMove(tempPath.toPath(), outputPath.toPath())
                 writeExtractMetadata(outputPath, metadata)
@@ -594,6 +608,7 @@ class OfflineMapManager(
      * Metadata for an imported extract that the manifest doesn't know, or that was imported
      * without one (the server being unreachable is the usual reason to import at all): its area
      * comes from the bounds in the file's own header, so "Nearby" and location checks still work.
+     * It stands in until a manifest that has the extract arrives: see [completeImportedMetadata].
      */
     private fun importedExtractMetadata(tempPath: String, extractName: String, outputPath: String): Feature {
         val bounds = PmTilesReader(tempPath.toPath()).use { it.bounds }
@@ -614,6 +629,34 @@ class OfflineMapManager(
                 "schema" to readExtractSchema(tempPath),
             )
         }
+    }
+
+    /**
+     * Give extracts which were imported without a manifest entry, and so are only known by their
+     * filename ("glasgow-gb"), the name, cities and area that [manifest] has for them. Written to
+     * the sidecar rather than only shown, so that they are kept when the manifest is next
+     * unavailable.
+     */
+    private fun completeImportedMetadata(manifest: FeatureCollection) {
+        for (path in findExtractPaths(extractBasePath)) {
+            // Only importedExtractMetadata records the local, timestamped filename. A download's
+            // sidecar has the server's.
+            val filename = readExtractMetadata(path)?.properties?.get("filename") as? String
+            if (filename == null || !hasLocalVersion(filename)) continue
+            val entry = manifest.entryForLogicalName(logicalExtractName(path)) ?: continue
+            writeExtractMetadata(path, entry.withSizeOf(path))
+        }
+    }
+
+    /**
+     * A copy of a manifest entry with the size of the file at [path]. An imported file needn't be
+     * the build that the manifest describes, so the entry's own size can be wrong for it.
+     */
+    private fun Feature.withSizeOf(path: String): Feature {
+        val copy = copyOf()
+        val size = systemFileSystem.metadataOrNull(path.toPath())?.size ?: return copy
+        copy.properties?.put("extract-size", size)
+        return copy
     }
 
     private fun deleteQuietly(path: String) {
@@ -699,6 +742,9 @@ class OfflineMapManager(
         const val MANIFEST_RETRY_DELAY_MS = 500L
     }
 }
+
+private fun localizedSize(bytes: Long, forAccessibility: Boolean): String =
+    formatBytes(bytes, ComposeLocalizedStrings(), forAccessibility = forAccessibility)
 
 /** Whether the area of an extract - its manifest entry, or its sidecar - contains [location] */
 internal fun featureContainsLocation(feature: Feature, location: LngLatAlt): Boolean {

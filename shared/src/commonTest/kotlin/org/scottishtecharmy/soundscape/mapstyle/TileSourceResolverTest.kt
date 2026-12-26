@@ -5,6 +5,7 @@ import okio.Path.Companion.toPath
 import org.scottishtecharmy.soundscape.geoengine.PROTOMAPS_SERVER_PATH
 import org.scottishtecharmy.soundscape.geojsonparser.geojson.LngLatAlt
 import org.scottishtecharmy.soundscape.platform.systemFileSystem
+import kotlin.math.roundToInt
 import kotlin.random.Random
 import kotlin.test.AfterTest
 import kotlin.test.BeforeTest
@@ -223,8 +224,15 @@ internal object PmTilesFixture {
      *   directory is empty and no location is ever matched.
      * @param paddingSize extra trailing bytes appended to the tile payload, only to vary the
      *   resulting file's size for "pick the largest extract" tests.
+     * @param bounds west, south, east and north in degrees, for the header.
+     * @param schema the "soundscape:schema" to put in the metadata, or null for none.
      */
-    fun build(hasTileEntry: Boolean, paddingSize: Int = 0): ByteArray {
+    fun build(
+        hasTileEntry: Boolean,
+        paddingSize: Int = 0,
+        bounds: List<Double> = listOf(0.0, 0.0, 0.0, 0.0),
+        schema: Int? = null,
+    ): ByteArray {
         val tileData = ByteArray(4 + paddingSize) { (it % 251).toByte() }
 
         val rootDir = if (hasTileEntry) {
@@ -238,7 +246,8 @@ internal object PmTilesFixture {
             directoryBytes(LongArray(0), LongArray(0), LongArray(0), LongArray(0))
         }
 
-        val jsonMetadata = "{}".encodeToByteArray()
+        val jsonMetadata =
+            (if (schema != null) """{"soundscape:schema":"$schema"}""" else "{}").encodeToByteArray()
 
         val rootDirOffset = HEADER_LENGTH.toLong()
         val rootDirLength = rootDir.size.toLong()
@@ -264,6 +273,10 @@ internal object PmTilesFixture {
         header[96] = CLUSTERED
         header[97] = COMPRESSION_NONE // internalCompression
         header[98] = COMPRESSION_NONE // tileCompression
+        bounds.forEachIndexed { index, degrees ->
+            val e7 = (degrees * 1e7).roundToInt()
+            for (byte in 0..3) header[102 + index * 4 + byte] = (e7 shr (8 * byte)).toByte()
+        }
 
         return header + rootDir + jsonMetadata + tileData
     }

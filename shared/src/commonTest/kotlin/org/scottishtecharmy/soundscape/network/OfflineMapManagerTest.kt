@@ -1189,13 +1189,55 @@ class OfflineMapManagerTest {
 
     // ----- importExtract() -----
 
-    /** A manager with no manifest, as when the extract server can't be reached. */
-    private fun offlineManager() = OfflineMapManager(
-        manifestClient(HttpStatusCode.NotFound, ByteArray(0)),
-        noopDownloader(),
+    /**
+     * A manager with no manifest, as when the extract server can't be reached. An import then
+     * records the file's size, and the real formatter for it needs Compose resources: they can't
+     * be loaded in host tests, and the exception, thrown on the manager's background scope, would
+     * fail whichever runTest came next.
+     */
+    private fun offlineManager() = importManager(null)
+
+    /** As [offlineManager], but one whose refresh() fetches [manifest], if there is one. */
+    private fun importManager(
+        manifest: String?,
+        downloader: FileDownloaderInterface = noopDownloader(),
+    ) = OfflineMapManager(
+        if (manifest != null) manifestClient(HttpStatusCode.OK, gzip(manifest))
+        else manifestClient(HttpStatusCode.NotFound, ByteArray(0)),
+        downloader,
         tempDir.toString(),
         "https://example.test/extracts",
+        formatSize = { bytes, _ -> "$bytes bytes" },
     )
+
+    /** A Glasgow manifest entry whose size and schema needn't be those of an imported file. */
+    private fun glasgowManifest(build: String, size: Long, schema: Int) = manifestJson(
+        squareFeatureJson("Glasgow", "$build-glasgow-gb.pmtiles", -4.3, 55.8, -4.2, 55.9)
+            .replace(
+                "\"filename\"",
+                "\"name_local\": \"Glaschu\", \"extract-size\": $size, \"schema\": $schema, \"filename\"",
+            ),
+    )
+
+    private suspend fun OfflineMapManager.refreshAndWait() {
+        refresh()
+        waitUntil { nearbyExtractsState.value !is NearbyExtractsState.Loading }
+    }
+
+    private suspend fun OfflineMapManager.importAndWait(name: String, bytes: ByteArray) {
+        importExtract(name, bytes.size.toLong(), copying(bytes))
+        waitUntil { importResult.value !is ExtractImportResult.InProgress }
+        assertTrue(importResult.value is ExtractImportResult.Imported, "${importResult.value}")
+    }
+
+    /** The properties of the one downloaded extract, once they satisfy [condition]. */
+    private suspend fun OfflineMapManager.listedWhen(
+        condition: (Map<String, Any?>) -> Boolean,
+    ): Map<String, Any?> {
+        fun listed() = downloadedExtractsFc.value.features.singleOrNull()?.properties
+        waitUntil { listed()?.let(condition) == true }
+        return listed()!!
+    }
 
     private fun copying(bytes: ByteArray): suspend (String, (Long) -> Unit) -> Unit =
         { destPath, onBytesCopied ->
@@ -1219,14 +1261,17 @@ class OfflineMapManagerTest {
         val path = assertNotNull(downloadedFile("glasgow-gb"))
         assertEquals(listOf(path), manager.downloadedExtracts.value)
         assertTrue(downloadingFiles().isEmpty())
-        // Read from the sidecar: the downloaded list formats the size through Compose
-        // resources, which host tests can't load.
         val sidecar = assertNotNull(
             GeoJsonParser.parseFeature(systemFileSystem.read("$path.geojson".toPath()) { readUtf8() })
         )
         assertEquals("glasgow-gb", sidecar.properties?.get("name"))
         assertEquals(path.substringAfterLast('/'), sidecar.properties?.get("filename"))
         assertNotNull(sidecar.geometry, "an imported extract needs an area for location checks")
+        waitUntil { manager.downloadedExtractsFc.value.features.size == 1 }
+        val listed = manager.downloadedExtractsFc.value.features.single().properties
+        assertEquals("glasgow-gb", listed?.get("name"))
+        assertEquals("${validExtract.size} bytes", listed?.get("extract-size-string"))
+        assertEquals(true, listed?.get("usable"))
     }
 
     @Test
@@ -1234,14 +1279,8 @@ class OfflineMapManagerTest {
         val json = manifestJson(
             squareFeatureJson("Glasgow", "20261201-1354-glasgow-gb.pmtiles", -4.3, 55.8, -4.2, 55.9),
         )
-        val manager = OfflineMapManager(
-            manifestClient(HttpStatusCode.OK, gzip(json)),
-            noopDownloader(),
-            tempDir.toString(),
-            "https://example.test/extracts",
-        )
-        manager.refresh()
-        waitUntil { manager.nearbyExtractsState.value !is NearbyExtractsState.Loading }
+        val manager = importManager(json)
+        manager.refreshAndWait()
 
         manager.importExtract("glasgow-gb.pmtiles", null, copying(validExtract))
         waitUntil { manager.importResult.value !is ExtractImportResult.InProgress }
@@ -1252,6 +1291,143 @@ class OfflineMapManagerTest {
             GeoJsonParser.parseFeature(systemFileSystem.read("$path.geojson".toPath()) { readUtf8() })
         )
         assertEquals("Glasgow", sidecar.properties?.get("name"))
+    }
+
+    // An import with no manifest
+
+    @Test
+    fun importExtract_withoutManifest_coversTheAreaInTheFilesHeader() = runBlocking<Unit> {
+        val manager = offlineManager()
+
+        manager.importAndWait(
+            "glasgow-gb.pmtiles",
+            PmTilesFixture.build(hasTileEntry = true, bounds = listOf(-4.3, 55.8, -4.2, 55.9)),
+        )
+        manager.listedWhen { true }
+
+        val feature = manager.downloadedExtractsFc.value.features.single()
+        assertTrue(featureContainsLocation(feature, LngLatAlt(-4.25, 55.85)))
+        assertFalse(featureContainsLocation(feature, LngLatAlt(-4.35, 55.85)), "west of it")
+        assertFalse(featureContainsLocation(feature, LngLatAlt(-4.25, 55.95)), "north of it")
+        assertFalse(featureContainsLocation(feature, LngLatAlt(55.85, -4.25)), "lon/lat swapped")
+    }
+
+    @Test
+    fun importExtract_withoutManifest_takesTheManifestsNameOnceItLoads() = runBlocking<Unit> {
+        offlineManager().importAndWait("glasgow-gb.pmtiles", validExtract)
+
+        val manager = importManager(glasgowManifest("20261220-1000", 999_999, 0))
+        manager.refreshAndWait()
+
+        val listed = manager.listedWhen { it["name"] == "Glasgow" }
+        assertEquals("Glaschu", listed["name_local"])
+        assertEquals("${validExtract.size} bytes", listed["extract-size-string"], "the file's size")
+
+        // And it keeps the name the next time there's no manifest.
+        val offlineAgain = offlineManager()
+        offlineAgain.refreshDownloaded()
+        assertEquals("Glasgow", offlineAgain.listedWhen { true }["name"])
+    }
+
+    @Test
+    fun importExtract_afterAFailedManifestFetch_staysListed() = runBlocking<Unit> {
+        val manager = offlineManager()
+        manager.importAndWait("glasgow-gb.pmtiles", validExtract)
+
+        manager.refreshAndWait()
+
+        assertEquals(NearbyExtractsState.Error, manager.nearbyExtractsState.value)
+        val listed = manager.listedWhen { true }
+        assertEquals("glasgow-gb", listed["name"])
+        assertEquals(false, listed["outdated"])
+    }
+
+    @Test
+    fun importExtract_withoutManifest_canBeDeleted() = runBlocking<Unit> {
+        val manager = offlineManager()
+        manager.importAndWait("glasgow-gb.pmtiles", validExtract)
+        manager.listedWhen { true }
+
+        manager.deleteExtractByFeature(manager.downloadedExtractsFc.value.features.single())
+
+        assertTrue(systemFileSystem.list(tempDir).isEmpty(), "the extract and its sidecar")
+        assertTrue(manager.downloadedExtracts.value.isEmpty())
+    }
+
+    @Test
+    fun importExtract_withoutManifest_updatesToTheManifestsBuildOnceItLoads() = runBlocking<Unit> {
+        offlineManager().importAndWait("glasgow-gb.pmtiles", validExtract)
+        val newBuild = PmTilesFixture.build(hasTileEntry = true, paddingSize = 50)
+        val downloader = RecordingFileDownloader { _, destPath, _ ->
+            systemFileSystem.write(destPath.toPath()) { write(newBuild) }
+            DownloadResultCommon.Success
+        }
+        val manager = importManager(
+            glasgowManifest("20261220-1000", newBuild.size.toLong(), 0), downloader,
+        )
+        manager.refreshAndWait()
+        manager.listedWhen { it["name"] == "Glasgow" }
+
+        manager.startDownload(manager.downloadedExtractsFc.value.features.single())
+        waitUntil { manager.downloadState.value == DownloadStateCommon.Success }
+
+        assertEquals(
+            "https://example.test/extracts/20261220-1000-glasgow-gb.pmtiles",
+            downloader.calls.single().first,
+        )
+        assertNotNull(downloadedFile("glasgow-gb"))
+        manager.listedWhen { it["extract-size-string"] == "${newBuild.size} bytes" }
+    }
+
+    // An import with a manifest for a different build
+
+    @Test
+    fun importExtract_newerThanTheManifest_hasItsOwnSizeAndIsNotOutdated() = runBlocking<Unit> {
+        val manager = importManager(glasgowManifest("20260101-1000", 1, WANTED_EXTRACT_SCHEMA - 1))
+        manager.refreshAndWait()
+        val newer = PmTilesFixture.build(hasTileEntry = true, schema = WANTED_EXTRACT_SCHEMA)
+
+        manager.importAndWait("20261220-1000-glasgow-gb.pmtiles", newer)
+
+        val listed = manager.listedWhen { true }
+        assertEquals("Glasgow", listed["name"])
+        assertEquals("${newer.size} bytes", listed["extract-size-string"])
+        assertEquals(false, listed["outdated"])
+        // The nearby list goes on showing the size of what the server has.
+        val entry = manager.manifest.value!!.features.single()
+        assertEquals("1", entry.properties?.get("extract-size").toString().removeSuffix(".0"))
+    }
+
+    @Test
+    fun importExtract_olderThanTheManifest_hasItsOwnSizeAndIsOutdated() = runBlocking<Unit> {
+        val manager = importManager(glasgowManifest("20261220-1000", 999_999, WANTED_EXTRACT_SCHEMA))
+        manager.refreshAndWait()
+        val older = PmTilesFixture.build(hasTileEntry = true, schema = WANTED_EXTRACT_SCHEMA - 1)
+
+        manager.importAndWait("20260101-1000-glasgow-gb.pmtiles", older)
+
+        val listed = manager.listedWhen { true }
+        assertEquals("Glasgow", listed["name"])
+        assertEquals("${older.size} bytes", listed["extract-size-string"])
+        assertEquals(true, listed["outdated"])
+    }
+
+    @Test
+    fun importExtract_missingFromTheManifest_isInstalledUnderItsFilename() = runBlocking<Unit> {
+        val manager = importManager(glasgowManifest("20260101-1000", 1, 0))
+        manager.refreshAndWait()
+
+        manager.importAndWait(
+            "tehran-ir.pmtiles",
+            PmTilesFixture.build(hasTileEntry = true, bounds = listOf(51.0, 35.5, 51.7, 35.9)),
+        )
+        manager.refreshAndWait()
+
+        val listed = manager.listedWhen { true }
+        assertEquals("tehran-ir", listed["name"])
+        assertEquals(false, listed["outdated"])
+        val feature = manager.downloadedExtractsFc.value.features.single()
+        assertTrue(featureContainsLocation(feature, LngLatAlt(51.4, 35.7)))
     }
 
     @Test
