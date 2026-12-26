@@ -43,6 +43,13 @@ Each Android phone loops through a **cycle**:
 5. It collects crashes and ANRs (from Android's dropbox), logcat, memory (PSS),
    battery and the app process's uptime.
 
+Throughout, it follows the app's audio engine in logcat and records an
+`audio_stall` event whenever the engine clears its queue because the TTS engine
+never started its speech. The app recovers by itself, so this doesn't fail the
+cycle; the summary page counts them for each phone. Release builds send Kotlin
+logging to logcat only from Warn up, but the C++ `SUPPORT_LOG` lines are always
+there.
+
 Results go into `test-farm/farm.db`, with a summary page at
 `test-farm/report.html` that refreshes every minute.
 

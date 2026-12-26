@@ -33,6 +33,11 @@ plugged into this PC. Each phone loops forever:
    and how long the app process has been up (`app_uptime_s`; a value that
    resets without a crash means something else restarted the app).
 
+All the while, `LogWatcher` follows the `AudioEngine` tag in logcat and records
+an `audio_stall` event each time the app clears its audio queue because the TTS
+engine never started its speech (2.0.126 on). It's followed live because some
+phones' log buffers hold only a few minutes. A stall doesn't fail the cycle.
+
 Flow results are recorded by kind: `flow` (set-up suite), `setup`
 (FarmSettings, DownloadExtract, ShowMap), `roam`, `monkey`, `restore` and
 `upgrade`.

@@ -29,6 +29,7 @@ import org.scottishtecharmy.soundscape.logging.AppLog
 import org.scottishtecharmy.soundscape.resources.Res
 import org.scottishtecharmy.soundscape.resources.first_launch_callouts_example_3
 import org.scottishtecharmy.soundscape.services.SoundscapeService
+import org.scottishtecharmy.soundscape.utils.AnalyticsProvider
 import org.scottishtecharmy.soundscape.utils.getCurrentLocale
 import java.util.Locale
 
@@ -542,6 +543,12 @@ class NativeAudioEngine(val service: SoundscapeService? = null) : AudioEngine {
     @Suppress("unused")
     fun onQueueStalled() {
         engineCoroutineScope.launch {
+            val params = if (::ttsEngine.isInitialized) mapOf(
+                "engine" to (ttsEngine.getCurrentLabelAndName()?.takeIf { it.isNotEmpty() }
+                    ?: "system default"),
+                "voice" to ttsEngine.getCurrentVoice()
+            ) else null
+            AnalyticsProvider.getInstance().logEvent("TTSQueueStalled", params)
             if (::ttsEngine.isInitialized && ttsEngine.checkTextToSpeechInitialization(false)) {
                 ttsEngine.stop()
             }

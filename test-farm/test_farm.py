@@ -346,5 +346,37 @@ class TimedTrackTest(unittest.TestCase):
         self.assertLess(max(steps), 30)
 
 
+class LogWatcherTest(unittest.TestCase):
+    STALL = ("12-26 11:10:35.140 12612 12651 I AudioEngine: Queue start timeout: clearing 3 "
+             "queued, as the TTS engine didn't begin speech 41 within 10s")
+    OTHER = "12-26 11:10:37.200 12612 12641 I AudioEngine: AudioMixer: stream started"
+
+    def setUp(self):
+        self.events = []
+        original = farm.installed_version
+        farm.installed_version = lambda serial: 1126
+        self.addCleanup(setattr, farm, "installed_version", original)
+        self.watcher = farm.LogWatcher("S", self, None)
+
+    def event(self, *args):  # stands in for Db.event
+        self.events.append(args)
+
+    def test_stall_is_recorded_once(self):
+        for line in ("--------- beginning of main", self.STALL, self.OTHER, self.STALL):
+            self.watcher.handle(line + "\n")
+        self.assertEqual(self.events, [("S", "audio_stall", 1126, self.STALL)])
+
+    def test_carries_on_from_the_last_line(self):
+        self.watcher.handle(self.STALL)
+        self.watcher.handle(self.OTHER)
+        self.watcher.handle("logcat: Unexpected EOF!")
+        self.assertEqual(self.watcher.since, "12-26 11:10:37.200")
+
+    def test_app_still_logs_this_text(self):
+        cpp = os.path.join(farm.REPO_DIR, "app", "src", "main", "cpp", "AudioEngine.cpp")
+        with open(cpp) as f:
+            self.assertIn(f'SUPPORT_LOG("{farm.QUEUE_STALL_TEXT}', f.read())
+
+
 if __name__ == "__main__":
     unittest.main()
