@@ -591,6 +591,79 @@ class LocationFeeder(threading.Thread):
             time.sleep(1)
 
 
+# Written by AudioEngine::ClearStalledQueue in AudioEngine.cpp (2.0.126 on), straight to logcat
+# from C++, so release builds have it although their Kotlin logging only reaches logcat from
+# Warn up. test_farm.py checks that the C++ still says this.
+QUEUE_STALL_TEXT = "Queue start timeout: clearing"
+LOGCAT_TIME_RE = re.compile(r"^(\d\d-\d\d \d\d:\d\d:\d\d\.\d{3}) ")
+
+
+class LogWatcher(threading.Thread):
+    """Follows the app's audio engine in logcat and records an `audio_stall` event each time it
+    clears its queue because the TTS engine never started its speech.
+
+    Followed live rather than looked for in the logcat saved at the end of a cycle: some phones'
+    log buffers only go back a few minutes, and a cycle takes an hour.
+    """
+
+    def __init__(self, serial, db, alive):
+        super().__init__(daemon=True)
+        self.serial, self.db, self.alive = serial, db, alive
+        self.since = None  # phone time of the last line read, to carry on from
+        self.seen = set()  # stalls already recorded: logcat -T repeats lines at `since`
+        self.proc = None
+
+    def handle(self, line):
+        line = line.strip()
+        m = LOGCAT_TIME_RE.match(line)
+        if not m:
+            return
+        self.since = m.group(1)
+        if QUEUE_STALL_TEXT in line and line not in self.seen:
+            self.seen.add(line)
+            self.db.event(self.serial, "audio_stall", installed_version(self.serial), line)
+
+    def follow(self):
+        """Reads the log until logcat ends, which it does when the phone is unplugged."""
+        with children_lock:
+            if stop_event.is_set() or not self.alive.is_set():
+                return
+            self.proc = proc = subprocess.Popen(
+                ["adb", "-s", self.serial, "logcat", "-v", "threadtime", "-T", self.since,
+                 "-s", "AudioEngine:I"],
+                stdout=subprocess.PIPE, stderr=subprocess.DEVNULL, text=True, errors="replace")
+            children.add(proc)
+        try:
+            for line in proc.stdout:
+                self.handle(line)
+        finally:
+            proc.kill()
+            proc.wait()
+            proc.stdout.close()
+            with children_lock:
+                children.discard(proc)
+
+    def run(self):
+        while not stop_event.is_set() and self.alive.is_set():
+            try:
+                if self.since is None:
+                    # The phone's own clock, which may not agree with this computer's.
+                    now = shell(self.serial, "date '+%m-%d %H:%M:%S'", timeout=15)
+                    self.since = f"{now}.000" if LOGCAT_TIME_RE.match(f"{now}.000 ") else None
+                if self.since is not None:
+                    self.follow()
+            except Exception as e:  # keep watching; a gap is better than none at all
+                log(self.serial, f"log watcher: {e!r}")
+            stop_event.wait(5)
+
+    def stop(self):
+        """Call after clearing `alive`. A logcat started while the phone is away waits for it to
+        come back, and would then record each stall alongside the new worker's watcher."""
+        with children_lock:
+            if self.proc is not None:
+                self.proc.kill()
+
+
 def initial_bearing(a, b):
     lat1, lon1, lat2, lon2 = map(math.radians, (*a, *b))
     y = math.sin(lon2 - lon1) * math.cos(lat2)
@@ -831,6 +904,7 @@ class Worker(threading.Thread):
         self.android = shell(serial, "getprop ro.build.version.release")
         self.last_cycle_ok = False
         self.feeder = None
+        self.log_watcher = None
         self.adopt_tried = set()  # versions of a foreign install already tried
         self.reinstall_driver = False  # set after a Maestro run had to be killed
         # The farm may have stopped mid-soak or mid-Restore, leaving whatever the
@@ -866,6 +940,8 @@ class Worker(threading.Thread):
         # farm's traffic out of the production Firebase numbers.
         shell(s, "settings put system firebase.test.lab true")
         adb(s, "logcat", "-G", "16M")
+        self.log_watcher = LogWatcher(s, self.db, self.alive)
+        self.log_watcher.start()
         self.quieten()
         self.set_sensors()
         lock_shade(s)
@@ -1675,6 +1751,8 @@ class Worker(threading.Thread):
                     stop_event.wait(60)
         finally:
             self.alive.clear()
+            if self.log_watcher:
+                self.log_watcher.stop()
             set_state(self.serial, "disconnected")
 
 
@@ -2055,6 +2133,8 @@ def write_report(db):
         day = db.query("SELECT COUNT(*) n, SUM(status='pass') ok, SUM(crashes) c, SUM(anrs) a "
                        "FROM cycles WHERE serial=? AND started>? AND ended IS NOT NULL",
                        (serial, day_ago))[0]
+        stalls = db.query("SELECT COUNT(*) n FROM events WHERE serial=? AND ts>? "
+                          "AND kind='audio_stall'", (serial, day_ago))[0]["n"]
         last = last[0] if last else None
         ver = last["version_code"] if last else None
         rows.append(f"""<tr><td>{e(serial)}</td><td>{e(st.get('model', ''))}</td>
@@ -2062,6 +2142,7 @@ def write_report(db):
             <td>{e(st['state'])}<div class=dim>since {fmt_time(st['since'])}</div></td>
             <td class="{last['status'] if last else ''}">{e(last['status']) if last else ''}</td>
             <td>{day['ok'] or 0}/{day['n']}</td><td>{day['c'] or 0}</td><td>{day['a'] or 0}</td>
+            <td>{stalls}</td>
             <td>{pss_cell(st, db, serial)}</td>
             <td>{anon_cell(st, db, serial, day_ago)}</td>
             <td>{uptime_cell(st, last)}</td>
@@ -2095,7 +2176,7 @@ table.parts td:first-child{{text-align:left}}</style></head><body>
 <h1>Soundscape test farm</h1><p class=dim>Updated {fmt_time(time.time())}. Cached releases: {builds or 'none yet'}</p>
 <h2>Devices</h2><div class=wrap><table><tr><th>Serial</th><th>Model</th><th>OS</th><th>App</th>
 <th>Now</th><th>Last cycle</th><th>Passed 24h</th><th>Crashes 24h</th><th>ANRs 24h</th>
-<th>PSS</th><th>Anon + swap</th><th>App uptime</th><th>Battery</th></tr>{''.join(rows)}</table></div>
+<th>Audio stalls 24h</th><th>PSS</th><th>Anon + swap</th><th>App uptime</th><th>Battery</th></tr>{''.join(rows)}</table></div>
 <h2>Recent failures</h2><div class=wrap><table><tr><th>When</th><th>Device</th><th>Kind</th>
 <th>Name</th><th></th><th>Detail</th></tr>{failures}</table></div>
 <h2>Events</h2><div class=wrap><table><tr><th>When</th><th>Device</th><th>Kind</th><th>App</th>
