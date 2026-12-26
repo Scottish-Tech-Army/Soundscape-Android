@@ -7,7 +7,7 @@ import org.scottishtecharmy.soundscape.intents.IntentEventBus
 class IntentTest {
 
     private fun testRedirectUrl(url: String, expectedResult: String) {
-        val si = SoundscapeIntents(IntentEventBus())
+        val si = SoundscapeIntents(IntentEventBus(), importOfflineMap = {})
         val result =
             si.getRedirectUrlSync(url, InstrumentationRegistry.getInstrumentation().targetContext)
         assert(expectedResult == result)

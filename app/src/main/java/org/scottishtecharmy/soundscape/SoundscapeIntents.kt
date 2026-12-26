@@ -3,6 +3,7 @@ package org.scottishtecharmy.soundscape
 import android.content.Context
 import android.content.Intent
 import android.location.Geocoder
+import android.net.Uri
 import android.os.Build
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
@@ -22,7 +23,7 @@ import java.net.URLDecoder
 
 class SoundscapeIntents(
     private val bus: IntentEventBus,
-    private val offlineMapImporter: AndroidOfflineMapImporter,
+    private val importOfflineMap: (Uri) -> Unit,
 ) {
     private lateinit var geocoder: Geocoder
 
@@ -256,7 +257,7 @@ class SoundscapeIntents(
         // by MIME type: messaging apps and file managers send it as application/octet-stream.
         if (AndroidOfflineMapImporter.isPmtiles(mainActivity, uri)) {
             AnalyticsProvider.getInstance().logEvent("intentOfflineMapImport", null)
-            offlineMapImporter.importUri(uri)
+            importOfflineMap(uri)
             bus.publish(IncomingIntent.OpenOfflineMaps)
             return
         }

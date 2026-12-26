@@ -63,7 +63,12 @@ val appModule = module {
     }
 
     single { IntentEventBus() }
-    single { SoundscapeIntents(get(), get()) }
+    single {
+        SoundscapeIntents(
+            bus = get(),
+            importOfflineMap = { uri -> get<AndroidOfflineMapImporter>().importUri(uri) },
+        )
+    }
 
     // ViewModels — only the ones still injected via Koin in Android-only
     // composables. Shared per-screen ViewModels are constructed by SharedNavGraph

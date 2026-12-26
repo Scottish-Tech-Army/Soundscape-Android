@@ -147,5 +147,9 @@ fun logicalExtractName(filename: String): String =
         .replace(buildPrefixRegex, "")
         .replace(versionSuffixRegex, "")
 
+/** Whether [filename] is one the app gave its own copy, "<logical name>.v<timestamp>.pmtiles". */
+internal fun hasLocalVersion(filename: String): Boolean =
+    versionSuffixRegex.containsMatchIn(filename.removeSuffix(".pmtiles"))
+
 private val buildPrefixRegex = Regex("""^\d{8}-[0-9a-zA-Z]+-""")
 private val versionSuffixRegex = Regex("""\.v\d+$""")
