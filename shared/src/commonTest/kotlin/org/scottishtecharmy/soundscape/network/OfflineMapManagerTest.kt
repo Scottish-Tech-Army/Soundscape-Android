@@ -1431,7 +1431,8 @@ class OfflineMapManagerTest {
         val different = importManager(glasgowManifest("20261206-2149", size + 1, 0))
         different.refreshAndWait()
         different.importAndWait("a.bin", old)
-        assertNull(different.listedWhen { true }["build-date"])
+        // The file that the first manager imported can be listed until this one replaces it.
+        different.listedWhen { it["build-date"] == null }
     }
 
     @Test
