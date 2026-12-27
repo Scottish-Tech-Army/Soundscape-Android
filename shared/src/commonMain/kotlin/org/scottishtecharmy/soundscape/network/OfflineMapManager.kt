@@ -239,6 +239,9 @@ class OfflineMapManager(
      * was cancelled; those orphans are never listed, but would stay on the phone forever.
      */
     private fun deleteOrphanedSidecars(basePath: String) {
+        // An extract being saved has its sidecar written just before it's moved into place. The
+        // next refresh will clean up.
+        if (downloadJob?.isActive == true) return
         try {
             for (sidecar in systemFileSystem.list(basePath.toPath())) {
                 if (!sidecar.name.endsWith(".pmtiles.geojson")) continue
@@ -471,8 +474,9 @@ class OfflineMapManager(
                             if (!isPmtilesUsable(tempPath)) {
                                 throw Exception("Downloaded extract failed validation (corrupt or truncated)")
                             }
-                            systemFileSystem.atomicMove(tempPath.toPath(), outputPath.toPath())
+                            // The metadata first, so that a scan never lists the extract without it.
                             metadata?.let { writeExtractMetadata(outputPath, it) }
+                            systemFileSystem.atomicMove(tempPath.toPath(), outputPath.toPath())
                             // Before publishing Success, so nothing reacting to it can see a
                             // superseded version still on disk.
                             deleteOtherVersionsOf(outputPath)
@@ -586,8 +590,9 @@ class OfflineMapManager(
                 val outputPath = "$basePath/$extractName.v$timestamp.pmtiles"
                 val metadata = entry?.withSizeOf(tempPath)
                     ?: importedExtractMetadata(tempPath, extractName, outputPath)
-                systemFileSystem.atomicMove(tempPath.toPath(), outputPath.toPath())
+                // The metadata first, so that a scan never lists the extract without it.
                 writeExtractMetadata(outputPath, metadata)
+                systemFileSystem.atomicMove(tempPath.toPath(), outputPath.toPath())
                 deleteOtherVersionsOf(outputPath)
                 refreshDownloaded()
                 notifyExtractsChanged()
@@ -805,8 +810,8 @@ class OfflineMapManager(
                     .any { logicalExtractName(it) == entryName }
                 // Leave both for the user to choose between: either could be the newer.
                 if (alreadyDownloaded) continue
-                systemFileSystem.atomicMove(path.toPath(), newPath.toPath())
                 writeExtractMetadata(newPath, metadata)
+                systemFileSystem.atomicMove(path.toPath(), newPath.toPath())
                 deleteQuietly("$path.geojson")
                 renamed = true
             } catch (e: Exception) {
