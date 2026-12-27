@@ -1641,6 +1641,7 @@ Prosimo, da nam še naprej sporočate vse težave, ne glede na to, kako majhne s
     <string name="offline_map_details_save_copy">Shrani kopijo (%1$s)</string>
     <string name="offline_map_details_delete">Izbriši zemljevid brez povezave</string>
     <string name="offline_map_details_download">Prenesi zemljevid brez povezave</string>
+    <string name="offline_map_details_created">Datum izdelave zemljevida: %1$s</string>
     <string name="offline_map_details_size_on_phone">Velikost na telefonu: %1$s</string>
     <string name="offline_map_details_size_on_server">Velikost prenosa: %1$s</string>
     <string name="offline_map_details_name">Ime zemljevida: %1$s</string>

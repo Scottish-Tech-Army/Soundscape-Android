@@ -631,6 +631,7 @@
     <string name="offline_map_details_save_copy">사본 저장 (%1$s)</string>
     <string name="offline_map_details_delete">오프라인 지도 삭제</string>
     <string name="offline_map_details_download">오프라인 지도 다운로드</string>
+    <string name="offline_map_details_created">지도 생성 날짜: %1$s</string>
     <string name="offline_map_details_size_on_phone">휴대폰에 저장된 크기: %1$s</string>
     <string name="offline_map_details_size_on_server">다운로드 크기: %1$s</string>
     <string name="offline_map_details_name">지도 이름: %1$s</string>

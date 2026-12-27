@@ -419,6 +419,7 @@
     <string name="offline_map_details_save_copy">کاپی محفوظ کریں (%1$s)</string>
     <string name="offline_map_details_delete">آف لائن نقشہ حذف کریں</string>
     <string name="offline_map_details_download">آف لائن نقشہ ڈاؤن لوڈ کریں</string>
+    <string name="offline_map_details_created">نقشہ بنانے کی تاریخ: %1$s</string>
     <string name="offline_map_details_size_on_phone">فون پر حجم: %1$s</string>
     <string name="offline_map_details_size_on_server">ڈاؤن لوڈ حجم: %1$s</string>
     <string name="offline_map_details_name">نقشے کا نام: %1$s</string>

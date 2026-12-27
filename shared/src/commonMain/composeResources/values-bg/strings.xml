@@ -1609,6 +1609,7 @@
     <string name="offline_map_details_save_copy">Запази копие (%1$s)</string>
     <string name="offline_map_details_delete">Изтрий офлайн картата</string>
     <string name="offline_map_details_download">Изтегли офлайн картата</string>
+    <string name="offline_map_details_created">Дата на създаване на картата: %1$s</string>
     <string name="offline_map_details_size_on_phone">Размер в телефона: %1$s</string>
     <string name="offline_map_details_size_on_server">Размер за изтегляне: %1$s</string>
     <string name="offline_map_details_name">Име на картата: %1$s</string>

@@ -1412,6 +1412,7 @@
     <string name="offline_map_details_save_copy">Másolat mentése (%1$s)</string>
     <string name="offline_map_details_delete">Offline térkép törlése</string>
     <string name="offline_map_details_download">Offline térkép letöltése</string>
+    <string name="offline_map_details_created">Térkép létrehozva: %1$s</string>
     <string name="offline_map_details_size_on_phone">Méret a telefonon: %1$s</string>
     <string name="offline_map_details_size_on_server">Letöltés mérete: %1$s</string>
     <string name="offline_map_details_name">Térkép neve: %1$s</string>

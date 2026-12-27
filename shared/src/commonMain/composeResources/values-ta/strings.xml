@@ -458,6 +458,7 @@
     <string name="offline_map_details_save_copy">நகலைச் சேமி (%1$s)</string>
     <string name="offline_map_details_delete">ஆஃப்லைன் வரைபடத்தை நீக்கு</string>
     <string name="offline_map_details_download">ஆஃப்லைன் வரைபடத்தைப் பதிவிறக்கு</string>
+    <string name="offline_map_details_created">வரைபடம் உருவாக்கப்பட்ட தேதி: %1$s</string>
     <string name="offline_map_details_size_on_phone">மொபைலில் உள்ள அளவு: %1$s</string>
     <string name="offline_map_details_size_on_server">பதிவிறக்க அளவு: %1$s</string>
     <string name="offline_map_details_name">வரைபடத்தின் பெயர்: %1$s</string>

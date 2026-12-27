@@ -815,6 +815,7 @@
     <string name="offline_map_details_save_copy">บันทึกสำเนา (%1$s)</string>
     <string name="offline_map_details_delete">ลบแผนที่ออฟไลน์</string>
     <string name="offline_map_details_download">ดาวน์โหลดแผนที่ออฟไลน์</string>
+    <string name="offline_map_details_created">วันที่สร้างแผนที่: %1$s</string>
     <string name="offline_map_details_size_on_phone">ขนาดในโทรศัพท์: %1$s</string>
     <string name="offline_map_details_size_on_server">ขนาดที่ต้องดาวน์โหลด: %1$s</string>
     <string name="offline_map_details_name">ชื่อแผนที่: %1$s</string>

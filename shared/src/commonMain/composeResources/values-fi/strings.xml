@@ -567,6 +567,7 @@
     <string name="offline_maps_loading_manifest">Ladataan offline-karttien luetteloa</string>
     <string name="offline_map_details_delete">Poista offline-kartta</string>
     <string name="offline_map_details_download">Lataa offline-kartta</string>
+    <string name="offline_map_details_created">Kartta luotu: %1$s</string>
     <string name="offline_map_details_size_on_phone">Koko puhelimessa: %1$s</string>
     <string name="offline_map_details_size_on_server">Latauskoko: %1$s</string>
     <string name="offline_map_details_name">Karttanimi: %1$s</string>

@@ -604,6 +604,7 @@
     <string name="offline_map_details_save_copy">Ajiye kwafi (%1$s)</string>
     <string name="offline_map_details_delete">Share Taswirar Offline</string>
     <string name="offline_map_details_download">Zazzage Taswirar Offline</string>
+    <string name="offline_map_details_created">Ranar ƙirƙirar taswira: %1$s</string>
     <string name="offline_map_details_size_on_phone">Girma a Wayar: %1$s</string>
     <string name="offline_map_details_size_on_server">Girman Zazzagewa: %1$s</string>
     <string name="offline_map_details_name">Sunan Taswira: %1$s</string>

@@ -399,6 +399,7 @@
     <string name="offline_map_details_save_copy">একটি কপি সংরক্ষণ করুন (%1$s)</string>
     <string name="offline_map_details_delete">অফলাইন মানচিত্র মুছুন</string>
     <string name="offline_map_details_download">অফলাইন মানচিত্র ডাউনলোড করুন</string>
+    <string name="offline_map_details_created">মানচিত্র তৈরির তারিখ: %1$s</string>
     <string name="offline_map_details_size_on_phone">ফোনে আকার: %1$s</string>
     <string name="offline_map_details_size_on_server">ডাউনলোডের আকার: %1$s</string>
     <string name="offline_map_details_name">মানচিত্রের নাম: %1$s</string>

@@ -497,6 +497,7 @@
     <string name="offline_map_details_save_copy">कॉपी सहेजें (%1$s)</string>
     <string name="offline_map_details_delete">ऑफ़लाइन मानचित्र हटाएँ</string>
     <string name="offline_map_details_download">ऑफ़लाइन मानचित्र डाउनलोड करें</string>
+    <string name="offline_map_details_created">मानचित्र बनाने की तारीख: %1$s</string>
     <string name="offline_map_details_size_on_phone">फ़ोन पर आकार: %1$s</string>
     <string name="offline_map_details_size_on_server">डाउनलोड आकार: %1$s</string>
     <string name="offline_map_details_name">मानचित्र का नाम: %1$s</string>

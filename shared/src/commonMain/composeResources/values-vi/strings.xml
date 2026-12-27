@@ -399,6 +399,7 @@
     <string name="offline_map_details_save_copy">Lưu bản sao (%1$s)</string>
     <string name="offline_map_details_delete">Xóa bản đồ ngoại tuyến</string>
     <string name="offline_map_details_download">Tải xuống bản đồ ngoại tuyến</string>
+    <string name="offline_map_details_created">Ngày tạo bản đồ: %1$s</string>
     <string name="offline_map_details_size_on_phone">Dung lượng trên điện thoại: %1$s</string>
     <string name="offline_map_details_size_on_server">Dung lượng tải xuống: %1$s</string>
     <string name="offline_map_details_name">Tên bản đồ: %1$s</string>

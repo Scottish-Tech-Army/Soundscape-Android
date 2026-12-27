@@ -567,6 +567,7 @@
     <string name="offline_maps_loading_manifest">Laster liste over offlinekart</string>
     <string name="offline_map_details_delete">Slett offlinekart</string>
     <string name="offline_map_details_download">Last ned offlinekart</string>
+    <string name="offline_map_details_created">Kartet ble opprettet: %1$s</string>
     <string name="offline_map_details_size_on_phone">Størrelse på telefonen: %1$s</string>
     <string name="offline_map_details_size_on_server">Nedlastingsstørrelse: %1$s</string>
     <string name="offline_map_details_name">Kartnavn: %1$s</string>

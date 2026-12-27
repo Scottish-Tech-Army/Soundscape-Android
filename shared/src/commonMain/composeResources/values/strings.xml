@@ -1394,6 +1394,8 @@
     <string name="offline_map_details_delete">Delete offline map</string>
     <!-- Offscreen map details screen download map from cloud -->
     <string name="offline_map_details_download">Download offline map</string>
+    <!-- Offline map details screen: when this offline map was made on our server, which isn't when it was downloaded. %1$s is a date, e.g. "6 December 2026" -->
+    <string name="offline_map_details_created">Map created: %1$s</string>
     <!-- Offscreen map details screen size of map on phone, %s is size e.g. 1.3GB -->
     <string name="offline_map_details_size_on_phone">Size on phone: %1$s</string>
     <!-- Offscreen map details screen size of map on server, %s is size e.g. 1.3GB -->

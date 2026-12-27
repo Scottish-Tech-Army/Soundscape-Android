@@ -567,6 +567,7 @@
     <string name="offline_maps_loading_manifest">Φόρτωση λίστας χαρτών εκτός σύνδεσης</string>
     <string name="offline_map_details_delete">Διαγραφή χάρτη εκτός σύνδεσης</string>
     <string name="offline_map_details_download">Λήψη χάρτη εκτός σύνδεσης</string>
+    <string name="offline_map_details_created">Ημερομηνία δημιουργίας χάρτη: %1$s</string>
     <string name="offline_map_details_size_on_phone">Μέγεθος στη συσκευή: %1$s</string>
     <string name="offline_map_details_size_on_server">Μέγεθος λήψης: %1$s</string>
     <string name="offline_map_details_name">Όνομα χάρτη: %1$s</string>

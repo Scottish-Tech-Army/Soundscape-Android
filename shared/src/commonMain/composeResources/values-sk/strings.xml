@@ -1444,6 +1444,7 @@
     <string name="offline_map_details_save_copy">Uložiť kópiu (%1$s)</string>
     <string name="offline_map_details_delete">Odstrániť offline mapu</string>
     <string name="offline_map_details_download">Stiahnuť offline mapu</string>
+    <string name="offline_map_details_created">Dátum vytvorenia mapy: %1$s</string>
     <string name="offline_map_details_size_on_phone">Veľkosť v telefóne: %1$s</string>
     <string name="offline_map_details_size_on_server">Veľkosť na stiahnutie: %1$s</string>
     <string name="offline_map_details_name">Názov mapy: %1$s</string>

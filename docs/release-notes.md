@@ -40,6 +40,8 @@ These changes are in the beta and will be in the next production release.
   Soundscape.
 * **Downloaded offline maps can be passed on to other people.** Select the map on the *Offline maps*
   screen, then *Share offline map*. On Android, *Save a copy* saves the file where you choose.
+* **The details of an offline map show the date it was created**, so you can compare the map on your
+  phone with the latest one.
 * Corrections to many translations, from native speakers' reviews.
 
 ## Changes between 2.0.95 and 2.0.120

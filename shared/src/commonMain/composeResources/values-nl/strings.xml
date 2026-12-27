@@ -567,6 +567,7 @@
     <string name="offline_maps_loading_manifest">Lijst met offline kaarten laden</string>
     <string name="offline_map_details_delete">Offline kaart verwijderen</string>
     <string name="offline_map_details_download">Offline kaart downloaden</string>
+    <string name="offline_map_details_created">Kaart gemaakt op: %1$s</string>
     <string name="offline_map_details_size_on_phone">Grootte op telefoon: %1$s</string>
     <string name="offline_map_details_size_on_server">Downloadgrootte: %1$s</string>
     <string name="offline_map_details_name">Kaartnaam: %1$s</string>

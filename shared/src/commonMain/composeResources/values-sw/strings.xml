@@ -1044,6 +1044,7 @@
     <string name="offline_map_details_save_copy">Hifadhi nakala (%1$s)</string>
     <string name="offline_map_details_delete">Futa ramani ya nje ya mtandao</string>
     <string name="offline_map_details_download">Pakua ramani ya nje ya mtandao</string>
+    <string name="offline_map_details_created">Tarehe ya kuundwa kwa ramani: %1$s</string>
     <string name="offline_map_details_size_on_phone">Ukubwa kwenye simu: %1$s</string>
     <string name="offline_map_details_size_on_server">Ukubwa wa upakuaji: %1$s</string>
     <string name="offline_map_details_name">Jina la ramani: %1$s</string>

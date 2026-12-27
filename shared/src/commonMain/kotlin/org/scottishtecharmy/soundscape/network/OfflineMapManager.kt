@@ -14,8 +14,6 @@ import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
-import kotlinx.serialization.json.Json
-import kotlinx.serialization.json.jsonObject
 import okio.Path.Companion.toPath
 import org.scottishtecharmy.soundscape.geoengine.utils.pmtiles.PmTilesReader
 import org.scottishtecharmy.soundscape.geoengine.utils.polygonContainsCoordinates
@@ -30,12 +28,16 @@ import org.scottishtecharmy.soundscape.platform.currentTimeMillis
 import org.scottishtecharmy.soundscape.platform.excludeFromCloudBackup
 import org.scottishtecharmy.soundscape.platform.systemFileSystem
 import org.scottishtecharmy.soundscape.screens.home.offlinemaps.NearbyExtractsState
+import org.scottishtecharmy.soundscape.utils.buildDateFromFilename
+import org.scottishtecharmy.soundscape.utils.extractBuildDate
 import org.scottishtecharmy.soundscape.utils.findExtractPaths
 import org.scottishtecharmy.soundscape.utils.formatBytes
 import org.scottishtecharmy.soundscape.utils.hasLocalVersion
 import org.scottishtecharmy.soundscape.utils.isExtractOutdated
 import org.scottishtecharmy.soundscape.utils.isPmtilesUsable
 import org.scottishtecharmy.soundscape.utils.logicalExtractName
+import org.scottishtecharmy.soundscape.utils.parseOwnManifestEntry
+import org.scottishtecharmy.soundscape.utils.readExtractBuildDate
 import org.scottishtecharmy.soundscape.utils.readExtractSchema
 import kotlin.math.abs
 
@@ -129,7 +131,8 @@ class OfflineMapManager(
                 val baseName = path.substringAfterLast("/")
                 val logicalName = logicalExtractName(baseName)
                 val manifestEntry = manifest.entryForLogicalName(logicalName)
-                val metadata = readExtractMetadata(path) ?: manifestEntry
+                val sidecar = readExtractMetadata(path)
+                val metadata = sidecar ?: manifestEntry
                 // Validate the extract so the UI can flag a damaged download. A damaged extract
                 // (its metadata won't decompress) would crash MapLibre if used, so it is excluded
                 // from the live map (see resolveTileSourceUrl); here we surface it via the
@@ -153,6 +156,11 @@ class OfflineMapManager(
                 // its sidecar or manifest entry, which describe whatever the server had at the
                 // time.
                 props["outdated"] = isExtractOutdated(readExtractSchema(path), manifestEntry)
+                // From the file, or what was recorded when it was downloaded. Never from the
+                // current manifest entry, which can be for a later build.
+                props["build-date"] = readExtractBuildDate(path)
+                    ?: sidecar?.let { extractBuildDate(it) }
+                    ?: buildDateFromFilename(baseName)
                 // The row is only rendered when it has a size string, so a feature with no
                 // "extract-size" to format still needs an (empty) one, or a downloaded extract
                 // would silently vanish from the list.
@@ -319,14 +327,17 @@ class OfflineMapManager(
      * network at all.
      *
      * The properties that are computed locally rather than served - the localised size strings and
-     * the "usable" and "outdated" flags - are dropped, so that a stale localisation can't outlive a
+     * the "usable" and "outdated" flags and the build date - are dropped, so that a stale localisation can't outlive a
      * language change.
      */
     private fun writeExtractMetadata(pmtilesPath: String, feature: Feature) {
         try {
             val stored = feature.copyOf()
             stored.properties?.keys?.removeAll(
-                setOf("extract-size-string", "extract-size-a11y-string", "usable", "outdated")
+                setOf(
+                    "extract-size-string", "extract-size-a11y-string", "usable", "outdated",
+                    "build-date",
+                )
             )
             systemFileSystem.write("$pmtilesPath.geojson".toPath()) {
                 writeUtf8(GeoJsonParser.toJson(stored))
@@ -702,7 +713,7 @@ class OfflineMapManager(
         PmTilesReader(path.toPath()).use { reader ->
             val bounds = reader.bounds
             // Anything cut from an extract inherits its metadata, so check it's still the same area.
-            val ownEntry = parseOwnEntry(reader.readMetadata())
+            val ownEntry = parseOwnManifestEntry(reader.readMetadata())
             if (ownEntry?.entryLogicalName() != null && ownEntry.coversSameAreaAs(bounds)) {
                 return ownEntry
             }
@@ -711,14 +722,6 @@ class OfflineMapManager(
                 ?.let { return it }
         }
         return manifest.entryForLogicalName(logicalName)
-    }
-
-    private fun parseOwnEntry(metadataJson: ByteArray): Feature? = try {
-        Json.parseToJsonElement(metadataJson.decodeToString())
-            .jsonObject[EXTRACT_METADATA_KEY]
-            ?.let { GeoJsonParser.parseFeature(it.toString()) }
-    } catch (_: Exception) {
-        null
     }
 
     /**
@@ -818,11 +821,15 @@ class OfflineMapManager(
 
     /**
      * A copy of a manifest entry with the size of the file at [path]. An imported file needn't be
-     * the build that the manifest describes, so the entry's own size can be wrong for it.
+     * the build that the manifest describes, so the entry's own size can be wrong for it. If it
+     * is, then so is the entry's build date, and an empty "created" says it isn't known.
      */
     private fun Feature.withSizeOf(path: String): Feature {
         val copy = copyOf()
         val size = systemFileSystem.metadataOrNull(path.toPath())?.size ?: return copy
+        if (extractSize()?.toLong().let { it != null && it != size }) {
+            copy.properties?.put("created", "")
+        }
         copy.properties?.put("extract-size", size)
         return copy
     }
@@ -908,9 +915,6 @@ class OfflineMapManager(
         const val MAX_DOWNLOAD_ATTEMPTS = 10
         const val MANIFEST_ATTEMPTS = 4
         const val MANIFEST_RETRY_DELAY_MS = 500L
-
-        /** Where step2-generate-extracts-from-geojson.py puts an extract's own manifest entry. */
-        const val EXTRACT_METADATA_KEY = "soundscape:extract"
 
         /**
          * How far apart the edges of the same extract's area can be in different map builds. The

@@ -567,6 +567,7 @@
     <string name="offline_maps_loading_manifest">Sæki lista yfir ónettengd kort</string>
     <string name="offline_map_details_delete">Eyða niðurhlaðnu korti</string>
     <string name="offline_map_details_download">Hlaða niður korti</string>
+    <string name="offline_map_details_created">Kort búið til: %1$s</string>
     <string name="offline_map_details_size_on_phone">Stærð í símanum: %1$s</string>
     <string name="offline_map_details_size_on_server">Stærð niðurhals: %1$s</string>
     <string name="offline_map_details_name">Nafn korts: %1$s</string>

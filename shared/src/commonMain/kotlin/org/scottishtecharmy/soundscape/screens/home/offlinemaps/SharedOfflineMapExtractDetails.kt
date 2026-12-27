@@ -12,6 +12,7 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.CloudDownload
 import androidx.compose.material.icons.filled.Delete
 import androidx.compose.material.icons.filled.Download
+import androidx.compose.material.icons.filled.Event
 import androidx.compose.material.icons.filled.Map
 import androidx.compose.material.icons.filled.Save
 import androidx.compose.material.icons.filled.SdStorage
@@ -30,12 +31,14 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.text.intl.Locale
 import org.jetbrains.compose.resources.stringResource
 import org.maplibre.spatialk.geojson.Position
 import org.scottishtecharmy.soundscape.geojsonparser.geojson.Feature
 import org.scottishtecharmy.soundscape.geojsonparser.geojson.LngLatAlt
 import org.scottishtecharmy.soundscape.geojsonparser.geojson.MultiPolygon
 import org.scottishtecharmy.soundscape.geojsonparser.geojson.Polygon
+import org.scottishtecharmy.soundscape.platform.formatLongDate
 import org.scottishtecharmy.soundscape.preferences.PreferenceDefaults
 import org.scottishtecharmy.soundscape.preferences.PreferenceKeys
 import org.scottishtecharmy.soundscape.preferences.PreferencesProvider
@@ -43,6 +46,7 @@ import org.scottishtecharmy.soundscape.preferences.rememberBooleanPreference
 import org.scottishtecharmy.soundscape.resources.Res
 import org.scottishtecharmy.soundscape.resources.offline_map_details_alternate_city_list
 import org.scottishtecharmy.soundscape.resources.offline_map_details_city_list
+import org.scottishtecharmy.soundscape.resources.offline_map_details_created
 import org.scottishtecharmy.soundscape.resources.offline_map_details_delete
 import org.scottishtecharmy.soundscape.resources.offline_map_details_download
 import org.scottishtecharmy.soundscape.resources.offline_map_details_name
@@ -54,6 +58,7 @@ import org.scottishtecharmy.soundscape.resources.offline_map_details_update
 import org.scottishtecharmy.soundscape.screens.home.home.PlatformMapContainer
 import org.scottishtecharmy.soundscape.screens.markers_routes.components.IconWithTextButton
 import org.scottishtecharmy.soundscape.ui.theme.spacing
+import org.scottishtecharmy.soundscape.utils.extractBuildDate
 
 @Composable
 fun SharedOfflineMapExtractDetails(
@@ -262,6 +267,29 @@ private fun MapExtractTextsSection(
                     style = MaterialTheme.typography.bodyMedium,
                     color = MaterialTheme.colorScheme.onSurface,
                     modifier = Modifier.semantics { contentDescription = sizeStringA11y },
+                )
+            }
+        }
+        // For a map that isn't downloaded, the date of the one the server has.
+        val buildDate = remember(extract, local) {
+            if (local) extract.properties?.get("build-date") as? Long else extractBuildDate(extract)
+        }
+        if (buildDate != null) {
+            val languageTag = Locale.current.toLanguageTag()
+            val date = remember(buildDate, languageTag) { formatLongDate(buildDate, languageTag) }
+            Row(
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(spacing.small),
+            ) {
+                Icon(
+                    imageVector = Icons.Filled.Event,
+                    contentDescription = null,
+                    tint = MaterialTheme.colorScheme.onSurface,
+                )
+                Text(
+                    text = stringResource(Res.string.offline_map_details_created, date),
+                    style = MaterialTheme.typography.bodyMedium,
+                    color = MaterialTheme.colorScheme.onSurface,
                 )
             }
         }
