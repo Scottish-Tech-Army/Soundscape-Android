@@ -34,6 +34,12 @@ Many countries end up as `MultiPolygon` - the UK is currently two `Polygon`, one
 ### step2-generate-extracts-from-geojson.py
 Once we're happy with GeoJSON we pass it in to this script which creates the extracts themselves. Each extract is a standalone `.pmtiles` file that can be downloaded and used directly by the app. It also outputs a GeoJSON file which is the input GeoJSON file with the addition of properties for each `Feature` which contain the size of the extract, its filename and its schema version (see [Schema version](#schema-version)). This is so the app can allow for informed selection of different extracts. With only country extracts being generated, most users will only have a single extract that includes their location, but if we add smaller city extracts then the number to choose from will increase.
 
+The script also writes each extract's manifest entry, without the size, into the extract's own metadata as `soundscape:extract`, using `pmtiles edit`. It is how the app identifies an extract that was passed on as a file (see [Importing an extract from a file](#importing-an-extract-from-a-file)). Running the script again on extracts which don't have it adds it without cutting them again. To see it:
+
+```
+pmtiles show <file>.pmtiles --metadata | jq '."soundscape:extract".properties'
+```
+
 ## Serving up the extracts
 The extracts are all going to be made available from R2 on Cloudflare. This is by far the most cost effective way to serve up large files. The cost is for storage only (~1.5 cents per GB) with no charge for the bandwidth used downloading the files. There is a very small charge for each download, but there is a large number of free downloads (millions!) and so we should never hit that limit. 
 
@@ -58,10 +64,43 @@ magic bytes, not by MIME type, because those apps send it as `application/octet-
 `OfflineMapManager.importExtract` follows the same steps as a download. It copies the file to a
 `.downloading` temp file, checks it with `isPmtilesUsable`, moves it to
 `<logical name>.v<timestamp>.pmtiles`, writes the sidecar and deletes other versions. The logical
-name comes from the file's name (`importedExtractName` drops the " (1)" that messaging apps add),
-so importing `20261201-1354-glasgow-gb.pmtiles` replaces a downloaded Glasgow. The sidecar is the
-manifest entry when the manifest is loaded and has that name. Otherwise it is built from the
-file's header bounds, with the logical name as its name.
+name decides what the import replaces, so importing Glasgow replaces a downloaded Glasgow.
+
+The file's name can't be relied on: WhatsApp sends a map as `DOC-20261227-WA0000.bin`. So
+`identifyExtract` looks for the extract's manifest entry in this order:
+
+1. The entry in the file's own metadata, `soundscape:extract`, which step 2 writes. It works with no
+   manifest. It is ignored if the file's header bounds are for a different area, because
+   `pmtiles extract` copies the metadata into anything that is cut from an extract.
+2. The entry in the manifest whose area has the same bounds, for extracts generated before that.
+3. The entry in the manifest with the file's name (`importedExtractName` drops the " (1)" that
+   messaging apps add).
+
+The entry is what's written to the sidecar. When there isn't one, the sidecar is built from the file's
+header bounds and its name, and the next time the manifest loads `completeImportedMetadata` tries
+again, renaming the file if it had the wrong name.
+
+On iOS, opening a `.pmtiles` file from Files, AirDrop or a messaging app imports it too:
+`project.yml` declares the type, and `IntentBridge` passes the file to `IosOfflineMapImporter`. A
+file in the app's own Inbox is moved into place. Files opens the user's own file where it is, so
+that one is copied, never moved; on the phone's own storage the copy is an APFS clone, which takes
+no extra space.
+
+### Sharing a downloaded extract
+The details of a downloaded map have *Share offline map*, and on Android *Save a copy* as well.
+Neither is offered for a damaged map. Extracts are large, so sharing never makes a copy first:
+
+- **Android** (`AndroidOfflineMapExporter`) shares a `FileProvider` URI for the app's own file.
+  `file_paths.xml` has a `root-path` for `storage/`, because an extract can be on an SD card and
+  `external-files-path` only covers the phone's own storage. *Save a copy* opens the system's
+  "save to" screen and copies the file there, as Android's share sheet often can't save a file.
+- **iOS** (`IosOfflineMapSharer`) shares a hard link to the app's own file, and deletes the link
+  when the share sheet finishes. The share sheet has *Save to Files*, so there is no separate
+  button.
+
+Both give the file its logical name (`glasgow-gb.pmtiles`), without the local timestamp.
+`OfflineMapManager.exportExtract` runs *Save a copy* as the manager's download job, so it shows
+progress, can be cancelled, and can't overlap a download, import or update.
 
 ## Map updates
 Whenever we rebuild the planet wide map we should regenerate all of the extracts. Users don't have to download new extracts just because the OpenStreetMap data is fresher. However, when we add data to the maps that new app features rely on, users need new offline maps for those features to work, and the app tells them so.

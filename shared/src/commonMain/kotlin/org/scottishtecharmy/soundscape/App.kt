@@ -89,7 +89,11 @@ data class AppCallbacks(
     val onOfflineMapsCancelDownload: () -> Unit = {},
     // Install an offline map from a file the user picks. Null hides the button.
     val onOfflineMapsImport: (() -> Unit)? = null,
-    val onOfflineMapsImportResultShown: () -> Unit = {},
+    // Pass a downloaded offline map on: through the share sheet, or by saving a copy of it where
+    // the user chooses. Null hides the button.
+    val onOfflineMapsShare: ((Feature) -> Unit)? = null,
+    val onOfflineMapsSaveCopy: ((Feature) -> Unit)? = null,
+    val onOfflineMapsFileResultShown: () -> Unit = {},
     // Home-screen extras
     val onSleep: () -> Unit = {},
     val onWakeUp: () -> Unit = {},
@@ -180,7 +184,7 @@ data class AppFlows(
     val offlineMapsDownloaded: StateFlow<List<String>>? = null,
     val offlineMapsDownloadedFc: StateFlow<org.scottishtecharmy.soundscape.geojsonparser.geojson.FeatureCollection>? = null,
     val offlineMapsDownloadState: StateFlow<DownloadStateCommon>? = null,
-    val offlineMapsImportResult: StateFlow<org.scottishtecharmy.soundscape.network.ExtractImportResult?>? = null,
+    val offlineMapsFileResult: StateFlow<org.scottishtecharmy.soundscape.network.ExtractFileResult?>? = null,
     val beaconTypes: List<String> = emptyList(),
     // Home-screen extras
     val audioTourRunning: StateFlow<Boolean>? = null,

@@ -234,6 +234,11 @@
     <string name="offline_maps_import_done">Peta offline %1$s telah diimpor</string>
     <string name="offline_maps_import_not_a_map">File itu bukan peta offline Soundscape, atau file itu rusak.</string>
     <string name="offline_maps_import_failed">Peta offline tidak dapat diimpor. Pastikan ponsel memiliki cukup ruang kosong.</string>
+    <string name="offline_maps_exporting">Menyimpan salinan peta offline %1$s</string>
+    <string name="offline_maps_export_done">Salinan peta offline %1$s telah disimpan</string>
+    <string name="offline_maps_export_failed">Salinan tidak dapat disimpan. Pastikan ada cukup ruang kosong di tempat Anda menyimpannya.</string>
+    <string name="offline_map_details_share">Bagikan peta offline</string>
+    <string name="offline_map_details_save_copy">Simpan salinan (%1$s)</string>
     <string name="offline_map_details_delete">Hapus peta offline</string>
     <string name="offline_map_details_download">Unduh peta offline</string>
     <string name="offline_map_details_size_on_phone">Ukuran di ponsel: %1$s</string>
@@ -1223,6 +1228,7 @@ Silakan terus laporkan masalah apa pun, sekecil apa pun itu, melalui “Hubungi 
     <string name="help_offline_limitations_heading">Mengunduh peta offline</string>
     <string name="help_offline_limitations_description">1. Buka menu dan pilih *Peta offline*.\n\n2. Pilih peta dari *Peta offline di sekitar*.\n\n3. Pilih *Unduh peta offline*.\n\nUkuran peta bisa besar, jadi gunakan Wi-Fi jika bisa.</string>
     <string name="help_offline_import_description">Jika Anda tidak dapat mengunduh peta offline, orang yang bisa dapat mengirimkan file petanya kepada Anda, misalnya lewat aplikasi pesan. Untuk memasangnya, buka *Peta offline*, pilih *Impor peta offline dari file*, lalu pilih filenya.</string>
+    <string name="help_offline_share_description">Untuk memberikan peta yang sudah diunduh kepada orang lain, buka *Peta offline*, pilih petanya, lalu pilih *Bagikan peta offline*. File peta sering kali terlalu besar untuk email, tetapi dapat dikirim lewat banyak aplikasi pesan atau langsung ke ponsel di dekat Anda. Di ponsel Android, *Simpan salinan* menyimpan file di tempat yang Anda pilih, misalnya drive USB.</string>
     <string name="help_offline_troubleshooting_heading">Tanpa peta offline</string>
     <string name="help_offline_troubleshooting_description">Pemberitahuan mungkin masih berfungsi di tempat yang baru-baru ini Anda kunjungi, karena ponsel menyimpan sebagian data peta untuk sementara. Pencarian hanya menemukan penanda Anda. Semuanya kembali normal saat ponsel Anda kembali online.</string>
     <string name="help_orient_page_title">Di Sekitar Saya</string>

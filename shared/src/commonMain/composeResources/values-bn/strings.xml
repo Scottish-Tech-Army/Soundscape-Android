@@ -392,6 +392,11 @@
     <string name="offline_maps_import_done">অফলাইন মানচিত্র %1$s ইম্পোর্ট করা হয়েছে</string>
     <string name="offline_maps_import_not_a_map">এই ফাইলটি Soundscape অফলাইন মানচিত্র নয়, অথবা এটি ক্ষতিগ্রস্ত।</string>
     <string name="offline_maps_import_failed">অফলাইন মানচিত্র ইম্পোর্ট করা যায়নি। ফোনে যথেষ্ট খালি জায়গা আছে কিনা দেখুন।</string>
+    <string name="offline_maps_exporting">অফলাইন মানচিত্র %1$s-এর একটি কপি সংরক্ষণ করা হচ্ছে</string>
+    <string name="offline_maps_export_done">অফলাইন মানচিত্র %1$s-এর কপি সংরক্ষণ করা হয়েছে</string>
+    <string name="offline_maps_export_failed">কপিটি সংরক্ষণ করা যায়নি। যেখানে সংরক্ষণ করছেন সেখানে যথেষ্ট খালি জায়গা আছে কিনা দেখুন।</string>
+    <string name="offline_map_details_share">অফলাইন মানচিত্র শেয়ার করুন</string>
+    <string name="offline_map_details_save_copy">একটি কপি সংরক্ষণ করুন (%1$s)</string>
     <string name="offline_map_details_delete">অফলাইন মানচিত্র মুছুন</string>
     <string name="offline_map_details_download">অফলাইন মানচিত্র ডাউনলোড করুন</string>
     <string name="offline_map_details_size_on_phone">ফোনে আকার: %1$s</string>
@@ -839,6 +844,7 @@
     <string name="help_offline_limitations_heading">অফলাইন মানচিত্র ডাউনলোড করা</string>
     <string name="help_offline_limitations_description">1. মেনু খুলুন এবং *অফলাইন মানচিত্র* নির্বাচন করুন।\n\n2. *কাছাকাছি অফলাইন মানচিত্র* থেকে একটি মানচিত্র নির্বাচন করুন।\n\n3. *অফলাইন মানচিত্র ডাউনলোড করুন* নির্বাচন করুন।\n\nমানচিত্র বড় হতে পারে, তাই সম্ভব হলে Wi-Fi ব্যবহার করুন।</string>
     <string name="help_offline_import_description">আপনি অফলাইন মানচিত্র ডাউনলোড করতে না পারলে, যিনি পারেন তিনি আপনাকে মানচিত্রের ফাইলটি পাঠাতে পারেন, যেমন কোনো মেসেজিং অ্যাপে। এটি ইনস্টল করতে *অফলাইন মানচিত্র* খুলুন, *ফাইল থেকে অফলাইন মানচিত্র ইম্পোর্ট করুন* নির্বাচন করুন এবং ফাইলটি বেছে নিন।</string>
+    <string name="help_offline_share_description">ডাউনলোড করা মানচিত্র অন্য কাউকে দিতে *অফলাইন মানচিত্র* খুলুন, মানচিত্রটি নির্বাচন করুন, তারপর *অফলাইন মানচিত্র শেয়ার করুন* নির্বাচন করুন। মানচিত্রের ফাইল প্রায়ই ইমেইলের জন্য বেশি বড় হয়, তবে অনেক মেসেজিং অ্যাপে বা সরাসরি কাছের কোনো ফোনে পাঠানো যায়। Android ফোনে *একটি কপি সংরক্ষণ করুন* ফাইলটি আপনার বেছে নেওয়া জায়গায় সংরক্ষণ করে, যেমন USB ড্রাইভে।</string>
     <string name="help_offline_troubleshooting_heading">অফলাইন মানচিত্র ছাড়া</string>
     <string name="help_offline_troubleshooting_description">আপনি সম্প্রতি যেসব জায়গায় গেছেন সেখানে কলআউট তখনও কাজ করতে পারে, কারণ আপনার ফোন কিছু মানচিত্রের ডেটা কিছুক্ষণ রেখে দেয়। অনুসন্ধানে শুধু আপনার মার্কারগুলো পাওয়া যায়। ফোন আবার অনলাইন হলে সবকিছু স্বাভাবিক হয়ে যায়।</string>
     <string name="help_orient_page_title">আমার চারপাশ</string>

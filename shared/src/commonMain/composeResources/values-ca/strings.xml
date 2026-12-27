@@ -425,6 +425,7 @@
     <string name="help_offline_limitations_heading">Descarregar un mapa fora de línia</string>
     <string name="help_offline_limitations_description">1. Obre el menú i selecciona *Mapes fora de línia*.\n\n2. Selecciona un mapa a *Mapes fora de línia propers*.\n\n3. Selecciona *Descarrega el mapa fora de línia*.\n\nEls mapes poden ocupar molt, així que fes servir Wi-Fi si pots.</string>
     <string name="help_offline_import_description">Si no pots descarregar un mapa fora de línia, algú que sí que pugui te'n pot enviar el fitxer, per exemple en una aplicació de missatgeria. Per instal·lar-lo, obre *Mapes fora de línia*, selecciona *Importa un mapa fora de línia des d'un fitxer* i tria el fitxer.</string>
+    <string name="help_offline_share_description">Per passar un mapa descarregat a una altra persona, obre *Mapes fora de línia*, selecciona el mapa i després selecciona *Comparteix el mapa fora de línia*. Els fitxers de mapes sovint són massa grans per enviar-los per correu electrònic, però es poden enviar en moltes aplicacions de missatgeria o directament a un telèfon proper. Als telèfons Android, *Desa una còpia* desa el fitxer on triïs, per exemple en una memòria USB.</string>
     <string name="help_offline_troubleshooting_heading">Sense un mapa fora de línia</string>
     <string name="help_offline_troubleshooting_description">Els avisos de veu poden continuar funcionant als llocs que has visitat fa poc, perquè el telèfon conserva algunes dades del mapa durant un temps. La cerca només troba els teus marcadors. Tot torna a la normalitat quan el telèfon torna a tenir connexió.</string>
     <string name="help_orient_page_title">Al meu voltant</string>
@@ -653,6 +654,11 @@
     <string name="offline_maps_import_done">S'ha importat el mapa fora de línia %1$s</string>
     <string name="offline_maps_import_not_a_map">Aquest fitxer no és un mapa fora de línia de Soundscape, o està malmès.</string>
     <string name="offline_maps_import_failed">No s'ha pogut importar el mapa fora de línia. Comprova que el telèfon tingui prou espai lliure.</string>
+    <string name="offline_maps_exporting">S'està desant una còpia del mapa fora de línia %1$s</string>
+    <string name="offline_maps_export_done">S'ha desat una còpia del mapa fora de línia %1$s</string>
+    <string name="offline_maps_export_failed">No s'ha pogut desar la còpia. Comprova que hi hagi prou espai lliure al lloc on la deses.</string>
+    <string name="offline_map_details_share">Comparteix el mapa fora de línia</string>
+    <string name="offline_map_details_save_copy">Desa una còpia (%1$s)</string>
     <string name="offline_map_details_delete">Suprimeix el mapa fora de línia</string>
     <string name="offline_map_details_download">Descarrega el mapa fora de línia</string>
     <string name="offline_map_details_size_on_phone">Mida al telèfon: %1$s</string>

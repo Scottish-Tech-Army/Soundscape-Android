@@ -468,6 +468,7 @@
     <string name="help_offline_limitations_heading">ਆਫ਼ਲਾਈਨ ਨਕਸ਼ਾ ਡਾਊਨਲੋਡ ਕਰਨਾ</string>
     <string name="help_offline_limitations_description">1. ਮੀਨੂ ਖੋਲ੍ਹੋ ਅਤੇ *ਆਫ਼ਲਾਈਨ ਨਕਸ਼ੇ* ਚੁਣੋ।\n\n2. *ਨੇੜਲੇ ਆਫ਼ਲਾਈਨ ਨਕਸ਼ੇ* ਵਿੱਚੋਂ ਇੱਕ ਨਕਸ਼ਾ ਚੁਣੋ।\n\n3. *ਆਫ਼ਲਾਈਨ ਨਕਸ਼ਾ ਡਾਊਨਲੋਡ ਕਰੋ* ਚੁਣੋ।\n\nਨਕਸ਼ੇ ਵੱਡੇ ਹੋ ਸਕਦੇ ਹਨ, ਇਸ ਲਈ ਹੋ ਸਕੇ ਤਾਂ Wi-Fi ਵਰਤੋ।</string>
     <string name="help_offline_import_description">ਜੇ ਤੁਸੀਂ ਆਫ਼ਲਾਈਨ ਨਕਸ਼ਾ ਡਾਊਨਲੋਡ ਨਹੀਂ ਕਰ ਸਕਦੇ, ਤਾਂ ਜੋ ਕਰ ਸਕਦਾ ਹੈ ਉਹ ਤੁਹਾਨੂੰ ਨਕਸ਼ੇ ਦੀ ਫ਼ਾਈਲ ਭੇਜ ਸਕਦਾ ਹੈ, ਜਿਵੇਂ ਕਿਸੇ ਮੈਸੇਜਿੰਗ ਐਪ ਵਿੱਚ। ਇਸਨੂੰ ਇੰਸਟਾਲ ਕਰਨ ਲਈ *ਆਫ਼ਲਾਈਨ ਨਕਸ਼ੇ* ਖੋਲ੍ਹੋ, *ਫ਼ਾਈਲ ਤੋਂ ਆਫ਼ਲਾਈਨ ਨਕਸ਼ਾ ਇੰਪੋਰਟ ਕਰੋ* ਚੁਣੋ ਅਤੇ ਫ਼ਾਈਲ ਚੁਣੋ।</string>
+    <string name="help_offline_share_description">ਡਾਊਨਲੋਡ ਕੀਤਾ ਨਕਸ਼ਾ ਕਿਸੇ ਹੋਰ ਨੂੰ ਦੇਣ ਲਈ *ਆਫ਼ਲਾਈਨ ਨਕਸ਼ੇ* ਖੋਲ੍ਹੋ, ਨਕਸ਼ਾ ਚੁਣੋ, ਫਿਰ *ਆਫ਼ਲਾਈਨ ਨਕਸ਼ਾ ਸਾਂਝਾ ਕਰੋ* ਚੁਣੋ। ਨਕਸ਼ੇ ਦੀਆਂ ਫ਼ਾਈਲਾਂ ਅਕਸਰ ਈਮੇਲ ਲਈ ਬਹੁਤ ਵੱਡੀਆਂ ਹੁੰਦੀਆਂ ਹਨ, ਪਰ ਕਈ ਮੈਸੇਜਿੰਗ ਐਪਾਂ ਵਿੱਚ ਜਾਂ ਸਿੱਧੇ ਨੇੜਲੇ ਫ਼ੋਨ 'ਤੇ ਭੇਜੀਆਂ ਜਾ ਸਕਦੀਆਂ ਹਨ। Android ਫ਼ੋਨਾਂ 'ਤੇ *ਕਾਪੀ ਸੇਵ ਕਰੋ* ਫ਼ਾਈਲ ਨੂੰ ਤੁਹਾਡੀ ਚੁਣੀ ਥਾਂ 'ਤੇ ਸੇਵ ਕਰਦਾ ਹੈ, ਜਿਵੇਂ USB ਡਰਾਈਵ ਵਿੱਚ।</string>
     <string name="help_offline_troubleshooting_heading">ਆਫ਼ਲਾਈਨ ਨਕਸ਼ੇ ਤੋਂ ਬਿਨਾਂ</string>
     <string name="help_offline_troubleshooting_description">ਜਿਨ੍ਹਾਂ ਥਾਵਾਂ 'ਤੇ ਤੁਸੀਂ ਹਾਲ ਹੀ ਵਿੱਚ ਗਏ ਸੀ, ਉੱਥੇ ਘੋਸ਼ਣਾਵਾਂ ਅਜੇ ਵੀ ਕੰਮ ਕਰ ਸਕਦੀਆਂ ਹਨ, ਕਿਉਂਕਿ ਤੁਹਾਡਾ ਫ਼ੋਨ ਨਕਸ਼ੇ ਦਾ ਕੁਝ ਡਾਟਾ ਕੁਝ ਸਮੇਂ ਲਈ ਰੱਖਦਾ ਹੈ। ਖੋਜ ਵਿੱਚ ਸਿਰਫ਼ ਤੁਹਾਡੇ ਮਾਰਕਰ ਮਿਲਦੇ ਹਨ। ਫ਼ੋਨ ਦੇ ਮੁੜ ਆਨਲਾਈਨ ਹੋਣ 'ਤੇ ਸਭ ਕੁਝ ਆਮ ਵਾਂਗ ਹੋ ਜਾਂਦਾ ਹੈ।</string>
     <string name="help_orient_page_title">ਮੇਰੇ ਆਲੇ-ਦੁਆਲੇ</string>
@@ -713,6 +714,11 @@
     <string name="offline_maps_import_done">ਆਫ਼ਲਾਈਨ ਨਕਸ਼ਾ %1$s ਇੰਪੋਰਟ ਹੋ ਗਿਆ</string>
     <string name="offline_maps_import_not_a_map">ਇਹ ਫ਼ਾਈਲ Soundscape ਦਾ ਆਫ਼ਲਾਈਨ ਨਕਸ਼ਾ ਨਹੀਂ ਹੈ, ਜਾਂ ਇਹ ਖਰਾਬ ਹੈ।</string>
     <string name="offline_maps_import_failed">ਆਫ਼ਲਾਈਨ ਨਕਸ਼ਾ ਇੰਪੋਰਟ ਨਹੀਂ ਹੋ ਸਕਿਆ। ਦੇਖੋ ਕਿ ਫ਼ੋਨ ਵਿੱਚ ਕਾਫ਼ੀ ਖਾਲੀ ਥਾਂ ਹੈ।</string>
+    <string name="offline_maps_exporting">ਆਫ਼ਲਾਈਨ ਨਕਸ਼ੇ %1$s ਦੀ ਕਾਪੀ ਸੇਵ ਹੋ ਰਹੀ ਹੈ</string>
+    <string name="offline_maps_export_done">ਆਫ਼ਲਾਈਨ ਨਕਸ਼ੇ %1$s ਦੀ ਕਾਪੀ ਸੇਵ ਹੋ ਗਈ</string>
+    <string name="offline_maps_export_failed">ਕਾਪੀ ਸੇਵ ਨਹੀਂ ਹੋ ਸਕੀ। ਦੇਖੋ ਕਿ ਜਿੱਥੇ ਤੁਸੀਂ ਇਸਨੂੰ ਸੇਵ ਕਰ ਰਹੇ ਹੋ ਉੱਥੇ ਕਾਫ਼ੀ ਖਾਲੀ ਥਾਂ ਹੈ।</string>
+    <string name="offline_map_details_share">ਆਫ਼ਲਾਈਨ ਨਕਸ਼ਾ ਸਾਂਝਾ ਕਰੋ</string>
+    <string name="offline_map_details_save_copy">ਕਾਪੀ ਸੇਵ ਕਰੋ (%1$s)</string>
     <string name="offline_map_details_delete">ਆਫ਼ਲਾਈਨ ਨਕਸ਼ਾ ਮਿਟਾਓ</string>
     <string name="offline_map_details_download">ਆਫ਼ਲਾਈਨ ਨਕਸ਼ਾ ਡਾਊਨਲੋਡ ਕਰੋ</string>
     <string name="offline_map_details_size_on_phone">ਫ਼ੋਨ 'ਤੇ ਆਕਾਰ: %1$s</string>

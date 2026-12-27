@@ -9,4 +9,10 @@
     <files-path
         path="export/"
         name="export" />
+    <!-- Offline maps, shared from where they are rather than copied first. A map can be on an SD
+         card, and external-files-path only covers the phone's own storage, so this covers every
+         volume. Only the files that the app makes a URI for, and grants, can be read. -->
+    <root-path
+        path="storage/"
+        name="offline_maps" />
 </paths>

@@ -230,6 +230,7 @@
     <string name="help_offline_limitations_heading">オフラインマップをダウンロードする</string>
     <string name="help_offline_limitations_description">1. メニューを開いて *オフラインマップ* を選択します。\n\n2. *近くのオフラインマップ* から地図を選択します。\n\n3. *オフラインマップをダウンロードする* を選択します。\n\n地図は大きいことがあるので、できれば Wi-Fi を使ってください。</string>
     <string name="help_offline_import_description">オフラインマップをダウンロードできない場合は、ダウンロードできる人にマップのファイルを送ってもらうことができます（メッセージアプリなど）。インストールするには、*オフラインマップ* を開いて *ファイルからオフラインマップをインポート* を選択し、ファイルを選びます。</string>
+    <string name="help_offline_share_description">ダウンロードしたマップをほかの人に渡すには、*オフラインマップ* を開いてマップを選択し、*オフラインマップを共有する* を選択します。マップのファイルはメールで送るには大きすぎることが多いですが、多くのメッセージアプリで送ったり、近くの電話に直接送ったりできます。Android の電話では、*コピーを保存* を使うと、USB ドライブなど、選んだ場所にファイルを保存できます。</string>
     <string name="help_offline_troubleshooting_heading">オフラインマップがない場合</string>
     <string name="help_offline_troubleshooting_description">最近訪れた場所では、コールアウトが引き続き動作することがあります。スマートフォンが一部の地図データをしばらく保持しているためです。検索で見つかるのは自分のマーカーだけです。スマートフォンがオンラインに戻ると、すべて元どおりになります。</string>
     <string name="help_orient_page_title">周辺</string>
@@ -587,6 +588,11 @@
     <string name="offline_maps_import_done">オフラインマップ「%1$s」をインポートしました</string>
     <string name="offline_maps_import_not_a_map">このファイルは Soundscape のオフラインマップではないか、破損しています。</string>
     <string name="offline_maps_import_failed">オフラインマップをインポートできませんでした。電話の空き容量が十分にあるか確認してください。</string>
+    <string name="offline_maps_exporting">オフラインマップ「%1$s」のコピーを保存しています</string>
+    <string name="offline_maps_export_done">オフラインマップ「%1$s」のコピーを保存しました</string>
+    <string name="offline_maps_export_failed">コピーを保存できませんでした。保存先の空き容量が十分にあるか確認してください。</string>
+    <string name="offline_map_details_share">オフラインマップを共有する</string>
+    <string name="offline_map_details_save_copy">コピーを保存（%1$s）</string>
     <string name="settings_reset_button">設定をデフォルトに戻す</string>
     <string name="settings_reset_button_hint">設定をデフォルトに戻し、アプリを再起動します。</string>
     <string name="settings_reset_dialog_title">よろしいですか?</string>

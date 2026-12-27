@@ -226,12 +226,15 @@ internal object PmTilesFixture {
      *   resulting file's size for "pick the largest extract" tests.
      * @param bounds west, south, east and north in degrees, for the header.
      * @param schema the "soundscape:schema" to put in the metadata, or null for none.
+     * @param extract the "soundscape:extract" manifest entry to put in the metadata, as JSON, or
+     *   null for none.
      */
     fun build(
         hasTileEntry: Boolean,
         paddingSize: Int = 0,
         bounds: List<Double> = listOf(0.0, 0.0, 0.0, 0.0),
         schema: Int? = null,
+        extract: String? = null,
     ): ByteArray {
         val tileData = ByteArray(4 + paddingSize) { (it % 251).toByte() }
 
@@ -247,7 +250,10 @@ internal object PmTilesFixture {
         }
 
         val jsonMetadata =
-            (if (schema != null) """{"soundscape:schema":"$schema"}""" else "{}").encodeToByteArray()
+            listOfNotNull(
+                schema?.let { "\"soundscape:schema\":\"$it\"" },
+                extract?.let { "\"soundscape:extract\":$it" },
+            ).joinToString(",", "{", "}").encodeToByteArray()
 
         val rootDirOffset = HEADER_LENGTH.toLong()
         val rootDirLength = rootDir.size.toLong()

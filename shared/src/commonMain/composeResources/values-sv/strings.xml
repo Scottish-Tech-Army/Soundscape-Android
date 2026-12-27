@@ -234,6 +234,7 @@
     <string name="help_offline_limitations_heading">Ladda ned en offlinekarta</string>
     <string name="help_offline_limitations_description">1. Öppna menyn och välj *Offlinekartor*.\n\n2. Välj en karta under *Offlinekartor i närheten*.\n\n3. Välj *Ladda ned offlinekarta*.\n\nKartor kan vara stora, så använd wifi om du kan.</string>
     <string name="help_offline_import_description">Om du inte kan ladda ned en offlinekarta kan någon som kan skicka kartfilen till dig, till exempel i en meddelandeapp. Installera den genom att öppna *Offlinekartor*, välja *Importera offlinekarta från fil* och välja filen.</string>
+    <string name="help_offline_share_description">Om du vill ge en nedladdad karta till någon annan öppnar du *Offlinekartor*, väljer kartan och väljer sedan *Dela offlinekarta*. Kartfiler är ofta för stora för e-post, men kan skickas i många meddelandeappar eller direkt till en telefon i närheten. På Android-telefoner sparar *Spara en kopia* filen där du väljer, till exempel på ett USB-minne.</string>
     <string name="help_offline_troubleshooting_heading">Utan offlinekarta</string>
     <string name="help_offline_troubleshooting_description">Informationsljud kan fortfarande fungera på platser du nyligen har besökt, eftersom telefonen sparar en del kartdata en tid. Sökningen hittar bara dina platsmarkörer. Allt blir som vanligt när telefonen är online igen.</string>
     <string name="help_orient_page_title">Omkring mig</string>
@@ -591,6 +592,11 @@
     <string name="offline_maps_import_done">Offlinekartan %1$s har importerats</string>
     <string name="offline_maps_import_not_a_map">Filen är inte en offlinekarta för Soundscape, eller så är den skadad.</string>
     <string name="offline_maps_import_failed">Det gick inte att importera offlinekartan. Kontrollera att telefonen har tillräckligt med ledigt utrymme.</string>
+    <string name="offline_maps_exporting">Sparar en kopia av offlinekartan %1$s</string>
+    <string name="offline_maps_export_done">Kopian av offlinekartan %1$s har sparats</string>
+    <string name="offline_maps_export_failed">Det gick inte att spara kopian. Kontrollera att det finns tillräckligt med ledigt utrymme där du sparar den.</string>
+    <string name="offline_map_details_share">Dela offlinekarta</string>
+    <string name="offline_map_details_save_copy">Spara en kopia (%1$s)</string>
     <string name="settings_reset_button">Återställ inställningarna till standard</string>
     <string name="settings_reset_button_hint">återställa inställningarna till standardvärden och sedan starta om appen.</string>
     <string name="settings_reset_dialog_title">Är du säker?</string>

@@ -48,7 +48,7 @@ import org.jetbrains.compose.resources.stringResource
 import org.scottishtecharmy.soundscape.geojsonparser.geojson.Feature
 import org.scottishtecharmy.soundscape.i18n.resolveGrammarMarkers
 import org.scottishtecharmy.soundscape.network.DownloadStateCommon
-import org.scottishtecharmy.soundscape.network.ExtractImportResult
+import org.scottishtecharmy.soundscape.network.ExtractFileResult
 import org.scottishtecharmy.soundscape.resources.Res
 import org.scottishtecharmy.soundscape.resources.general_alert_cancel
 import org.scottishtecharmy.soundscape.resources.offline_map_details_title
@@ -57,6 +57,9 @@ import org.scottishtecharmy.soundscape.resources.offline_maps_caching
 import org.scottishtecharmy.soundscape.resources.offline_maps_downloading
 import org.scottishtecharmy.soundscape.resources.offline_maps_extract_damaged
 import org.scottishtecharmy.soundscape.resources.offline_maps_extract_outdated
+import org.scottishtecharmy.soundscape.resources.offline_maps_export_done
+import org.scottishtecharmy.soundscape.resources.offline_maps_export_failed
+import org.scottishtecharmy.soundscape.resources.offline_maps_exporting
 import org.scottishtecharmy.soundscape.resources.offline_maps_import
 import org.scottishtecharmy.soundscape.resources.offline_maps_import_done
 import org.scottishtecharmy.soundscape.resources.offline_maps_import_failed
@@ -74,6 +77,7 @@ import org.scottishtecharmy.soundscape.screens.talkbackHidden
 import org.scottishtecharmy.soundscape.screens.talkbackLive
 import org.scottishtecharmy.soundscape.ui.theme.mediumPadding
 import org.scottishtecharmy.soundscape.ui.theme.spacing
+import org.scottishtecharmy.soundscape.utils.logicalExtractName
 
 @Composable
 fun SharedOfflineMapsScreen(
@@ -84,8 +88,10 @@ fun SharedOfflineMapsScreen(
     onDelete: (Feature) -> Unit,
     onCancelDownload: () -> Unit,
     preferencesProvider: org.scottishtecharmy.soundscape.preferences.PreferencesProvider? = null,
-    importResult: ExtractImportResult? = null,
+    fileResult: ExtractFileResult? = null,
     onImport: (() -> Unit)? = null,
+    onShare: ((Feature) -> Unit)? = null,
+    onSaveCopy: ((Feature) -> Unit)? = null,
     modifier: Modifier = Modifier,
 ) {
     val progress = remember { mutableIntStateOf(0) }
@@ -149,8 +155,10 @@ fun SharedOfflineMapsScreen(
         onDelete = onDelete,
         onCancelDownload = onCancelDownload,
         preferencesProvider = preferencesProvider,
-        importResult = importResult,
+        fileResult = fileResult,
         onImport = onImport,
+        onShare = onShare,
+        onSaveCopy = onSaveCopy,
         modifier = modifier,
     )
 }
@@ -167,12 +175,36 @@ fun OfflineMapsScreenContent(
     onDelete: (Feature) -> Unit,
     onCancelDownload: () -> Unit,
     preferencesProvider: org.scottishtecharmy.soundscape.preferences.PreferencesProvider? = null,
-    importResult: ExtractImportResult? = null,
+    fileResult: ExtractFileResult? = null,
     onImport: (() -> Unit)? = null,
+    onShare: ((Feature) -> Unit)? = null,
+    onSaveCopy: ((Feature) -> Unit)? = null,
     modifier: Modifier = Modifier,
 ) {
     val extractDetailsFeature = remember { mutableStateOf<Feature?>(null) }
     val localExtractDetails = remember { mutableStateOf(false) }
+
+    // Saving a copy starts once the user has chosen where, with the details still open. Go back
+    // to the list, which shows the progress and then the result.
+    // The result is a key too, as a small copy can finish before the progress is ever shown.
+    LaunchedEffect(downloading, fileResult) {
+        if (downloading || fileResult != null) extractDetailsFeature.value = null
+    }
+
+    // An imported map can be given its proper name while its details are open. They would then be
+    // for a map that is no longer there, so go back to the list.
+    LaunchedEffect(uiState.downloadedExtracts) {
+        fun Feature.logicalName() =
+            (properties?.get("filename") as? String)?.let { logicalExtractName(it) }
+
+        val open = extractDetailsFeature.value
+        if (open != null && localExtractDetails.value &&
+            uiState.downloadedExtracts?.features
+                ?.none { it.logicalName() == open.logicalName() } == true
+        ) {
+            extractDetailsFeature.value = null
+        }
+    }
 
     Scaffold(
         modifier = modifier,
@@ -214,6 +246,8 @@ fun OfflineMapsScreenContent(
                         onDelete(feature)
                         extractDetailsFeature.value = null
                     },
+                    shareExtract = onShare,
+                    saveCopyOfExtract = onSaveCopy,
                     local = localExtractDetails.value,
                     userLocation = uiState.userLocation,
                     userHeading = uiState.userHeading,
@@ -236,8 +270,10 @@ fun OfflineMapsScreenContent(
                     verticalArrangement = Arrangement.Center,
                 ) {
                     Text(
-                        text = if (importResult == ExtractImportResult.InProgress) {
+                        text = if (fileResult is ExtractFileResult.Importing) {
                             stringResource(Res.string.offline_maps_importing)
+                        } else if (fileResult is ExtractFileResult.Exporting) {
+                            stringResource(Res.string.offline_maps_exporting, fileResult.name)
                         } else resolveGrammarMarkers(
                             stringResource(
                                 if (caching) Res.string.offline_maps_caching
@@ -267,7 +303,7 @@ fun OfflineMapsScreenContent(
             else -> {
                 OfflineMapsList(
                     uiState = uiState,
-                    importResult = importResult,
+                    fileResult = fileResult,
                     onImport = onImport,
                     onSelectDownloaded = { feature ->
                         extractDetailsFeature.value = feature
@@ -290,14 +326,20 @@ fun OfflineMapsScreenContent(
 @Composable
 private fun OfflineMapsList(
     uiState: OfflineMapsUiState,
-    importResult: ExtractImportResult?,
+    fileResult: ExtractFileResult?,
     onImport: (() -> Unit)?,
     onSelectDownloaded: (Feature) -> Unit,
     onSelectNearby: (Feature) -> Unit,
     modifier: Modifier = Modifier,
 ) {
+    // The import button is at the bottom of the list and its result at the top. Bring the result on
+    // screen, where a screen reader announces it.
+    val scrollState = rememberScrollState()
+    LaunchedEffect(fileResult) {
+        if (fileResult != null) scrollState.scrollTo(0)
+    }
     Column(
-        modifier = modifier.verticalScroll(rememberScrollState()),
+        modifier = modifier.verticalScroll(scrollState),
         horizontalAlignment = Alignment.CenterHorizontally,
         verticalArrangement = Arrangement.spacedBy(spacing.tiny),
     ) {
@@ -318,20 +360,26 @@ private fun OfflineMapsList(
             }
         }
 
-        // The outcome of the last import, spoken as it appears.
-        val importMessage = when (importResult) {
-            is ExtractImportResult.Imported ->
-                stringResource(Res.string.offline_maps_import_done, importResult.name)
-            ExtractImportResult.NotAnExtract ->
+        // The outcome of the last import or saved copy, spoken as it appears.
+        val fileMessage = when (fileResult) {
+            is ExtractFileResult.Imported ->
+                stringResource(Res.string.offline_maps_import_done, fileResult.name)
+            ExtractFileResult.NotAnExtract ->
                 stringResource(Res.string.offline_maps_import_not_a_map)
-            ExtractImportResult.Failed -> stringResource(Res.string.offline_maps_import_failed)
-            ExtractImportResult.InProgress, null -> null
+            ExtractFileResult.ImportFailed -> stringResource(Res.string.offline_maps_import_failed)
+            is ExtractFileResult.Exported ->
+                stringResource(Res.string.offline_maps_export_done, fileResult.name)
+            ExtractFileResult.ExportFailed -> stringResource(Res.string.offline_maps_export_failed)
+            ExtractFileResult.Importing, is ExtractFileResult.Exporting, null -> null
         }
-        if (importMessage != null) {
+        if (fileMessage != null) {
             Text(
-                text = importMessage,
+                text = fileMessage,
                 style = MaterialTheme.typography.bodyLarge,
-                color = if (importResult is ExtractImportResult.Imported)
+                color = if (
+                    fileResult is ExtractFileResult.Imported ||
+                    fileResult is ExtractFileResult.Exported
+                )
                     MaterialTheme.colorScheme.onSurface
                 else MaterialTheme.colorScheme.error,
                 modifier = Modifier

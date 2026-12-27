@@ -298,6 +298,7 @@
     <string name="help_offline_limitations_heading">ऑफ़लाइन मानचित्र डाउनलोड करना</string>
     <string name="help_offline_limitations_description">1. मेनू खोलें और *ऑफ़लाइन मानचित्र* चुनें।\n\n2. *पास के ऑफ़लाइन मानचित्र* में से एक मानचित्र चुनें।\n\n3. *ऑफ़लाइन मानचित्र डाउनलोड करें* चुनें।\n\nमानचित्र बड़े हो सकते हैं, इसलिए हो सके तो Wi-Fi इस्तेमाल करें।</string>
     <string name="help_offline_import_description">अगर आप ऑफ़लाइन मानचित्र डाउनलोड नहीं कर सकते, तो जो कर सकता है वह आपको मानचित्र की फ़ाइल भेज सकता है, जैसे किसी मैसेजिंग ऐप में। इसे इंस्टॉल करने के लिए *ऑफ़लाइन मानचित्र* खोलें, *फ़ाइल से ऑफ़लाइन मानचित्र आयात करें* चुनें और फ़ाइल चुनें।</string>
+    <string name="help_offline_share_description">डाउनलोड किया हुआ मानचित्र किसी और को देने के लिए *ऑफ़लाइन मानचित्र* खोलें, मानचित्र चुनें, फिर *ऑफ़लाइन मानचित्र साझा करें* चुनें। मानचित्र की फ़ाइलें अक्सर ईमेल के लिए बहुत बड़ी होती हैं, लेकिन कई मैसेजिंग ऐप में या सीधे पास के किसी फ़ोन पर भेजी जा सकती हैं। Android फ़ोन पर *कॉपी सहेजें* फ़ाइल को आपकी चुनी हुई जगह पर सहेजता है, जैसे USB ड्राइव में।</string>
     <string name="help_offline_troubleshooting_heading">ऑफ़लाइन मानचित्र के बिना</string>
     <string name="help_offline_troubleshooting_description">जिन जगहों पर आप हाल में गए थे, वहाँ कॉलआउट अब भी काम कर सकते हैं, क्योंकि आपका फ़ोन कुछ मानचित्र डेटा कुछ समय तक रखता है। खोज में सिर्फ़ आपके मार्कर मिलते हैं। फ़ोन के फिर से ऑनलाइन होने पर सब कुछ सामान्य हो जाता है।</string>
     <string name="help_orient_page_title">मेरे आसपास</string>
@@ -489,6 +490,11 @@
     <string name="offline_maps_import_done">ऑफ़लाइन मानचित्र %1$s आयात हो गया</string>
     <string name="offline_maps_import_not_a_map">यह फ़ाइल Soundscape का ऑफ़लाइन मानचित्र नहीं है, या यह क्षतिग्रस्त है।</string>
     <string name="offline_maps_import_failed">ऑफ़लाइन मानचित्र आयात नहीं हो सका। देखें कि फ़ोन में पर्याप्त खाली जगह है।</string>
+    <string name="offline_maps_exporting">ऑफ़लाइन मानचित्र %1$s की कॉपी सहेजी जा रही है</string>
+    <string name="offline_maps_export_done">ऑफ़लाइन मानचित्र %1$s की कॉपी सहेजी गई</string>
+    <string name="offline_maps_export_failed">कॉपी सहेजी नहीं जा सकी। देखें कि जहाँ आप इसे सहेज रहे हैं वहाँ पर्याप्त खाली जगह है।</string>
+    <string name="offline_map_details_share">ऑफ़लाइन मानचित्र साझा करें</string>
+    <string name="offline_map_details_save_copy">कॉपी सहेजें (%1$s)</string>
     <string name="offline_map_details_delete">ऑफ़लाइन मानचित्र हटाएँ</string>
     <string name="offline_map_details_download">ऑफ़लाइन मानचित्र डाउनलोड करें</string>
     <string name="offline_map_details_size_on_phone">फ़ोन पर आकार: %1$s</string>

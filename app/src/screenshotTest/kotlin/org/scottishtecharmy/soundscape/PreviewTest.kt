@@ -1449,7 +1449,9 @@ fun OfflineMapExtractDetailsPreview() {
             extract = extract,
             downloadExtract = { _, _ -> },
             deleteExtract = {},
-            local = false,
+            shareExtract = {},
+            saveCopyOfExtract = {},
+            local = true,
             userLocation = previewLngLatAlt(),
             preferencesProvider = PreviewPreferencesProvider,
             modifier = Modifier

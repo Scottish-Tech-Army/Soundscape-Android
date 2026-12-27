@@ -37,6 +37,12 @@ final class IntentBridge {
     // MARK: - File imports
 
     private func handleFileImport(url: URL, service: IosSoundscapeService) {
+        // An offline map can be hundreds of megabytes, so its file is never read here.
+        if url.pathExtension.lowercased() == "pmtiles" {
+            service.importOfflineMap(url: url)
+            return
+        }
+
         let needsScopedAccess = url.startAccessingSecurityScopedResource()
         defer { if needsScopedAccess { url.stopAccessingSecurityScopedResource() } }
 

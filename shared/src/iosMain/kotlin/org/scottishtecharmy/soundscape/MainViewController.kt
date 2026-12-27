@@ -172,7 +172,7 @@ fun MainViewController() = ComposeUIViewController {
                 offlineMapsDownloaded = mgr.downloadedExtracts,
                 offlineMapsDownloadedFc = mgr.downloadedExtractsFc,
                 offlineMapsDownloadState = mgr.downloadState,
-                offlineMapsImportResult = mgr.importResult,
+                offlineMapsFileResult = mgr.fileResult,
                 beaconTypes = service.audioEngine.getListOfBeaconTypes().toList(),
                 audioTourRunning = audioTourRunning,
                 audioTourInstruction = audioTour.currentInstruction,
@@ -260,7 +260,9 @@ fun MainViewController() = ComposeUIViewController {
                 onOfflineMapsDelete = { feature -> mgr.deleteExtractByFeature(feature) },
                 onOfflineMapsCancelDownload = { mgr.cancelDownload() },
                 onOfflineMapsImport = { service.offlineMapImporter.pick() },
-                onOfflineMapsImportResultShown = { mgr.clearImportResult() },
+                // No onOfflineMapsSaveCopy: the share sheet has "Save to Files".
+                onOfflineMapsShare = { extract -> service.offlineMapSharer.share(extract) },
+                onOfflineMapsFileResultShown = { mgr.clearFileResult() },
                 // iOS hooks for the previously Android-only home features. Stubs for now —
                 // a future change can wire these to native iOS subsystems.
                 onSleep = { service.setSleeping(true) },

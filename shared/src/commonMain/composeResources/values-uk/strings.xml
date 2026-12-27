@@ -266,6 +266,7 @@
     <string name="help_offline_limitations_heading">Завантаження офлайн-карти</string>
     <string name="help_offline_limitations_description">1. Відкрийте меню й виберіть *Офлайн‑карти*.\n\n2. Виберіть карту в розділі *Офлайн-карти поблизу*.\n\n3. Виберіть *Завантажити офлайн-карту*.\n\nКарти можуть бути великими, тому за можливості користуйтеся Wi-Fi.</string>
     <string name="help_offline_import_description">Якщо ви не можете завантажити офлайн-карту, той, хто може, може надіслати вам файл карти, наприклад у месенджері. Щоб установити її, відкрийте *Офлайн‑карти*, виберіть *Імпортувати офлайн-карту з файлу* й укажіть файл.</string>
+    <string name="help_offline_share_description">Щоб передати завантажену карту іншій людині, відкрийте *Офлайн‑карти*, виберіть карту, а потім виберіть *Поділитися офлайн-картою*. Файли карт часто завеликі для електронної пошти, але їх можна надіслати в багатьох месенджерах або безпосередньо на телефон поблизу. На телефонах Android *Зберегти копію* зберігає файл у вибраному вами місці, наприклад на USB-накопичувачі.</string>
     <string name="help_offline_troubleshooting_heading">Без офлайн-карти</string>
     <string name="help_offline_troubleshooting_description">Оголошення можуть і далі працювати в місцях, де ви нещодавно побували, бо телефон якийсь час зберігає частину даних карти. Пошук знаходить лише ваші мітки. Усе повернеться до норми, коли телефон знову буде в мережі.</string>
     <string name="help_orient_page_title">Навколо мене</string>
@@ -599,6 +600,11 @@
     <string name="offline_maps_import_done">Офлайн-карту імпортовано: %1$s</string>
     <string name="offline_maps_import_not_a_map">Цей файл не є офлайн-картою Soundscape або пошкоджений.</string>
     <string name="offline_maps_import_failed">Не вдалося імпортувати офлайн-карту. Перевірте, чи достатньо вільного місця на телефоні.</string>
+    <string name="offline_maps_exporting">Збереження копії офлайн-карти: %1$s</string>
+    <string name="offline_maps_export_done">Копію офлайн-карти збережено: %1$s</string>
+    <string name="offline_maps_export_failed">Не вдалося зберегти копію. Перевірте, чи достатньо вільного місця там, куди ви її зберігаєте.</string>
+    <string name="offline_map_details_share">Поділитися офлайн-картою</string>
+    <string name="offline_map_details_save_copy">Зберегти копію (%1$s)</string>
     <string name="settings_reset_button">Скинути налаштування до початкових</string>
     <string name="settings_reset_button_hint">скинути налаштування до початкових і перезапустити програму.</string>
     <string name="settings_reset_dialog_title">Ви впевнені?</string>

@@ -1208,6 +1208,7 @@
     <string name="help_offline_limitations_heading">Stažení offline mapy</string>
     <string name="help_offline_limitations_description">1. Otevřete nabídku a vyberte *Offline mapy*.\n\n2. Vyberte mapu v části *Offline mapy v okolí*.\n\n3. Vyberte *Stáhnout offline mapu*.\n\nMapy mohou být velké, proto pokud možno použijte Wi-Fi.</string>
     <string name="help_offline_import_description">Pokud offline mapu stáhnout nemůžete, může vám soubor s mapou poslat někdo, kdo to dokáže, například v aplikaci pro zasílání zpráv. Mapu nainstalujete tak, že otevřete *Offline mapy*, vyberete *Importovat offline mapu ze souboru* a zvolíte soubor.</string>
+    <string name="help_offline_share_description">Chcete-li předat staženou mapu někomu jinému, otevřete *Offline mapy*, vyberte mapu a pak vyberte *Sdílet offline mapu*. Soubory s mapami bývají pro e-mail příliš velké, ale lze je poslat v mnoha aplikacích pro zasílání zpráv nebo přímo do telefonu v okolí. Na telefonech s Androidem uloží *Uložit kopii* soubor tam, kam si zvolíte, například na USB disk.</string>
     <string name="help_offline_troubleshooting_heading">Bez offline mapy</string>
     <string name="help_offline_troubleshooting_description">Hlášení mohou dál fungovat na nedávno navštívených místech, protože telefon si část mapových dat nějakou dobu uchovává. Hledání najde jen vaše značky. Vše se vrátí do normálu, až bude telefon znovu online.</string>
     <string name="help_orient_page_title">Kolem mě</string>
@@ -1436,6 +1437,11 @@
     <string name="offline_maps_import_done">Offline mapa %1$s byla importována</string>
     <string name="offline_maps_import_not_a_map">Tento soubor není offline mapa Soundscape, nebo je poškozený.</string>
     <string name="offline_maps_import_failed">Offline mapu se nepodařilo importovat. Zkontrolujte, zda má telefon dost volného místa.</string>
+    <string name="offline_maps_exporting">Ukládá se kopie offline mapy %1$s</string>
+    <string name="offline_maps_export_done">Kopie offline mapy %1$s byla uložena</string>
+    <string name="offline_maps_export_failed">Kopii se nepodařilo uložit. Zkontrolujte, zda je v místě, kam ji ukládáte, dost volného místa.</string>
+    <string name="offline_map_details_share">Sdílet offline mapu</string>
+    <string name="offline_map_details_save_copy">Uložit kopii (%1$s)</string>
     <string name="offline_map_details_delete">Smazat offline mapu</string>
     <string name="offline_map_details_download">Stáhnout offline mapu</string>
     <string name="offline_map_details_size_on_phone">Velikost v telefonu: %1$s</string>

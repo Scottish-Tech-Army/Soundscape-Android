@@ -1226,8 +1226,8 @@ class OfflineMapManagerTest {
 
     private suspend fun OfflineMapManager.importAndWait(name: String, bytes: ByteArray) {
         importExtract(name, bytes.size.toLong(), copying(bytes))
-        waitUntil { importResult.value !is ExtractImportResult.InProgress }
-        assertTrue(importResult.value is ExtractImportResult.Imported, "${importResult.value}")
+        waitUntil { fileResult.value !is ExtractFileResult.Importing }
+        assertTrue(fileResult.value is ExtractFileResult.Imported, "${fileResult.value}")
     }
 
     /** The properties of the one downloaded extract, once they satisfy [condition]. */
@@ -1254,9 +1254,9 @@ class OfflineMapManagerTest {
             validExtract.size.toLong(),
             copying(validExtract),
         )
-        waitUntil { manager.importResult.value !is ExtractImportResult.InProgress }
+        waitUntil { manager.fileResult.value !is ExtractFileResult.Importing }
 
-        assertEquals(ExtractImportResult.Imported("glasgow-gb"), manager.importResult.value)
+        assertEquals(ExtractFileResult.Imported("glasgow-gb"), manager.fileResult.value)
         assertEquals(DownloadStateCommon.Success, manager.downloadState.value)
         val path = assertNotNull(downloadedFile("glasgow-gb"))
         assertEquals(listOf(path), manager.downloadedExtracts.value)
@@ -1283,9 +1283,9 @@ class OfflineMapManagerTest {
         manager.refreshAndWait()
 
         manager.importExtract("glasgow-gb.pmtiles", null, copying(validExtract))
-        waitUntil { manager.importResult.value !is ExtractImportResult.InProgress }
+        waitUntil { manager.fileResult.value !is ExtractFileResult.Importing }
 
-        assertEquals(ExtractImportResult.Imported("Glasgow"), manager.importResult.value)
+        assertEquals(ExtractFileResult.Imported("Glasgow"), manager.fileResult.value)
         val path = assertNotNull(downloadedFile("glasgow-gb"))
         val sidecar = assertNotNull(
             GeoJsonParser.parseFeature(systemFileSystem.read("$path.geojson".toPath()) { readUtf8() })
@@ -1379,6 +1379,122 @@ class OfflineMapManagerTest {
         manager.listedWhen { it["extract-size-string"] == "${newBuild.size} bytes" }
     }
 
+    // An import whose filename says nothing about it
+
+    private val glasgowBounds = listOf(-4.3, 55.8, -4.2, 55.9)
+
+    /** Glasgow as it is generated now, with its own manifest entry inside it. */
+    private fun glasgowWithOwnEntry(
+        bounds: List<Double> = glasgowBounds,
+        filename: String = "glasgow-gb.pmtiles",
+    ) = PmTilesFixture.build(
+        hasTileEntry = true,
+        bounds = bounds,
+        extract = squareFeatureJson("Glasgow", filename, -4.3, 55.8, -4.2, 55.9),
+    )
+
+    @Test
+    fun importExtract_renamedFileWithoutManifest_isIdentifiedByItsOwnEntry() = runBlocking<Unit> {
+        val manager = offlineManager()
+
+        manager.importAndWait("DOC-20261227-WA0000.bin", glasgowWithOwnEntry())
+
+        assertEquals(ExtractFileResult.Imported("Glasgow"), manager.fileResult.value)
+        assertNotNull(downloadedFile("glasgow-gb"))
+        val listed = manager.listedWhen { true }
+        assertEquals("Glasgow", listed["name"])
+        assertEquals("${glasgowWithOwnEntry().size} bytes", listed["extract-size-string"])
+        val feature = manager.downloadedExtractsFc.value.features.single()
+        assertEquals("glasgow-gb.pmtiles", manager.localExtractFile(feature)?.shareName)
+    }
+
+    @Test
+    fun importExtract_renamedFileWithManifest_isIdentifiedByItsArea() = runBlocking<Unit> {
+        val manager = importManager(glasgowManifest("20261220-1000", 1, 0))
+        manager.refreshAndWait()
+
+        manager.importAndWait(
+            "DOC-20261227-WA0000.bin",
+            // Not quite the manifest's area: from another build.
+            PmTilesFixture.build(hasTileEntry = true, bounds = listOf(-4.32, 55.8, -4.2, 55.9)),
+        )
+
+        assertEquals(ExtractFileResult.Imported("Glasgow"), manager.fileResult.value)
+        assertNotNull(downloadedFile("glasgow-gb"))
+    }
+
+    @Test
+    fun importExtract_renamedFileForAnotherArea_keepsItsFilename() = runBlocking<Unit> {
+        val manager = importManager(glasgowManifest("20261220-1000", 1, 0))
+        manager.refreshAndWait()
+
+        manager.importAndWait(
+            "DOC-20261227-WA0000.bin",
+            PmTilesFixture.build(hasTileEntry = true, bounds = listOf(-4.4, 55.8, -4.2, 55.9)),
+        )
+
+        assertEquals(
+            ExtractFileResult.Imported("DOC-20261227-WA0000.bin"), manager.fileResult.value,
+        )
+    }
+
+    /** Cutting a piece out of an extract copies its metadata, which then describes the original. */
+    @Test
+    fun importExtract_ownEntryForAnotherArea_isIgnored() = runBlocking<Unit> {
+        val manager = offlineManager()
+
+        manager.importAndWait(
+            "partick.pmtiles", glasgowWithOwnEntry(bounds = listOf(-4.31, 55.86, -4.29, 55.88)),
+        )
+
+        assertEquals(ExtractFileResult.Imported("partick"), manager.fileResult.value)
+    }
+
+    @Test
+    fun importExtract_ownEntryWithAPathForAFilename_staysInTheExtractsDirectory() =
+        runBlocking<Unit> {
+            val manager = offlineManager()
+
+            manager.importAndWait("a.bin", glasgowWithOwnEntry(filename = "../../evil name.pmtiles"))
+
+            assertNotNull(downloadedFile("evil-name"))
+        }
+
+    @Test
+    fun importExtract_renamedFileWithoutManifest_isRenamedOnceItLoads() = runBlocking<Unit> {
+        offlineManager().importAndWait(
+            "DOC-20261227-WA0000.bin",
+            PmTilesFixture.build(hasTileEntry = true, bounds = glasgowBounds),
+        )
+
+        val manager = importManager(glasgowManifest("20261220-1000", 1, 0))
+        manager.refreshAndWait()
+
+        manager.listedWhen { it["name"] == "Glasgow" && it["usable"] == true }
+        val path = assertNotNull(downloadedFile("glasgow-gb"))
+        assertEquals(
+            setOf(path, "$path.geojson"),
+            systemFileSystem.list(tempDir).map { it.toString() }.toSet(),
+            "nothing is left under the old name",
+        )
+    }
+
+    @Test
+    fun importExtract_renamedFileOfAMapAlreadyDownloaded_keepsBothOnceTheManifestLoads() =
+        runBlocking<Unit> {
+            val offline = offlineManager()
+            offline.importAndWait("glasgow-gb.pmtiles", glasgowWithOwnEntry())
+            offline.importAndWait(
+                "DOC-20261227-WA0000.bin",
+                PmTilesFixture.build(hasTileEntry = true, bounds = glasgowBounds),
+            )
+
+            val manager = importManager(glasgowManifest("20261220-1000", 1, 0))
+            manager.refreshAndWait()
+
+            assertEquals(2, manager.downloadedExtracts.value.size)
+        }
+
     // An import with a manifest for a different build
 
     @Test
@@ -1435,9 +1551,9 @@ class OfflineMapManagerTest {
         val manager = offlineManager()
 
         manager.importExtract("holiday.jpg", null, copying("not a map".encodeToByteArray()))
-        waitUntil { manager.importResult.value !is ExtractImportResult.InProgress }
+        waitUntil { manager.fileResult.value !is ExtractFileResult.Importing }
 
-        assertEquals(ExtractImportResult.NotAnExtract, manager.importResult.value)
+        assertEquals(ExtractFileResult.NotAnExtract, manager.fileResult.value)
         assertTrue(systemFileSystem.list(tempDir).isEmpty())
         assertTrue(manager.downloadedExtracts.value.isEmpty())
     }
@@ -1450,9 +1566,9 @@ class OfflineMapManagerTest {
             systemFileSystem.write(destPath.toPath()) { writeUtf8("partial") }
             throw IOException("No space left on device")
         }
-        waitUntil { manager.importResult.value !is ExtractImportResult.InProgress }
+        waitUntil { manager.fileResult.value !is ExtractFileResult.Importing }
 
-        assertEquals(ExtractImportResult.Failed, manager.importResult.value)
+        assertEquals(ExtractFileResult.ImportFailed, manager.fileResult.value)
         assertTrue(systemFileSystem.list(tempDir).isEmpty())
     }
 
@@ -1462,14 +1578,14 @@ class OfflineMapManagerTest {
         writeFile("glasgow-gb.v1.pmtiles", "old")
 
         manager.importExtract("glasgow-gb.pmtiles", null, copying(validExtract))
-        waitUntil { manager.importResult.value !is ExtractImportResult.InProgress }
+        waitUntil { manager.fileResult.value !is ExtractFileResult.Importing }
 
         assertFalse(fileExists("glasgow-gb.v1.pmtiles"))
         assertNotNull(downloadedFile("glasgow-gb"))
     }
 
     @Test
-    fun clearImportResult_keepsAnImportInProgress() = runBlocking<Unit> {
+    fun clearFileResult_keepsAnImportInProgress() = runBlocking<Unit> {
         val manager = offlineManager()
         val release = kotlinx.coroutines.CompletableDeferred<Unit>()
 
@@ -1477,13 +1593,126 @@ class OfflineMapManagerTest {
             release.await()
             systemFileSystem.write(destPath.toPath()) { write(validExtract) }
         }
-        manager.clearImportResult()
-        assertEquals(ExtractImportResult.InProgress, manager.importResult.value)
+        manager.clearFileResult()
+        assertEquals(ExtractFileResult.Importing, manager.fileResult.value)
 
         release.complete(Unit)
-        waitUntil { manager.importResult.value !is ExtractImportResult.InProgress }
-        manager.clearImportResult()
-        assertNull(manager.importResult.value)
+        waitUntil { manager.fileResult.value !is ExtractFileResult.Importing }
+        manager.clearFileResult()
+        assertNull(manager.fileResult.value)
+    }
+
+    @Test
+    fun importExtract_whileAnotherIsRunning_isRefused() = runBlocking<Unit> {
+        val manager = offlineManager()
+        val release = kotlinx.coroutines.CompletableDeferred<Unit>()
+        assertTrue(
+            manager.importExtract("glasgow-gb.pmtiles", null) { destPath, _ ->
+                release.await()
+                systemFileSystem.write(destPath.toPath()) { write(validExtract) }
+            }
+        )
+
+        assertFalse(manager.importExtract("tehran-ir.pmtiles", null, copying(validExtract)))
+
+        release.complete(Unit)
+        waitUntil { manager.fileResult.value is ExtractFileResult.Imported }
+        assertNull(downloadedFile("tehran-ir"))
+    }
+
+    // ----- localExtractFile() and exportExtract() -----
+
+    /** A manager with Glasgow imported, and what it gives to share or save it with. */
+    private suspend fun managerWithGlasgow(): Pair<OfflineMapManager, LocalExtractFile> {
+        val manager = importManager(glasgowManifest("20261220-1000", 1, WANTED_EXTRACT_SCHEMA))
+        manager.refreshAndWait()
+        manager.importAndWait("glasgow-gb.pmtiles", validExtract)
+        manager.listedWhen { it["name"] == "Glasgow" }
+        val feature = manager.downloadedExtractsFc.value.features.single()
+        return manager to assertNotNull(manager.localExtractFile(feature))
+    }
+
+    @Test
+    fun localExtractFile_isTheAppsOwnFileUnderItsPlainName() = runBlocking<Unit> {
+        val (_, file) = managerWithGlasgow()
+
+        assertEquals(downloadedFile("glasgow-gb"), file.path)
+        assertEquals("glasgow-gb.pmtiles", file.shareName)
+        assertEquals("Glasgow", file.name)
+    }
+
+    @Test
+    fun localExtractFile_importedWithoutManifest_isFound() = runBlocking<Unit> {
+        val manager = offlineManager()
+        manager.importAndWait("tehran-ir.pmtiles", validExtract)
+        manager.listedWhen { true }
+
+        val file = manager.localExtractFile(manager.downloadedExtractsFc.value.features.single())
+
+        assertEquals("tehran-ir.pmtiles", file?.shareName)
+    }
+
+    @Test
+    fun localExtractFile_deletedMeanwhile_isNull() = runBlocking<Unit> {
+        val (manager, file) = managerWithGlasgow()
+        val feature = manager.downloadedExtractsFc.value.features.single()
+
+        manager.deleteExtract(file.path)
+
+        assertNull(manager.localExtractFile(feature))
+    }
+
+    @Test
+    fun exportExtract_savesACopyThatCanBeImported() = runBlocking<Unit> {
+        val (manager, file) = managerWithGlasgow()
+        val saved = tempDir / "saved" / file.shareName
+        systemFileSystem.createDirectories(saved.parent!!)
+
+        assertTrue(
+            manager.exportExtract(file) { sourcePath, onBytesCopied ->
+                assertEquals(ExtractFileResult.Exporting("Glasgow"), manager.fileResult.value)
+                systemFileSystem.copy(sourcePath.toPath(), saved)
+                onBytesCopied(validExtract.size / 2L)
+                assertEquals(DownloadStateCommon.Downloading(500), manager.downloadState.value)
+            }
+        )
+        waitUntil { manager.fileResult.value is ExtractFileResult.Exported }
+
+        assertEquals(ExtractFileResult.Exported("Glasgow"), manager.fileResult.value)
+        assertEquals(file.path, downloadedFile("glasgow-gb"), "the app's own copy must stay")
+        manager.importAndWait(
+            file.shareName,
+            systemFileSystem.read(saved) { readByteArray() },
+        )
+        assertEquals(ExtractFileResult.Imported("Glasgow"), manager.fileResult.value)
+    }
+
+    @Test
+    fun exportExtract_copyFails_reportsFailureAndKeepsTheMap() = runBlocking<Unit> {
+        val (manager, file) = managerWithGlasgow()
+
+        manager.exportExtract(file) { _, _ -> throw okio.IOException("No space left") }
+        waitUntil { manager.fileResult.value == ExtractFileResult.ExportFailed }
+
+        waitUntil { manager.downloadState.value is DownloadStateCommon.Error }
+        assertEquals(file.path, downloadedFile("glasgow-gb"))
+    }
+
+    @Test
+    fun exportExtract_cancelled_leavesNoResultAndKeepsTheMap() = runBlocking<Unit> {
+        val (manager, file) = managerWithGlasgow()
+        val started = kotlinx.coroutines.CompletableDeferred<Unit>()
+
+        manager.exportExtract(file) { _, _ ->
+            started.complete(Unit)
+            kotlinx.coroutines.awaitCancellation()
+        }
+        started.await()
+        manager.cancelDownload()
+        waitUntil { manager.downloadState.value == DownloadStateCommon.Canceled }
+
+        assertNull(manager.fileResult.value)
+        assertEquals(file.path, downloadedFile("glasgow-gb"))
     }
 
     @Test

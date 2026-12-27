@@ -234,6 +234,7 @@
     <string name="help_offline_limitations_heading">Laste ned et offlinekart</string>
     <string name="help_offline_limitations_description">1. Åpne menyen og velg *Offline-kart*.\n\n2. Velg et kart under *Offlinekart i nærheten*.\n\n3. Velg *Last ned offlinekart*.\n\nKart kan være store, så bruk Wi-Fi hvis du kan.</string>
     <string name="help_offline_import_description">Hvis du ikke kan laste ned et offlinekart, kan noen som kan, sende deg kartfilen, for eksempel i en meldingsapp. For å installere det åpner du *Offline-kart*, velger *Importer offlinekart fra fil* og velger filen.</string>
+    <string name="help_offline_share_description">For å gi et nedlastet kart videre til noen andre åpner du *Offline-kart*, velger kartet og velger deretter *Del offlinekart*. Kartfiler er ofte for store for e-post, men kan sendes i mange meldingsapper eller direkte til en telefon i nærheten. På Android-telefoner lagrer *Lagre en kopi* filen der du velger, for eksempel på en USB-minnepinne.</string>
     <string name="help_offline_troubleshooting_heading">Uten offlinekart</string>
     <string name="help_offline_troubleshooting_description">Meldinger kan fortsatt fungere på steder du nylig har besøkt, fordi telefonen beholder noe kartdata en stund. Søk finner bare markørene dine. Alt blir som normalt når telefonen er på nett igjen.</string>
     <string name="help_orient_page_title">Rundt meg</string>
@@ -591,6 +592,11 @@
     <string name="offline_maps_import_done">Offlinekartet %1$s er importert</string>
     <string name="offline_maps_import_not_a_map">Filen er ikke et offlinekart for Soundscape, eller den er skadet.</string>
     <string name="offline_maps_import_failed">Offlinekartet kunne ikke importeres. Sjekk at telefonen har nok ledig plass.</string>
+    <string name="offline_maps_exporting">Lagrer en kopi av offlinekartet %1$s</string>
+    <string name="offline_maps_export_done">Kopien av offlinekartet %1$s er lagret</string>
+    <string name="offline_maps_export_failed">Kopien kunne ikke lagres. Sjekk at det er nok ledig plass der du lagrer den.</string>
+    <string name="offline_map_details_share">Del offlinekart</string>
+    <string name="offline_map_details_save_copy">Lagre en kopi (%1$s)</string>
     <string name="settings_reset_button">Tilbakestill innstillingene til standard</string>
     <string name="settings_reset_button_hint">tilbakestille innstillingene til standard og starte appen på nytt.</string>
     <string name="settings_reset_dialog_title">Er du sikker?</string>

@@ -272,6 +272,7 @@
     <string name="help_offline_limitations_heading">Pobieranie mapy offline</string>
     <string name="help_offline_limitations_description">1. Otwórz menu i wybierz *Mapy offline*.\n\n2. Wybierz mapę z listy *Mapy offline w pobliżu*.\n\n3. Wybierz *Pobierz mapę offline*.\n\nMapy mogą być duże, więc w miarę możliwości korzystaj z Wi-Fi.</string>
     <string name="help_offline_import_description">Jeśli nie możesz pobrać mapy offline, ktoś, kto może, może przesłać ci plik mapy, na przykład w komunikatorze. Aby ją zainstalować, otwórz *Mapy offline*, wybierz *Importuj mapę offline z pliku* i wskaż plik.</string>
+    <string name="help_offline_share_description">Aby przekazać pobraną mapę innej osobie, otwórz *Mapy offline*, wybierz mapę, a następnie wybierz *Udostępnij mapę offline*. Pliki map są często zbyt duże na e-mail, ale można je wysłać w wielu komunikatorach lub bezpośrednio na telefon w pobliżu. Na telefonach z Androidem *Zapisz kopię* zapisuje plik w wybranym przez ciebie miejscu, na przykład na pendrivie.</string>
     <string name="help_offline_troubleshooting_heading">Bez mapy offline</string>
     <string name="help_offline_troubleshooting_description">Powiadomienia mogą nadal działać w niedawno odwiedzonych miejscach, bo telefon przez pewien czas przechowuje część danych mapy. Wyszukiwanie znajduje tylko twoje znaczniki. Wszystko wraca do normy, gdy telefon znów jest online.</string>
     <string name="help_orient_page_title">Wokół mnie</string>
@@ -599,6 +600,11 @@
     <string name="offline_maps_import_done">Zaimportowano mapę offline %1$s</string>
     <string name="offline_maps_import_not_a_map">Ten plik nie jest mapą offline Soundscape albo jest uszkodzony.</string>
     <string name="offline_maps_import_failed">Nie udało się zaimportować mapy offline. Sprawdź, czy w telefonie jest wystarczająco dużo wolnego miejsca.</string>
+    <string name="offline_maps_exporting">Zapisywanie kopii mapy offline %1$s</string>
+    <string name="offline_maps_export_done">Zapisano kopię mapy offline %1$s</string>
+    <string name="offline_maps_export_failed">Nie udało się zapisać kopii. Sprawdź, czy w miejscu, w którym ją zapisujesz, jest wystarczająco dużo wolnego miejsca.</string>
+    <string name="offline_map_details_share">Udostępnij mapę offline</string>
+    <string name="offline_map_details_save_copy">Zapisz kopię (%1$s)</string>
     <string name="settings_reset_button">Przywróć ustawienia domyślne</string>
     <string name="settings_reset_button_hint">przywrócić ustawienia do wartości domyślnych, a następnie uruchomić aplikację ponownie.</string>
     <string name="settings_reset_dialog_title">Czy na pewno?</string>

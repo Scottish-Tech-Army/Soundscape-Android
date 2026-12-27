@@ -13,7 +13,9 @@ import androidx.compose.material.icons.filled.CloudDownload
 import androidx.compose.material.icons.filled.Delete
 import androidx.compose.material.icons.filled.Download
 import androidx.compose.material.icons.filled.Map
+import androidx.compose.material.icons.filled.Save
 import androidx.compose.material.icons.filled.SdStorage
+import androidx.compose.material.icons.filled.Share
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
@@ -44,6 +46,8 @@ import org.scottishtecharmy.soundscape.resources.offline_map_details_city_list
 import org.scottishtecharmy.soundscape.resources.offline_map_details_delete
 import org.scottishtecharmy.soundscape.resources.offline_map_details_download
 import org.scottishtecharmy.soundscape.resources.offline_map_details_name
+import org.scottishtecharmy.soundscape.resources.offline_map_details_save_copy
+import org.scottishtecharmy.soundscape.resources.offline_map_details_share
 import org.scottishtecharmy.soundscape.resources.offline_map_details_size_on_phone
 import org.scottishtecharmy.soundscape.resources.offline_map_details_size_on_server
 import org.scottishtecharmy.soundscape.resources.offline_map_details_update
@@ -57,6 +61,8 @@ fun SharedOfflineMapExtractDetails(
     downloadExtract: (String, Feature) -> Unit,
     deleteExtract: (Feature) -> Unit,
     local: Boolean,
+    shareExtract: ((Feature) -> Unit)? = null,
+    saveCopyOfExtract: ((Feature) -> Unit)? = null,
     userLocation: LngLatAlt? = null,
     userHeading: Float = 0.0f,
     markerLocation: LngLatAlt? = null,
@@ -83,9 +89,16 @@ fun SharedOfflineMapExtractDetails(
             local = local,
         )
         HorizontalDivider()
+        // Nobody could import a damaged extract.
+        val sendable = local && extract.properties?.get("usable") != false
+        val size = extract.properties?.get("extract-size-string")?.toString().orEmpty()
         MapExtractButtonsSection(
             deleteExtract = { deleteExtract(extract) },
             downloadExtract = { downloadExtract(details.localName, extract) },
+            shareExtract = shareExtract?.takeIf { sendable }?.let { { it(extract) } },
+            saveCopyOfExtract = saveCopyOfExtract?.takeIf { sendable }?.let { { it(extract) } },
+            size = size,
+            sizeA11y = (extract.properties?.get("extract-size-a11y-string") ?: size).toString(),
             local = local,
         )
 
@@ -129,6 +142,10 @@ private fun Feature.toMaplibreGeometry(): org.maplibre.spatialk.geojson.Geometry
 private fun MapExtractButtonsSection(
     downloadExtract: () -> Unit,
     deleteExtract: () -> Unit,
+    shareExtract: (() -> Unit)?,
+    saveCopyOfExtract: (() -> Unit)?,
+    size: String,
+    sizeA11y: String,
     local: Boolean,
 ) {
     Column(
@@ -144,6 +161,32 @@ private fun MapExtractButtonsSection(
                     .testTag("offlineMapUpdate"),
                 onClick = downloadExtract
             )
+            if (shareExtract != null) {
+                IconWithTextButton(
+                    icon = Icons.Filled.Share,
+                    text = stringResource(Res.string.offline_map_details_share),
+                    color = MaterialTheme.colorScheme.onSurface,
+                    modifier = Modifier
+                        .defaultMinSize(minHeight = spacing.targetSize)
+                        .testTag("offlineMapShare"),
+                    onClick = shareExtract,
+                )
+            }
+            if (saveCopyOfExtract != null) {
+                // With the size, as a copy saved on the phone takes that much space again.
+                val sizeDescription =
+                    stringResource(Res.string.offline_map_details_save_copy, sizeA11y)
+                IconWithTextButton(
+                    icon = Icons.Filled.Save,
+                    text = stringResource(Res.string.offline_map_details_save_copy, size),
+                    textModifier = Modifier.semantics { contentDescription = sizeDescription },
+                    color = MaterialTheme.colorScheme.onSurface,
+                    modifier = Modifier
+                        .defaultMinSize(minHeight = spacing.targetSize)
+                        .testTag("offlineMapSaveCopy"),
+                    onClick = saveCopyOfExtract,
+                )
+            }
             IconWithTextButton(
                 icon = Icons.Filled.Delete,
                 text = stringResource(Res.string.offline_map_details_delete),
