@@ -1,4 +1,6 @@
 #include <unistd.h>
+#include <algorithm>
+#include <cerrno>
 #include <thread>
 #include <cassert>
 #include <android/log.h>
@@ -225,6 +227,12 @@ bool BeaconBufferGroup::isFinished() const {
 // TtsAudioSource
 //
 
+// The TTS engine closes the socket when it reaches the end of the speech, so an empty socket only
+// means that it's been held up, e.g. on a busy phone. Give up on it eventually, so that an engine
+// which never finishes doesn't silence everything queued behind it.
+static constexpr int SPEECH_GIVE_UP_SECONDS = 5;
+static constexpr int SPEECH_PAUSE_LOGGED_MS = 60;
+
 TtsAudioSource::TtsAudioSource(PositionedAudio *parent,
                                int tts_socket,
                                int sampleRate, int audioFormat, int channelCount)
@@ -249,6 +257,13 @@ TtsAudioSource::TtsAudioSource(PositionedAudio *parent,
 
 TtsAudioSource::~TtsAudioSource() {
     close(m_TtsSocket);
+    // The test farm looks for the first of these
+    if (m_GaveUp) {
+        SUPPORT_LOG("Speech cut short: no more audio from the TTS engine for %ds",
+                    SPEECH_GIVE_UP_SECONDS);
+    } else if (m_LongestPauseMs >= SPEECH_PAUSE_LOGGED_MS) {
+        SUPPORT_LOG("Speech paused for %dms, waiting for the TTS engine", m_LongestPauseMs.load());
+    }
 }
 
 void TtsAudioSource::Abandon() {
@@ -294,8 +309,6 @@ int TtsAudioSource::readPcm(float *outMono, int numFrames) {
     auto *writePtr = m_RawBuf.data();
     int remaining = rawBytesNeeded;
 
-#define TIMEOUT_READS_WITHOUT_DATA 5
-
     while (remaining > 0) {
         ssize_t bytesRead = read(m_TtsSocket, writePtr, remaining);
         if (bytesRead == 0) {
@@ -307,15 +320,30 @@ int TtsAudioSource::readPcm(float *outMono, int numFrames) {
             }
             break;
         } else if (bytesRead == -1) {
-            ++m_ReadsWithoutData;
-            if (m_ReadsWithoutData > TIMEOUT_READS_WITHOUT_DATA) {
+            if (errno == EINTR) {
+                continue;
+            }
+            if (totalBytesRead > 0) {
+                break;
+            }
+            bool failed = (errno != EAGAIN && errno != EWOULDBLOCK);
+            m_FramesWithoutData += numFrames;
+            if (failed || m_FramesWithoutData >= SPEECH_GIVE_UP_SECONDS * deviceSampleRate) {
+                m_GaveUp = !failed;
+                // Any more that the engine writes must fail. Left open, the socket would fill up
+                // and block the engine, and with it all of the speech after this.
+                shutdown(m_TtsSocket, SHUT_RDWR);
                 m_Finished = true;
                 m_pParent->Eof();
-                return 0;
             }
-            break;
+            return 0;
         }
-        m_ReadsWithoutData = 0;
+        if (m_HasData && m_FramesWithoutData > 0) {
+            int pauseMs = static_cast<int>(1000LL * m_FramesWithoutData / deviceSampleRate);
+            m_LongestPauseMs = std::max(m_LongestPauseMs.load(), pauseMs);
+        }
+        m_HasData = true;
+        m_FramesWithoutData = 0;
         writePtr += bytesRead;
         remaining -= static_cast<int>(bytesRead);
         totalBytesRead += bytesRead;

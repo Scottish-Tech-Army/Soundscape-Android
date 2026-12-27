@@ -13,6 +13,22 @@ Smaller findings that don't belong with any other page.
 * TOC
 {:toc}
 
+## Knowing when Android speech has finished
+
+Speech is made with `synthesizeToFile`, writing to a socket that the C++ audio engine reads
+(`TtsAudioSource`). `UtteranceProgressListener.onDone` is never called for it: at the end, the
+system goes back to write a WAV header at the start of the "file", which fails on a socket. The end
+is when the socket closes. For that, `TtsEngine` has to close its own copy of the sending end once
+the service has been given one.
+
+* An empty socket isn't the end. The TTS engine can be held up partway through, and up to 2.0.127 a
+  pause of about 60 ms cut the rest of the speech off.
+* Never stop reading a socket and leave it open. It fills up, and the TTS engine blocks trying to
+  write to it, so no later speech can start. In logcat, that shows as a `FileSynthesisRequest`
+  `Connection reset by peer` error when the socket is finally closed.
+
+`SpeechStreamTest` covers both, by taking the place of the TTS engine.
+
 ## Opening the email app for Contact Support
 
 `MainActivity.contactSupport()` opens the user's email app directly, with no chooser, and fills

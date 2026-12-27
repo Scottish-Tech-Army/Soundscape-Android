@@ -135,8 +135,13 @@ namespace soundscape {
 
     private:
         int m_TtsSocket;
-        int m_ReadsWithoutData = 0;
         int m_SourceSocketForDebug;
+        // In frames at the device's rate, and reset by the next data
+        int m_FramesWithoutData = 0;
+        bool m_HasData = false;
+        // Set on the audio thread, and logged by the destructor on the thread that deletes this
+        std::atomic<int> m_LongestPauseMs{0};
+        std::atomic<bool> m_GaveUp{false};
         std::atomic<bool> m_Finished{false};
         SimpleResampler m_Resampler;
 

@@ -301,7 +301,8 @@ class TtsEngine(
             textToSpeech.setOnUtteranceProgressListener(object : UtteranceProgressListener() {
 
                 override fun onDone(utteranceId: String) {
-                    // TODO: This never seems to be called, why?
+                    // Never called: the service finishes by going back to write a header at the
+                    // start of the file, which fails on a socket. See FileSynthesisCallback.done().
                     logger.e { "OnDone $utteranceId" }
                 }
 
@@ -482,6 +483,10 @@ class TtsEngine(
                         }
                     }
                     socket?.use { textToSpeech.synthesizeToFile(text, params, it, utteranceId) }
+                    // The service has its own copy now, and closes that at the end of the speech.
+                    // Close ours, so that the native source sees the socket close and knows that
+                    // it has all of the speech, rather than having to guess from a pause.
+                    synchronized(ttsSockets) { ttsSocket.close() }
                 }
                 true
             }
