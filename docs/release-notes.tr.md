@@ -40,12 +40,51 @@ Bu değişiklikler beta sürümünde yer alıyor ve bir sonraki kararlı sürüm
   öncekini sessize almış olsanız bile her zaman sesli başlar. Bir rotada ileri veya geri düğmesine
   hızlıca basmak artık yanlış işaretin çalmasına yol açmaz ve bir kısayoldan ya da sesli asistandan
   *İşareti Durdur* artık işareti ana ekrandan da kaldırır.
+* **Android'de anonslar artık yarıda kesilmiyor**; bu, yoğun çalışan bir telefon konuşmayı
+  oluşturmakta geciktiğinde oluyordu. Bu sorun bir sonraki anonsun okunmasını da engelleyebiliyordu.
 * iPhone'da, oradaki bazı anahtarları değiştirdikten sonra *Ayarlar*'ı açmak artık uygulamanın
   çökmesine yol açmıyor.
 * **Yer adları.** Bir yer, dilinizdeki adıyla, ardından diliniz Latin harfleriyle yazılıyorsa
   İngilizce adıyla, aksi halde yerel adıyla anılır. Bilgisayarın otomatik olarak ürettiği Latin
   harfli yazımlar artık kullanılmıyor.
+* **Çevrimdışı haritalar başkalarıyla paylaşılabilir**; onlar da hiçbir şey indirmeden haritaları
+  yükleyebilir. Bunun ne zaman işe yaradığını ve nasıl yapıldığını öğrenmek için [Çevrimdışı
+  haritaları paylaşma](#sharing-offline-maps) bölümüne bakın.
+* **Çevrimdışı harita ayrıntıları, haritanın oluşturulduğu tarihi gösteriyor**; böylece
+  telefonunuzdaki haritayı en yenisiyle karşılaştırabilirsiniz.
+* **Çevrimdışı haritalar neyi kapsadıklarını belirtiyor**: bir şehir ve çevresi, bir eyaletin veya
+  ilin tamamı ya da bir ülkenin tamamı. Quebec ve New York gibi bazı haritalar, içlerindeki bir
+  şehirle aynı adı taşır.
 * Ana dili konuşanların incelemeleri sayesinde birçok çeviride düzeltmeler.
+
+### Çevrimdışı haritaları paylaşma {#sharing-offline-maps}
+
+Çevrimdışı harita sayesinde Soundscape internet bağlantısı olmadan çalışır. Şimdiye kadar herkesin
+kendi haritasını indirmesi gerekiyordu. Artık bir kişi haritayı indirip başkalarına verebilir. Bu,
+şu durumlarda işe yarar:
+
+* birisi, bağlantısı yavaş veya güvenilmez olduğu ya da sunucumuza ulaşamadığı için harita
+  indiremiyorsa
+* mobil veri pahalı veya sınırlıysa: harita, veri kullanmadan doğrudan yakındaki bir telefona
+  gönderilebilir
+* bir grup aynı yere gidiyorsa ve haritayı yalnızca birinin indirmesi yeterliyse.
+
+İndirilmiş bir haritayı başka birine vermek için *Çevrimdışı haritalar* bölümünü açın, haritayı
+seçin, ardından *Çevrimdışı haritayı paylaş* seçeneğini seçin. Harita dosyaları genellikle e-posta
+için çok büyüktür, ancak birçok mesajlaşma uygulamasıyla veya doğrudan yakındaki bir telefona
+gönderilebilir. Android telefonlarda *Kopyasını kaydet*, dosyayı seçtiğiniz yere, örneğin bir USB
+belleğe kaydeder.
+
+Yakındaki bir telefona harita göndermek için Android'de Quick Share'i, iPhone'da AirDrop'u kullanın.
+iPhone'da haritayı paylaşım seçeneklerinden Dosyalar uygulamasına da kaydedebilirsiniz.
+
+Çevrimdışı harita indiremiyorsanız, indirebilen biri size harita dosyasını gönderebilir, örneğin bir
+mesajlaşma uygulamasıyla. Yüklemek için *Çevrimdışı haritalar* bölümünü açın, *Dosyadan çevrimdışı
+harita içe aktar* seçeneğini seçin ve dosyayı seçin.
+
+Dosyayı, aldığınız uygulamadan doğrudan Soundscape ile de açabilirsiniz. Haritalar Android ile
+iPhone arasında paylaşılabilir, ancak her iki kişinin de Soundscape'in bu sürümüne veya daha
+yenisine ihtiyacı vardır.
 
 ## 2.0.95 ile 2.0.120 arasındaki değişiklikler
 

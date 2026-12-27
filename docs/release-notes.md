@@ -36,17 +36,44 @@ These changes are in the beta and will be in the next production release.
 * **Place names.** A place is called by its name in your language, then by its English name if
   your language is written in Latin letters, and otherwise by its local name. Computer-generated
   spellings in Latin letters are no longer used.
-* **Offline maps can be imported from a file.** If you can't download an offline map yourself,
-  someone who can may send you the map file, for example in a messaging app. To install it, select
-  *Import offline map from file* on the *Offline maps* screen. You can also open the file with
-  Soundscape.
-* **Downloaded offline maps can be passed on to other people.** Select the map on the *Offline maps*
-  screen, then *Share offline map*. On Android, *Save a copy* saves the file where you choose.
+* **Offline maps can be shared with other people**, who can install them without downloading
+  anything. See [Sharing offline maps](#sharing-offline-maps) for why you might want to, and how.
 * **The details of an offline map show the date it was created**, so you can compare the map on your
   phone with the latest one.
 * **Offline maps say what they cover**: a city and its surrounding area, a whole state or province,
   or a whole country. Some, such as Quebec and New York, have the same name as a city in them.
 * Corrections to many translations, from native speakers' reviews.
+
+### Sharing offline maps
+
+With an offline map, Soundscape works without an internet connection. Until now, everyone had to
+download their own. Now one person can download a map and pass it on, which helps when:
+
+* someone can't download maps, because their connection is slow or unreliable, or can't reach our
+  server
+* mobile data is expensive, or limited: a map can be sent straight to a phone nearby, without using
+  any
+* a group is going to the same place, and only one of them needs to download the map.
+
+To share a map that you've downloaded:
+
+1. Open the menu and select *Offline maps*.
+2. Select the map under *Maps already downloaded*.
+3. Select *Share offline map*, then choose how to send it. Maps are often too big for email, but many
+   messaging apps can send them. To send one to a phone nearby, use Quick Share on Android or AirDrop
+   on iPhone.
+
+On Android, you can also select *Save a copy* to save the map where you choose, such as a USB drive.
+On iPhone, choose *Save to Files* after selecting *Share offline map*.
+
+To install a map that someone has sent you:
+
+1. Save the file on your phone.
+2. Open the menu and select *Offline maps*.
+3. Select *Import offline map from file*, then choose the file.
+
+You can also open the file with Soundscape, straight from the app you received it in. Maps can be
+shared between Android and iPhone, but both people need this version of Soundscape or later.
 
 ## Changes between 2.0.95 and 2.0.120
 

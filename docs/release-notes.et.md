@@ -40,12 +40,49 @@ Need muudatused on beetaversioonis ja jõuavad järgmisse tootmisversiooni.
   kui vaigistasite eelmise. Kiire vajutamine nupule järgmine või eelmine marsruudil ei jäta enam
   valet majakat mängima ning *Peata majakas* otsetee või häälassistendi kaudu eemaldab nüüd majaka
   ka avakuvalt.
+* **Androidis ei katke häälteated enam poole pealt**, kui hõivatud telefon loob kõnet aeglaselt. See
+  võis takistada ka järgmise häälteate esitamist.
 * iPhone'is ei jookse rakendus enam kokku, kui avate *Seadistused* pärast seda, kui olete seal mõnda
   lülitit muutnud.
 * **Kohanimed.** Kohta nimetatakse selle nimega sinu keeles, seejärel ingliskeelse nimega, kui sinu
   keelt kirjutatakse ladina tähtedega, ja muidu kohaliku nimega. Arvuti loodud ladinatähelisi
   kirjapilte enam ei kasutata.
+* **Võrguühenduseta kaarte saab jagada teistega**, kes saavad need installida midagi alla laadimata.
+  Millal see kasulik on ja kuidas seda teha, loe jaotisest [Võrguühenduseta kaartide
+  jagamine](#sharing-offline-maps).
+* **Võrguühenduseta kaardi üksikasjad näitavad selle loomise kuupäeva**, nii et saad võrrelda
+  telefonis olevat kaarti uusimaga.
+* **Võrguühenduseta kaardid ütlevad, mida need hõlmavad**: linna ja selle ümbrust, tervet osariiki
+  või provintsi või tervet riiki. Mõnel, näiteks Québecil ja New Yorgil, on sama nimi kui selles
+  asuval linnal.
 * Parandused paljudes tõlgetes emakeelsete kõnelejate ülevaatuste põhjal.
+
+### Võrguühenduseta kaartide jagamine {#sharing-offline-maps}
+
+Võrguühenduseta kaardiga töötab Soundscape ilma internetiühenduseta. Seni pidi igaüks oma kaardi ise
+alla laadima. Nüüd saab üks inimene kaardi alla laadida ja teistele edasi anda, millest on abi siis,
+kui:
+
+* keegi ei saa kaarte alla laadida, sest tema ühendus on aeglane või ebakindel või ta ei pääse ligi
+  meie serverile
+* mobiilne andmeside on kallis või piiratud: kaardi saab saata otse läheduses olevasse telefoni
+  andmemahtu kulutamata
+* rühm läheb samasse kohta ja kaardi peab alla laadima ainult üks neist.
+
+Allalaaditud kaardi edasiandmiseks teisele inimesele ava *Võrguühenduseta kaardid*, vali kaart ja
+seejärel vali *Jaga võrguühenduseta kaarti*. Kaardifailid on e-posti jaoks sageli liiga suured, kuid
+neid saab saata paljudes sõnumirakendustes või otse läheduses olevasse telefoni. Androidi
+telefonides salvestab *Salvesta koopia* faili sinu valitud kohta, näiteks USB-mälupulgale.
+
+Kaardi saatmiseks läheduses olevasse telefoni kasuta Androidis Quick Share'i või iPhone'is AirDropi.
+iPhone'is saad kaardi jagamisvalikutest salvestada ka rakendusse Failid.
+
+Kui sa ei saa võrguühenduseta kaarti alla laadida, võib keegi, kes saab, saata sulle kaardifaili,
+näiteks sõnumirakenduses. Selle installimiseks ava *Võrguühenduseta kaardid*, vali *Impordi
+võrguühenduseta kaart failist* ja vali fail.
+
+Faili saab Soundscape'iga avada ka otse rakendusest, milles selle said. Kaarte saab jagada Androidi
+ja iPhone'i vahel, kuid mõlemal inimesel peab olema see või uuem Soundscape'i versioon.
 
 ## Muudatused versioonide 2.0.95 ja 2.0.120 vahel
 

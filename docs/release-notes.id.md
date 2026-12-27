@@ -41,12 +41,50 @@ Perubahan ini ada di versi beta dan akan hadir di rilis produksi berikutnya.
   bisu, meskipun Anda membisukan yang sebelumnya. Menekan berikutnya atau sebelumnya dengan cepat
   saat mengikuti rute tidak lagi membuat suar yang salah berbunyi, dan *Hentikan Suar* dari pintasan
   atau asisten suara kini juga menghapus suar dari layar utama.
+* **Di Android, pemberitahuan tidak lagi terpotong** saat ponsel yang sibuk lambat menghasilkan
+  ucapan. Hal ini juga bisa membuat pemberitahuan berikutnya tidak diucapkan.
 * Di iPhone, membuka *Pengaturan* tidak lagi membuat aplikasi mogok setelah Anda mengubah beberapa
   sakelar di sana.
 * **Nama tempat.** Sebuah tempat disebut dengan namanya dalam bahasa Anda, lalu dengan nama bahasa
   Inggrisnya jika bahasa Anda ditulis dengan huruf Latin, dan jika tidak, dengan nama lokalnya.
   Ejaan huruf Latin buatan komputer tidak lagi digunakan.
+* **Peta offline dapat dibagikan kepada orang lain**, yang dapat memasangnya tanpa mengunduh apa
+  pun. Lihat [Berbagi peta offline](#sharing-offline-maps) untuk mengetahui kapan ini berguna dan
+  bagaimana caranya.
+* **Detail peta offline menampilkan tanggal pembuatannya**, sehingga Anda dapat membandingkan peta
+  di ponsel dengan yang terbaru.
+* **Peta offline menyebutkan cakupannya**: kota dan sekitarnya, seluruh negara bagian atau provinsi,
+  atau seluruh negara. Beberapa di antaranya, seperti Quebec dan New York, bernama sama dengan
+  sebuah kota di dalamnya.
 * Perbaikan pada banyak terjemahan, berkat tinjauan penutur asli.
+
+### Berbagi peta offline {#sharing-offline-maps}
+
+Dengan peta offline, Soundscape berfungsi tanpa koneksi internet. Sebelumnya, setiap orang harus
+mengunduh petanya sendiri. Sekarang satu orang dapat mengunduh peta lalu memberikannya kepada orang
+lain, yang berguna ketika:
+
+* seseorang tidak dapat mengunduh peta karena koneksinya lambat atau tidak stabil, atau tidak dapat
+  menjangkau server kami
+* data seluler mahal atau terbatas: peta dapat dikirim langsung ke ponsel di dekat Anda tanpa
+  memakai data
+* sebuah kelompok pergi ke tempat yang sama, dan hanya satu orang yang perlu mengunduh petanya.
+
+Untuk memberikan peta yang sudah diunduh kepada orang lain, buka *Peta offline*, pilih petanya, lalu
+pilih *Bagikan peta offline*. File peta sering kali terlalu besar untuk email, tetapi dapat dikirim
+lewat banyak aplikasi pesan atau langsung ke ponsel di dekat Anda. Di ponsel Android, *Simpan
+salinan* menyimpan file di tempat yang Anda pilih, misalnya drive USB.
+
+Untuk mengirim peta ke ponsel di dekat Anda, gunakan Quick Share di Android atau AirDrop di iPhone.
+Di iPhone, Anda juga dapat menyimpan peta di aplikasi File dari opsi berbagi.
+
+Jika Anda tidak dapat mengunduh peta offline, orang yang bisa dapat mengirimkan file petanya kepada
+Anda, misalnya lewat aplikasi pesan. Untuk memasangnya, buka *Peta offline*, pilih *Impor peta
+offline dari file*, lalu pilih filenya.
+
+Anda juga dapat membuka file dengan Soundscape langsung dari aplikasi tempat Anda menerimanya. Peta
+dapat dibagikan antara Android dan iPhone, tetapi kedua orang memerlukan versi Soundscape ini atau
+yang lebih baru.
 
 ## Perubahan antara 2.0.95 dan 2.0.120
 

@@ -40,12 +40,52 @@ Mabadiliko haya yamo katika toleo la beta na yatakuja katika toleo kuu linalofua
   kunyamazishwa, hata kama ulinyamazisha ile iliyotangulia. Kubonyeza ifuatayo au iliyotangulia kwa
   haraka ukifuata njia hakuachi tena beacon isiyo sahihi ikicheza, na *Simamisha Beacon* kutoka kwa
   njia ya mkato au msaidizi wa sauti sasa huiondoa beacon pia kwenye skrini ya mwanzo.
+* **Kwenye Android, matangazo ya sauti hayakatizwi tena kabla ya kuisha** wakati simu yenye shughuli
+  nyingi inapochelewa kutengeneza matamshi. Hili pia lingeweza kuzuia tangazo linalofuata lisisemwe.
 * Kwenye iPhone, kufungua *Mipangilio* hakusababishi tena programu kuacha kufanya kazi baada ya
   kubadilisha baadhi ya swichi humo.
 * **Majina ya mahali.** Mahali huitwa kwa jina lake katika lugha yako, kisha kwa jina lake la
   Kiingereza ikiwa lugha yako huandikwa kwa herufi za Kilatini, na vinginevyo kwa jina lake la
   kienyeji. Maendelezo ya herufi za Kilatini yanayotengenezwa na kompyuta hayatumiki tena.
+* **Ramani za nje ya mtandao zinaweza kushirikiwa na watu wengine**, ambao wanaweza kuzisakinisha
+  bila kupakua chochote. Tazama [Kushiriki ramani za nje ya mtandao](#sharing-offline-maps) ili
+  kujua ni lini hili linafaa na jinsi ya kulifanya.
+* **Maelezo ya ramani ya nje ya mtandao yanaonyesha tarehe ilipoundwa**, ili uweze kulinganisha
+  ramani iliyo kwenye simu yako na ya hivi karibuni zaidi.
+* **Ramani za nje ya mtandao zinasema zinashughulikia eneo gani**: jiji na maeneo ya karibu, jimbo
+  au mkoa mzima, au nchi nzima. Baadhi, kama vile Quebec na New York, zina jina sawa na jiji lililo
+  ndani yake.
 * Marekebisho katika tafsiri nyingi, kutokana na ukaguzi wa wazungumzaji asilia.
+
+### Kushiriki ramani za nje ya mtandao {#sharing-offline-maps}
+
+Ukiwa na ramani ya nje ya mtandao, Soundscape hufanya kazi bila muunganisho wa intaneti. Hadi sasa,
+kila mtu alilazimika kupakua yake. Sasa mtu mmoja anaweza kupakua ramani na kuwapa wengine, jambo
+linalosaidia wakati:
+
+* mtu hawezi kupakua ramani kwa sababu muunganisho wake ni wa polepole au si wa kutegemewa, au
+  hawezi kufikia seva yetu
+* data ya simu ni ghali au ina kikomo: ramani inaweza kutumwa moja kwa moja kwa simu iliyo karibu
+  bila kutumia data
+* kikundi kinaenda mahali pamoja, na ni mmoja wao tu anayehitaji kupakua ramani.
+
+Ili kumpa mtu mwingine ramani uliyopakua, fungua *Ramani za Nje ya Mtandao*, chagua ramani, kisha
+uchague *Shiriki ramani ya nje ya mtandao*. Faili za ramani mara nyingi ni kubwa mno kwa barua pepe,
+lakini zinaweza kutumwa kwenye programu nyingi za ujumbe au moja kwa moja kwa simu iliyo karibu.
+Kwenye simu za Android, *Hifadhi nakala* huhifadhi faili mahali unapochagua, kwa mfano kwenye
+hifadhi ya USB.
+
+Ili kutuma ramani kwa simu iliyo karibu, tumia Quick Share kwenye Android au AirDrop kwenye iPhone.
+Kwenye iPhone, unaweza pia kuhifadhi ramani katika programu ya Files kutoka kwenye chaguo za
+kushiriki.
+
+Ikiwa huwezi kupakua ramani ya nje ya mtandao, mtu anayeweza anaweza kukutumia faili ya ramani, kwa
+mfano kwenye programu ya ujumbe. Ili kuisakinisha, fungua *Ramani za Nje ya Mtandao*, chagua *Ingiza
+ramani ya nje ya mtandao kutoka kwenye faili* kisha uchague faili.
+
+Unaweza pia kufungua faili kwa Soundscape moja kwa moja kutoka kwenye programu uliyoipokelea. Ramani
+zinaweza kushirikiwa kati ya Android na iPhone, lakini watu wote wawili wanahitaji toleo hili la
+Soundscape au jipya zaidi.
 
 ## Mabadiliko kati ya 2.0.95 na 2.0.120
 

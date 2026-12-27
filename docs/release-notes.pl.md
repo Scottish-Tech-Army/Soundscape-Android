@@ -40,11 +40,48 @@ Te zmiany są w wersji beta i trafią do następnej wersji produkcyjnej.
   wyciszenia, nawet jeśli poprzednie zostało wyciszone. Szybkie naciskanie przycisków następny lub
   poprzedni na trasie nie zostawia już grającego niewłaściwego naprowadzania, a *Zatrzymaj
   naprowadzanie* ze skrótu lub asystenta głosowego usuwa je teraz także z ekranu głównego.
+* **Na Androidzie powiadomienia nie są już ucinane**, gdy obciążony telefon wolno generuje mowę.
+  Mogło to też sprawić, że kolejne powiadomienie nie zostało odczytane.
 * Na iPhonie otwarcie *Ustawień* nie powoduje już awarii po zmianie niektórych przełączników.
 * **Nazwy miejsc.** Miejsce jest nazywane swoją nazwą w twoim języku, potem nazwą angielską, jeśli
   twój język zapisuje się alfabetem łacińskim, a w przeciwnym razie nazwą lokalną. Komputerowo
   generowane zapisy alfabetem łacińskim nie są już używane.
+* **Mapy offline można udostępniać innym osobom**, które mogą je zainstalować bez pobierania
+  czegokolwiek. Kiedy się to przydaje i jak to zrobić, opisujemy w części [Udostępnianie map
+  offline](#sharing-offline-maps).
+* **Szczegóły mapy offline pokazują datę jej utworzenia**, dzięki czemu możesz porównać mapę w
+  telefonie z najnowszą.
+* **Mapy offline informują, co obejmują**: miasto i okolice, cały stan, prowincję lub województwo
+  albo cały kraj. Niektóre, na przykład Quebec i Nowy Jork, nazywają się tak samo jak miasto, które
+  się w nich znajduje.
 * Poprawki w wielu tłumaczeniach, dzięki recenzjom rodzimych użytkowników języka.
+
+### Udostępnianie map offline {#sharing-offline-maps}
+
+Z mapą offline Soundscape działa bez połączenia z internetem. Dotąd każdy musiał pobrać własną.
+Teraz jedna osoba może pobrać mapę i przekazać ją innym, co przydaje się, gdy:
+
+* ktoś nie może pobrać map, bo ma wolne lub zawodne połączenie albo nie może połączyć się z naszym
+  serwerem
+* dane komórkowe są drogie lub ograniczone: mapę można wysłać bezpośrednio na telefon w pobliżu bez
+  ich zużywania
+* grupa wybiera się w to samo miejsce i tylko jedna osoba musi pobrać mapę.
+
+Aby przekazać pobraną mapę innej osobie, otwórz *Mapy offline*, wybierz mapę, a następnie wybierz
+*Udostępnij mapę offline*. Pliki map są często zbyt duże na e-mail, ale można je wysłać w wielu
+komunikatorach lub bezpośrednio na telefon w pobliżu. Na telefonach z Androidem *Zapisz kopię*
+zapisuje plik w wybranym przez ciebie miejscu, na przykład na pendrivie.
+
+Aby wysłać mapę na telefon w pobliżu, użyj Quick Share na Androidzie lub AirDrop na iPhonie. Na
+iPhonie możesz też zapisać mapę w aplikacji Pliki, korzystając z opcji udostępniania.
+
+Jeśli nie możesz pobrać mapy offline, ktoś, kto może, może przesłać ci plik mapy, na przykład w
+komunikatorze. Aby ją zainstalować, otwórz *Mapy offline*, wybierz *Importuj mapę offline z pliku* i
+wskaż plik.
+
+Plik możesz też otworzyć w Soundscape bezpośrednio z aplikacji, w której go otrzymujesz. Mapy można
+przekazywać między Androidem a iPhone’em, ale obie osoby potrzebują tej lub nowszej wersji
+Soundscape.
 
 ## Zmiany między wersjami 2.0.95 a 2.0.120
 

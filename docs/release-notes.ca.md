@@ -40,12 +40,51 @@ Aquests canvis són a la beta i arribaran amb la propera versió de producció.
   sempre comença sense silenciar, encara que haguéssiu silenciat l’anterior. Prémer de pressa
   següent o anterior durant una ruta ja no deixa sonant la balisa equivocada, i *Atura la balisa*
   des d’una drecera o un assistent de veu ara també treu la balisa de la pantalla d’inici.
+* **A Android, els avisos de veu ja no es tallen abans d’acabar** quan un telèfon ocupat triga a
+  generar la veu. Això també podia impedir que es digués l’avís següent.
 * A l’iPhone, obrir la *Configuració* ja no fa que l’aplicació es tanqui després d’haver-hi canviat
   alguns interruptors.
 * **Noms de llocs.** Un lloc s'anomena pel seu nom en la teva llengua, després pel seu nom en anglès
   si la teva llengua s'escriu amb lletres llatines, i si no, pel seu nom local. Ja no es fan servir
   les grafies en lletres llatines generades automàticament.
+* **Els mapes fora de línia es poden compartir amb altres persones**, que els poden instal·lar sense
+  descarregar res. Consulteu [Compartir mapes fora de línia](#sharing-offline-maps) per saber quan
+  és útil i com es fa.
+* **Els detalls d’un mapa fora de línia mostren la data en què es va crear**, perquè pugueu comparar
+  el mapa del telèfon amb el més recent.
+* **Els mapes fora de línia indiquen què cobreixen**: una ciutat i la seva rodalia, tot un estat o
+  una província, o tot un país. Alguns, com ara Quebec i Nova York, tenen el mateix nom que una
+  ciutat que hi ha dins.
 * Correccions en moltes traduccions, gràcies a les revisions de parlants nadius.
+
+### Compartir mapes fora de línia {#sharing-offline-maps}
+
+Amb un mapa fora de línia, Soundscape funciona sense connexió a Internet. Fins ara, tothom s’havia
+de descarregar el seu. Ara una persona pot descarregar un mapa i passar-lo a les altres, cosa que és
+útil quan:
+
+* algú no pot descarregar mapes perquè té una connexió lenta o poc fiable, o perquè no pot accedir
+  al nostre servidor
+* les dades mòbils són cares o limitades: es pot enviar un mapa directament a un telèfon proper
+  sense gastar-ne
+* un grup va al mateix lloc i només cal que una persona descarregui el mapa.
+
+Per passar un mapa descarregat a una altra persona, obre *Mapes fora de línia*, selecciona el mapa i
+després selecciona *Comparteix el mapa fora de línia*. Els fitxers de mapes sovint són massa grans
+per enviar-los per correu electrònic, però es poden enviar en moltes aplicacions de missatgeria o
+directament a un telèfon proper. Als telèfons Android, *Desa una còpia* desa el fitxer on triïs, per
+exemple en una memòria USB.
+
+Per enviar un mapa a un telèfon proper, feu servir Quick Share a Android o AirDrop a l’iPhone. A
+l’iPhone, també podeu desar el mapa a l’aplicació Fitxers des de les opcions de compartir.
+
+Si no pots descarregar un mapa fora de línia, algú que sí que pugui te'n pot enviar el fitxer, per
+exemple en una aplicació de missatgeria. Per instal·lar-lo, obre *Mapes fora de línia*, selecciona
+*Importa un mapa fora de línia des d'un fitxer* i tria el fitxer.
+
+També podeu obrir el fitxer amb Soundscape directament des de l’aplicació on l’heu rebut. Els mapes
+es poden compartir entre Android i iPhone, però totes dues persones necessiten aquesta versió de
+Soundscape o una de posterior.
 
 ## Canvis entre la 2.0.95 i la 2.0.120
 

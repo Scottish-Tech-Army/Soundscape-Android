@@ -40,12 +40,47 @@ Ove su promjene u beta verziji i stići će sa sljedećom produkcijskom verzijom
   utišavanja, čak i ako ste prethodni utišali. Brzo pritiskanje sljedećeg ili prethodnog na ruti
   više ne ostavlja da svira pogrešan svjetionik, a *Zaustavi svjetionik* iz prečaca ili glasovnog
   pomoćnika sada uklanja svjetionik i s početnog zaslona.
+* **Na Androidu se najave više ne prekidaju prije kraja** kada zauzet telefon sporo stvara govor.
+  Zbog toga se ponekad nije izgovorila ni sljedeća najava.
 * Na iPhoneu se aplikacija više ne ruši pri otvaranju *Postavki* nakon što ste ondje promijenili
   neke prekidače.
 * **Nazivi mjesta.** Mjesto se naziva svojim nazivom na vašem jeziku, zatim engleskim nazivom ako se
   vaš jezik piše latinicom, a inače lokalnim nazivom. Računalno stvoreni zapisi latinicom više se ne
   koriste.
+* **Izvanmrežne karte mogu se dijeliti s drugima**, koji ih mogu instalirati bez ikakvog
+  preuzimanja. Kada je to korisno i kako se radi, pročitajte u odjeljku [Dijeljenje izvanmrežnih
+  karata](#sharing-offline-maps).
+* **Pojedinosti o izvanmrežnoj karti prikazuju datum njezine izrade**, pa kartu na telefonu možete
+  usporediti s najnovijom.
+* **Izvanmrežne karte navode što obuhvaćaju**: grad i okolicu, cijelu saveznu državu ili pokrajinu
+  ili cijelu zemlju. Neke, poput Quebeca i New Yorka, imaju isti naziv kao grad u njima.
 * Ispravci u mnogim prijevodima, na temelju pregleda izvornih govornika.
+
+### Dijeljenje izvanmrežnih karata {#sharing-offline-maps}
+
+Uz izvanmrežnu kartu Soundscape radi bez internetske veze. Dosad je svatko morao preuzeti svoju.
+Sada jedna osoba može preuzeti kartu i proslijediti je drugima, što je korisno kada:
+
+* netko ne može preuzeti karte jer mu je veza spora ili nepouzdana ili ne može pristupiti našem
+  poslužitelju
+* su mobilni podaci skupi ili ograničeni: karta se može poslati izravno na telefon u blizini bez
+  njihove potrošnje
+* grupa ide na isto mjesto, a samo jedna osoba treba preuzeti kartu.
+
+Da biste preuzetu kartu proslijedili nekom drugom, otvorite *Izvanmrežne karte*, odaberite kartu, a
+zatim odaberite *Podijeli izvanmrežnu kartu*. Datoteke karata često su prevelike za e-poštu, ali
+mogu se poslati u mnogim aplikacijama za poruke ili izravno na telefon u blizini. Na Android
+telefonima *Spremi kopiju* sprema datoteku na mjesto koje odaberete, na primjer na USB pogon.
+
+Za slanje karte na telefon u blizini upotrijebite Quick Share na Androidu ili AirDrop na iPhoneu. Na
+iPhoneu kartu možete i spremiti u aplikaciju Datoteke iz opcija dijeljenja.
+
+Ako ne možete preuzeti izvanmrežnu kartu, netko tko može može vam poslati datoteku karte, na primjer
+u aplikaciji za poruke. Da biste je instalirali, otvorite *Izvanmrežne karte*, odaberite *Uvezi
+izvanmrežnu kartu iz datoteke* i odaberite datoteku.
+
+Datoteku možete otvoriti u Soundscapeu i izravno iz aplikacije u kojoj ste je primili. Karte se mogu
+dijeliti između Androida i iPhonea, ali obje osobe trebaju ovu ili noviju verziju Soundscapea.
 
 ## Promjene između verzija 2.0.95 i 2.0.120
 
