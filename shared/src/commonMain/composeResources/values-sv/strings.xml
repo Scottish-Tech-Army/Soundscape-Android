@@ -568,6 +568,7 @@
     <string name="offline_maps_loading_manifest">Läser in lista över offlinekartor</string>
     <string name="offline_map_details_delete">Ta bort offlinekarta</string>
     <string name="offline_map_details_download">Ladda ned offlinekarta</string>
+    <string name="offline_map_details_created">Kartan skapades: %1$s</string>
     <string name="offline_map_details_size_on_phone">Storlek på telefonen: %1$s</string>
     <string name="offline_map_details_size_on_server">Nedladdningsstorlek: %1$s</string>
     <string name="offline_map_details_name">Kartnamn: %1$s</string>

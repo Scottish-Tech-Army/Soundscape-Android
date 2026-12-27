@@ -7,6 +7,8 @@ import okio.Path.Companion.toPath
 import org.scottishtecharmy.soundscape.geoengine.WANTED_EXTRACT_SCHEMA
 import org.scottishtecharmy.soundscape.geoengine.utils.pmtiles.PmTilesReader
 import org.scottishtecharmy.soundscape.geojsonparser.geojson.Feature
+import org.scottishtecharmy.soundscape.network.GeoJsonParser
+import org.scottishtecharmy.soundscape.platform.parseGpxTimestamp
 import org.scottishtecharmy.soundscape.platform.systemFileSystem
 
 fun findExtractPaths(path: String): List<String> {
@@ -56,6 +58,50 @@ fun isPmtilesUsable(path: String): Boolean = validatePmtiles(path)?.usable ?: fa
 fun readExtractSchema(path: String): Int = validatePmtiles(path)?.schema ?: 0
 
 /**
+ * When the extract at [path] was built, in milliseconds since the epoch, from the copy of its
+ * manifest entry that the file carries, or null if it has none. See [extractBuildDate].
+ *
+ * Shares [isPmtilesUsable]'s cache.
+ */
+fun readExtractBuildDate(path: String): Long? = validatePmtiles(path)?.buildDate
+
+/**
+ * When the extract that a manifest entry or sidecar describes was built, in milliseconds since the
+ * epoch, or null if it doesn't say. Two builds can share the same OpenStreetMap data, so this isn't
+ * the date of the data. Nor is it "planetiler:buildtime" in a file's metadata, which is when the
+ * planetiler program was built.
+ *
+ * It is the "created" property when there is one, and otherwise the date in the filename's build
+ * prefix. An empty "created" means that the date isn't known, whatever the filename says.
+ */
+fun extractBuildDate(entry: Feature): Long? {
+    val created = entry.properties?.get("created") as? String
+    if (created != null) return parseGpxTimestamp(created)
+    return buildDateFromFilename(entry.properties?.get("filename") as? String ?: return null)
+}
+
+/** The date in a build prefix, e.g. 6 December 2026 for "20261206-2149-glasgow-gb.pmtiles". */
+internal fun buildDateFromFilename(filename: String): Long? {
+    val prefix = buildPrefixRegex.find(filename.substringAfterLast('/'))?.value ?: return null
+    val (year, month, day) =
+        listOf(prefix.substring(0, 4), prefix.substring(4, 6), prefix.substring(6, 8))
+    if (month.toInt() !in 1..12 || day.toInt() !in 1..31) return null
+    return parseGpxTimestamp("$year-$month-${day}T00:00:00Z")
+}
+
+/** The manifest entry that an extract carries in its own metadata, or null if it has none. */
+internal fun parseOwnManifestEntry(metadataJson: ByteArray): Feature? = try {
+    Json.parseToJsonElement(metadataJson.decodeToString())
+        .jsonObject[EXTRACT_METADATA_KEY]
+        ?.let { GeoJsonParser.parseFeature(it.toString()) }
+} catch (_: Exception) {
+    null
+}
+
+/** Where step2-generate-extracts-from-geojson.py puts an extract's own manifest entry. */
+private const val EXTRACT_METADATA_KEY = "soundscape:extract"
+
+/**
  * Whether a downloaded extract should be flagged as needing an update. That is only the case when
  * re-downloading it would bring in tile contents that this version of the app makes use of: the
  * server has an extract with a newer schema than the one on the phone ([manifestEntry]'s "schema"),
@@ -94,10 +140,13 @@ private fun validatePmtiles(path: String): PmtilesValidation? {
     }
 
     var schema = 0
+    var buildDate: Long? = null
     val usable = try {
         val reader = PmTilesReader(okioPath)
         try {
-            schema = parseSchema(reader.readMetadata())
+            val metadataJson = reader.readMetadata()
+            schema = parseSchema(metadataJson)
+            buildDate = parseOwnManifestEntry(metadataJson)?.let { extractBuildDate(it) }
             reader.validateIntegrity(size ?: 0L)
         } finally {
             reader.close()
@@ -106,7 +155,7 @@ private fun validatePmtiles(path: String): PmtilesValidation? {
     } catch (_: Exception) {
         false
     }
-    val validation = PmtilesValidation(size, lastModified, usable, schema)
+    val validation = PmtilesValidation(size, lastModified, usable, schema, buildDate)
     pmtilesUsableCache[path] = validation
     return validation
 }
@@ -126,6 +175,7 @@ private class PmtilesValidation(
     val lastModified: Long?,
     val usable: Boolean,
     val schema: Int,
+    val buildDate: Long?,
 )
 
 private val pmtilesUsableCache = mutableMapOf<String, PmtilesValidation>()

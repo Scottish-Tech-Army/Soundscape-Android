@@ -572,6 +572,7 @@
     <string name="offline_maps_loading_manifest">Caricamento dell'elenco delle mappe offline</string>
     <string name="offline_map_details_delete">Elimina mappa offline</string>
     <string name="offline_map_details_download">Scarica la mappa offline</string>
+    <string name="offline_map_details_created">Data di creazione della mappa: %1$s</string>
     <string name="offline_map_details_size_on_phone">Dimensioni sul telefono: %1$s</string>
     <string name="offline_map_details_size_on_server">Dimensione del download: %1$s</string>
     <string name="offline_map_details_name">Nome della mappa: %1$s</string>

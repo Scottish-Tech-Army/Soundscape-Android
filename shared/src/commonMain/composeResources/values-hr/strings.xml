@@ -1428,6 +1428,7 @@
     <string name="offline_map_details_save_copy">Spremi kopiju (%1$s)</string>
     <string name="offline_map_details_delete">Izbriši izvanmrežnu kartu</string>
     <string name="offline_map_details_download">Preuzmi izvanmrežnu kartu</string>
+    <string name="offline_map_details_created">Datum izrade karte: %1$s</string>
     <string name="offline_map_details_size_on_phone">Veličina na telefonu: %1$s</string>
     <string name="offline_map_details_size_on_server">Veličina preuzimanja: %1$s</string>
     <string name="offline_map_details_name">Naziv karte: %1$s</string>

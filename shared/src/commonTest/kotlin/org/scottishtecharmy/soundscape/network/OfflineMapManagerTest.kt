@@ -27,6 +27,7 @@ import org.scottishtecharmy.soundscape.screens.home.offlinemaps.NearbyExtractsSt
 import kotlin.random.Random
 import kotlin.test.AfterTest
 import kotlin.test.BeforeTest
+import org.scottishtecharmy.soundscape.utils.buildDateFromFilename
 import kotlin.test.Test
 import kotlin.test.assertEquals
 import kotlin.test.assertFalse
@@ -1377,6 +1378,69 @@ class OfflineMapManagerTest {
         )
         assertNotNull(downloadedFile("glasgow-gb"))
         manager.listedWhen { it["extract-size-string"] == "${newBuild.size} bytes" }
+    }
+
+    // When an extract was built. 1796515200000 is 6 December 2026, at midnight UTC.
+
+    private fun glasgowCreated(created: String) = PmTilesFixture.build(
+        hasTileEntry = true,
+        bounds = glasgowBounds,
+        extract = squareFeatureJson("Glasgow", "glasgow-gb.pmtiles", -4.3, 55.8, -4.2, 55.9)
+            .replace("\"filename\"", "\"created\": \"$created\", \"filename\""),
+    )
+
+    @Test
+    fun buildDate_isTheOneInTheFile() = runBlocking<Unit> {
+        // Even when the manifest has a later build.
+        val manager = importManager(glasgowManifest("20261225-1000", 1, 0))
+        manager.refreshAndWait()
+        manager.importAndWait("a.bin", glasgowCreated("2026-12-06T21:49:00Z"))
+
+        assertEquals(1_796_593_740_000L, manager.listedWhen { true }["build-date"])
+    }
+
+    @Test
+    fun buildDate_ofADownload_comesFromTheNameItWasDownloadedAs() = runBlocking<Unit> {
+        val downloader = RecordingFileDownloader { _, destPath, _ ->
+            systemFileSystem.write(destPath.toPath()) { write(validExtract) }
+            DownloadResultCommon.Success
+        }
+        val size = validExtract.size.toLong()
+        val manager = importManager(glasgowManifest("20261206-2149", size, 0), downloader)
+        manager.refreshAndWait()
+        manager.startDownload(manager.manifest.value!!.features.single())
+        waitUntil { manager.downloadState.value == DownloadStateCommon.Success }
+        assertEquals(1_796_515_200_000L, manager.listedWhen { true }["build-date"])
+
+        // And stays when the server has a later one.
+        val later = importManager(glasgowManifest("20261225-1000", size, 0))
+        later.refreshAndWait()
+        assertEquals(1_796_515_200_000L, later.listedWhen { true }["build-date"])
+    }
+
+    @Test
+    fun buildDate_ofAnImport_isTheManifestsOnlyIfItIsTheSameBuild() = runBlocking<Unit> {
+        val old = PmTilesFixture.build(hasTileEntry = true, bounds = glasgowBounds)
+        val size = old.size.toLong()
+
+        val same = importManager(glasgowManifest("20261206-2149", size, 0))
+        same.refreshAndWait()
+        same.importAndWait("a.bin", old)
+        assertEquals(1_796_515_200_000L, same.listedWhen { true }["build-date"])
+
+        val different = importManager(glasgowManifest("20261206-2149", size + 1, 0))
+        different.refreshAndWait()
+        different.importAndWait("a.bin", old)
+        assertNull(different.listedWhen { true }["build-date"])
+    }
+
+    @Test
+    fun buildDate_unknown_isNull() = runBlocking<Unit> {
+        val manager = offlineManager()
+        manager.importAndWait("glasgow-gb.pmtiles", validExtract)
+
+        assertNull(manager.listedWhen { true }["build-date"])
+        assertNull(buildDateFromFilename("20269999-2149-glasgow-gb.pmtiles"))
     }
 
     // An import whose filename says nothing about it

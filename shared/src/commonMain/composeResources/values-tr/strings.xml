@@ -503,6 +503,7 @@
     <string name="offline_map_details_save_copy">Kopyasını kaydet (%1$s)</string>
     <string name="offline_map_details_delete">Çevrimdışı haritayı sil</string>
     <string name="offline_map_details_download">Çevrimdışı haritayı indir</string>
+    <string name="offline_map_details_created">Haritanın oluşturulma tarihi: %1$s</string>
     <string name="offline_map_details_size_on_phone">Telefondaki boyutu: %1$s</string>
     <string name="offline_map_details_size_on_server">İndirme boyutu: %1$s</string>
     <string name="offline_map_details_name">Harita adı: %1$s</string>

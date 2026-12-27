@@ -751,6 +751,7 @@
     <string name="offline_map_details_save_copy">Įrašyti kopiją (%1$s)</string>
     <string name="offline_map_details_delete">Ištrinti žemėlapį</string>
     <string name="offline_map_details_download">Parsisiųsti žemėlapį</string>
+    <string name="offline_map_details_created">Žemėlapio sukūrimo data: %1$s</string>
     <string name="offline_map_details_size_on_phone">Dydis telefone: %1$s</string>
     <string name="offline_map_details_size_on_server">Siuntimo dydis: %1$s</string>
     <string name="offline_map_details_name">Žemėlapio pavadinimas: %1$s</string>

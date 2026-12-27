@@ -569,6 +569,7 @@
     <string name="offline_maps_loading_manifest">در حال بارگذاری فهرست نقشه‌های آفلاین</string>
     <string name="offline_map_details_delete">حذف نقشه‌ی آفلاین</string>
     <string name="offline_map_details_download">دانلود نقشه‌ی آفلاین</string>
+    <string name="offline_map_details_created">تاریخ ایجاد نقشه: %1$s</string>
     <string name="offline_map_details_size_on_phone">حجم روی گوشی: %1$s</string>
     <string name="offline_map_details_size_on_server">حجم دانلود: %1$s</string>
     <string name="offline_map_details_name">نام نقشه: %1$s</string>

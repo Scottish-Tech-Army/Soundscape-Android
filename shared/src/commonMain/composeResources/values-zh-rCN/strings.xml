@@ -1060,6 +1060,7 @@
     <string name="offline_map_details_save_copy">保存副本（%1$s）</string>
     <string name="offline_map_details_delete">删除离线地图</string>
     <string name="offline_map_details_download">下载离线地图</string>
+    <string name="offline_map_details_created">地图创建日期：%1$s</string>
     <string name="offline_map_details_size_on_phone">手机上的大小：%1$s</string>
     <string name="offline_map_details_size_on_server">下载大小：%1$s</string>
     <string name="offline_map_details_name">地图名称：%1$s</string>

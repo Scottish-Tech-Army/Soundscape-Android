@@ -661,6 +661,7 @@
     <string name="offline_map_details_save_copy">Desa una còpia (%1$s)</string>
     <string name="offline_map_details_delete">Suprimeix el mapa fora de línia</string>
     <string name="offline_map_details_download">Descarrega el mapa fora de línia</string>
+    <string name="offline_map_details_created">Data de creació del mapa: %1$s</string>
     <string name="offline_map_details_size_on_phone">Mida al telèfon: %1$s</string>
     <string name="offline_map_details_size_on_server">Mida de la descàrrega: %1$s</string>
     <string name="offline_map_details_name">Nom del mapa: %1$s</string>

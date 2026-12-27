@@ -576,6 +576,7 @@
     <string name="offline_maps_loading_manifest">Загрузка списка офлайн‑карт</string>
     <string name="offline_map_details_delete">Удалить офлайн‑карту</string>
     <string name="offline_map_details_download">Загрузить офлайн-карту</string>
+    <string name="offline_map_details_created">Дата создания карты: %1$s</string>
     <string name="offline_map_details_size_on_phone">Размер на телефоне: %1$s</string>
     <string name="offline_map_details_size_on_server">Размер загрузки: %1$s</string>
     <string name="offline_map_details_name">Название карты: %1$s</string>

@@ -546,6 +546,7 @@
     <string name="offline_map_details_save_copy">Salvesta koopia (%1$s)</string>
     <string name="offline_map_details_delete">Kustuta võrguühenduseta kaart</string>
     <string name="offline_map_details_download">Laadi alla võrguühenduseta kaart</string>
+    <string name="offline_map_details_created">Kaardi loomise kuupäev: %1$s</string>
     <string name="offline_map_details_size_on_phone">Suurus telefonis: %1$s</string>
     <string name="offline_map_details_size_on_server">Allalaadimise suurus: %1$s</string>
     <string name="offline_map_details_name">Kaardi nimi: %1$s</string>

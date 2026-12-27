@@ -501,6 +501,7 @@
     <string name="offline_map_details_save_copy">Salvează o copie (%1$s)</string>
     <string name="offline_map_details_delete">Șterge harta offline</string>
     <string name="offline_map_details_download">Descarcă harta offline</string>
+    <string name="offline_map_details_created">Data creării hărții: %1$s</string>
     <string name="offline_map_details_size_on_phone">Dimensiune pe telefon: %1$s</string>
     <string name="offline_map_details_size_on_server">Dimensiune descărcare: %1$s</string>
     <string name="offline_map_details_name">Nume hartă: %1$s</string>

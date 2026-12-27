@@ -1428,6 +1428,7 @@
     <string name="offline_map_details_save_copy">Сачувај копију (%1$s)</string>
     <string name="offline_map_details_delete">Обриши офлајн мапу</string>
     <string name="offline_map_details_download">Преузми офлајн мапу</string>
+    <string name="offline_map_details_created">Датум израде мапе: %1$s</string>
     <string name="offline_map_details_size_on_phone">Величина на телефону: %1$s</string>
     <string name="offline_map_details_size_on_server">Величина преузимања: %1$s</string>
     <string name="offline_map_details_name">Назив мапе: %1$s</string>

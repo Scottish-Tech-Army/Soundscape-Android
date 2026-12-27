@@ -102,6 +102,15 @@ Both give the file its logical name (`glasgow-gb.pmtiles`), without the local ti
 `OfflineMapManager.exportExtract` runs *Save a copy* as the manager's download job, so it shows
 progress, can be cancelled, and can't overlap a download, import or update.
 
+### When an extract was built
+The offline map details show the day the extract was built, which isn't the date of its OpenStreetMap
+data: two builds can use the same data. Step 2 records it as `created` in the manifest entry, both in
+the manifest and inside the extract. Extracts from before that only have the build prefix of their
+filename in the manifest (`20261206-2149-`), which is kept in the sidecar when one is downloaded. An
+imported file without `created` gets the manifest's date only if it is exactly the manifest's size, as
+otherwise it is from another build. `planetiler:buildtime` in the metadata is no use here: it is when
+the planetiler program was built.
+
 ## Map updates
 Whenever we rebuild the planet wide map we should regenerate all of the extracts. Users don't have to download new extracts just because the OpenStreetMap data is fresher. However, when we add data to the maps that new app features rely on, users need new offline maps for those features to work, and the app tells them so.
 

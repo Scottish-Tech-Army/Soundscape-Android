@@ -905,6 +905,7 @@
     <string name="offline_map_details_save_copy">प्रत जतन करा (%1$s)</string>
     <string name="offline_map_details_delete">ऑफलाइन नकाशा हटवा</string>
     <string name="offline_map_details_download">ऑफलाइन नकाशा डाउनलोड करा</string>
+    <string name="offline_map_details_created">नकाशा तयार केल्याची तारीख: %1$s</string>
     <string name="offline_map_details_size_on_phone">फोनवरील आकार: %1$s</string>
     <string name="offline_map_details_size_on_server">डाउनलोड आकार: %1$s</string>
     <string name="offline_map_details_name">नकाशाचे नाव: %1$s</string>

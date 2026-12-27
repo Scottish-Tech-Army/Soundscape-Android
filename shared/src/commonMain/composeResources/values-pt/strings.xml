@@ -572,6 +572,7 @@
     <string name="offline_maps_loading_manifest">A carregar a lista de mapas offline</string>
     <string name="offline_map_details_delete">Eliminar mapa offline</string>
     <string name="offline_map_details_download">Transferir mapa offline</string>
+    <string name="offline_map_details_created">Data de criação do mapa: %1$s</string>
     <string name="offline_map_details_size_on_phone">Tamanho no telemóvel: %1$s</string>
     <string name="offline_map_details_size_on_server">Tamanho para transferir: %1$s</string>
     <string name="offline_map_details_name">Nome do mapa: %1$s</string>

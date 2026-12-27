@@ -576,6 +576,7 @@
     <string name="offline_maps_loading_manifest">Wczytywanie listy map offline</string>
     <string name="offline_map_details_delete">Usuń mapę offline</string>
     <string name="offline_map_details_download">Pobierz mapę offline</string>
+    <string name="offline_map_details_created">Data utworzenia mapy: %1$s</string>
     <string name="offline_map_details_size_on_phone">Rozmiar w pamięci urządzenia: %1$s</string>
     <string name="offline_map_details_size_on_server">Rozmiar plików do pobrania: %1$s</string>
     <string name="offline_map_details_name">Nazwa mapy: %1$s</string>

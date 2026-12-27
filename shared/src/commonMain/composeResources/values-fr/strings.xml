@@ -571,6 +571,7 @@
     <string name="offline_maps_loading_manifest">Chargement de la liste des cartes hors ligne</string>
     <string name="offline_map_details_delete">Supprimer la carte hors ligne</string>
     <string name="offline_map_details_download">Télécharger la carte hors ligne</string>
+    <string name="offline_map_details_created">Date de création de la carte : %1$s</string>
     <string name="offline_map_details_size_on_phone">Taille sur téléphone : %1$s</string>
     <string name="offline_map_details_size_on_server">Taille du téléchargement : %1$s</string>
     <string name="offline_map_details_name">Nom de la carte : %1$s</string>

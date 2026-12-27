@@ -567,6 +567,7 @@
     <string name="offline_maps_loading_manifest">Loading list of offline maps</string>
     <string name="offline_map_details_delete">Delete offline map</string>
     <string name="offline_map_details_download">Download offline map</string>
+    <string name="offline_map_details_created">Map created: %1$s</string>
     <string name="offline_map_details_size_on_phone">Size on phone: %1$s</string>
     <string name="offline_map_details_size_on_server">Download size: %1$s</string>
     <string name="offline_map_details_name">Map name: %1$s</string>

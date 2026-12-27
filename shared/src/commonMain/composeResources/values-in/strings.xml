@@ -241,6 +241,7 @@
     <string name="offline_map_details_save_copy">Simpan salinan (%1$s)</string>
     <string name="offline_map_details_delete">Hapus peta offline</string>
     <string name="offline_map_details_download">Unduh peta offline</string>
+    <string name="offline_map_details_created">Tanggal pembuatan peta: %1$s</string>
     <string name="offline_map_details_size_on_phone">Ukuran di ponsel: %1$s</string>
     <string name="offline_map_details_size_on_server">Ukuran unduhan: %1$s</string>
     <string name="offline_map_details_name">Nama peta: %1$s</string>

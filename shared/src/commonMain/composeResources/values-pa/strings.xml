@@ -721,6 +721,7 @@
     <string name="offline_map_details_save_copy">ਕਾਪੀ ਸੇਵ ਕਰੋ (%1$s)</string>
     <string name="offline_map_details_delete">ਆਫ਼ਲਾਈਨ ਨਕਸ਼ਾ ਮਿਟਾਓ</string>
     <string name="offline_map_details_download">ਆਫ਼ਲਾਈਨ ਨਕਸ਼ਾ ਡਾਊਨਲੋਡ ਕਰੋ</string>
+    <string name="offline_map_details_created">ਨਕਸ਼ਾ ਬਣਾਉਣ ਦੀ ਤਾਰੀਖ: %1$s</string>
     <string name="offline_map_details_size_on_phone">ਫ਼ੋਨ 'ਤੇ ਆਕਾਰ: %1$s</string>
     <string name="offline_map_details_size_on_server">ਡਾਊਨਲੋਡ ਦਾ ਆਕਾਰ: %1$s</string>
     <string name="offline_map_details_name">ਨਕਸ਼ੇ ਦਾ ਨਾਮ: %1$s</string>

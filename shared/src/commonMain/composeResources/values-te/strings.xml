@@ -798,6 +798,7 @@
     <string name="offline_map_details_save_copy">కాపీని సేవ్ చేయండి (%1$s)</string>
     <string name="offline_map_details_delete">ఆఫ్‌లైన్ మ్యాప్‌ను తొలగించండి</string>
     <string name="offline_map_details_download">ఆఫ్‌లైన్ మ్యాప్‌ను డౌన్‌లోడ్ చేయండి</string>
+    <string name="offline_map_details_created">మ్యాప్ సృష్టించిన తేదీ: %1$s</string>
     <string name="offline_map_details_size_on_phone">ఫోన్‌లో పరిమాణం: %1$s</string>
     <string name="offline_map_details_size_on_server">డౌన్‌లోడ్ పరిమాణం: %1$s</string>
     <string name="offline_map_details_name">మ్యాప్ పేరు: %1$s</string>

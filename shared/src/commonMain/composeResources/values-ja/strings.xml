@@ -563,6 +563,7 @@
     <string name="offline_maps_loading_manifest">オフラインマップの一覧を読み込んでいます</string>
     <string name="offline_map_details_delete">オフラインマップを削除する</string>
     <string name="offline_map_details_download">オフラインマップをダウンロードする</string>
+    <string name="offline_map_details_created">マップの作成日: %1$s</string>
     <string name="offline_map_details_size_on_phone">端末上のサイズ: %1$s</string>
     <string name="offline_map_details_size_on_server">ダウンロードサイズ: %1$s</string>
     <string name="offline_map_details_name">マップ名: %1$s</string>
