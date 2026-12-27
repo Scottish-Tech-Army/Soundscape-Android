@@ -26,6 +26,8 @@ Mapy mohou být velké, proto pokud možno použijte Wi-Fi.
 
 Pokud offline mapu stáhnout nemůžete, může vám soubor s mapou poslat někdo, kdo to dokáže, například v aplikaci pro zasílání zpráv. Mapu nainstalujete tak, že otevřete *Offline mapy*, vyberete *Importovat offline mapu ze souboru* a zvolíte soubor.
 
+Chcete-li předat staženou mapu někomu jinému, otevřete *Offline mapy*, vyberte mapu a pak vyberte *Sdílet offline mapu*. Soubory s mapami bývají pro e-mail příliš velké, ale lze je poslat v mnoha aplikacích pro zasílání zpráv nebo přímo do telefonu v okolí. Na telefonech s Androidem uloží *Uložit kopii* soubor tam, kam si zvolíte, například na USB disk.
+
 ## Bez offline mapy
 
 Hlášení mohou dál fungovat na nedávno navštívených místech, protože telefon si část mapových dat nějakou dobu uchovává. Hledání najde jen vaše značky. Vše se vrátí do normálu, až bude telefon znovu online.

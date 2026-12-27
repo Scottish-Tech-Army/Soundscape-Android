@@ -26,6 +26,8 @@ Paprastai Soundscape siunčiasi žemėlapio duomenis jums judant. Be interneto r
 
 Jei negalite parsisiųsti žemėlapio, kas nors, kas gali, gali atsiųsti jums žemėlapio failą, pavyzdžiui, žinučių programėle. Norėdami jį įdiegti, atidarykite *Žemėlapiai be interneto*, pasirinkite *Importuoti žemėlapį iš failo* ir pasirinkite failą.
 
+Norėdami perduoti parsisiųstą žemėlapį kitam žmogui, atidarykite *Žemėlapiai be interneto*, pasirinkite žemėlapį, tada pasirinkite *Bendrinti žemėlapį*. Žemėlapių failai dažnai per dideli el. paštui, bet juos galima siųsti daugeliu žinučių programėlių arba tiesiai į netoliese esantį telefoną. „Android“ telefonuose *Įrašyti kopiją* įrašo failą jūsų pasirinktoje vietoje, pavyzdžiui, USB atmintinėje.
+
 ## Jei žemėlapio neparsisiuntėte
 
 Pranešimai dar gali veikti vietose, kuriose neseniai lankėtės, nes telefonas kurį laiką saugo dalį žemėlapio duomenų. Paieška randa tik jūsų žymes. Viskas grįžta į įprastą būseną, kai telefonas vėl prisijungia prie interneto.

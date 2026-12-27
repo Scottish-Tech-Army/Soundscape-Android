@@ -26,6 +26,8 @@ Kart kan være store, så bruk Wi-Fi hvis du kan.
 
 Hvis du ikke kan laste ned et offlinekart, kan noen som kan, sende deg kartfilen, for eksempel i en meldingsapp. For å installere det åpner du *Offline-kart*, velger *Importer offlinekart fra fil* og velger filen.
 
+For å gi et nedlastet kart videre til noen andre åpner du *Offline-kart*, velger kartet og velger deretter *Del offlinekart*. Kartfiler er ofte for store for e-post, men kan sendes i mange meldingsapper eller direkte til en telefon i nærheten. På Android-telefoner lagrer *Lagre en kopi* filen der du velger, for eksempel på en USB-minnepinne.
+
 ## Uten offlinekart
 
 Meldinger kan fortsatt fungere på steder du nylig har besøkt, fordi telefonen beholder noe kartdata en stund. Søk finner bare markørene dine. Alt blir som normalt når telefonen er på nett igjen.
