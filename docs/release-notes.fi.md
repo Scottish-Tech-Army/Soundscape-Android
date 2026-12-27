@@ -40,12 +40,47 @@ Nämä muutokset ovat beetaversiossa ja tulevat seuraavaan tuotantoversioon.
   vaikka olisit mykistänyt edellisen. Seuraava- tai edellinen-painikkeen nopea painelu reitillä ei
   enää jätä väärää majakkaa soimaan, ja *Pysäytä majakka* pikakomennosta tai ääniavustajasta poistaa
   nyt majakan myös aloitusnäytöltä.
+* **Androidissa ilmoitukset eivät enää katkea kesken**, kun kiireinen puhelin tuottaa puhetta
+  hitaasti. Tämä saattoi myös estää seuraavan ilmoituksen lukemisen.
 * iPhonessa *Asetusten* avaaminen ei enää kaada sovellusta sen jälkeen, kun olet muuttanut siellä
   joitakin kytkimiä.
 * **Paikannimet.** Paikasta käytetään sen nimeä kielelläsi, sitten sen englanninkielistä nimeä, jos
   kielesi kirjoitetaan latinalaisin kirjaimin, ja muuten sen paikallista nimeä. Tietokoneen
   tuottamia latinalaisin kirjaimin kirjoitettuja muotoja ei enää käytetä.
+* **Offline-karttoja voi jakaa muille**, jotka voivat asentaa ne lataamatta mitään. Kohdassa
+  [Offline-karttojen jakaminen](#sharing-offline-maps) kerrotaan, milloin siitä on hyötyä ja miten
+  se tehdään.
+* **Offline-kartan tiedoissa näkyy sen luontipäivä**, joten voit verrata puhelimessasi olevaa
+  karttaa uusimpaan.
+* **Offline-kartat kertovat, mitä ne kattavat**: kaupungin ja sen ympäristön, koko osavaltion tai
+  maakunnan tai koko maan. Joillakin, kuten Quebecilla ja New Yorkilla, on sama nimi kuin niissä
+  sijaitsevalla kaupungilla.
 * Korjauksia moniin käännöksiin äidinkielisten puhujien tarkistusten ansiosta.
+
+### Offline-karttojen jakaminen {#sharing-offline-maps}
+
+Offline-kartan avulla Soundscape toimii ilman internetyhteyttä. Tähän asti jokaisen on pitänyt
+ladata omansa. Nyt yksi henkilö voi ladata kartan ja antaa sen muille, mistä on apua, kun:
+
+* joku ei voi ladata karttoja, koska yhteys on hidas tai epävakaa tai palvelimeemme ei saa yhteyttä
+* mobiilidata on kallista tai rajoitettua: kartan voi lähettää suoraan lähellä olevaan puhelimeen
+  kuluttamatta dataa
+* ryhmä on menossa samaan paikkaan, ja vain yhden heistä tarvitsee ladata kartta.
+
+Voit antaa ladatun kartan toiselle avaamalla *Offline-kartat*, valitsemalla kartan ja valitsemalla
+sitten *Jaa offline-kartta*. Karttatiedostot ovat usein liian suuria sähköpostiin, mutta ne voi
+lähettää monissa viestisovelluksissa tai suoraan lähellä olevaan puhelimeen. Android-puhelimissa
+*Tallenna kopio* tallentaa tiedoston valitsemaasi paikkaan, esimerkiksi USB-muistitikulle.
+
+Lähetä kartta lähellä olevaan puhelimeen Androidissa Quick Sharella ja iPhonessa AirDropilla.
+iPhonessa voit myös tallentaa kartan Tiedostot-appiin jakovalinnoista.
+
+Jos et voi ladata offline-karttaa, joku, joka voi, voi lähettää sinulle karttatiedoston esimerkiksi
+viestisovelluksessa. Asenna se avaamalla *Offline-kartat*, valitsemalla *Tuo offline-kartta
+tiedostosta* ja valitsemalla tiedosto.
+
+Voit myös avata tiedoston Soundscapella suoraan sovelluksesta, jossa sait sen. Karttoja voi jakaa
+Androidin ja iPhonen välillä, mutta molemmat tarvitsevat tämän tai uudemman Soundscape-version.
 
 ## Muutokset versioiden 2.0.95 ja 2.0.120 välillä
 

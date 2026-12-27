@@ -40,12 +40,51 @@ Estos cambios están en la beta y llegarán con la próxima versión de producci
   siempre empieza sin silenciar, aunque hubieras silenciado la anterior. Pulsar rápido siguiente o
   anterior mientras sigues una ruta ya no deja sonando la señal equivocada, y *Detener señal* desde
   un atajo o un asistente de voz ahora también quita la señal de la pantalla de inicio.
+* **En Android, los avisos ya no se cortan antes de terminar** cuando un teléfono ocupado tarda en
+  generar la voz. Esto también podía impedir que se oyera el aviso siguiente.
 * En iPhone, abrir *Ajustes* ya no hace que la aplicación se cierre después de haber cambiado allí
   algunos interruptores.
 * **Nombres de lugares.** Un lugar se nombra por su nombre en tu idioma, después por su nombre en
   inglés si tu idioma se escribe con letras latinas y, si no, por su nombre local. Ya no se usan las
   grafías en letras latinas generadas automáticamente.
+* **Los mapas sin conexión se pueden compartir con otras personas**, que pueden instalarlos sin
+  descargar nada. En [Compartir mapas sin conexión](#sharing-offline-maps) se explica cuándo resulta
+  útil y cómo se hace.
+* **Los detalles de un mapa sin conexión muestran la fecha en que se creó**, para que puedas
+  comparar el mapa de tu teléfono con el más reciente.
+* **Los mapas sin conexión indican qué abarcan**: una ciudad y sus alrededores, todo un estado o una
+  provincia, o todo un país. Algunos, como Quebec y Nueva York, se llaman igual que una ciudad que
+  está dentro de ellos.
 * Correcciones en muchas traducciones, gracias a las revisiones de hablantes nativos.
+
+### Compartir mapas sin conexión {#sharing-offline-maps}
+
+Con un mapa sin conexión, Soundscape funciona sin conexión a Internet. Hasta ahora, cada persona
+tenía que descargar el suyo. Ahora una sola persona puede descargar un mapa y pasárselo a otras, lo
+que resulta útil cuando:
+
+* alguien no puede descargar mapas porque su conexión es lenta o poco fiable, o porque no puede
+  acceder a nuestro servidor
+* los datos móviles son caros o limitados: se puede enviar un mapa directamente a un teléfono
+  cercano sin gastar datos
+* un grupo va al mismo lugar y basta con que una persona descargue el mapa.
+
+Para pasar un mapa descargado a otra persona, abre *Mapas sin conexión*, selecciona el mapa y luego
+selecciona *Compartir mapa sin conexión*. Los archivos de mapas suelen ser demasiado grandes para el
+correo electrónico, pero se pueden enviar en muchas aplicaciones de mensajería o directamente a un
+teléfono cercano. En los teléfonos Android, *Guardar una copia* guarda el archivo donde elijas, por
+ejemplo en una memoria USB.
+
+Para enviar un mapa a un teléfono cercano, usa Quick Share en Android o AirDrop en iPhone. En iPhone
+también puedes guardar el mapa en la app Archivos desde las opciones para compartir.
+
+Si no puedes descargar un mapa sin conexión, alguien que pueda hacerlo te puede enviar el archivo
+del mapa, por ejemplo en una aplicación de mensajería. Para instalarlo, abre *Mapas sin conexión*,
+selecciona *Importar mapa sin conexión desde un archivo* y elige el archivo.
+
+También puedes abrir el archivo con Soundscape directamente desde la aplicación en la que lo
+recibiste. Los mapas se pueden compartir entre Android y iPhone, pero ambas personas necesitan esta
+versión de Soundscape o una posterior.
 
 ## Cambios entre la 2.0.95 y la 2.0.120
 

@@ -39,12 +39,48 @@ Tieto zmeny sú v beta verzii a prídu s ďalšou produkčnou verziou.
   ste ten predchádzajúci stlmili. Rýchle stláčanie tlačidiel ďalší alebo predchádzajúci na trase už
   nenechá hrať nesprávny navádzač a *Zastaviť navádzač* zo skratky alebo hlasového asistenta teraz
   odstráni navádzač aj z domovskej obrazovky.
+* **V Androide sa oznámenia už neprerušujú pred koncom**, keď vyťažený telefón vytvára reč pomaly.
+  Mohlo to spôsobiť aj to, že nasledujúce oznámenie nezaznelo.
 * Na iPhone už aplikácia nespadne pri otvorení *Nastavení* potom, čo ste tam zmenili niektoré
   prepínače.
 * **Názvy miest.** Miesto sa nazýva svojím názvom vo vašom jazyku, potom anglickým názvom, ak sa váš
   jazyk píše latinkou, a inak miestnym názvom. Automaticky vytvorené prepisy do latinky sa už
   nepoužívajú.
+* **Offline mapy sa dajú zdieľať s inými ľuďmi**, ktorí si ich môžu nainštalovať bez toho, aby
+  čokoľvek sťahovali. Kedy je to užitočné a ako na to, sa dočítate v časti [Zdieľanie offline
+  máp](#sharing-offline-maps).
+* **Podrobnosti o offline mape ukazujú dátum jej vytvorenia**, takže môžete mapu v telefóne porovnať
+  s najnovšou.
+* **Offline mapy uvádzajú, čo pokrývajú**: mesto a okolie, celý spolkový štát alebo provinciu, alebo
+  celú krajinu. Niektoré, napríklad Quebec a New York, majú rovnaký názov ako mesto, ktoré v nich
+  leží.
 * Opravy v mnohých prekladoch vďaka kontrolám rodenými hovoriacimi.
+
+### Zdieľanie offline máp {#sharing-offline-maps}
+
+S offline mapou funguje Soundscape bez pripojenia na internet. Doteraz si každý musel stiahnuť
+vlastnú. Teraz môže mapu stiahnuť jeden človek a odovzdať ju ďalším, čo je užitočné, keď:
+
+* si niekto nemôže stiahnuť mapy, lebo má pomalé alebo nespoľahlivé pripojenie alebo sa nedostane na
+  náš server
+* sú mobilné dáta drahé alebo obmedzené: mapu možno poslať priamo do telefónu v okolí bez toho, aby
+  sa nejaké minuli
+* skupina ide na to isté miesto a mapu stačí stiahnuť len jednému z nej.
+
+Ak chcete stiahnutú mapu odovzdať niekomu inému, otvorte *Offline mapy*, vyberte mapu a potom
+vyberte *Zdieľať offline mapu*. Súbory s mapami bývajú pre e-mail príliš veľké, ale dajú sa poslať v
+mnohých aplikáciách na posielanie správ alebo priamo do telefónu v okolí. Na telefónoch s Androidom
+uloží *Uložiť kópiu* súbor tam, kam si zvolíte, napríklad na USB disk.
+
+Mapu do telefónu v okolí pošlete v Androide cez Quick Share a na iPhone cez AirDrop. Na iPhone
+môžete mapu z možností zdieľania uložiť aj do aplikácie Súbory.
+
+Ak offline mapu stiahnuť nemôžete, môže vám súbor s mapou poslať niekto, kto to dokáže, napríklad v
+aplikácii na posielanie správ. Mapu nainštalujete tak, že otvoríte *Offline mapy*, vyberiete
+*Importovať offline mapu zo súboru* a zvolíte súbor.
+
+Súbor môžete v Soundscape otvoriť aj priamo z aplikácie, v ktorej ste ho dostali. Mapy sa dajú
+zdieľať medzi Androidom a iPhonom, ale obaja potrebujú túto alebo novšiu verziu Soundscape.
 
 ## Zmeny medzi verziami 2.0.95 a 2.0.120
 

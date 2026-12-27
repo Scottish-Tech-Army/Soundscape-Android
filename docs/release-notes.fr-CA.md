@@ -42,12 +42,53 @@ Ces changements sont dans la bêta et seront dans la prochaine version de produc
   rapidement sur suivant ou précédent pendant un itinéraire ne laisse plus jouer la mauvaise balise,
   et *Arrêter la balise* depuis un raccourci ou un assistant vocal retire désormais aussi la balise
   de l’écran d’accueil.
+* **Sur Android, les annonces ne sont plus coupées avant la fin** lorsqu’un téléphone très sollicité
+  tarde à produire la voix. Cela pouvait aussi empêcher l’annonce suivante d’être prononcée.
 * Sur iPhone, l’ouverture des *Réglages* ne plante plus après que vous y avez modifié certains
   interrupteurs.
 * **Noms de lieux.** Un lieu est désigné par son nom dans votre langue, puis par son nom anglais si
   votre langue s'écrit en lettres latines, et sinon par son nom local. Les graphies en lettres
   latines générées automatiquement ne sont plus utilisées.
+* **Les cartes hors ligne peuvent être partagées avec d’autres personnes**, qui peuvent les
+  installer sans rien télécharger. Consultez [Partager des cartes hors ligne](#sharing-offline-maps)
+  pour savoir quand c’est utile et comment faire.
+* **Les détails d’une carte hors ligne indiquent sa date de création**, pour que vous puissiez
+  comparer la carte de votre téléphone avec la plus récente.
+* **Les cartes hors ligne indiquent ce qu’elles couvrent** : une ville et ses environs, un État ou
+  une province entière, ou un pays entier. Certaines, comme Québec et New York, portent le même nom
+  qu’une ville qui s’y trouve.
 * Corrections de nombreuses traductions, grâce aux relectures de locuteurs natifs.
+
+### Partager des cartes hors ligne {#sharing-offline-maps}
+
+Avec une carte hors ligne, Soundscape fonctionne sans connexion Internet. Jusqu’ici, chacun devait
+télécharger la sienne. Désormais, une seule personne peut télécharger une carte et la transmettre,
+ce qui est utile quand :
+
+* quelqu’un ne peut pas télécharger de cartes, parce que sa connexion est lente ou peu fiable, ou
+  qu’il n’a pas accès à notre serveur
+* les données mobiles sont chères ou limitées : une carte peut être envoyée directement à un
+  téléphone à proximité, sans en consommer
+* un groupe se rend au même endroit et une seule personne a besoin de télécharger la carte.
+
+Pour transmettre une carte téléchargée à une autre personne, ouvrez *Cartes hors ligne*,
+sélectionnez la carte, puis *Partager la carte hors ligne*. Les fichiers de cartes sont souvent trop
+volumineux pour un e-mail, mais peuvent être envoyés dans de nombreuses applications de messagerie
+ou directement à un téléphone à proximité. Sur les téléphones Android, *Enregistrer une copie*
+enregistre le fichier à l'endroit de votre choix, par exemple sur une clé USB.
+
+Pour envoyer une carte à un téléphone à proximité, utilisez Quick Share sur Android ou AirDrop sur
+iPhone. Sur iPhone, vous pouvez aussi enregistrer la carte dans l’app Fichiers depuis les options de
+partage.
+
+Si vous ne pouvez pas télécharger une carte hors ligne, une personne qui le peut peut vous envoyer
+le fichier de la carte, par exemple dans une application de messagerie. Pour l'installer, ouvrez
+*Cartes hors ligne*, sélectionnez *Importer une carte hors ligne depuis un fichier* et choisissez le
+fichier.
+
+Vous pouvez aussi ouvrir le fichier avec Soundscape directement depuis l’application dans laquelle
+vous l’avez reçu. Les cartes peuvent être partagées entre Android et iPhone, mais les deux personnes
+ont besoin de cette version de Soundscape ou d’une version ultérieure.
 
 ## Changements entre la 2.0.95 et la 2.0.120
 

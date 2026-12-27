@@ -39,12 +39,52 @@ Senesnių versijų aprašai pateikti puslapyje
   buvote nutildę ankstesnį. Greitai spaudžiant kitas arba ankstesnis maršrute nebegroja ne tas
   švyturys, o *Išjungti švyturį* iš sparčiosios komandos ar balso asistento dabar pašalina švyturį
   ir iš pradžios ekrano.
+* **„Android“ telefonuose pranešimai nebenutrūksta anksčiau laiko**, kai apkrautas telefonas lėtai
+  kuria kalbą. Dėl to kartais nebūdavo ištariamas ir kitas pranešimas.
 * iPhone telefone programėlė nebeužstringa atidarius *Nustatymus*, kai ten pakeitėte kai kuriuos
   jungiklius.
 * **Vietovardžiai.** Vieta vadinama jos pavadinimu jūsų kalba, tada – angliškuoju pavadinimu, jei
   jūsų kalba rašoma lotyniškais rašmenimis, o kitu atveju – vietiniu pavadinimu. Kompiuterio
   sugeneruotos rašybos lotyniškais rašmenimis nebenaudojamos.
+* **Žemėlapiais be interneto galima dalytis su kitais**, o jie gali juos įdiegti nieko nesiųsdami.
+  Kada tai naudinga ir kaip tai padaryti, skaitykite skyriuje [Dalijimasis žemėlapiais be
+  interneto](#sharing-offline-maps).
+* **Išsamioje žemėlapio be interneto informacijoje rodoma jo sukūrimo data**, todėl galite palyginti
+  telefone esantį žemėlapį su naujausiu.
+* **Žemėlapiai be interneto nurodo, ką jie apima**: miestą ir jo apylinkes, visą valstiją arba
+  provinciją ar visą šalį. Kai kurie, pavyzdžiui, Kvebeko ir Niujorko, vadinasi taip pat, kaip juose
+  esantis miestas.
 * Daugelio vertimų pataisymai, atsižvelgiant į gimtakalbių peržiūras.
+
+### Dalijimasis žemėlapiais be interneto {#sharing-offline-maps}
+
+Turint žemėlapį be interneto, „Soundscape“ veikia be interneto ryšio. Iki šiol kiekvienas turėjo
+parsisiųsti savo žemėlapį. Dabar vienas žmogus gali parsisiųsti žemėlapį ir perduoti jį kitiems. Tai
+naudinga, kai:
+
+* kas nors negali parsisiųsti žemėlapių, nes ryšys lėtas ar nepatikimas arba nepavyksta pasiekti
+  mūsų serverio
+* mobilieji duomenys brangūs arba riboti: žemėlapį galima nusiųsti tiesiai į netoliese esantį
+  telefoną jų nenaudojant
+* grupė vyksta į tą pačią vietą, ir žemėlapį parsisiųsti reikia tik vienam iš jos.
+
+Norėdami perduoti parsisiųstą žemėlapį kitam žmogui, atidarykite *Žemėlapiai be interneto*,
+pasirinkite žemėlapį, tada pasirinkite *Bendrinti žemėlapį*. Žemėlapių failai dažnai per dideli el.
+paštui, bet juos galima siųsti daugeliu žinučių programėlių arba tiesiai į netoliese esantį
+telefoną. „Android“ telefonuose *Įrašyti kopiją* įrašo failą jūsų pasirinktoje vietoje, pavyzdžiui,
+USB atmintinėje.
+
+Norėdami nusiųsti žemėlapį į netoliese esantį telefoną, „Android“ telefone naudokite „Quick Share“,
+o „iPhone“ – „AirDrop“. „iPhone“ telefone bendrinimo parinktyse žemėlapį taip pat galite įrašyti į
+programą „Failai“.
+
+Jei negalite parsisiųsti žemėlapio, kas nors, kas gali, gali atsiųsti jums žemėlapio failą,
+pavyzdžiui, žinučių programėle. Norėdami jį įdiegti, atidarykite *Žemėlapiai be interneto*,
+pasirinkite *Importuoti žemėlapį iš failo* ir pasirinkite failą.
+
+Failą taip pat galite atidaryti su „Soundscape“ tiesiai iš programėlės, kurioje jį gavote.
+Žemėlapiais galima dalytis tarp „Android“ ir „iPhone“, bet abiem žmonėms reikia šios arba naujesnės
+„Soundscape“ versijos.
 
 ## Pakeitimai tarp 2.0.95 ir 2.0.120
 

@@ -40,12 +40,52 @@ Estas alterações estão na beta e chegarão com a próxima versão de produç�
   começa sempre sem silêncio, mesmo que tenha silenciado o anterior. Premir rapidamente seguinte ou
   anterior durante um percurso já não deixa a tocar o sinal errado, e *Parar Sinal* a partir de um
   atalho ou de um assistente de voz passa também a retirar o sinal do ecrã inicial.
+* **No Android, os avisos já não são cortados antes do fim** quando um telefone sobrecarregado
+  demora a gerar a voz. Isto também podia impedir que o aviso seguinte fosse dito.
 * No iPhone, abrir as *Definições* já não faz a aplicação falhar depois de ter alterado aí alguns
   interruptores.
 * **Nomes de locais.** Um local é designado pelo nome no seu idioma, depois pelo nome em inglês se o
   seu idioma se escrever em letras latinas e, caso contrário, pelo nome local. Já não são usadas
   grafias em letras latinas geradas automaticamente.
+* **Os mapas offline podem ser partilhados com outras pessoas**, que os podem instalar sem
+  transferir nada. Consulte [Partilhar mapas offline](#sharing-offline-maps) para saber quando é
+  útil e como se faz.
+* **Os detalhes de um mapa offline mostram a data em que foi criado**, para que possa comparar o
+  mapa do seu telefone com o mais recente.
+* **Os mapas offline indicam o que abrangem**: uma cidade e arredores, um estado ou província
+  inteiros, ou um país inteiro. Alguns, como o Quebeque e Nova Iorque, têm o mesmo nome de uma
+  cidade que fica dentro deles.
 * Correções em muitas traduções, graças às revisões de falantes nativos.
+
+### Partilhar mapas offline {#sharing-offline-maps}
+
+Com um mapa offline, o Soundscape funciona sem ligação à Internet. Até agora, cada pessoa tinha de
+transferir o seu. Agora, uma pessoa pode transferir um mapa e passá-lo a outras, o que é útil
+quando:
+
+* alguém não consegue transferir mapas porque a ligação é lenta ou pouco fiável, ou porque não
+  consegue aceder ao nosso servidor
+* os dados móveis são caros ou limitados: um mapa pode ser enviado diretamente para um telefone
+  próximo sem gastar dados
+* um grupo vai ao mesmo local e só uma pessoa precisa de transferir o mapa.
+
+Para passar um mapa transferido a outra pessoa, abra *Mapas offline*, selecione o mapa e depois
+selecione *Partilhar mapa offline*. Os ficheiros de mapas são muitas vezes demasiado grandes para
+e-mail, mas podem ser enviados em muitas aplicações de mensagens ou diretamente para um telefone
+próximo. Nos telefones Android, *Guardar uma cópia* guarda o ficheiro onde escolher, por exemplo
+numa pen USB.
+
+Para enviar um mapa para um telefone próximo, utilize o Quick Share no Android ou o AirDrop no
+iPhone. No iPhone, também pode guardar o mapa na aplicação Ficheiros a partir das opções de
+partilha.
+
+Se não conseguir transferir um mapa offline, alguém que consiga pode enviar-lhe o ficheiro do mapa,
+por exemplo numa aplicação de mensagens. Para o instalar, abra *Mapas offline*, selecione *Importar
+mapa offline a partir de ficheiro* e escolha o ficheiro.
+
+Também pode abrir o ficheiro com o Soundscape diretamente a partir da aplicação em que o recebeu. Os
+mapas podem ser partilhados entre Android e iPhone, mas ambas as pessoas precisam desta versão do
+Soundscape ou de uma posterior.
 
 ## Alterações entre a 2.0.95 e a 2.0.120
 

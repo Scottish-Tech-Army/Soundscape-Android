@@ -41,12 +41,51 @@ Ezek a változások a béta verzióban vannak, és a következő éles verzióva
   vagy előző gomb gyors nyomkodása útvonal közben már nem hagyja szólni a rossz irányjelző hangot,
   és az *Irányjelző hang leállítása* egy parancsikonból vagy hangasszisztensből most a
   kezdőképernyőről is eltávolítja azt.
+* **Androidon már nem szakadnak félbe a bemondások**, ha egy leterhelt telefon lassan állítja elő a
+  beszédet. Emiatt a következő bemondás is elmaradhatott.
 * iPhone-on a *Beállítások* megnyitása már nem okoz összeomlást, miután ott módosított néhány
   kapcsolót.
 * **Helynevek.** A Soundscape egy helyet az Ön nyelvén használt nevén nevez meg, ezután az angol
   nevén, ha az Ön nyelvét latin betűkkel írják, egyébként pedig a helyi nevén. A számítógéppel
   előállított latin betűs átírásokat már nem használja.
+* **Az offline térképek megoszthatók másokkal**, akik letöltés nélkül telepíthetik őket. Hogy ez
+  mikor hasznos, és hogyan kell csinálni, arról itt olvashat: [Offline térképek
+  megosztása](#sharing-offline-maps).
+* **Az offline térkép részletei között látható a készítés dátuma**, így összehasonlíthatja a
+  telefonján lévő térképet a legújabbal.
+* **Az offline térképek megadják, mit fednek le**: egy várost és környékét, egy teljes államot vagy
+  tartományt, vagy egy teljes országot. Némelyiknek, például Quebecnek és New Yorknak, ugyanaz a
+  neve, mint egy benne található városnak.
 * Javítások sok fordításban, anyanyelvi lektorok átnézése alapján.
+
+### Offline térképek megosztása {#sharing-offline-maps}
+
+Offline térképpel a Soundscape internetkapcsolat nélkül is működik. Eddig mindenkinek saját magának
+kellett letöltenie a térképet. Most egy ember letöltheti és továbbadhatja, ami akkor hasznos, ha:
+
+* valaki nem tud térképet letölteni, mert lassú vagy megbízhatatlan a kapcsolata, vagy nem éri el a
+  szerverünket
+* a mobiladat drága vagy korlátozott: a térkép adatforgalom nélkül, közvetlenül egy közeli telefonra
+  is elküldhető
+* egy csoport ugyanoda megy, és elég, ha egyikük letölti a térképet.
+
+Ha egy letöltött térképet át szeretne adni valakinek, nyissa meg az *Offline térképek* menüpontot,
+válassza ki a térképet, majd válassza az *Offline térkép megosztása* lehetőséget. A térképfájlok
+gyakran túl nagyok az e-mailhez, de sok üzenetküldő alkalmazásban vagy közvetlenül egy közeli
+telefonra is elküldhetők. Android telefonokon a *Másolat mentése* az Ön által választott helyre
+menti a fájlt, például egy USB-meghajtóra.
+
+Ha közeli telefonra szeretne térképet küldeni, Androidon a Quick Share, iPhone-on az AirDrop
+funkciót használja. iPhone-on a megosztási lehetőségek közül a Fájlok alkalmazásba is mentheti a
+térképet.
+
+Ha nem tud offline térképet letölteni, valaki, aki igen, elküldheti Önnek a térképfájlt, például egy
+üzenetküldő alkalmazásban. A telepítéshez nyissa meg az *Offline térképek* menüpontot, válassza az
+*Offline térkép importálása fájlból* lehetőséget, majd válassza ki a fájlt.
+
+A fájlt közvetlenül abból az alkalmazásból is megnyithatja a Soundscape-pel, amelyben megkapta. A
+térképek Android és iPhone között is megoszthatók, de mindkét félnek a Soundscape ezen vagy újabb
+verziójára van szüksége.
 
 ## Változások a 2.0.95 és a 2.0.120 között
 

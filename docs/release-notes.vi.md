@@ -40,12 +40,49 @@ Những thay đổi này có trong bản beta và sẽ có trong bản phát hà
   tắt tiếng cái trước. Nhấn nhanh tiếp theo hoặc trước đó khi đi theo lộ trình không còn để sai đèn
   hiệu phát nữa, và *Tắt đèn hiệu* từ phím tắt hoặc trợ lý giọng nói giờ cũng xóa đèn hiệu khỏi màn
   hình chính.
+* **Trên Android, thông báo không còn bị ngắt giữa chừng** khi điện thoại đang bận tạo giọng nói
+  chậm. Lỗi này cũng có thể khiến thông báo tiếp theo không được đọc.
 * Trên iPhone, mở *Cài đặt* không còn làm ứng dụng bị treo sau khi bạn đã thay đổi một số công tắc ở
   đó.
 * **Tên địa điểm.** Một địa điểm được gọi bằng tên trong ngôn ngữ của bạn, sau đó bằng tên tiếng Anh
   nếu ngôn ngữ của bạn viết bằng chữ Latinh, và nếu không thì bằng tên địa phương. Các cách viết
   bằng chữ Latinh do máy tính tự tạo không còn được dùng nữa.
+* **Có thể chia sẻ bản đồ ngoại tuyến với người khác**, và họ có thể cài đặt mà không cần tải xuống
+  gì cả. Xem [Chia sẻ bản đồ ngoại tuyến](#sharing-offline-maps) để biết khi nào việc này hữu ích và
+  cách thực hiện.
+* **Chi tiết của bản đồ ngoại tuyến hiển thị ngày tạo bản đồ**, để bạn có thể so sánh bản đồ trên
+  điện thoại với bản mới nhất.
+* **Bản đồ ngoại tuyến cho biết phạm vi bao phủ**: một thành phố và vùng lân cận, toàn bộ một bang
+  hoặc tỉnh, hoặc toàn bộ một quốc gia. Một số bản đồ, như Quebec và New York, trùng tên với một
+  thành phố nằm trong đó.
 * Sửa nhiều bản dịch, nhờ các bài đánh giá của người bản ngữ.
+
+### Chia sẻ bản đồ ngoại tuyến {#sharing-offline-maps}
+
+Khi có bản đồ ngoại tuyến, Soundscape hoạt động mà không cần kết nối Internet. Trước đây, mỗi người
+phải tự tải bản đồ của mình. Giờ đây, một người có thể tải bản đồ xuống rồi chuyển cho người khác,
+việc này hữu ích khi:
+
+* ai đó không tải được bản đồ vì kết nối chậm hoặc không ổn định, hoặc không truy cập được máy chủ
+  của chúng tôi
+* dữ liệu di động đắt hoặc bị giới hạn: có thể gửi bản đồ thẳng đến điện thoại ở gần mà không tốn dữ
+  liệu
+* một nhóm cùng đến một nơi và chỉ một người cần tải bản đồ xuống.
+
+Để chuyển bản đồ đã tải xuống cho người khác, hãy mở *Bản đồ ngoại tuyến*, chọn bản đồ, rồi chọn
+*Chia sẻ bản đồ ngoại tuyến*. Tệp bản đồ thường quá lớn để gửi qua email, nhưng có thể gửi qua nhiều
+ứng dụng nhắn tin hoặc gửi thẳng đến điện thoại ở gần. Trên điện thoại Android, *Lưu bản sao* lưu
+tệp vào nơi bạn chọn, chẳng hạn như ổ USB.
+
+Để gửi bản đồ đến điện thoại ở gần, hãy dùng Quick Share trên Android hoặc AirDrop trên iPhone. Trên
+iPhone, bạn cũng có thể lưu bản đồ vào ứng dụng Tệp từ các tùy chọn chia sẻ.
+
+Nếu bạn không tải xuống được bản đồ ngoại tuyến, người tải được có thể gửi cho bạn tệp bản đồ, ví dụ
+qua ứng dụng nhắn tin. Để cài đặt, hãy mở *Bản đồ ngoại tuyến*, chọn *Nhập bản đồ ngoại tuyến từ
+tệp* rồi chọn tệp.
+
+Bạn cũng có thể mở tệp bằng Soundscape ngay từ ứng dụng mà bạn nhận được tệp. Có thể chia sẻ bản đồ
+giữa Android và iPhone, nhưng cả hai người đều cần phiên bản Soundscape này hoặc mới hơn.
 
 ## Thay đổi giữa 2.0.95 và 2.0.120
 

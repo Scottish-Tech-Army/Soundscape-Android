@@ -41,12 +41,51 @@ Queste modifiche sono nella beta e arriveranno con la prossima versione di produ
   velocemente avanti o indietro durante un percorso non lascia più suonare l’audiofaro sbagliato, e
   *Interrompi audiofaro* da una scorciatoia o da un assistente vocale ora rimuove l’audiofaro anche
   dalla schermata principale.
+* **Su Android, le notifiche non vengono più interrotte prima della fine** quando un telefono
+  sovraccarico è lento a generare la voce. Questo poteva anche impedire la lettura della notifica
+  successiva.
 * Su iPhone, aprire *Impostazioni* non provoca più un arresto anomalo dopo che vi hai modificato
   alcuni interruttori.
 * **Nomi dei luoghi.** Un luogo viene chiamato con il suo nome nella tua lingua, poi con il nome
   inglese se la tua lingua si scrive in caratteri latini, e altrimenti con il nome locale. Le grafie
   in caratteri latini generate automaticamente non vengono più usate.
+* **Le mappe offline si possono condividere con altre persone**, che possono installarle senza
+  scaricare nulla. In [Condividere le mappe offline](#sharing-offline-maps) spieghiamo quando è
+  utile e come si fa.
+* **I dettagli di una mappa offline mostrano la data in cui è stata creata**, così puoi confrontare
+  la mappa sul telefono con la più recente.
+* **Le mappe offline indicano che cosa coprono**: una città e i dintorni, un intero stato o
+  provincia, oppure un intero paese. Alcune, come Quebec e New York, hanno lo stesso nome di una
+  città al loro interno.
 * Correzioni a molte traduzioni, grazie alle revisioni di madrelingua.
+
+### Condividere le mappe offline {#sharing-offline-maps}
+
+Con una mappa offline, Soundscape funziona senza connessione a Internet. Finora ognuno doveva
+scaricare la propria. Ora una sola persona può scaricare una mappa e passarla ad altri, il che è
+utile quando:
+
+* qualcuno non può scaricare le mappe perché ha una connessione lenta o instabile, o perché non
+  riesce a raggiungere il nostro server
+* i dati mobili sono costosi o limitati: una mappa si può inviare direttamente a un telefono vicino
+  senza consumarne
+* un gruppo va nello stesso posto e basta che una sola persona scarichi la mappa.
+
+Per passare una mappa scaricata a un'altra persona, apri *Mappe offline*, seleziona la mappa, poi
+seleziona *Condividi mappa offline*. I file delle mappe sono spesso troppo grandi per l'email, ma si
+possono inviare in molte app di messaggistica o direttamente a un telefono vicino. Sui telefoni
+Android, *Salva una copia* salva il file dove preferisci, ad esempio su una chiavetta USB.
+
+Per inviare una mappa a un telefono vicino, usa Quick Share su Android o AirDrop su iPhone. Su
+iPhone puoi anche salvare la mappa nell’app File dalle opzioni di condivisione.
+
+Se non riesci a scaricare una mappa offline, qualcuno che può farlo può inviarti il file della
+mappa, ad esempio in un'app di messaggistica. Per installarla, apri *Mappe offline*, seleziona
+*Importa mappa offline da file* e scegli il file.
+
+Puoi anche aprire il file con Soundscape direttamente dall’app in cui l’hai ricevuto. Le mappe si
+possono condividere tra Android e iPhone, ma entrambe le persone devono avere questa versione di
+Soundscape o una successiva.
 
 ## Modifiche tra la 2.0.95 e la 2.0.120
 

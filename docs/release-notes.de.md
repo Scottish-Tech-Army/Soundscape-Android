@@ -42,14 +42,54 @@ Diese Änderungen sind in der Beta enthalten und kommen mit der nächsten Produk
   Schnelles Drücken von Weiter oder Zurück auf einer Route lässt nicht mehr das falsche Beacon
   spielen, und *Beacon stoppen* über eine Verknüpfung oder einen Sprachassistenten entfernt das
   Beacon jetzt auch vom Startbildschirm.
+* **Unter Android werden Hinweise nicht mehr abgeschnitten**, wenn ein ausgelastetes Telefon die
+  Sprache nur langsam erzeugt. Dadurch konnte auch der nächste Hinweis ausfallen.
 * Auf dem iPhone stürzt das Öffnen der *Einstellungen* nicht mehr ab, nachdem Sie dort einige
   Schalter geändert haben.
 * **Ortsnamen.** Ein Ort wird mit seinem Namen in Ihrer Sprache genannt, danach mit seinem
   englischen Namen, wenn Ihre Sprache in lateinischen Buchstaben geschrieben wird, und sonst mit
   seinem örtlichen Namen. Computergenerierte Schreibweisen in lateinischen Buchstaben werden nicht
   mehr verwendet.
+* **Offline-Karten lassen sich an andere weitergeben**, die sie installieren können, ohne etwas
+  herunterzuladen. Wann das nützlich ist und wie es geht, steht unter [Offline-Karten
+  weitergeben](#sharing-offline-maps).
+* **Die Details einer Offline-Karte zeigen, wann sie erstellt wurde**, damit Sie die Karte auf Ihrem
+  Telefon mit der neuesten vergleichen können.
+* **Offline-Karten geben an, was sie abdecken**: eine Stadt und ihre Umgebung, ein ganzes Bundesland
+  oder eine ganze Provinz oder ein ganzes Land. Manche, etwa Quebec und New York, heißen genauso wie
+  eine Stadt, die darin liegt.
 * Korrekturen an vielen Übersetzungen, dank der Durchsicht durch Muttersprachlerinnen und
   Muttersprachler.
+
+### Offline-Karten weitergeben {#sharing-offline-maps}
+
+Mit einer Offline-Karte funktioniert Soundscape ohne Internetverbindung. Bisher musste jeder seine
+eigene herunterladen. Jetzt kann eine Person eine Karte herunterladen und weitergeben. Das hilft,
+wenn:
+
+* jemand keine Karten herunterladen kann, weil die Verbindung langsam oder unzuverlässig ist oder
+  unser Server nicht erreichbar ist
+* mobile Daten teuer oder begrenzt sind: Eine Karte lässt sich direkt an ein Telefon in der Nähe
+  senden, ohne welche zu verbrauchen
+* eine Gruppe an denselben Ort geht und nur eine Person die Karte herunterladen muss.
+
+Um eine heruntergeladene Karte an jemanden weiterzugeben, öffnen Sie *Offline-Karten*, wählen die
+Karte aus und wählen dann *Offline-Karte teilen*. Kartendateien sind oft zu groß für E-Mails, lassen
+sich aber über viele Messaging-Apps oder direkt an ein Telefon in der Nähe senden. Auf
+Android-Telefonen speichert *Kopie speichern* die Datei an einem Ort Ihrer Wahl, zum Beispiel auf
+einem USB-Stick.
+
+Um eine Karte an ein Telefon in der Nähe zu senden, verwenden Sie Quick Share unter Android oder
+AirDrop auf dem iPhone. Auf dem iPhone können Sie die Karte über die Teilen-Optionen auch in der App
+„Dateien“ sichern.
+
+Wenn Sie keine Offline-Karte herunterladen können, kann Ihnen jemand, der es kann, die Kartendatei
+schicken, zum Beispiel über eine Messaging-App. Zum Installieren öffnen Sie *Offline-Karten*, wählen
+*Offline-Karte aus Datei importieren* und wählen die Datei aus.
+
+Sie können die Datei auch direkt aus der App, in der Sie sie erhalten haben, mit Soundscape öffnen.
+Karten lassen sich zwischen Android und iPhone weitergeben, aber beide Personen brauchen diese oder
+eine neuere Version von Soundscape.
 
 ## Änderungen zwischen 2.0.95 und 2.0.120
 

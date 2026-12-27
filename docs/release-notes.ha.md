@@ -41,11 +41,47 @@ Wadannan canje-canje suna cikin sigar beta kuma za su zo a sigar samarwa ta gaba
   ko da ka yi wa ta baya shiru. Danna na gaba ko na baya da sauri yayin bin hanya ba ya barin
   siginar da ba daidai ba tana kara, kuma *Tsayar da Sigina* daga gajeriyar hanya ko mataimakin
   murya yanzu yana cire siginar daga allon gida ma.
+* **A Android, ba a ƙara yanke sanarwa kafin ta ƙare** idan wayar da ke cike da aiki ta yi jinkirin
+  samar da magana. Wannan kuma yana iya hana a faɗi sanarwa ta gaba.
 * A iPhone, bude *Saitunan* ba ya sa manhajar ta daina aiki bayan ka canza wasu maballai a ciki.
 * **Sunayen wurare.** Ana kiran wuri da sunansa a harshenku, sannan da sunansa na Turanci idan ana
   rubuta harshenku da haruffan Latin, in ba haka ba kuma da sunansa na gida. Ba a ƙara amfani da
   rubutun haruffan Latin da kwamfuta ta ƙirƙira.
+* **Ana iya raba taswirorin offline da wasu mutane**, waɗanda za su iya shigar da su ba tare da
+  zazzage komai ba. Duba [Raba taswirorin offline](#sharing-offline-maps) don sanin lokacin da hakan
+  yake da amfani da yadda ake yi.
+* **Bayanan taswirar offline suna nuna ranar da aka ƙirƙire ta**, don ku iya kwatanta taswirar da ke
+  wayarku da ta baya-bayan nan.
+* **Taswirorin offline suna faɗin abin da suka ƙunsa**: birni da kewayensa, dukan jiha ko lardi, ko
+  dukan ƙasa. Wasu, kamar Quebec da New York, suna da suna ɗaya da wani birni da ke cikinsu.
 * Gyare-gyare a fassarori da yawa, bisa bitar masu magana da harshen a matsayin harshen uwa.
+
+### Raba taswirorin offline {#sharing-offline-maps}
+
+Da taswirar offline, Soundscape yana aiki ba tare da intanet ba. A da, kowa sai ya zazzage tasa.
+Yanzu mutum ɗaya zai iya zazzage taswira ya ba wasu, wanda yake da amfani idan:
+
+* wani ba zai iya zazzage taswirori ba, saboda intanet ɗinsa tana da jinkiri ko ba ta da tabbas, ko
+  kuma ba zai iya isa ga sabarmu ba
+* datar waya tana da tsada ko tana da iyaka: ana iya aika taswira kai tsaye zuwa wayar da ke kusa ba
+  tare da amfani da data ba
+* ƙungiya za ta je wuri ɗaya, kuma mutum ɗaya kawai ne yake buƙatar zazzage taswirar.
+
+Don ba wani taswirar da kuka zazzage, ku buɗe *Taswirorin Offline*, ku zaɓi taswirar, sannan ku zaɓi
+*Raba Taswirar Offline*. Fayilolin taswira galibi sun yi girma da yawa ga imel, amma ana iya aika su
+a manhajojin aika saƙonni da yawa ko kai tsaye zuwa wayar da ke kusa. A wayoyin Android, *Ajiye
+kwafi* yana ajiye fayil ɗin a inda kuka zaɓa, misali a kan USB.
+
+Don aika taswira zuwa wayar da ke kusa, ku yi amfani da Quick Share a Android ko AirDrop a iPhone. A
+iPhone, kuna kuma iya ajiye taswirar a manhajar Files daga zaɓuɓɓukan rabawa.
+
+Idan ba za ku iya zazzage taswirar offline ba, wani da zai iya na iya aiko muku da fayil ɗin
+taswirar, misali a manhajar aika saƙonni. Don shigar da ita, ku buɗe *Taswirorin Offline*, ku zaɓi
+*Shigo da Taswirar Offline daga Fayil* sannan ku zaɓi fayil ɗin.
+
+Kuna kuma iya buɗe fayil ɗin da Soundscape kai tsaye daga manhajar da kuka karɓe shi. Ana iya raba
+taswirori tsakanin Android da iPhone, amma dukan mutanen biyu suna buƙatar wannan sigar Soundscape
+ko wadda ta fi ta sabunta.
 
 ## Canje-canje tsakanin 2.0.95 da 2.0.120
 

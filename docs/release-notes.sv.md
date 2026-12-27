@@ -40,12 +40,46 @@ De här ändringarna finns i betaversionen och kommer i nästa produktionsversio
   alltid med ljud, även om du hade tystat den förra. Snabba tryck på nästa eller föregående under en
   rutt gör inte längre att fel ljudfyr spelas, och *Stoppa ljudfyr* från en genväg eller
   röstassistent tar nu också bort ljudfyren från startskärmen.
+* **På Android avbryts informationsljud inte längre i förtid** när en hårt belastad telefon är
+  långsam med att skapa talet. Det kunde också göra att nästa informationsljud inte lästes upp.
 * På iPhone kraschar appen inte längre när du öppnar *Inställningar* efter att ha ändrat några av
   reglagen där.
 * **Ortnamn.** En plats kallas vid sitt namn på ditt språk, sedan vid sitt engelska namn om ditt
   språk skrivs med latinska bokstäver, och annars vid sitt lokala namn. Datorgenererade stavningar
   med latinska bokstäver används inte längre.
+* **Offlinekartor kan delas med andra**, som kan installera dem utan att ladda ned något. Se [Dela
+  offlinekartor](#sharing-offline-maps) för när det är användbart och hur du gör.
+* **Informationen om en offlinekarta visar vilket datum den skapades**, så att du kan jämföra kartan
+  i telefonen med den senaste.
+* **Offlinekartor talar om vad de täcker**: en stad med omnejd, en hel delstat eller provins, eller
+  ett helt land. Vissa, till exempel Quebec och New York, har samma namn som en stad i dem.
 * Rättningar i många översättningar, tack vare granskningar av personer med språket som modersmål.
+
+### Dela offlinekartor {#sharing-offline-maps}
+
+Med en offlinekarta fungerar Soundscape utan internetanslutning. Hittills har alla behövt ladda ned
+sin egen. Nu kan en person ladda ned en karta och ge den vidare, vilket är till hjälp när:
+
+* någon inte kan ladda ned kartor, för att anslutningen är långsam eller opålitlig eller för att vår
+  server inte går att nå
+* mobildata är dyrt eller begränsat: en karta kan skickas direkt till en telefon i närheten utan att
+  använda data
+* en grupp ska till samma plats och bara en av dem behöver ladda ned kartan.
+
+Om du vill ge en nedladdad karta till någon annan öppnar du *Offlinekartor*, väljer kartan och
+väljer sedan *Dela offlinekarta*. Kartfiler är ofta för stora för e-post, men kan skickas i många
+meddelandeappar eller direkt till en telefon i närheten. På Android-telefoner sparar *Spara en
+kopia* filen där du väljer, till exempel på ett USB-minne.
+
+Om du vill skicka en karta till en telefon i närheten använder du Quick Share på Android eller
+AirDrop på iPhone. På iPhone kan du också spara kartan i appen Filer från delningsalternativen.
+
+Om du inte kan ladda ned en offlinekarta kan någon som kan skicka kartfilen till dig, till exempel i
+en meddelandeapp. Installera den genom att öppna *Offlinekartor*, välja *Importera offlinekarta från
+fil* och välja filen.
+
+Du kan också öppna filen med Soundscape direkt från appen där du fick den. Kartor kan delas mellan
+Android och iPhone, men båda personerna behöver den här versionen av Soundscape eller en senare.
 
 ## Ändringar mellan 2.0.95 och 2.0.120
 

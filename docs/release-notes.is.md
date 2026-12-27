@@ -40,12 +40,47 @@ Nótur fyrir eldri útgáfur eru á síðunni
   jafnvel þótt þú hafir þaggað niður í þeim fyrri. Hröð ýting á næsta eða fyrri á leið lætur ekki
   lengur rangan hljóðvita spila, og *Slökkva á hljóðvita* úr flýtileið eða raddaðstoð fjarlægir nú
   hljóðvitann líka af heimaskjánum.
+* **Í Android eru tilkynningar ekki lengur klipptar** þegar sími undir álagi er lengi að búa til
+  talið. Þetta gat líka komið í veg fyrir að næsta tilkynning væri lesin upp.
 * Á iPhone hrynur forritið ekki lengur þegar þú opnar *Stillingar* eftir að hafa breytt einhverjum
   rofum þar.
 * **Staðanöfn.** Staður er nefndur nafni sínu á þínu tungumáli, síðan enska nafninu ef tungumálið
   þitt er skrifað með latneskum stöfum, og annars nafninu á staðarmálinu. Tölvugerðar umritanir með
   latneskum stöfum eru ekki lengur notaðar.
+* **Hægt er að deila ónettengdum kortum með öðrum**, sem geta sett þau upp án þess að hlaða neinu
+  niður. Sjá [Að deila ónettengdum kortum](#sharing-offline-maps) um hvenær það nýtist og hvernig
+  það er gert.
+* **Upplýsingar um ónettengt kort sýna hvenær það var búið til**, svo að þú getir borið kortið í
+  símanum saman við það nýjasta.
+* **Ónettengd kort segja hvað þau ná yfir**: borg og nágrenni, heilt fylki eða hérað eða heilt land.
+  Sum, eins og Quebec og New York, heita sama nafni og borg innan þeirra.
 * Lagfæringar á mörgum þýðingum, byggðar á yfirlestri móðurmálshafa.
+
+### Að deila ónettengdum kortum {#sharing-offline-maps}
+
+Með ónettengdu korti virkar Soundscape án nettengingar. Hingað til hafa allir þurft að hlaða niður
+sínu eigin. Nú getur ein manneskja hlaðið niður korti og látið aðra fá það, sem kemur sér vel þegar:
+
+* einhver getur ekki hlaðið niður kortum vegna þess að tengingin er hæg eða óstöðug eða nær ekki
+  sambandi við netþjóninn okkar
+* farsímagögn eru dýr eða takmörkuð: hægt er að senda kort beint í síma í nágrenninu án þess að nota
+  nein gögn
+* hópur er að fara á sama stað og aðeins einn þarf að hlaða kortinu niður.
+
+Til að senda öðrum kort sem þú hefur hlaðið niður skaltu opna *Ónettengd kort*, velja kortið og
+velja síðan *Deila ónettengdu korti*. Kortaskrár eru oft of stórar fyrir tölvupóst en hægt er að
+senda þær í mörgum skilaboðaforritum eða beint í síma í nágrenninu. Í Android-símum vistar *Vista
+afrit* skrána þar sem þú velur, til dæmis á USB-drifi.
+
+Til að senda kort í síma í nágrenninu skaltu nota Quick Share í Android eða AirDrop í iPhone. Í
+iPhone geturðu líka vistað kortið í Files-forritinu úr deilingarvalkostunum.
+
+Ef þú getur ekki hlaðið niður ónettengdu korti getur einhver sem getur það sent þér kortaskrána, til
+dæmis í skilaboðaforriti. Til að setja það upp skaltu opna *Ónettengd kort*, velja *Flytja inn
+ónettengt kort úr skrá* og velja skrána.
+
+Þú getur líka opnað skrána með Soundscape beint úr forritinu sem þú fékkst hana í. Hægt er að deila
+kortum milli Android og iPhone, en báðir aðilar þurfa þessa útgáfu af Soundscape eða nýrri.
 
 ## Breytingar milli 2.0.95 og 2.0.120
 

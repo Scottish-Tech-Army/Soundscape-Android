@@ -39,12 +39,51 @@ Te spremembe so v različici beta in bodo prišle z naslednjo produkcijsko razli
   ste prejšnjega utišali. Hitro pritiskanje na naslednji ali prejšnji med potjo ne pusti več igrati
   napačnega svetilnika, *Zaustavi svetilnik* iz bližnjice ali glasovnega pomočnika pa zdaj svetilnik
   odstrani tudi z začetnega zaslona.
+* **V Androidu se zvočna obvestila ne prekinejo več pred koncem**, kadar zaseden telefon počasi
+  ustvarja govor. Zaradi tega včasih tudi naslednje obvestilo ni bilo izgovorjeno.
 * Na iPhonu se aplikacija ne sesuje več ob odpiranju *Nastavitev*, potem ko ste tam spremenili
   nekatera stikala.
 * **Imena krajev.** Kraj se imenuje z imenom v vašem jeziku, nato z angleškim imenom, če se vaš
   jezik piše z latinico, sicer pa s krajevnim imenom. Samodejno ustvarjeni zapisi v latinici se ne
   uporabljajo več.
+* **Zemljevide brez povezave lahko delite z drugimi**, ki jih lahko namestijo, ne da bi karkoli
+  prenesli. Kdaj je to uporabno in kako to storite, preberite v razdelku [Deljenje zemljevidov brez
+  povezave](#sharing-offline-maps).
+* **Podrobnosti zemljevida brez povezave prikazujejo datum, ko je bil ustvarjen**, zato lahko
+  zemljevid v telefonu primerjate z najnovejšim.
+* **Zemljevidi brez povezave povedo, kaj zajemajo**: mesto in okolico, celotno zvezno državo ali
+  provinco ali celotno državo. Nekateri, na primer Quebec in New York, imajo enako ime kot mesto v
+  njih.
 * Popravki v številnih prevodih na podlagi pregledov naravnih govorcev.
+
+### Deljenje zemljevidov brez povezave {#sharing-offline-maps}
+
+Z zemljevidom brez povezave Soundscape deluje brez internetne povezave. Doslej je moral vsak
+prenesti svojega. Zdaj lahko zemljevid prenese ena oseba in ga posreduje drugim, kar je uporabno,
+kadar:
+
+* nekdo ne more prenesti zemljevidov, ker je njegova povezava počasna ali nezanesljiva ali ker ne
+  more dostopati do našega strežnika
+* so mobilni podatki dragi ali omejeni: zemljevid lahko pošljete neposredno na telefon v bližini, ne
+  da bi jih porabili
+* gre skupina na isti kraj in mora zemljevid prenesti le ena oseba.
+
+Če želite preneseni zemljevid posredovati komu drugemu, odprite *Zemljevidi brez povezave*, izberite
+zemljevid in nato izberite *Deli zemljevid brez povezave*. Datoteke zemljevidov so pogosto prevelike
+za e-pošto, lahko pa jih pošljete v številnih aplikacijah za sporočanje ali neposredno na telefon v
+bližini. V telefonih Android *Shrani kopijo* shrani datoteko tja, kamor izberete, na primer na pogon
+USB.
+
+Za pošiljanje zemljevida na telefon v bližini uporabite Quick Share v Androidu ali AirDrop v iPhonu.
+V iPhonu lahko zemljevid iz možnosti deljenja shranite tudi v aplikacijo Datoteke.
+
+Če zemljevida brez povezave ne morete prenesti, vam lahko datoteko zemljevida pošlje nekdo, ki to
+zmore, na primer v aplikaciji za sporočanje. Za namestitev odprite *Zemljevidi brez povezave*,
+izberite *Uvozi zemljevid brez povezave iz datoteke* in izberite datoteko.
+
+Datoteko lahko odprete s Soundscapom tudi neposredno iz aplikacije, v kateri ste jo prejeli.
+Zemljevide lahko delite med Androidom in iPhonom, vendar obe osebi potrebujeta to ali novejšo
+različico Soundscapa.
 
 ## Spremembe med različicama 2.0.95 in 2.0.120
 

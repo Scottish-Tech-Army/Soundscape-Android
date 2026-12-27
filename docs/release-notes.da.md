@@ -40,12 +40,46 @@ Disse ændringer er i betaversionen og kommer med den næste produktionsversion.
   rute starter altid med lyd, også selvom du havde slået lyden fra på det forrige. Hurtige tryk på
   næste eller forrige under en rute får ikke længere det forkerte lydfyr til at spille, og *Stop
   lydfyr* fra en genvej eller en stemmeassistent fjerner nu også lydfyret fra startskærmen.
+* **På Android bliver lydbeskeder ikke længere afbrudt**, når en travl telefon er langsom til at
+  danne talen. Det kunne også betyde, at den næste lydbesked ikke blev læst op.
 * På iPhone går appen ikke længere ned, når du åbner *Indstillinger*, efter at du har ændret nogle
   af kontakterne der.
 * **Stednavne.** Et sted kaldes ved sit navn på dit sprog, derefter ved sit engelske navn, hvis dit
   sprog skrives med latinske bogstaver, og ellers ved sit lokale navn. Computergenererede stavemåder
   med latinske bogstaver bruges ikke længere.
+* **Offline-kort kan deles med andre**, som kan installere dem uden at downloade noget. Se [Deling
+  af offline-kort](#sharing-offline-maps) for at læse, hvornår det er nyttigt, og hvordan du gør.
+* **Detaljerne om et offline-kort viser, hvornår det blev oprettet**, så du kan sammenligne kortet
+  på din telefon med det nyeste.
+* **Offline-kort fortæller, hvad de dækker**: en by og dens omegn, en hel delstat eller provins
+  eller et helt land. Nogle, for eksempel Quebec og New York, har samme navn som en by i dem.
 * Rettelser i mange oversættelser, takket være gennemlæsninger fra modersmålstalere.
+
+### Deling af offline-kort {#sharing-offline-maps}
+
+Med et offline-kort virker Soundscape uden internetforbindelse. Hidtil skulle alle downloade deres
+eget. Nu kan én person downloade et kort og give det videre, og det er nyttigt, når:
+
+* nogen ikke kan downloade kort, fordi deres forbindelse er langsom eller ustabil, eller fordi de
+  ikke kan nå vores server
+* mobildata er dyre eller begrænsede: et kort kan sendes direkte til en telefon i nærheden uden at
+  bruge data
+* en gruppe skal til det samme sted, og kun én af dem behøver at downloade kortet.
+
+Du kan give et downloadet kort videre til en anden ved at åbne *Offline-kort*, vælge kortet og
+derefter vælge *Del offline-kort*. Kortfiler er ofte for store til e-mail, men kan sendes i mange
+beskedapps eller direkte til en telefon i nærheden. På Android-telefoner gemmer *Gem en kopi* filen
+der, hvor du vælger, for eksempel på et USB-drev.
+
+Brug Quick Share på Android eller AirDrop på iPhone til at sende et kort til en telefon i nærheden.
+På iPhone kan du også gemme kortet i appen Arkiver via delingsmulighederne.
+
+Hvis du ikke kan downloade et offline-kort, kan en, der kan, sende dig kortfilen, for eksempel i en
+beskedapp. Du installerer det ved at åbne *Offline-kort*, vælge *Importér offline-kort fra fil* og
+vælge filen.
+
+Du kan også åbne filen med Soundscape direkte fra den app, du modtog den i. Kort kan deles mellem
+Android og iPhone, men begge personer skal have denne version af Soundscape eller en nyere.
 
 ## Ændringer mellem 2.0.95 og 2.0.120
 

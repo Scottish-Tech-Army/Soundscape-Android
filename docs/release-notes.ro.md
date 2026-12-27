@@ -40,12 +40,49 @@ Aceste modificări sunt în versiunea beta și vor ajunge în următoarea versiu
   cu sunet, chiar dacă ați oprit sunetul celei anterioare. Apăsarea rapidă pe următorul sau
   anteriorul pe un traseu nu mai lasă să cânte baliza greșită, iar *Oprește baliza* dintr-o comandă
   rapidă sau dintr-un asistent vocal elimină acum baliza și de pe ecranul principal.
+* **Pe Android, anunțurile nu mai sunt întrerupte înainte de final** când un telefon solicitat
+  generează vorbirea cu întârziere. Acest lucru putea împiedica și rostirea anunțului următor.
 * Pe iPhone, deschiderea *Setărilor* nu mai blochează aplicația după ce ați modificat acolo unele
   comutatoare.
 * **Numele locurilor.** Un loc este numit după numele său în limba ta, apoi după numele în engleză
   dacă limba ta se scrie cu litere latine, iar altfel după numele local. Grafiile cu litere latine
   generate automat nu mai sunt folosite.
+* **Hărțile offline pot fi partajate cu alte persoane**, care le pot instala fără să descarce nimic.
+  În [Partajarea hărților offline](#sharing-offline-maps) se explică la ce folosește și cum se face.
+* **Detaliile unei hărți offline arată data la care a fost creată**, ca să puteți compara harta de
+  pe telefon cu cea mai recentă.
+* **Hărțile offline indică ce acoperă**: un oraș și împrejurimile sale, un stat întreg sau o
+  provincie întreagă, ori o țară întreagă. Unele, precum Quebec și New York, au același nume ca un
+  oraș aflat în ele.
 * Corecturi în multe traduceri, pe baza verificărilor făcute de vorbitori nativi.
+
+### Partajarea hărților offline {#sharing-offline-maps}
+
+Cu o hartă offline, Soundscape funcționează fără conexiune la internet. Până acum, fiecare trebuia
+să își descarce propria hartă. Acum o singură persoană poate descărca o hartă și o poate da mai
+departe, ceea ce ajută când:
+
+* cineva nu poate descărca hărți, pentru că are o conexiune lentă sau instabilă ori nu poate accesa
+  serverul nostru
+* datele mobile sunt scumpe sau limitate: o hartă poate fi trimisă direct către un telefon din
+  apropiere, fără a consuma date
+* un grup merge în același loc și doar o persoană trebuie să descarce harta.
+
+Ca să dai o hartă descărcată altcuiva, deschide *Hărți offline*, selectează harta, apoi selectează
+*Partajează harta offline*. Fișierele hărților sunt adesea prea mari pentru e-mail, dar pot fi
+trimise în multe aplicații de mesagerie sau direct către un telefon din apropiere. Pe telefoanele
+Android, *Salvează o copie* salvează fișierul unde alegi tu, de exemplu pe un stick USB.
+
+Pentru a trimite o hartă către un telefon din apropiere, folosiți Quick Share pe Android sau AirDrop
+pe iPhone. Pe iPhone, puteți și să salvați harta în aplicația Fișiere din opțiunile de partajare.
+
+Dacă nu poți descărca o hartă offline, cineva care poate îți poate trimite fișierul hărții, de
+exemplu într-o aplicație de mesagerie. Ca s-o instalezi, deschide *Hărți offline*, selectează
+*Importă o hartă offline dintr-un fișier* și alege fișierul.
+
+Puteți deschide fișierul cu Soundscape și direct din aplicația în care l-ați primit. Hărțile pot fi
+partajate între Android și iPhone, dar ambele persoane au nevoie de această versiune de Soundscape
+sau de una mai nouă.
 
 ## Modificări între 2.0.95 și 2.0.120
 

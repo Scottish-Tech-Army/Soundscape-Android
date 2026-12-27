@@ -41,12 +41,50 @@ Deze wijzigingen zitten in de bèta en komen in de volgende productieversie.
   nieuwe route begint altijd ongedempt, ook als u het vorige had gedempt. Snel op volgende of vorige
   drukken tijdens een route laat niet langer het verkeerde baken spelen, en *Baken stoppen* via een
   snelkoppeling of spraakassistent haalt het baken nu ook van het startscherm.
+* **Op Android worden aankondigingen niet meer afgekapt** wanneer een drukbezette telefoon de spraak
+  traag aanmaakt. Hierdoor kon ook de volgende aankondiging wegvallen.
 * Op de iPhone loopt het openen van *Instellingen* niet meer vast nadat u daar enkele schakelaars
   hebt gewijzigd.
 * **Plaatsnamen.** Een plaats wordt genoemd bij de naam in uw taal, daarna bij de Engelse naam als
   uw taal in Latijnse letters wordt geschreven, en anders bij de plaatselijke naam. Door de computer
   gemaakte spellingen in Latijnse letters worden niet meer gebruikt.
+* **Offline kaarten kunnen met anderen worden gedeeld**, die ze kunnen installeren zonder iets te
+  downloaden. Zie [Offline kaarten delen](#sharing-offline-maps) voor wanneer dat handig is en hoe
+  het werkt.
+* **De details van een offline kaart tonen de datum waarop die is gemaakt**, zodat u de kaart op uw
+  telefoon met de nieuwste kunt vergelijken.
+* **Offline kaarten geven aan wat ze beslaan**: een stad en omgeving, een hele staat of provincie,
+  of een heel land. Sommige, zoals Quebec en New York, hebben dezelfde naam als een stad die erin
+  ligt.
 * Verbeteringen in veel vertalingen, dankzij beoordelingen door moedertaalsprekers.
+
+### Offline kaarten delen {#sharing-offline-maps}
+
+Met een offline kaart werkt Soundscape zonder internetverbinding. Tot nu toe moest iedereen een
+eigen kaart downloaden. Nu kan één persoon een kaart downloaden en doorgeven, wat handig is wanneer:
+
+* iemand geen kaarten kan downloaden, omdat de verbinding traag of onbetrouwbaar is of omdat onze
+  server niet bereikbaar is
+* mobiele data duur of beperkt is: een kaart kan rechtstreeks naar een telefoon in de buurt worden
+  gestuurd zonder data te verbruiken
+* een groep naar dezelfde plek gaat en maar één persoon de kaart hoeft te downloaden.
+
+Om een gedownloade kaart aan iemand anders door te geven, open je *Offline kaarten*, selecteer je de
+kaart en selecteer je daarna *Offline kaart delen*. Kaartbestanden zijn vaak te groot voor e-mail,
+maar je kunt ze versturen in veel berichtenapps of rechtstreeks naar een telefoon in de buurt. Op
+Android-telefoons slaat *Kopie opslaan* het bestand op waar je maar wilt, bijvoorbeeld op een
+USB-stick.
+
+Gebruik Quick Share op Android of AirDrop op de iPhone om een kaart naar een telefoon in de buurt te
+sturen. Op de iPhone kan de kaart via de deelopties ook in de app Bestanden worden bewaard.
+
+Als je geen offline kaart kunt downloaden, kan iemand die dat wel kan je het kaartbestand sturen,
+bijvoorbeeld in een berichtenapp. Om de kaart te installeren, open je *Offline kaarten*, selecteer
+je *Offline kaart importeren uit bestand* en kies je het bestand.
+
+Het bestand kan ook met Soundscape worden geopend, rechtstreeks vanuit de app waarin het is
+ontvangen. Kaarten kunnen tussen Android en iPhone worden gedeeld, maar beide personen hebben deze
+versie van Soundscape of een nieuwere nodig.
 
 ## Wijzigingen tussen 2.0.95 en 2.0.120
 
