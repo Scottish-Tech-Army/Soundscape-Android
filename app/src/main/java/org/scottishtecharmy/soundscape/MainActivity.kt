@@ -83,6 +83,7 @@ import org.scottishtecharmy.soundscape.services.SoundscapeService
 import org.scottishtecharmy.soundscape.ui.theme.SoundscapeTheme
 import org.scottishtecharmy.soundscape.utils.AnalyticsProvider
 import org.scottishtecharmy.soundscape.utils.AndroidMarkersAndRoutesIo
+import org.scottishtecharmy.soundscape.utils.AndroidOfflineMapExporter
 import org.scottishtecharmy.soundscape.utils.AndroidOfflineMapImporter
 import org.scottishtecharmy.soundscape.utils.LogcatHelper
 import org.scottishtecharmy.soundscape.utils.ProcessExitLogger
@@ -115,6 +116,7 @@ class MainActivity : AppCompatActivity() {
     private val audioTour: AudioTour by inject()
     private val markersAndRoutesIo: AndroidMarkersAndRoutesIo by inject()
     private val offlineMapImporter: AndroidOfflineMapImporter by inject()
+    private val offlineMapExporter: AndroidOfflineMapExporter by inject()
 
     // we need notification permission to be able to display a notification for the foreground service
     private val notificationPermissionLauncher =
@@ -546,6 +548,7 @@ class MainActivity : AppCompatActivity() {
         // the activity result registry now that super.onCreate has run.
         markersAndRoutesIo.attach(this)
         offlineMapImporter.attach(this)
+        offlineMapExporter.attach(this)
 
         println("${Build.FINGERPRINT}")
         println("${Build.MODEL}")

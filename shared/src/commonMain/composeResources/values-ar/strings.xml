@@ -868,6 +868,11 @@
     <string name="offline_maps_import_done">تم استيراد الخريطة بدون اتصال: %1$s</string>
     <string name="offline_maps_import_not_a_map">هذا الملف ليس خريطة Soundscape بدون اتصال، أو أنه تالف.</string>
     <string name="offline_maps_import_failed">تعذّر استيراد الخريطة بدون اتصال. تأكد من وجود مساحة خالية كافية على الهاتف.</string>
+    <string name="offline_maps_exporting">جارٍ حفظ نسخة من الخريطة بدون اتصال: %1$s</string>
+    <string name="offline_maps_export_done">تم حفظ نسخة من الخريطة بدون اتصال: %1$s</string>
+    <string name="offline_maps_export_failed">تعذّر حفظ النسخة. تأكد من وجود مساحة خالية كافية في المكان الذي تحفظها فيه.</string>
+    <string name="offline_map_details_share">مشاركة الخريطة بدون اتصال</string>
+    <string name="offline_map_details_save_copy">حفظ نسخة (%1$s)</string>
     <string name="offline_map_details_delete">حذف الخريطة بدون اتصال</string>
     <string name="offline_map_details_download">تنزيل الخريطة بدون اتصال</string>
     <string name="offline_map_details_size_on_phone">الحجم على الهاتف: %1$s</string>
@@ -1551,6 +1556,7 @@
     <string name="help_offline_limitations_heading">تنزيل خريطة بدون اتصال</string>
     <string name="help_offline_limitations_description">1. افتح القائمة واختر *خرائط بدون اتصال*.\n\n2. اختر خريطة من *الخرائط بدون اتصال القريبة*.\n\n3. اختر *تنزيل الخريطة بدون اتصال*.\n\nقد تكون الخرائط كبيرة، فاستخدم Wi-Fi إن أمكن.</string>
     <string name="help_offline_import_description">إذا لم تتمكن من تنزيل خريطة بدون اتصال، فقد يرسل لك شخص يستطيع ذلك ملف الخريطة، مثلاً عبر تطبيق مراسلة. لتثبيتها، افتح *خرائط بدون اتصال*، واختر *استيراد خريطة بدون اتصال من ملف*، ثم اختر الملف.</string>
+    <string name="help_offline_share_description">لإرسال خريطة تم تنزيلها إلى شخص آخر، افتح *خرائط بدون اتصال*، واختر الخريطة، ثم اختر *مشاركة الخريطة بدون اتصال*. غالبًا ما تكون ملفات الخرائط أكبر من أن تُرسل بالبريد الإلكتروني، لكن يمكن إرسالها عبر كثير من تطبيقات المراسلة أو مباشرةً إلى هاتف قريب. على هواتف Android، يحفظ *حفظ نسخة* الملف في المكان الذي تختاره، مثل ذاكرة USB.</string>
     <string name="help_offline_troubleshooting_heading">بدون خريطة بدون اتصال</string>
     <string name="help_offline_troubleshooting_description">قد تستمر النداءات الصوتية في العمل في الأماكن التي زرتها مؤخرًا، لأن هاتفك يحتفظ ببعض بيانات الخريطة لفترة. والبحث يعثر على علاماتك فقط. يعود كل شيء إلى طبيعته عندما يتصل هاتفك بالإنترنت من جديد.</string>
     <string name="help_orient_page_title">حولي</string>

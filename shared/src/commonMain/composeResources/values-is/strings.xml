@@ -264,6 +264,7 @@
     <string name="help_offline_limitations_heading">Að hlaða niður ónettengdu korti</string>
     <string name="help_offline_limitations_description">1. Opnaðu valmyndina og veldu *Ónettengd kort*.\n\n2. Veldu kort undir *Nálæg ónettengd kort*.\n\n3. Veldu *Hlaða niður korti*.\n\nKort geta verið stór, svo notaðu Wi-Fi ef þú getur.</string>
     <string name="help_offline_import_description">Ef þú getur ekki hlaðið niður ónettengdu korti getur einhver sem getur það sent þér kortaskrána, til dæmis í skilaboðaforriti. Til að setja það upp skaltu opna *Ónettengd kort*, velja *Flytja inn ónettengt kort úr skrá* og velja skrána.</string>
+    <string name="help_offline_share_description">Til að senda öðrum kort sem þú hefur hlaðið niður skaltu opna *Ónettengd kort*, velja kortið og velja síðan *Deila ónettengdu korti*. Kortaskrár eru oft of stórar fyrir tölvupóst en hægt er að senda þær í mörgum skilaboðaforritum eða beint í síma í nágrenninu. Í Android-símum vistar *Vista afrit* skrána þar sem þú velur, til dæmis á USB-drifi.</string>
     <string name="help_offline_troubleshooting_heading">Án ónettengds korts</string>
     <string name="help_offline_troubleshooting_description">Tilkynningar geta enn virkað á stöðum sem þú heimsóttir nýlega, því síminn geymir sum kortagögn um tíma. Leit finnur aðeins merkin þín. Allt verður eðlilegt aftur þegar síminn er kominn aftur á netið.</string>
     <string name="help_orient_page_title">Í kringum mig</string>
@@ -591,6 +592,11 @@
     <string name="offline_maps_import_done">Ónettengda kortið %1$s hefur verið flutt inn</string>
     <string name="offline_maps_import_not_a_map">Þessi skrá er ekki ónettengt kort frá Soundscape, eða hún er skemmd.</string>
     <string name="offline_maps_import_failed">Ekki tókst að flytja inn ónettengda kortið. Athugaðu hvort nóg laust pláss sé í símanum.</string>
+    <string name="offline_maps_exporting">Vista afrit af ónettengda kortinu %1$s</string>
+    <string name="offline_maps_export_done">Afrit af ónettengda kortinu %1$s hefur verið vistað</string>
+    <string name="offline_maps_export_failed">Ekki tókst að vista afritið. Athugaðu hvort nóg laust pláss sé þar sem þú vistar það.</string>
+    <string name="offline_map_details_share">Deila ónettengdu korti</string>
+    <string name="offline_map_details_save_copy">Vista afrit (%1$s)</string>
     <string name="settings_reset_button">Endurstilla stillingar í sjálfgefið ástand</string>
     <string name="settings_reset_button_hint">endurstilla stillingarnar í sjálfgefið ástand og endurræsa forritið.</string>
     <string name="settings_reset_dialog_title">Ertu viss?</string>

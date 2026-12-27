@@ -238,6 +238,7 @@
     <string name="help_offline_limitations_heading">Baixar um mapa offline</string>
     <string name="help_offline_limitations_description">1. Abra o menu e selecione *Mapas Offline*.\n\n2. Selecione um mapa em *Mapas offline nas proximidades*.\n\n3. Selecione *Baixar mapa offline*.\n\nOs mapas podem ser grandes, então use Wi-Fi se puder.</string>
     <string name="help_offline_import_description">Se você não consegue baixar um mapa offline, alguém que consiga pode enviar o arquivo do mapa para você, por exemplo em um aplicativo de mensagens. Para instalá-lo, abra *Mapas Offline*, selecione *Importar mapa offline de um arquivo* e escolha o arquivo.</string>
+    <string name="help_offline_share_description">Para passar um mapa baixado para outra pessoa, abra *Mapas Offline*, selecione o mapa e depois selecione *Compartilhar mapa offline*. Os arquivos de mapas costumam ser grandes demais para e-mail, mas podem ser enviados em muitos aplicativos de mensagens ou diretamente para um celular próximo. Em celulares Android, *Salvar uma cópia* salva o arquivo onde você escolher, por exemplo em um pen drive.</string>
     <string name="help_offline_troubleshooting_heading">Sem um mapa offline</string>
     <string name="help_offline_troubleshooting_description">As notificações ainda podem funcionar em lugares que você visitou há pouco tempo, porque o telefone guarda alguns dados do mapa por um tempo. A pesquisa encontra apenas os seus favoritos. Tudo volta ao normal quando o telefone estiver online de novo.</string>
     <string name="help_orient_page_title">Ao Meu Redor</string>
@@ -595,6 +596,11 @@
     <string name="offline_maps_import_done">Mapa offline %1$s importado</string>
     <string name="offline_maps_import_not_a_map">Esse arquivo não é um mapa offline do Soundscape, ou está corrompido.</string>
     <string name="offline_maps_import_failed">Não foi possível importar o mapa offline. Verifique se o celular tem espaço livre suficiente.</string>
+    <string name="offline_maps_exporting">Salvando uma cópia do mapa offline %1$s</string>
+    <string name="offline_maps_export_done">Cópia do mapa offline %1$s salva</string>
+    <string name="offline_maps_export_failed">Não foi possível salvar a cópia. Verifique se há espaço livre suficiente no local em que você a está salvando.</string>
+    <string name="offline_map_details_share">Compartilhar mapa offline</string>
+    <string name="offline_map_details_save_copy">Salvar uma cópia (%1$s)</string>
     <string name="settings_reset_button">Redefinir Ajustes Padrão</string>
     <string name="settings_reset_button_hint">redefinir os ajustes para os padrões e reiniciar o aplicativo.</string>
     <string name="settings_reset_dialog_title">Tem certeza?</string>

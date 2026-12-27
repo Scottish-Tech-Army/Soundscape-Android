@@ -20,6 +20,7 @@ import org.scottishtecharmy.soundscape.screens.onboarding.accessibility.Accessib
 import org.scottishtecharmy.soundscape.screens.onboarding.offlinestorage.OffscreenStorageOnboardingViewModel
 import org.scottishtecharmy.soundscape.services.ServiceConnection
 import org.scottishtecharmy.soundscape.utils.AndroidMarkersAndRoutesIo
+import org.scottishtecharmy.soundscape.utils.AndroidOfflineMapExporter
 import org.scottishtecharmy.soundscape.utils.AndroidOfflineMapImporter
 import org.scottishtecharmy.soundscape.network.OfflineMapManager
 import org.scottishtecharmy.soundscape.utils.createAndroidOfflineMapManager
@@ -81,6 +82,7 @@ val appModule = module {
 
     single<OfflineMapManager> { createAndroidOfflineMapManager(androidContext(), get()) }
     single { AndroidOfflineMapImporter(androidContext(), get()) }
+    single { AndroidOfflineMapExporter(androidContext(), get()) }
 
     single { AndroidMarkersAndRoutesIo(androidContext()) }
     single<MarkersAndRoutesIo> { get<AndroidMarkersAndRoutesIo>() }

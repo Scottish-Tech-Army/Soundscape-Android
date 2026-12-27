@@ -260,6 +260,7 @@
     <string name="help_offline_limitations_heading">دانلود نقشه‌ی آفلاین</string>
     <string name="help_offline_limitations_description">1. منو را باز کنید و *نقشه‌های آفلاین* را انتخاب کنید.\n\n2. از *نقشه‌های آفلاین نزدیک* یک نقشه را انتخاب کنید.\n\n3. *دانلود نقشه‌ی آفلاین* را انتخاب کنید.\n\nنقشه‌ها ممکن است حجیم باشند، پس اگر می‌توانید از Wi-Fi استفاده کنید.</string>
     <string name="help_offline_import_description">اگر نمی‌توانید نقشه‌ی آفلاین را دانلود کنید، کسی که می‌تواند ممکن است فایل نقشه را برایتان بفرستد، مثلاً در یک پیام‌رسان. برای نصب آن، *نقشه‌های آفلاین* را باز کنید، *وارد کردن نقشه‌ی آفلاین از فایل* را انتخاب کنید و فایل را برگزینید.</string>
+    <string name="help_offline_share_description">برای دادن نقشه‌ی دانلودشده به شخصی دیگر، *نقشه‌های آفلاین* را باز کنید، نقشه را انتخاب کنید و سپس *اشتراک‌گذاری نقشه‌ی آفلاین* را انتخاب کنید. فایل‌های نقشه اغلب برای ایمیل بیش از حد بزرگ‌اند، اما می‌توان آن‌ها را در بسیاری از پیام‌رسان‌ها یا مستقیماً به گوشی‌ای در نزدیکی فرستاد. در گوشی‌های Android، *ذخیره‌ی یک کپی* فایل را در جایی که انتخاب می‌کنید ذخیره می‌کند، مثلاً روی حافظه‌ی USB.</string>
     <string name="help_offline_troubleshooting_heading">بدون نقشه‌ی آفلاین</string>
     <string name="help_offline_troubleshooting_description">اعلان‌ها ممکن است در جاهایی که به‌تازگی رفته‌اید همچنان کار کنند، چون گوشی بخشی از داده‌های نقشه را مدتی نگه می‌دارد. جستجو فقط نشانه‌های شما را پیدا می‌کند. وقتی گوشی دوباره آنلاین شود، همه‌چیز به حالت عادی برمی‌گردد.</string>
     <string name="help_orient_page_title">اطراف من</string>
@@ -592,6 +593,11 @@
     <string name="offline_maps_import_done">نقشه‌ی آفلاین %1$s وارد شد</string>
     <string name="offline_maps_import_not_a_map">این فایل نقشه‌ی آفلاین ساند‌اسکیپ نیست، یا خراب است.</string>
     <string name="offline_maps_import_failed">نقشه‌ی آفلاین وارد نشد. بررسی کنید که گوشی فضای خالی کافی داشته باشد.</string>
+    <string name="offline_maps_exporting">در حال ذخیره‌ی یک کپی از نقشه‌ی آفلاین %1$s</string>
+    <string name="offline_maps_export_done">کپی نقشه‌ی آفلاین %1$s ذخیره شد</string>
+    <string name="offline_maps_export_failed">کپی ذخیره نشد. بررسی کنید که جایی که آن را ذخیره می‌کنید فضای خالی کافی داشته باشد.</string>
+    <string name="offline_map_details_share">اشتراک‌گذاری نقشه‌ی آفلاین</string>
+    <string name="offline_map_details_save_copy">ذخیره‌ی یک کپی (%1$s)</string>
     <string name="settings_reset_button">بازنشانی تنظیمات به حالت پیش‌فرض</string>
     <string name="settings_reset_button_hint">تنظیمات را به حالت پیش‌فرض بازنشانی کرده و سپس اپلیکیشن را مجدداً راه‌اندازی کنید.</string>
     <string name="settings_reset_dialog_title">آیا مطمئن هستید؟</string>

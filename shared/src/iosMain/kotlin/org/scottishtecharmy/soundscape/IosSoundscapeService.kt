@@ -171,6 +171,17 @@ class IosSoundscapeService : GeoEngineListener, MediaControllableService, Servic
     val offlineMapImporter by lazy {
         org.scottishtecharmy.soundscape.utils.IosOfflineMapImporter(offlineMapManager, scope)
     }
+    val offlineMapSharer =
+        org.scottishtecharmy.soundscape.utils.IosOfflineMapSharer { offlineMapManager }
+
+    /**
+     * Import an offline map file opened from another app (Files, AirDrop, a messaging app), and
+     * show the Offline maps screen, which has its progress and result. Called by IntentBridge.
+     */
+    fun importOfflineMap(url: platform.Foundation.NSURL) {
+        offlineMapImporter.importOpened(url)
+        publishPendingIntent(IncomingIntent.OpenOfflineMaps)
+    }
 
     // Grid state flow for UI
     private val _gridStateFlow = MutableStateFlow<GridState?>(null)

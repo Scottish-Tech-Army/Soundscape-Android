@@ -123,6 +123,11 @@ targets:
               - com.topografix.gpx
               - public.xml
             CFBundleTypeRole: Viewer
+          - CFBundleTypeName: Soundscape Offline Map
+            LSHandlerRank: Default
+            LSItemContentTypes:
+              - org.scottishtecharmy.soundscape.pmtiles
+            CFBundleTypeRole: Viewer
         UTImportedTypeDeclarations:
           - UTTypeIdentifier: org.scottishtecharmy.soundscape.route-json
             UTTypeDescription: Soundscape Route
@@ -138,6 +143,13 @@ targets:
             UTTypeTagSpecification:
               public.filename-extension:
                 - gpx
+          - UTTypeIdentifier: org.scottishtecharmy.soundscape.pmtiles
+            UTTypeDescription: Soundscape Offline Map
+            UTTypeConformsTo:
+              - public.data
+            UTTypeTagSpecification:
+              public.filename-extension:
+                - pmtiles
     # xcodegen: mixing flat entries with a `configs:` key silently drops the
     # flat entries, so wrap the shared settings in `base:` when adding per-
     # config overrides.

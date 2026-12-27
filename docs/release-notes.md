@@ -36,8 +36,10 @@ These changes are in the beta and will be in the next production release.
   spellings in Latin letters are no longer used.
 * **Offline maps can be imported from a file.** If you can't download an offline map yourself,
   someone who can may send you the map file, for example in a messaging app. To install it, select
-  *Import offline map from file* on the *Offline maps* screen. On Android you can also open the
-  file with Soundscape.
+  *Import offline map from file* on the *Offline maps* screen. You can also open the file with
+  Soundscape.
+* **Downloaded offline maps can be passed on to other people.** Select the map on the *Offline maps*
+  screen, then *Share offline map*. On Android, *Save a copy* saves the file where you choose.
 * Corrections to many translations, from native speakers' reviews.
 
 ## Changes between 2.0.95 and 2.0.120

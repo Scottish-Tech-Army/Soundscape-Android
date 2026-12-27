@@ -898,6 +898,11 @@
     <string name="offline_maps_import_done">ऑफलाइन नकाशा %1$s इंपोर्ट झाला</string>
     <string name="offline_maps_import_not_a_map">ही फाइल Soundscape चा ऑफलाइन नकाशा नाही, किंवा ती खराब झाली आहे.</string>
     <string name="offline_maps_import_failed">ऑफलाइन नकाशा इंपोर्ट करता आला नाही. फोनमध्ये पुरेशी मोकळी जागा आहे का ते तपासा.</string>
+    <string name="offline_maps_exporting">ऑफलाइन नकाशा %1$s ची प्रत जतन होत आहे</string>
+    <string name="offline_maps_export_done">ऑफलाइन नकाशा %1$s ची प्रत जतन झाली</string>
+    <string name="offline_maps_export_failed">प्रत जतन करता आली नाही. तुम्ही ती जिथे जतन करत आहात तिथे पुरेशी मोकळी जागा आहे का ते तपासा.</string>
+    <string name="offline_map_details_share">ऑफलाइन नकाशा शेअर करा</string>
+    <string name="offline_map_details_save_copy">प्रत जतन करा (%1$s)</string>
     <string name="offline_map_details_delete">ऑफलाइन नकाशा हटवा</string>
     <string name="offline_map_details_download">ऑफलाइन नकाशा डाउनलोड करा</string>
     <string name="offline_map_details_size_on_phone">फोनवरील आकार: %1$s</string>
@@ -1489,6 +1494,7 @@
     <string name="help_offline_limitations_heading">ऑफलाइन नकाशा डाउनलोड करणे</string>
     <string name="help_offline_limitations_description">1. मेनू उघडा आणि *ऑफलाइन नकाशे* निवडा.\n\n2. *जवळपासचे ऑफलाइन नकाशे* मधून एक नकाशा निवडा.\n\n3. *ऑफलाइन नकाशा डाउनलोड करा* निवडा.\n\nनकाशे मोठे असू शकतात, म्हणून शक्य असल्यास Wi-Fi वापरा.</string>
     <string name="help_offline_import_description">तुम्हाला ऑफलाइन नकाशा डाउनलोड करता येत नसल्यास, ज्यांना करता येतो ते तुम्हाला नकाशाची फाइल पाठवू शकतात, उदाहरणार्थ एखाद्या मेसेजिंग अ‍ॅपमध्ये. तो इंस्टॉल करण्यासाठी *ऑफलाइन नकाशे* उघडा, *फाइलमधून ऑफलाइन नकाशा इंपोर्ट करा* निवडा आणि फाइल निवडा.</string>
+    <string name="help_offline_share_description">डाउनलोड केलेला नकाशा दुसऱ्या कोणाला देण्यासाठी *ऑफलाइन नकाशे* उघडा, नकाशा निवडा आणि मग *ऑफलाइन नकाशा शेअर करा* निवडा. नकाशाच्या फाइल अनेकदा ईमेलसाठी खूप मोठ्या असतात, पण अनेक मेसेजिंग अ‍ॅपमध्ये किंवा थेट जवळच्या फोनवर पाठवता येतात. Android फोनवर *प्रत जतन करा* फाइल तुम्ही निवडलेल्या ठिकाणी जतन करते, उदाहरणार्थ USB ड्राइव्हवर.</string>
     <string name="help_offline_troubleshooting_heading">ऑफलाइन नकाशाशिवाय</string>
     <string name="help_offline_troubleshooting_description">तुम्ही अलीकडे गेलेल्या ठिकाणी ध्वनी सूचना अजूनही काम करू शकतात, कारण फोन नकाशाचा काही डेटा काही काळ ठेवतो. शोधात फक्त तुमचे मार्कर सापडतात. फोन पुन्हा ऑनलाइन झाल्यावर सर्व काही पूर्ववत होते.</string>
     <string name="help_orient_page_title">माझ्याभोवती</string>

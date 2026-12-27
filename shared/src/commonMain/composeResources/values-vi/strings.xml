@@ -392,6 +392,11 @@
     <string name="offline_maps_import_done">Đã nhập bản đồ ngoại tuyến %1$s</string>
     <string name="offline_maps_import_not_a_map">Tệp này không phải là bản đồ ngoại tuyến của Soundscape, hoặc đã bị hỏng.</string>
     <string name="offline_maps_import_failed">Không thể nhập bản đồ ngoại tuyến. Hãy kiểm tra xem điện thoại còn đủ dung lượng trống không.</string>
+    <string name="offline_maps_exporting">Đang lưu bản sao của bản đồ ngoại tuyến %1$s</string>
+    <string name="offline_maps_export_done">Đã lưu bản sao của bản đồ ngoại tuyến %1$s</string>
+    <string name="offline_maps_export_failed">Không thể lưu bản sao. Hãy kiểm tra xem nơi bạn lưu còn đủ dung lượng trống không.</string>
+    <string name="offline_map_details_share">Chia sẻ bản đồ ngoại tuyến</string>
+    <string name="offline_map_details_save_copy">Lưu bản sao (%1$s)</string>
     <string name="offline_map_details_delete">Xóa bản đồ ngoại tuyến</string>
     <string name="offline_map_details_download">Tải xuống bản đồ ngoại tuyến</string>
     <string name="offline_map_details_size_on_phone">Dung lượng trên điện thoại: %1$s</string>
@@ -1009,6 +1014,7 @@ Vui lòng tiếp tục báo cáo bất kỳ vấn đề nào bạn gặp phải,
     <string name="help_offline_limitations_heading">Tải xuống bản đồ ngoại tuyến</string>
     <string name="help_offline_limitations_description">1. Mở menu và chọn *Bản đồ ngoại tuyến*.\n\n2. Chọn một bản đồ trong *Bản đồ ngoại tuyến gần đây*.\n\n3. Chọn *Tải xuống bản đồ ngoại tuyến*.\n\nBản đồ có thể lớn, vì vậy hãy dùng Wi-Fi nếu có thể.</string>
     <string name="help_offline_import_description">Nếu bạn không tải xuống được bản đồ ngoại tuyến, người tải được có thể gửi cho bạn tệp bản đồ, ví dụ qua ứng dụng nhắn tin. Để cài đặt, hãy mở *Bản đồ ngoại tuyến*, chọn *Nhập bản đồ ngoại tuyến từ tệp* rồi chọn tệp.</string>
+    <string name="help_offline_share_description">Để chuyển bản đồ đã tải xuống cho người khác, hãy mở *Bản đồ ngoại tuyến*, chọn bản đồ, rồi chọn *Chia sẻ bản đồ ngoại tuyến*. Tệp bản đồ thường quá lớn để gửi qua email, nhưng có thể gửi qua nhiều ứng dụng nhắn tin hoặc gửi thẳng đến điện thoại ở gần. Trên điện thoại Android, *Lưu bản sao* lưu tệp vào nơi bạn chọn, chẳng hạn như ổ USB.</string>
     <string name="help_offline_troubleshooting_heading">Khi không có bản đồ ngoại tuyến</string>
     <string name="help_offline_troubleshooting_description">Thông báo có thể vẫn hoạt động ở những nơi bạn vừa ghé gần đây, vì điện thoại giữ lại một phần dữ liệu bản đồ trong một thời gian. Tìm kiếm chỉ tìm thấy các điểm đánh dấu của bạn. Mọi thứ trở lại bình thường khi điện thoại có mạng lại.</string>
     <string name="help_orient_page_title">Xung quanh tôi</string>

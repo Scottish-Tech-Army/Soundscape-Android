@@ -14,6 +14,8 @@ import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
+import kotlinx.serialization.json.Json
+import kotlinx.serialization.json.jsonObject
 import okio.Path.Companion.toPath
 import org.scottishtecharmy.soundscape.geoengine.utils.pmtiles.PmTilesReader
 import org.scottishtecharmy.soundscape.geoengine.utils.polygonContainsCoordinates
@@ -35,6 +37,7 @@ import org.scottishtecharmy.soundscape.utils.isExtractOutdated
 import org.scottishtecharmy.soundscape.utils.isPmtilesUsable
 import org.scottishtecharmy.soundscape.utils.logicalExtractName
 import org.scottishtecharmy.soundscape.utils.readExtractSchema
+import kotlin.math.abs
 
 private val logger = AppLog.tag("OfflineMapManager")
 
@@ -522,32 +525,35 @@ class OfflineMapManager(
      * people who can't reach the extract server, the file can be downloaded by someone who can
      * and passed on.
      *
-     * [displayName] is the name the file came with; it identifies the extract the same way a
-     * download's filename does, so importing "20261201-1354-glasgow-gb.pmtiles" replaces a
-     * downloaded Glasgow, and picks up its manifest entry when there is one. [copyTo] is the
+     * Which extract it is comes from the file itself when possible (see [identifyExtract]), as
+     * some messaging apps rename what they send, to "DOC-20261227-WA0000.bin" for example.
+     * [displayName], the name the file came with, is only used when that fails. Either way,
+     * importing Glasgow replaces a downloaded Glasgow. [copyTo] is the
      * platform's copy of the file into the path it is given, reporting the bytes copied so far;
      * [sourceSize] is the file's size, when the platform knows it, for the progress bar.
      *
      * Runs as the manager's download job, so the screen shows its progress and Cancel stops it.
-     * The outcome is published on [importResult].
+     * The outcome is published on [fileResult].
+     *
+     * Returns false, without calling [copyTo], if a download, import or export is already running.
      */
     fun importExtract(
         displayName: String?,
         sourceSize: Long?,
         copyTo: suspend (destPath: String, onBytesCopied: (Long) -> Unit) -> Unit,
-    ) {
+    ): Boolean {
         val previousJob = downloadJob
-        if (previousJob?.isActive == true) return
+        if (previousJob?.isActive == true) return false
 
-        val extractName = importedExtractName(displayName)
+        var extractName = importedExtractName(displayName)
         val basePath = extractBasePath
-        val outputPath = "$basePath/$extractName.v${currentTimeMillis()}.pmtiles"
+        val timestamp = currentTimeMillis()
         logOfflineMap("import", extractName)
-        _importResult.value = ExtractImportResult.InProgress
+        _fileResult.value = ExtractFileResult.Importing
 
         downloadJob = scope.launch {
             previousJob?.join()
-            val tempPath = "$outputPath.downloading"
+            val tempPath = "$basePath/$extractName.v$timestamp.pmtiles.downloading"
             try {
                 systemFileSystem.createDirectories(basePath.toPath())
                 _downloadState.value = DownloadStateCommon.Downloading(0)
@@ -559,49 +565,184 @@ class OfflineMapManager(
                 }
                 if (!isPmtilesUsable(tempPath)) {
                     deleteQuietly(tempPath)
-                    _importResult.value = ExtractImportResult.NotAnExtract
+                    _fileResult.value = ExtractFileResult.NotAnExtract
                     _downloadState.value = DownloadStateCommon.Error("Not a usable extract")
                     logOfflineMap("importRejected", extractName)
                     return@launch
                 }
-                val metadata = _manifest.value.entryForLogicalName(extractName)
-                    ?.withSizeOf(tempPath)
+                val entry = identifyExtract(tempPath, extractName, _manifest.value)
+                extractName = entry?.entryLogicalName() ?: extractName
+                val outputPath = "$basePath/$extractName.v$timestamp.pmtiles"
+                val metadata = entry?.withSizeOf(tempPath)
                     ?: importedExtractMetadata(tempPath, extractName, outputPath)
                 systemFileSystem.atomicMove(tempPath.toPath(), outputPath.toPath())
                 writeExtractMetadata(outputPath, metadata)
                 deleteOtherVersionsOf(outputPath)
                 refreshDownloaded()
                 notifyExtractsChanged()
-                _importResult.value = ExtractImportResult.Imported(
+                _fileResult.value = ExtractFileResult.Imported(
                     (metadata.properties?.get("name") as? String) ?: extractName
                 )
                 _downloadState.value = DownloadStateCommon.Success
                 logOfflineMap("imported", extractName)
             } catch (e: CancellationException) {
                 deleteQuietly(tempPath)
-                _importResult.value = null
+                _fileResult.value = null
                 _downloadState.value = DownloadStateCommon.Canceled
             } catch (e: Exception) {
                 logger.e(e) { "Error importing extract" }
                 deleteQuietly(tempPath)
-                _importResult.value = ExtractImportResult.Failed
+                _fileResult.value = ExtractFileResult.ImportFailed
                 _downloadState.value = DownloadStateCommon.Error(e.message ?: "Import failed")
                 logOfflineMap("importFailed", extractName)
             }
         }
+        return true
     }
 
-    private val _importResult = MutableStateFlow<ExtractImportResult?>(null)
+    /**
+     * The file of a downloaded extract, for sharing with someone who will import it, or null if
+     * it is no longer on the phone. The file is the app's own copy, to be read where it is:
+     * extracts can be hundreds of megabytes, so sharing must not duplicate one.
+     */
+    fun localExtractFile(feature: Feature): LocalExtractFile? {
+        val filename = feature.properties?.get("filename") as? String ?: return null
+        val logicalName = logicalExtractName(filename)
+        val path = findExtractPaths(extractBasePath)
+            .filter { logicalExtractName(it) == logicalName }
+            .maxOrNull() ?: return null
+        return LocalExtractFile(
+            path = path,
+            shareName = "$logicalName.pmtiles",
+            name = (feature.properties?.get("name") as? String) ?: logicalName,
+        )
+    }
+
+    /** Record that the user opened the share sheet for [file]. */
+    fun logShared(file: LocalExtractFile) = logOfflineMap("share", logicalExtractName(file.path))
 
     /**
-     * The state of the last [importExtract]: in progress, or how it ended, for the screen to
-     * announce. Null when there is nothing to show.
+     * Save a copy of a downloaded extract somewhere the user chose. [copyFrom] is the platform's
+     * copy of the file, reporting the bytes copied so far; if it fails or is cancelled it must
+     * delete what it had written before throwing.
+     *
+     * Runs as the manager's download job, as [importExtract] does, so the screen shows its
+     * progress, Cancel stops it, and the extract can't be updated or deleted meanwhile. The
+     * outcome is published on [fileResult].
+     *
+     * Returns false, without calling [copyFrom], if a download, import or export is already
+     * running.
      */
-    val importResult: StateFlow<ExtractImportResult?> = _importResult.asStateFlow()
+    fun exportExtract(
+        file: LocalExtractFile,
+        copyFrom: suspend (sourcePath: String, onBytesCopied: (Long) -> Unit) -> Unit,
+    ): Boolean {
+        val previousJob = downloadJob
+        if (previousJob?.isActive == true) return false
 
-    /** Called once the screen has told the user how an import ended. */
-    fun clearImportResult() {
-        _importResult.update { if (it == ExtractImportResult.InProgress) it else null }
+        val extractName = logicalExtractName(file.path)
+        logOfflineMap("export", extractName)
+        _fileResult.value = ExtractFileResult.Exporting(file.name)
+
+        downloadJob = scope.launch {
+            previousJob?.join()
+            try {
+                _downloadState.value = DownloadStateCommon.Downloading(0)
+                val size = systemFileSystem.metadata(file.path.toPath()).size ?: 0L
+                copyFrom(file.path) { copied ->
+                    if (size > 0) {
+                        val perMil = (copied * 1000 / size).toInt().coerceIn(0, 1000)
+                        _downloadState.value = DownloadStateCommon.Downloading(perMil)
+                    }
+                }
+                _fileResult.value = ExtractFileResult.Exported(file.name)
+                _downloadState.value = DownloadStateCommon.Success
+                logOfflineMap("exported", extractName)
+            } catch (e: CancellationException) {
+                _fileResult.value = null
+                _downloadState.value = DownloadStateCommon.Canceled
+            } catch (e: Exception) {
+                logger.e(e) { "Error saving a copy of an extract" }
+                _fileResult.value = ExtractFileResult.ExportFailed
+                _downloadState.value = DownloadStateCommon.Error(e.message ?: "Export failed")
+                logOfflineMap("exportFailed", extractName)
+            }
+        }
+        return true
+    }
+
+    private val _fileResult = MutableStateFlow<ExtractFileResult?>(null)
+
+    /**
+     * The state of the last [importExtract] or [exportExtract]: in progress, or how it ended, for
+     * the screen to announce. Null when there is nothing to show.
+     */
+    val fileResult: StateFlow<ExtractFileResult?> = _fileResult.asStateFlow()
+
+    /** Called once the screen has told the user how an import or export ended. */
+    fun clearFileResult() {
+        _fileResult.update {
+            if (it is ExtractFileResult.Importing || it is ExtractFileResult.Exporting) it else null
+        }
+    }
+
+    /**
+     * The manifest entry for the extract at [path], whose filename may say nothing about it:
+     *
+     *  1. the copy of its own entry that the file carries, which needs no manifest. Extracts have
+     *     one if they were generated since we started adding it,
+     *  2. the entry in [manifest] for the same area,
+     *  3. the entry in [manifest] for [logicalName], the name the file came with.
+     */
+    private fun identifyExtract(
+        path: String,
+        logicalName: String,
+        manifest: FeatureCollection?,
+    ): Feature? {
+        PmTilesReader(path.toPath()).use { reader ->
+            val bounds = reader.bounds
+            // Anything cut from an extract inherits its metadata, so check it's still the same area.
+            val ownEntry = parseOwnEntry(reader.readMetadata())
+            if (ownEntry?.entryLogicalName() != null && ownEntry.coversSameAreaAs(bounds)) {
+                return ownEntry
+            }
+            manifest?.features
+                ?.firstOrNull { it.entryLogicalName() != null && it.coversSameAreaAs(bounds) }
+                ?.let { return it }
+        }
+        return manifest.entryForLogicalName(logicalName)
+    }
+
+    private fun parseOwnEntry(metadataJson: ByteArray): Feature? = try {
+        Json.parseToJsonElement(metadataJson.decodeToString())
+            .jsonObject[EXTRACT_METADATA_KEY]
+            ?.let { GeoJsonParser.parseFeature(it.toString()) }
+    } catch (_: Exception) {
+        null
+    }
+
+    /**
+     * The logical name of a manifest entry. Made safe for a filename, as an entry can come from
+     * inside a file that somebody sent.
+     */
+    private fun Feature.entryLogicalName(): String? =
+        (properties?.get("filename") as? String)?.let { importedExtractName(it) }
+
+    /** Whether this entry's area has the given west, south, east, north bounds. */
+    private fun Feature.coversSameAreaAs(bounds: DoubleArray): Boolean {
+        val points = when (val geom = geometry) {
+            is Polygon -> geom.coordinates.flatten()
+            is MultiPolygon -> geom.coordinates.flatten().flatten()
+            else -> return false
+        }
+        if (points.isEmpty()) return false
+        val area = doubleArrayOf(
+            points.minOf { it.longitude },
+            points.minOf { it.latitude },
+            points.maxOf { it.longitude },
+            points.maxOf { it.latitude },
+        )
+        return area.indices.all { abs(area[it] - bounds[it]) <= SAME_AREA_DEGREES }
     }
 
     /**
@@ -635,16 +776,43 @@ class OfflineMapManager(
      * Give extracts which were imported without a manifest entry, and so are only known by their
      * filename ("glasgow-gb"), the name, cities and area that [manifest] has for them. Written to
      * the sidecar rather than only shown, so that they are kept when the manifest is next
-     * unavailable.
+     * unavailable. One whose filename was wrong ("DOC-20261227-WA0000") is renamed too, so that
+     * updating or replacing it works.
      */
     private fun completeImportedMetadata(manifest: FeatureCollection) {
+        // Don't rename an extract that is being saved or replaced. The next refresh will do it.
+        if (downloadJob?.isActive == true) return
+        var renamed = false
         for (path in findExtractPaths(extractBasePath)) {
             // Only importedExtractMetadata records the local, timestamped filename. A download's
             // sidecar has the server's.
             val filename = readExtractMetadata(path)?.properties?.get("filename") as? String
             if (filename == null || !hasLocalVersion(filename)) continue
-            val entry = manifest.entryForLogicalName(logicalExtractName(path)) ?: continue
-            writeExtractMetadata(path, entry.withSizeOf(path))
+            val logicalName = logicalExtractName(path)
+            try {
+                val entry = identifyExtract(path, logicalName, manifest) ?: continue
+                val entryName = entry.entryLogicalName() ?: continue
+                val metadata = entry.withSizeOf(path)
+                if (entryName == logicalName) {
+                    writeExtractMetadata(path, metadata)
+                    continue
+                }
+                val newPath = "$extractBasePath/$entryName.v${currentTimeMillis()}.pmtiles"
+                val alreadyDownloaded = findExtractPaths(extractBasePath)
+                    .any { logicalExtractName(it) == entryName }
+                // Leave both for the user to choose between: either could be the newer.
+                if (alreadyDownloaded) continue
+                systemFileSystem.atomicMove(path.toPath(), newPath.toPath())
+                writeExtractMetadata(newPath, metadata)
+                deleteQuietly("$path.geojson")
+                renamed = true
+            } catch (e: Exception) {
+                logger.w(e) { "Couldn't identify an imported extract" }
+            }
+        }
+        if (renamed) {
+            refreshDownloaded()
+            notifyExtractsChanged()
         }
     }
 
@@ -740,6 +908,16 @@ class OfflineMapManager(
         const val MAX_DOWNLOAD_ATTEMPTS = 10
         const val MANIFEST_ATTEMPTS = 4
         const val MANIFEST_RETRY_DELAY_MS = 500L
+
+        /** Where step2-generate-extracts-from-geojson.py puts an extract's own manifest entry. */
+        const val EXTRACT_METADATA_KEY = "soundscape:extract"
+
+        /**
+         * How far apart the edges of the same extract's area can be in different map builds. The
+         * most alike areas in the manifest (the two halves of Saint Martin) differ by 0.058, so
+         * this is under half that: no file can match two of them.
+         */
+        const val SAME_AREA_DEGREES = 0.025
     }
 }
 
@@ -760,19 +938,40 @@ internal fun featureContainsLocation(feature: Feature, location: LngLatAlt): Boo
     }
 }
 
-/** Where an [OfflineMapManager.importExtract] has got to, or how it ended. */
-sealed class ExtractImportResult {
+/**
+ * A downloaded extract on the phone, see [OfflineMapManager.localExtractFile].
+ *
+ * @property path the app's own copy, "<logical name>.v<timestamp>.pmtiles"
+ * @property shareName the filename to give it outside the app, without the timestamp
+ * @property name what the app calls the map, e.g. "Glasgow"
+ */
+data class LocalExtractFile(val path: String, val shareName: String, val name: String)
+
+/**
+ * Where an [OfflineMapManager.importExtract] or [OfflineMapManager.exportExtract] has got to, or
+ * how it ended.
+ */
+sealed class ExtractFileResult {
     /** Still copying and checking the file. */
-    data object InProgress : ExtractImportResult()
+    data object Importing : ExtractFileResult()
 
     /** Installed; [name] is what the downloaded list calls it. */
-    data class Imported(val name: String) : ExtractImportResult()
+    data class Imported(val name: String) : ExtractFileResult()
 
     /** The file isn't an offline map, or is damaged or truncated. */
-    data object NotAnExtract : ExtractImportResult()
+    data object NotAnExtract : ExtractFileResult()
 
     /** Copying the file failed, e.g. the storage is full. */
-    data object Failed : ExtractImportResult()
+    data object ImportFailed : ExtractFileResult()
+
+    /** Still saving a copy of the extract called [name]. */
+    data class Exporting(val name: String) : ExtractFileResult()
+
+    /** A copy of the extract called [name] was saved where the user asked. */
+    data class Exported(val name: String) : ExtractFileResult()
+
+    /** Saving the copy failed, e.g. the place chosen for it is full. */
+    data object ExportFailed : ExtractFileResult()
 }
 
 /**

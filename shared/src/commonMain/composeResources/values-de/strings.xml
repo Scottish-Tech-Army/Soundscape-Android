@@ -234,6 +234,7 @@
     <string name="help_offline_limitations_heading">Offline-Karte herunterladen</string>
     <string name="help_offline_limitations_description">1. Öffnen Sie das Menü und wählen Sie *Offline-Karten*.\n\n2. Wählen Sie eine Karte unter *Offline-Karten in der Nähe*.\n\n3. Wählen Sie *Offline-Karte herunterladen*.\n\nKarten können groß sein. Nutzen Sie daher möglichst WLAN.</string>
     <string name="help_offline_import_description">Wenn Sie keine Offline-Karte herunterladen können, kann Ihnen jemand, der es kann, die Kartendatei schicken, zum Beispiel über eine Messaging-App. Zum Installieren öffnen Sie *Offline-Karten*, wählen *Offline-Karte aus Datei importieren* und wählen die Datei aus.</string>
+    <string name="help_offline_share_description">Um eine heruntergeladene Karte an jemanden weiterzugeben, öffnen Sie *Offline-Karten*, wählen die Karte aus und wählen dann *Offline-Karte teilen*. Kartendateien sind oft zu groß für E-Mails, lassen sich aber über viele Messaging-Apps oder direkt an ein Telefon in der Nähe senden. Auf Android-Telefonen speichert *Kopie speichern* die Datei an einem Ort Ihrer Wahl, zum Beispiel auf einem USB-Stick.</string>
     <string name="help_offline_troubleshooting_heading">Ohne Offline-Karte</string>
     <string name="help_offline_troubleshooting_description">Hinweise funktionieren vielleicht noch an Orten, an denen Sie vor Kurzem waren, weil Ihr Telefon einige Kartendaten eine Zeit lang behält. Die Suche findet nur Ihre Markierungen. Sobald Ihr Telefon wieder online ist, funktioniert alles wie gewohnt.</string>
     <string name="help_orient_page_title">Um mich herum</string>
@@ -591,6 +592,11 @@
     <string name="offline_maps_import_done">Offline-Karte %1$s importiert</string>
     <string name="offline_maps_import_not_a_map">Diese Datei ist keine Soundscape-Offline-Karte oder sie ist beschädigt.</string>
     <string name="offline_maps_import_failed">Die Offline-Karte konnte nicht importiert werden. Prüfen Sie, ob auf dem Telefon genug Speicherplatz frei ist.</string>
+    <string name="offline_maps_exporting">Kopie der Offline-Karte %1$s wird gespeichert</string>
+    <string name="offline_maps_export_done">Kopie der Offline-Karte %1$s gespeichert</string>
+    <string name="offline_maps_export_failed">Die Kopie konnte nicht gespeichert werden. Prüfen Sie, ob am gewählten Speicherort genug Speicherplatz frei ist.</string>
+    <string name="offline_map_details_share">Offline-Karte teilen</string>
+    <string name="offline_map_details_save_copy">Kopie speichern (%1$s)</string>
     <string name="settings_reset_button">Einstellungen auf Standardwerte zurücksetzen</string>
     <string name="settings_reset_button_hint">Einstellungen auf die Standardwerte zurücksetzen und anschließend die App neu starten.</string>
     <string name="settings_reset_dialog_title">Sind Sie sicher?</string>

@@ -117,7 +117,8 @@ fun SharedNavHost(
             }
 
             is IncomingIntent.StartRouteByName -> callbacks.onStartRouteByName(intent.name)
-            IncomingIntent.OpenOfflineMaps -> navController.navigate(SharedRoutes.OFFLINE_MAPS)
+            IncomingIntent.OpenOfflineMaps ->
+                navController.navigate(SharedRoutes.OFFLINE_MAPS) { launchSingleTop = true }
             is IncomingIntent.PerformAction -> callbacks.onPerformAction(intent.action)
         }
         flows.onPendingIntentHandled?.invoke()
@@ -397,17 +398,23 @@ fun SharedNavHost(
                     mutableStateOf(org.scottishtecharmy.soundscape.geojsonparser.geojson.FeatureCollection())
                 }
 
-            val importResult by flows.offlineMapsImportResult?.collectAsState()
+            val fileResult by flows.offlineMapsFileResult?.collectAsState()
                 ?: remember {
-                    mutableStateOf<org.scottishtecharmy.soundscape.network.ExtractImportResult?>(null)
+                    mutableStateOf<org.scottishtecharmy.soundscape.network.ExtractFileResult?>(null)
                 }
 
             // Refresh the manifest on every entry so the nearby list is
             // populated regardless of how the user reached this screen.
             LaunchedEffect(Unit) { callbacks.onOfflineMapsRefresh() }
-            // An import's outcome is for the visit it happened in, not for the next one.
+            // The outcome of an import or saved copy is for the visit it happened in, not for the
+            // next one. But opening a map file from another app while this screen is showing
+            // replaces it with a new one, and the outcome is then for that one to show.
             DisposableEffect(Unit) {
-                onDispose { callbacks.onOfflineMapsImportResultShown() }
+                onDispose {
+                    if (navController.currentDestination?.route != SharedRoutes.OFFLINE_MAPS) {
+                        callbacks.onOfflineMapsFileResultShown()
+                    }
+                }
             }
 
             // Prefer the location the user navigated from (e.g. a place from
@@ -458,8 +465,10 @@ fun SharedNavHost(
                 onDelete = { feature -> callbacks.onOfflineMapsDelete(feature) },
                 onCancelDownload = { callbacks.onOfflineMapsCancelDownload() },
                 preferencesProvider = preferencesProvider,
-                importResult = importResult,
+                fileResult = fileResult,
                 onImport = callbacks.onOfflineMapsImport,
+                onShare = callbacks.onOfflineMapsShare,
+                onSaveCopy = callbacks.onOfflineMapsSaveCopy,
             )
         }
 

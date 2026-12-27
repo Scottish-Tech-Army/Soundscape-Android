@@ -72,6 +72,8 @@ fun HomeScreen(
     val offlineMaps: org.scottishtecharmy.soundscape.network.OfflineMapManager = koinInject()
     val offlineMapImporter: org.scottishtecharmy.soundscape.utils.AndroidOfflineMapImporter =
         koinInject()
+    val offlineMapExporter: org.scottishtecharmy.soundscape.utils.AndroidOfflineMapExporter =
+        koinInject()
 
     val audioTourRunningFlow = remember(audioTour) { MutableStateFlow(audioTour.isRunning()) }
     LaunchedEffect(audioTour) {
@@ -151,7 +153,7 @@ fun HomeScreen(
             offlineMapsNearbyExtractsState = offlineMaps.nearbyExtractsState,
             offlineMapsDownloadedFc = offlineMaps.downloadedExtractsFc,
             offlineMapsDownloadState = offlineMaps.downloadState,
-            offlineMapsImportResult = offlineMaps.importResult,
+            offlineMapsFileResult = offlineMaps.fileResult,
         )
     }
 
@@ -159,6 +161,7 @@ fun HomeScreen(
         viewModel, audioTour, activity, rateSoundscape, contactSupport,
         serviceConnection, routeDao, markersAndRoutesIo,
         prefsProvider, callbackScope, offlineMaps, offlineMapImporter,
+        offlineMapExporter,
     ) {
         AppCallbacks(
             onStartBeacon = { lat, lng, name ->
@@ -341,7 +344,9 @@ fun HomeScreen(
             onOfflineMapsDelete = { feature -> offlineMaps.deleteExtractByFeature(feature) },
             onOfflineMapsCancelDownload = { offlineMaps.cancelDownload() },
             onOfflineMapsImport = { offlineMapImporter.pick() },
-            onOfflineMapsImportResultShown = { offlineMaps.clearImportResult() },
+            onOfflineMapsShare = { extract -> offlineMapExporter.share(activity, extract) },
+            onOfflineMapsSaveCopy = { extract -> offlineMapExporter.saveCopy(extract) },
+            onOfflineMapsFileResultShown = { offlineMaps.clearFileResult() },
             onResetSettings = {
                 // Android supplies its own settingsContent below, so SharedNavGraph's
                 // clearAll()-wrapping lambda is never built for this platform - clear here
