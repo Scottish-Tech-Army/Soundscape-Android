@@ -36,7 +36,8 @@ plugged into this PC. Each phone loops forever:
 All the while, `LogWatcher` follows everything the app writes to logcat, saves it
 as `app.log` in the cycle's folder, and records an `audio_stall` event, with the
 lines before it, each time the app clears its audio queue because the TTS engine
-never started its speech (2.0.126 on). It's followed live because some phones'
+never started its speech (2.0.126 on), or cuts speech short because the engine
+stopped partway through it. It's followed live because some phones'
 log buffers hold only a few minutes. A stall doesn't fail the cycle.
 
 Flow results are recorded by kind: `flow` (set-up suite), `setup`

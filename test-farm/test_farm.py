@@ -373,6 +373,12 @@ class LogWatcherTest(ShellTestCase):
         self.assertEqual(self.events, [
             ("S", "audio_stall", 1126, f"{self.STALL}\n\nBefore it:\n{self.BEFORE}")])
 
+    def test_speech_cut_short_is_recorded(self):
+        cut = ("12-26 11:10:35.140 16930 12612 12651 I AudioEngine: Speech cut short: no more audio "
+               "from the TTS engine for 5s")
+        self.handle(cut)
+        self.assertEqual(self.events, [("S", "audio_stall", 1126, f"{cut}\n\nBefore it:")])
+
     def test_carrying_on_skips_the_lines_sent_again(self):
         self.handle(self.BEFORE, self.STALL)
         self.assertEqual(self.watcher.since, "12-26 11:10:35.140")
@@ -405,9 +411,10 @@ class LogWatcherTest(ShellTestCase):
             self.assertIn(f'Log.isLoggable("{tag}", Log.VERBOSE)', f.read())
 
     def test_app_still_logs_this_text(self):
-        cpp = os.path.join(farm.REPO_DIR, "app", "src", "main", "cpp", "AudioEngine.cpp")
-        with open(cpp) as f:
-            self.assertIn(f'SUPPORT_LOG("{farm.QUEUE_STALL_TEXT}', f.read())
+        for name, text in (("AudioEngine.cpp", farm.QUEUE_STALL_TEXT),
+                           ("AudioBeaconBuffer.cpp", farm.SPEECH_CUT_TEXT)):
+            with open(os.path.join(farm.REPO_DIR, "app", "src", "main", "cpp", name)) as f:
+                self.assertIn(f'SUPPORT_LOG("{text}', f.read())
 
 
 if __name__ == "__main__":
