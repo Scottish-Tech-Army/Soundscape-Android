@@ -573,6 +573,9 @@
     <string name="offline_map_details_name">Όνομα χάρτη: %1$s</string>
     <string name="offline_map_details_city_list">Ο χάρτης περιλαμβάνει τις εξής τοποθεσίες: %1$s</string>
     <string name="offline_map_details_alternate_city_list">Αυτές οι τοποθεσίες είναι επίσης γνωστές ως: %1$s</string>
+    <string name="offline_map_type_city">Πόλη και γύρω περιοχή</string>
+    <string name="offline_map_type_state">Ολόκληρη η πολιτεία ή η επαρχία</string>
+    <string name="offline_map_type_country">Ολόκληρη η χώρα</string>
     <string name="offline_map_storage_title">Αποθήκευση χαρτών εκτός σύνδεσης</string>
     <string name="offline_map_storage_description">Μπορείτε να κατεβάσετε χάρτες και να τους αποθηκεύσετε στο τηλέφωνό σας ώστε το Soundscape να λειτουργεί χωρίς σύνδεση στο Internet. Από προεπιλογή, οι χάρτες αποθηκεύονται στον εξωτερικό αποθηκευτικό χώρο του τηλεφώνου σας, αλλά μπορείτε να επιλέξετε εδώ διαφορετική τοποθεσία.</string>
     <string name="offline_map_wifi_only">Χρησιμοποιήστε μόνο Wi‑Fi για τη λήψη χαρτών</string>

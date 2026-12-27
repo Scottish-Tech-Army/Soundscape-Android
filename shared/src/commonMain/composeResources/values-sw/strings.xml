@@ -1050,6 +1050,9 @@
     <string name="offline_map_details_name">Jina la ramani: %1$s</string>
     <string name="offline_map_details_city_list">Ramani inajumuisha maeneo haya: %1$s</string>
     <string name="offline_map_details_alternate_city_list">Maeneo hayo pia yanajulikana kama: %1$s</string>
+    <string name="offline_map_type_city">Jiji na maeneo ya karibu</string>
+    <string name="offline_map_type_state">Jimbo au mkoa mzima</string>
+    <string name="offline_map_type_country">Nchi nzima</string>
     <string name="offline_map_storage_title">Hifadhi ya ramani za nje ya mtandao</string>
     <string name="offline_map_storage_description">Unaweza kupakua ramani na kuzihifadhi kwenye simu yako ili Soundscape ifanye kazi bila muunganisho wa intaneti. Kwa chaguomsingi, ramani huhifadhiwa kwenye hifadhi ya nje ya simu yako, lakini unaweza kuchagua mahali pengine hapa.</string>
     <string name="offline_map_wifi_only">Tumia WiFi pekee kupakua ramani</string>

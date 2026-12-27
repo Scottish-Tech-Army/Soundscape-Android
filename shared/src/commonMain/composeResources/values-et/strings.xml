@@ -552,6 +552,9 @@
     <string name="offline_map_details_name">Kaardi nimi: %1$s</string>
     <string name="offline_map_details_city_list">Kaart sisaldab neid kohti: %1$s</string>
     <string name="offline_map_details_alternate_city_list">Need kohad on tuntud ka kui: %1$s</string>
+    <string name="offline_map_type_city">Linn ja selle ümbrus</string>
+    <string name="offline_map_type_state">Kogu osariik või provints</string>
+    <string name="offline_map_type_country">Kogu riik</string>
     <string name="offline_map_storage_title">Võrguühenduseta kaartide salvestusruum</string>
     <string name="offline_map_storage_description">Saad kaarte alla laadida ja telefoni salvestada, et Soundscape töötaks ka ilma internetiühenduseta. Vaikimisi salvestatakse kaardid telefoni välisele mäluseadmele, kuid siin saad valida muu asukoha.</string>
     <string name="offline_map_wifi_only">Kasuta kaardi allalaadimiseks ainult WiFit</string>

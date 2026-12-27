@@ -507,6 +507,9 @@
     <string name="offline_map_details_name">Nume hartă: %1$s</string>
     <string name="offline_map_details_city_list">Harta include aceste locuri: %1$s</string>
     <string name="offline_map_details_alternate_city_list">Aceste locuri sunt cunoscute și ca: %1$s</string>
+    <string name="offline_map_type_city">Oraș și împrejurimi</string>
+    <string name="offline_map_type_state">Întregul stat sau întreaga provincie</string>
+    <string name="offline_map_type_country">Întreaga țară</string>
     <string name="offline_map_storage_title">Stocare hărți offline</string>
     <string name="offline_map_storage_description">Poți descărca hărți și le poți stoca pe telefon pentru ca Soundscape să funcționeze fără conexiune la internet. În mod implicit, hărțile sunt salvate în stocarea externă a telefonului, dar poți alege aici o altă locație.</string>
     <string name="offline_map_wifi_only">Folosește doar WiFi pentru descărcarea hărților</string>

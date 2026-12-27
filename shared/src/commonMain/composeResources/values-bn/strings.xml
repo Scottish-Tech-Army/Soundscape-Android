@@ -405,6 +405,9 @@
     <string name="offline_map_details_name">মানচিত্রের নাম: %1$s</string>
     <string name="offline_map_details_city_list">মানচিত্রে এই স্থানগুলি অন্তর্ভুক্ত আছে: %1$s</string>
     <string name="offline_map_details_alternate_city_list">এই স্থানগুলি আরও যে নামে পরিচিত: %1$s</string>
+    <string name="offline_map_type_city">শহর ও আশপাশের এলাকা</string>
+    <string name="offline_map_type_state">সম্পূর্ণ রাজ্য বা প্রদেশ</string>
+    <string name="offline_map_type_country">সম্পূর্ণ দেশ</string>
     <string name="offline_map_storage_title">অফলাইন মানচিত্র সংরক্ষণাগার</string>
     <string name="offline_map_storage_description">ইন্টারনেট সংযোগ ছাড়াই Soundscape যাতে কাজ করে তার জন্য আপনি মানচিত্র ডাউনলোড করে আপনার ফোনে সংরক্ষণ করতে পারেন। ডিফল্টভাবে মানচিত্রগুলো আপনার ফোনের বাহ্যিক সংরক্ষণাগারে সংরক্ষিত হয়, তবে আপনি এখানে একটি ভিন্ন অবস্থান বেছে নিতে পারেন।</string>
     <string name="offline_map_wifi_only">মানচিত্র ডাউনলোডের জন্য শুধুমাত্র ওয়াই-ফাই ব্যবহার করুন</string>

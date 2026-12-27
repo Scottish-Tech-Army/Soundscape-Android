@@ -509,6 +509,9 @@
     <string name="offline_map_details_name">Harita adı: %1$s</string>
     <string name="offline_map_details_city_list">Harita şu yerleri içeriyor: %1$s</string>
     <string name="offline_map_details_alternate_city_list">Bu yerler şu adlarla da bilinir: %1$s</string>
+    <string name="offline_map_type_city">Şehir ve çevresi</string>
+    <string name="offline_map_type_state">Eyaletin veya ilin tamamı</string>
+    <string name="offline_map_type_country">Ülkenin tamamı</string>
     <string name="offline_map_storage_title">Çevrimdışı harita depolama</string>
     <string name="offline_map_storage_description">Soundscape'in internet bağlantısı olmadan çalışabilmesi için haritaları indirip telefonunuzda saklayabilirsiniz. Varsayılan olarak haritalar telefonunuzun harici depolama alanında saklanır, ancak buradan farklı bir konum seçebilirsiniz.</string>
     <string name="offline_map_wifi_only">Harita indirme için yalnızca WiFi kullan</string>

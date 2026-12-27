@@ -573,6 +573,9 @@
     <string name="offline_map_details_name">Nafn korts: %1$s</string>
     <string name="offline_map_details_city_list">Kortið inniheldur eftirfarandi staði: %1$s</string>
     <string name="offline_map_details_alternate_city_list">Þessir staðir eru einnig þekktir sem: %1$s</string>
+    <string name="offline_map_type_city">Borg og nágrenni</string>
+    <string name="offline_map_type_state">Allt fylkið eða héraðið</string>
+    <string name="offline_map_type_country">Allt landið</string>
     <string name="offline_map_storage_title">Geymsla fyrir ónettengd kort</string>
     <string name="offline_map_storage_description">Þú getur hlaðið niður kortum og vistað þau í símanum svo Soundscape virki án nettengingar. Sjálfgefið eru kortin vistuð í ytri geymslu símans, en hér geturðu valið annan stað.</string>
     <string name="offline_map_wifi_only">Nota aðeins Wi‑Fi til að hlaða niður kortum</string>

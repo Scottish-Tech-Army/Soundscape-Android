@@ -537,6 +537,15 @@ private fun OfflineExtractRow(
                     color = MaterialTheme.colorScheme.onSurface,
                 )
             }
+            // VoiceOver reads the row's texts as one, but only the first five of them. This makes
+            // five with the names, one of the statuses below and the size.
+            extractTypeText(extract)?.let {
+                Text(
+                    text = it,
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurface,
+                )
+            }
             // Flag damaged downloaded extracts. The "usable" property is only set for
             // downloaded extracts (by OfflineMapManager.downloadedExtractsFc), so nearby/available
             // extracts are never flagged. A damaged extract can't be used by the map (it would

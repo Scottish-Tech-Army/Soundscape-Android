@@ -1418,6 +1418,9 @@
     <string name="offline_map_details_name">Térkép neve: %1$s</string>
     <string name="offline_map_details_city_list">A térkép a következő helyeket tartalmazza: %1$s</string>
     <string name="offline_map_details_alternate_city_list">Ezek a helyek más néven: %1$s</string>
+    <string name="offline_map_type_city">Város és környéke</string>
+    <string name="offline_map_type_state">Teljes állam vagy tartomány</string>
+    <string name="offline_map_type_country">Teljes ország</string>
     <string name="offline_map_storage_title">Offline térkép tárolása</string>
     <string name="offline_map_storage_description">Letöltheti a térképeket és eltárolhatja őket a telefonján, hogy a Soundscape internetkapcsolat nélkül is működjön. Alapértelmezés szerint a térképek a telefon külső tárhelyére kerülnek, de itt választhat másik helyet is.</string>
     <string name="offline_map_wifi_only">Csak Wi-Fi használata a térképletöltéshez</string>

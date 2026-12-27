@@ -247,6 +247,9 @@
     <string name="offline_map_details_name">Nama peta: %1$s</string>
     <string name="offline_map_details_city_list">Peta ini mencakup tempat-tempat berikut: %1$s</string>
     <string name="offline_map_details_alternate_city_list">Tempat-tempat tersebut juga dikenal sebagai: %1$s</string>
+    <string name="offline_map_type_city">Kota dan sekitarnya</string>
+    <string name="offline_map_type_state">Seluruh negara bagian atau provinsi</string>
+    <string name="offline_map_type_country">Seluruh negara</string>
     <string name="offline_map_storage_title">Penyimpanan peta offline</string>
     <string name="offline_map_storage_description">Anda dapat mengunduh peta dan menyimpannya di ponsel agar Soundscape dapat digunakan tanpa koneksi Internet. Secara default, peta disimpan di penyimpanan eksternal ponsel Anda, tetapi Anda dapat memilih lokasi lain di sini.</string>
     <string name="offline_map_wifi_only">Gunakan WiFi saja untuk mengunduh peta</string>

@@ -1450,6 +1450,9 @@
     <string name="offline_map_details_name">Název mapy: %1$s</string>
     <string name="offline_map_details_city_list">Mapa zahrnuje tato místa: %1$s</string>
     <string name="offline_map_details_alternate_city_list">Tato místa jsou také známa jako: %1$s</string>
+    <string name="offline_map_type_city">Město a okolí</string>
+    <string name="offline_map_type_state">Celý stát federace nebo provincie</string>
+    <string name="offline_map_type_country">Celá země</string>
     <string name="offline_map_storage_title">Úložiště offline map</string>
     <string name="offline_map_storage_description">Mapy si můžete stáhnout a uložit do telefonu, aby Soundscape fungoval i bez připojení k internetu. Ve výchozím nastavení se mapy ukládají do externího úložiště telefonu, ale zde můžete vybrat jiné umístění.</string>
     <string name="offline_map_wifi_only">Pro stahování map používat pouze Wi-Fi</string>

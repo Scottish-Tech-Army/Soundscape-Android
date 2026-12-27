@@ -42,6 +42,8 @@ These changes are in the beta and will be in the next production release.
   screen, then *Share offline map*. On Android, *Save a copy* saves the file where you choose.
 * **The details of an offline map show the date it was created**, so you can compare the map on your
   phone with the latest one.
+* **Offline maps say what they cover**: a city and its surrounding area, a whole state or province,
+  or a whole country. Some, such as Quebec and New York, have the same name as a city in them.
 * Corrections to many translations, from native speakers' reviews.
 
 ## Changes between 2.0.95 and 2.0.120

@@ -582,6 +582,9 @@
     <string name="offline_map_details_name">Назва карти: %1$s</string>
     <string name="offline_map_details_city_list">Карта включає такі місця: %1$s</string>
     <string name="offline_map_details_alternate_city_list">Ці місця також відомі як: %1$s</string>
+    <string name="offline_map_type_city">Місто й околиці</string>
+    <string name="offline_map_type_state">Увесь штат, провінція або область</string>
+    <string name="offline_map_type_country">Уся країна</string>
     <string name="offline_map_storage_title">Сховище офлайн-карт</string>
     <string name="offline_map_storage_description">Щоб Soundscape міг працювати без підключення до Інтернету, ви можете завантажувати карти та зберігати їх на телефоні. За замовчуванням карти зберігаються в зовнішньому сховищі вашого телефона, але тут ви можете вибрати інше місце.</string>
     <string name="offline_map_wifi_only">Використовувати тільки Wi‑Fi для завантаження карт</string>

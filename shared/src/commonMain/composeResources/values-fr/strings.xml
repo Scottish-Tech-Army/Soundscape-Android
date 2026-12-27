@@ -577,6 +577,9 @@
     <string name="offline_map_details_name">Nom de la carte : %1$s</string>
     <string name="offline_map_details_city_list">La carte inclut les lieux suivants : %1$s</string>
     <string name="offline_map_details_alternate_city_list">Ces lieux sont également connus sous le nom de : %1$s</string>
+    <string name="offline_map_type_city">Ville et ses environs</string>
+    <string name="offline_map_type_state">Ensemble de l’État ou de la province</string>
+    <string name="offline_map_type_country">Ensemble du pays</string>
     <string name="offline_map_storage_title">Stockage de cartes hors ligne</string>
     <string name="offline_map_storage_description">Vous pouvez télécharger des cartes et les enregistrer sur votre téléphone afin que Soundscape fonctionne sans connexion Internet. Par défaut, les cartes sont enregistrées sur la mémoire externe de votre téléphone, mais vous pouvez choisir un autre emplacement ici.</string>
     <string name="text_field_clear_text">Effacer le texte</string>

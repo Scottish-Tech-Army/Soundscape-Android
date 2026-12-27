@@ -573,6 +573,9 @@
     <string name="offline_map_details_name">Name der Karte: %1$s</string>
     <string name="offline_map_details_city_list">Die Karte enthält diese Orte: %1$s</string>
     <string name="offline_map_details_alternate_city_list">Diese Orte sind auch bekannt als: %1$s</string>
+    <string name="offline_map_type_city">Stadt und Umgebung</string>
+    <string name="offline_map_type_state">Ganzes Bundesland oder ganze Provinz</string>
+    <string name="offline_map_type_country">Ganzes Land</string>
     <string name="offline_map_storage_title">Speicherort für Offline-Karten</string>
     <string name="offline_map_storage_description">Sie können Karten herunterladen und auf Ihrem Telefon speichern, damit Soundscape auch ohne Internetverbindung funktioniert. Standardmäßig werden Karten im externen Speicher Ihres Telefons abgelegt, aber Sie können hier einen anderen Speicherort wählen.</string>
     <string name="offline_map_wifi_only">Karten-Download nur über WLAN</string>

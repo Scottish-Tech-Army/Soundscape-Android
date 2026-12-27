@@ -637,6 +637,9 @@
     <string name="offline_map_details_name">지도 이름: %1$s</string>
     <string name="offline_map_details_city_list">이 지도에 포함된 지역: %1$s</string>
     <string name="offline_map_details_alternate_city_list">이 지역은 다음 이름으로도 알려져 있습니다: %1$s</string>
+    <string name="offline_map_type_city">도시 및 주변 지역</string>
+    <string name="offline_map_type_state">주 또는 도 전체</string>
+    <string name="offline_map_type_country">국가 전체</string>
     <string name="offline_map_storage_title">오프라인 지도 저장소</string>
     <string name="offline_map_storage_description">지도를 다운로드하여 휴대폰에 저장하면 인터넷 연결 없이도 Soundscape를 사용할 수 있습니다. 기본적으로 지도는 휴대폰의 외부 저장소에 저장되지만, 여기에서 다른 위치를 선택할 수 있습니다.</string>
     <string name="offline_map_wifi_only">지도 다운로드에 Wi-Fi만 사용</string>

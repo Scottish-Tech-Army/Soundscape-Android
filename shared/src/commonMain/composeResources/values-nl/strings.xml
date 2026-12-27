@@ -573,6 +573,9 @@
     <string name="offline_map_details_name">Kaartnaam: %1$s</string>
     <string name="offline_map_details_city_list">De kaart bevat de volgende plaatsen: %1$s</string>
     <string name="offline_map_details_alternate_city_list">Deze plaatsen zijn ook bekend als: %1$s</string>
+    <string name="offline_map_type_city">Stad en omgeving</string>
+    <string name="offline_map_type_state">Hele staat of provincie</string>
+    <string name="offline_map_type_country">Hele land</string>
     <string name="offline_map_storage_title">Offline kaartopslag</string>
     <string name="offline_map_storage_description">U kunt kaarten downloaden en op uw telefoon opslaan zodat Soundscape zonder internetverbinding werkt. Standaard worden kaarten opgeslagen in de externe opslag van uw telefoon, maar u kunt hier een andere locatie kiezen.</string>
     <string name="offline_map_wifi_only">Alleen wifi gebruiken voor kaartdownload</string>

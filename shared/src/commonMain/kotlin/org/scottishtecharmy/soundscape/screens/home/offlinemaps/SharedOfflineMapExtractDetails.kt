@@ -55,6 +55,9 @@ import org.scottishtecharmy.soundscape.resources.offline_map_details_share
 import org.scottishtecharmy.soundscape.resources.offline_map_details_size_on_phone
 import org.scottishtecharmy.soundscape.resources.offline_map_details_size_on_server
 import org.scottishtecharmy.soundscape.resources.offline_map_details_update
+import org.scottishtecharmy.soundscape.resources.offline_map_type_city
+import org.scottishtecharmy.soundscape.resources.offline_map_type_country
+import org.scottishtecharmy.soundscape.resources.offline_map_type_state
 import org.scottishtecharmy.soundscape.screens.home.home.PlatformMapContainer
 import org.scottishtecharmy.soundscape.screens.markers_routes.components.IconWithTextButton
 import org.scottishtecharmy.soundscape.ui.theme.spacing
@@ -215,6 +218,19 @@ private fun MapExtractButtonsSection(
     }
 }
 
+/**
+ * What sort of area an extract covers, or null if it doesn't say. A state or country can have the
+ * same name as a city in it, e.g. Quebec and New York, and nothing else tells them apart in a list.
+ */
+@Composable
+internal fun extractTypeText(extract: Feature): String? =
+    when (extract.properties?.get("feature_type")) {
+        "city_cluster" -> stringResource(Res.string.offline_map_type_city)
+        "admin1" -> stringResource(Res.string.offline_map_type_state)
+        "country" -> stringResource(Res.string.offline_map_type_country)
+        else -> null
+    }
+
 @Composable
 private fun MapExtractTextsSection(
     extract: Feature,
@@ -233,6 +249,13 @@ private fun MapExtractTextsSection(
             Text(
                 text = details.alternateName,
                 style = MaterialTheme.typography.titleMedium,
+                color = MaterialTheme.colorScheme.onSurface,
+            )
+        }
+        extractTypeText(extract)?.let {
+            Text(
+                text = it,
+                style = MaterialTheme.typography.bodyMedium,
                 color = MaterialTheme.colorScheme.onSurface,
             )
         }

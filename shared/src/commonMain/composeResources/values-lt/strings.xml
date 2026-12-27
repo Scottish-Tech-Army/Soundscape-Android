@@ -757,6 +757,9 @@
     <string name="offline_map_details_name">Žemėlapio pavadinimas: %1$s</string>
     <string name="offline_map_details_city_list">Žemėlapis apima šias vietas: %1$s</string>
     <string name="offline_map_details_alternate_city_list">Šios vietos dar vadinamos: %1$s</string>
+    <string name="offline_map_type_city">Miestas ir apylinkės</string>
+    <string name="offline_map_type_state">Visa valstija arba provincija</string>
+    <string name="offline_map_type_country">Visa šalis</string>
     <string name="offline_map_storage_title">Žemėlapių saugojimo vieta</string>
     <string name="offline_map_storage_description">Galite parsisiųsti žemėlapius ir laikyti juos telefone, kad Soundscape veiktų be interneto ryšio. Paprastai žemėlapiai įrašomi į telefono išorinę saugyklą, bet čia galite pasirinkti kitą vietą.</string>
     <string name="offline_map_wifi_only">Žemėlapius siųsti tik per Wi-Fi</string>

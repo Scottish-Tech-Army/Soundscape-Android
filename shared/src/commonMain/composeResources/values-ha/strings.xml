@@ -610,6 +610,9 @@
     <string name="offline_map_details_name">Sunan Taswira: %1$s</string>
     <string name="offline_map_details_city_list">Taswirar ta ƙunshi waɗannan wurare: %1$s</string>
     <string name="offline_map_details_alternate_city_list">Waɗannan wurare an kuma san su da: %1$s</string>
+    <string name="offline_map_type_city">Birni da kewayensa</string>
+    <string name="offline_map_type_state">Dukan jiha ko lardi</string>
+    <string name="offline_map_type_country">Dukan ƙasa</string>
     <string name="offline_map_storage_title">Ajiyar Taswirar Offline</string>
     <string name="offline_map_storage_description">Za ka iya zazzage taswirori ka ajiye su a wayarka domin Soundscape ya yi aiki ba tare da haɗin Intanet ba. Ta asali, ana ajiye taswirori a ajiyar waje da ke wayarka, amma za ka iya zaɓar wani wuri a nan.</string>
     <string name="offline_map_wifi_only">Yi amfani da WiFi kaɗai wajen zazzage taswira</string>

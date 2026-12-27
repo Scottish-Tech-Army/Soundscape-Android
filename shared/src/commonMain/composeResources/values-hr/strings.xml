@@ -1434,6 +1434,9 @@
     <string name="offline_map_details_name">Naziv karte: %1$s</string>
     <string name="offline_map_details_city_list">Karta uključuje ova mjesta: %1$s</string>
     <string name="offline_map_details_alternate_city_list">Ta mjesta poznata su i kao: %1$s</string>
+    <string name="offline_map_type_city">Grad i okolica</string>
+    <string name="offline_map_type_state">Cijela savezna država ili pokrajina</string>
+    <string name="offline_map_type_country">Cijela zemlja</string>
     <string name="offline_map_storage_title">Pohrana izvanmrežnih karata</string>
     <string name="offline_map_storage_description">Karte možete preuzeti i pohraniti na telefon kako bi Soundscape radio bez internetske veze. Karte se prema zadanim postavkama spremaju na vanjsku pohranu telefona, ali ovdje možete odabrati drugu lokaciju.</string>
     <string name="offline_map_wifi_only">Koristi samo WiFi za preuzimanje karata</string>

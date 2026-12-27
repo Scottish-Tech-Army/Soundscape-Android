@@ -1066,6 +1066,9 @@
     <string name="offline_map_details_name">地图名称：%1$s</string>
     <string name="offline_map_details_city_list">地图包含以下地点：%1$s</string>
     <string name="offline_map_details_alternate_city_list">这些地点的其他名称：%1$s</string>
+    <string name="offline_map_type_city">城市及周边地区</string>
+    <string name="offline_map_type_state">整个州或省</string>
+    <string name="offline_map_type_country">整个国家</string>
     <string name="offline_map_storage_title">离线地图存储</string>
     <string name="offline_map_storage_description">为了让 Soundscape 在没有网络连接时也能工作，您可以下载地图并存储在手机上。默认情况下，地图存储在手机的外部存储中，但您可以在此选择其他位置。</string>
     <string name="offline_map_wifi_only">仅通过WiFi下载地图</string>

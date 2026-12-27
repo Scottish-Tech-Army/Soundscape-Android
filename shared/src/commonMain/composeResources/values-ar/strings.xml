@@ -881,6 +881,9 @@
     <string name="offline_map_details_name">اسم الخريطة: %1$s</string>
     <string name="offline_map_details_city_list">تشمل الخريطة هذه الأماكن: %1$s</string>
     <string name="offline_map_details_alternate_city_list">تُعرف هذه الأماكن أيضًا باسم: %1$s</string>
+    <string name="offline_map_type_city">المدينة والمنطقة المحيطة بها</string>
+    <string name="offline_map_type_state">الولاية أو المقاطعة بأكملها</string>
+    <string name="offline_map_type_country">البلد بأكمله</string>
     <string name="offline_map_storage_title">تخزين الخرائط بدون اتصال</string>
     <string name="offline_map_storage_description">يمكنك تنزيل الخرائط وتخزينها على هاتفك حتى يعمل Soundscape بدون اتصال بالإنترنت. يتم حفظ الخرائط افتراضيًا في التخزين الخارجي على هاتفك، ولكن يمكنك اختيار موقع مختلف هنا.</string>
     <string name="offline_map_wifi_only">استخدام شبكة WiFi فقط لتنزيل الخرائط</string>
