@@ -1406,6 +1406,12 @@
     <string name="offline_map_details_city_list">Map includes these places: %1$s</string>
     <!-- Offscreen map details prefix to list of cities within extract in alternate language -->
     <string name="offline_map_details_alternate_city_list">Those places are also known as: %1$s</string>
+    <!-- Shown and spoken under an offline map's name, to say what sort of area it covers. This one covers a city and the places around it. A state and a city can have the same name, e.g. New York. -->
+    <string name="offline_map_type_city">City and surrounding area</string>
+    <!-- Shown and spoken under an offline map's name, to say what sort of area it covers. This one covers a whole state, province or similar region of a country, e.g. Quebec, Bavaria, a Polish voivodeship or a Japanese prefecture. -->
+    <string name="offline_map_type_state">Whole state or province</string>
+    <!-- Shown and spoken under an offline map's name, to say what sort of area it covers. This one covers a whole country. -->
+    <string name="offline_map_type_country">Whole country</string>
     <!-- Offscreen map storage settings title -->
     <string name="offline_map_storage_title">Offline map storage</string>
     <!-- Offscreen map storage description of use -->

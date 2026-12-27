@@ -578,6 +578,9 @@
     <string name="offline_map_details_name">Nombre del mapa: %1$s</string>
     <string name="offline_map_details_city_list">El mapa incluye estos lugares: %1$s</string>
     <string name="offline_map_details_alternate_city_list">Esos lugares también se conocen como: %1$s</string>
+    <string name="offline_map_type_city">Ciudad y alrededores</string>
+    <string name="offline_map_type_state">Todo el estado o la provincia</string>
+    <string name="offline_map_type_country">Todo el país</string>
     <string name="offline_map_storage_title">Almacenamiento de mapas sin conexión</string>
     <string name="offline_map_storage_description">Puedes descargar mapas y guardarlos en tu teléfono para que Soundscape funcione sin conexión a Internet. De forma predeterminada, los mapas se guardan en el almacenamiento externo del teléfono, pero aquí puedes elegir otra ubicación.</string>
     <string name="offline_map_wifi_only">Usar la conexión Wi-Fi solo para descargar mapas</string>

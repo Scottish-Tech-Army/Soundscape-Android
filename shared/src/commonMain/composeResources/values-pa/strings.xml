@@ -727,6 +727,9 @@
     <string name="offline_map_details_name">ਨਕਸ਼ੇ ਦਾ ਨਾਮ: %1$s</string>
     <string name="offline_map_details_city_list">ਨਕਸ਼ੇ ਵਿੱਚ ਇਹ ਥਾਵਾਂ ਸ਼ਾਮਲ ਹਨ: %1$s</string>
     <string name="offline_map_details_alternate_city_list">ਇਨ੍ਹਾਂ ਥਾਵਾਂ ਨੂੰ ਇਹ ਨਾਮ ਵੀ ਕਿਹਾ ਜਾਂਦਾ ਹੈ: %1$s</string>
+    <string name="offline_map_type_city">ਸ਼ਹਿਰ ਅਤੇ ਆਲੇ-ਦੁਆਲੇ ਦਾ ਇਲਾਕਾ</string>
+    <string name="offline_map_type_state">ਪੂਰਾ ਰਾਜ ਜਾਂ ਸੂਬਾ</string>
+    <string name="offline_map_type_country">ਪੂਰਾ ਦੇਸ਼</string>
     <string name="offline_map_storage_title">ਆਫ਼ਲਾਈਨ ਨਕਸ਼ਿਆਂ ਦੀ ਸਟੋਰੇਜ</string>
     <string name="offline_map_storage_description">ਤੁਸੀਂ ਨਕਸ਼ੇ ਡਾਊਨਲੋਡ ਕਰਕੇ ਆਪਣੇ ਫ਼ੋਨ ਵਿੱਚ ਰੱਖ ਸਕਦੇ ਹੋ ਤਾਂ ਜੋ Soundscape ਇੰਟਰਨੈੱਟ ਕਨੈਕਸ਼ਨ ਤੋਂ ਬਿਨਾਂ ਕੰਮ ਕਰੇ। ਮੂਲ ਰੂਪ ਵਿੱਚ, ਨਕਸ਼ੇ ਫ਼ੋਨ ਦੀ ਬਾਹਰੀ ਸਟੋਰੇਜ ਵਿੱਚ ਸੇਵ ਹੁੰਦੇ ਹਨ, ਪਰ ਤੁਸੀਂ ਇੱਥੇ ਕੋਈ ਹੋਰ ਥਾਂ ਚੁਣ ਸਕਦੇ ਹੋ।</string>
     <string name="offline_map_wifi_only">ਨਕਸ਼ੇ ਡਾਊਨਲੋਡ ਕਰਨ ਲਈ ਸਿਰਫ਼ WiFi ਵਰਤੋ</string>

@@ -503,6 +503,9 @@
     <string name="offline_map_details_name">मानचित्र का नाम: %1$s</string>
     <string name="offline_map_details_city_list">मानचित्र में ये स्थान शामिल हैं: %1$s</string>
     <string name="offline_map_details_alternate_city_list">वे स्थान इस नाम से भी जाने जाते हैं: %1$s</string>
+    <string name="offline_map_type_city">शहर और आसपास का इलाका</string>
+    <string name="offline_map_type_state">पूरा राज्य या प्रांत</string>
+    <string name="offline_map_type_country">पूरा देश</string>
     <string name="offline_map_storage_title">ऑफ़लाइन मानचित्र संग्रहण</string>
     <string name="offline_map_storage_description">आप मानचित्र डाउनलोड करके अपने फ़ोन में सहेज सकते हैं ताकि Soundscape बिना इंटरनेट कनेक्शन के काम करे। डिफ़ॉल्ट रूप से मानचित्र आपके फ़ोन के बाहरी संग्रहण में सहेजे जाते हैं, लेकिन आप यहाँ कोई अन्य स्थान चुन सकते हैं।</string>
     <string name="offline_map_wifi_only">मानचित्र डाउनलोड के लिए केवल WiFi का उपयोग करें</string>

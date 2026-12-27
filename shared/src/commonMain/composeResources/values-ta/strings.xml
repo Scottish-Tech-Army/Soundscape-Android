@@ -464,6 +464,9 @@
     <string name="offline_map_details_name">வரைபடத்தின் பெயர்: %1$s</string>
     <string name="offline_map_details_city_list">வரைபடத்தில் இந்த இடங்கள் அடங்கும்: %1$s</string>
     <string name="offline_map_details_alternate_city_list">அந்த இடங்கள் இவ்வாறும் அறியப்படுகின்றன: %1$s</string>
+    <string name="offline_map_type_city">நகரமும் சுற்றுப்புறப் பகுதியும்</string>
+    <string name="offline_map_type_state">முழு மாநிலம் அல்லது மாகாணம்</string>
+    <string name="offline_map_type_country">முழு நாடு</string>
     <string name="offline_map_storage_title">ஆஃப்லைன் வரைபட சேமிப்பகம்</string>
     <string name="offline_map_storage_description">இணைய இணைப்பு இல்லாமல் Soundscape செயல்பட, வரைபடங்களைப் பதிவிறக்கி உங்கள் மொபைலில் சேமிக்கலாம். இயல்பாக, வரைபடங்கள் உங்கள் மொபைலின் வெளிப்புற சேமிப்பகத்தில் சேமிக்கப்படும், ஆனால் இங்கு வேறு இடத்தைத் தேர்ந்தெடுக்கலாம்.</string>
     <string name="offline_map_wifi_only">வரைபடம் பதிவிறக்க வைஃபையை மட்டும் பயன்படுத்து</string>

@@ -911,6 +911,9 @@
     <string name="offline_map_details_name">नकाशाचे नाव: %1$s</string>
     <string name="offline_map_details_city_list">या नकाशात या ठिकाणांचा समावेश आहे: %1$s</string>
     <string name="offline_map_details_alternate_city_list">ती ठिकाणे या नावांनीही ओळखली जातात: %1$s</string>
+    <string name="offline_map_type_city">शहर आणि आसपासचा परिसर</string>
+    <string name="offline_map_type_state">संपूर्ण राज्य किंवा प्रांत</string>
+    <string name="offline_map_type_country">संपूर्ण देश</string>
     <string name="offline_map_storage_title">ऑफलाइन नकाशा स्टोरेज</string>
     <string name="offline_map_storage_description">इंटरनेट कनेक्शनशिवाय Soundscape काम करावे यासाठी तुम्ही नकाशे डाउनलोड करून तुमच्या फोनवर साठवू शकता. डीफॉल्टनुसार नकाशे तुमच्या फोनच्या बाह्य स्टोरेजमध्ये जतन केले जातात, परंतु तुम्ही येथे वेगळे ठिकाण निवडू शकता.</string>
     <string name="offline_map_wifi_only">नकाशा डाउनलोडसाठी फक्त वायफाय वापरा</string>

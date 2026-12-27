@@ -425,6 +425,9 @@
     <string name="offline_map_details_name">نقشے کا نام: %1$s</string>
     <string name="offline_map_details_city_list">اس نقشے میں یہ مقامات شامل ہیں: %1$s</string>
     <string name="offline_map_details_alternate_city_list">یہ مقامات ان ناموں سے بھی جانے جاتے ہیں: %1$s</string>
+    <string name="offline_map_type_city">شہر اور آس پاس کا علاقہ</string>
+    <string name="offline_map_type_state">پوری ریاست یا صوبہ</string>
+    <string name="offline_map_type_country">پورا ملک</string>
     <string name="offline_map_storage_title">آف لائن نقشے کا ذخیرہ</string>
     <string name="offline_map_storage_description">تاکہ Soundscape انٹرنیٹ کنکشن کے بغیر کام کر سکے، آپ نقشے ڈاؤن لوڈ کر کے اپنے فون میں محفوظ کر سکتے ہیں۔ بطور ڈیفالٹ نقشے آپ کے فون کے خارجی سٹوریج میں محفوظ ہوتے ہیں، لیکن آپ یہاں کوئی اور مقام منتخب کر سکتے ہیں۔</string>
     <string name="offline_map_wifi_only">نقشہ ڈاؤن لوڈ کرنے کے لیے صرف وائی فائی استعمال کریں</string>

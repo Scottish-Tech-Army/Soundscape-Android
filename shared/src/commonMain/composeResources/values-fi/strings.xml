@@ -573,6 +573,9 @@
     <string name="offline_map_details_name">Karttanimi: %1$s</string>
     <string name="offline_map_details_city_list">Kartta sisältää nämä paikat: %1$s</string>
     <string name="offline_map_details_alternate_city_list">Nämä paikat tunnetaan myös nimillä: %1$s</string>
+    <string name="offline_map_type_city">Kaupunki ja sen ympäristö</string>
+    <string name="offline_map_type_state">Koko osavaltio tai maakunta</string>
+    <string name="offline_map_type_country">Koko maa</string>
     <string name="offline_map_storage_title">Offline-karttojen tallennustila</string>
     <string name="offline_map_storage_description">Voit ladata karttoja ja tallentaa ne puhelimeesi, jotta Soundscape toimii ilman Internet-yhteyttä. Oletusarvoisesti kartat tallennetaan puhelimesi ulkoiseen tallennustilaan, mutta voit valita tässä toisen sijainnin.</string>
     <string name="offline_map_wifi_only">Käytä vain Wi‑Fiä kartan lataamiseen</string>

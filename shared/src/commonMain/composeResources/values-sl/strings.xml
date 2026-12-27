@@ -1647,6 +1647,9 @@ Prosimo, da nam še naprej sporočate vse težave, ne glede na to, kako majhne s
     <string name="offline_map_details_name">Ime zemljevida: %1$s</string>
     <string name="offline_map_details_city_list">Zemljevid vključuje naslednje kraje: %1$s</string>
     <string name="offline_map_details_alternate_city_list">Ti kraji so znani tudi kot: %1$s</string>
+    <string name="offline_map_type_city">Mesto in okolica</string>
+    <string name="offline_map_type_state">Celotna zvezna država ali provinca</string>
+    <string name="offline_map_type_country">Celotna država</string>
     <string name="offline_map_storage_title">Shramba zemljevidov brez povezave</string>
     <string name="offline_map_storage_description">Zemljevide lahko prenesete in shranite na telefon, da Soundscape deluje brez internetne povezave. Privzeto se zemljevidi shranijo v zunanjo shrambo telefona, tukaj pa lahko izberete drugo mesto.</string>
     <string name="offline_map_wifi_only">Za prenos zemljevidov uporabljaj samo WiFi</string>

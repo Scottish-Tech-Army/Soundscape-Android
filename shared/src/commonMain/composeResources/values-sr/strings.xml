@@ -1434,6 +1434,9 @@
     <string name="offline_map_details_name">Назив мапе: %1$s</string>
     <string name="offline_map_details_city_list">Мапа обухвата ова места: %1$s</string>
     <string name="offline_map_details_alternate_city_list">Ова места су такође позната као: %1$s</string>
+    <string name="offline_map_type_city">Град и околина</string>
+    <string name="offline_map_type_state">Цела савезна држава или покрајина</string>
+    <string name="offline_map_type_country">Цела земља</string>
     <string name="offline_map_storage_title">Складиштење офлајн мапа</string>
     <string name="offline_map_storage_description">Можете преузети мапе и сачувати их на телефону како би Soundscape радио без интернет везе. Подразумевано се мапе чувају у спољном складишту телефона, али овде можете изабрати другу локацију.</string>
     <string name="offline_map_wifi_only">Користи само Wi-Fi за преузимање мапа</string>

@@ -405,6 +405,9 @@
     <string name="offline_map_details_name">Tên bản đồ: %1$s</string>
     <string name="offline_map_details_city_list">Bản đồ bao gồm các địa điểm sau: %1$s</string>
     <string name="offline_map_details_alternate_city_list">Những địa điểm đó còn được gọi là: %1$s</string>
+    <string name="offline_map_type_city">Thành phố và vùng lân cận</string>
+    <string name="offline_map_type_state">Toàn bộ bang hoặc tỉnh</string>
+    <string name="offline_map_type_country">Toàn bộ quốc gia</string>
     <string name="offline_map_storage_title">Bộ nhớ bản đồ ngoại tuyến</string>
     <string name="offline_map_storage_description">Để Soundscape có thể hoạt động mà không cần kết nối Internet, bạn có thể tải bản đồ xuống và lưu trên điện thoại. Theo mặc định, bản đồ được lưu trong bộ nhớ ngoài của điện thoại, nhưng bạn có thể chọn một vị trí khác tại đây.</string>
     <string name="offline_map_wifi_only">Chỉ dùng WiFi để tải bản đồ</string>

@@ -574,6 +574,9 @@
     <string name="offline_map_details_name">Kartnamn: %1$s</string>
     <string name="offline_map_details_city_list">Kartan innehåller dessa platser: %1$s</string>
     <string name="offline_map_details_alternate_city_list">Dessa platser är också kända som: %1$s</string>
+    <string name="offline_map_type_city">Stad med omnejd</string>
+    <string name="offline_map_type_state">Hela delstaten eller provinsen</string>
+    <string name="offline_map_type_country">Hela landet</string>
     <string name="offline_map_storage_title">Lagring av offlinekartor</string>
     <string name="offline_map_storage_description">Du kan ladda ned kartor och lagra dem på telefonen så att Soundscape fungerar utan internetanslutning. Som standard sparas kartor på telefonens externa lagring, men du kan välja en annan plats här.</string>
     <string name="offline_map_wifi_only">Använd endast Wi‑Fi för att ladda ned kartor</string>

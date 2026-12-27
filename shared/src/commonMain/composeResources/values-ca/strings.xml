@@ -667,6 +667,9 @@
     <string name="offline_map_details_name">Nom del mapa: %1$s</string>
     <string name="offline_map_details_city_list">El mapa inclou aquests llocs: %1$s</string>
     <string name="offline_map_details_alternate_city_list">Aquests llocs també es coneixen com: %1$s</string>
+    <string name="offline_map_type_city">Ciutat i rodalia</string>
+    <string name="offline_map_type_state">Tot l’estat o la província</string>
+    <string name="offline_map_type_country">Tot el país</string>
     <string name="offline_map_storage_title">Emmagatzematge de mapes fora de línia</string>
     <string name="offline_map_storage_description">Podeu descarregar mapes i emmagatzemar-los al vostre telèfon perquè Soundscape funcioni sense connexió a Internet. Per defecte, els mapes es desen a l'emmagatzematge extern del telèfon, però aquí podeu triar una altra ubicació.</string>
     <string name="offline_map_wifi_only">Utilitza només Wi-Fi per descarregar mapes</string>

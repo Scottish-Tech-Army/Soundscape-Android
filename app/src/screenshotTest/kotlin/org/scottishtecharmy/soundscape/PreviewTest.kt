@@ -1425,6 +1425,7 @@ fun OfflineMapExtractDetailsPreview() {
         Feature().apply {
             properties = hashMapOf<String, Any?>(
                 "name" to "Glasgow",
+                "feature_type" to "city_cluster",
                 "city_names" to listOf("Glasgow", "Paisley", "East Kilbride"),
                 "extract-size-string" to "120 MB",
                 "build-date" to 1_796_515_200_000L,

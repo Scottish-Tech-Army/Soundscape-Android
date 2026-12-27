@@ -804,6 +804,9 @@
     <string name="offline_map_details_name">మ్యాప్ పేరు: %1$s</string>
     <string name="offline_map_details_city_list">మ్యాప్‌లో ఈ ప్రదేశాలు ఉన్నాయి: %1$s</string>
     <string name="offline_map_details_alternate_city_list">ఆ ప్రదేశాలు ఇలా కూడా పిలువబడతాయి: %1$s</string>
+    <string name="offline_map_type_city">నగరం మరియు చుట్టుపక్కల ప్రాంతం</string>
+    <string name="offline_map_type_state">మొత్తం రాష్ట్రం లేదా ప్రావిన్స్</string>
+    <string name="offline_map_type_country">మొత్తం దేశం</string>
     <string name="offline_map_storage_title">ఆఫ్‌లైన్ మ్యాప్ నిల్వ</string>
     <string name="offline_map_storage_description">ఇంటర్నెట్ కనెక్షన్ లేకుండా Soundscape పని చేయడానికి, మ్యాప్‌లను డౌన్‌లోడ్ చేసి మీ ఫోన్‌లో నిల్వ చేయవచ్చు. డిఫాల్ట్‌గా, మ్యాప్‌లు మీ ఫోన్‌లోని బాహ్య నిల్వలో ఉంచబడతాయి, కానీ మీరు ఇక్కడ వేరే ప్రదేశాన్ని ఎంచుకోవచ్చు.</string>
     <string name="offline_map_wifi_only">మ్యాప్ డౌన్‌లోడ్ కోసం WiFiని మాత్రమే ఉపయోగించండి</string>

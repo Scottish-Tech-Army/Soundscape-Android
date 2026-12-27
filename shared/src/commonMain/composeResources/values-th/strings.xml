@@ -821,6 +821,9 @@
     <string name="offline_map_details_name">ชื่อแผนที่: %1$s</string>
     <string name="offline_map_details_city_list">แผนที่นี้ครอบคลุมสถานที่ต่อไปนี้: %1$s</string>
     <string name="offline_map_details_alternate_city_list">สถานที่เหล่านี้ยังรู้จักกันในชื่อ: %1$s</string>
+    <string name="offline_map_type_city">เมืองและพื้นที่โดยรอบ</string>
+    <string name="offline_map_type_state">ทั้งรัฐหรือจังหวัด</string>
+    <string name="offline_map_type_country">ทั้งประเทศ</string>
     <string name="offline_map_storage_title">พื้นที่จัดเก็บแผนที่ออฟไลน์</string>
     <string name="offline_map_storage_description">เพื่อให้ Soundscape ทำงานได้โดยไม่ต้องเชื่อมต่ออินเทอร์เน็ต คุณสามารถดาวน์โหลดแผนที่และจัดเก็บไว้ในโทรศัพท์ได้ โดยค่าเริ่มต้นแผนที่จะถูกจัดเก็บไว้ในพื้นที่จัดเก็บภายนอกของโทรศัพท์คุณ แต่คุณสามารถเลือกตำแหน่งอื่นได้ที่นี่</string>
     <string name="offline_map_wifi_only">ใช้ WiFi เท่านั้นในการดาวน์โหลดแผนที่</string>

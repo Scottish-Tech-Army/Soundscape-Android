@@ -569,6 +569,9 @@
     <string name="offline_map_details_name">マップ名: %1$s</string>
     <string name="offline_map_details_city_list">このマップには次の場所が含まれます: %1$s</string>
     <string name="offline_map_details_alternate_city_list">これらの場所は別名でも知られています: %1$s</string>
+    <string name="offline_map_type_city">都市とその周辺</string>
+    <string name="offline_map_type_state">州・都道府県全体</string>
+    <string name="offline_map_type_country">国全体</string>
     <string name="offline_map_storage_title">オフラインマップの保存先</string>
     <string name="offline_map_storage_description">マップをダウンロードして端末に保存しておくと、インターネット接続がない環境でも Soundscape を使用できます。デフォルトではマップは端末の外部ストレージに保存されますが、ここで別の保存先を選択できます。</string>
     <string name="offline_map_wifi_only">マップのダウンロードは Wi‑Fi のみを使用する</string>
