@@ -68,6 +68,13 @@ of output for the user to sift through, so don't default to "all" the way
       wrong. Recorded decisions still come first. If the English label itself
       names the wrong thing, report it as a source problem.
 
+      Then run the check for repeated faults, on the same `<qualifier>` as below:
+      ```
+      python3 scripts/check-translations.py --lang <qualifier>
+      ```
+      Judge each finding, since some are right as they are. If one is, say so
+      in the report, so that it can be accepted in `translations/checks.json`.
+
       Then read whole callouts, as a listener would hear them:
       ```
       python3 scripts/render-callouts.py --run --lang <qualifier>

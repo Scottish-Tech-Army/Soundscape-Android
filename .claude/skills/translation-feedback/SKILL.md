@@ -123,6 +123,10 @@ it from the feedback and say which you inferred.
    Close by telling the user what was applied (nothing), what's ready to apply
    via `translation-review`, and what's blocked on the reporter.
 
+   If a decision can be checked by looking for a word (one that must not be used, or an
+   agreed term), add it to `translations/checks.json` too, and run
+   `python3 scripts/check-translations.py --lang <qualifier>` to see what breaks it.
+
 ## Notes
 
 - Never apply fixes from this skill. Not as a natural continuation, not because the
