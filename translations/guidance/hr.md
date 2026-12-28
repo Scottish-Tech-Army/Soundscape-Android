@@ -35,6 +35,8 @@ conditional participle hints («utišali») composes correctly. There is one
 
 ### HR-G1 — «do slijepa ulica» must be genitive «do slijepe ulice» (`confirmed` fixed 2026-09-24)
 
+**2026-12-28:** both dead-end strings now say that the way itself ends, so no case is needed. See the last entry in this file.
+
 **Fixed 2026-09-24:** `confect_name_dead_end` is now «slijepe ulice», uploaded to Weblate and verified live.
 
 Rule C9, and Croatian is on its list. One string.
@@ -140,3 +142,10 @@ Also changed the same day:
 Words made consistent: permission «dozvola», note «bilješka», details «Pojedinosti», service road «pristupna cesta», start a beacon «postavi», «trenutačn-», closing quote ”, Wi-Fi. Headphone buttons are now Croatian in the help: *prethodno*, *sljedeće*, *pokreni/pauziraj* (were English). Also changed: `menu_manage_locale` «Jezik i regija», "four quadrants" → «smjera», `faq_why_not_every_business_question`, `osm_block`, `osm_water`, `osm_variety_store`, `osm_observatory` «Zvjezdarnica», and running track, climbing and paragliding names that differed for the same English.
 
 **2026-12-28 — changes from the full review undone after checking the map data, no speaker involved.** `osm_paddle_tennis` is «Padel tenis» again. The English note says padel, and in OpenStreetMap most courts tagged `sport=paddle_tennis` are padel courts: about 91% of the 1,180 are outside the US and Canada, where real paddle tennis is rare. Don't change it to paddle tennis. `osm_mast` is «Stup» again. «Antenski stup» was too narrow: in OpenStreetMap about 60% of masts are for communications, but 30% carry lights.
+
+**2026-12-28 — blind review of the spoken callouts, no speaker involved.** A reader who saw only the translation wrote down what the callouts mean, and that was compared with the English. All the new wording is `unconfirmed`. Changed:
+- `confect_name_to_dead_end` and `_via`: «%1$s bez izlaza». «do slijepe ulice» was heard as leading into another street. This replaces the wording in HR-G1, so the genitive is no longer needed.
+- `stationary_on_way` «Stojite na»: «Ne krećete se na» was heard as "you are not going to".
+- `directions_along_facing_*` «duž ceste»; `directions_away_from_settlement` «dalje od»; `callouts_nothing_to_call_out_now` «nema ničega za najavu».
+
+Not changed: «preko» in the `_via` strings has the wrong case with the app's own words, and is heard as "over" a tunnel. «uključuje» was suggested, but it may sound like a list of contents, so ask a speaker.

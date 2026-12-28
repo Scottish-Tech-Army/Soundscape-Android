@@ -421,7 +421,7 @@
     <string name="osm_base">Vojenská základna</string>
     <string name="osm_athletics">Atletická dráha</string>
     <string name="osm_pawnbroker">Zastavárna</string>
-    <string name="osm_ticket">Prodej vstupenek</string>
+    <string name="osm_ticket">Prodej lístků</string>
     <string name="osm_stationery">Papírnictví</string>
     <string name="osm_video_games">Obchod s videohrami</string>
     <string name="osm_model">Obchod s modely</string>
@@ -946,10 +946,10 @@
     <string name="directions_near_settlement_inline">poblíž %1$s</string>
     <string name="directions_close_to_settlement_inline">blízko %1$s</string>
     <string name="directions_generic_train">trati</string>
-    <string name="directions_crossing_waterway">Nadjezd nad %1$s</string>
-    <string name="directions_crossing_railway_generic">Nadjezd nad železnicí</string>
-    <string name="directions_going_under_railway">Podjezd pod %1$s</string>
-    <string name="directions_going_under_railway_generic">Podjezd pod železnicí</string>
+    <string name="directions_crossing_waterway">Pod vámi %1$s</string>
+    <string name="directions_crossing_railway_generic">Pod vámi železnice</string>
+    <string name="directions_going_under_railway">Nad vámi %1$s</string>
+    <string name="directions_going_under_railway_generic">Nad vámi železnice</string>
     <string name="directions_traveling_n">Jízda na sever</string>
     <string name="directions_traveling_ne">Jízda na severovýchod</string>
     <string name="directions_traveling_e">Jízda na východ</string>
@@ -1022,7 +1022,7 @@
     <string name="directions_cardinal_south_west_bound">Směr jihozápad</string>
     <string name="directions_cardinal_west_bound">Směr západ</string>
     <string name="directions_cardinal_north_west_bound">Směr severozápad</string>
-    <string name="stationary_on_way">Bez pohybu na %1$s</string>
+    <string name="stationary_on_way">Stojíte na %1$s</string>
     <plurals name="distance_format_meters">
         <item quantity="one">%1$s metr</item>
         <item quantity="few">%1$s metry</item>
@@ -1707,7 +1707,7 @@ Nahlašujte nám prosím i nadále jakékoli problémy, ať jsou sebemenší, pr
     <string name="siri_short_detail">Podrobnost</string>
     <string name="siri_param_level">Úroveň</string>
     <string name="siri_desc_callout_detail">Nastaví, kolik toho Soundscape říká, když jdete.</string>
-    <string name="intersection_approaching_intersection_distance">Křižovatka %1$s daleko</string>
+    <string name="intersection_approaching_intersection_distance">Křižovatka za %1$s</string>
     <string name="microsoft_copyright">[Původní aplikace Soundscape ©Microsoft Corporation](https://github.com/microsoft/soundscape) poskytla zvuky zvukového majáku a mnoho překladů a je zpřístupněna k použití pod [licencí MIT](https://github.com/microsoft/soundscape/blob/main/LICENSE.txt).</string>
     <string name="soundscape_community_copyright">Dobrovolníci z [Soundscape Community ©Soundscape Community contributors](https://github.com/soundscape-community/soundscape) vylepšili několik překladů, které jsou zpřístupněny k použití pod [licencí MIT](https://github.com/soundscape-community/soundscape/blob/main/LICENSE.txt).</string>
     <string name="help_gps_accuracy_page_title">Přesnost GPS</string>
@@ -1722,8 +1722,8 @@ Nahlašujte nám prosím i nadále jakékoli problémy, ať jsou sebemenší, pr
     <string name="menu_beacon_info">Informace o majáku</string>
     <string name="markers_action_add_to_markers">Přidat do značek</string>
     <string name="callouts_no_beacon_active">Žádný aktivní maják</string>
-    <string name="directions_name_is_currently_street_address">%1$s je nyní %2$s. Adresa je %3$s.</string>
-    <string name="directions_name_is_currently">%1$s je nyní %2$s.</string>
+    <string name="directions_name_is_currently_street_address">%1$s, vzdálenost nyní %2$s. Adresa je %3$s.</string>
+    <string name="directions_name_is_currently">%1$s, vzdálenost nyní %2$s.</string>
     <string name="search_synonyms_pharmacy">lékárna, lékárny, drogerie</string>
     <string name="search_synonyms_cafe">kavárna, kafe, bistro</string>
     <string name="search_synonyms_restaurant">restaurace, hospoda s jídlem, jídelna</string>
@@ -1774,8 +1774,8 @@ Nahlašujte nám prosím i nadále jakékoli problémy, ať jsou sebemenší, pr
     <string name="open_in_app_dialog_title">Vyberte aplikaci, ve které se má otevřít</string>
     <string name="open_in_app_remember">Vždy používat tuto aplikaci</string>
     <string name="open_in_app_change">Vybrat jinou aplikaci</string>
-    <string name="confect_name_to_dead_end">%1$s do slepé ulice</string>
-    <string name="confect_name_to_dead_end_via">%1$s do slepé ulice přes %2$s</string>
+    <string name="confect_name_to_dead_end">%1$s, slepá ulice</string>
+    <string name="confect_name_to_dead_end_via">%1$s, slepá ulice, přes %2$s</string>
     <string name="confect_name_to_locked_gate">%1$s k zamčené bráně</string>
     <string name="confect_name_to_locked_gate_via">%1$s k zamčené bráně přes %2$s</string>
     <string name="confect_name_locked_gate">Zamčená brána</string>
