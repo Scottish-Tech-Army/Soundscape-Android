@@ -54,6 +54,22 @@ scripts/compare-id-translations.py --by-key    # strings that differ from iD in 
 ```
 A difference is a reason to look, not an error. iD names features for people who edit maps, and some of its translations are wrong. A string that differs in most languages usually has an English label or comment that says the wrong thing. iD has nothing for Hausa, Marathi and Swahili, almost nothing for Hindi, and only a little for Bengali, Punjabi, Tamil, Telugu and Urdu. French (Canada) is compared with French.
 
+### Hearing translations in place
+
+Strings are translated one at a time but heard joined together: "Path to Post Box via Bridge, goes right" is made from five of them. Each can be right alone and still be wrong in place, because the feature name needs a case ending or an article that the template doesn't allow for, or because two pieces meet awkwardly. `scripts/render-callouts.py` replays a fixed set of recorded journeys through the app's own code in every language, with real street names and distances, and shows the text that would be spoken:
+```
+scripts/render-callouts.py --run                        # replay everything, about a minute
+scripts/render-callouts.py --lang de                    # German callouts beside the English
+scripts/render-callouts.py --string ConfectNameToVia    # one string, heard in every language
+scripts/render-callouts.py --problems                   # stray placeholders, spaces and punctuation
+scripts/render-callouts.py --unheard                    # callout strings that nothing here reaches
+```
+The journeys cover walking, a bus, a motorway, a train and a tram, along with My Location, Around Me, Ahead of Me, Nearby Markers and the beacon callouts. Templates that no journey reaches are filled in by hand in `CalloutTranslationReport.kt`, which is what `--run` runs. A new callout string should be heard there too, so check `--unheard` after adding one. It needs the same map extracts as the unit tests.
+
+Run it again after changing strings: the other commands read what the last run wrote. Most place names come from the map and are the same in every language, because most of the journeys are in Scotland.
+
+A fault that shows up in many languages usually belongs to the template or to the code that joins the pieces, not to the translations.
+
 ### Feedback from native speakers
 
 Questionnaire answers, emails and Weblate suggestions are turned into recorded decisions in `translations/guidance/<code>.md`, with a corpus-wide sweep for every other string each decision affects. `translations/guidance/_common.md` holds the rules that apply to every language. These files are what every later translation and review pass starts from, so a correction isn't undone by the next pass. The `translation-feedback` and `translation-review` skills do this work. Weblate suggestions are collected with `.claude/skills/translate/scripts/weblate_sync.py suggestions`, which writes one file per language with open suggestions for the feedback skill to review.
