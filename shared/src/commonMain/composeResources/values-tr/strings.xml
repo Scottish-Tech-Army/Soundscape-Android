@@ -291,8 +291,8 @@
     <string name="advanced_markers_and_routes_description">Bu ekran, kayıtlı noktaları ve rotaları dışa veya içe aktarmanıza, ayrıca mevcut tüm kayıtlı noktaları ve rotaları silmenize olanak tanır.</string>
     <string name="ui_back_button_title">Geri</string>
     <string name="behavior_experiences_route_nav_title">Rota Ayrıntıları</string>
-    <string name="behavior_scavenger_hunt_callout_next_flag">%1$s üzerinde Sesli İşaret ayarlandı, %2$s uzakta, %3$s. ara nokta (toplam %4$s)</string>
-    <string name="behavior_scavenger_hunt_callout_next_flag_short_route">%1$s üzerinde Sesli İşaret ayarlandı, %2$s uzakta</string>
+    <string name="behavior_scavenger_hunt_callout_next_flag">%1$s için Sesli İşaret ayarlandı, %2$s uzakta, %3$s. ara nokta (toplam %4$s)</string>
+    <string name="behavior_scavenger_hunt_callout_next_flag_short_route">%1$s için Sesli İşaret ayarlandı, %2$s uzakta</string>
     <string name="help_configuration_section_title">Soundscape'i Yapılandırma</string>
     <string name="help_getting_started_section_title">Başlarken</string>
     <string name="help_more_help_section_title">Daha Fazla Yardım</string>
@@ -535,7 +535,7 @@
     <string name="location_item_move_down">Listede aşağı taşı</string>
     <string name="street_description_between">%2$s ile %3$s arasında %1$s üzerinde</string>
     <string name="street_description_until">%1$s üzerinde, %3$s'{A} %2$s kaldı</string>
-    <string name="street_description_since">%1$s üzerinde, %3$s'{DAn} bu yana %2$s</string>
+    <string name="street_description_since">%1$s üzerinde, %3$s'{I} %2$s geçtiniz</string>
     <string name="street_description_relative_before">%1$s üzerinde, %2$s'{In} hemen öncesinde</string>
     <string name="street_description_relative_after">%1$s üzerinde, %2$s'{In} hemen sonrasında</string>
     <string name="street_description_intersection">%1$s kavşağı yakınında</string>
@@ -1550,7 +1550,7 @@ Ne kadar küçük olursa olsun karşılaştığınız sorunları lütfen ana men
     <string name="directions_on_road_and_settlement">%1$s üzerinde ve %2$s yakınında</string>
     <string name="directions_on_road_at_junction">%1$s üzerinde, %2$s</string>
     <string name="directions_at_junction_inline">%1$s'{DA}</string>
-    <string name="directions_on_road_and_settlement_since">%1$s üzerinde ve %2$s yakınında, %4$s'{DAn} beri %3$s</string>
+    <string name="directions_on_road_and_settlement_since">%1$s üzerinde ve %2$s yakınında, %4$s'{I} %3$s geçtiniz</string>
     <string name="directions_towards_settlement">%1$s yönünde, %2$s uzaklıkta</string>
     <string name="directions_away_from_settlement">%1$s'{DAn} uzaklaşıyorsunuz, %2$s arkanızda</string>
     <string name="directions_near_settlement_inline">%1$s yakınında</string>
@@ -1596,7 +1596,7 @@ Ne kadar küçük olursa olsun karşılaştığınız sorunları lütfen ana men
     <string name="help_text_assistant_notes_ios">Komutlar Kestirmeler uygulamasında ve iOS Ayarlar uygulamasındaki *Siri* bölümünde de görünür. Orada listenin tamamını görebilir ve herhangi bir komut için kendi ifadenizi ekleyebilirsiniz.</string>
     <string name="action_route_started">%1$s başlatılıyor</string>
     <string name="action_route_stopped">Rota durduruldu</string>
-    <string name="action_beacon_started">%1$s üzerinde Sesli İşaret ayarlandı</string>
+    <string name="action_beacon_started">%1$s için Sesli İşaret ayarlandı</string>
     <string name="action_beacon_stopped">Sesli işaret durduruldu</string>
     <string name="action_no_such_route">%1$s adında bir rota bulamıyorum</string>
     <string name="action_no_such_marker">%1$s adında bir kayıtlı nokta bulamıyorum</string>
@@ -1604,7 +1604,7 @@ Ne kadar küçük olursa olsun karşılaştığınız sorunları lütfen ana men
     <string name="action_no_markers_saved">Kayıtlı nokta yok</string>
     <string name="action_no_location">Soundscape konumunuzu henüz bilmiyor</string>
     <string name="action_no_map_data">Soundscape bölgenizin haritasını hâlâ yüklüyor</string>
-    <string name="action_no_route_active">Çalan bir rota yok</string>
+    <string name="action_no_route_active">Etkin rota yok</string>
     <string name="siri_type_callout">Anons</string>
     <string name="siri_type_route_command">Rota Komutu</string>
     <string name="siri_type_list">Liste</string>

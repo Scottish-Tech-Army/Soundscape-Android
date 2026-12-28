@@ -158,3 +158,10 @@ Words made consistent: «ana menü» (was also «Üst Menü»), «çevrimiçi/ç
 **2026-12-28 — changes from the full review undone after checking the map data, no speaker involved.** `osm_paddle_tennis` is «Padel» again. The English note says padel, and in OpenStreetMap most courts tagged `sport=paddle_tennis` are padel courts: about 91% of the 1,180 are outside the US and Canada, where real paddle tennis is rare. Don't change it to paddle tennis. `osm_mast` is «Direk» again. «Anten Direği» was too narrow: in OpenStreetMap about 60% of masts are for communications, but 30% carry lights.
 
 **2026-12-28 — "from path to" corrected, no speaker involved.** `confect_name_to` no longer read as a journey starting at the path (TR-G1, C10). Earlier notes that hold `confect_name_to` for a person are out of date; the question sheet now asks about the new wording.
+
+**2026-12-28 — blind review of the spoken callouts, no speaker involved.** A reader who saw only the translation wrote down what the callouts mean, and that was compared with the English. All the new wording is `unconfirmed`. Changed:
+- `street_description_since`, `directions_on_road_and_settlement_since`: «-ı %2$s geçtiniz». «-dan bu yana» and «-dan beri» are only for time.
+- `action_no_route_active` «Etkin rota yok»: «çalan» was heard as ringing or playing music.
+- `action_beacon_started` and the two `behavior_scavenger_hunt_callout_next_flag…` strings: «için», because «üzerinde» put the beacon on top of the building.
+
+Not changed: «5. Kavşak» is still a question on the sheet, but the blind reader did hear it as "the fifth junction". «Barınak» was heard as an animal shelter; no replacement is certain, so ask a speaker.

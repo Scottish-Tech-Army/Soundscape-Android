@@ -485,3 +485,10 @@ Held for a person: `terms_of_use_message` (legal text).
 - "Notes" is now «notatki» everywhere, as in the help pages, not «adnotacje».
 
 Also changed: `markers_annotation`, `location_detail_action_edit_hint`, `annotation_description_hint`, `tour_create_marker_done`, `terms_of_use_title`, `menu_manage_locale`, `offline_map_storage_title`, `offline_map_wifi_only`, `home_screen_title`, `universal_links_marker_share_message`, `osm_bunker_silo` «Silos przejazdowy», `osm_dressmaker` «Pracownia krawiecka», `osm_water` «Akwen», `osm_pylon` «Słup wysokiego napięcia», `osm_religion` «Obiekt religijny», `osm_jersey_barrier` «Betonowa bariera drogowa», `osm_pavillion` «Pawilon sportowy», `osm_netball` «Boisko do netballa», `osm_running` «Bieżnia», `osm_swimming_area` «Kąpielisko», `osm_climbing` «Miejsce do wspinaczki», `osm_pitch_free_flying` «Miejsce do paralotniarstwa», `osm_realtor` «Biuro nieruchomości».
+
+**2026-12-28 — blind review of the spoken callouts, no speaker involved.** A reader who saw only the translation wrote down what the callouts mean, and that was compared with the English. All the new wording is `unconfirmed`. Changed:
+- The four `confect_name_…_via` strings put «przez %3$s» straight after the way: at the end it was heard as describing the destination ("the entrance through a tunnel").
+- `directions_junction_with_ref` and `_and_name` are genitive («zjazdu 5»), because they also follow «W pobliżu». `directions_at_junction_inline` and `directions_on_road_at_junction` now say «na wysokości», which takes the genitive too. Keep all four together.
+- Passing over and under: «Pod tobą %1$s» / «Nad tobą %1$s». «Przejazd» is only for vehicles, and these are also spoken on foot. The name stays in the nominative.
+
+Not changed: the app's own place words stay in the nominative after «do» and «Na» («do Kosz na recykling»), which needs code or a label form (C17).

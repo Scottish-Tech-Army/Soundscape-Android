@@ -914,7 +914,7 @@
     <string name="intersection_approaching_intersection">Blížite sa ku križovatke</string>
     <string name="directions_at_poi">Pri %1$s</string>
     <string name="directions_my_location">Moja poloha</string>
-    <string name="directions_near_name">Blízko %1$s</string>
+    <string name="directions_near_name">Blízko pri %1$s</string>
     <string name="directions_transit_stop_near_settlement">%1$s, %2$s</string>
     <string name="directions_transit_stop_near_poi">%1$s blízko %2$s</string>
     <string name="directions_transit_stop_street_locality">%1$s, %2$s</string>
@@ -1774,8 +1774,8 @@ Ak narazíte na akýkoľvek problém, aj keď sa zdá byť malý, dajte nám o �
     <string name="open_in_app_dialog_title">Vyberte aplikáciu na otvorenie</string>
     <string name="open_in_app_remember">Vždy používať túto aplikáciu</string>
     <string name="open_in_app_change">Vybrať inú aplikáciu</string>
-    <string name="confect_name_to_dead_end">%1$s do slepej ulice</string>
-    <string name="confect_name_to_dead_end_via">%1$s do slepej ulice cez %2$s</string>
+    <string name="confect_name_to_dead_end">%1$s, slepá ulica</string>
+    <string name="confect_name_to_dead_end_via">%1$s, slepá ulica, cez %2$s</string>
     <string name="confect_name_to_locked_gate">%1$s k zamknutej bráne</string>
     <string name="confect_name_to_locked_gate_via">%1$s k zamknutej bráne cez %2$s</string>
     <string name="confect_name_locked_gate">Zamknutá brána</string>

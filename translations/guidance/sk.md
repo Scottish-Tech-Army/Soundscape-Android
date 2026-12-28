@@ -38,6 +38,8 @@ applied the same day in `deefdfef0`.
 
 ### SK-G1 — «do slepá ulica» must be genitive «do slepej ulice» (`confirmed` fixed 2026-09-24)
 
+**2026-12-28:** both dead-end strings now say that the way itself ends, so no case is needed. See the last entry in this file.
+
 **Fixed 2026-09-24:** `confect_name_dead_end` is now «slepej ulice», uploaded to Weblate and verified live.
 
 Rule C9, and Slovak is on its list. One string.
@@ -147,3 +149,9 @@ Held for a person: `talkback_double_tap_template` (reviewer: candidate).
 Also changed: `settings_direction_mode_left_right`, `location_detail_action_preview_hint`, `search_button_current_location_accessibility_hint`, `first_launch_permissions_location`, `faq_why_not_every_business_question`, `menu_manage_locale`, `settings_voice_command_listening_prompt_description`, `settings_head_tracking_description`, `offline_map_wifi_only`, `tour_continue_hint`, `universal_links_marker_share_message`, `osm_sally_port` «Zabezpečený vchod», `osm_speed_camera` «Rýchlostný radar», `osm_carpenter` «Stolárstvo», `osm_toboggan` «Sánkarská dráha», `osm_folly` «Okrasná stavba», `osm_bunker_silo` «Silážny žľab», `osm_spikes` «Hroty proti vozidlám», `osm_kiln` «Keramická pec», `osm_water` «Vodná plocha», `osm_block` «Betónový blok», `osm_pylon` «Stožiar vysokého napätia», `osm_sport` «Športové zariadenie», `osm_pavillion` «Športový pavilón», `osm_rc_car` «Dráha pre autá na diaľkové ovládanie», `osm_beachvolleyball` «Ihrisko na plážový volejbal», `osm_motocross` «Motokrosová trať», `osm_climbing` «Miesto na lezenie», `osm_pitch_free_flying` «Miesto na paragliding», `osm_pitch_swimming` «Miesto na kúpanie», `osm_swimming_area` «Miesto na kúpanie».
 
 Left for a speaker: `osm_fire_flapper` «Hasičská plácačka»; is «tlmica» the usual name of the tool?
+
+**2026-12-28 — blind review of the spoken callouts, no speaker involved.** A reader who saw only the translation wrote down what the callouts mean, and that was compared with the English. All the new wording is `unconfirmed`. Changed:
+- `confect_name_to_dead_end` and `_via`: «%1$s, slepá ulica». «do slepej ulice» was heard as leading into another street. This replaces the wording in SK-G1, so the genitive is no longer needed.
+- `directions_near_name` «Blízko pri %1$s»: «pri» takes the same case as the junction strings («križovatke 5»).
+
+Not changed: «do» with the app's own place words («do Poštová schránka»), and «značka» for Marker, which can be heard as a road sign.

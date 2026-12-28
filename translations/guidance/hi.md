@@ -56,7 +56,7 @@ it also reads well on Android. See Q5.
 ### HI-G1 — `confect_name_to` said "from … to" (`agreed` defect, `fixed` 2026-12-28, wording `unconfirmed`)
 
 «%1$s से %2$s तक» meant "from the path to Moor Road". See `_common.md` C10. It is
-now «%1$s, %2$s तक», and `confect_name_to_via` is «%1$s, %3$s के रास्ते %2$s तक», both on
+now «%1$s, %2$s तक», and `confect_name_to_via` was «%1$s, %3$s के रास्ते %2$s तक» (now «वाया», see the last entry), both on
 the pattern of `confect_name_to_dead_end`. The earlier candidate «%2$s तक जाने वाला %1$s»
 is masculine, but `%1$s` can be feminine («सड़क»).
 
@@ -122,3 +122,11 @@ Left for a speaker:
 - Voice command: is «आदेश» natural, or do people say «कमांड»?
 
 **2026-12-28 — "from path to" corrected, no speaker involved.** `confect_name_to` and `confect_name_to_via` no longer read as a journey starting at the path (HI-G1, C10). Earlier notes that hold `confect_name_to` for a person are out of date; the question sheet now asks about the new wording.
+
+**2026-12-28 — blind review of the spoken callouts, no speaker involved.** A reader who saw only the translation wrote down what the callouts mean, and that was compared with the English. All the new wording is `unconfirmed`. Changed:
+- The `directions_cardinal_*_bound` strings say «… की ओर जाने के लिए», after a comma: «पूर्व की ओर» was heard as where the stop is, not where its buses go.
+- The `_via` strings say «वाया %1$s», because «के रास्ते» and «से होकर» need an oblique ending («सीढ़ियों») that a filled-in word can't take. This replaces the `_via` wording in HI-G1.
+- `directions_name_goes_left` / `_right` have no verb now: «जाती है» is feminine, and «पथ» isn't.
+- `directions_name_is_currently…` «इतनी दूर है:»; `callouts_no_nearby_markers`, `action_no_markers_saved`, `menu_no_routes`.
+
+Not changed: `directions_ahead_road…` is still a question on the sheet, but the blind reader heard «पथ, X तक आगे» as "carry on as far as X", which supports «आगे %1$s».

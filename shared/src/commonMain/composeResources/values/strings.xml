@@ -446,9 +446,9 @@
     <string name="intersection_approaching_intersection_distance">Intersection in %1$s</string>
     <!-- Notification, %s is a point of interest, "At Starbucks" -->
     <string name="directions_at_poi">At %1$s</string>
-    <!-- Spoken aloud when the user asks for more information about the audio beacon. %1$s is the name of the place the beacon is on, %2$s is an already-formatted distance and direction such as "700 metres, north west", %3$s is a street address, "Starbucks is currently 700 metres, north west. Street address is 123 Main Street." -->
+    <!-- Spoken aloud when the user asks for more information about the audio beacon. %1$s is the name of the place the beacon is on, %2$s is an already-formatted distance and direction such as "700 metres, north west", %3$s is a street address, "Starbucks is currently 700 metres, north west. Street address is 123 Main Street." The distance is sometimes given alone, with no direction. It is how far away the place is, not its size, so say "away" or "distance" if your language needs it. -->
     <string name="directions_name_is_currently_street_address">%1$s is currently %2$s. Street address is %3$s.</string>
-    <!-- Spoken aloud when the user asks for more information about the audio beacon and no street address is known for it. %1$s is the name of the place the beacon is on, %2$s is an already-formatted distance and direction such as "700 metres, north west". Keep this consistent with directions_name_is_currently_street_address, which is the same sentence with an address added. -->
+    <!-- Spoken aloud when the user asks for more information about the audio beacon and no street address is known for it. %1$s is the name of the place the beacon is on, %2$s is an already-formatted distance and direction such as "700 metres, north west". Keep this consistent with directions_name_is_currently_street_address, which is the same sentence with an address added. It is how far away the place is, not its size, so say "away" or "distance" if your language needs it. -->
     <string name="directions_name_is_currently">%1$s is currently %2$s.</string>
     <!-- Text for button on home page that callous the current user location -->
     <string name="directions_my_location">My Location</string>
@@ -510,7 +510,7 @@
     <string name="directions_on_road_at_junction">On %1$s at %2$s</string>
     <!-- Travelling in a vehicle, appended after a "Traveling north along %s" style phrase when approaching/at a junction, %1$s is the junction description (see directions_junction_with_ref/directions_junction_with_ref_and_name), example: "Traveling north along the M8 at Junction 2, Robroyston" -->
     <string name="directions_at_junction_inline">at %1$s</string>
-    <!-- Travelling by train, close to a settlement and with a distance since the last station tracked, %1$s is the line name, %2$s is a settlement name, %3$s is a distance, %4$s is a station name, example: "On train and close to Partick, 1.6 km since Westerton" -->
+    <!-- Travelling by train, close to a settlement and with a distance since the last station tracked, %1$s is the line name, %2$s is a settlement name, %3$s is a distance, %4$s is a station name, example: "On train and close to Partick, 1.6 km since Westerton". "Since" is the distance travelled after passing that place, not a length of time. -->
     <string name="directions_on_road_and_settlement_since">On %1$s and close to %2$s, %3$s since %4$s</string>
     <!-- Travelling in a vehicle, appended after a "Traveling north along %s" style phrase when a discrete settlement (hamlet/village/town) is roughly ahead in the direction of travel, %1$s is the settlement name and %2$s is a distance, example: "Traveling north along the A81 towards Strathblane, 5.0 km away" -->
     <string name="directions_towards_settlement">towards %1$s, %2$s away</string>
@@ -684,7 +684,7 @@
     <string name="directions_cardinal_west_bound">Westbound</string>
     <!-- Direction of travel served by a transit stop - "Northwestbound" -->
     <string name="directions_cardinal_north_west_bound">Northwestbound</string>
-    <!-- Standing still with no direction. %s is a road name -->
+    <!-- Spoken when the user asks where they are, and they are standing still with no known direction. %1$s is a road name. It is the user who isn't moving, not the traffic on the road, and it doesn't say that they are going the wrong way: "You are standing still on Main Street" is the meaning. -->
     <string name="stationary_on_way">Not moving on %1$s</string>
     <!-- Preserve meters unit - Do not convert but can translate. Distance string. %s is a number, "15 meters". The singular form is only ever used for exactly 1. -->
     <plurals name="distance_format_meters">
@@ -1280,13 +1280,13 @@
     <string name="settings_search_results_language">Search language</string>
     <!-- Description of what the search language option does -->
     <string name="settings_search_results_language_description">You can let online search use the local language of the result, or force it to return English, French, or German.</string>
-    <!-- Describes an unnamed way by where it leads and what it passes on the way, e.g. "Path to Moor Road via steps". %1$s is the kind of way (Path, Track, Service road...), %2$s is the road it leads to or the dead end string (confect_name_dead_end), %3$s is what it passes (steps, tunnel, bridge). Translate as "a %1$s that leads to %2$s, passing %3$s" - the way is the thing being described, not the starting point of a journey, so do not use a "from %1$s to %2$s" construction. -->
+    <!-- Describes an unnamed way by where it leads and what it passes on the way, e.g. "Path to Moor Road via steps". %1$s is the kind of way (Path, Track, Service road...), %2$s is the road it leads to or the dead end string (confect_name_dead_end), %3$s is what it passes (steps, tunnel, bridge). Translate as "a %1$s that leads to %2$s, passing %3$s" - the way is the thing being described, not the starting point of a journey, so do not use a "from %1$s to %2$s" construction. "Via" means going along or through it (up the steps, through the tunnel, across the bridge), so avoid a word that says "over the top of". %3$s is one of the app's own words, filled in unchanged, so avoid a word that needs a case ending on it. -->
     <string name="confect_name_to_via">%1$s to %2$s via %3$s</string>
     <!-- Describes an unnamed way by where it leads, e.g. "Path to Moor Road". %1$s is the kind of way (Path, Track, Service road...), %2$s is the road it leads to or the dead end string (confect_name_dead_end). Translate as "a %1$s that leads to %2$s" - the way is the thing being described, not the starting point of a journey, so do not use a "from %1$s to %2$s" construction. -->
     <string name="confect_name_to">%1$s to %2$s</string>
     <!-- Road description of path joining two roads e.g. "Path that joins Roselea Drive and Moor Road". %1$s is a kind of way (Path, Sidewalk, Steps, Service road…) and can be any gender or number in your language, so don’t make a word agree with it: a finite verb or "%1$s between %2$s and %3$s" works everywhere. -->
     <string name="confect_name_joins">%1$s that joins %2$s and %3$s</string>
-    <!-- Road description for path via steps/tunnel/bridge e.g. "Path via bridge" -->
+    <!-- Road description for path via steps/tunnel/bridge e.g. "Path via bridge". %1$s is the kind of way or a road's name, %2$s is what it passes. "Via" means going along or through it (up the steps, through the tunnel, across the bridge), so avoid a word that says "over the top of". %2$s is one of the app's own words, filled in unchanged, so avoid a word that needs a case ending on it. -->
     <string name="confect_name_via">%1$s via %2$s</string>
     <!-- Description for sidewalk next to road e.g. "Sidewalk next to Clober Road" -->
     <string name="confect_name_pavement_next_to">Sidewalk next to %1$s</string>
@@ -1296,17 +1296,17 @@
     <string name="confect_name_next_to">%1$s next to %2$s</string>
     <!-- Describes a way that leads to a dead end, e.g. "Path to dead end" or "Ladywood to dead end". %1$s is either the kind of way (Path, Track, Service road...) or a road's own name, so don't make it agree with %1$s. The way itself is what ends: you can say so directly (Dutch "%1$s, doodlopend") rather than as a destination the way leads to. -->
     <string name="confect_name_to_dead_end">%1$s to dead end</string>
-    <!-- As confect_name_to_dead_end, plus what the way passes on its way to the dead end, e.g. "Path to dead end via steps". %1$s is the kind of way or a road's name, %2$s is what it passes (steps, tunnel, bridge). -->
+    <!-- As confect_name_to_dead_end, plus what the way passes on its way to the dead end, e.g. "Path to dead end via steps". %1$s is the kind of way or a road's name, %2$s is what it passes (steps, tunnel, bridge). See confect_name_via for what "via" means here. -->
     <string name="confect_name_to_dead_end_via">%1$s to dead end via %2$s</string>
     <!-- Describes a way that ends at a locked gate you can't get through, e.g. "Service road to locked gate" or "Commissioner's Walk to locked gate". %1$s is either the kind of way (Path, Track, Service road...) or a road's own name, so don't make it agree with %1$s. Like confect_name_to_dead_end, the way is what ends, at the gate. -->
     <string name="confect_name_to_locked_gate">%1$s to locked gate</string>
-    <!-- As confect_name_to_locked_gate, plus what the way passes on its way to the gate, e.g. "Path to locked gate via bridge". %1$s is the kind of way or a road's name, %2$s is what it passes (steps, tunnel, bridge). -->
+    <!-- As confect_name_to_locked_gate, plus what the way passes on its way to the gate, e.g. "Path to locked gate via bridge". %1$s is the kind of way or a road's name, %2$s is what it passes (steps, tunnel, bridge). See confect_name_via for what "via" means here. -->
     <string name="confect_name_to_locked_gate_via">%1$s to locked gate via %2$s</string>
     <!-- Describes a very short unnamed way that is little more than the approach to a locked gate, so it is called just that -->
     <string name="confect_name_locked_gate">Locked gate</string>
     <!-- Describes a way that ends at a gate signed or mapped as no access, e.g. "Service road to no-access gate". The gate may not be locked, but the public isn't allowed through it - use your language's usual wording for a no-entry or no-access gate, not "locked". %1$s is either the kind of way (Path, Track, Service road...) or a road's own name, so don't make it agree with %1$s. -->
     <string name="confect_name_to_no_access_gate">%1$s to no-access gate</string>
-    <!-- As confect_name_to_no_access_gate, plus what the way passes on its way to the gate, e.g. "Path to no-access gate via bridge". %1$s is the kind of way or a road's name, %2$s is what it passes (steps, tunnel, bridge). -->
+    <!-- As confect_name_to_no_access_gate, plus what the way passes on its way to the gate, e.g. "Path to no-access gate via bridge". %1$s is the kind of way or a road's name, %2$s is what it passes (steps, tunnel, bridge). See confect_name_via for what "via" means here. -->
     <string name="confect_name_to_no_access_gate_via">%1$s to no-access gate via %2$s</string>
     <!-- Describes a very short unnamed way that is little more than the approach to a no-access gate (one the public isn't allowed through, though it may not be locked), so it is called just that -->
     <string name="confect_name_no_access_gate">No-access gate</string>
@@ -1440,7 +1440,7 @@
     <string name="street_description_between">On %1$s between %2$s and %3$s</string>
     <!-- Callout text when on a street (1) and heading towards a point (3) but a distance (2) away e.g. On Royal Road, 125m until 32nd Street -->
     <string name="street_description_until">On %1$s, %2$s until %3$s</string>
-    <!-- Callout text when on a street (1) having come from a point (3) and having travelled a distance (2) e.g. On Royal Road, 125m since 32nd Street -->
+    <!-- Callout text when on a street (1) having come from a point (3) and having travelled a distance (2) e.g. On Royal Road, 125m since 32nd Street. "Since" is the distance travelled after passing that place, not a length of time. -->
     <string name="street_description_since">On %1$s, %2$s since %3$s</string>
     <!-- Callout text when on a street (1) and just before a cross street or point of interest (2) -->
     <string name="street_description_relative_before">On %1$s just before %2$s</string>

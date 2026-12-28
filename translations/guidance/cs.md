@@ -39,6 +39,8 @@ One `agreed` defect. Questions: `docs/translation-questions/questions-cs.md` (Q1
 
 ### CS-G1 — «do slepá ulice» must be genitive «do slepé ulice» (`confirmed` fixed 2026-09-24)
 
+**2026-12-28:** both dead-end strings now say that the way itself ends, so no case is needed. See the last entry in this file.
+
 **Fixed 2026-09-24:** `confect_name_dead_end` is now «slepé ulice», uploaded to Weblate and verified live.
 
 Rule C9, and Czech is on its list. One string.
@@ -105,3 +107,10 @@ Also changed the same day:
 Words made consistent: menu «nabídka» (was also «menu»), service road «účelová komunikace», delete «odstranit» (was also «smazat»), «mohu» not «můžu». Also changed: `callouts_streets_and_junctions_description` (now covers vehicles), "four quadrants" → «čtyřech směrech», `osm_convenience` «Večerka», `osm_block`, `osm_water`, `osm_ice_stock` «Lední metaná», `osm_observatory` «Hvězdárna», and swimming, climbing, paragliding, beach volleyball, toy shop and ferry terminal names that differed for the same English.
 
 **2026-12-28 — changes from the full review undone after checking the map data, no speaker involved.** `osm_paddle_tennis` is «Padel» again. The English note says padel, and in OpenStreetMap most courts tagged `sport=paddle_tennis` are padel courts: about 91% of the 1,180 are outside the US and Canada, where real paddle tennis is rare. Don't change it to paddle tennis.
+
+**2026-12-28 — blind review of the spoken callouts, no speaker involved.** A reader who saw only the translation wrote down what the callouts mean, and that was compared with the English. All the new wording is `unconfirmed`. Changed:
+- `confect_name_to_dead_end` and `_via`: «%1$s, slepá ulice». «do slepé ulice» was heard as leading into another street. This replaces the wording in CS-G1, so the genitive is no longer needed.
+- Passing over and under: «Pod vámi %1$s» / «Nad vámi %1$s». «Nadjezd» and «Podjezd» are structures.
+- `stationary_on_way` «Stojíte na»; `directions_name_is_currently…` «vzdálenost nyní»; `osm_ticket` «Prodej lístků»; `intersection_approaching_intersection_distance` «Křižovatka za %1$s».
+
+Not changed: «do» with the app's own place words («do Poštovní schránka»), and «značka» for Marker, which can be heard as a road sign.
