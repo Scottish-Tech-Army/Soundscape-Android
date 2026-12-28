@@ -452,7 +452,7 @@
     <string name="directions_name_is_currently">%1$s is currently %2$s.</string>
     <!-- Text for button on home page that callous the current user location -->
     <string name="directions_my_location">My Location</string>
-    <!-- Notification announced to the user that they are near a location, %s is a physical address or the name of a place, examples: "Near 123 Columbia Street", "Near Starbucks" -->
+    <!-- Notification announced to the user that they are near a location, %s is a physical address or the name of a place, examples: "Near 123 Columbia Street", "Near Starbucks". It can also be a motorway junction from directions_junction_with_ref or directions_junction_with_ref_and_name: "Near Junction 5, Auchenkilns Junction" -->
     <string name="directions_near_name">Near %1$s</string>
     <!-- Notification announced to a passenger while travelling, when a stop they are heading towards is coming up but has not been reached yet, %s is the name of a bus stop, tram stop or railway station, examples: "Approaching Princes Street", "Approaching Milngavie" -->
     <string name="directions_approaching_name">Approaching %1$s</string>
@@ -496,9 +496,9 @@
     <string name="directions_ahead_road_heading_nw">Ahead %1$s, heading northwest</string>
     <!-- Notification announced to the user that they are near a location that is near a settlement. The settlement is the nearest by distance, but isn't necessarily the one that the road is actually in. %1$@ is a road name and %2$@ is a settlement name, example: "Near Glasgow Road and close to Milngavie" -->
     <string name="directions_near_road_and_settlement">Near %1$s and close to %2$s</string>
-    <!-- Travelling in a vehicle, describes a numbered road junction with no separate interchange name, %1$s is the junction number, example: "Junction 15". Never heard on its own: it is substituted after a preposition, as the %1$s of directions_at_junction_inline ("at %1$s") and the %2$s of directions_on_road_at_junction ("On %1$s at %2$s"), e.g. "On the M8 at Junction 15". In a language with noun cases, write it in the case those templates need. -->
+    <!-- Travelling in a vehicle, describes a numbered road junction with no separate interchange name, %1$s is the junction number, example: "Junction 15". Never heard on its own: it is substituted after a preposition, as the %1$s of directions_at_junction_inline ("at %1$s"), the %2$s of directions_on_road_at_junction ("On %1$s at %2$s"), e.g. "On the M8 at Junction 15", and the %1$s of directions_near_name ("Near %1$s"). In a language with noun cases, it must fit all three templates. -->
     <string name="directions_junction_with_ref">Junction %1$s</string>
-    <!-- Travelling in a vehicle, describes a numbered road junction that also has an interchange name, %1$s is the junction number and %2$s is the interchange name, example: "Junction 2, Robroyston". Like directions_junction_with_ref, it is only ever substituted after "at" in directions_at_junction_inline and directions_on_road_at_junction, so use the case those need. -->
+    <!-- Travelling in a vehicle, describes a numbered road junction that also has an interchange name, %1$s is the junction number and %2$s is the interchange name, example: "Junction 2, Robroyston". Like directions_junction_with_ref, it is only ever substituted after "at" in directions_at_junction_inline and directions_on_road_at_junction or after "Near" in directions_near_name, so it must fit all three. -->
     <string name="directions_junction_with_ref_and_name">Junction %1$s, %2$s</string>
     <!-- Travelling in a vehicle, names a road that carries both a route number and a local street name, %1$s is the route number and %2$s is the street name, example: "A81 (Glasgow Road)" -->
     <string name="directions_road_with_ref_and_name">%1$s (%2$s)</string>
@@ -524,13 +524,13 @@
     <string name="directions_generic_train">train</string>
     <!-- The same as directions_generic_train, for an unnamed tramway. It goes where a road name would go ("On %1$s", "Traveling north along %1$s"), so translate it as the tram line or track, not the vehicle. -->
     <string name="directions_generic_tram">tram</string>
-    <!-- Travelling by car, bus or train, called out on passing above a named feature: a river or canal crossed by a bridge, a railway line crossed by a bridge, or (riding a train) a road the line is carried over. Pairs with "Passing under %1$s" below, so the two should stay symmetrical - the point is to say which side of the feature the traveller is on. %1$s is the feature's name, examples: "Passing over Allander Water", "Passing over the West Highland Line", "Passing over Great Western Road" -->
+    <!-- Travelling on foot or by car, bus or train, called out on passing above a named feature: a river or canal crossed by a bridge, a railway line crossed by a bridge, or (riding a train) a road the line is carried over. Pairs with "Passing under %1$s" below, so the two should stay symmetrical - the point is to say which side of the feature the traveller is on. Don't use a verb that only fits driving. %1$s is the feature's name, examples: "Passing over Allander Water", "Passing over the West Highland Line", "Passing over Great Western Road" -->
     <string name="directions_crossing_waterway">Passing over %1$s</string>
-    <!-- Travelling by car or bus, called out on passing above a railway that has no name in the map data, example: "Passing over the railway" -->
+    <!-- Travelling on foot or by car or bus, called out on passing above a railway that has no name in the map data, example: "Passing over the railway" -->
     <string name="directions_crossing_railway_generic">Passing over the railway</string>
-    <!-- Travelling by car, bus or train, called out on passing beneath a named feature: a railway line on a viaduct, a river or canal carried overhead on an aqueduct, or (riding a train) a road bridged over the line. Pairs with "Passing over %1$s" above, so the two should stay symmetrical. %1$s is the feature's name, examples: "Passing under the West Highland Line", "Passing under the Union Canal", "Passing under Drymen Road" -->
+    <!-- Travelling on foot or by car, bus or train, called out on passing beneath a named feature: a railway line on a viaduct, a river or canal carried overhead on an aqueduct, or (riding a train) a road bridged over the line. Pairs with "Passing over %1$s" above, so the two should stay symmetrical. %1$s is the feature's name, examples: "Passing under the West Highland Line", "Passing under the Union Canal", "Passing under Drymen Road" -->
     <string name="directions_going_under_railway">Passing under %1$s</string>
-    <!-- Travelling by car or bus, called out on passing beneath a railway that has no name in the map data, example: "Passing under the railway" -->
+    <!-- Travelling on foot or by car or bus, called out on passing beneath a railway that has no name in the map data, example: "Passing under the railway" -->
     <string name="directions_going_under_railway_generic">Passing under the railway</string>
     <!-- Called out on going into a tunnel ON FOOT that has no name in the map data - an unnamed footpath or road tunnel. Warns the traveller that GPS is about to become unreliable as well as naming the tunnel as a landmark, example: "Entering a tunnel". directions_entering_tunnel_vehicle is the same callout in a vehicle or on a train: use a walking verb here if your language distinguishes them -->
     <string name="directions_entering_tunnel">Entering a tunnel</string>
