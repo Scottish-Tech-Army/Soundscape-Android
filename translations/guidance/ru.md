@@ -77,14 +77,17 @@ visual thing with no connection to speech. They have been replaced by
 ## Open questions
 
 1. Callout «уточнение»: still the best word? (RU-T1)
-2. «Движется на север»: how should it be said? (RU-S1)
+2. «Движется на север»: how should it be said? «Едете на север», and «по» or «вдоль» the road? (RU-S1)
 3. Landmarks «достопримечательности»: too "tourist" for a park or a church?
 4. Snooze «Отложенный режим»: clear?
 5. «Вы» or «вы»? (RU-S2)
 6. Siri phrases «Soundscape окружение / маршрут / маяк / выключи маяк…»: natural?
 7. **The four detail levels** (Подробный / Упрощённый / Основной / Беззвучный), renamed 2026-09-30 (C22) and retranslated literally: distinct by ear? Better names for the middle two?
-8. Motorway junctions: «На M8 у съезда 2, Robroyston» since 2026-12-04 (was ungrammatical «у Съезд 2»; the junction strings are only heard after «у», so genitive). «съезд» or «развязка»? AI choice.
-9. Anything else.
+8. Motorway junctions: «На M8 у съезда 2, Robroyston» since 2026-12-04 (was ungrammatical «у Съезд 2»; the junction strings are heard after «у» and «возле», so genitive). «съезд» or «развязка»? AI choice.
+9. `directions_name_goes_left`/`_right` «поворачивает налево»: heard as the road itself bending? «идёт налево» or «уходит налево»?
+10. The `confect_*_via` strings «через Ступеньки»: heard as skipping over the steps? «…, по пути Ступеньки»?
+11. `callouts_nothing_to_call_out_now` «Сейчас нечего уточнять»: heard as "nothing to clarify"? «Сейчас нечего сообщить»?
+12. Anything else.
 
 *Settled 2026-12-08: old Q7 (two home-button names) was resolved on 2026-10-01 under C27: buttons «Передо⏎мной» / «Ближайшие⏎отметки», help and tour match. Removed and renumbered.*
 
@@ -140,4 +143,6 @@ Left for a speaker: `directions_name_goes_left` «поворачивает на�
 
 **2026-12-28 — 3 faults found by blind review (one agent read only the translation, another compared it with the English), no speaker involved.** "Passing over/under" «Проезд над %1$s» was heard as a vehicle passage and is also used on foot → «Под вами %1$s» / «Над вами %1$s». `callouts_verbosity_set` «Подробность уточнений: Подробный» didn't agree → «Уровень подробности: %1$s». `directions_transit_stop_street_locality_bound` got the comma before the direction.
 
-Held, because the wording is Yurt Page's: `directions_name_goes_left`/`_right`, `directions_traveling_*` and `directions_along_traveling_*` (RU-S1), `directions_along_facing_*` («На север вдоль …» is heard as moving), `directions_near_name` («Рядом с съезда 5» is ungrammatical), the `confect_*_via` strings («через Ступеньки» is heard as skipping the steps) and `callouts_nothing_to_call_out_now`.
+Two strings by Yurt Page were changed as well, on Dave's decision. `directions_near_name` «Рядом с %1$s» → «Возле %1$s»: our own change of the junctions to the genitive had made «Рядом с съезда 5», and «возле» takes that case. `directions_along_facing_*` «На север вдоль …» → «Лицом на север вдоль …», to match `directions_facing_*`.
+
+Held for a speaker, because the wording is Yurt Page's: `directions_traveling_*` and `directions_along_traveling_*` (Q2), `directions_name_goes_left`/`_right` (Q9), the `confect_*_via` strings (Q10) and `callouts_nothing_to_call_out_now` (Q11).
