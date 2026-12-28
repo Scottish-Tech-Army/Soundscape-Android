@@ -1573,7 +1573,7 @@
     <string name="directions_transit_stop_near_settlement">%1$s, %2$s</string>
     <string name="directions_transit_stop_near_poi">%1$s рядом с %2$s</string>
     <string name="directions_transit_stop_street_locality">%1$s, %2$s</string>
-    <string name="directions_transit_stop_street_locality_bound">%1$s, %2$s %3$s</string>
+    <string name="directions_transit_stop_street_locality_bound">%1$s, %2$s, %3$s</string>
     <string name="directions_transit_stop_common_name_bound">%1$s, %2$s</string>
     <string name="directions_transit_stop_with_landmark">%1$s рядом с %2$s</string>
     <string name="directions_junction_with_ref">съезда %1$s</string>
@@ -1588,10 +1588,10 @@
     <string name="directions_near_settlement_inline">рядом с %1$s</string>
     <string name="directions_close_to_settlement_inline">близко к %1$s</string>
     <string name="directions_generic_train">поезд</string>
-    <string name="directions_crossing_waterway">Проезд над %1$s</string>
-    <string name="directions_crossing_railway_generic">Проезд над железной дорогой</string>
-    <string name="directions_going_under_railway">Проезд под %1$s</string>
-    <string name="directions_going_under_railway_generic">Проезд под железной дорогой</string>
+    <string name="directions_crossing_waterway">Под вами %1$s</string>
+    <string name="directions_crossing_railway_generic">Под вами железная дорога</string>
+    <string name="directions_going_under_railway">Над вами %1$s</string>
+    <string name="directions_going_under_railway_generic">Над вами железная дорога</string>
     <string name="directions_cardinal_north_bound">На север</string>
     <string name="directions_cardinal_north_east_bound">На северо-восток</string>
     <string name="directions_cardinal_east_bound">На восток</string>
@@ -1694,7 +1694,7 @@
     <string name="callouts_verbosity_level_quiet">Основной</string>
     <string name="callouts_verbosity_level_balanced">Упрощённый</string>
     <string name="callouts_verbosity_level_detailed">Подробный</string>
-    <string name="callouts_verbosity_set">Подробность уточнений: %1$s</string>
+    <string name="callouts_verbosity_set">Уровень подробности: %1$s</string>
     <string name="callouts_streets_and_junctions">Улицы и перекрёстки</string>
     <string name="callouts_streets_and_junctions_description">Перекрёстки впереди и улица, на которой вы находитесь</string>
     <string name="callouts_places_to_call_out">Места для озвучивания</string>

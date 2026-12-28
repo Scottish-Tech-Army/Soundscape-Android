@@ -49,13 +49,17 @@ Microsoft's hints were full sentences («Doppeltippen, um das Audiobeacon
 stummzuschalten»), so this appeared when we split the hints into fragments
 (`de8a39bab`).
 
-### DE-G1 — «nach Sackgasse» has no article (`agreed` defect, `unconfirmed` wording)
+### DE-G1 — «nach Sackgasse» had no article (`agreed` defect, `fixed` 2026-12-28, wording `unconfirmed`)
 
 `confect_name_to` «%1$s nach %2$s» + «Sackgasse» gives «Fußweg nach
 Sackgasse». This is the French FR-G1 problem. «nach» also suits place names
 better than street names. Candidates: «%1$s zur %2$s» / «%1$s Richtung
 %2$s» with «Sackgasse», or a dead-end string that carries its own article
 («einer Sackgasse»).
+
+Now «%1$s Richtung %2$s» and «%1$s, Sackgasse». «Richtung» needs no article.
+The `_via` strings say «mit %N$s» instead of «über», because «Pfad über
+Tunnel» sounds like going over the top of the tunnel.
 
 ### DE-C1 — Siri phrases are German and live outside Weblate (`agreed`)
 
@@ -133,3 +137,5 @@ Also changed the same day:
 - `osm_entrance_with_destination` and `osm_entrance_named_with_destination` ran the place name and the entrance together → a comma between them.
 
 Also changed: `menu_manage_locale` «Sprache und Region», `voice_engine` «Text-in-Sprache-Engine» (as in Android's «Text-in-Sprache-Ausgabe»), `osm_block`, `osm_religion`, `osm_sport` «Sportanlage», `osm_pavillion` «Sportheim», `osm_jersey_barrier` «Betonschutzwand», `osm_unmanaged_crossing` «Fußgängerüberweg ohne Ampel», `osm_dressmaker` «Damenschneiderei» (was the same as Tailor), and beach volleyball, athletics, running, swimming, climbing, paragliding and toy shop names that differed for the same English.
+
+**2026-12-28 — 8 faults found by blind review (one agent read only the translation, another compared it with the English), no speaker involved.** DE-G1 fixed, in `confect_name_to`, `confect_name_to_dead_end` and the `_via` strings. `osm_entrance_named_with_destination` lost its «von» («Haupteingang von X» is the main entrance *of* X). `osm_recycling_bin` «Recyclingtonne» (a household bin) → «Recyclingcontainer». `relative_left_right_direction_ahead_left`/`_right` «voraus links» → «vorne links», to match «hinten links».

@@ -370,7 +370,7 @@
     <string name="osm_atm">Geldautomat</string>
     <string name="osm_bus_stop">Bushaltestelle</string>
     <string name="osm_bus_stop_named">Bushaltestelle: %1$s</string>
-    <string name="osm_recycling_bin">Recyclingtonne</string>
+    <string name="osm_recycling_bin">Recyclingcontainer</string>
     <string name="osm_fountain">Brunnen</string>
     <string name="osm_place_of_worship">Gotteshaus</string>
     <string name="osm_water_fountain">Trinkbrunnen</string>
@@ -511,7 +511,7 @@
     <string name="first_launch_change_language">Sprache ändern</string>
     <string name="osm_entrance">Eingang</string>
     <string name="osm_main_entrance">Haupteingang</string>
-    <string name="osm_entrance_named_with_destination">%1$s, %2$s von %3$s</string>
+    <string name="osm_entrance_named_with_destination">%1$s, %2$s %3$s</string>
     <string name="osm_entrance_with_destination">%1$s, %2$s</string>
     <string name="notification_text">Der Soundscape-Ortungsdienst läuft auch, wenn das Telefon gesperrt ist.</string>
     <string name="cancel_search_contentDescription">Suche abbrechen</string>
@@ -546,10 +546,10 @@
     <string name="settings_show_map">Karten auf dem Bildschirm anzeigen</string>
     <string name="settings_debug_heading">Debug‑Optionen</string>
     <string name="settings_search_results_language">Suchsprache</string>
-    <string name="confect_name_to_via">%1$s nach %2$s über %3$s</string>
-    <string name="confect_name_to">%1$s nach %2$s</string>
+    <string name="confect_name_to_via">%1$s mit %3$s Richtung %2$s</string>
+    <string name="confect_name_to">%1$s Richtung %2$s</string>
     <string name="confect_name_joins">%1$s zwischen %2$s und %3$s</string>
-    <string name="confect_name_via">%1$s über %2$s</string>
+    <string name="confect_name_via">%1$s mit %2$s</string>
     <string name="confect_name_pavement_next_to">Bürgersteig neben %1$s</string>
     <string name="confect_name_pavement">Bürgersteig</string>
     <string name="confect_name_dead_end">Sackgasse</string>
@@ -1443,8 +1443,8 @@ Bitte melden Sie weiterhin alle Probleme, egal wie klein, über „Support konta
         <item quantity="other">bei %1$s Grad</item>
     </plurals>
     <string name="relative_left_right_direction_ahead">voraus</string>
-    <string name="relative_left_right_direction_ahead_left">voraus links</string>
-    <string name="relative_left_right_direction_ahead_right">voraus rechts</string>
+    <string name="relative_left_right_direction_ahead_left">vorne links</string>
+    <string name="relative_left_right_direction_ahead_right">vorne rechts</string>
     <string name="relative_left_right_direction_left">links</string>
     <string name="relative_left_right_direction_right">rechts</string>
     <string name="relative_left_right_direction_behind_left">hinten links</string>
@@ -1742,13 +1742,13 @@ Bitte melden Sie weiterhin alle Probleme, egal wie klein, über „Support konta
     <string name="open_in_app_dialog_title">App zum Öffnen auswählen</string>
     <string name="open_in_app_remember">Immer diese App verwenden</string>
     <string name="open_in_app_change">Andere App auswählen</string>
-    <string name="confect_name_to_dead_end">%1$s nach Sackgasse</string>
-    <string name="confect_name_to_dead_end_via">%1$s nach Sackgasse über %2$s</string>
+    <string name="confect_name_to_dead_end">%1$s, Sackgasse</string>
+    <string name="confect_name_to_dead_end_via">%1$s mit %2$s, Sackgasse</string>
     <string name="confect_name_to_locked_gate">%1$s zu verschlossenem Tor</string>
-    <string name="confect_name_to_locked_gate_via">%1$s zu verschlossenem Tor über %2$s</string>
+    <string name="confect_name_to_locked_gate_via">%1$s mit %2$s zu verschlossenem Tor</string>
     <string name="confect_name_locked_gate">Verschlossenes Tor</string>
     <string name="confect_name_to_no_access_gate">%1$s zu Tor mit Zutrittsverbot</string>
-    <string name="confect_name_to_no_access_gate_via">%1$s zu Tor mit Zutrittsverbot über %2$s</string>
+    <string name="confect_name_to_no_access_gate_via">%1$s mit %2$s zu Tor mit Zutrittsverbot</string>
     <string name="confect_name_no_access_gate">Tor mit Zutrittsverbot</string>
     <string name="relative_clock_hour_1">1</string>
     <string name="relative_clock_hour_2">2</string>
