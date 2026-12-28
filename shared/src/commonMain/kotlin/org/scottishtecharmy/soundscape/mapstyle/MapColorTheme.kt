@@ -20,6 +20,9 @@ fun argbToRgba(argb: Int): String {
 
 fun colorString(color: String): JsonElement = JsonPrimitive(color)
 
+/** Black, to be read on the white of the `default_1` to `default_6` icons in the sprite sheet. */
+const val ROAD_SHIELD_TEXT_COLOR = "rgba(0, 0, 0, 1.00)"
+
 /**
  * Runtime color overrides applied per-layer on top of the base theme.
  * Used for accessible mode where many layers get foreground/background/semantic colors.
@@ -136,10 +139,11 @@ fun accessibleLayerOverrides(
         "building-3d" to foregroundColor,
     )
 
-    // All symbol layers get foreground text and background halo
-    val textColorOverrides = mutableMapOf<String, String>()
-    val textHaloOverrides = mutableMapOf<String, String>()
-    // These will be applied to all symbol layers in the builder
+    // All symbol layers get foreground text and background halo, applied to them in the builder.
+    // The exception is the road numbers: they're drawn on the shield icons, which are white
+    // whatever the theme, so in the dark theme the foreground color would be white on white.
+    val textColorOverrides = mapOf("road_shield" to ROAD_SHIELD_TEXT_COLOR)
+    val textHaloOverrides = emptyMap<String, String>()
 
     return LayerPaintOverrides(
         backgroundColor = backgroundColor,
