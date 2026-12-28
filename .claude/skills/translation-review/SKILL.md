@@ -57,6 +57,17 @@ of output for the user to sift through, so don't default to "all" the way
       proposing anything, so you don't resurface a suggestion that has
       already been turned down.
 
+      For the `osm_*` strings, also run
+      ```
+      python3 scripts/compare-id-translations.py --lang <code>
+      ```
+      It lists the strings that have nothing in common with the names volunteers
+      wrote for OpenStreetMap's editor. That is human evidence, so look at each
+      one: does our text name the feature that its tag and comment describe? A
+      difference in style or a synonym isn't a finding, and iD is sometimes
+      wrong. Recorded decisions still come first. If the English label itself
+      names the wrong thing, report it as a source problem.
+
    c. Go through `<code>-translated.json` in batches of roughly 40-50 units
       (review is lighter-weight per unit than translating, so larger batches
       are fine). For each unit, compare `target` against `source` and flag it
