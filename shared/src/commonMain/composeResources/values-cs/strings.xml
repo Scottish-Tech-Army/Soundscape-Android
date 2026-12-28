@@ -46,7 +46,7 @@
     <string name="osm_newsagent">Trafika</string>
     <string name="osm_anime">Obchod s anime</string>
     <string name="osm_musical_instrument">Obchod s hudebními nástroji</string>
-    <string name="osm_vacuum_cleaner">Obchod s vysavači</string>
+    <string name="osm_vacuum_cleaner">Vysavač</string>
     <string name="osm_mobile_phone">Obchod s mobilními telefony</string>
     <string name="osm_carpet">Obchod s koberci</string>
     <string name="osm_trade">Stavebniny</string>
@@ -63,8 +63,8 @@
     <string name="osm_substation">Elektrická rozvodna</string>
     <string name="osm_travel_agent">Cestovní kancelář</string>
     <string name="osm_research">Výzkumné zařízení</string>
-    <string name="osm_newspaper">Obchod s novinami</string>
-    <string name="osm_ammunition">Obchod se střelivem</string>
+    <string name="osm_newspaper">Redakce novin</string>
+    <string name="osm_ammunition">Sklad munice</string>
     <string name="osm_wildlife_hide">Pozorovatelna zvěře</string>
     <string name="osm_watchmaker">Hodinářství</string>
     <string name="osm_tinsmith">Klempířství</string>
@@ -326,7 +326,7 @@
     <string name="osm_rugby_union">Ragby</string>
     <string name="osm_orienteering">Orientační běh</string>
     <string name="osm_netball">Netball</string>
-    <string name="osm_motor">Motoristický obchod</string>
+    <string name="osm_motor">Motorsport</string>
     <string name="osm_kitesurfing">Kitesurfing</string>
     <string name="osm_karting">Motokáry</string>
     <string name="osm_judo">Judo</string>
@@ -355,7 +355,7 @@
     <string name="osm_furniture">Obchod s nábytkem</string>
     <string name="osm_candles">Obchod se svíčkami</string>
     <string name="osm_hardware">Železářství</string>
-    <string name="osm_gas">Čerpací stanice</string>
+    <string name="osm_gas">Obchod s lahvovým plynem</string>
     <string name="osm_energy">Energetická společnost</string>
     <string name="osm_doityourself">Hobbymarket</string>
     <string name="osm_bathroom_furnishing">Obchod s koupelnami</string>
@@ -418,7 +418,7 @@
     <string name="osm_chess">Šachový klub</string>
     <string name="osm_canadian_football">Hřiště pro kanadský fotbal</string>
     <string name="osm_beachvolleyball">Hřiště na plážový volejbal</string>
-    <string name="osm_base">Operační základna</string>
+    <string name="osm_base">Vojenská základna</string>
     <string name="osm_athletics">Atletická dráha</string>
     <string name="osm_pawnbroker">Zastavárna</string>
     <string name="osm_ticket">Prodej vstupenek</string>
@@ -461,14 +461,14 @@
     <string name="osm_electrician">Elektrikář</string>
     <string name="osm_dressmaker">Švadlena</string>
     <string name="osm_caterer">Catering</string>
-    <string name="osm_terrace">Terasa</string>
+    <string name="osm_terrace">Řadové domy</string>
     <string name="osm_toy_shop">Hračkářství</string>
     <string name="osm_dive_centre">Potápěčské centrum</string>
     <string name="osm_swingerclub">Swingers klub</string>
     <string name="osm_doctors">Ordinace lékaře</string>
     <string name="osm_driving_school">Autoškola</string>
     <string name="osm_free_flying">Bezmotorové létání</string>
-    <string name="osm_religion">Náboženství</string>
+    <string name="osm_religion">Náboženská organizace</string>
     <string name="osm_kiosk">Stánek</string>
     <string name="osm_residential">Obytná oblast</string>
     <string name="osm_food">Prodejna potravin</string>
@@ -516,7 +516,7 @@
     <string name="osm_information_tactile_model">Hmatový model</string>
     <string name="osm_information_audioguide">Audioprůvodce</string>
     <string name="osm_alpine_hut">Horská chata</string>
-    <string name="osm_plant">Průmyslový podnik</string>
+    <string name="osm_plant">Elektrárna</string>
     <string name="osm_insurance">Pojišťovna</string>
     <string name="osm_airfield">Přistávací plocha</string>
     <string name="osm_water_tower">Vodárenská věž</string>
@@ -1652,7 +1652,7 @@ Nahlašujte nám prosím i nadále jakékoli problémy, ať jsou sebemenší, pr
     <string name="osm_information">Informace</string>
     <string name="osm_fire_extinguisher">Hasicí přístroj</string>
     <string name="osm_defibrillator">Defibrilátor</string>
-    <string name="osm_guide">Rozcestník</string>
+    <string name="osm_guide">Kancelář turistických průvodců</string>
     <string name="osm_water">Vodní plocha</string>
     <string name="osm_fire_hose">Požární hadice</string>
     <string name="osm_fire_flapper">Hasicí plácačka</string>

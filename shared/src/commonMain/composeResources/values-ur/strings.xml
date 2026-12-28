@@ -148,7 +148,7 @@
     <string name="osm_rugby_union">رگبی یونین</string>
     <string name="osm_orienteering">اورینٹیئرنگ</string>
     <string name="osm_netball">نیٹ بال</string>
-    <string name="osm_motor">موٹر کی دکان</string>
+    <string name="osm_motor">موٹر اسپورٹ</string>
     <string name="osm_kitesurfing">کائٹ سرفنگ</string>
     <string name="osm_karting">کارٹنگ</string>
     <string name="osm_judo">جوڈو</string>
@@ -177,7 +177,7 @@
     <string name="osm_furniture">فرنیچر کی دکان</string>
     <string name="osm_candles">موم بتی کی دکان</string>
     <string name="osm_hardware">ہارڈویئر کی دکان</string>
-    <string name="osm_gas">پیٹرول پمپ</string>
+    <string name="osm_gas">گیس سلنڈر کی دکان</string>
     <string name="osm_energy">توانائی کمپنی</string>
     <string name="osm_doityourself">گھریلو مرمت کے سامان کی دکان</string>
     <string name="osm_bathroom_furnishing">باتھ روم کی دکان</string>
@@ -260,7 +260,7 @@
     <string name="osm_newsagent">اخبار فروش کی دکان</string>
     <string name="osm_anime">اینیمی کی دکان</string>
     <string name="osm_musical_instrument">موسیقی کے آلات کی دکان</string>
-    <string name="osm_vacuum_cleaner">ویکیوم کلینر کی دکان</string>
+    <string name="osm_vacuum_cleaner">ویکیوم کلینر</string>
     <string name="osm_mobile_phone">موبائل فون کی دکان</string>
     <string name="osm_carpet">قالین کی دکان</string>
     <string name="osm_trade">تعمیراتی سامان کی دکان</string>
@@ -277,8 +277,8 @@
     <string name="osm_substation">سب اسٹیشن</string>
     <string name="osm_travel_agent">ٹریول ایجنٹ</string>
     <string name="osm_research">تحقیقی ادارہ</string>
-    <string name="osm_newspaper">اخبار کی دکان</string>
-    <string name="osm_ammunition">گولہ بارود کی دکان</string>
+    <string name="osm_newspaper">اخبار کا دفتر</string>
+    <string name="osm_ammunition">گولہ بارود کا ذخیرہ</string>
     <string name="osm_wildlife_hide">مشاہدے کی کمین گاہ</string>
     <string name="osm_watchmaker">گھڑی ساز کی دکان</string>
     <string name="osm_tinsmith">ٹین ساز کی دکان</string>
@@ -627,7 +627,7 @@
     <string name="osm_information">معلومات</string>
     <string name="osm_fire_extinguisher">آگ بجھانے کا آلہ</string>
     <string name="osm_defibrillator">ڈیفبریلیٹر</string>
-    <string name="osm_guide">رہنما ستون</string>
+    <string name="osm_guide">ٹور گائیڈ کا دفتر</string>
     <string name="osm_water">پانی</string>
     <string name="osm_fire_hose">آگ بجھانے کی نلی</string>
     <string name="osm_fire_flapper">فائر فلیپر</string>
@@ -855,7 +855,7 @@
     <string name="osm_chess">شطرنج کلب</string>
     <string name="osm_canadian_football">کینیڈین فٹ بال گراؤنڈ</string>
     <string name="osm_beachvolleyball">بیچ والی بال کورٹ</string>
-    <string name="osm_base">آپریشنل اڈہ</string>
+    <string name="osm_base">فوجی اڈہ</string>
     <string name="osm_athletics">ایتھلیٹکس ٹریک</string>
     <string name="osm_pawnbroker">گروی خانہ</string>
     <string name="osm_ticket">ٹکٹ گھر</string>
@@ -898,14 +898,14 @@
     <string name="osm_electrician">الیکٹریشن</string>
     <string name="osm_dressmaker">لباس ساز</string>
     <string name="osm_caterer">کیٹرنگ سروس</string>
-    <string name="osm_terrace">ٹیرس</string>
+    <string name="osm_terrace">قطار والے مکانات</string>
     <string name="osm_toy_shop">کھلونوں کی دکان</string>
     <string name="osm_dive_centre">ڈائیونگ سینٹر</string>
     <string name="osm_swingerclub">سوئنگر کلب</string>
     <string name="osm_doctors">ڈاکٹر کا کلینک</string>
     <string name="osm_driving_school">ڈرائیونگ اسکول</string>
     <string name="osm_free_flying">آزاد پرواز کا علاقہ</string>
-    <string name="osm_religion">مذہب</string>
+    <string name="osm_religion">مذہبی تنظیم</string>
     <string name="osm_kiosk">کھوکھا</string>
     <string name="osm_residential">رہائشی علاقہ</string>
     <string name="osm_food">خوراک کی دکان</string>
@@ -953,7 +953,7 @@
     <string name="osm_information_tactile_model">لمسی ماڈل</string>
     <string name="osm_information_audioguide">آڈیو گائیڈ</string>
     <string name="osm_alpine_hut">پہاڑی جھونپڑا</string>
-    <string name="osm_plant">صنعتی پلانٹ</string>
+    <string name="osm_plant">بجلی گھر</string>
     <string name="osm_insurance">انشورنس کا دفتر</string>
     <string name="osm_airfield">ہوائی میدان</string>
     <string name="osm_water_tower">پانی کا ٹاور</string>

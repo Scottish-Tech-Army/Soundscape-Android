@@ -964,7 +964,7 @@ Ir toliau praneškite apie visas, net ir smulkias, problemas per pagrindinio men
     <string name="osm_information">Informacija</string>
     <string name="osm_fire_extinguisher">Gesintuvas</string>
     <string name="osm_defibrillator">Defibriliatorius</string>
-    <string name="osm_guide">Kelrodis</string>
+    <string name="osm_guide">Gidų biuras</string>
     <string name="osm_water">Vandens telkinys</string>
     <string name="osm_fire_hose">Gaisrinė žarna</string>
     <string name="osm_fire_flapper">Ugnies plaktuvas</string>
@@ -1027,7 +1027,7 @@ Ir toliau praneškite apie visas, net ir smulkias, problemas per pagrindinio men
     <string name="osm_newsagent">Spaudos kioskas</string>
     <string name="osm_anime">Anime parduotuvė</string>
     <string name="osm_musical_instrument">Muzikos instrumentų parduotuvė</string>
-    <string name="osm_vacuum_cleaner">Dulkių siurblių parduotuvė</string>
+    <string name="osm_vacuum_cleaner">Dulkių siurblys</string>
     <string name="osm_mobile_phone">Mobiliųjų telefonų parduotuvė</string>
     <string name="osm_carpet">Kilimų parduotuvė</string>
     <string name="osm_trade">Statybos reikmenų parduotuvė</string>
@@ -1044,8 +1044,8 @@ Ir toliau praneškite apie visas, net ir smulkias, problemas per pagrindinio men
     <string name="osm_substation">Elektros pastotė</string>
     <string name="osm_travel_agent">Kelionių agentūra</string>
     <string name="osm_research">Mokslinių tyrimų įstaiga</string>
-    <string name="osm_newspaper">Laikraščių kioskas</string>
-    <string name="osm_ammunition">Šaudmenų parduotuvė</string>
+    <string name="osm_newspaper">Laikraščio redakcija</string>
+    <string name="osm_ammunition">Šaudmenų sandėlis</string>
     <string name="osm_wildlife_hide">Gyvūnų stebykla</string>
     <string name="osm_watchmaker">Laikrodžių taisykla</string>
     <string name="osm_tinsmith">Skardininko dirbtuvė</string>
@@ -1307,7 +1307,7 @@ Ir toliau praneškite apie visas, net ir smulkias, problemas per pagrindinio men
     <string name="osm_rugby_union">Regbis</string>
     <string name="osm_orienteering">Orientavimosi sportas</string>
     <string name="osm_netball">Netbolas</string>
-    <string name="osm_motor">Transporto priemonių parduotuvė</string>
+    <string name="osm_motor">Automobilių ir motociklų sportas</string>
     <string name="osm_kitesurfing">Jėgos aitvarai</string>
     <string name="osm_karting">Kartingai</string>
     <string name="osm_judo">Dziudo</string>
@@ -1336,7 +1336,7 @@ Ir toliau praneškite apie visas, net ir smulkias, problemas per pagrindinio men
     <string name="osm_furniture">Baldų parduotuvė</string>
     <string name="osm_candles">Žvakių parduotuvė</string>
     <string name="osm_hardware">Ūkinių prekių parduotuvė</string>
-    <string name="osm_gas">Degalinė</string>
+    <string name="osm_gas">Dujų balionų parduotuvė</string>
     <string name="osm_energy">Energetikos įmonė</string>
     <string name="osm_doityourself">Statybos ir remonto prekių parduotuvė</string>
     <string name="osm_bathroom_furnishing">Vonios kambario įrangos parduotuvė</string>
@@ -1399,7 +1399,7 @@ Ir toliau praneškite apie visas, net ir smulkias, problemas per pagrindinio men
     <string name="osm_chess">Šachmatų klubas</string>
     <string name="osm_canadian_football">Kanadietiškojo futbolo aikštė</string>
     <string name="osm_beachvolleyball">Paplūdimio tinklinio aikštelė</string>
-    <string name="osm_base">Veiklos bazė</string>
+    <string name="osm_base">Karinė bazė</string>
     <string name="osm_athletics">Lengvosios atletikos takas</string>
     <string name="osm_pawnbroker">Lombardas</string>
     <string name="osm_ticket">Bilietų kasa</string>
@@ -1442,14 +1442,14 @@ Ir toliau praneškite apie visas, net ir smulkias, problemas per pagrindinio men
     <string name="osm_electrician">Elektrikas</string>
     <string name="osm_dressmaker">Drabužių siuvykla</string>
     <string name="osm_caterer">Maitinimo paslaugos</string>
-    <string name="osm_terrace">Terasa</string>
+    <string name="osm_terrace">Sublokuoti namai</string>
     <string name="osm_toy_shop">Žaislų parduotuvė</string>
     <string name="osm_dive_centre">Nardymo centras</string>
     <string name="osm_swingerclub">Svingerių klubas</string>
     <string name="osm_doctors">Gydytojų kabinetas</string>
     <string name="osm_driving_school">Vairavimo mokykla</string>
     <string name="osm_free_flying">Laisvasis skraidymas</string>
-    <string name="osm_religion">Religinė vieta</string>
+    <string name="osm_religion">Religinė organizacija</string>
     <string name="osm_kiosk">Kioskas</string>
     <string name="osm_residential">Gyvenamasis rajonas</string>
     <string name="osm_food">Maisto prekybos vieta</string>
@@ -1497,7 +1497,7 @@ Ir toliau praneškite apie visas, net ir smulkias, problemas per pagrindinio men
     <string name="osm_information_tactile_model">Taktilinis maketas</string>
     <string name="osm_information_audioguide">Audiogidas</string>
     <string name="osm_alpine_hut">Kalnų namelis</string>
-    <string name="osm_plant">Pramonės įmonė</string>
+    <string name="osm_plant">Elektrinė</string>
     <string name="osm_insurance">Draudimo biuras</string>
     <string name="osm_airfield">Aerodromas</string>
     <string name="osm_water_tower">Vandens bokštas</string>

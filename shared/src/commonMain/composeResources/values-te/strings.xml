@@ -231,7 +231,7 @@
     <string name="osm_newsagent">వార్తాపత్రికల దుకాణం</string>
     <string name="osm_anime">అనిమే దుకాణం</string>
     <string name="osm_musical_instrument">సంగీత వాయిద్యాల దుకాణం</string>
-    <string name="osm_vacuum_cleaner">వాక్యూమ్ క్లీనర్ దుకాణం</string>
+    <string name="osm_vacuum_cleaner">వాక్యూమ్ క్లీనర్</string>
     <string name="osm_mobile_phone">మొబైల్ ఫోన్ దుకాణం</string>
     <string name="osm_carpet">కార్పెట్ దుకాణం</string>
     <string name="osm_trade">నిర్మాణ సామగ్రి దుకాణం</string>
@@ -248,8 +248,8 @@
     <string name="osm_substation">సబ్‌స్టేషన్</string>
     <string name="osm_travel_agent">ట్రావెల్ ఏజెంట్</string>
     <string name="osm_research">పరిశోధనా కేంద్రం</string>
-    <string name="osm_newspaper">వార్తాపత్రిక దుకాణం</string>
-    <string name="osm_ammunition">మందుగుండు సామగ్రి దుకాణం</string>
+    <string name="osm_newspaper">వార్తాపత్రిక కార్యాలయం</string>
+    <string name="osm_ammunition">మందుగుండు సామగ్రి గిడ్డంగి</string>
     <string name="osm_wildlife_hide">వన్యప్రాణుల పరిశీలన స్థలం</string>
     <string name="osm_watchmaker">గడియారాల మరమ్మతు దుకాణం</string>
     <string name="osm_tinsmith">తగరపు వస్తువుల దుకాణం</string>
@@ -511,7 +511,7 @@
     <string name="osm_rugby_union">రగ్బీ యూనియన్</string>
     <string name="osm_orienteering">ఓరియంటీరింగ్</string>
     <string name="osm_netball">నెట్‌బాల్</string>
-    <string name="osm_motor">మోటారు దుకాణం</string>
+    <string name="osm_motor">మోటార్‌స్పోర్ట్</string>
     <string name="osm_kitesurfing">కైట్‌సర్ఫింగ్</string>
     <string name="osm_karting">కార్టింగ్</string>
     <string name="osm_judo">జూడో</string>
@@ -540,7 +540,7 @@
     <string name="osm_furniture">ఫర్నిచర్ దుకాణం</string>
     <string name="osm_candles">కొవ్వొత్తుల దుకాణం</string>
     <string name="osm_hardware">హార్డ్‌వేర్ దుకాణం</string>
-    <string name="osm_gas">పెట్రోల్ బంక్</string>
+    <string name="osm_gas">గ్యాస్ సిలిండర్ల దుకాణం</string>
     <string name="osm_energy">ఇంధన సంస్థ</string>
     <string name="osm_doityourself">DIY దుకాణం</string>
     <string name="osm_bathroom_furnishing">బాత్రూమ్ వస్తువుల దుకాణం</string>
@@ -603,7 +603,7 @@
     <string name="osm_chess">చెస్ క్లబ్</string>
     <string name="osm_canadian_football">కెనడియన్ ఫుట్‌బాల్ మైదానం</string>
     <string name="osm_beachvolleyball">బీచ్ వాలీబాల్ కోర్టు</string>
-    <string name="osm_base">కార్యాచరణ స్థావరం</string>
+    <string name="osm_base">సైనిక స్థావరం</string>
     <string name="osm_athletics">అథ్లెటిక్స్ ట్రాక్</string>
     <string name="osm_pawnbroker">తాకట్టు దుకాణం</string>
     <string name="osm_ticket">టికెట్ కార్యాలయం</string>
@@ -646,14 +646,14 @@
     <string name="osm_electrician">విద్యుత్ పనివాడు</string>
     <string name="osm_dressmaker">దుస్తుల తయారీదారు</string>
     <string name="osm_caterer">క్యాటరింగ్ సేవ</string>
-    <string name="osm_terrace">టెర్రస్</string>
+    <string name="osm_terrace">వరుస ఇళ్లు</string>
     <string name="osm_toy_shop">బొమ్మల దుకాణం</string>
     <string name="osm_dive_centre">డైవింగ్ కేంద్రం</string>
     <string name="osm_swingerclub">స్వింగర్ క్లబ్</string>
     <string name="osm_doctors">వైద్యుల క్లినిక్</string>
     <string name="osm_driving_school">డ్రైవింగ్ పాఠశాల</string>
     <string name="osm_free_flying">ఫ్రీ ఫ్లయింగ్ ప్రాంతం</string>
-    <string name="osm_religion">మతం</string>
+    <string name="osm_religion">మత సంస్థ</string>
     <string name="osm_kiosk">కియోస్క్</string>
     <string name="osm_residential">నివాస ప్రాంతం</string>
     <string name="osm_food">ఆహార దుకాణం</string>
@@ -701,7 +701,7 @@
     <string name="osm_information_tactile_model">స్పర్శ నమూనా</string>
     <string name="osm_information_audioguide">ఆడియో గైడ్</string>
     <string name="osm_alpine_hut">పర్వత గుడిసె</string>
-    <string name="osm_plant">పారిశ్రామిక ప్లాంట్</string>
+    <string name="osm_plant">విద్యుత్ కేంద్రం</string>
     <string name="osm_insurance">బీమా కార్యాలయం</string>
     <string name="osm_airfield">విమానాశ్రయ మైదానం</string>
     <string name="osm_water_tower">నీటి టవర్</string>
@@ -1006,7 +1006,7 @@
     <string name="osm_information">సమాచారం</string>
     <string name="osm_fire_extinguisher">అగ్నిమాపక సిలిండర్</string>
     <string name="osm_defibrillator">డీఫిబ్రిలేటర్</string>
-    <string name="osm_guide">దిశా సూచిక</string>
+    <string name="osm_guide">టూర్ గైడ్ కార్యాలయం</string>
     <string name="osm_water">నీరు</string>
     <string name="osm_fire_hose">అగ్నిమాపక గొట్టం</string>
     <string name="osm_fire_flapper">అగ్నిని ఆర్పే పరికరం</string>

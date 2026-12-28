@@ -651,7 +651,7 @@ Vinsamlegast haltu áfram að láta okkur vita af öllum vandamálum, sama hvers
     <string name="osm_information">Upplýsingar</string>
     <string name="osm_fire_extinguisher">Slökkvitæki</string>
     <string name="osm_defibrillator">Rafhjartastuðtæki</string>
-    <string name="osm_guide">Leiðarmerki</string>
+    <string name="osm_guide">Skrifstofa leiðsögumanna</string>
     <string name="osm_water">Vatn</string>
     <string name="osm_fire_hose">Slökkvislanga</string>
     <string name="osm_fire_flapper">Slökkviklappa</string>
@@ -714,7 +714,7 @@ Vinsamlegast haltu áfram að láta okkur vita af öllum vandamálum, sama hvers
     <string name="osm_newsagent">Blaðabúð</string>
     <string name="osm_anime">Animeverslun</string>
     <string name="osm_musical_instrument">Hljóðfæraverslun</string>
-    <string name="osm_vacuum_cleaner">Ryksuguverslun</string>
+    <string name="osm_vacuum_cleaner">Ryksuga</string>
     <string name="osm_mobile_phone">Farsímaverslun</string>
     <string name="osm_carpet">Teppaverslun</string>
     <string name="osm_trade">Byggingavöruverslun</string>
@@ -731,8 +731,8 @@ Vinsamlegast haltu áfram að láta okkur vita af öllum vandamálum, sama hvers
     <string name="osm_substation">Rafdreifistöð</string>
     <string name="osm_travel_agent">Ferðaskrifstofa</string>
     <string name="osm_research">Rannsóknastöð</string>
-    <string name="osm_newspaper">Blaðasala</string>
-    <string name="osm_ammunition">Skotfæraverslun</string>
+    <string name="osm_newspaper">Ritstjórn dagblaðs</string>
+    <string name="osm_ammunition">Skotfærageymsla</string>
     <string name="osm_wildlife_hide">Dýraathugunarskýli</string>
     <string name="osm_watchmaker">Úrasmiðja</string>
     <string name="osm_tinsmith">Blikksmiðja</string>
@@ -994,7 +994,7 @@ Vinsamlegast haltu áfram að láta okkur vita af öllum vandamálum, sama hvers
     <string name="osm_rugby_union">Rugbývöllur</string>
     <string name="osm_orienteering">Rötunarsvæði</string>
     <string name="osm_netball">Netboltavöllur</string>
-    <string name="osm_motor">Ökutækjaverslun</string>
+    <string name="osm_motor">Akstursíþróttir</string>
     <string name="osm_kitesurfing">Flugdrekabrettasvæði</string>
     <string name="osm_karting">Gokartbraut</string>
     <string name="osm_judo">Júdó</string>
@@ -1023,7 +1023,7 @@ Vinsamlegast haltu áfram að láta okkur vita af öllum vandamálum, sama hvers
     <string name="osm_furniture">Húsgagnaverslun</string>
     <string name="osm_candles">Kertabúð</string>
     <string name="osm_hardware">Byggingarvöruverslun</string>
-    <string name="osm_gas">Bensínstöð</string>
+    <string name="osm_gas">Verslun með flöskugas</string>
     <string name="osm_energy">Orkufyrirtæki</string>
     <string name="osm_doityourself">Heimilis- og byggingarvöruverslun</string>
     <string name="osm_bathroom_furnishing">Baðherbergisverslun</string>
@@ -1086,7 +1086,7 @@ Vinsamlegast haltu áfram að láta okkur vita af öllum vandamálum, sama hvers
     <string name="osm_chess">Skákklúbbur</string>
     <string name="osm_canadian_football">Kanadískur fótboltavöllur</string>
     <string name="osm_beachvolleyball">Strandblakvöllur</string>
-    <string name="osm_base">Bækistöð</string>
+    <string name="osm_base">Herstöð</string>
     <string name="osm_athletics">Frjálsíþróttavöllur</string>
     <string name="osm_pawnbroker">Veðlánsbúð</string>
     <string name="osm_ticket">Miðasala</string>
@@ -1129,14 +1129,14 @@ Vinsamlegast haltu áfram að láta okkur vita af öllum vandamálum, sama hvers
     <string name="osm_electrician">Rafvirki</string>
     <string name="osm_dressmaker">Saumastofa</string>
     <string name="osm_caterer">Veitingafyrirtæki</string>
-    <string name="osm_terrace">Verönd</string>
+    <string name="osm_terrace">Raðhús</string>
     <string name="osm_toy_shop">Leikfangabúð</string>
     <string name="osm_dive_centre">Köfunarmiðstöð</string>
     <string name="osm_swingerclub">Swinger-klúbbur</string>
     <string name="osm_doctors">Læknastofa</string>
     <string name="osm_driving_school">Ökuskóli</string>
     <string name="osm_free_flying">Frjálst flug</string>
-    <string name="osm_religion">Trúarlegur staður</string>
+    <string name="osm_religion">Trúfélag</string>
     <string name="osm_kiosk">Söluturn</string>
     <string name="osm_residential">Íbúðarsvæði</string>
     <string name="osm_food">Matstaður</string>
@@ -1183,7 +1183,7 @@ Vinsamlegast haltu áfram að láta okkur vita af öllum vandamálum, sama hvers
     <string name="osm_information_tactile_model">Snertilíkan</string>
     <string name="osm_information_audioguide">Hljóðleiðsögn</string>
     <string name="osm_alpine_hut">Fjallaskáli</string>
-    <string name="osm_plant">Iðjuver</string>
+    <string name="osm_plant">Orkuver</string>
     <string name="osm_insurance">Tryggingaskrifstofa</string>
     <string name="osm_airfield">Flugvöllur</string>
     <string name="osm_water_tower">Vatnsturn</string>

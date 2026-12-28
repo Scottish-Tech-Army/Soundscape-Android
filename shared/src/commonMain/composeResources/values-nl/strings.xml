@@ -651,7 +651,7 @@ Meld eventuele problemen, hoe klein ook, via “Contact opnemen met ondersteunin
     <string name="osm_information">Informatie</string>
     <string name="osm_fire_extinguisher">Brandblusser</string>
     <string name="osm_defibrillator">AED</string>
-    <string name="osm_guide">Wegwijzer</string>
+    <string name="osm_guide">Gidsenkantoor</string>
     <string name="osm_water">Water</string>
     <string name="osm_fire_hose">Brandslang</string>
     <string name="osm_fire_flapper">Brandklopper</string>
@@ -714,7 +714,7 @@ Meld eventuele problemen, hoe klein ook, via “Contact opnemen met ondersteunin
     <string name="osm_newsagent">Krantenwinkel</string>
     <string name="osm_anime">Animewinkel</string>
     <string name="osm_musical_instrument">Muziekinstrumentenwinkel</string>
-    <string name="osm_vacuum_cleaner">Stofzuigerwinkel</string>
+    <string name="osm_vacuum_cleaner">Stofzuiger</string>
     <string name="osm_mobile_phone">Telefoonwinkel</string>
     <string name="osm_carpet">Tapijtwinkel</string>
     <string name="osm_trade">Bouwmaterialenhandel</string>
@@ -731,8 +731,8 @@ Meld eventuele problemen, hoe klein ook, via “Contact opnemen met ondersteunin
     <string name="osm_substation">Transformatorstation</string>
     <string name="osm_travel_agent">Reisbureau</string>
     <string name="osm_research">Onderzoeksfaciliteit</string>
-    <string name="osm_newspaper">Kiosk</string>
-    <string name="osm_ammunition">Munitiewinkel</string>
+    <string name="osm_newspaper">Krantenredactie</string>
+    <string name="osm_ammunition">Munitiedepot</string>
     <string name="osm_wildlife_hide">Observatiehut</string>
     <string name="osm_watchmaker">Horlogemaker</string>
     <string name="osm_tinsmith">Blikslagerij</string>
@@ -994,7 +994,7 @@ Meld eventuele problemen, hoe klein ook, via “Contact opnemen met ondersteunin
     <string name="osm_rugby_union">Rugbyveld</string>
     <string name="osm_orienteering">Oriëntatieterrein</string>
     <string name="osm_netball">Netbalveld</string>
-    <string name="osm_motor">Motorvoertuigenzaak</string>
+    <string name="osm_motor">Motorsport</string>
     <string name="osm_kitesurfing">Kitesurflocatie</string>
     <string name="osm_karting">Kartbaan</string>
     <string name="osm_judo">Judohal</string>
@@ -1023,7 +1023,7 @@ Meld eventuele problemen, hoe klein ook, via “Contact opnemen met ondersteunin
     <string name="osm_furniture">Meubelwinkel</string>
     <string name="osm_candles">Kaarsenwinkel</string>
     <string name="osm_hardware">IJzerwarenwinkel</string>
-    <string name="osm_gas">Tankstation</string>
+    <string name="osm_gas">Gasflessenwinkel</string>
     <string name="osm_energy">Energiebedrijf</string>
     <string name="osm_doityourself">Doe-het-zelfzaak</string>
     <string name="osm_bathroom_furnishing">Badkamerwinkel</string>
@@ -1086,7 +1086,7 @@ Meld eventuele problemen, hoe klein ook, via “Contact opnemen met ondersteunin
     <string name="osm_chess">Schaakclub</string>
     <string name="osm_canadian_football">Veld voor Canadees football</string>
     <string name="osm_beachvolleyball">Beachvolleybalveld</string>
-    <string name="osm_base">Operationele basis</string>
+    <string name="osm_base">Militaire basis</string>
     <string name="osm_athletics">Atletiekbaan</string>
     <string name="osm_pawnbroker">Pandjeshuis</string>
     <string name="osm_ticket">Kaartverkoop</string>
@@ -1129,14 +1129,14 @@ Meld eventuele problemen, hoe klein ook, via “Contact opnemen met ondersteunin
     <string name="osm_electrician">Elektricien</string>
     <string name="osm_dressmaker">Naaiatelier</string>
     <string name="osm_caterer">Cateraar</string>
-    <string name="osm_terrace">Terras</string>
+    <string name="osm_terrace">Rijtjeshuizen</string>
     <string name="osm_toy_shop">Speelgoedwinkel</string>
     <string name="osm_dive_centre">Duikcentrum</string>
     <string name="osm_swingerclub">Swingerclub</string>
     <string name="osm_doctors">Huisartsenpraktijk</string>
     <string name="osm_driving_school">Rijschool</string>
     <string name="osm_free_flying">Vrij vliegen</string>
-    <string name="osm_religion">Religieuze plek</string>
+    <string name="osm_religion">Religieuze organisatie</string>
     <string name="osm_kiosk">Kiosk</string>
     <string name="osm_residential">Woongebied</string>
     <string name="osm_food">Voedselwinkel</string>
@@ -1183,7 +1183,7 @@ Meld eventuele problemen, hoe klein ook, via “Contact opnemen met ondersteunin
     <string name="osm_information_tactile_model">Tactiele maquette</string>
     <string name="osm_information_audioguide">Audiogids</string>
     <string name="osm_alpine_hut">Alpenhut</string>
-    <string name="osm_plant">Fabriek</string>
+    <string name="osm_plant">Elektriciteitscentrale</string>
     <string name="osm_insurance">Verzekeringskantoor</string>
     <string name="osm_airfield">Vliegveld</string>
     <string name="osm_water_tower">Watertoren</string>

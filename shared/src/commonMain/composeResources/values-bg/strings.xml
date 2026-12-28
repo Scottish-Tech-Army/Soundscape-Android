@@ -503,7 +503,7 @@
     <string name="osm_information">Информация</string>
     <string name="osm_fire_extinguisher">Пожарогасител</string>
     <string name="osm_defibrillator">Дефибрилатор</string>
-    <string name="osm_guide">Пътепоказател</string>
+    <string name="osm_guide">Офис на екскурзоводи</string>
     <string name="osm_water">Водоем</string>
     <string name="osm_fire_hose">Пожарен маркуч</string>
     <string name="osm_fire_flapper">Уред за гасене на пожари</string>
@@ -566,7 +566,7 @@
     <string name="osm_newsagent">Павилион за вестници</string>
     <string name="osm_anime">Магазин за аниме</string>
     <string name="osm_musical_instrument">Магазин за музикални инструменти</string>
-    <string name="osm_vacuum_cleaner">Магазин за прахосмукачки</string>
+    <string name="osm_vacuum_cleaner">Прахосмукачка</string>
     <string name="osm_mobile_phone">Магазин за мобилни телефони</string>
     <string name="osm_carpet">Магазин за килими</string>
     <string name="osm_trade">Магазин за строителни материали</string>
@@ -583,8 +583,8 @@
     <string name="osm_substation">Трансформаторна подстанция</string>
     <string name="osm_travel_agent">Туристическа агенция</string>
     <string name="osm_research">Изследователски център</string>
-    <string name="osm_newspaper">Будка за вестници</string>
-    <string name="osm_ammunition">Магазин за боеприпаси</string>
+    <string name="osm_newspaper">Редакция на вестник</string>
+    <string name="osm_ammunition">Склад за боеприпаси</string>
     <string name="osm_wildlife_hide">Заслон за наблюдение на дивата природа</string>
     <string name="osm_watchmaker">Часовникарски магазин</string>
     <string name="osm_tinsmith">Тенекеджийска работилница</string>
@@ -846,7 +846,7 @@
     <string name="osm_rugby_union">Ръгби юнион</string>
     <string name="osm_orienteering">Ориентиране</string>
     <string name="osm_netball">Нетбол</string>
-    <string name="osm_motor">Автомагазин</string>
+    <string name="osm_motor">Моторни спортове</string>
     <string name="osm_kitesurfing">Кайтсърфинг</string>
     <string name="osm_karting">Картинг</string>
     <string name="osm_judo">Джудо</string>
@@ -875,7 +875,7 @@
     <string name="osm_furniture">Мебелен магазин</string>
     <string name="osm_candles">Магазин за свещи</string>
     <string name="osm_hardware">Железария</string>
-    <string name="osm_gas">Бензиностанция</string>
+    <string name="osm_gas">Магазин за газови бутилки</string>
     <string name="osm_energy">Енергийна компания</string>
     <string name="osm_doityourself">Магазин „Направи си сам“</string>
     <string name="osm_bathroom_furnishing">Магазин за санитарно оборудване</string>
@@ -938,7 +938,7 @@
     <string name="osm_chess">Клуб по шахмат</string>
     <string name="osm_canadian_football">Игрище за канадски футбол</string>
     <string name="osm_beachvolleyball">Игрище за плажен волейбол</string>
-    <string name="osm_base">Оперативна база</string>
+    <string name="osm_base">Военна база</string>
     <string name="osm_athletics">Лекоатлетическа писта</string>
     <string name="osm_pawnbroker">Заложна къща</string>
     <string name="osm_ticket">Билетна каса</string>
@@ -981,14 +981,14 @@
     <string name="osm_electrician">Електротехник</string>
     <string name="osm_dressmaker">Шивачка</string>
     <string name="osm_caterer">Кетъринг услуга</string>
-    <string name="osm_terrace">Тераса</string>
+    <string name="osm_terrace">Редови къщи</string>
     <string name="osm_toy_shop">Магазин за играчки</string>
     <string name="osm_dive_centre">Дайвинг център</string>
     <string name="osm_swingerclub">Суингър клуб</string>
     <string name="osm_doctors">Лекарски кабинет</string>
     <string name="osm_driving_school">Шофьорска школа</string>
     <string name="osm_free_flying">Свободен полет</string>
-    <string name="osm_religion">Религия</string>
+    <string name="osm_religion">Религиозна организация</string>
     <string name="osm_kiosk">Павилион</string>
     <string name="osm_residential">Жилищна зона</string>
     <string name="osm_food">Магазин за храна</string>
@@ -1036,7 +1036,7 @@
     <string name="osm_information_tactile_model">Тактилен макет</string>
     <string name="osm_information_audioguide">Аудиогид</string>
     <string name="osm_alpine_hut">Планинска хижа</string>
-    <string name="osm_plant">Завод</string>
+    <string name="osm_plant">Електроцентрала</string>
     <string name="osm_insurance">Застрахователен офис</string>
     <string name="osm_airfield">Летателно поле</string>
     <string name="osm_water_tower">Водна кула</string>

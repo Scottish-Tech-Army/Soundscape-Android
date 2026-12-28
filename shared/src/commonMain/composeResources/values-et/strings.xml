@@ -238,7 +238,7 @@
     <string name="osm_information">Teave</string>
     <string name="osm_fire_extinguisher">Tulekustuti</string>
     <string name="osm_defibrillator">Defibrillaator</string>
-    <string name="osm_guide">Suunaviit</string>
+    <string name="osm_guide">Giidibüroo</string>
     <string name="osm_water">Veekogu</string>
     <string name="osm_fire_hose">Tuletõrjevoolik</string>
     <string name="osm_fire_flapper">Tulelöök</string>
@@ -301,7 +301,7 @@
     <string name="osm_newsagent">Ajalehekiosk</string>
     <string name="osm_anime">Anime pood</string>
     <string name="osm_musical_instrument">Pillipood</string>
-    <string name="osm_vacuum_cleaner">Tolmuimejate pood</string>
+    <string name="osm_vacuum_cleaner">Tolmuimeja</string>
     <string name="osm_mobile_phone">Mobiiltelefonide pood</string>
     <string name="osm_carpet">Vaibapood</string>
     <string name="osm_trade">Ehitusmaterjalide kauplus</string>
@@ -318,8 +318,8 @@
     <string name="osm_substation">Alajaam</string>
     <string name="osm_travel_agent">Reisibüroo</string>
     <string name="osm_research">Uurimisasutus</string>
-    <string name="osm_newspaper">Ajalehepood</string>
-    <string name="osm_ammunition">Laskemoonapood</string>
+    <string name="osm_newspaper">Ajalehetoimetus</string>
+    <string name="osm_ammunition">Laskemoonaladu</string>
     <string name="osm_wildlife_hide">Loomavaatlusvarjualune</string>
     <string name="osm_watchmaker">Kellassepa töökoda</string>
     <string name="osm_tinsmith">Plekksepatöökoda</string>
@@ -725,7 +725,7 @@ Palun anna edaspidigi kõigist probleemidest teada, olgu need kui tahes väikese
     <string name="osm_chess">Maleklubi</string>
     <string name="osm_canadian_football">Kanada jalgpalliväljak</string>
     <string name="osm_beachvolleyball">Rannavõrkpalliväljak</string>
-    <string name="osm_base">Operatsioonibaas</string>
+    <string name="osm_base">Sõjaväebaas</string>
     <string name="osm_athletics">Kergejõustikuväljak</string>
     <string name="osm_pawnbroker">Pandimaja</string>
     <string name="osm_ticket">Piletikassa</string>
@@ -768,14 +768,14 @@ Palun anna edaspidigi kõigist probleemidest teada, olgu need kui tahes väikese
     <string name="osm_electrician">Elektrik</string>
     <string name="osm_dressmaker">Õmbleja</string>
     <string name="osm_caterer">Toitlustaja</string>
-    <string name="osm_terrace">Terrass</string>
+    <string name="osm_terrace">Ridamaja</string>
     <string name="osm_toy_shop">Mänguasjapood</string>
     <string name="osm_dive_centre">Sukelduskeskus</string>
     <string name="osm_swingerclub">Swingerklubi</string>
     <string name="osm_doctors">Perearstikeskus</string>
     <string name="osm_driving_school">Autokool</string>
     <string name="osm_free_flying">Vabalend</string>
-    <string name="osm_religion">Religioosne paik</string>
+    <string name="osm_religion">Usuorganisatsioon</string>
     <string name="osm_kiosk">Kiosk</string>
     <string name="osm_residential">Elamurajoon</string>
     <string name="osm_food">Toidukoht</string>
@@ -822,7 +822,7 @@ Palun anna edaspidigi kõigist probleemidest teada, olgu need kui tahes väikese
     <string name="osm_information_tactile_model">Taktiilne makett</string>
     <string name="osm_information_audioguide">Audiogiid</string>
     <string name="osm_alpine_hut">Mägionn</string>
-    <string name="osm_plant">Tehas</string>
+    <string name="osm_plant">Elektrijaam</string>
     <string name="osm_insurance">Kindlustusbüroo</string>
     <string name="osm_airfield">Lennuväli</string>
     <string name="osm_water_tower">Veetorn</string>
@@ -965,7 +965,7 @@ Palun anna edaspidigi kõigist probleemidest teada, olgu need kui tahes väikese
     <string name="osm_rugby_union">Ragbi</string>
     <string name="osm_orienteering">Orienteerumine</string>
     <string name="osm_netball">Netball</string>
-    <string name="osm_motor">Mootorsõidukite pood</string>
+    <string name="osm_motor">Motosport</string>
     <string name="osm_kitesurfing">Lohesurf</string>
     <string name="osm_karting">Kardisõit</string>
     <string name="osm_judo">Judo</string>
@@ -994,7 +994,7 @@ Palun anna edaspidigi kõigist probleemidest teada, olgu need kui tahes väikese
     <string name="osm_furniture">Mööblipood</string>
     <string name="osm_candles">Küünlapood</string>
     <string name="osm_hardware">Rauapood</string>
-    <string name="osm_gas">Tankla</string>
+    <string name="osm_gas">Balloonigaasi kauplus</string>
     <string name="osm_energy">Energiaettevõte</string>
     <string name="osm_doityourself">Ehituspood</string>
     <string name="osm_bathroom_furnishing">Vannitoapood</string>

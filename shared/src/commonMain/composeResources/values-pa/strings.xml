@@ -934,7 +934,7 @@
     <string name="osm_information">ਜਾਣਕਾਰੀ</string>
     <string name="osm_fire_extinguisher">ਅੱਗ ਬੁਝਾਊ ਯੰਤਰ</string>
     <string name="osm_defibrillator">ਡੀਫ਼ਿਬ੍ਰਿਲੇਟਰ</string>
-    <string name="osm_guide">ਰਾਹ ਦੱਸਣ ਵਾਲਾ ਖੰਭਾ</string>
+    <string name="osm_guide">ਟੂਰ ਗਾਈਡ ਦਫ਼ਤਰ</string>
     <string name="osm_water">ਪਾਣੀ</string>
     <string name="osm_fire_hose">ਅੱਗ ਬੁਝਾਉਣ ਵਾਲੀ ਪਾਈਪ</string>
     <string name="osm_fire_flapper">ਅੱਗ ਬੁਝਾਉਣ ਵਾਲਾ ਫਲੈਪਰ</string>
@@ -997,7 +997,7 @@
     <string name="osm_newsagent">ਅਖ਼ਬਾਰਾਂ ਦੀ ਦੁਕਾਨ</string>
     <string name="osm_anime">ਐਨੀਮੇ ਦੀ ਦੁਕਾਨ</string>
     <string name="osm_musical_instrument">ਸਾਜ਼ਾਂ ਦੀ ਦੁਕਾਨ</string>
-    <string name="osm_vacuum_cleaner">ਵੈਕਿਊਮ ਕਲੀਨਰ ਦੀ ਦੁਕਾਨ</string>
+    <string name="osm_vacuum_cleaner">ਵੈਕਿਊਮ ਕਲੀਨਰ</string>
     <string name="osm_mobile_phone">ਮੋਬਾਈਲ ਫ਼ੋਨ ਦੀ ਦੁਕਾਨ</string>
     <string name="osm_carpet">ਕਾਲੀਨਾਂ ਦੀ ਦੁਕਾਨ</string>
     <string name="osm_trade">ਉਸਾਰੀ ਸਮਾਨ ਦੀ ਦੁਕਾਨ</string>
@@ -1014,8 +1014,8 @@
     <string name="osm_substation">ਸਬ-ਸਟੇਸ਼ਨ</string>
     <string name="osm_travel_agent">ਟ੍ਰੈਵਲ ਏਜੰਟ</string>
     <string name="osm_research">ਖੋਜ ਕੇਂਦਰ</string>
-    <string name="osm_newspaper">ਅਖ਼ਬਾਰ ਦੀ ਦੁਕਾਨ</string>
-    <string name="osm_ammunition">ਗੋਲਾ-ਬਾਰੂਦ ਦੀ ਦੁਕਾਨ</string>
+    <string name="osm_newspaper">ਅਖ਼ਬਾਰ ਦਾ ਦਫ਼ਤਰ</string>
+    <string name="osm_ammunition">ਗੋਲਾ-ਬਾਰੂਦ ਦਾ ਭੰਡਾਰ</string>
     <string name="osm_wildlife_hide">ਜੰਗਲੀ ਜੀਵ ਦੇਖਣ ਦੀ ਓਟ</string>
     <string name="osm_watchmaker">ਘੜੀਸਾਜ਼ ਦੀ ਦੁਕਾਨ</string>
     <string name="osm_tinsmith">ਕਲੀਗਰ ਦੀ ਦੁਕਾਨ</string>
@@ -1277,7 +1277,7 @@
     <string name="osm_rugby_union">ਰਗਬੀ ਯੂਨੀਅਨ</string>
     <string name="osm_orienteering">ਓਰੀਐਂਟੀਅਰਿੰਗ</string>
     <string name="osm_netball">ਨੈੱਟਬਾਲ</string>
-    <string name="osm_motor">ਮੋਟਰ ਦੀ ਦੁਕਾਨ</string>
+    <string name="osm_motor">ਮੋਟਰਸਪੋਰਟ</string>
     <string name="osm_kitesurfing">ਕਾਈਟਸਰਫ਼ਿੰਗ</string>
     <string name="osm_karting">ਕਾਰਟਿੰਗ</string>
     <string name="osm_judo">ਜੂਡੋ</string>
@@ -1306,7 +1306,7 @@
     <string name="osm_furniture">ਫ਼ਰਨੀਚਰ ਦੀ ਦੁਕਾਨ</string>
     <string name="osm_candles">ਮੋਮਬੱਤੀਆਂ ਦੀ ਦੁਕਾਨ</string>
     <string name="osm_hardware">ਹਾਰਡਵੇਅਰ ਦੀ ਦੁਕਾਨ</string>
-    <string name="osm_gas">ਪੈਟਰੋਲ ਪੰਪ</string>
+    <string name="osm_gas">ਗੈਸ ਸਿਲੰਡਰ ਦੀ ਦੁਕਾਨ</string>
     <string name="osm_energy">ਊਰਜਾ ਕੰਪਨੀ</string>
     <string name="osm_doityourself">DIY ਦੀ ਦੁਕਾਨ</string>
     <string name="osm_bathroom_furnishing">ਬਾਥਰੂਮ ਸਮਾਨ ਦੀ ਦੁਕਾਨ</string>
@@ -1369,7 +1369,7 @@
     <string name="osm_chess">ਸ਼ਤਰੰਜ ਕਲੱਬ</string>
     <string name="osm_canadian_football">ਕੈਨੇਡੀਅਨ ਫੁੱਟਬਾਲ ਮੈਦਾਨ</string>
     <string name="osm_beachvolleyball">ਬੀਚ ਵਾਲੀਬਾਲ ਕੋਰਟ</string>
-    <string name="osm_base">ਸੰਚਾਲਨ ਅੱਡਾ</string>
+    <string name="osm_base">ਫ਼ੌਜੀ ਅੱਡਾ</string>
     <string name="osm_athletics">ਅਥਲੈਟਿਕਸ ਟਰੈਕ</string>
     <string name="osm_pawnbroker">ਗਹਿਣੇ ਰੱਖਣ ਵਾਲੀ ਦੁਕਾਨ</string>
     <string name="osm_ticket">ਟਿਕਟ ਘਰ</string>
@@ -1419,7 +1419,7 @@
     <string name="osm_doctors">ਡਾਕਟਰ</string>
     <string name="osm_driving_school">ਡਰਾਈਵਿੰਗ ਸਕੂਲ</string>
     <string name="osm_free_flying">ਮੁਕਤ ਉਡਾਣ</string>
-    <string name="osm_religion">ਧਰਮ</string>
+    <string name="osm_religion">ਧਾਰਮਿਕ ਸੰਸਥਾ</string>
     <string name="osm_kiosk">ਖੋਖਾ</string>
     <string name="osm_residential">ਰਿਹਾਇਸ਼ੀ ਖੇਤਰ</string>
     <string name="osm_food">ਖਾਣ-ਪੀਣ ਦੀ ਦੁਕਾਨ</string>
@@ -1467,7 +1467,7 @@
     <string name="osm_information_tactile_model">ਛੋਹ ਵਾਲਾ ਮਾਡਲ</string>
     <string name="osm_information_audioguide">ਆਡੀਓ ਗਾਈਡ</string>
     <string name="osm_alpine_hut">ਪਹਾੜੀ ਆਸਰਾ</string>
-    <string name="osm_plant">ਉਦਯੋਗਿਕ ਪਲਾਂਟ</string>
+    <string name="osm_plant">ਬਿਜਲੀ ਘਰ</string>
     <string name="osm_insurance">ਬੀਮਾ ਦਫ਼ਤਰ</string>
     <string name="osm_airfield">ਹਵਾਈ ਪੱਟੀ</string>
     <string name="osm_water_tower">ਪਾਣੀ ਦੀ ਟੈਂਕੀ</string>
