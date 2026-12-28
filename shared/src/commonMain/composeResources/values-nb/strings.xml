@@ -651,7 +651,7 @@ Fortsett gjerne å rapportere eventuelle problemer, uansett hvor små de er, via
     <string name="osm_information">Informasjon</string>
     <string name="osm_fire_extinguisher">Brannslukker</string>
     <string name="osm_defibrillator">Hjertestarter</string>
-    <string name="osm_guide">Retningsskilt</string>
+    <string name="osm_guide">Turguidekontor</string>
     <string name="osm_water">Vann</string>
     <string name="osm_fire_hose">Brannslange</string>
     <string name="osm_fire_flapper">Håndredskap for å slukke små branner</string>
@@ -714,7 +714,7 @@ Fortsett gjerne å rapportere eventuelle problemer, uansett hvor små de er, via
     <string name="osm_newsagent">Kiosk</string>
     <string name="osm_anime">Animebutikk</string>
     <string name="osm_musical_instrument">Musikkinstrumentbutikk</string>
-    <string name="osm_vacuum_cleaner">Støvsugerbutikk</string>
+    <string name="osm_vacuum_cleaner">Støvsuger</string>
     <string name="osm_mobile_phone">Mobilbutikk</string>
     <string name="osm_carpet">Teppebutikk</string>
     <string name="osm_trade">Byggevarehandel</string>
@@ -731,8 +731,8 @@ Fortsett gjerne å rapportere eventuelle problemer, uansett hvor små de er, via
     <string name="osm_substation">Transformatorstasjon</string>
     <string name="osm_travel_agent">Reisebyrå</string>
     <string name="osm_research">Forskningsanlegg</string>
-    <string name="osm_newspaper">Aviskiosk</string>
-    <string name="osm_ammunition">Ammunisjonsbutikk</string>
+    <string name="osm_newspaper">Avisredaksjon</string>
+    <string name="osm_ammunition">Ammunisjonslager</string>
     <string name="osm_wildlife_hide">Viltobservasjonsskjul</string>
     <string name="osm_watchmaker">Urmaker</string>
     <string name="osm_tinsmith">Blikkenslagerverksted</string>
@@ -994,7 +994,7 @@ Fortsett gjerne å rapportere eventuelle problemer, uansett hvor små de er, via
     <string name="osm_rugby_union">Rugby union-bane</string>
     <string name="osm_orienteering">Orientering</string>
     <string name="osm_netball">Netballbane</string>
-    <string name="osm_motor">Motorbutikk</string>
+    <string name="osm_motor">Motorsport</string>
     <string name="osm_kitesurfing">Kitesurfing</string>
     <string name="osm_karting">Gokartbane</string>
     <string name="osm_judo">Judohall</string>
@@ -1023,7 +1023,7 @@ Fortsett gjerne å rapportere eventuelle problemer, uansett hvor små de er, via
     <string name="osm_furniture">Møbelbutikk</string>
     <string name="osm_candles">Lysbutikk</string>
     <string name="osm_hardware">Jernvarehandel</string>
-    <string name="osm_gas">Bensinstasjon</string>
+    <string name="osm_gas">Gassflaskebutikk</string>
     <string name="osm_energy">Energiselskap</string>
     <string name="osm_doityourself">Gjør-det-selv-butikk</string>
     <string name="osm_bathroom_furnishing">Baderomsbutikk</string>
@@ -1086,7 +1086,7 @@ Fortsett gjerne å rapportere eventuelle problemer, uansett hvor små de er, via
     <string name="osm_chess">Sjakkklubb</string>
     <string name="osm_canadian_football">Kanadisk fotballbane</string>
     <string name="osm_beachvolleyball">Sandvolleyballbane</string>
-    <string name="osm_base">Operasjonsbase</string>
+    <string name="osm_base">Militærbase</string>
     <string name="osm_athletics">Friidrettsbane</string>
     <string name="osm_pawnbroker">Pantelånerforretning</string>
     <string name="osm_ticket">Billettkontor</string>
@@ -1129,14 +1129,14 @@ Fortsett gjerne å rapportere eventuelle problemer, uansett hvor små de er, via
     <string name="osm_electrician">Elektriker</string>
     <string name="osm_dressmaker">Syerske</string>
     <string name="osm_caterer">Cateringtjeneste</string>
-    <string name="osm_terrace">Terrasse</string>
+    <string name="osm_terrace">Rekkehus</string>
     <string name="osm_toy_shop">Leketøysbutikk</string>
     <string name="osm_dive_centre">Dykkersenter</string>
     <string name="osm_swingerclub">Swingerklubb</string>
     <string name="osm_doctors">Legekontor</string>
     <string name="osm_driving_school">Kjøreskole</string>
     <string name="osm_free_flying">Friflyging</string>
-    <string name="osm_religion">Religiøst sted</string>
+    <string name="osm_religion">Religiøs organisasjon</string>
     <string name="osm_kiosk">Kiosk</string>
     <string name="osm_residential">Boligområde</string>
     <string name="osm_food">Matutsalg</string>
@@ -1183,7 +1183,7 @@ Fortsett gjerne å rapportere eventuelle problemer, uansett hvor små de er, via
     <string name="osm_information_tactile_model">Taktil modell</string>
     <string name="osm_information_audioguide">Lydguide</string>
     <string name="osm_alpine_hut">Fjellhytte</string>
-    <string name="osm_plant">Industrianlegg</string>
+    <string name="osm_plant">Kraftverk</string>
     <string name="osm_insurance">Forsikringskontor</string>
     <string name="osm_airfield">Flyfelt</string>
     <string name="osm_water_tower">Vanntårn</string>

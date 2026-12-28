@@ -159,7 +159,7 @@
     <string name="osm_information">信息点</string>
     <string name="osm_fire_extinguisher">灭火器</string>
     <string name="osm_defibrillator">除颤器</string>
-    <string name="osm_guide">指路牌</string>
+    <string name="osm_guide">导游办公室</string>
     <string name="osm_water">水域</string>
     <string name="osm_fire_hose">消防水带</string>
     <string name="osm_fire_flapper">灭火拍</string>
@@ -222,7 +222,7 @@
     <string name="osm_newsagent">报刊店</string>
     <string name="osm_anime">动漫店</string>
     <string name="osm_musical_instrument">乐器店</string>
-    <string name="osm_vacuum_cleaner">吸尘器店</string>
+    <string name="osm_vacuum_cleaner">吸尘器</string>
     <string name="osm_mobile_phone">手机店</string>
     <string name="osm_carpet">地毯店</string>
     <string name="osm_trade">建材店</string>
@@ -239,8 +239,8 @@
     <string name="osm_substation">变电站</string>
     <string name="osm_travel_agent">旅行社</string>
     <string name="osm_research">研究机构</string>
-    <string name="osm_newspaper">报刊店</string>
-    <string name="osm_ammunition">弹药店</string>
+    <string name="osm_newspaper">报社</string>
+    <string name="osm_ammunition">弹药库</string>
     <string name="osm_wildlife_hide">野生动物观察棚</string>
     <string name="osm_watchmaker">钟表店</string>
     <string name="osm_tinsmith">白铁铺</string>
@@ -502,7 +502,7 @@
     <string name="osm_rugby_union">橄榄球场</string>
     <string name="osm_orienteering">定向越野</string>
     <string name="osm_netball">无挡板篮球场</string>
-    <string name="osm_motor">汽车商店</string>
+    <string name="osm_motor">赛车运动</string>
     <string name="osm_kitesurfing">风筝冲浪</string>
     <string name="osm_karting">卡丁车赛道</string>
     <string name="osm_judo">柔道馆</string>
@@ -531,7 +531,7 @@
     <string name="osm_furniture">家具店</string>
     <string name="osm_candles">蜡烛店</string>
     <string name="osm_hardware">五金店</string>
-    <string name="osm_gas">加油站</string>
+    <string name="osm_gas">瓶装燃气店</string>
     <string name="osm_energy">能源公司</string>
     <string name="osm_doityourself">DIY建材店</string>
     <string name="osm_bathroom_furnishing">卫浴店</string>
@@ -594,7 +594,7 @@
     <string name="osm_chess">国际象棋俱乐部</string>
     <string name="osm_canadian_football">加拿大式橄榄球场</string>
     <string name="osm_beachvolleyball">沙滩排球场</string>
-    <string name="osm_base">作业基地</string>
+    <string name="osm_base">军事基地</string>
     <string name="osm_athletics">田径场</string>
     <string name="osm_pawnbroker">典当行</string>
     <string name="osm_ticket">售票处</string>
@@ -637,14 +637,14 @@
     <string name="osm_electrician">电工</string>
     <string name="osm_dressmaker">裁缝</string>
     <string name="osm_caterer">餐饮服务</string>
-    <string name="osm_terrace">露台</string>
+    <string name="osm_terrace">联排住宅</string>
     <string name="osm_toy_shop">玩具店</string>
     <string name="osm_dive_centre">潜水中心</string>
     <string name="osm_swingerclub">换妻俱乐部</string>
     <string name="osm_doctors">诊所</string>
     <string name="osm_driving_school">驾校</string>
     <string name="osm_free_flying">自由飞行区</string>
-    <string name="osm_religion">宗教场所</string>
+    <string name="osm_religion">宗教团体</string>
     <string name="osm_kiosk">售货亭</string>
     <string name="osm_residential">住宅区</string>
     <string name="osm_food">食品店</string>
@@ -691,7 +691,7 @@
     <string name="osm_information_tactile_model">触觉模型</string>
     <string name="osm_information_audioguide">语音导览</string>
     <string name="osm_alpine_hut">高山木屋</string>
-    <string name="osm_plant">工业厂房</string>
+    <string name="osm_plant">发电厂</string>
     <string name="osm_insurance">保险公司</string>
     <string name="osm_airfield">飞机场</string>
     <string name="osm_water_tower">水塔</string>

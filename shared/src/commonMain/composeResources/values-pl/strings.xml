@@ -659,7 +659,7 @@ Prosimy o dalsze zgłaszanie wszelkich problemów, nawet najmniejszych, za pomoc
     <string name="osm_information">Informacja</string>
     <string name="osm_fire_extinguisher">Gaśnica</string>
     <string name="osm_defibrillator">Defibrylator</string>
-    <string name="osm_guide">Drogowskaz</string>
+    <string name="osm_guide">Biuro przewodników</string>
     <string name="osm_water">Akwen</string>
     <string name="osm_fire_hose">Wąż przeciwpożarowy</string>
     <string name="osm_fire_flapper">Narzędzie do tłumienia ognia</string>
@@ -722,7 +722,7 @@ Prosimy o dalsze zgłaszanie wszelkich problemów, nawet najmniejszych, za pomoc
     <string name="osm_newsagent">Kiosk z prasą</string>
     <string name="osm_anime">Sklep z anime</string>
     <string name="osm_musical_instrument">Sklep z instrumentami muzycznymi</string>
-    <string name="osm_vacuum_cleaner">Sklep z odkurzaczami</string>
+    <string name="osm_vacuum_cleaner">Odkurzacz</string>
     <string name="osm_mobile_phone">Sklep z telefonami komórkowymi</string>
     <string name="osm_carpet">Sklep z dywanami</string>
     <string name="osm_trade">Hurtownia budowlana</string>
@@ -739,8 +739,8 @@ Prosimy o dalsze zgłaszanie wszelkich problemów, nawet najmniejszych, za pomoc
     <string name="osm_substation">Stacja transformatorowa</string>
     <string name="osm_travel_agent">Biuro podróży</string>
     <string name="osm_research">Ośrodek badawczy</string>
-    <string name="osm_newspaper">Sklep z prasą</string>
-    <string name="osm_ammunition">Sklep z amunicją</string>
+    <string name="osm_newspaper">Redakcja gazety</string>
+    <string name="osm_ammunition">Skład amunicji</string>
     <string name="osm_wildlife_hide">Szałas do obserwacji przyrody</string>
     <string name="osm_watchmaker">Sklep zegarmistrzowski</string>
     <string name="osm_tinsmith">Warsztat blacharski</string>
@@ -1002,7 +1002,7 @@ Prosimy o dalsze zgłaszanie wszelkich problemów, nawet najmniejszych, za pomoc
     <string name="osm_rugby_union">Boisko do rugby</string>
     <string name="osm_orienteering">Teren do biegu na orientację</string>
     <string name="osm_netball">Boisko do netballa</string>
-    <string name="osm_motor">Sklep motoryzacyjny</string>
+    <string name="osm_motor">Sporty motorowe</string>
     <string name="osm_kitesurfing">Miejsce do kitesurfingu</string>
     <string name="osm_karting">Tor kartingowy</string>
     <string name="osm_judo">Sala do judo</string>
@@ -1031,7 +1031,7 @@ Prosimy o dalsze zgłaszanie wszelkich problemów, nawet najmniejszych, za pomoc
     <string name="osm_furniture">Sklep meblowy</string>
     <string name="osm_candles">Sklep ze świecami</string>
     <string name="osm_hardware">Sklep z narzędziami</string>
-    <string name="osm_gas">Stacja paliw</string>
+    <string name="osm_gas">Sklep z butlami gazowymi</string>
     <string name="osm_energy">Firma energetyczna</string>
     <string name="osm_doityourself">Sklep dla majsterkowiczów</string>
     <string name="osm_bathroom_furnishing">Sklep z wyposażeniem łazienki</string>
@@ -1094,7 +1094,7 @@ Prosimy o dalsze zgłaszanie wszelkich problemów, nawet najmniejszych, za pomoc
     <string name="osm_chess">Klub szachowy</string>
     <string name="osm_canadian_football">Boisko do futbolu kanadyjskiego</string>
     <string name="osm_beachvolleyball">Boisko do siatkówki plażowej</string>
-    <string name="osm_base">Baza operacyjna</string>
+    <string name="osm_base">Baza wojskowa</string>
     <string name="osm_athletics">Bieżnia lekkoatletyczna</string>
     <string name="osm_pawnbroker">Lombard</string>
     <string name="osm_ticket">Kasa biletowa</string>
@@ -1137,14 +1137,14 @@ Prosimy o dalsze zgłaszanie wszelkich problemów, nawet najmniejszych, za pomoc
     <string name="osm_electrician">Elektryk</string>
     <string name="osm_dressmaker">Pracownia krawiecka</string>
     <string name="osm_caterer">Firma cateringowa</string>
-    <string name="osm_terrace">Taras</string>
+    <string name="osm_terrace">Domy szeregowe</string>
     <string name="osm_toy_shop">Sklep z zabawkami</string>
     <string name="osm_dive_centre">Centrum nurkowe</string>
     <string name="osm_swingerclub">Klub swingersów</string>
     <string name="osm_doctors">Przychodnia lekarska</string>
     <string name="osm_driving_school">Szkoła nauki jazdy</string>
     <string name="osm_free_flying">Loty swobodne</string>
-    <string name="osm_religion">Obiekt religijny</string>
+    <string name="osm_religion">Organizacja religijna</string>
     <string name="osm_kiosk">Kiosk</string>
     <string name="osm_residential">Obszar mieszkaniowy</string>
     <string name="osm_food">Punkt z żywnością</string>
@@ -1191,7 +1191,7 @@ Prosimy o dalsze zgłaszanie wszelkich problemów, nawet najmniejszych, za pomoc
     <string name="osm_information_tactile_model">Makieta dotykowa</string>
     <string name="osm_information_audioguide">Audioprzewodnik</string>
     <string name="osm_alpine_hut">Schronisko alpejskie</string>
-    <string name="osm_plant">Zakład przemysłowy</string>
+    <string name="osm_plant">Elektrownia</string>
     <string name="osm_insurance">Biuro ubezpieczeń</string>
     <string name="osm_airfield">Lądowisko</string>
     <string name="osm_water_tower">Wieża ciśnień</string>

@@ -46,7 +46,7 @@
     <string name="osm_newsagent">Újságos</string>
     <string name="osm_anime">Animebolt</string>
     <string name="osm_musical_instrument">Hangszerbolt</string>
-    <string name="osm_vacuum_cleaner">Porszívóbolt</string>
+    <string name="osm_vacuum_cleaner">Porszívó</string>
     <string name="osm_mobile_phone">Mobiltelefon-bolt</string>
     <string name="osm_carpet">Szőnyegbolt</string>
     <string name="osm_trade">Építőanyag-kereskedés</string>
@@ -63,8 +63,8 @@
     <string name="osm_substation">Elektromos alállomás</string>
     <string name="osm_travel_agent">Utazási iroda</string>
     <string name="osm_research">Kutatóintézet</string>
-    <string name="osm_newspaper">Hírlapárus</string>
-    <string name="osm_ammunition">Lőszerbolt</string>
+    <string name="osm_newspaper">Újságszerkesztőség</string>
+    <string name="osm_ammunition">Lőszerraktár</string>
     <string name="osm_wildlife_hide">Vadmegfigyelő les</string>
     <string name="osm_watchmaker">Órás</string>
     <string name="osm_tinsmith">Bádogos</string>
@@ -326,7 +326,7 @@
     <string name="osm_rugby_union">Tizenötös rögbi</string>
     <string name="osm_orienteering">Tájékozódási futás</string>
     <string name="osm_netball">Netball</string>
-    <string name="osm_motor">Gépjárműbolt</string>
+    <string name="osm_motor">Autó-motorsport</string>
     <string name="osm_kitesurfing">Kitesurf</string>
     <string name="osm_karting">Gokartozás</string>
     <string name="osm_judo">Cselgáncs</string>
@@ -355,7 +355,7 @@
     <string name="osm_furniture">Bútorbolt</string>
     <string name="osm_candles">Gyertyabolt</string>
     <string name="osm_hardware">Vasárubolt</string>
-    <string name="osm_gas">Benzinkút</string>
+    <string name="osm_gas">Palackozottgáz-bolt</string>
     <string name="osm_energy">Energiaszolgáltató</string>
     <string name="osm_doityourself">Barkácsbolt</string>
     <string name="osm_bathroom_furnishing">Fürdőszoba-felszerelési bolt</string>
@@ -418,7 +418,7 @@
     <string name="osm_chess">Sakkklub</string>
     <string name="osm_canadian_football">Kanadai futballpálya</string>
     <string name="osm_beachvolleyball">Strandröplabdapálya</string>
-    <string name="osm_base">Műveleti bázis</string>
+    <string name="osm_base">Katonai támaszpont</string>
     <string name="osm_athletics">Atlétikai pálya</string>
     <string name="osm_pawnbroker">Zálogház</string>
     <string name="osm_ticket">Jegyiroda</string>
@@ -461,14 +461,14 @@
     <string name="osm_electrician">Villanyszerelő</string>
     <string name="osm_dressmaker">Varrónő</string>
     <string name="osm_caterer">Étkeztetési szolgáltató</string>
-    <string name="osm_terrace">Terasz</string>
+    <string name="osm_terrace">Sorházak</string>
     <string name="osm_toy_shop">Játékbolt</string>
     <string name="osm_dive_centre">Búvárközpont</string>
     <string name="osm_swingerclub">Swinger klub</string>
     <string name="osm_doctors">Orvosi rendelő</string>
     <string name="osm_driving_school">Autósiskola</string>
     <string name="osm_free_flying">Szabadrepülés</string>
-    <string name="osm_religion">Vallási hely</string>
+    <string name="osm_religion">Vallási szervezet</string>
     <string name="osm_kiosk">Kioszk</string>
     <string name="osm_residential">Lakóterület</string>
     <string name="osm_food">Élelmiszerüzlet</string>
@@ -516,7 +516,7 @@
     <string name="osm_information_tactile_model">Tapintható makett</string>
     <string name="osm_information_audioguide">Hangos ismertető</string>
     <string name="osm_alpine_hut">Menedékház</string>
-    <string name="osm_plant">Gyár</string>
+    <string name="osm_plant">Erőmű</string>
     <string name="osm_insurance">Biztosító iroda</string>
     <string name="osm_airfield">Kisrepülőtér</string>
     <string name="osm_water_tower">Víztorony</string>
@@ -1620,7 +1620,7 @@ Kérjük, továbbra is jelezze nekünk a felmerülő problémákat, bármilyen k
     <string name="osm_information">Információ</string>
     <string name="osm_fire_extinguisher">Tűzoltó készülék</string>
     <string name="osm_defibrillator">Defibrillátor</string>
-    <string name="osm_guide">Útjelző oszlop</string>
+    <string name="osm_guide">Idegenvezetői iroda</string>
     <string name="osm_water">Vízfelület</string>
     <string name="osm_fire_hose">Tűzoltótömlő</string>
     <string name="osm_fire_flapper">Tűzcsapó</string>

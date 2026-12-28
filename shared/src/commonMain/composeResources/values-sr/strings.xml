@@ -46,7 +46,7 @@
     <string name="osm_newsagent">Трафика</string>
     <string name="osm_anime">Продавница анимеа</string>
     <string name="osm_musical_instrument">Продавница музичких инструмената</string>
-    <string name="osm_vacuum_cleaner">Продавница усисивача</string>
+    <string name="osm_vacuum_cleaner">Усисивач</string>
     <string name="osm_mobile_phone">Продавница мобилних телефона</string>
     <string name="osm_carpet">Продавница тепиха</string>
     <string name="osm_trade">Продавница грађевинског материјала</string>
@@ -63,8 +63,8 @@
     <string name="osm_substation">Трафостаница</string>
     <string name="osm_travel_agent">Туристичка агенција</string>
     <string name="osm_research">Истраживачки центар</string>
-    <string name="osm_newspaper">Киоск за новине</string>
-    <string name="osm_ammunition">Продавница муниције</string>
+    <string name="osm_newspaper">Редакција новина</string>
+    <string name="osm_ammunition">Складиште муниције</string>
     <string name="osm_wildlife_hide">Заклон за посматрање дивљих животиња</string>
     <string name="osm_watchmaker">Часовничарска радња</string>
     <string name="osm_tinsmith">Лимарска радња</string>
@@ -326,7 +326,7 @@
     <string name="osm_rugby_union">Рагби јунион</string>
     <string name="osm_orienteering">Оријентиринг</string>
     <string name="osm_netball">Нетбол</string>
-    <string name="osm_motor">Продавница моторних возила</string>
+    <string name="osm_motor">Мото-спорт</string>
     <string name="osm_kitesurfing">Кајтсерфинг</string>
     <string name="osm_karting">Картинг</string>
     <string name="osm_judo">Џудо</string>
@@ -355,7 +355,7 @@
     <string name="osm_furniture">Продавница намештаја</string>
     <string name="osm_candles">Продавница свећа</string>
     <string name="osm_hardware">Гвожђара</string>
-    <string name="osm_gas">Бензинска пумпа</string>
+    <string name="osm_gas">Продавница гаса у боцама</string>
     <string name="osm_energy">Енергетска компанија</string>
     <string name="osm_doityourself">Продавница за мајсторе</string>
     <string name="osm_bathroom_furnishing">Продавница купатилске опреме</string>
@@ -864,7 +864,7 @@
     <string name="osm_chess">Шаховски клуб</string>
     <string name="osm_canadian_football">Терен за канадски фудбал</string>
     <string name="osm_beachvolleyball">Терен за одбојку на песку</string>
-    <string name="osm_base">Оперативна база</string>
+    <string name="osm_base">Војна база</string>
     <string name="osm_athletics">Атлетска стаза</string>
     <string name="osm_pawnbroker">Залагаоница</string>
     <string name="osm_ticket">Билетарница</string>
@@ -907,14 +907,14 @@
     <string name="osm_electrician">Електричар</string>
     <string name="osm_dressmaker">Кројачица</string>
     <string name="osm_caterer">Кетеринг служба</string>
-    <string name="osm_terrace">Тераса</string>
+    <string name="osm_terrace">Куће у низу</string>
     <string name="osm_toy_shop">Продавница играчака</string>
     <string name="osm_dive_centre">Ронилачки центар</string>
     <string name="osm_swingerclub">Свингер клуб</string>
     <string name="osm_doctors">Лекарска ординација</string>
     <string name="osm_driving_school">Аутошкола</string>
     <string name="osm_free_flying">Слободно летење</string>
-    <string name="osm_religion">Религија</string>
+    <string name="osm_religion">Верска организација</string>
     <string name="osm_kiosk">Киоск</string>
     <string name="osm_residential">Стамбено подручје</string>
     <string name="osm_food">Продавница хране</string>
@@ -962,7 +962,7 @@
     <string name="osm_information_tactile_model">Тактилна макета</string>
     <string name="osm_information_audioguide">Аудио-водич</string>
     <string name="osm_alpine_hut">Планинарски дом</string>
-    <string name="osm_plant">Индустријски погон</string>
+    <string name="osm_plant">Електрана</string>
     <string name="osm_insurance">Осигуравајуће друштво</string>
     <string name="osm_airfield">Летилиште</string>
     <string name="osm_water_tower">Водоторањ</string>
@@ -1636,7 +1636,7 @@
     <string name="osm_information">Информације</string>
     <string name="osm_fire_extinguisher">Противпожарни апарат</string>
     <string name="osm_defibrillator">Дефибрилатор</string>
-    <string name="osm_guide">Путоказ</string>
+    <string name="osm_guide">Канцеларија туристичких водича</string>
     <string name="osm_water">Водена површина</string>
     <string name="osm_fire_hose">Ватрогасно црево</string>
     <string name="osm_fire_flapper">Направа за гашење пожара</string>

@@ -46,7 +46,7 @@
     <string name="osm_newsagent">Duka la Magazeti na Vitu Vidogo</string>
     <string name="osm_anime">Duka la Anime</string>
     <string name="osm_musical_instrument">Duka la Vyombo vya Muziki</string>
-    <string name="osm_vacuum_cleaner">Duka la Mashine za Kufyonza Vumbi</string>
+    <string name="osm_vacuum_cleaner">Mashine ya Kufyonza Vumbi</string>
     <string name="osm_mobile_phone">Duka la Simu za Mkononi</string>
     <string name="osm_carpet">Duka la Mazulia</string>
     <string name="osm_trade">Muuzaji wa Vifaa vya Ujenzi</string>
@@ -63,8 +63,8 @@
     <string name="osm_substation">Kituo Kidogo cha Umeme</string>
     <string name="osm_travel_agent">Wakala wa Safari</string>
     <string name="osm_research">Kituo cha Utafiti</string>
-    <string name="osm_newspaper">Kibanda cha Magazeti</string>
-    <string name="osm_ammunition">Duka la Risasi</string>
+    <string name="osm_newspaper">Ofisi ya Gazeti</string>
+    <string name="osm_ammunition">Ghala la Risasi</string>
     <string name="osm_wildlife_hide">Kificho cha Kuangalia Wanyamapori</string>
     <string name="osm_watchmaker">Duka la Fundi Saa</string>
     <string name="osm_tinsmith">Duka la Fundi Bati</string>
@@ -326,7 +326,7 @@
     <string name="osm_rugby_union">Raga</string>
     <string name="osm_orienteering">Mchezo wa Kutafuta Njia kwa Ramani</string>
     <string name="osm_netball">Netiboli</string>
-    <string name="osm_motor">Duka la Vifaa vya Magari</string>
+    <string name="osm_motor">Michezo ya Magari</string>
     <string name="osm_kitesurfing">Kuteleza Baharini kwa Tiara</string>
     <string name="osm_karting">Mbio za Karti</string>
     <string name="osm_judo">Judo</string>
@@ -355,7 +355,7 @@
     <string name="osm_furniture">Duka la Samani</string>
     <string name="osm_candles">Duka la Mishumaa</string>
     <string name="osm_hardware">Duka la Vifaa vya Ujenzi</string>
-    <string name="osm_gas">Kituo cha Mafuta</string>
+    <string name="osm_gas">Duka la Mitungi ya Gesi</string>
     <string name="osm_energy">Kampuni ya Nishati</string>
     <string name="osm_doityourself">Duka la Vifaa vya Kujitengenezea</string>
     <string name="osm_bathroom_furnishing">Duka la Samani za Bafuni</string>
@@ -418,7 +418,7 @@
     <string name="osm_chess">Klabu ya Sataranji</string>
     <string name="osm_canadian_football">Uwanja wa Mpira wa Miguu wa Kikanada</string>
     <string name="osm_beachvolleyball">Uwanja wa Mpira wa Wavu wa Ufukweni</string>
-    <string name="osm_base">Kituo cha Shughuli</string>
+    <string name="osm_base">Kituo cha Kijeshi</string>
     <string name="osm_athletics">Uwanja wa Riadha</string>
     <string name="osm_pawnbroker">Duka la Rehani</string>
     <string name="osm_ticket">Ofisi ya Tiketi</string>
@@ -461,14 +461,14 @@
     <string name="osm_electrician">Fundi Umeme</string>
     <string name="osm_dressmaker">Mshonaji wa Nguo</string>
     <string name="osm_caterer">Mtoa Huduma za Upishi</string>
-    <string name="osm_terrace">Baraza</string>
+    <string name="osm_terrace">Nyumba za Safu</string>
     <string name="osm_toy_shop">Duka la Vitu vya Kuchezea</string>
     <string name="osm_dive_centre">Kituo cha Kupiga Mbizi</string>
     <string name="osm_swingerclub">Klabu ya Kubadilishana Wapenzi</string>
     <string name="osm_doctors">Kliniki ya Madaktari</string>
     <string name="osm_driving_school">Shule ya Udereva</string>
     <string name="osm_free_flying">Kuruka Bila Injini</string>
-    <string name="osm_religion">Dini</string>
+    <string name="osm_religion">Shirika la Kidini</string>
     <string name="osm_kiosk">Kioski</string>
     <string name="osm_residential">Eneo la Makazi</string>
     <string name="osm_food">Kituo cha Chakula</string>
@@ -516,7 +516,7 @@
     <string name="osm_information_tactile_model">Kielelezo cha Kugusa</string>
     <string name="osm_information_audioguide">Mwongozo wa Sauti</string>
     <string name="osm_alpine_hut">Kibanda cha Mlimani</string>
-    <string name="osm_plant">Kiwanda cha Uzalishaji</string>
+    <string name="osm_plant">Kituo cha Umeme</string>
     <string name="osm_insurance">Ofisi ya Bima</string>
     <string name="osm_airfield">Uwanja wa Ndege Mdogo</string>
     <string name="osm_water_tower">Mnara wa Maji</string>
@@ -1252,7 +1252,7 @@ Tafadhali endelea kuripoti tatizo lolote, hata liwe dogo kiasi gani, kupitia “
     <string name="osm_information">Taarifa</string>
     <string name="osm_fire_extinguisher">Kizima Moto</string>
     <string name="osm_defibrillator">Kifaa cha Kuokoa Moyo</string>
-    <string name="osm_guide">Nguzo ya Maelekezo</string>
+    <string name="osm_guide">Ofisi ya Waongoza Watalii</string>
     <string name="osm_water">Maji</string>
     <string name="osm_fire_hose">Bomba la Kuzima Moto</string>
     <string name="osm_fire_flapper">Kifaa cha Kuzimia Moto Kidogo</string>

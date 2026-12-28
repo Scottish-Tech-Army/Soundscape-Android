@@ -1807,8 +1807,8 @@ Please continue to report any problems, however small, through “Contact suppor
     <string name="osm_fire_extinguisher">Fire Extinguisher</string>
     <!-- OpenStreetMap emergency=defibrillator. A device used for emergency cardiac resuscitation. -->
     <string name="osm_defibrillator">Defibrillator</string>
-    <!-- OpenStreetMap office=guide. The office of tour guides, mountain guides or similar. Not a signpost, although the English says guidepost: that is osm_information_guidepost. -->
-    <string name="osm_guide">Guidepost</string>
+    <!-- OpenStreetMap office=guide. The office of tour guides, mountain guides or similar. Not a signpost: that is osm_information_guidepost. -->
+    <string name="osm_guide">Tour Guide Office</string>
     <!-- OpenStreetMap natural=water. Any body of water, such as a lake, a pond or a moat. A place, not water to drink. -->
     <string name="osm_water">Water</string>
     <!-- OpenStreetMap emergency=fire_hose. A hose used by firefighters to deliver water. -->
@@ -1933,8 +1933,8 @@ Please continue to report any problems, however small, through “Contact suppor
     <string name="osm_anime">Anime Shop</string>
     <!-- OpenStreetMap shop=musical_instrument. Store selling instruments and musical equipment. -->
     <string name="osm_musical_instrument">Musical Instrument Shop</string>
-    <!-- OpenStreetMap amenity=vacuum_cleaner. A machine for vacuuming the inside of a car, usually coin-operated at a petrol station. Not a shop, although the English says so. -->
-    <string name="osm_vacuum_cleaner">Vacuum Cleaner Shop</string>
+    <!-- OpenStreetMap amenity=vacuum_cleaner. A machine for vacuuming the inside of a car, usually coin-operated at a petrol station. Also heard for shop=vacuum_cleaner, a shop that sells vacuum cleaners, so name the machine without saying which: neither a car vacuum nor a shop. -->
+    <string name="osm_vacuum_cleaner">Vacuum Cleaner</string>
     <!-- OpenStreetMap shop=mobile_phone. Store selling mobile phones and accessories. -->
     <string name="osm_mobile_phone">Mobile Phone Shop</string>
     <!-- OpenStreetMap shop=carpet. Shop selling carpets and floor coverings. -->
@@ -1967,10 +1967,10 @@ Please continue to report any problems, however small, through “Contact suppor
     <string name="osm_travel_agent">Travel Agent</string>
     <!-- OpenStreetMap office=research. The office or building of a research organisation. -->
     <string name="osm_research">Research Facility</string>
-    <!-- OpenStreetMap office=newspaper. The office of a newspaper, where it is written. Not a shop that sells newspapers, although the English says so: that is osm_newsagent. -->
-    <string name="osm_newspaper">Newspaper Shop</string>
-    <!-- OpenStreetMap military=ammunition. A military ammunition store. Not a shop, although the English says so. -->
-    <string name="osm_ammunition">Ammunition Shop</string>
+    <!-- OpenStreetMap office=newspaper. The office of a newspaper, where it is written. Not a shop that sells newspapers: that is osm_newsagent. -->
+    <string name="osm_newspaper">Newspaper Office</string>
+    <!-- OpenStreetMap military=ammunition. A place where the military stores ammunition. Not a shop. -->
+    <string name="osm_ammunition">Ammunition Depot</string>
     <!-- OpenStreetMap leisure=wildlife_hide. A hut from which people watch animals without being seen. Not a place where the animals hide. -->
     <string name="osm_wildlife_hide">Wildlife Hide</string>
     <!-- OpenStreetMap craft=watchmaker. A workshop that makes and repairs watches. -->
@@ -2493,8 +2493,8 @@ Please continue to report any problems, however small, through “Contact suppor
     <string name="osm_orienteering">Orienteering</string>
     <!-- OpenStreetMap sport=netball. Court used for netball games. -->
     <string name="osm_netball">Netball</string>
-    <!-- OpenStreetMap sport=motor. A place for motorsport, such as a car or motorbike racing circuit. Not a shop, although the English says so. -->
-    <string name="osm_motor">Motor Shop</string>
+    <!-- OpenStreetMap sport=motor. A place for motorsport, such as a car or motorbike racing circuit. Not a shop, and not an engine. -->
+    <string name="osm_motor">Motorsport</string>
     <!-- OpenStreetMap sport=kitesurfing. Area or school for kitesurfing activities. -->
     <string name="osm_kitesurfing">Kitesurfing</string>
     <!-- OpenStreetMap sport=karting. Track for go-kart racing and events. -->
@@ -2551,8 +2551,8 @@ Please continue to report any problems, however small, through “Contact suppor
     <string name="osm_candles">Candle Shop</string>
     <!-- OpenStreetMap shop=hardware. Retail store selling tools, building and repair supplies. -->
     <string name="osm_hardware">Hardware Shop</string>
-    <!-- OpenStreetMap shop=gas. A shop that sells or refills bottles of gas for cooking or heating. Not a petrol station, although the English says so: that is osm_gas_station. -->
-    <string name="osm_gas">Gas Station</string>
+    <!-- OpenStreetMap shop=gas. A shop that sells or refills bottles of gas for cooking or heating. Not a petrol station: that is osm_gas_station. -->
+    <string name="osm_gas">Bottled Gas Shop</string>
     <!-- OpenStreetMap shop=energy. A shop that sells equipment for producing energy, such as solar panels. -->
     <string name="osm_energy">Energy Company</string>
     <!-- OpenStreetMap shop=doityourself. Retailer for home improvement and DIY supplies. -->
@@ -2678,7 +2678,7 @@ Please continue to report any problems, however small, through “Contact suppor
     <!-- OpenStreetMap sport=beachvolleyball. A sand court for beach volleyball. Should be the same words as osm_pitch_beachvolleyball. -->
     <string name="osm_beachvolleyball">Beach Volleyball Court</string>
     <!-- OpenStreetMap military=base. A military base. Not any other kind of base. -->
-    <string name="osm_base">Operations Base</string>
+    <string name="osm_base">Military Base</string>
     <!-- OpenStreetMap sport=athletics. A track and field ground. Should be the same words as osm_pitch_athletics. -->
     <string name="osm_athletics">Athletics Track</string>
     <!-- OpenStreetMap shop=pawnbroker. Shop offering pawnbroking and short-term loans. -->
@@ -2764,7 +2764,7 @@ Please continue to report any problems, however small, through “Contact suppor
     <!-- OpenStreetMap craft=caterer. Service providing food for events or functions. -->
     <string name="osm_caterer">Caterer</string>
     <!-- OpenStreetMap building=terrace. A row of houses joined together. Not an outdoor seating area or patio. -->
-    <string name="osm_terrace">Terrace</string>
+    <string name="osm_terrace">Terraced Houses</string>
     <!-- No current OpenStreetMap tag has this value, so users rarely if ever hear it. A shop that sells toys. Same meaning as osm_toys. -->
     <string name="osm_toy_shop">Toy Shop</string>
     <!-- OpenStreetMap amenity=dive_centre. Facility offering diving training and services. -->
@@ -2777,8 +2777,8 @@ Please continue to report any problems, however small, through “Contact suppor
     <string name="osm_driving_school">Driving School</string>
     <!-- OpenStreetMap sport=free_flying. A launch or landing place for paragliders and hang gliders. -->
     <string name="osm_free_flying">Free Flight</string>
-    <!-- OpenStreetMap office=religion. The office of a church or other religious community. Not a place of worship: that is osm_place_of_worship. -->
-    <string name="osm_religion">Religion</string>
+    <!-- OpenStreetMap office=religion. The office of a church or other religious community. Also heard for shop=religion, a shop that sells religious goods. Not a place of worship: that is osm_place_of_worship. -->
+    <string name="osm_religion">Religious Organization</string>
     <!-- OpenStreetMap shop=kiosk. A small stand that sells newspapers, snacks, tobacco or tickets. -->
     <string name="osm_kiosk">Kiosk</string>
     <!-- OpenStreetMap landuse=residential. An area where people live. -->
@@ -2873,8 +2873,8 @@ Please continue to report any problems, however small, through “Contact suppor
     <string name="osm_information_audioguide">Audio Guide</string>
     <!-- OpenStreetMap tourism=alpine_hut. Mountain shelter for hikers and climbers. -->
     <string name="osm_alpine_hut">Alpine Hut</string>
-    <!-- OpenStreetMap power=plant. A power station. Not a green plant, and not any other kind of factory. -->
-    <string name="osm_plant">Industrial Plant</string>
+    <!-- OpenStreetMap power=plant. A place that generates electricity. Not a green plant, and not any other kind of factory. -->
+    <string name="osm_plant">Power Station</string>
     <!-- OpenStreetMap office=insurance. Office providing insurance services. -->
     <string name="osm_insurance">Insurance Office</string>
     <!-- OpenStreetMap military=airfield. A military airfield. -->

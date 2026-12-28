@@ -38,7 +38,7 @@
     <string name="osm_newsagent">متجر بيع الصحف</string>
     <string name="osm_anime">متجر أنمي</string>
     <string name="osm_musical_instrument">متجر آلات موسيقية</string>
-    <string name="osm_vacuum_cleaner">متجر مكانس كهربائية</string>
+    <string name="osm_vacuum_cleaner">مكنسة كهربائية</string>
     <string name="osm_mobile_phone">متجر هواتف محمولة</string>
     <string name="osm_carpet">متجر سجاد</string>
     <string name="osm_trade">متجر مواد بناء</string>
@@ -55,8 +55,8 @@
     <string name="osm_substation">محطة تحويل كهرباء</string>
     <string name="osm_travel_agent">وكالة سفر</string>
     <string name="osm_research">مرفق أبحاث</string>
-    <string name="osm_newspaper">كشك صحف</string>
-    <string name="osm_ammunition">متجر ذخيرة</string>
+    <string name="osm_newspaper">مقر صحيفة</string>
+    <string name="osm_ammunition">مستودع ذخيرة</string>
     <string name="osm_wildlife_hide">مخبأ لمراقبة الحياة البرية</string>
     <string name="osm_watchmaker">متجر ساعاتي</string>
     <string name="osm_tinsmith">ورشة أعمال الصفيح</string>
@@ -132,7 +132,7 @@
     <string name="osm_rugby_union">ملعب الرجبي</string>
     <string name="osm_orienteering">منطقة رياضة التوجيه</string>
     <string name="osm_netball">ملعب كرة الشبكة</string>
-    <string name="osm_motor">محل سيارات</string>
+    <string name="osm_motor">رياضة السيارات</string>
     <string name="osm_kitesurfing">منطقة ركوب الأمواج بالطائرة الورقية</string>
     <string name="osm_karting">حلبة كارتينغ</string>
     <string name="osm_judo">نادي الجودو</string>
@@ -161,7 +161,7 @@
     <string name="osm_furniture">محل أثاث</string>
     <string name="osm_candles">محل شموع</string>
     <string name="osm_hardware">محل أدوات ومعدات</string>
-    <string name="osm_gas">محطة وقود</string>
+    <string name="osm_gas">متجر أسطوانات الغاز</string>
     <string name="osm_energy">شركة طاقة</string>
     <string name="osm_doityourself">محل مستلزمات الإصلاح والتحسين المنزلي</string>
     <string name="osm_bathroom_furnishing">محل تجهيزات حمامات</string>
@@ -254,7 +254,7 @@
     <string name="osm_chess">نادي الشطرنج</string>
     <string name="osm_canadian_football">ملعب كرة القدم الكندية</string>
     <string name="osm_beachvolleyball">ملعب الكرة الطائرة الشاطئية</string>
-    <string name="osm_base">قاعدة عمليات</string>
+    <string name="osm_base">قاعدة عسكرية</string>
     <string name="osm_athletics">مضمار ألعاب القوى</string>
     <string name="osm_pawnbroker">محل رهونات</string>
     <string name="osm_ticket">مكتب تذاكر</string>
@@ -297,7 +297,7 @@
     <string name="osm_electrician">كهربائي</string>
     <string name="osm_dressmaker">خياطة ثياب</string>
     <string name="osm_caterer">خدمات تموين الطعام</string>
-    <string name="osm_terrace">شرفة أرضية</string>
+    <string name="osm_terrace">منازل متلاصقة</string>
     <string name="osm_toy_shop">محل ألعاب أطفال</string>
     <string name="osm_dive_centre">مركز غوص</string>
     <string name="osm_football">كرة القدم</string>
@@ -334,7 +334,7 @@
     <string name="osm_doctors">عيادة أطباء</string>
     <string name="osm_driving_school">مدرسة تعليم القيادة</string>
     <string name="osm_free_flying">طيران حر</string>
-    <string name="osm_religion">مكان ديني</string>
+    <string name="osm_religion">منظمة دينية</string>
     <string name="osm_kiosk">كشك</string>
     <string name="osm_residential">منطقة سكنية</string>
     <string name="osm_food">منفذ طعام</string>
@@ -382,7 +382,7 @@
     <string name="osm_information_tactile_model">مجسم لمسي</string>
     <string name="osm_information_audioguide">دليل صوتي</string>
     <string name="osm_alpine_hut">كوخ جبلي</string>
-    <string name="osm_plant">منشأة صناعية</string>
+    <string name="osm_plant">محطة توليد كهرباء</string>
     <string name="osm_insurance">مكتب تأمين</string>
     <string name="osm_airfield">مهبط طائرات</string>
     <string name="osm_water_tower">برج مياه</string>
@@ -1321,7 +1321,7 @@
     <string name="osm_information">معلومات</string>
     <string name="osm_fire_extinguisher">طفاية حريق</string>
     <string name="osm_defibrillator">جهاز إزالة الرجفان</string>
-    <string name="osm_guide">لافتة إرشادية</string>
+    <string name="osm_guide">مكتب مرشدين سياحيين</string>
     <string name="osm_water">مياه</string>
     <string name="osm_fire_hose">خرطوم إطفاء</string>
     <string name="osm_fire_flapper">مضرب إطفاء الحرائق</string>

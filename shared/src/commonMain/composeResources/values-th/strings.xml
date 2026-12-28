@@ -26,7 +26,7 @@
     <string name="osm_chess">ชมรมหมากรุก</string>
     <string name="osm_canadian_football">สนามฟุตบอลแคนาดา</string>
     <string name="osm_beachvolleyball">สนามวอลเลย์บอลชายหาด</string>
-    <string name="osm_base">ฐานปฏิบัติการ</string>
+    <string name="osm_base">ฐานทัพ</string>
     <string name="osm_athletics">ลู่กรีฑา</string>
     <string name="osm_pawnbroker">ร้านรับจำนำ</string>
     <string name="osm_ticket">ที่จำหน่ายตั๋ว</string>
@@ -69,14 +69,14 @@
     <string name="osm_electrician">ช่างไฟฟ้า</string>
     <string name="osm_dressmaker">ช่างตัดเย็บเสื้อผ้า</string>
     <string name="osm_caterer">ผู้ให้บริการจัดเลี้ยง</string>
-    <string name="osm_terrace">ระเบียง</string>
+    <string name="osm_terrace">ทาวน์เฮาส์</string>
     <string name="osm_toy_shop">ร้านของเล่น</string>
     <string name="osm_dive_centre">ศูนย์ดำน้ำ</string>
     <string name="osm_swingerclub">คลับสวิงเกอร์</string>
     <string name="osm_doctors">คลินิกแพทย์</string>
     <string name="osm_driving_school">โรงเรียนสอนขับรถ</string>
     <string name="osm_free_flying">พื้นที่กีฬาการบินอิสระ</string>
-    <string name="osm_religion">ศาสนสถาน</string>
+    <string name="osm_religion">องค์กรศาสนา</string>
     <string name="osm_kiosk">ซุ้มขายของ</string>
     <string name="osm_residential">พื้นที่ที่อยู่อาศัย</string>
     <string name="osm_food">ร้านจำหน่ายอาหาร</string>
@@ -124,7 +124,7 @@
     <string name="osm_information_tactile_model">แบบจำลองสำหรับสัมผัส</string>
     <string name="osm_information_audioguide">ออดิโอไกด์</string>
     <string name="osm_alpine_hut">กระท่อมบนเขา</string>
-    <string name="osm_plant">โรงงานอุตสาหกรรม</string>
+    <string name="osm_plant">โรงไฟฟ้า</string>
     <string name="osm_insurance">สำนักงานประกันภัย</string>
     <string name="osm_airfield">สนามบินขนาดเล็ก</string>
     <string name="osm_water_tower">หอถังน้ำ</string>
@@ -425,7 +425,7 @@
     <string name="osm_newsagent">ร้านขายหนังสือพิมพ์</string>
     <string name="osm_anime">ร้านการ์ตูนอนิเมะ</string>
     <string name="osm_musical_instrument">ร้านเครื่องดนตรี</string>
-    <string name="osm_vacuum_cleaner">ร้านเครื่องดูดฝุ่น</string>
+    <string name="osm_vacuum_cleaner">เครื่องดูดฝุ่น</string>
     <string name="osm_mobile_phone">ร้านโทรศัพท์มือถือ</string>
     <string name="osm_carpet">ร้านพรม</string>
     <string name="osm_trade">ร้านวัสดุก่อสร้าง</string>
@@ -442,8 +442,8 @@
     <string name="osm_substation">สถานีไฟฟ้าย่อย</string>
     <string name="osm_travel_agent">ตัวแทนท่องเที่ยว</string>
     <string name="osm_research">ศูนย์วิจัย</string>
-    <string name="osm_newspaper">แผงหนังสือพิมพ์</string>
-    <string name="osm_ammunition">ร้านกระสุนปืน</string>
+    <string name="osm_newspaper">สำนักงานหนังสือพิมพ์</string>
+    <string name="osm_ammunition">คลังกระสุน</string>
     <string name="osm_wildlife_hide">ที่ซ่อนดูสัตว์ป่า</string>
     <string name="osm_watchmaker">ร้านซ่อมนาฬิกา</string>
     <string name="osm_tinsmith">ร้านช่างทำเครื่องดีบุก</string>
@@ -1023,7 +1023,7 @@
     <string name="osm_information">ป้ายข้อมูล</string>
     <string name="osm_fire_extinguisher">ถังดับเพลิง</string>
     <string name="osm_defibrillator">เครื่องกระตุกหัวใจไฟฟ้า</string>
-    <string name="osm_guide">ป้ายบอกทาง</string>
+    <string name="osm_guide">สำนักงานมัคคุเทศก์</string>
     <string name="osm_water">แหล่งน้ำ</string>
     <string name="osm_fire_hose">สายฉีดน้ำดับเพลิง</string>
     <string name="osm_fire_flapper">ไม้ตบดับไฟ</string>
@@ -1188,7 +1188,7 @@
     <string name="osm_rugby_union">รักบี้ยูเนี่ยน</string>
     <string name="osm_orienteering">กีฬาวิ่งเข็มทิศ</string>
     <string name="osm_netball">เน็ตบอล</string>
-    <string name="osm_motor">ร้านยานยนต์</string>
+    <string name="osm_motor">กีฬามอเตอร์สปอร์ต</string>
     <string name="osm_kitesurfing">ไคท์เซิร์ฟ</string>
     <string name="osm_karting">โกคาร์ท</string>
     <string name="osm_judo">ยูโด</string>
@@ -1217,7 +1217,7 @@
     <string name="osm_furniture">ร้านเฟอร์นิเจอร์</string>
     <string name="osm_candles">ร้านเทียน</string>
     <string name="osm_hardware">ร้านขายเครื่องมือช่าง</string>
-    <string name="osm_gas">สถานีบริการน้ำมัน</string>
+    <string name="osm_gas">ร้านแก๊สหุงต้ม</string>
     <string name="osm_energy">บริษัทพลังงาน</string>
     <string name="osm_doityourself">ร้านอุปกรณ์ทำเอง (DIY)</string>
     <string name="osm_bathroom_furnishing">ร้านเครื่องสุขภัณฑ์</string>

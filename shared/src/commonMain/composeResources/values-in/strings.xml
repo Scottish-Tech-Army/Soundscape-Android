@@ -148,7 +148,7 @@
     <string name="osm_rugby_union">Rugbi Union</string>
     <string name="osm_orienteering">Orienteering</string>
     <string name="osm_netball">Netbol</string>
-    <string name="osm_motor">Toko Otomotif</string>
+    <string name="osm_motor">Olahraga Otomotif</string>
     <string name="osm_kitesurfing">Kitesurfing</string>
     <string name="osm_karting">Gokar</string>
     <string name="osm_judo">Judo</string>
@@ -177,7 +177,7 @@
     <string name="osm_furniture">Toko Furnitur</string>
     <string name="osm_candles">Toko Lilin</string>
     <string name="osm_hardware">Toko Perkakas</string>
-    <string name="osm_gas">Pom Bensin</string>
+    <string name="osm_gas">Toko Tabung Gas</string>
     <string name="osm_energy">Perusahaan Energi</string>
     <string name="osm_doityourself">Toko DIY</string>
     <string name="osm_bathroom_furnishing">Toko Perlengkapan Kamar Mandi</string>
@@ -449,7 +449,7 @@ Silakan terus laporkan masalah apa pun, sekecil apa pun itu, melalui “Hubungi 
     <string name="osm_information">Informasi</string>
     <string name="osm_fire_extinguisher">Alat Pemadam Kebakaran</string>
     <string name="osm_defibrillator">Defibrilator</string>
-    <string name="osm_guide">Papan Penunjuk Arah</string>
+    <string name="osm_guide">Kantor Pemandu Wisata</string>
     <string name="osm_water">Perairan</string>
     <string name="osm_fire_hose">Selang Pemadam Kebakaran</string>
     <string name="osm_fire_flapper">Pemukul Api</string>
@@ -512,7 +512,7 @@ Silakan terus laporkan masalah apa pun, sekecil apa pun itu, melalui “Hubungi 
     <string name="osm_newsagent">Kios Koran dan Majalah</string>
     <string name="osm_anime">Toko Anime</string>
     <string name="osm_musical_instrument">Toko Alat Musik</string>
-    <string name="osm_vacuum_cleaner">Toko Penyedot Debu</string>
+    <string name="osm_vacuum_cleaner">Penyedot Debu</string>
     <string name="osm_mobile_phone">Toko Ponsel</string>
     <string name="osm_carpet">Toko Karpet</string>
     <string name="osm_trade">Toko Bahan Bangunan</string>
@@ -529,8 +529,8 @@ Silakan terus laporkan masalah apa pun, sekecil apa pun itu, melalui “Hubungi 
     <string name="osm_substation">Gardu Listrik</string>
     <string name="osm_travel_agent">Agen Perjalanan</string>
     <string name="osm_research">Fasilitas Penelitian</string>
-    <string name="osm_newspaper">Kios Koran</string>
-    <string name="osm_ammunition">Toko Amunisi</string>
+    <string name="osm_newspaper">Kantor Surat Kabar</string>
+    <string name="osm_ammunition">Gudang Amunisi</string>
     <string name="osm_wildlife_hide">Tempat Pengamatan Satwa Liar</string>
     <string name="osm_watchmaker">Toko Reparasi Jam</string>
     <string name="osm_tinsmith">Bengkel Tukang Seng</string>
@@ -670,7 +670,7 @@ Silakan terus laporkan masalah apa pun, sekecil apa pun itu, melalui “Hubungi 
     <string name="osm_chess">Klub Catur</string>
     <string name="osm_canadian_football">Lapangan Sepak Bola Kanada</string>
     <string name="osm_beachvolleyball">Lapangan Voli Pantai</string>
-    <string name="osm_base">Markas Operasi</string>
+    <string name="osm_base">Pangkalan Militer</string>
     <string name="osm_athletics">Lintasan Atletik</string>
     <string name="osm_pawnbroker">Toko Gadai</string>
     <string name="osm_ticket">Loket Tiket</string>
@@ -713,14 +713,14 @@ Silakan terus laporkan masalah apa pun, sekecil apa pun itu, melalui “Hubungi 
     <string name="osm_electrician">Tukang Listrik</string>
     <string name="osm_dressmaker">Penjahit Gaun</string>
     <string name="osm_caterer">Katering</string>
-    <string name="osm_terrace">Teras</string>
+    <string name="osm_terrace">Rumah Deret</string>
     <string name="osm_toy_shop">Toko Mainan</string>
     <string name="osm_dive_centre">Pusat Selam</string>
     <string name="osm_swingerclub">Klub Swinger</string>
     <string name="osm_doctors">Praktik Dokter</string>
     <string name="osm_driving_school">Sekolah Mengemudi</string>
     <string name="osm_free_flying">Terbang Bebas</string>
-    <string name="osm_religion">Agama</string>
+    <string name="osm_religion">Organisasi Keagamaan</string>
     <string name="osm_kiosk">Kios</string>
     <string name="osm_residential">Kawasan Permukiman</string>
     <string name="osm_food">Gerai Makanan</string>
@@ -768,7 +768,7 @@ Silakan terus laporkan masalah apa pun, sekecil apa pun itu, melalui “Hubungi 
     <string name="osm_information_tactile_model">Maket Taktil</string>
     <string name="osm_information_audioguide">Panduan Audio</string>
     <string name="osm_alpine_hut">Pondok Gunung</string>
-    <string name="osm_plant">Instalasi Industri</string>
+    <string name="osm_plant">Pembangkit Listrik</string>
     <string name="osm_insurance">Kantor Asuransi</string>
     <string name="osm_airfield">Lapangan Terbang</string>
     <string name="osm_water_tower">Menara Air</string>

@@ -666,7 +666,7 @@
     <string name="osm_information">தகவல்</string>
     <string name="osm_fire_extinguisher">தீ அணைப்பான்</string>
     <string name="osm_defibrillator">இதய அதிர்வுநீக்கி</string>
-    <string name="osm_guide">வழிகாட்டி கம்பம்</string>
+    <string name="osm_guide">சுற்றுலா வழிகாட்டி அலுவலகம்</string>
     <string name="osm_water">நீர்நிலை</string>
     <string name="osm_fire_hose">தீயணைப்பு குழாய்</string>
     <string name="osm_fire_flapper">தீ அடிப்பான்</string>
@@ -729,7 +729,7 @@
     <string name="osm_newsagent">செய்தித்தாள் விற்பனையகம்</string>
     <string name="osm_anime">அனிமே கடை</string>
     <string name="osm_musical_instrument">இசைக்கருவி கடை</string>
-    <string name="osm_vacuum_cleaner">வெக்யூம் கிளீனர் கடை</string>
+    <string name="osm_vacuum_cleaner">வெக்யூம் கிளீனர்</string>
     <string name="osm_mobile_phone">மொபைல் போன் கடை</string>
     <string name="osm_carpet">கம்பள கடை</string>
     <string name="osm_trade">கட்டுமானப் பொருட்கள் கடை</string>
@@ -746,8 +746,8 @@
     <string name="osm_substation">மின் துணை நிலையம்</string>
     <string name="osm_travel_agent">பயண முகவர்</string>
     <string name="osm_research">ஆராய்ச்சி மையம்</string>
-    <string name="osm_newspaper">செய்தித்தாள் கடை</string>
-    <string name="osm_ammunition">வெடிமருந்து கடை</string>
+    <string name="osm_newspaper">செய்தித்தாள் அலுவலகம்</string>
+    <string name="osm_ammunition">வெடிமருந்துக் கிடங்கு</string>
     <string name="osm_wildlife_hide">வனவிலங்கு பார்வையிடும் மறைவிடம்</string>
     <string name="osm_watchmaker">கடிகார தயாரிப்பாளர் கடை</string>
     <string name="osm_tinsmith">தகரக் கொல்லர் கடை</string>
@@ -1009,7 +1009,7 @@
     <string name="osm_rugby_union">ரக்பி யூனியன்</string>
     <string name="osm_orienteering">ஓரியண்டியரிங் வழிசெலுத்தல் விளையாட்டு</string>
     <string name="osm_netball">வலைப்பந்து</string>
-    <string name="osm_motor">வாகன கடை</string>
+    <string name="osm_motor">மோட்டார் விளையாட்டு</string>
     <string name="osm_kitesurfing">காற்றுப்பட்டம் சர்ஃபிங்</string>
     <string name="osm_karting">கார்ட்டிங்</string>
     <string name="osm_judo">ஜூடோ</string>
@@ -1038,7 +1038,7 @@
     <string name="osm_furniture">மரச்சாமான் கடை</string>
     <string name="osm_candles">மெழுகுவர்த்தி கடை</string>
     <string name="osm_hardware">ஹார்ட்வேர் கடை</string>
-    <string name="osm_gas">பெட்ரோல் நிலையம்</string>
+    <string name="osm_gas">எரிவாயு சிலிண்டர் கடை</string>
     <string name="osm_energy">எரிசக்தி நிறுவனம்</string>
     <string name="osm_doityourself">சொந்தமாகச் செய் (DIY) கடை</string>
     <string name="osm_bathroom_furnishing">குளியலறை பொருட்கள் கடை</string>
@@ -1101,7 +1101,7 @@
     <string name="osm_chess">சதுரங்க கழகம்</string>
     <string name="osm_canadian_football">கனேடிய கால்பந்து மைதானம்</string>
     <string name="osm_beachvolleyball">கடற்கரை கைப்பந்து மைதானம்</string>
-    <string name="osm_base">செயல்பாட்டுத் தளம்</string>
+    <string name="osm_base">இராணுவத் தளம்</string>
     <string name="osm_athletics">தடகளப் பாதை</string>
     <string name="osm_pawnbroker">அடகு கடை</string>
     <string name="osm_ticket">டிக்கெட் அலுவலகம்</string>
@@ -1144,14 +1144,14 @@
     <string name="osm_electrician">மின் பணியாளர்</string>
     <string name="osm_dressmaker">உடை தையல்காரர்</string>
     <string name="osm_caterer">கேட்டரிங் சேவை</string>
-    <string name="osm_terrace">மொட்டை மாடி</string>
+    <string name="osm_terrace">வரிசை வீடுகள்</string>
     <string name="osm_toy_shop">பொம்மைக் கடை</string>
     <string name="osm_dive_centre">நீர்மூழ்கல் மையம்</string>
     <string name="osm_swingerclub">ஸ்விங்கர் கழகம்</string>
     <string name="osm_doctors">மருத்துவர் நிலையம்</string>
     <string name="osm_driving_school">வாகன ஓட்டுநர் பயிற்சிப் பள்ளி</string>
     <string name="osm_free_flying">சுதந்திர பறத்தல்</string>
-    <string name="osm_religion">மதம்</string>
+    <string name="osm_religion">மத அமைப்பு</string>
     <string name="osm_kiosk">கியோஸ்க்</string>
     <string name="osm_residential">குடியிருப்புப் பகுதி</string>
     <string name="osm_food">உணவகம்</string>
@@ -1199,7 +1199,7 @@
     <string name="osm_information_tactile_model">தொடு மாதிரி</string>
     <string name="osm_information_audioguide">ஒலி வழிகாட்டி</string>
     <string name="osm_alpine_hut">மலை குடில்</string>
-    <string name="osm_plant">தொழிற்சாலை</string>
+    <string name="osm_plant">மின் நிலையம்</string>
     <string name="osm_insurance">காப்பீட்டு அலுவலகம்</string>
     <string name="osm_airfield">விமான தளம்</string>
     <string name="osm_water_tower">நீர்த் தொட்டி கோபுரம்</string>
