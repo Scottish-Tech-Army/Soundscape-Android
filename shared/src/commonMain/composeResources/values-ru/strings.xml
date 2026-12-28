@@ -146,14 +146,14 @@
     <string name="directions_traveling_sw">Движется на юго-запад</string>
     <string name="directions_traveling_w">Движется на запад</string>
     <string name="directions_traveling_nw">Движется на северо-запад</string>
-    <string name="directions_facing_n">На север</string>
-    <string name="directions_facing_ne">На северо-восток</string>
-    <string name="directions_facing_e">На восток</string>
-    <string name="directions_facing_se">На юго-восток</string>
-    <string name="directions_facing_s">На юг</string>
-    <string name="directions_facing_sw">На юго-запад</string>
-    <string name="directions_facing_w">На запад</string>
-    <string name="directions_facing_nw">На северо-запад</string>
+    <string name="directions_facing_n">Лицом на север</string>
+    <string name="directions_facing_ne">Лицом на северо-восток</string>
+    <string name="directions_facing_e">Лицом на восток</string>
+    <string name="directions_facing_se">Лицом на юго-восток</string>
+    <string name="directions_facing_s">Лицом на юг</string>
+    <string name="directions_facing_sw">Лицом на юго-запад</string>
+    <string name="directions_facing_w">Лицом на запад</string>
+    <string name="directions_facing_nw">Лицом на северо-запад</string>
     <string name="directions_heading_n">На север</string>
     <string name="directions_heading_ne">На северо-восток</string>
     <string name="directions_heading_e">На восток</string>
@@ -283,7 +283,7 @@
     <string name="osm_crossing">Пешеходный переход</string>
     <string name="osm_construction">Строительные работы</string>
     <string name="osm_dangerous_area">Опасная зона</string>
-    <string name="osm_townhall">Ратуша</string>
+    <string name="osm_townhall">Здание администрации</string>
     <string name="osm_steps">Ступеньки</string>
     <string name="osm_elevator">Лифт</string>
     <string name="osm_walking_path">Пешеходная дорожка</string>
@@ -319,12 +319,12 @@
     <string name="osm_bike_parking">Парковка для велосипедов</string>
     <string name="osm_restaurant">Ресторан</string>
     <string name="osm_telephone">Телефон</string>
-    <string name="osm_gas_station">Заправка</string>
+    <string name="osm_gas_station">Автозаправочная станция</string>
     <string name="osm_bus_stop">Автобусная остановка</string>
     <string name="osm_bus_stop_named">Автобусная остановка: %1$s</string>
     <string name="osm_recycling_bin">Контейнер для раздельного сбора мусора</string>
     <string name="osm_fountain">Фонтан</string>
-    <string name="osm_place_of_worship">Место поклонения</string>
+    <string name="osm_place_of_worship">Религиозное здание</string>
     <string name="osm_water_fountain">Питьевой фонтанчик</string>
     <string name="osm_car_wash">Автомойка</string>
     <string name="osm_vending_machine">Торговый автомат</string>
@@ -517,8 +517,8 @@
     <string name="osm_cafe">Кафе</string>
     <string name="osm_entrance">Вход</string>
     <string name="osm_main_entrance">главный вход</string>
-    <string name="osm_entrance_named_with_destination">%2$s %1$s со стороны %3$s</string>
-    <string name="osm_entrance_with_destination">%2$s %1$s</string>
+    <string name="osm_entrance_named_with_destination">%2$s, %1$s, со стороны %3$s</string>
+    <string name="osm_entrance_with_destination">%2$s, %1$s</string>
     <string name="faq_tips_title">Советы</string>
     <string name="faq_section_what_is_soundscape">О Soundscape</string>
     <string name="faq_when_to_use_soundscape_question">Когда следует использовать Soundscape?</string>
@@ -637,7 +637,7 @@
 
 Пожалуйста, продолжайте сообщать о любых проблемах, какими бы незначительными они ни были, через «Связаться со службой поддержки» в главном меню.
 </string>
-    <string name="menu_open_source_licenses">Лицензии с открытым исходным кодом</string>
+    <string name="menu_open_source_licenses">Лицензии открытого программного обеспечения</string>
     <string name="menu_privacy_policy">Политика конфиденциальности</string>
     <string name="osm_tag_ferry_terminal">Паромный терминал</string>
     <string name="osm_tag_ferry_terminal_named">Паромный терминал %1$s</string>
@@ -651,7 +651,7 @@
     <string name="osm_taxi">Стоянка такси</string>
     <string name="osm_bicycle_parking">Парковка для велосипедов</string>
     <string name="osm_fuel">Автозаправочная станция</string>
-    <string name="osm_recycling">Пункт переработки</string>
+    <string name="osm_recycling">Пункт приёма вторсырья</string>
     <string name="osm_drinking_water">Питьевая вода</string>
     <string name="osm_pitch">Спортивное поле</string>
     <string name="osm_picnic_site">Место для пикника</string>
@@ -694,7 +694,7 @@
     <string name="osm_gallows">Виселица</string>
     <string name="osm_speed_camera">Камера контроля скорости</string>
     <string name="osm_siren">Сирена</string>
-    <string name="osm_pylon">Пилон</string>
+    <string name="osm_pylon">Опора линии электропередачи</string>
     <string name="osm_mineshaft">Шахтный ствол</string>
     <string name="osm_flagpole">Флагшток</string>
     <string name="osm_optical_telegraph">Оптический телеграф</string>
@@ -713,7 +713,7 @@
     <string name="osm_hut">Хижина</string>
     <string name="osm_static_caravan">Стационарный дом на колёсах</string>
     <string name="osm_bollard">Столбик</string>
-    <string name="osm_block">Блок</string>
+    <string name="osm_block">Бетонный блок</string>
     <string name="osm_waste_disposal">Пункт сбора мусора</string>
     <string name="osm_photo_booth">Фотобудка</string>
     <string name="osm_bbq">Барбекю</string>
@@ -766,7 +766,7 @@
     <string name="osm_language_school">Языковая школа</string>
     <string name="osm_public_bookcase">Общественная книжная полка</string>
     <string name="osm_biergarten">Пивной сад</string>
-    <string name="osm_running">Беговая трасса</string>
+    <string name="osm_running">Беговая дорожка</string>
     <string name="osm_glaziery">Стекольная мастерская</string>
     <string name="osm_garages">Гаражи</string>
     <string name="osm_retail">Розничный магазин</string>
@@ -887,7 +887,7 @@
     <string name="osm_canoe">Каноэ</string>
     <string name="osm_scuba_diving">Дайвинг</string>
     <string name="osm_fishing">Рыбалка</string>
-    <string name="osm_optician">Оптик</string>
+    <string name="osm_optician">Оптика</string>
     <string name="osm_confectionery">Магазин сладостей</string>
     <string name="osm_bunker">Бункер</string>
     <string name="osm_sleeping_pods">Спальные капсулы</string>
@@ -896,7 +896,7 @@
     <string name="osm_wrestling">Борьба</string>
     <string name="osm_toboggan">Саночная трасса</string>
     <string name="osm_skiing">Лыжный склон</string>
-    <string name="osm_rc_car">Радиоуправляемая машина</string>
+    <string name="osm_rc_car">Трасса для радиоуправляемых машин</string>
     <string name="osm_paddle_tennis">Падел</string>
     <string name="osm_hockey">Хоккей</string>
     <string name="osm_fencing">Фехтование</string>
@@ -1011,7 +1011,7 @@
     <string name="osm_gaelic_games">Площадка для гэльских игр</string>
     <string name="osm_diving">Место для дайвинга</string>
     <string name="osm_darts">Площадка для дартса</string>
-    <string name="osm_climbing_adventure">Приключенческий скалодром</string>
+    <string name="osm_climbing_adventure">Верёвочный парк</string>
     <string name="osm_basketball">Площадка для баскетбола</string>
     <string name="osm_bandy">Площадка для бенди</string>
     <string name="osm_australian_football">Поле для австралийского футбола</string>
@@ -1043,10 +1043,10 @@
     <string name="osm_clothes">Магазин одежды</string>
     <string name="osm_butcher">Мясная лавка</string>
     <string name="osm_water_utility">Организация водоснабжения</string>
-    <string name="osm_realtor">Агент по недвижимости</string>
+    <string name="osm_realtor">Агентство недвижимости</string>
     <string name="osm_company">Компания</string>
     <string name="osm_accountant">Бухгалтер</string>
-    <string name="osm_bunker_silo">Силосный бункер</string>
+    <string name="osm_bunker_silo">Силосная траншея</string>
     <string name="osm_hackerspace">Хакерспейс</string>
     <string name="osm_lifeguard_base">Пост спасателей</string>
     <string name="osm_roofer">Кровельщик</string>
@@ -1083,18 +1083,18 @@
     <string name="osm_skating">Площадка для катания на коньках</string>
     <string name="osm_racquet">Площадка для ракеточных видов спорта</string>
     <string name="osm_pelota">Корт для баскской пелоты</string>
-    <string name="osm_paragliding">Место для парапланеризма</string>
+    <string name="osm_paragliding">Площадка для парапланеризма</string>
     <string name="osm_parachuting">Зона для парашютных прыжков</string>
-    <string name="osm_motocross">Трасса для мотокросса</string>
+    <string name="osm_motocross">Мотокроссовая трасса</string>
     <string name="osm_ice_skating">Ледовый каток</string>
     <string name="osm_horse_racing">Ипподром</string>
     <string name="osm_dog_racing">Трек для собачьих гонок</string>
-    <string name="osm_climbing">Место для скалолазания</string>
+    <string name="osm_climbing">Площадка для скалолазания</string>
     <string name="osm_chess">Шахматный клуб</string>
     <string name="osm_canadian_football">Поле для канадского футбола</string>
     <string name="osm_beachvolleyball">Площадка для пляжного волейбола</string>
     <string name="osm_base">Оперативная база</string>
-    <string name="osm_athletics">Трек для лёгкой атлетики</string>
+    <string name="osm_athletics">Легкоатлетическая дорожка</string>
     <string name="osm_pawnbroker">Ломбард</string>
     <string name="osm_ticket">Билетная касса</string>
     <string name="osm_stationery">Магазин канцтоваров</string>
@@ -1143,7 +1143,7 @@
     <string name="osm_doctors">Врачебная практика</string>
     <string name="osm_driving_school">Автошкола</string>
     <string name="osm_free_flying">Безмоторный полёт</string>
-    <string name="osm_religion">Религия</string>
+    <string name="osm_religion">Религиозный объект</string>
     <string name="osm_kiosk">Киоск</string>
     <string name="osm_residential">Жилая зона</string>
     <string name="osm_food">Точка продажи еды</string>
@@ -1207,12 +1207,12 @@
     <string name="osm_mosque">Мечеть</string>
     <string name="osm_chapel">Часовня</string>
     <string name="osm_cathedral">Кафедральный собор</string>
-    <string name="osm_train_terminal">Железнодорожный терминал</string>
+    <string name="osm_train_terminal">Железнодорожный вокзал</string>
     <string name="osm_college">Колледж</string>
     <string name="osm_arts_centre">Центр искусств</string>
     <string name="osm_ranger_station">Пункт рейнджера</string>
     <string name="osm_hospital">Больница</string>
-    <string name="osm_track">Трасса</string>
+    <string name="osm_track">Грунтовая дорога</string>
     <string name="osm_conference_centre">Конференц-центр</string>
     <string name="osm_viewpoint">Смотровая площадка</string>
     <string name="osm_supermarket">Супермаркет</string>
@@ -1297,15 +1297,15 @@
     <string name="osm_pharmacy">Аптека</string>
     <string name="osm_kneipp_water_cure">Кнейппова водная терапия</string>
     <string name="osm_food_court">Фудкорт</string>
-    <string name="osm_chemist">Аптека</string>
+    <string name="osm_chemist">Магазин косметики и бытовой химии</string>
     <string name="osm_checkpoint">Контрольный пункт</string>
     <string name="osm_dog_park">Парк для собак</string>
     <string name="osm_kissing_gate">Пешеходная калитка</string>
     <string name="osm_car_rental">Прокат автомобилей</string>
     <string name="osm_pedestrianised_area">Пешеходная зона</string>
     <string name="osm_escalator">Эскалатор</string>
-    <string name="osm_shelter">Укрытие</string>
-    <string name="osm_water_point">Кран с питьевой водой</string>
+    <string name="osm_shelter">Навес</string>
+    <string name="osm_water_point">Водоразборная колонка</string>
     <string name="osm_subway_entrance">Вход в метро</string>
     <string name="osm_cave_entrance">Вход в пещеру</string>
     <string name="osm_swing_gate">Распашные ворота</string>
@@ -1331,7 +1331,7 @@
     <string name="osm_cliff">Утёс</string>
     <string name="osm_training_area">Учебный полигон</string>
     <string name="osm_log">Бревно</string>
-    <string name="osm_jersey_barrier">Барьер Джерси</string>
+    <string name="osm_jersey_barrier">Бетонное дорожное ограждение</string>
     <string name="osm_construction_site">Строительная площадка</string>
     <string name="osm_ridge">Гребень</string>
     <string name="osm_nuclear_explosion_site">Место ядерного взрыва</string>
@@ -1346,7 +1346,7 @@
     <string name="osm_ambulance_station">Станция скорой помощи</string>
     <string name="osm_spikes">Шипы для прокалывания шин</string>
     <string name="osm_generic_hazard">Общая опасность</string>
-    <string name="osm_contact_line">Контактная линия</string>
+    <string name="osm_contact_line">Контактный провод</string>
     <string name="osm_danger_area">Опасная зона</string>
     <string name="osm_chain">Цепной барьер</string>
     <string name="osm_parking_space">Парковочное место</string>
@@ -1368,7 +1368,7 @@
     <string name="street_description_until">На %1$s, %2$s до %3$s</string>
     <string name="street_description_since">На %1$s, %2$s от %3$s</string>
     <string name="osm_city">Город</string>
-    <string name="osm_town">Посёлок</string>
+    <string name="osm_town">Небольшой город</string>
     <string name="osm_neighbourhood">Район</string>
     <string name="osm_village">Деревня</string>
     <string name="osm_hamlet">Хутор</string>
@@ -1376,7 +1376,7 @@
     <string name="osm_river">Река</string>
     <string name="osm_railway">Железная дорога</string>
     <string name="osm_wood">Лес</string>
-    <string name="osm_pavillion">Павильон</string>
+    <string name="osm_pavillion">Спортивный павильон</string>
     <string name="osm_sport">Спортивное сооружение</string>
     <string name="osm_health_food">Магазин здорового питания</string>
     <string name="osm_events_venue">Площадка для мероприятий</string>
@@ -1451,7 +1451,7 @@
     <string name="settings_section_media_controls">Режим управления мультимедиа</string>
     <string name="settings_section_media_controls_description">Эта настройка определяет, как работают кнопки управления мультимедиа на ваших наушниках или пульте.</string>
     <string name="settings_media_controls_original">Исходный режим</string>
-    <string name="settings_media_controls_voice_command">Голосовое управление</string>
+    <string name="settings_media_controls_voice_command">Голосовая команда</string>
     <string name="settings_media_controls_audio_menu">Аудиоменю</string>
     <string name="voice_cmd_help_response">Доступные голосовые команды:</string>
     <string name="voice_cmd_listening">Слушаю…</string>
@@ -1487,7 +1487,7 @@
     <string name="voice_cmd_speech_recognition_error_unknown">Неизвестная ошибка распознавания речи.</string>
     <string name="voice_cmd_speech_recognition_error_unsupported">Распознавание речи не поддерживается на этом телефоне.</string>
     <string name="settings_voice_command_listening_prompt">Озвучивать начало прослушивания</string>
-    <string name="settings_voice_command_listening_prompt_description">Произносить подсказку перед началом распознавания речи.</string>
+    <string name="settings_voice_command_listening_prompt_description">Сообщать голосом, что приложение слушает, перед началом распознавания речи.</string>
     <string name="settings_voice_command_microphone">Микрофон</string>
     <string name="settings_voice_command_microphone_description">Выберите, какой микрофон использовать для голосовых команд.</string>
     <string name="battery_optimization_title">Фоновое использование батареи</string>
@@ -1607,7 +1607,7 @@
     </plurals>
     <string name="help_config_voices_content_ios">Soundscape может использовать любой голос, установленный на iPhone, кроме голосов Siri. Голоса с пометкой *Улучшенное качество* звучат лучше всего, но сначала их нужно загрузить. В приложении «Настройки» iOS откройте «Универсальный доступ» &gt; «Чтение и речь» &gt; «Голоса» и выберите голос. До iOS 26 пункт *Чтение и речь* называется *Устный контент*. Чтобы выбрать голос в Soundscape, откройте меню и выберите *Настройки*, затем *Аудио*, затем *Голоса*.</string>
     <string name="settings_mix_audio">Смешивать звук с другими приложениями</string>
-    <string name="settings_mix_audio_description">Если отключено, другие аудиоприложения будут приостановлены, а элементы управления медиа на экране блокировки станут доступны</string>
+    <string name="settings_mix_audio_description">Если отключено, другие аудиоприложения будут приостановлены, а элементы управления мультимедиа на экране блокировки станут доступны</string>
     <string name="settings_head_tracking">Включить отслеживание головы</string>
     <string name="settings_head_tracking_description">Располагать пространственное аудио относительно направления вашей головы, используя данные движения от поддерживаемых AirPods, Bose Frames или внешнего Bluetooth‑IMU. Калибруется автоматически во время прогулки.</string>
     <string name="settings_head_tracking_description_android">Поворачивает 3D‑звук вместе с вашей головой, а не с телефоном. Работает с Bose Frames или с Bluetooth‑датчиком движения WitMotion, закреплённым на голове. Первые 30 секунд движения используются для калибровки отслеживания головы, а затем расположение всех звуков определяется направлением вашей головы.</string>
@@ -1667,7 +1667,7 @@
     <string name="first_launch_permissions_location_always">Когда iOS спросит о вашем местоположении, выберите «При использовании приложения». Позже iOS спросит, может ли Soundscape использовать ваше местоположение, даже когда вы не пользуетесь приложением. Выберите «Изменить на „Разрешать всегда“», иначе Soundscape перестанет работать, когда телефон заблокирован.</string>
     <string name="first_launch_permissions_location_denied">Не выбрано «Всегда». Нажмите, чтобы открыть Настройки, затем выберите «Геопозиция», выберите «Всегда» и включите «Точная геопозиция».</string>
     <string name="talkback_double_tap_template">Дважды нажмите, чтобы %1$s</string>
-    <string name="menu_manage_locale">Региональные параметры</string>
+    <string name="menu_manage_locale">Язык и регион</string>
     <string name="callouts_audio_beacon_distance">До маяка сейчас %1$s</string>
     <string name="directions_street_settlement">%1$s, %2$s</string>
     <string name="confect_name_next_to">%1$s рядом с %2$s</string>
@@ -1759,7 +1759,7 @@
     <string name="callouts_verbosity_level_detailed">Подробный</string>
     <string name="callouts_verbosity_set">Подробность уточнений: %1$s</string>
     <string name="callouts_streets_and_junctions">Улицы и перекрёстки</string>
-    <string name="callouts_streets_and_junctions_description">Перекрёстки впереди и улица, по которой вы идёте</string>
+    <string name="callouts_streets_and_junctions_description">Перекрёстки впереди и улица, на которой вы находитесь</string>
     <string name="callouts_places_to_call_out">Места для озвучивания</string>
     <string name="callouts_places_to_call_out_description">Какие виды мест озвучиваются, когда вы проходите мимо них. Отметьте сколько угодно или отметьте Всё либо Без мест. Ваши отметки озвучиваются всегда.</string>
     <string name="callouts_places_everything">Всё</string>

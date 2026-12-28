@@ -22,7 +22,7 @@
     <string name="osm_ice_skating">আইস স্কেটিং রিঙ্ক</string>
     <string name="osm_horse_racing">ঘোড়দৌড়ের ট্র্যাক</string>
     <string name="osm_dog_racing">কুকুর দৌড়ের ট্র্যাক</string>
-    <string name="osm_climbing">ক্লাইম্বিং এলাকা</string>
+    <string name="osm_climbing">আরোহণ এলাকা</string>
     <string name="osm_chess">দাবা ক্লাব</string>
     <string name="osm_canadian_football">কানাডীয় ফুটবল মাঠ</string>
     <string name="osm_beachvolleyball">বিচ ভলিবল কোর্ট</string>
@@ -285,7 +285,7 @@
     <string name="osm_language_school">ভাষা শিক্ষা কেন্দ্র</string>
     <string name="osm_public_bookcase">উন্মুক্ত বইয়ের তাক</string>
     <string name="osm_biergarten">বিয়ার গার্ডেন</string>
-    <string name="osm_running">দৌড়ের ট্র্যাক</string>
+    <string name="osm_running">দৌড়ানোর ট্র্যাক</string>
     <string name="osm_glaziery">কাচের দোকান</string>
     <string name="osm_garages">গ্যারেজ</string>
     <string name="osm_retail">খুচরা দোকান</string>
@@ -329,7 +329,7 @@
     <string name="osm_curling">কার্লিং</string>
     <string name="osm_cricket_nets">ক্রিকেট নেট</string>
     <string name="osm_cliff_diving">ক্লিফ ডাইভিং</string>
-    <string name="osm_boules">বুলস</string>
+    <string name="osm_boules">পেতাঁক</string>
     <string name="osm_bobsleigh">ববস্লেই</string>
     <string name="osm_baseball">বেসবল</string>
     <string name="osm_aikido">আইকিডো</string>
@@ -358,7 +358,7 @@
     <string name="osm_baby_goods">শিশুদের সামগ্রীর দোকান</string>
     <string name="osm_tea">চায়ের দোকান</string>
     <string name="osm_pasta">পাস্তার দোকান</string>
-    <string name="osm_coffee">কফি শপ</string>
+    <string name="osm_coffee">কফির দোকান</string>
     <string name="osm_quango">সরকারি সংস্থা</string>
     <string name="osm_political_party">রাজনৈতিক দল</string>
     <string name="osm_association">সমিতি</string>
@@ -369,7 +369,7 @@
     <string name="osm_amusement_arcade">বিনোদন আর্কেড</string>
     <string name="osm_adult_gaming_centre">জুয়ার আর্কেড</string>
     <string name="osm_window_construction">জানালা নির্মাণ</string>
-    <string name="osm_upholsterer">আসবাবপত্র গদি কারিগর</string>
+    <string name="osm_upholsterer">আসবাবের গদি কারিগর</string>
     <string name="osm_shoemaker">জুতা প্রস্তুতকারক</string>
     <string name="osm_sawmill">করাতকল</string>
     <string name="confect_name_pavement">ফুটপাত</string>
@@ -383,7 +383,7 @@
     <string name="offline_maps_storage">মানচিত্রগুলি %1$s-এ সংরক্ষিত হয়, যেখানে %2$s ফাঁকা আছে</string>
     <string name="offline_maps_already_downloaded">ইতিমধ্যে ডাউনলোড করা মানচিত্র</string>
     <string name="offline_maps_extract_damaged">ক্ষতিগ্রস্ত - মুছে ফেলুন এবং আবার ডাউনলোড করুন</string>
-    <string name="offline_maps_extract_outdated">Soundscape-এর নতুন ফিচারগুলো ব্যবহার করতে এই ম্যাপটি আপডেট করুন।</string>
+    <string name="offline_maps_extract_outdated">Soundscape-এর নতুন ফিচারগুলো ব্যবহার করতে এই মানচিত্রটি আপডেট করুন।</string>
     <string name="offline_maps_nearby">কাছাকাছি অফলাইন মানচিত্র</string>
     <string name="offline_maps_loading_manifest">অফলাইন মানচিত্রের তালিকা লোড হচ্ছে</string>
     <string name="offline_maps_manifest_failed">অফলাইন মানচিত্রের ডেটা ডাউনলোড করতে ব্যর্থ হয়েছে</string>
@@ -471,7 +471,7 @@
     <string name="copyright_notices">Soundscape এই চমৎকার তৃতীয় পক্ষের লাইব্রেরি ও ডেটার উপর নির্ভর করে। তাদের লাইসেন্স দেখতে লিঙ্কগুলিতে ক্লিক করুন:</string>
     <string name="osm_copyright">[©OpenStreetMap অবদানকারীরা](https://www.openstreetmap.org/copyright) Soundscape-এ ব্যবহৃত মানচিত্র ও অডিওর জন্য সমস্ত ভৌগোলিক ডেটা সরবরাহ করেন।</string>
     <string name="openmaptiles_copyright">আমরা যে ম্যাপিং টাইলগুলি ব্যবহার করি তা তৈরি করতে [©OpenMapTiles](https://github.com/openmaptiles/openmaptiles/blob/master/LICENSE.md) ব্যবহার করা হয়।</string>
-    <string name="steam_copyright">৩ডি অডিও তৈরি করতে [Steam Audio library ©Valve Corporation](https://github.com/ValveSoftware/steam-audio) ব্যবহার করা হয়, এবং এটি [Apache 2.0 license](https://github.com/ValveSoftware/steam-audio/blob/master/LICENSE.md)-এর অধীনে ব্যবহারের জন্য উপলব্ধ।</string>
+    <string name="steam_copyright">3D অডিও তৈরি করতে [Steam Audio library ©Valve Corporation](https://github.com/ValveSoftware/steam-audio) ব্যবহার করা হয়, এবং এটি [Apache 2.0 license](https://github.com/ValveSoftware/steam-audio/blob/master/LICENSE.md)-এর অধীনে ব্যবহারের জন্য উপলব্ধ।</string>
     <string name="trademark_disclaimer">সমস্ত তৃতীয় পক্ষের পণ্য, কোম্পানির নাম এবং লোগো হল ট্রেডমার্ক বা নিবন্ধিত ট্রেডমার্ক এবং তা তাদের নিজ নিজ মালিকদের সম্পত্তি।</string>
     <string name="osm_office_building">অফিস ভবন</string>
     <string name="osm_school_building">স্কুল ভবন</string>
@@ -494,7 +494,7 @@
     <string name="osm_pitch_cricket">ক্রিকেট মাঠ</string>
     <string name="osm_pitch_rugby">রাগবি মাঠ</string>
     <string name="osm_pitch_field_hockey">ফিল্ড হকি মাঠ</string>
-    <string name="osm_pitch_golf">গলফ পাটিং গ্রিন</string>
+    <string name="osm_pitch_golf">গল্ফ পাটিং গ্রিন</string>
     <string name="osm_pitch_bowls">লন বোলস মাঠ</string>
     <string name="osm_pitch_tennis">টেনিস কোর্ট</string>
     <string name="osm_pitch_basketball">বাস্কেটবল কোর্ট</string>
@@ -519,13 +519,13 @@
     <string name="osm_pitch_horse_racing">ঘোড়দৌড়ের মাঠ</string>
     <string name="osm_pitch_shooting">শুটিং রেঞ্জ</string>
     <string name="osm_pitch_archery">তীরন্দাজি রেঞ্জ</string>
-    <string name="osm_pitch_ice_hockey">আইস হকি রিংক</string>
+    <string name="osm_pitch_ice_hockey">আইস হকি রিঙ্ক</string>
     <string name="osm_pitch_skiing">স্কি ঢাল</string>
     <string name="osm_pitch_skateboard">স্কেট পার্ক</string>
     <string name="osm_pitch_equestrian">ঘোড়সওয়ারি মাঠ</string>
     <string name="osm_pitch_table_tennis">টেবিল টেনিস টেবিল</string>
     <string name="osm_pitch_chess">খোলা জায়গার দাবার বোর্ড</string>
-    <string name="osm_pitch_swimming">সাঁতারের জায়গা</string>
+    <string name="osm_pitch_swimming">সাঁতারের এলাকা</string>
     <string name="osm_pitch_fitness">খোলা জায়গার ব্যায়াম এলাকা</string>
     <string name="osm_pitch_climbing">আরোহণ এলাকা</string>
     <string name="osm_pitch_yoga">যোগব্যায়াম এলাকা</string>
@@ -598,7 +598,7 @@
     <string name="osm_vending_machine">ভেন্ডিং মেশিন</string>
     <string name="osm_playground">খেলার জায়গা</string>
     <string name="osm_pitch">খেলার পিচ</string>
-    <string name="osm_swimming_pool">সাঁতার কাটার পুল</string>
+    <string name="osm_swimming_pool">সুইমিং পুল</string>
     <string name="osm_garden">বাগান</string>
     <string name="osm_park">উদ্যান</string>
     <string name="osm_picnic_table">পিকনিক টেবিল</string>
@@ -621,7 +621,7 @@
     <string name="osm_snow_net">তুষার জাল</string>
     <string name="osm_silo">সাইলো</string>
     <string name="osm_mast">মাস্ট</string>
-    <string name="osm_bird_hide">পাখি পর্যবেক্ষণ আড়াল</string>
+    <string name="osm_bird_hide">পাখি পর্যবেক্ষণ ঘাঁটি</string>
     <string name="osm_transformer_tower">ট্রান্সফরমার টাওয়ার</string>
     <string name="directions_transit_stop_near_poi">%2$s-এর কাছে %1$s</string>
     <string name="directions_transit_stop_street_locality">%1$s, %2$s</string>
@@ -729,7 +729,7 @@
     <string name="directions_cardinal_south_west_bound">দক্ষিণ-পশ্চিমগামী</string>
     <string name="directions_cardinal_west_bound">পশ্চিমগামী</string>
     <string name="directions_cardinal_north_west_bound">উত্তর-পশ্চিমগামী</string>
-    <string name="stationary_on_way">%1$s-এ নড়াচড়া করছেন না</string>
+    <string name="stationary_on_way">%1$s-এ থেমে আছেন</string>
     <plurals name="distance_format_meters">
         <item quantity="one">%1$s মিটার</item>
         <item quantity="other">%1$s মিটার</item>
@@ -802,7 +802,7 @@
     <string name="ui_action_button_ahead_of_me_acc_hint">আপনার সামনের স্থানগুলি সম্পর্কে শুনতে</string>
     <string name="menu_route">রুট নিয়ন্ত্রণ</string>
     <string name="menu_route_next_waypoint">পরবর্তী ওয়েপয়েন্ট</string>
-    <string name="menu_route_previous_waypoint">পূর্ববর্তী ওয়েপয়েন্ট</string>
+    <string name="menu_route_previous_waypoint">আগের ওয়েপয়েন্ট</string>
     <string name="menu_no_routes">কোনো রুট সংরক্ষিত নেই</string>
     <string name="menu_main_menu">প্রধান মেনু</string>
     <string name="ui_menu">মেনু</string>
@@ -822,7 +822,7 @@
     <string name="contact_support_recording_exclude">যোগ করবেন না</string>
     <string name="menu_advanced_markers_and_routes">উন্নত মার্কার ও রুট</string>
     <string name="advanced_markers_and_routes_description">এই স্ক্রিন থেকে আপনি মার্কার ও রুট এক্সপোর্ট বা ইমপোর্ট করতে পারবেন, এবং সমস্ত বিদ্যমান মার্কার ও রুট মুছে ফেলতে পারবেন।</string>
-    <string name="ui_back_button_title">পেছনে</string>
+    <string name="ui_back_button_title">ফিরে যান</string>
     <string name="behavior_experiences_route_nav_title">রুটের বিবরণ</string>
     <string name="behavior_scavenger_hunt_callout_next_flag">%1$s-এ বীকন স্থাপন করা হয়েছে, %2$s দূরে, %4$s-এর মধ্যে %3$s</string>
     <string name="behavior_scavenger_hunt_callout_next_flag_short_route">%1$s-এ বীকন স্থাপন করা হয়েছে, %2$s দূরে</string>
@@ -864,7 +864,7 @@
     <string name="first_launch_soundscape_language">Soundscape ভাষা</string>
     <string name="first_launch_soundscape_language_text">Soundscape-এ আপনি যে ভাষা ব্যবহার করতে চান তা নির্বাচন করুন। আপনি সবসময় অ্যাপ সেটিংসে আপনার নির্বাচন পরিবর্তন করতে পারবেন।</string>
     <string name="first_launch_welcome_title">স্বাগতম!</string>
-    <string name="first_launch_welcome_description">Soundscape-এর স্প্যাশিয়াল অডিও ব্যবহার করে আত্মবিশ্বাসের সাথে পথচলুন</string>
+    <string name="first_launch_welcome_description">Soundscape-এর স্প্যাশিয়াল অডিও ব্যবহার করে আত্মবিশ্বাসের সাথে পথ চলুন</string>
     <string name="first_launch_welcome_button">শুরু করুন</string>
     <string name="first_launch_headphones_title">Soundscape শোনা</string>
     <string name="first_launch_headphones_message_1">যেকোনো হেডফোনের সাথে Soundscape দারুণভাবে কাজ করে। আপনি হেডফোন ব্যবহার করতে চাইলে, এখনই সেগুলি নিয়ে নিন।</string>
@@ -989,7 +989,7 @@
     <string name="osm_tiler">টালি বসানোর কারিগর</string>
     <string name="osm_chimney_sweeper">চিমনি পরিষ্কারক</string>
     <string name="osm_stand_builder">প্রদর্শনী স্টল নির্মাতা</string>
-    <string name="osm_saddler">জিন প্রস্তুতকারী</string>
+    <string name="osm_saddler">ঘোড়ার জিন প্রস্তুতকারী</string>
     <string name="osm_plumber">প্লাম্বার</string>
     <string name="osm_plasterer">পলেস্তারা মিস্ত্রি</string>
     <string name="osm_painter">রংমিস্ত্রি</string>
@@ -1035,7 +1035,7 @@
     <string name="osm_vacant">খালি সম্পত্তি</string>
     <string name="osm_lottery">লটারির দোকান</string>
     <string name="osm_trophy">ট্রফির দোকান</string>
-    <string name="osm_music">বাদ্যযন্ত্রের দোকান</string>
+    <string name="osm_music">সঙ্গীত সামগ্রীর দোকান</string>
     <string name="osm_games">গেমসের দোকান</string>
     <string name="osm_tyres">টায়ারের দোকান</string>
     <string name="osm_sports">ক্রীড়া সামগ্রীর দোকান</string>
@@ -1354,16 +1354,16 @@
     <string name="osm_dyke">বেড়িবাঁধ</string>
     <string name="osm_sump_buster">সাম্প বাস্টার</string>
     <string name="osm_rope">দড়ি</string>
-    <string name="osm_debris">ধ্বংসাবশেষ</string>
+    <string name="osm_debris">ভাঙা জিনিসের স্তূপ</string>
     <string name="osm_road_works">রাস্তার কাজ</string>
-    <string name="osm_lock_gate">লক গেট</string>
+    <string name="osm_lock_gate">খালের লক গেট</string>
     <string name="osm_sinkhole">ভূমি ধসের গর্ত</string>
     <string name="osm_range">শুটিং রেঞ্জ</string>
     <string name="osm_ambulance_station">অ্যাম্বুলেন্স স্টেশন</string>
     <string name="osm_spikes">কাঁটাযুক্ত বাধা</string>
     <string name="osm_generic_hazard">সাধারণ বিপদ</string>
     <string name="osm_contact_line">ওভারহেড বিদ্যুৎ তার</string>
-    <string name="osm_danger_area">বিপদজনক এলাকা</string>
+    <string name="osm_danger_area">বিপজ্জনক এলাকা</string>
     <string name="osm_chain">চেইন বাধা</string>
     <string name="osm_parking_space">পার্কিং স্থান</string>
     <string name="osm_motorcycle_parking">মোটরসাইকেল পার্কিং</string>
@@ -1447,7 +1447,7 @@
     <string name="relative_left_right_direction_behind">পেছনে</string>
     <string name="loading_indicator_content_description">লোড হচ্ছে</string>
     <string name="menu_exit_app">Soundscape থেকে বের হন</string>
-    <string name="offline_map_details_update">অফলাইন ম্যাপ আপডেট করুন</string>
+    <string name="offline_map_details_update">অফলাইন মানচিত্র আপডেট করুন</string>
     <string name="first_launch_callouts_title">আপনার চারপাশের শব্দ শুনুন</string>
     <string name="first_launch_callouts_message">Soundscape আপনি যেখানে আছেন এবং যেখানে যাচ্ছেন সে সম্পর্কে সচেতন থাকতে সাহায্য করে, রাস্তা, মোড় এবং আগ্রহের স্থানগুলির কাছে পৌঁছালে সেগুলি সম্পর্কে ঘোষণা দিয়ে।</string>
     <string name="first_launch_callouts_listen">আপনার পরবর্তী হাঁটার সময় Soundscape কী ঘোষণা করতে পারে তার একটি উদাহরণ শুনুন</string>
@@ -1642,9 +1642,9 @@
     <string name="street_description_relative_near">%1$s-এ, %2$s-এর কাছে</string>
     <string name="directions_road_with_ref_and_name">%1$s (%2$s)</string>
     <string name="oboe_copyright">কম লেটেন্সিতে অডিও চালাতে [Oboe library ©The Android Open Source Project](https://github.com/google/oboe) ব্যবহার করা হয়, এবং এটি [Apache 2.0 license](https://github.com/google/oboe/blob/main/LICENSE)-এর অধীনে ব্যবহারের জন্য উপলব্ধ।</string>
-    <string name="directions_entering_tunnel">একটি টানেলে ঢোকা হচ্ছে</string>
+    <string name="directions_entering_tunnel">একটি সুড়ঙ্গে ঢোকা হচ্ছে</string>
     <string name="directions_entering_tunnel_named">%1$s-এ ঢোকা হচ্ছে</string>
-    <string name="directions_entering_tunnel_vehicle">একটি টানেলে ঢোকা হচ্ছে</string>
+    <string name="directions_entering_tunnel_vehicle">একটি সুড়ঙ্গে ঢোকা হচ্ছে</string>
     <string name="directions_entering_tunnel_named_vehicle">%1$s-এ ঢোকা হচ্ছে</string>
     <string name="help_assistant_page_title">Siri ভয়েস কমান্ড</string>
     <string name="help_assistant_how_heading">কীভাবে বলবেন</string>
@@ -1697,7 +1697,7 @@
     <string name="legacy_migration_needs_map_data">আপনার সংরক্ষিত স্থানগুলি খুঁজে বের করতে Soundscape-এর একটি ইন্টারনেট সংযোগ প্রয়োজন। সংযোগ করে আবার চেষ্টা করুন, অথবা পরের বার Soundscape খোলার সময় এতে ফিরে আসুন।</string>
     <string name="legacy_migration_try_again">আবার চেষ্টা করুন</string>
     <string name="legacy_migration_not_now">এখন নয়</string>
-    <string name="legacy_migration_failed">আপনার ডেটা ইম্পোর্ট করা যায়নি। Soundscape-এর আগের সংস্করণে এটি এখনও রয়েছে — অনুগ্রহ করে সেটিংস, সহায়তা থেকে সাপোর্টের সাথে যোগাযোগ করুন।</string>
+    <string name="legacy_migration_failed">আপনার ডেটা ইম্পোর্ট করা যায়নি। Soundscape-এর আগের সংস্করণে এটি এখনও রয়েছে — অনুগ্রহ করে সেটিংস, সহায়তা থেকে সহায়তার সাথে যোগাযোগ করুন।</string>
     <string name="legacy_migration_continue">চালিয়ে যান</string>
     <string name="callouts_bus_and_tram_stops">বাস ও ট্রাম স্টপ</string>
     <string name="callouts_bus_and_tram_stops_description">পাশ দিয়ে যাওয়ার সময় বাস স্টপ ও ট্রাম স্টপ ঘোষণা করুন</string>
@@ -1720,7 +1720,7 @@
     <string name="markers_sort_action_distance_ascending">দূরত্ব অনুযায়ী সাজাতে, সবচেয়ে কাছেরগুলো আগে</string>
     <string name="markers_sort_action_distance_descending">দূরত্ব অনুযায়ী সাজাতে, সবচেয়ে দূরেরগুলো আগে</string>
     <string name="callouts_verbosity">কলআউট বিবরণ</string>
-    <string name="callouts_verbosity_description">কলআউট বিবরণ ঠিক করে আপনি হাঁটার বা যাতায়াতের সময় Soundscape আপনাকে কতটা জানাবে। বিস্তারিত মোড কাছাকাছি সবকিছু কলআউট করে। সরলীকৃত মোড ছোট পথ ও সার্ভিস রাস্তা বাদ দেয় এবং কম ঘন ঘন পুনরাবৃত্তি করে। প্রয়োজনীয় মোড শুধু রাস্তা, মোড় ও ল্যান্ডমার্ক কলআউট করে, আর গাড়ি বা বাসে যাতায়াতের সময় শুধু প্রধান ও নম্বরযুক্ত সড়ক, বাস স্টপ ছাড়াই। নীরব মোড কোনো স্বয়ংক্রিয় কলআউটই করে না, তবে বীকন, রুট ও হোম স্ক্রিনের বোতামগুলি কাজ করতে থাকে।</string>
+    <string name="callouts_verbosity_description">কলআউট বিবরণ ঠিক করে আপনি হাঁটার বা যাতায়াতের সময় Soundscape আপনাকে কতটা জানাবে। বিস্তারিত মোড কাছাকাছি সবকিছু কলআউট করে। সরলীকৃত মোড ছোট পথ ও সার্ভিস রোড বাদ দেয় এবং কম ঘন ঘন পুনরাবৃত্তি করে। প্রয়োজনীয় মোড শুধু রাস্তা, মোড় ও ল্যান্ডমার্ক কলআউট করে, আর গাড়ি বা বাসে যাতায়াতের সময় শুধু প্রধান ও নম্বরযুক্ত সড়ক, বাস স্টপ ছাড়াই। নীরব মোড কোনো স্বয়ংক্রিয় কলআউটই করে না, তবে বীকন, রুট ও হোম স্ক্রিনের বোতামগুলি কাজ করতে থাকে।</string>
     <string name="callouts_verbosity_level_silent">নীরব</string>
     <string name="callouts_verbosity_level_quiet">প্রয়োজনীয়</string>
     <string name="callouts_verbosity_level_balanced">সরলীকৃত</string>

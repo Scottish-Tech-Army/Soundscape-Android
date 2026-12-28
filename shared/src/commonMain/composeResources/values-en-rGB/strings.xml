@@ -371,7 +371,7 @@
     <string name="osm_recycling_bin">Recycling Bin</string>
     <string name="osm_fountain">Fountain</string>
     <string name="osm_place_of_worship">Place of Worship</string>
-    <string name="osm_water_fountain">Water Fountain</string>
+    <string name="osm_water_fountain">Drinking Fountain</string>
     <string name="osm_car_wash">Car Wash</string>
     <string name="osm_vending_machine">Vending Machine</string>
     <string name="osm_playground">Playground</string>
@@ -477,7 +477,7 @@
     <string name="osm_train_station">Train Station</string>
     <string name="osm_train_station_named">%1$s Train Station</string>
     <string name="osm_tram_stop">Tram Stop</string>
-    <string name="osm_subway_named">%1$s underground station</string>
+    <string name="osm_subway_named">%1$s Underground Station</string>
     <string name="osm_ferry_terminal">Ferry Terminal</string>
     <string name="osm_ferry_terminal_named">%1$s Ferry Terminal</string>
     <string name="confect_name_joins">%1$s that joins %2$s and %3$s</string>
@@ -696,7 +696,7 @@ Please continue to report any problems, however small, through “Contact suppor
     <string name="osm_traffic_cones">Traffic Cones</string>
     <string name="osm_firepit">Fire Pit</string>
     <string name="osm_stone">Stone</string>
-    <string name="osm_surveillance">Surveillance Area</string>
+    <string name="osm_surveillance">Surveillance System</string>
     <string name="osm_monitoring_station">Monitoring Station</string>
     <string name="osm_wayside_shrine">Wayside Shrine</string>
     <string name="osm_wayside_cross">Wayside Cross</string>
@@ -705,7 +705,7 @@ Please continue to report any problems, however small, through “Contact suppor
     <string name="osm_hut">Hut</string>
     <string name="osm_static_caravan">Static Caravan</string>
     <string name="osm_bollard">Bollard</string>
-    <string name="osm_block">Block</string>
+    <string name="osm_block">Concrete Block</string>
     <string name="osm_waste_disposal">Waste Disposal Point</string>
     <string name="osm_photo_booth">Photo Booth</string>
     <string name="osm_bbq">Barbecue</string>
@@ -716,7 +716,7 @@ Please continue to report any problems, however small, through “Contact suppor
     <string name="osm_vacuum_cleaner">Vacuum Cleaner Shop</string>
     <string name="osm_mobile_phone">Mobile Phone Shop</string>
     <string name="osm_carpet">Carpet Shop</string>
-    <string name="osm_trade">Trade Shop</string>
+    <string name="osm_trade">Builders' Merchant</string>
     <string name="osm_garden_centre">Garden Centre</string>
     <string name="osm_florist">Florist</string>
     <string name="osm_fireplace">Fireplace</string>
@@ -766,7 +766,7 @@ Please continue to report any problems, however small, through “Contact suppor
     <string name="osm_camp_site">Campsite</string>
     <string name="osm_rugby_league">Rugby League</string>
     <string name="osm_roller_skating">Roller Skating</string>
-    <string name="osm_multi">Multi-Use</string>
+    <string name="osm_multi">Multi-use Sports Facility</string>
     <string name="osm_ice_hockey">Ice Hockey</string>
     <string name="osm_hapkido">Hapkido</string>
     <string name="osm_croquet">Croquet</string>
@@ -775,7 +775,7 @@ Please continue to report any problems, however small, through “Contact suppor
     <string name="osm_boxing">Boxing</string>
     <string name="osm_bmx">BMX</string>
     <string name="osm_billiards">Billiards</string>
-    <string name="osm_toys">Toyshop</string>
+    <string name="osm_toys">Toy Shop</string>
     <string name="osm_pyrotechnics">Fireworks Shop</string>
     <string name="osm_laundry">Launderette</string>
     <string name="osm_funeral_directors">Funeral Directors</string>
@@ -888,7 +888,7 @@ Please continue to report any problems, however small, through “Contact suppor
     <string name="osm_wrestling">Wrestling</string>
     <string name="osm_toboggan">Toboggan Run</string>
     <string name="osm_skiing">Skiing</string>
-    <string name="osm_rc_car">Remote-Control Car</string>
+    <string name="osm_rc_car">Remote-Control Car Track</string>
     <string name="osm_paddle_tennis">Paddle Tennis</string>
     <string name="osm_hockey">Hockey</string>
     <string name="osm_fencing">Fencing</string>
@@ -949,7 +949,7 @@ Please continue to report any problems, however small, through “Contact suppor
     <string name="osm_cheese">Cheese Shop</string>
     <string name="osm_bakery">Bakery</string>
     <string name="osm_telecommunication">Telecommunications Shop</string>
-    <string name="osm_tax">Tax Office</string>
+    <string name="osm_tax">Tax Adviser's Office</string>
     <string name="osm_real_estate_agent">Estate Agent</string>
     <string name="osm_notary">Notary</string>
     <string name="osm_ngo">NGO Office</string>
@@ -1135,7 +1135,7 @@ Please continue to report any problems, however small, through “Contact suppor
     <string name="osm_doctors">Doctors' Surgery</string>
     <string name="osm_driving_school">Driving School</string>
     <string name="osm_free_flying">Free Flight</string>
-    <string name="osm_religion">Religion</string>
+    <string name="osm_religion">Religious Site</string>
     <string name="osm_kiosk">Kiosk</string>
     <string name="osm_residential">Residential Area</string>
     <string name="osm_food">Food Outlet</string>
@@ -1191,7 +1191,7 @@ Please continue to report any problems, however small, through “Contact suppor
     <string name="osm_campanile">Bell Tower</string>
     <string name="osm_sports_centre">Sports Centre</string>
     <string name="osm_fitness_centre">Fitness Centre</string>
-    <string name="osm_beach_resort">Seaside Resort</string>
+    <string name="osm_beach_resort">Beach Resort</string>
     <string name="osm_village_green">Village Green</string>
     <string name="osm_ship">Ship</string>
     <string name="osm_memorial">Memorial</string>
@@ -1368,9 +1368,9 @@ Please continue to report any problems, however small, through “Contact suppor
     <string name="osm_river">River</string>
     <string name="osm_railway">Railway</string>
     <string name="osm_wood">Wood</string>
-    <string name="osm_pavillion">Pavilion</string>
-    <string name="osm_sport">Sport</string>
-    <string name="osm_health_food">Health Food</string>
+    <string name="osm_pavillion">Sports Pavilion</string>
+    <string name="osm_sport">Sports Venue</string>
+    <string name="osm_health_food">Health Food Shop</string>
     <string name="osm_events_venue">Events Venue</string>
     <string name="menu_help">Help</string>
     <string name="tour_welcome">Welcome to the guided tutorial. This tutorial will guide you through the main features of the app. You can stop the tutorial at any time by tapping Cancel guided tutorial in the Main Menu. Let's start with Places Nearby. It lets you find points of interest. The Places Nearby button is on the Home screen, just below the Search bar. Tap it now to try it.</string>
@@ -1593,7 +1593,7 @@ Please continue to report any problems, however small, through “Contact suppor
     <string name="osm_motorway">Motorway</string>
     <string name="osm_trunk">Trunk Road</string>
     <string name="osm_path">Path</string>
-    <string name="osm_raceway">Raceway</string>
+    <string name="osm_raceway">Racing Circuit</string>
     <string name="osm_busway">Busway</string>
     <string name="osm_bus_guideway">Bus Guideway</string>
     <string name="osm_ferry">Ferry Route</string>
@@ -1635,7 +1635,7 @@ Please continue to report any problems, however small, through “Contact suppor
     <string name="first_launch_permissions_location_always">When iOS asks about your location, choose “Allow While Using App”. Later, iOS will ask whether Soundscape can also use your location when you are not using the app. Choose “Change to Always Allow”, otherwise Soundscape stops working when your phone is locked.</string>
     <string name="first_launch_permissions_location_denied">Not set to Always. Tap to open Settings, then choose Location, select Always and turn on Precise Location.</string>
     <string name="talkback_double_tap_template">Double tap to %1$s</string>
-    <string name="menu_manage_locale">Locale</string>
+    <string name="menu_manage_locale">Language and region</string>
     <string name="callouts_audio_beacon_distance">Beacon is currently %1$s away</string>
     <string name="directions_street_settlement">%1$s, %2$s</string>
     <string name="confect_name_next_to">%1$s next to %2$s</string>

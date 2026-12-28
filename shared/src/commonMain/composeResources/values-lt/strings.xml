@@ -207,7 +207,7 @@
     <string name="callouts_verbosity_level_detailed">Išsamus</string>
     <string name="callouts_verbosity_set">Pranešimų išsamumas: %1$s</string>
     <string name="callouts_streets_and_junctions">Gatvės ir sankryžos</string>
-    <string name="callouts_streets_and_junctions_description">Priekyje esančios sankryžos ir gatvė, kuria einate</string>
+    <string name="callouts_streets_and_junctions_description">Priekyje esančios sankryžos ir gatvė, kurioje esate</string>
     <string name="callouts_places_to_call_out">Apie kurias vietas pranešti</string>
     <string name="callouts_places_to_call_out_description">Apie kokias vietas pranešama, kai pro jas einate. Pažymėkite, kiek norite, arba pažymėkite „Viskas“ ar „Jokių vietų“. Apie jūsų žymes pranešama visada.</string>
     <string name="callouts_places_everything">Viskas</string>
@@ -882,7 +882,7 @@ Ir toliau praneškite apie visas, net ir smulkias, problemas per pagrindinio men
     <string name="osm_pitch_equestrian">Jojimo maniežas</string>
     <string name="osm_pitch_table_tennis">Stalo teniso stalas</string>
     <string name="osm_pitch_chess">Lauko šachmatų lenta</string>
-    <string name="osm_pitch_swimming">Plaukimo vieta</string>
+    <string name="osm_pitch_swimming">Maudykla</string>
     <string name="osm_pitch_fitness">Lauko treniruoklių aikštelė</string>
     <string name="osm_pitch_climbing">Laipiojimo vieta</string>
     <string name="osm_pitch_yoga">Jogos aikštelė</string>
@@ -984,7 +984,7 @@ Ir toliau praneškite apie visas, net ir smulkias, problemas per pagrindinio men
     <string name="osm_signal">Signalinis įrenginys</string>
     <string name="osm_rock">Uola</string>
     <string name="osm_kiln">Degimo krosnis</string>
-    <string name="osm_crane">Kranas</string>
+    <string name="osm_crane">Kėlimo kranas</string>
     <string name="osm_rune_stone">Runų akmuo</string>
     <string name="osm_milestone">Kilometrų stulpelis</string>
     <string name="osm_lifeguard_platform">Gelbėtojų bokštelis</string>
@@ -999,7 +999,7 @@ Ir toliau praneškite apie visas, net ir smulkias, problemas per pagrindinio men
     <string name="osm_gallows">Kartuvės</string>
     <string name="osm_speed_camera">Greičio matuoklis</string>
     <string name="osm_siren">Sirena</string>
-    <string name="osm_pylon">Atrama</string>
+    <string name="osm_pylon">Elektros linijos atrama</string>
     <string name="osm_mineshaft">Kasyklos šachta</string>
     <string name="osm_flagpole">Vėliavos stiebas</string>
     <string name="osm_optical_telegraph">Optinis telegrafas</string>
@@ -1010,7 +1010,7 @@ Ir toliau praneškite apie visas, net ir smulkias, problemas per pagrindinio men
     <string name="osm_firepit">Laužavietė</string>
     <string name="osm_stone">Akmuo</string>
     <string name="osm_surveillance">Vaizdo stebėjimas</string>
-    <string name="osm_monitoring_station">Stebėjimo stotis</string>
+    <string name="osm_monitoring_station">Matavimo stotis</string>
     <string name="osm_wayside_shrine">Pakelės koplytėlė</string>
     <string name="osm_wayside_cross">Pakelės kryžius</string>
     <string name="osm_tomb">Kapas</string>
@@ -1018,7 +1018,7 @@ Ir toliau praneškite apie visas, net ir smulkias, problemas per pagrindinio men
     <string name="osm_hut">Trobelė</string>
     <string name="osm_static_caravan">Gyvenamasis vagonėlis</string>
     <string name="osm_bollard">Stulpelis</string>
-    <string name="osm_block">Blokas</string>
+    <string name="osm_block">Betono blokas</string>
     <string name="osm_waste_disposal">Atliekų konteineris</string>
     <string name="osm_photo_booth">Fotografavimo kabina</string>
     <string name="osm_bbq">Kepsninė</string>
@@ -1383,7 +1383,7 @@ Ir toliau praneškite apie visas, net ir smulkias, problemas per pagrindinio men
     <string name="osm_caravan_site">Kemperių aikštelė</string>
     <string name="osm_weightlifting">Sunkiosios atletikos salė</string>
     <string name="osm_taekwondo">Tekvondo klubas</string>
-    <string name="osm_swimming">Plaukimo baseinas</string>
+    <string name="osm_swimming">Baseinas</string>
     <string name="osm_surfing">Banglenčių sporto vieta</string>
     <string name="osm_skating">Čiuožykla</string>
     <string name="osm_racquet">Rakečių sporto vieta</string>
@@ -1448,7 +1448,7 @@ Ir toliau praneškite apie visas, net ir smulkias, problemas per pagrindinio men
     <string name="osm_doctors">Gydytojų kabinetas</string>
     <string name="osm_driving_school">Vairavimo mokykla</string>
     <string name="osm_free_flying">Laisvasis skraidymas</string>
-    <string name="osm_religion">Religija</string>
+    <string name="osm_religion">Religinė vieta</string>
     <string name="osm_kiosk">Kioskas</string>
     <string name="osm_residential">Gyvenamasis rajonas</string>
     <string name="osm_food">Maisto prekybos vieta</string>
@@ -1518,7 +1518,7 @@ Ir toliau praneškite apie visas, net ir smulkias, problemas per pagrindinio men
     <string name="osm_arts_centre">Menų centras</string>
     <string name="osm_ranger_station">Parko prižiūrėtojų stotis</string>
     <string name="osm_hospital">Ligoninė</string>
-    <string name="osm_track">Trasa</string>
+    <string name="osm_track">Takas</string>
     <string name="osm_conference_centre">Konferencijų centras</string>
     <string name="osm_viewpoint">Apžvalgos aikštelė</string>
     <string name="osm_supermarket">Maisto prekių parduotuvė</string>

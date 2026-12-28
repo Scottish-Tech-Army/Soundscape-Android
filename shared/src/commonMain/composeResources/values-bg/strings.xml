@@ -189,19 +189,19 @@
     <string name="directions_transit_stop_street_locality">%1$s, %2$s</string>
     <string name="directions_transit_stop_street_locality_bound">%1$s, %2$s %3$s</string>
     <string name="directions_transit_stop_common_name_bound">%1$s %2$s</string>
-    <string name="directions_transit_stop_with_landmark">%1$s за %2$s</string>
-    <string name="directions_name_goes_left">%1$s, завива наляво</string>
-    <string name="directions_name_goes_right">%1$s, завива надясно</string>
+    <string name="directions_transit_stop_with_landmark">%1$s близо до %2$s</string>
+    <string name="directions_name_goes_left">%1$s, води наляво</string>
+    <string name="directions_name_goes_right">%1$s, води надясно</string>
     <string name="directions_name_continues_ahead">%1$s, продължава напред</string>
-    <string name="directions_ahead_road">Напред %1$s</string>
-    <string name="directions_ahead_road_heading_n">Напред %1$s, вървите на север</string>
-    <string name="directions_ahead_road_heading_ne">Напред %1$s, вървите на североизток</string>
-    <string name="directions_ahead_road_heading_e">Напред %1$s, вървите на изток</string>
-    <string name="directions_ahead_road_heading_se">Напред %1$s, вървите на югоизток</string>
-    <string name="directions_ahead_road_heading_s">Напред %1$s, вървите на юг</string>
-    <string name="directions_ahead_road_heading_sw">Напред %1$s, вървите на югозапад</string>
-    <string name="directions_ahead_road_heading_w">Напред %1$s, вървите на запад</string>
-    <string name="directions_ahead_road_heading_nw">Напред %1$s, вървите на северозапад</string>
+    <string name="directions_ahead_road">Отпред %1$s</string>
+    <string name="directions_ahead_road_heading_n">Отпред %1$s, вървите на север</string>
+    <string name="directions_ahead_road_heading_ne">Отпред %1$s, вървите на североизток</string>
+    <string name="directions_ahead_road_heading_e">Отпред %1$s, вървите на изток</string>
+    <string name="directions_ahead_road_heading_se">Отпред %1$s, вървите на югоизток</string>
+    <string name="directions_ahead_road_heading_s">Отпред %1$s, вървите на юг</string>
+    <string name="directions_ahead_road_heading_sw">Отпред %1$s, вървите на югозапад</string>
+    <string name="directions_ahead_road_heading_w">Отпред %1$s, вървите на запад</string>
+    <string name="directions_ahead_road_heading_nw">Отпред %1$s, вървите на северозапад</string>
     <string name="directions_near_road_and_settlement">Близо до %1$s и в близост до %2$s</string>
     <string name="directions_junction_with_ref">Възел %1$s</string>
     <string name="directions_junction_with_ref_and_name">Възел %1$s, %2$s</string>
@@ -323,7 +323,7 @@
         <item quantity="other">%1$s байта</item>
     </plurals>
     <string name="route_beacon_progress">Маяк при %1$s</string>
-    <string name="home_screen_title">Начало на Soundscape</string>
+    <string name="home_screen_title">Начален екран на Soundscape</string>
     <string name="settings_reset_button">Възстановяване на настройките по подразбиране</string>
     <string name="settings_reset_button_hint">възстановяване на настройките по подразбиране и рестартиране на приложението.</string>
     <string name="settings_reset_dialog_title">Сигурни ли сте?</string>
@@ -421,16 +421,16 @@
     <string name="osm_pitch_equestrian">Манеж</string>
     <string name="osm_pitch_table_tennis">Маса за тенис на маса</string>
     <string name="osm_pitch_chess">Шахматна дъска на открито</string>
-    <string name="osm_pitch_swimming">Място за къпане</string>
+    <string name="osm_pitch_swimming">Зона за плуване</string>
     <string name="osm_pitch_fitness">Фитнес на открито</string>
-    <string name="osm_pitch_climbing">Място за катерене</string>
+    <string name="osm_pitch_climbing">Зона за катерене</string>
     <string name="osm_pitch_yoga">Място за йога</string>
     <string name="osm_pitch_gymnastics">Място за гимнастика</string>
-    <string name="osm_pitch_free_flying">Място за парапланеризъм</string>
+    <string name="osm_pitch_free_flying">Зона за парапланеризъм</string>
     <string name="osm_picnic_area">Зона за пикник</string>
     <string name="osm_main_entrance">главен вход</string>
-    <string name="osm_entrance_named_with_destination">%1$s %2$s от %3$s</string>
-    <string name="osm_entrance_with_destination">%1$s %2$s</string>
+    <string name="osm_entrance_named_with_destination">%1$s, %2$s от %3$s</string>
+    <string name="osm_entrance_with_destination">%1$s, %2$s</string>
     <string name="osm_tag_ferry_terminal">Фериботен терминал</string>
     <string name="osm_tag_ferry_terminal_named">Фериботен терминал %1$s</string>
     <string name="osm_crossing">Пешеходна пътека</string>
@@ -443,7 +443,7 @@
     <string name="osm_pedestrian_street">Пешеходна улица</string>
     <string name="osm_bicycle_path">Велоалея</string>
     <string name="osm_residential_street">Жилищна улица</string>
-    <string name="osm_service_road">Служебен път</string>
+    <string name="osm_service_road">Обслужващ път</string>
     <string name="osm_road">Път</string>
     <string name="osm_motorway">Магистрала</string>
     <string name="osm_trunk">Първокласен път</string>
@@ -503,7 +503,7 @@
     <string name="osm_fire_extinguisher">Пожарогасител</string>
     <string name="osm_defibrillator">Дефибрилатор</string>
     <string name="osm_guide">Пътепоказател</string>
-    <string name="osm_water">Вода</string>
+    <string name="osm_water">Водоем</string>
     <string name="osm_fire_hose">Пожарен маркуч</string>
     <string name="osm_fire_flapper">Уред за гасене на пожари</string>
     <string name="osm_information_point">Информационен пункт</string>
@@ -538,7 +538,7 @@
     <string name="osm_gallows">Бесилка</string>
     <string name="osm_speed_camera">Камера за скорост</string>
     <string name="osm_siren">Сирена</string>
-    <string name="osm_pylon">Пилон</string>
+    <string name="osm_pylon">Електрически стълб</string>
     <string name="osm_mineshaft">Минна шахта</string>
     <string name="osm_flagpole">Флагщок</string>
     <string name="osm_optical_telegraph">Оптичен телеграф</string>
@@ -625,7 +625,7 @@
     <string name="osm_cricket">Крикет</string>
     <string name="osm_cockfighting">Боеве с петли</string>
     <string name="osm_boxing">Бокс</string>
-    <string name="osm_bmx">БМХ</string>
+    <string name="osm_bmx">BMX</string>
     <string name="osm_billiards">Билярд</string>
     <string name="osm_toys">Магазин за играчки</string>
     <string name="osm_pyrotechnics">Магазин за фойерверки</string>
@@ -637,7 +637,7 @@
     <string name="osm_apartment">Апартамент</string>
     <string name="osm_water_ski">Водни ски</string>
     <string name="osm_water_polo">Водна топка</string>
-    <string name="osm_table_soccer">Кикер</string>
+    <string name="osm_table_soccer">Джаги</string>
     <string name="osm_table_tennis">Тенис на маса</string>
     <string name="osm_skateboard">Скейтборд</string>
     <string name="osm_sailing">Ветроходство</string>
@@ -887,7 +887,7 @@
     <string name="osm_clothes">Магазин за дрехи</string>
     <string name="osm_butcher">Месарница</string>
     <string name="osm_water_utility">Водоснабдителна компания</string>
-    <string name="osm_realtor">Агент по недвижими имоти</string>
+    <string name="osm_realtor">Агенция за недвижими имоти</string>
     <string name="osm_company">Фирма</string>
     <string name="osm_accountant">Счетоводител</string>
     <string name="osm_bunker_silo">Силозен бункер</string>
@@ -903,7 +903,7 @@
     <string name="osm_house">Къща</string>
     <string name="osm_helipad">Хеликоптерна площадка</string>
     <string name="osm_apron">Самолетен перон</string>
-    <string name="osm_consumer_electronics_store">Магазин за битова електроника</string>
+    <string name="osm_consumer_electronics_store">Магазин за електроника</string>
     <string name="osm_speciality_store">Специализиран магазин</string>
     <string name="osm_defined">Определено</string>
     <string name="osm_sauna">Сауна</string>
@@ -992,7 +992,7 @@
     <string name="osm_residential">Жилищна зона</string>
     <string name="osm_food">Магазин за храна</string>
     <string name="osm_waterfall">Водопад</string>
-    <string name="osm_boatyard">Корабостроителница</string>
+    <string name="osm_boatyard">Лодкостроителница</string>
     <string name="osm_theme_park">Тематичен парк</string>
     <string name="osm_roundhouse">Локомотивно депо</string>
     <string name="osm_generator">Генератор</string>
@@ -1057,9 +1057,9 @@
     <string name="osm_arts_centre">Център за изкуства</string>
     <string name="osm_ranger_station">Станция на горски рейнджъри</string>
     <string name="osm_hospital">Болница</string>
-    <string name="osm_track">Писта</string>
+    <string name="osm_track">Черен път</string>
     <string name="osm_conference_centre">Конферентен център</string>
-    <string name="osm_viewpoint">Гледна точка</string>
+    <string name="osm_viewpoint">Място с панорамна гледка</string>
     <string name="osm_supermarket">Супермаркет</string>
     <string name="osm_peak">Връх</string>
     <string name="osm_storage_tank">Резервоар за съхранение</string>
@@ -1090,7 +1090,7 @@
     <string name="osm_gasometer">Газхолдер</string>
     <string name="osm_water_park">Аквапарк</string>
     <string name="osm_bandstand">Естрада</string>
-    <string name="osm_wreck">Останки</string>
+    <string name="osm_wreck">Останки от кораб</string>
     <string name="osm_pillory">Позорен стълб</string>
     <string name="osm_monastery">Манастир</string>
     <string name="osm_locomotive">Локомотив</string>
@@ -1217,7 +1217,7 @@
     <string name="osm_sport">Спорт</string>
     <string name="osm_health_food">Магазин за здравословна храна</string>
     <string name="osm_events_venue">Място за събития</string>
-    <string name="tour_welcome">Добре дошли в ръководения урок. Този урок ще Ви преведе през основните функции на приложението. Можете да спрете урока по всяко време, като докоснете Отказ от ръководения урок в главното меню. Нека започнем с Места наблизо. Тази функция Ви позволява да намирате забележителности. Бутонът Места наблизо се намира на началния екран, точно под лентата за търсене. Докоснете го сега, за да опитате.</string>
+    <string name="tour_welcome">Добре дошли в ръководения урок. Този урок ще Ви преведе през основните функции на приложението. Можете да спрете урока по всяко време, като докоснете Отказ от ръководения урок в основното меню. Нека започнем с Места наблизо. Тази функция Ви позволява да намирате забележителности. Бутонът Места наблизо се намира на началния екран, точно под лентата за търсене. Докоснете го сега, за да опитате.</string>
     <string name="tour_select_place">„Места наблизо“ групира забележителностите по тип. Разгледайте местата в списъците и изберете едно.</string>
     <string name="tour_create_marker_started">Чудесно! Вече сте на екрана с подробности за местоположението. Оттук можете да запазите това местоположение като маркер, както и да извършите други действия. Със Soundscape можете да маркирате всяко място, което е важно за Вас, като дома си, автобусната си спирка или дори мястото, на което стоите. Опитайте сега. Запазете това местоположение като маркер, като докоснете Запази като маркер.</string>
     <string name="tour_create_marker_done">Чудесно! При създаване на маркер можете да редактирате името му и да добавяте бележки. Опитайте сега, а когато сте готови, докоснете Готово.</string>
@@ -1230,8 +1230,8 @@
     <string name="tour_beacon_demo">Сега чувате аудио маяка. Той се възпроизвежда от посоката на дестинацията Ви. Когато завъртите телефона си, ще чуете как маякът се движи и звукът му се променя. Опитайте сега.</string>
     <string name="tour_beacon_demo_locked">Когато телефонът Ви е заключен, маякът продължава да звучи. Ако вървите или сте в превозно средство, приложението използва посоката Ви на движение, за да възпроизведе аудио маяка. Дори когато телефонът Ви е заключен обаче, можете да го държите хоризонтално пред себе си, като компас. Тогава маякът използва посоката, в която сочи телефонът Ви. Опитайте сега.</string>
     <string name="tour_stop_beacon">Когато сте готови да спрете маяка, докоснете бутона „Спри маршрута“.</string>
-    <string name="tour_finish">С това урокът приключва. Можете да го стартирате отново от главното меню. Надяваме се приложението да ви бъде полезно!</string>
-    <string name="tour_cancel">Ръководеният урок беше отменен. Ако желаете, можете да го стартирате отново от главното меню.</string>
+    <string name="tour_finish">С това урокът приключва. Можете да го стартирате отново от основното меню. Надяваме се приложението да ви бъде полезно!</string>
+    <string name="tour_cancel">Ръководеният урок беше отменен. Ако желаете, можете да го стартирате отново от основното меню.</string>
     <string name="menu_audio_tutorial">Ръководен урок</string>
     <string name="menu_audio_tutorial_cancel">Отказ от ръководения урок</string>
     <string name="tour_continue_button">Продължи</string>
@@ -1274,9 +1274,9 @@
         <item quantity="one">на %1$s градуса</item>
         <item quantity="other">на %1$s градуса</item>
     </plurals>
-    <string name="relative_left_right_direction_ahead">Напред</string>
-    <string name="relative_left_right_direction_ahead_left">Напред вляво</string>
-    <string name="relative_left_right_direction_ahead_right">Напред вдясно</string>
+    <string name="relative_left_right_direction_ahead">Отпред</string>
+    <string name="relative_left_right_direction_ahead_left">Отпред вляво</string>
+    <string name="relative_left_right_direction_ahead_right">Отпред вдясно</string>
     <string name="relative_left_right_direction_left">Вляво</string>
     <string name="relative_left_right_direction_right">Вдясно</string>
     <string name="relative_left_right_direction_behind_left">Отзад вляво</string>
@@ -1380,7 +1380,7 @@
     <string name="help_explore_page_title">Пред мен</string>
     <string name="help_creating_markers_page_title">Създаване на маркери</string>
     <string name="help_edit_markers_page_title">Персонализиране на маркери</string>
-    <string name="help_remote_page_title">Използване на медийните контроли</string>
+    <string name="help_remote_page_title">Използване на мултимедийните контроли</string>
     <string name="terms_of_use_title">Условия за ползване</string>
     <string name="terms_of_use_message">Използването на Soundscape от Ваша страна се урежда от условията на %1$s и условията, посочени по-долу (наричани заедно *„Условия за ползване“*).</string>
     <string name="terms_of_use_service_agreement">Споразумение за услуги на Scottish Tech Army</string>
@@ -1437,7 +1437,7 @@
     <string name="help_text_automatic_callouts_when_1">Когато наближавате кръстовище, Soundscape назовава всеки път, който излиза от него. Чувате кой път води наляво, кой продължава направо и кой води надясно.</string>
     <string name="help_text_automatic_callouts_when_2">Отворете менюто и изберете *Настройки*, след това *Управление на аудио съобщенията*. *Детайлност на съобщенията* има четири нива.\n\n*Подробно* съобщава за всичко наблизо.\n\n*Опростено* пропуска малките пътеки и обслужващите пътища и се повтаря по-рядко.\n\n*Основно* съобщава само за улици, кръстовища и забележителности.\n\n*Без звук* не дава автоматични аудио съобщения. Маяците, маршрутите и бутоните на началния екран продължават да работят.</string>
     <string name="help_text_automatic_callouts_when_3">*Управление на аудио съобщенията* има още две настройки. *Улици и кръстовища* включва или изключва съобщенията за улици и кръстовища. *Места за съобщаване* избира какви видове места чувате, например *Обществен транспорт* или *Храна и напитки*. За Вашите маркери се съобщава винаги.</string>
-    <string name="help_text_automatic_callouts_how_1">Натиснете *назад* на управлението на слушалките. Всяко натискане преминава едно ниво по-тихо: *Подробно*, *Опростено*, *Основно*, след това *Без звук*. Още едно натискане връща към *Подробно*. Вижте помощната страница *Използване на медийните контроли*.</string>
+    <string name="help_text_automatic_callouts_how_1">Натиснете *назад* на управлението на слушалките. Всяко натискане преминава едно ниво по-тихо: *Подробно*, *Опростено*, *Основно*, след това *Без звук*. Още едно натискане връща към *Подробно*. Вижте помощната страница *Използване на мултимедийните контроли*.</string>
     <string name="help_text_automatic_callouts_how_2">Изберете бутона *Сън* в горната част на началния екран. Soundscape спира да използва местоположението Ви и не издава звук, докато не изберете *Събуждане сега*. Или изберете *Събуждане при напускане* и Soundscape се събужда, когато напуснете мястото, на което сте.</string>
     <string name="help_text_automatic_callouts_vehicle">Soundscape забелязва, когато се движите със скоростта на превозно средство. Тогава спира да съобщава за кръстовища и близки магазини, защото те отминават твърде бързо. Вместо това съобщава за пътя, по който се движите, забележителности, спирки и гари, реки и тунели.</string>
     <string name="help_callouts_intersections_heading">Кръстовища</string>
@@ -1620,7 +1620,7 @@
     <string name="offline_map_type_country">Цяла държава</string>
     <string name="offline_map_storage_title">Съхранение на офлайн карти</string>
     <string name="offline_map_storage_description">Можете да изтеглите карти и да ги съхраните на телефона си, така че Soundscape да работи без интернет връзка. По подразбиране картите се запазват във външното хранилище на телефона Ви, но тук можете да изберете друго местоположение.</string>
-    <string name="offline_map_wifi_only">Използвай само WiFi за изтегляне на карти</string>
+    <string name="offline_map_wifi_only">Използвай само Wi-Fi за изтегляне на карти</string>
     <string name="offline_map_download_complete">Изтеглянето завърши</string>
     <string name="offline_map_download_cancelled">Изтеглянето е отменено</string>
     <string name="offline_map_download_error">Грешка при изтеглянето</string>
@@ -1727,7 +1727,7 @@
     <string name="callouts_verbosity_level_detailed">Подробно</string>
     <string name="callouts_verbosity_set">Детайлност на съобщенията: %1$s</string>
     <string name="callouts_streets_and_junctions">Улици и кръстовища</string>
-    <string name="callouts_streets_and_junctions_description">Кръстовищата пред Вас и улицата, по която вървите</string>
+    <string name="callouts_streets_and_junctions_description">Кръстовищата пред Вас и улицата, по която се движите</string>
     <string name="callouts_places_to_call_out">Места за съобщаване</string>
     <string name="callouts_places_to_call_out_description">Кои видове места се съобщават, когато минавате покрай тях. Отметнете колкото искате или отметнете Всичко или Без места. Вашите маркери се съобщават винаги.</string>
     <string name="callouts_places_everything">Всичко</string>

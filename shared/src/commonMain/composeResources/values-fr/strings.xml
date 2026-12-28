@@ -421,7 +421,7 @@
     <string name="osm_pitch_chess">Échiquier extérieur</string>
     <string name="osm_pitch_swimming">Zone de baignade</string>
     <string name="osm_pitch_fitness">Espace de fitness extérieur</string>
-    <string name="osm_pitch_climbing">Espace d'escalade</string>
+    <string name="osm_pitch_climbing">Site d'escalade</string>
     <string name="osm_pitch_yoga">Espace de yoga</string>
     <string name="osm_pitch_gymnastics">Espace de gymnastique</string>
     <string name="osm_pitch_free_flying">Site de parapente</string>
@@ -636,7 +636,7 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="menu_open_source_licenses">Licences open source</string>
     <string name="menu_privacy_policy">Politique de confidentialité</string>
     <string name="osm_tag_ferry_terminal">Terminal de ferry</string>
-    <string name="osm_tag_ferry_terminal_named">Terminal de ferry %1$s</string>
+    <string name="osm_tag_ferry_terminal_named">Terminal de ferry {fr:de %1$s}</string>
     <string name="osm_office">Bureau</string>
     <string name="osm_school">École</string>
     <string name="osm_roof">Toit</string>
@@ -655,7 +655,7 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="osm_fire_extinguisher">Extincteur</string>
     <string name="osm_defibrillator">Défibrillateur</string>
     <string name="osm_guide">Panneau indicateur</string>
-    <string name="osm_water">Eau</string>
+    <string name="osm_water">Plan d'eau</string>
     <string name="osm_fire_hose">Tuyau d'incendie</string>
     <string name="osm_fire_flapper">Batte anti-feu</string>
     <string name="osm_information_point">Point d'information</string>
@@ -674,7 +674,7 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="osm_generic_object">Objet générique</string>
     <string name="osm_signal">Signal</string>
     <string name="osm_rock">Rocher</string>
-    <string name="osm_kiln">Four</string>
+    <string name="osm_kiln">Four à céramique</string>
     <string name="osm_crane">Grue</string>
     <string name="osm_rune_stone">Pierre runique</string>
     <string name="osm_milestone">Borne kilométrique</string>
@@ -690,7 +690,7 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="osm_gallows">Potence</string>
     <string name="osm_speed_camera">Radar de contrôle de vitesse</string>
     <string name="osm_siren">Sirène</string>
-    <string name="osm_pylon">Pylône</string>
+    <string name="osm_pylon">Pylône électrique</string>
     <string name="osm_mineshaft">Puits de mine</string>
     <string name="osm_flagpole">Mât de drapeau</string>
     <string name="osm_optical_telegraph">Télégraphe optique</string>
@@ -709,7 +709,7 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="osm_hut">Hutte</string>
     <string name="osm_static_caravan">Caravane fixe</string>
     <string name="osm_bollard">Potelet</string>
-    <string name="osm_block">Bloc</string>
+    <string name="osm_block">Bloc de béton</string>
     <string name="osm_waste_disposal">Point de collecte des déchets</string>
     <string name="osm_photo_booth">Cabine photo</string>
     <string name="osm_bbq">Barbecue</string>
@@ -726,7 +726,7 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="osm_fireplace">Cheminée</string>
     <string name="osm_massage">Salon de massage</string>
     <string name="osm_herbalist">Herboristerie</string>
-    <string name="osm_bag">Magasin de bagages</string>
+    <string name="osm_bag">Magasin de sacs et bagages</string>
     <string name="osm_pastry">Pâtisserie</string>
     <string name="osm_deli">Épicerie fine</string>
     <string name="osm_beverages">Magasin de boissons</string>
@@ -762,7 +762,7 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="osm_language_school">École de langues</string>
     <string name="osm_public_bookcase">Boîte à livres</string>
     <string name="osm_biergarten">Jardin à bière</string>
-    <string name="osm_running">Piste de course</string>
+    <string name="osm_running">Piste de course à pied</string>
     <string name="osm_glaziery">Vitrerie</string>
     <string name="osm_garages">Boxes de garage</string>
     <string name="osm_retail">Commerce de détail</string>
@@ -770,7 +770,7 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="osm_camp_site">Camping</string>
     <string name="osm_rugby_league">Terrain de rugby à XIII</string>
     <string name="osm_roller_skating">Patinage à roulettes</string>
-    <string name="osm_multi">Polyvalent</string>
+    <string name="osm_multi">Installation polyvalente</string>
     <string name="osm_ice_hockey">Hockey sur glace</string>
     <string name="osm_hapkido">École de Hapkido</string>
     <string name="osm_croquet">Croquet</string>
@@ -866,7 +866,7 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="osm_bungalow">Bungalow</string>
     <string name="osm_detached">Maison individuelle</string>
     <string name="osm_hair_dresser">Salon de coiffure</string>
-    <string name="osm_clothing_store">Boutique de vêtements</string>
+    <string name="osm_clothing_store">Magasin de vêtements</string>
     <string name="osm_user">Utilisateur</string>
     <string name="osm_dojo">Dojo</string>
     <string name="osm_nightclub">Boîte de nuit</string>
@@ -892,7 +892,7 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="osm_wrestling">Lutte</string>
     <string name="osm_toboggan">Piste de luge</string>
     <string name="osm_skiing">Ski alpin</string>
-    <string name="osm_rc_car">Voiture radiocommandée</string>
+    <string name="osm_rc_car">Piste de voitures radiocommandées</string>
     <string name="osm_paddle_tennis">Padel</string>
     <string name="osm_hockey">Hockey</string>
     <string name="osm_fencing">Escrime</string>
@@ -929,7 +929,7 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="osm_indoor_play">Aire de jeux couverte</string>
     <string name="osm_escape_game">Escape game</string>
     <string name="osm_resort">Complexe de vacances</string>
-    <string name="osm_folly">Fabrique</string>
+    <string name="osm_folly">Folie architecturale</string>
     <string name="osm_agrarian">Magasin agricole</string>
     <string name="osm_hairdresser_supply">Fournitures de coiffure</string>
     <string name="osm_doors">Magasin de portes</string>
@@ -1139,7 +1139,7 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="osm_doctors">Cabinet médical</string>
     <string name="osm_driving_school">Auto-école</string>
     <string name="osm_free_flying">Vol libre</string>
-    <string name="osm_religion">Religion</string>
+    <string name="osm_religion">Lieu religieux</string>
     <string name="osm_kiosk">Kiosque</string>
     <string name="osm_residential">Zone résidentielle</string>
     <string name="osm_food">Commerce alimentaire</string>
@@ -1289,7 +1289,7 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="osm_station">Station</string>
     <string name="osm_toll_booth">Cabine de péage</string>
     <string name="osm_lift">Ascenseur</string>
-    <string name="osm_unmanaged_crossing">Passage piéton non contrôlé</string>
+    <string name="osm_unmanaged_crossing">Passage piéton sans feux</string>
     <string name="osm_pharmacy">Pharmacie</string>
     <string name="osm_kneipp_water_cure">Cure Kneipp</string>
     <string name="osm_food_court">Espace de restauration</string>
@@ -1327,7 +1327,7 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="osm_cliff">Falaise</string>
     <string name="osm_training_area">Zone d'entraînement</string>
     <string name="osm_log">Tronc d'arbre</string>
-    <string name="osm_jersey_barrier">Barrière Jersey</string>
+    <string name="osm_jersey_barrier">Séparateur en béton</string>
     <string name="osm_construction_site">Chantier</string>
     <string name="osm_ridge">Crête</string>
     <string name="osm_nuclear_explosion_site">Site d'explosion nucléaire</string>
@@ -1342,7 +1342,7 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="osm_ambulance_station">Station d'ambulances</string>
     <string name="osm_spikes">Herse anti-véhicules</string>
     <string name="osm_generic_hazard">Danger générique</string>
-    <string name="osm_contact_line">Fil de contact</string>
+    <string name="osm_contact_line">Caténaire</string>
     <string name="osm_danger_area">Zone dangereuse</string>
     <string name="osm_chain">Barrière en chaîne</string>
     <string name="osm_parking_space">Place de stationnement</string>
@@ -1372,7 +1372,7 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="osm_river">Rivière</string>
     <string name="osm_railway">Voie ferrée</string>
     <string name="osm_wood">Bois</string>
-    <string name="osm_pavillion">Pavillon</string>
+    <string name="osm_pavillion">Pavillon sportif</string>
     <string name="osm_sport">Installation sportive</string>
     <string name="osm_health_food">Magasin d'aliments naturels</string>
     <string name="osm_events_venue">Salle d'événements</string>
@@ -1483,7 +1483,7 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="voice_cmd_speech_recognition_error_unknown">Erreur inconnue de la reconnaissance vocale.</string>
     <string name="voice_cmd_speech_recognition_error_unsupported">La reconnaissance vocale n’est pas prise en charge sur ce téléphone.</string>
     <string name="settings_voice_command_listening_prompt">Annoncer l’écoute</string>
-    <string name="settings_voice_command_listening_prompt_description">Lire un message d’annonce avant que la reconnaissance vocale ne commence.</string>
+    <string name="settings_voice_command_listening_prompt_description">Annonce que l’application écoute avant le début de la reconnaissance vocale.</string>
     <string name="settings_voice_command_microphone">Microphone</string>
     <string name="settings_voice_command_microphone_description">Choisissez quel microphone utiliser pour les commandes vocales.</string>
     <string name="battery_optimization_title">Utilisation de la batterie en arrière‑plan</string>
@@ -1609,7 +1609,7 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="osm_motorway">Autoroute</string>
     <string name="osm_trunk">Route principale</string>
     <string name="osm_path">Chemin</string>
-    <string name="osm_raceway">Piste de course</string>
+    <string name="osm_raceway">Circuit de course</string>
     <string name="osm_busway">Voie réservée aux bus</string>
     <string name="osm_bus_guideway">Voie guidée pour bus</string>
     <string name="osm_ferry">Traversée en ferry</string>
@@ -1621,8 +1621,8 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="directions_transit_stop_street_locality_bound">%1$s, %2$s %3$s</string>
     <string name="directions_transit_stop_common_name_bound">%1$s %2$s</string>
     <string name="directions_transit_stop_with_landmark">%1$s près {fr:de %2$s}</string>
-    <string name="directions_junction_with_ref">Sortie %1$s</string>
-    <string name="directions_junction_with_ref_and_name">Sortie %1$s, %2$s</string>
+    <string name="directions_junction_with_ref">la sortie %1$s</string>
+    <string name="directions_junction_with_ref_and_name">la sortie %1$s, %2$s</string>
     <string name="directions_on_road">{fr:Sur %1$s}</string>
     <string name="directions_on_road_and_settlement">{fr:Sur %1$s} et près {fr:de %2$s}</string>
     <string name="directions_on_road_at_junction">{fr:Sur %1$s} {fr:à %2$s}</string>
@@ -1651,7 +1651,7 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="first_launch_permissions_location_always">Lorsque iOS vous demande l’accès à votre position, choisissez « Autoriser lorsque l’app est active ». Plus tard, iOS vous demandera si Soundscape peut aussi utiliser votre position lorsque vous n’utilisez pas l’application. Choisissez « Passer à “Toujours autoriser” », sinon Soundscape cessera de fonctionner lorsque votre téléphone sera verrouillé.</string>
     <string name="first_launch_permissions_location_denied">Pas réglée sur « Toujours ». Touchez pour ouvrir Réglages, puis choisissez « Position », sélectionnez « Toujours » et activez « Position exacte ».</string>
     <string name="talkback_double_tap_template">Appuyez deux fois pour %1$s</string>
-    <string name="menu_manage_locale">Paramètres régionaux</string>
+    <string name="menu_manage_locale">Langue et région</string>
     <string name="callouts_audio_beacon_distance">La balise sonore se trouve actuellement à %1$s</string>
     <string name="directions_street_settlement">%1$s, %2$s</string>
     <string name="confect_name_next_to">%1$s à côté {fr:de %2$s}</string>

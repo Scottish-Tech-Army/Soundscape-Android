@@ -167,3 +167,11 @@ enough once the user has heard the beacon. LT-G6 handles the one clash.
   `osm_townhall`, `osm_pier`.
 
 **2026-12-07 — full review (1697 units), no speaker involved.** 11 fixes in `38226e4f5`: `directions_at_junction_inline` «ties %1$s» (forbidden by LT-G1) → «ties: %1$s»; iOS voices help now quotes Apple's Lithuanian labels («Pagerinta», «Skaitymas ir ištarimas», «Perskaitomas turinys») from applelocalization.com, which settles old Q3 (removed, questions renumbered); credit link text translated; «rodomos» → «išvardytos» in the tutorial; «programoje Soundscape», «skiltyje Nustatymai»; water skiing and skateboarding name the activity.
+
+**2026-12-28 — `osm_track` is «Takas», the same word as Path (Dave's decision), no speaker involved.** The app speaks it for unnamed farm and forest tracks (`highway=track`), alone or in phrases like "Track to Moor Road". The word before the review was misleading or unclear, and «Lauko keliukas» was tried the same day and undone: Dave prefers Path to a forest or field road. The shared word is deliberate.
+
+**2026-12-28 — full review, no speaker involved.** All 1759 units read by `/translation-review`; 8 flagged, 8 applied. All word choices are AI, `unconfirmed`. Most serious:
+- `osm_crane` «Kranas» is also a water tap → «Kėlimo kranas».
+- `callouts_streets_and_junctions_description` said the street you walk along; it also applies in a vehicle → «gatvė, kurioje esate».
+
+Also changed: `osm_pylon` «Elektros linijos atrama», `osm_block` «Betono blokas», `osm_religion` «Religinė vieta», `osm_monitoring_station` «Matavimo stotis», `osm_pitch_swimming` «Maudykla», `osm_swimming` «Baseinas».

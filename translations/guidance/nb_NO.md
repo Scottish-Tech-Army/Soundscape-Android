@@ -91,3 +91,18 @@ Held for a person: `terms_of_use_service_agreement` (legal text).
 **2026-11-27 — unnamed train/tram line (C30), no speaker involved.** `directions_generic_train` / `directions_generic_tram` named the vehicle; now «jernbanen» / «trikkelinjen», the line, as the English comment asks. Checked against this language's «On %1$s» and «along %1$s» templates (and the grammar markers, where they apply). AI choice, `unconfirmed`.
 
 **2026-12-07 — full review (1697 units), no speaker involved.** 21 fixes in `994da4c51`: credit link text translated; iOS voices help quotes Apple's «Forbedret», «Opplesing og tale», «Opplest innhold» (Enhanced had been left in English); full-screen map buttons are labels; «Kissing-gate»/«Hampshire-gate» → «Passasjegrind»/«Hampshire-grind» («gate» is 'street'); «%1$s T-banestasjon»; callout settings help «stikkveier», the word callouts use; names shared by two place types split (hut «Koie», airfield «Flyfelt», works «Fabrikk», pedestrianised area, parking space, dressmaker, adult gaming centre). New coinages asked in Q4. Cabin/chalet («Hytte») and airport/aerodrome («Flyplass») still share a word.
+
+**2026-12-28 — `osm_track` is «Sti», the same word as Path (Dave's decision), no speaker involved.** The app speaks it for unnamed farm and forest tracks (`highway=track`), alone or in phrases like "Track to Moor Road". The word before the review was misleading or unclear, and «Traktorvei» was tried the same day and undone: Dave prefers Path to a forest, field or tractor road. The shared word is deliberate.
+
+**2026-12-28 — full review, no speaker involved.** All 1759 units read by `/translation-review`; 68 flagged, 64 applied. All word choices are AI, `unconfirmed`. Microsoft's wording was judged by the four checks in C14. Most serious:
+- `directions_on_road_and_settlement_since` and `street_description_since` «siden» means "ago" → «etter».
+- `route_detail_action_start_route_reverse` «i revers» is a car's reverse gear → «i omvendt rekkefølge».
+- `osm_barracks` «Barakker» are workmen's huts → «Kaserne»; `osm_cliff_diving` «Klippestup» is a precipice → «Klippestuping»; `osm_tax` «Skattekontor» is the tax authority → «Skatterådgiver»; `osm_pylon` → «Høyspentmast».
+- `settings_voice_command_listening_prompt_description` told the user to read a prompt aloud → «Sier fra at appen lytter før …».
+- `osm_entrance_with_destination` and `osm_entrance_named_with_destination` ran the place name and the entrance together → a comma between them. Named ferry and train stations lost their hyphen («%1$s togstasjon»), like the metro one.
+
+Words made consistent: main menu «Hovedmeny» (was «Toppmeny»), «offlinekart», «stedstjenester», note «notat», «markere», «destinasjonen» (not «målet»), «virksomhet» (not «bedrift»), direction of travel «bevegelsesretningen», plain hyphens. Also changed: `menu_manage_locale` «Språk og region», `settings_mix_audio` «Bland lyd …» and its quote in the help, `relative_left_right_direction_left`/`_right` «Til venstre»/«Til høyre», `osm_covered_pavilion` «Overbygd paviljong» (Microsoft's «Paviljong» left out "covered"), `osm_pavillion` «Klubbhus», `osm_services` «Rasteplass», `osm_shelter` «Leskur», and swimming, paragliding, toy shop and beach volleyball names that differed for the same English.
+
+Kept as Microsoft's: «Korsbom», «Parkeringsinngang», «Telefon», «kunngjør» in `faq_why_not_every_business_question`, «angitt» in the beacon messages.
+
+Left for a speaker: setting a beacon is «angi» in Microsoft's text and the beacon messages but «sette» in our help pages, so which one everywhere? `beacon_styles_drop` «Slipp» (Microsoft's, "let go"): «Dråpe»? `osm_chemist` is «Apotek», the same as the pharmacy. `osm_fire_flapper` is a whole phrase: «Brannsmekker»?

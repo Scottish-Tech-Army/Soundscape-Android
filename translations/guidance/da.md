@@ -125,3 +125,17 @@ Most serious fixed:
 **2026-11-27 — unnamed train/tram line (C30), no speaker involved.** `directions_generic_train` / `directions_generic_tram` named the vehicle; now «jernbanen» / «sporvognslinjen», the line, as the English comment asks. Checked against this language's «On %1$s» and «along %1$s» templates (and the grammar markers, where they apply). AI choice, `unconfirmed`.
 
 **2026-12-07 — full review (1697 units), no speaker involved.** 38 fixes in `a02b8d559`: false friends «aflytning», «støtte», «udtalt» fixed; «1,6 km siden» → «efter»; share message word order; notifications permission → «Notifikationer» (Android's word); credit link text translated; iOS voices help quotes Apple's «Forbedret», «Læs og tal», «Oplæst indhold»; the three full-screen map buttons are labels (their English note says they are not read after «Dobbelttryk for at», so DA-B1 does not apply to them); sport/place names that named the object (kælk, gokart, kano…) now name the place; city «Storby», shared space «Sivegade», chemist «Materialist» and others to split shared words. New coinages asked in Q5. `osm_karting` and `osm_pitch_karting` now both «Gokartbane»: same place.
+
+**2026-12-28 — `osm_track` stays «Spor» (Dave's decision), no speaker involved.** The app speaks it for unnamed farm and forest tracks (`highway=track`), alone or in phrases like "Track to Moor Road". «Markvej» was tried the same day and undone: Dave wants this word replaced only where it is misleading.
+
+**2026-12-28 — full review, no speaker involved.** All 1759 units read by `/translation-review`; 37 flagged, 36 applied. All word choices are AI, `unconfirmed`. Microsoft's wording was judged by the four checks in C14. Most serious:
+- `street_description_since` «125 m siden» means "125 m ago" → «efter»; `street_description_until` «indtil» is time → «til».
+- `settings_voice_command_listening_prompt_description` told the user to read a prompt aloud → «Siger, at der lyttes, før talegenkendelsen starter.»
+- `osm_sump_buster` «Sump-bremse» (a swamp brake) → «Bilspærre»; `osm_busway` «Busbane» is a bus lane → «Busvej»; `osm_kiln` «Ovn» → «Keramikovn».
+- `osm_entrance_with_destination` and `osm_entrance_named_with_destination` ran the place name and the entrance together → a comma between them.
+
+Words made consistent: main menu «Hovedmenu» (was «Topmenu»), service road «stikvej», location «placering» (not «lokalitet»), quotes »…«, media controls mode «Mediebetjeningstilstand». Also changed: `menu_manage_locale` «Sprog og region», `osm_water`, `osm_block`, `osm_pitch` «Sportsbane», `osm_pavillion` «Klubhus», `osm_religion`, `osm_transportation`, `osm_climbing_adventure`, `osm_jersey_barrier`, `osm_unmanaged_crossing` «Fodgængerovergang uden lyssignal», and swimming, paragliding and estate agent names that differed for the same English.
+
+Kept as Microsoft's: «Lytte til Soundscape», «vælg dine præferencer», «alle forretninger», «Nærmer sig kryds», «Telefon», «Indgang» for a parking entrance.
+
+Left for a speaker: `sleep_wake_up_now` «Aktivér nu» (Microsoft's, "activate now"): would «Væk nu» be clearer?

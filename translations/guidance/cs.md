@@ -93,3 +93,15 @@ Also changed the same day:
 - `c85663f73`: `help_text_remote_control_how` now names the real Around Me button, following the English fix.
 
 **2026-12-05 — full review (1697 units), no speaker involved.** 23 flagged, all applied in `a5bf4834b`. Junction strings only follow «u», so genitive «sjezdu %1$s» (asked as Q8); quotes restored around the marker name in the share message; `voice_cmd_not_recognized` «zobrazí» (visual) → «vyjmenuje»; beacon FAQ «maják jako maják» (tautology, C2) → «jako maják na pobřeží, jen pro uši». iOS voices help: «Vylepšená verze», «Čtení a mluvení» (Apple's labels). Place types that shared a word: pylon «Stožár vedení» (= mast), arcade «Zábavní herna» (= gambling «herna»), scuba «Přístrojové potápění», variety store, SES station «Stanice civilní ochrany» (= ambulance station), electrical «Elektroinstalační materiál»; «Hasicí tlumice» (not a word) → «plácačka», «Fast food» → «Rychlé občerstvení», «Klíčová služba» → «Výroba klíčů», construction «Staveniště» (same as construction site, as the English means the same), tea shop, water tank, wilderness hut «Útulna», sailing «Jachting», rugby league, bunker silo, trade «Stavebniny». All AI choices, `unconfirmed`.
+
+**2026-12-28 — `osm_track` is «Pěšina», the same word as Path (Dave's decision), no speaker involved.** The app speaks it for unnamed farm and forest tracks (`highway=track`), alone or in phrases like "Track to Moor Road". The word before the review was misleading or unclear, and «Polní cesta» was tried the same day and undone: Dave prefers Path to a forest or field road. The shared word is deliberate.
+
+**2026-12-28 — full review, no speaker involved.** All 1759 units read by `/translation-review`; 32 flagged, all applied. All word choices are AI, `unconfirmed`. Most serious:
+- `route_reverse_name` «pozpátku» is walking backwards → «v opačném pořadí», as on the button.
+- `osm_entrance_with_destination` and `osm_entrance_named_with_destination` ran the place name and the entrance together → a comma between them.
+- `osm_path` «Cesta» is any road → «Pěšina»; `osm_unmanaged_crossing` «Nezabezpečený přechod» → «Přechod bez semaforů».
+- Terms of use: «že aplikace Soundscape není navržena», because the app name alone is masculine.
+
+Words made consistent: menu «nabídka» (was also «menu»), service road «účelová komunikace», delete «odstranit» (was also «smazat»), «mohu» not «můžu». Also changed: `callouts_streets_and_junctions_description` (now covers vehicles), "four quadrants" → «čtyřech směrech», `osm_convenience` «Večerka», `osm_block`, `osm_water`, `osm_ice_stock` «Lední metaná», `osm_observatory` «Hvězdárna», and swimming, climbing, paragliding, beach volleyball, toy shop and ferry terminal names that differed for the same English.
+
+**2026-12-28 — changes from the full review undone after checking the map data, no speaker involved.** `osm_paddle_tennis` is «Padel» again. The English note says padel, and in OpenStreetMap most courts tagged `sport=paddle_tennis` are padel courts: about 91% of the 1,180 are outside the US and Canada, where real paddle tennis is rare. Don't change it to paddle tennis.

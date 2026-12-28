@@ -105,7 +105,7 @@
     <string name="search_button_markers_only_accessibility_hint">نشانه‌های ذخیره‌شدهٔ خود را انتخاب یا ویرایش کنید</string>
     <string name="search_button_routes_accessibility_hint">مسیرهای ذخیره‌شدهٔ خود را انتخاب، آغاز یا ویرایش کنید</string>
     <string name="search_button_nearby_accessibility_hint">رستوران‌ها، ایستگاه‌های حمل‌و‌نقل و موارد دیگر نزدیک را کاوش کنید</string>
-    <string name="search_button_current_location_accessibility_hint">موقعیت فعلی خود را پیش‌نمایش، نشانه‌گذاری یا با یک دوست به اشتراک بگذارید</string>
+    <string name="search_button_current_location_accessibility_hint">موقعیت فعلی خود را پیش‌نمایش کنید، نشانه‌گذاری کنید یا با یک دوست به اشتراک بگذارید</string>
     <string name="filter_all">همه‌ی مکان‌ها</string>
     <string name="filter_transit">حمل‌و‌نقل عمومی</string>
     <string name="filter_food_drink">غذا و نوشیدنی</string>
@@ -254,7 +254,7 @@
     <string name="help_basics_tutorial">برای امتحان کردن قدم‌به‌قدم قابلیت‌های اصلی، منو را باز کنید و *آموزش راهنمایی‌شده* را انتخاب کنید.</string>
     <string name="settings_help_section_beacons_and_pois">جهت‌نما‌ها و اعلان‌ها</string>
     <string name="settings_help_section_home_screen_buttons">دکمه‌های موقعیت و کاوش</string>
-    <string name="help_config_voices_content">ساند‌اسکیپ می‌تواند از هر صدایی که روی گوشی شما نصب است استفاده کند. برای افزودن صدا، تنظیمات گوشی را باز کنید و *خروجی تبدیل نوشتار به گفتار* را پیدا کنید. برای انتخاب صدا در ساند‌اسکیپ، منو را باز کنید و *تنظیمات*، سپس *صدا* و سپس *صدای موتور صوتی* را انتخاب کنید.</string>
+    <string name="help_config_voices_content">ساند‌اسکیپ می‌تواند از هر صدایی که روی گوشی شما نصب است استفاده کند. برای افزودن صدا، تنظیمات گوشی را باز کنید و *خروجی تبدیل نوشتار به گفتار* را پیدا کنید. برای انتخاب صدا در ساند‌اسکیپ، منو را باز کنید و *تنظیمات*، سپس *صدا* و سپس *صداها* را انتخاب کنید.</string>
     <string name="help_offline_page_title">استفاده‌ی آفلاین از ساند‌اسکیپ</string>
     <string name="help_offline_description">ساند‌اسکیپ معمولاً داده‌های نقشه را هنگام حرکت شما دانلود می‌کند. بدون اتصال اینترنت نمی‌تواند این کار را انجام دهد. برای اینکه همه‌چیز همچنان کار کند، پیش از سفر یک نقشه‌ی آفلاین دانلود کنید.</string>
     <string name="help_offline_limitations_heading">دانلود نقشه‌ی آفلاین</string>
@@ -315,11 +315,11 @@
     <string name="help_beacons_arrival_heading">وقتی می‌رسید</string>
     <string name="help_text_automatic_callouts_what">هنگام راه رفتن، ساند‌اسکیپ آنچه را نزدیک شماست اعلام می‌کند. هر نام را از جهت همان مکان می‌شنوید. اعلان‌ها شامل خیابان‌ها، تقاطع‌ها، فروشگاه‌ها، ایستگاه‌های اتوبوس، نقاط شاخص و نشانه‌های خودتان است.</string>
     <string name="help_text_automatic_callouts_when_1">وقتی به تقاطعی نزدیک می‌شوید، ساند‌اسکیپ نام هر راهی را که از آن جدا می‌شود می‌گوید. می‌شنوید کدام راه به چپ می‌رود، کدام مستقیم ادامه دارد و کدام به راست می‌رود.</string>
-    <string name="help_text_automatic_callouts_when_2">منو را باز کنید و *تنظیمات* و سپس *مدیریت اعلان‌ها* را انتخاب کنید. *جزئیات اعلان‌ها* چهار سطح دارد.\n\n*مفصل* هر چیزی را که نزدیک است اعلام می‌کند.\n\n*ساده‌شده* گذرهای کوچک و راه‌های خدماتی را کنار می‌گذارد و کمتر تکرار می‌کند.\n\n*ضروری* فقط خیابان‌ها، تقاطع‌ها و نقاط شاخص را اعلام می‌کند.\n\n*بی‌صدا* هیچ اعلان خودکاری نمی‌دهد. جهت‌نماها، مسیرها و دکمه‌های صفحه‌ی اصلی همچنان کار می‌کنند.</string>
+    <string name="help_text_automatic_callouts_when_2">منو را باز کنید و *تنظیمات* و سپس *مدیریت اعلان‌ها* را انتخاب کنید. *جزئیات اعلان‌ها* چهار سطح دارد.\n\n*مفصل* هر چیزی را که نزدیک است اعلام می‌کند.\n\n*ساده‌شده* گذرهای کوچک و راه‌های سرویس را کنار می‌گذارد و کمتر تکرار می‌کند.\n\n*ضروری* فقط خیابان‌ها، تقاطع‌ها و نقاط شاخص را اعلام می‌کند.\n\n*بی‌صدا* هیچ اعلان خودکاری نمی‌دهد. جهت‌نماها، مسیرها و دکمه‌های صفحه‌ی اصلی همچنان کار می‌کنند.</string>
     <string name="help_text_automatic_callouts_when_3">*مدیریت اعلان‌ها* دو تنظیم دیگر هم دارد. *خیابان‌ها و تقاطع‌ها* اعلان خیابان‌ها و تقاطع‌ها را روشن یا خاموش می‌کند. *مکان‌هایی که اعلام می‌شوند* مشخص می‌کند چه نوع مکان‌هایی را بشنوید، مثل *حمل‌و‌نقل عمومی* یا *غذا و نوشیدنی*. نشانه‌های شما همیشه اعلام می‌شوند.</string>
     <string name="help_text_automatic_callouts_how_1">دکمه‌ی *قبلی* را روی کنترل هندزفری فشار دهید. هر فشار یک سطح آرام‌تر می‌شود: *مفصل*، *ساده‌شده*، *ضروری* و سپس *بی‌صدا*. یک فشار دیگر به *مفصل* برمی‌گردد. صفحه‌ی راهنمای *استفاده از دکمه‌های کنترل پخش صوت و تصویر روی هندزفری* را ببینید.</string>
     <string name="help_text_automatic_callouts_how_2">دکمه‌ی *حالت خواب* را در بالای صفحه‌ی اصلی انتخاب کنید. ساند‌اسکیپ استفاده از موقعیت مکانی شما را متوقف می‌کند و تا وقتی *خروج از حالت خواب* را انتخاب نکنید صدایی ندارد. یا *بیدار شدن هنگام ترک محل* را انتخاب کنید تا ساند‌اسکیپ وقتی از جایی که هستید می‌روید بیدار شود.</string>
-    <string name="help_text_automatic_callouts_vehicle">ساند‌اسکیپ متوجه می‌شود که با سرعت وسیله‌ی نقلیه حرکت می‌کنید. آن‌وقت اعلام تقاطع‌ها و فروشگاه‌های نزدیک را متوقف می‌کند، چون خیلی سریع می‌گذرند. به‌جای آن، راهی را که در آن هستید، نقاط شاخص، توقفگاه‌ها و ایستگاه‌ها، رودخانه‌ها و تونل‌ها را اعلام می‌کند.</string>
+    <string name="help_text_automatic_callouts_vehicle">ساند‌اسکیپ متوجه می‌شود که با سرعت وسیله‌ی نقلیه حرکت می‌کنید. آن‌وقت اعلام تقاطع‌ها و فروشگاه‌های نزدیک را متوقف می‌کند، چون خیلی سریع می‌گذرند. به‌جای آن، راهی را که در آن هستید، نقاط شاخص، ایستگاه‌ها، رودخانه‌ها و تونل‌ها را اعلام می‌کند.</string>
     <string name="help_callouts_intersections_heading">تقاطع‌ها</string>
     <string name="help_callouts_detail_heading">چه مقدار می‌شنوید</string>
     <string name="help_callouts_kinds_heading">چه چیزهایی می‌شنوید</string>
@@ -475,7 +475,7 @@
     <string name="faq_why_not_every_business_question">چرا ساند‌اسکیپ هر کسب‌وکاری را که از کنارش می‌گذرم اعلام نمی‌کند؟</string>
     <string name="faq_why_not_every_business_answer">ساند‌اسکیپ مکان‌هایش را از OpenStreetMap می‌گیرد، نقشه‌ای که داوطلبان آن را ساخته‌اند. اگر کسب‌وکاری در آن نقشه نباشد، ساند‌اسکیپ نمی‌تواند آن را اعلام کند. ساند‌اسکیپ اعلان‌ها را هم محدود می‌کند تا تعداد زیادی نشنوید. برای شنیدن بیشتر، *جزئیات اعلان‌ها* را روی *مفصل* بگذارید و *مکان‌هایی که اعلام می‌شوند* را بررسی کنید.</string>
     <string name="faq_callouts_stopping_in_vehicle_question">وقتی در وسیله‌ی نقلیه هستم چه چیزی تغییر می‌کند؟</string>
-    <string name="faq_callouts_stopping_in_vehicle_answer">ساند‌اسکیپ اعلام تقاطع‌ها و فروشگاه‌های نزدیک را متوقف می‌کند، چون خیلی سریع می‌گذرند. به‌جای آن، راهی را که در آن هستید، نقاط شاخص، توقفگاه‌ها و ایستگاه‌ها، رودخانه‌ها و تونل‌ها را اعلام می‌کند.</string>
+    <string name="faq_callouts_stopping_in_vehicle_answer">ساند‌اسکیپ اعلام تقاطع‌ها و فروشگاه‌های نزدیک را متوقف می‌کند، چون خیلی سریع می‌گذرند. به‌جای آن، راهی را که در آن هستید، نقاط شاخص، ایستگاه‌ها، رودخانه‌ها و تونل‌ها را اعلام می‌کند.</string>
     <string name="faq_miss_a_callout_question">اگر یک اعلان را نشنوم چه کنم؟</string>
     <string name="faq_miss_a_callout_answer">ساند‌اسکیپ فهرستی از اعلان‌های گذشته نگه نمی‌دارد. با دکمه‌های پایین صفحه‌ی اصلی دوباره بپرسید: *موقعیت مکانی من*، *اطراف من* یا *مقابل من*.</string>
     <string name="faq_section_how_soundscape_works">گوشی‌ها، باتری و نقشه‌ها</string>
@@ -528,11 +528,11 @@
     <string name="settings_use_value">از این گزینه استفاده کنید</string>
     <string name="street_preview_exit">خروج از شبیه‌سازی موقعیت مکانی</string>
     <string name="settings_travel_recording">فعال‌سازی ضبط سفر</string>
-    <string name="settings_travel_recording_description">سابقه‌ای از جاهایی که در یک ساعت گذشته بوده‌اید نگه می‌دارد تا به ما در بررسی مشکلات کمک کند. این سابقه روی تلفن شما می‌ماند، مگر اینکه هنگام تماس با پشتیبانی پیوست کردن آن را انتخاب کنید.</string>
+    <string name="settings_travel_recording_description">سابقه‌ای از جاهایی که در یک ساعت گذشته بوده‌اید نگه می‌دارد تا به ما در بررسی مشکلات کمک کند. این سابقه روی گوشی شما می‌ماند، مگر اینکه هنگام تماس با پشتیبانی پیوست کردن آن را انتخاب کنید.</string>
     <string name="settings_alpha_features">فعال‌سازی ویژگی‌های آزمایش آلفا</string>
     <string name="settings_alpha_features_description">تنظیمات ویژگی‌هایی را که هنوز در حال آزمایش هستند نشان می‌دهد. ممکن است ناقص یا غیرقابل‌اعتماد باشند.</string>
     <string name="settings_record_head_tracker_input">ضبط داده‌های ردیاب سر</string>
-    <string name="settings_record_head_tracker_input_description">هر چیزی را که ردیاب سر می‌فرستد به ضبط‌های سفر اضافه می‌کند تا هنگام اشکال‌زدایی بتوان یک پیاده‌روی را دقیقاً دوباره پخش کرد. با حسگر WitMotion، این کار حجم ضبط‌ها را به ازای هر ساعت پیاده‌روی حدود ۲۰ مگابایت بیشتر می‌کند.</string>
+    <string name="settings_record_head_tracker_input_description">هر چیزی را که ردیاب سر می‌فرستد به ضبط‌های سفر اضافه می‌کند تا هنگام اشکال‌زدایی بتوان یک پیاده‌روی را دقیقاً دوباره پخش کرد. با حسگر WitMotion، این کار حجم ضبط‌ها را به ازای هر ساعت پیاده‌روی حدود 20 مگابایت بیشتر می‌کند.</string>
     <string name="settings_debug_heading">گزینه‌های اشکال‌زدایی</string>
     <string name="confect_name_to_via">%1$s منتهی به %2$s از مسیر %3$s</string>
     <string name="confect_name_to">%1$s منتهی به %2$s</string>
@@ -578,7 +578,7 @@
     <string name="offline_map_type_city">شهر و مناطق اطراف</string>
     <string name="offline_map_type_state">کل ایالت یا استان</string>
     <string name="offline_map_type_country">کل کشور</string>
-    <string name="offline_map_storage_title">ذخیره‌ی نقشه‌ی آفلاین</string>
+    <string name="offline_map_storage_title">محل ذخیره‌ی نقشه‌های آفلاین</string>
     <string name="offline_map_storage_description">می‌توانید نقشه‌ها را دانلود کرده و روی گوشی خود ذخیره کنید تا ساند‌اسکیپ بدون اتصال به اینترنت کار کند. به‌صورت پیش‌فرض نقشه‌ها در حافظه‌ی خارجی گوشی شما ذخیره می‌شوند، اما می‌توانید در اینجا محل دیگری را انتخاب کنید.</string>
     <string name="offline_map_wifi_only">فقط از وای‌فای برای دانلود نقشه استفاده شود</string>
     <string name="text_field_clear_text">پاک کردن متن</string>
@@ -647,7 +647,7 @@
     <string name="osm_recycling">محل بازیافت</string>
     <string name="osm_drinking_water">آب آشامیدنی</string>
     <string name="osm_pitch">زمین ورزشی</string>
-    <string name="osm_picnic_site">محل پیک‌نیک</string>
+    <string name="osm_picnic_site">محل پیکنیک</string>
     <string name="osm_information">اطلاعات</string>
     <string name="osm_fire_extinguisher">کپسول آتش‌نشانی</string>
     <string name="osm_defibrillator">دفیبریلاتور</string>
@@ -759,7 +759,7 @@
     <string name="osm_language_school">موسسه آموزش زبان</string>
     <string name="osm_public_bookcase">قفسه کتاب عمومی</string>
     <string name="osm_biergarten">باغ آبجو</string>
-    <string name="osm_running">مسیر دویدن</string>
+    <string name="osm_running">پیست دویدن</string>
     <string name="osm_glaziery">شیشه‌فروشی</string>
     <string name="osm_garages">گاراژهای پارک خودرو</string>
     <string name="osm_retail">فروشگاه خرده‌فروشی</string>
@@ -767,7 +767,7 @@
     <string name="osm_camp_site">محل کمپ</string>
     <string name="osm_rugby_league">زمین راگبی لیگ</string>
     <string name="osm_roller_skating">پیست رولر اسکیت</string>
-    <string name="osm_multi">چندمنظوره</string>
+    <string name="osm_multi">مجموعهٔ چندمنظوره</string>
     <string name="osm_ice_hockey">هاکی روی یخ</string>
     <string name="osm_hapkido">هاپکیدو</string>
     <string name="osm_croquet">کروکه</string>
@@ -978,7 +978,7 @@
     <string name="osm_public">مکان عمومی</string>
     <string name="osm_dormitory">خوابگاه</string>
     <string name="osm_apartments">آپارتمان‌ها</string>
-    <string name="osm_internet_cafe">کافه اینترنت</string>
+    <string name="osm_internet_cafe">کافی‌نت</string>
     <string name="osm_shoe_shop">کفش‌فروشی</string>
     <string name="osm_generic_shop">فروشگاه</string>
     <string name="osm_coffee_shop">کافه</string>
@@ -1008,7 +1008,7 @@
     <string name="osm_basketball">زمین بسکتبال</string>
     <string name="osm_bandy">زمین بَندی (ورزش روی یخ)</string>
     <string name="osm_australian_football">زمین فوتبال استرالیایی</string>
-    <string name="osm_9pin">بولینگ ۹ میخی</string>
+    <string name="osm_9pin">بولینگ نه‌پین</string>
     <string name="osm_vacant">ملک خالی</string>
     <string name="osm_lottery">فروشگاه بخت‌آزمایی</string>
     <string name="osm_trophy">فروشگاه کاپ و مدال</string>
@@ -1078,7 +1078,7 @@
     <string name="osm_pelota">زمین پِلوتا (بسک پِلوتا)</string>
     <string name="osm_paragliding">محل پاراگلایدر</string>
     <string name="osm_parachuting">محل چتربازی</string>
-    <string name="osm_motocross">پیست موتوکراس</string>
+    <string name="osm_motocross">پیست موتورکراس</string>
     <string name="osm_ice_skating">پیست اسکیت روی یخ</string>
     <string name="osm_horse_racing">پیست اسب‌دوانی</string>
     <string name="osm_dog_racing">پیست مسابقه سگ‌ها</string>
@@ -1123,7 +1123,7 @@
     <string name="osm_stonemason">سنگ‌تراش</string>
     <string name="osm_scaffolder">نصاب داربست</string>
     <string name="osm_sailmaker">سازنده بادبان</string>
-    <string name="osm_photographic_laboratory">آزمایشگاه عکاسی</string>
+    <string name="osm_photographic_laboratory">لابراتوار عکاسی</string>
     <string name="osm_photographer">عکاس</string>
     <string name="osm_insulation">عایق‌کاری</string>
     <string name="osm_electrician">برق‌کار</string>
@@ -1205,7 +1205,7 @@
     <string name="osm_arts_centre">مرکز هنری</string>
     <string name="osm_ranger_station">ایستگاه محیط‌بانی</string>
     <string name="osm_hospital">بیمارستان</string>
-    <string name="osm_track">پیست</string>
+    <string name="osm_track">راه خاکی</string>
     <string name="osm_conference_centre">مرکز کنفرانس</string>
     <string name="osm_viewpoint">منظره‌گاه</string>
     <string name="osm_supermarket">سوپرمارکت</string>
@@ -1262,7 +1262,7 @@
     <string name="osm_watermill">آسیاب آبی</string>
     <string name="osm_communications_tower">برج مخابراتی</string>
     <string name="osm_swimming_area">منطقهٔ شنا</string>
-    <string name="osm_slipway">سرسره‌ی به آب اندازی قایق</string>
+    <string name="osm_slipway">رمپ به‌آب‌اندازی قایق</string>
     <string name="osm_nature_reserve">ذخیره‌گاه طبیعی</string>
     <string name="osm_marina">بندرگاه تفریحی</string>
     <string name="osm_ice_rink">پیست یخ</string>
@@ -1439,16 +1439,16 @@
     <string name="first_launch_permissions_record_audio">ضبط صدا</string>
     <string name="first_launch_permissions_required_for_voice_control">این مجوز اختیاری است، اما در صورتی که مایل باشید از فرمان‌های صوتی برای کنترل اپلیکیشن استفاده کنید، لازم است</string>
     <string name="first_launch_permissions_physical_activity">فعالیت بدنی</string>
-    <string name="first_launch_permissions_physical_activity_disclosure">الزامی. ساند‌اسکیپ از گام‌شمار تلفن شما استفاده می‌کند تا بفهمد چه زمانی در حال راه رفتن هستید، مثلاً وقتی از وسیلهٔ نقلیه پیاده شده‌اید یا ایستاده‌اید. داده‌های گام‌های شما روی تلفنتان می‌ماند.</string>
+    <string name="first_launch_permissions_physical_activity_disclosure">الزامی. ساند‌اسکیپ از گام‌شمار گوشی شما استفاده می‌کند تا بفهمد چه زمانی در حال راه رفتن هستید، مثلاً وقتی از وسیلهٔ نقلیه پیاده شده‌اید یا ایستاده‌اید. داده‌های گام‌های شما روی گوشی‌تان می‌ماند.</string>
     <string name="menu_media_controls">کنترل‌های رسانه‌ای</string>
     <string name="settings_section_media_controls">حالت کنترل‌های رسانه‌ای</string>
-    <string name="settings_section_media_controls_description">این تنظیم مشخص می‌کند دکمه‌های کنترل رسانه روی هدفون یا کنترل از راه دور شما چگونه کار کنند.</string>
+    <string name="settings_section_media_controls_description">این تنظیم مشخص می‌کند دکمه‌های کنترل رسانه روی هندزفری یا کنترل از راه دور شما چگونه کار کنند.</string>
     <string name="settings_media_controls_original">حالت اصلی</string>
     <string name="settings_media_controls_voice_command">فرمان صوتی</string>
     <string name="settings_media_controls_audio_menu">منوی صوتی</string>
-    <string name="voice_cmd_help_response">دستورات صوتی موجود:</string>
+    <string name="voice_cmd_help_response">فرمان‌های صوتی موجود:</string>
     <string name="voice_cmd_listening">در حال گوش دادن…</string>
-    <string name="voice_cmd_not_recognized">متأسفم، نمی‌توانم فرمان «%1$s» را پیدا کنم. فرمان صوتی «%2$s» فهرست دستورات موجود را اعلام می‌کند.</string>
+    <string name="voice_cmd_not_recognized">متأسفم، نمی‌توانم فرمان «%1$s» را پیدا کنم. فرمان صوتی «%2$s» فهرست فرمان‌های موجود را اعلام می‌کند.</string>
     <string name="voice_cmd_list_routes">فهرست مسیرها</string>
     <string name="voice_cmd_routes_list">مسیرهای موجود عبارتند از:</string>
     <string name="voice_cmd_list_markers">فهرست نشانه‌ها</string>
@@ -1574,11 +1574,11 @@
         <item quantity="one">%1$s ترابایت</item>
         <item quantity="other">%1$s ترابایت</item>
     </plurals>
-    <string name="help_config_voices_content_ios">ساند‌اسکیپ می‌تواند از هر صدایی که روی iPhone شما نصب است استفاده کند، به‌جز صداهای Siri. صداهای *Enhanced* بهترین کیفیت را دارند، اما ابتدا باید آن‌ها را دانلود کنید. در اپ تنظیمات iOS به Accessibility &gt; Read &amp; Speak &gt; Voices بروید و یک صدا را انتخاب کنید. پیش از iOS 26، نام *Read &amp; Speak* عبارت *Spoken Content* است. برای انتخاب صدا در ساند‌اسکیپ، منو را باز کنید و *تنظیمات*، سپس *صدا* و سپس *صدای موتور صوتی* را انتخاب کنید.</string>
+    <string name="help_config_voices_content_ios">ساند‌اسکیپ می‌تواند از هر صدایی که روی iPhone شما نصب است استفاده کند، به‌جز صداهای Siri. صداهای *Enhanced* بهترین کیفیت را دارند، اما ابتدا باید آن‌ها را دانلود کنید. در اپ تنظیمات iOS به Accessibility &gt; Read &amp; Speak &gt; Voices بروید و یک صدا را انتخاب کنید. پیش از iOS 26، نام *Read &amp; Speak* عبارت *Spoken Content* است. برای انتخاب صدا در ساند‌اسکیپ، منو را باز کنید و *تنظیمات*، سپس *صدا* و سپس *صداها* را انتخاب کنید.</string>
     <string name="settings_mix_audio">ترکیب صدا با اپلیکیشن‌های دیگر</string>
     <string name="settings_mix_audio_description">هنگامی که غیرفعال باشد، سایر اپلیکیشن‌های صوتی متوقف می‌شوند و کنترل‌های رسانه‌ای صفحهٔ قفل در دسترس خواهند بود</string>
     <string name="settings_head_tracking">فعال‌سازی ردیابی سر</string>
-    <string name="settings_head_tracking_description">صدای فضایی را نسبت به جهتی که سر شما به آن است موقعیت‌دهی می‌کند، با استفاده از داده‌های حرکتی ارائه‌شده توسط AirPods یا Bose Framesِ پشتیبانی‌شده یا یک IMU بلوتوثی خارجی. در حین راه‌رفتن به‌طور خودکار کالیبره می‌شود.</string>
+    <string name="settings_head_tracking_description">موقعیت صدای سه‌بعدی را بر اساس جهت سر شما تنظیم می‌کند، با استفاده از داده‌های حرکتی ارائه‌شده توسط AirPods یا Bose Framesِ پشتیبانی‌شده یا یک IMU بلوتوثی خارجی. در حین راه‌رفتن به‌طور خودکار کالیبره می‌شود.</string>
     <string name="settings_head_tracking_description_android">صدای سه‌بعدی را به‌جای گوشی با سر شما می‌چرخاند. با Bose Frames یا با یک حسگر حرکتی بلوتوثی WitMotion که روی سر می‌گذارید کار می‌کند. 30 ثانیهٔ اول حرکت برای کالیبره کردن ردیابی سر استفاده می‌شود و پس از آن جهت سر شما موقعیت همهٔ صداها را کنترل می‌کند.</string>
     <string name="head_tracker_connected">ردیاب سر %1$s وصل شد</string>
     <string name="head_tracker_connected_battery">ردیاب سر %1$s وصل شد، باتری %2$d درصد</string>
@@ -1707,7 +1707,7 @@
     <string name="ios_permission_location_when_in_use">ساند‌اسکیپ برای ارائه‌ی ناوبری صوتی و توصیف محیط پیرامون شما به موقعیت مکانی شما نیاز دارد.</string>
     <string name="ios_permission_location_always">ساند‌اسکیپ برای ارائه‌ی ناوبری صوتی حتی زمانی که اپلیکیشن در پس‌زمینه است، به موقعیت مکانی شما نیاز دارد.</string>
     <string name="ios_permission_motion">ساند‌اسکیپ از داده‌های حرکتی استفاده می‌کند تا جهتی را که رو به آن ایستاده‌اید تشخیص دهد، بفهمد چه زمانی در حال راه رفتن هستید و اعلان‌های صوتی را نسبت به محیط پیرامون شما جهت‌دهی کند.</string>
-    <string name="ios_permission_bluetooth">ساند‌اسکیپ از بلوتوث برای یافتن هدفون‌های دارای ردیابی سر و دیگر دستگاه‌های صوتی و اتصال به آنها استفاده می‌کند.</string>
+    <string name="ios_permission_bluetooth">ساند‌اسکیپ از بلوتوث برای یافتن هندزفری‌های دارای ردیابی سر و دیگر دستگاه‌های صوتی و اتصال به آنها استفاده می‌کند.</string>
     <string name="route_detail_edit_remove_waypoint_hint">این نقطه‌ی بین‌راهی را از مسیر بردارید</string>
     <string name="route_detail_edit_remove_waypoint_alert_message">%1$s از این مسیر برداشته می‌شود. خود نشانه حذف نمی‌شود. آیا می‌خواهید ادامه دهید؟</string>
     <string name="route_detail_edit_delete_alert_message">حذف این مسیر قابل بازگرداندن نیست. نشانه‌های داخل آن حذف نمی‌شوند. آیا می‌خواهید ادامه دهید؟</string>

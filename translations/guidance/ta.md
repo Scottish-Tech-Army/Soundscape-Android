@@ -108,3 +108,18 @@ Held for a person: `confect_name_to` (reviewer: candidate); `terms_of_use_medica
 - "App" swept to «செயலி»; typographic quotes restored in two strings; three search-synonym lists no longer list another category's word.
 - About 30 place types fixed, including handball (was the volleyball word), dive centre (was "submarine"), subway (was the Tunnel word), `osm_track` (was bare «பாதை», the Routes word), and three pairs that sounded the same (wine/alcohol, beauty/cosmetics, garages/car repair).
 Held for a person: `confect_name_to` (Q5), `terms_of_use_medical_safety_disclaimer` (legal text: «எனவே» misplaced in the last sentence), `first_launch_permissions_notification` (Q1), `beacon_styles_drop`, `osm_racquet`, `osm_parking_space` (Q11). Questionnaire Q8…Q11 added.
+
+**2026-12-28 — `osm_track`, no speaker involved.** «ஓட்டப் பாதை» → «மண் சாலை». The app speaks it for unnamed farm and forest tracks (`highway=track`), alone or in phrases like "Track to Moor Road"; the old word was the same words as Running Track. Don't change it back: the English comment used to describe a racing track, and was corrected the same day. It must not share a word with Routes (`routes_title`). AI choice, `unconfirmed`.
+
+**2026-12-28 — full review, no speaker involved.** All 1759 units read by `/translation-review`; 73 flagged, all applied. All word choices are AI, `unconfirmed`. Most serious:
+- TA-G2 extended: `directions_traveling_*`, `directions_along_traveling_*`, `directions_crossing_*`, `directions_going_under_*` and the two "approaching" callouts were bare nouns or "it is going" → «பயணிக்கிறீர்கள்», «செல்கிறீர்கள்», «நெருங்குகிறீர்கள்».
+- `help_text_remote_control_when_ios` quoted a setting by its old name → «மற்ற செயலிகளுடன் ஆடியோவைக் கலக்கு».
+- `beacon_styles_mallet_slow` / `_very_slow` used «மட்டகம்», a different word from the plain style → «மரச்சுத்தி».
+- `osm_geyser` «கெய்சர்» is a bathroom water heater → «பீறிடும் வெந்நீர் ஊற்று»; `osm_tax` read as the government tax office → «வரி ஆலோசனை அலுவலகம்»; `osm_wildlife_hide` was where the wildlife hides; `osm_information_trail_blaze` used the pavement word.
+
+Words made consistent: phone «தொலைபேசி» (not «ஃபோன்» or «மொபைல்»), destination «இலக்கு» (not «சேருமிடம்»), "Auto" «தானியங்கி», speech recognition «பேச்சு அடையாளம் காணுதல்», degrees «டிகிரி», «முகப்புத் திரை», Wi-Fi, and three more «பயன்பாடு» → «செயலி». Each sport now has one name with and without its court. Also changed: `osm_water`, `osm_games`, `osm_highway_ramp`, `osm_boatyard`, `osm_apartment`, `osm_apartments`, the two disabled-waypoint hints, and names that differed for the same English.
+
+Left for a speaker:
+- `osm_viewpoint` «காட்சி முனை» (was «பார்வையிடம்») and the geyser wording: understood?
+
+**2026-12-28 — changes from the full review undone after checking the map data, no speaker involved.** `osm_mast` is «கம்பம்» again. «ஆண்டெனா கம்பம்» was too narrow: in OpenStreetMap about 60% of masts are for communications, but 30% carry lights.

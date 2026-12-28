@@ -88,7 +88,7 @@
     <string name="markers_generic_name">Marqueur</string>
     <string name="markers_marker_with_name">Marqueur. %1$s</string>
     <string name="markers_marker_created">Marqueur créé</string>
-    <string name="markers_annotation">Annotation</string>
+    <string name="markers_annotation">Notes supplémentaires</string>
     <string name="search_choose_destination">Choisissez la destination</string>
     <string name="search_use_current_location">Emplacement actuel</string>
     <string name="search_nearby_screen_title">Emplacements à proximité</string>
@@ -237,8 +237,8 @@
     <string name="help_offline_description">Soundscape télécharge normalement les données cartographiques au fil de vos déplacements. Sans connexion Internet, il ne peut pas le faire. Pour que tout continue de fonctionner, téléchargez une carte hors ligne avant de partir.</string>
     <string name="help_offline_limitations_heading">Télécharger une carte hors ligne</string>
     <string name="help_offline_limitations_description">1. Ouvrez le menu et sélectionnez *Cartes hors ligne*.\n\n2. Sélectionnez une carte dans *Cartes hors ligne à proximité*.\n\n3. Sélectionnez *Télécharger la carte hors ligne*.\n\nLes cartes peuvent être volumineuses. Utilisez le Wi-Fi si possible.</string>
-    <string name="help_offline_import_description">Si vous ne pouvez pas télécharger une carte hors ligne, une personne qui le peut peut vous envoyer le fichier de la carte, par exemple dans une application de messagerie. Pour l'installer, ouvrez *Cartes hors ligne*, sélectionnez *Importer une carte hors ligne depuis un fichier* et choisissez le fichier.</string>
-    <string name="help_offline_share_description">Pour transmettre une carte téléchargée à une autre personne, ouvrez *Cartes hors ligne*, sélectionnez la carte, puis *Partager la carte hors ligne*. Les fichiers de cartes sont souvent trop volumineux pour un e-mail, mais peuvent être envoyés dans de nombreuses applications de messagerie ou directement à un téléphone à proximité. Sur les téléphones Android, *Enregistrer une copie* enregistre le fichier à l'endroit de votre choix, par exemple sur une clé USB.</string>
+    <string name="help_offline_import_description">Si vous ne pouvez pas télécharger une carte hors ligne, une personne qui le peut peut vous envoyer le fichier de la carte, par exemple dans une appli de messagerie. Pour l'installer, ouvrez *Cartes hors ligne*, sélectionnez *Importer une carte hors ligne depuis un fichier* et choisissez le fichier.</string>
+    <string name="help_offline_share_description">Pour transmettre une carte téléchargée à une autre personne, ouvrez *Cartes hors ligne*, sélectionnez la carte, puis *Partager la carte hors ligne*. Les fichiers de cartes sont souvent trop volumineux pour un courriel, mais peuvent être envoyés dans de nombreuses applis de messagerie ou directement à un téléphone à proximité. Sur les téléphones Android, *Enregistrer une copie* enregistre le fichier à l'endroit de votre choix, par exemple sur une clé USB.</string>
     <string name="help_offline_troubleshooting_heading">Sans carte hors ligne</string>
     <string name="help_offline_troubleshooting_description">Les annonces peuvent encore fonctionner dans les lieux que vous avez visités récemment, car votre téléphone garde certaines données cartographiques pendant un moment. La recherche ne trouve que vos marqueurs. Tout redevient normal quand votre téléphone est de nouveau en ligne.</string>
     <string name="help_orient_page_title">Autour de moi</string>
@@ -347,7 +347,7 @@
     <string name="osm_merging_lane">Voie d'insertion</string>
     <string name="osm_office_building">Immeuble de bureaux</string>
     <string name="osm_school_building">Établissement scolaire</string>
-    <string name="osm_covered_pavilion">Kiosque</string>
+    <string name="osm_covered_pavilion">Pavillon couvert</string>
     <string name="osm_convenience_store">Dépanneur</string>
     <string name="osm_building_entrance">Entrée du bâtiment</string>
     <string name="osm_assembly_point">Point de rassemblement</string>
@@ -421,7 +421,7 @@
     <string name="osm_pitch_chess">Échiquier extérieur</string>
     <string name="osm_pitch_swimming">Zone de baignade</string>
     <string name="osm_pitch_fitness">Espace d'entraînement extérieur</string>
-    <string name="osm_pitch_climbing">Espace d'escalade</string>
+    <string name="osm_pitch_climbing">Site d'escalade</string>
     <string name="osm_pitch_yoga">Espace de yoga</string>
     <string name="osm_pitch_gymnastics">Espace de gymnastique</string>
     <string name="osm_pitch_free_flying">Site de parapente</string>
@@ -480,7 +480,7 @@
     <string name="no_language_selected">Aucune langue sélectionnée</string>
     <string name="preview_go_nearest_intersection">Aller à l’intersection la plus proche</string>
     <string name="last_entry_in_list"> et %1$s</string>
-    <string name="location_detail_exit_full_screen_hint">quitter la carte en plein écran</string>
+    <string name="location_detail_exit_full_screen_hint">Quitter la carte en plein écran</string>
     <string name="location_detail_full_screen_hint">Afficher la carte en plein écran</string>
     <string name="directions_near_road_and_settlement">Près {fr:de %1$s} et près {fr:de %2$s}</string>
     <string name="directions_cardinal_north">nord</string>
@@ -542,7 +542,7 @@
     <string name="route_detail_action_previous_disabled_hint">Inactif parce que l’itinéraire est déjà au début</string>
     <string name="route_detail_action_next_disabled_hint">Inactif parce que l’itinéraire est déjà à la fin</string>
     <string name="menu_contact_support">Contacter le support</string>
-    <string name="contact_support_recording_title">Joindre l’enregistrement de votre voyage ?</string>
+    <string name="contact_support_recording_title">Joindre l’enregistrement de votre voyage?</string>
     <string name="contact_support_recording_message">L’enregistrement de votre voyage retrace vos déplacements de la dernière heure. Le joindre à votre courriel nous aide à comprendre le problème.</string>
     <string name="contact_support_recording_include">Joindre l’enregistrement</string>
     <string name="contact_support_recording_exclude">Ne pas joindre</string>
@@ -655,9 +655,9 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="osm_fire_extinguisher">Extincteur</string>
     <string name="osm_defibrillator">Défibrillateur</string>
     <string name="osm_guide">Panneau indicateur</string>
-    <string name="osm_water">Eau</string>
+    <string name="osm_water">Plan d'eau</string>
     <string name="osm_fire_hose">Tuyau d'incendie</string>
-    <string name="osm_fire_flapper">Outil manuel pour étouffer les petits feux</string>
+    <string name="osm_fire_flapper">Batte anti-feu</string>
     <string name="osm_information_point">Point d'information</string>
     <string name="osm_wetland">Zone humide</string>
     <string name="osm_mud">Boue</string>
@@ -674,7 +674,7 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="osm_generic_object">Objet générique</string>
     <string name="osm_signal">Signal</string>
     <string name="osm_rock">Rocher</string>
-    <string name="osm_kiln">Four</string>
+    <string name="osm_kiln">Four à céramique</string>
     <string name="osm_crane">Grue</string>
     <string name="osm_rune_stone">Pierre runique</string>
     <string name="osm_milestone">Borne kilométrique</string>
@@ -690,7 +690,7 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="osm_gallows">Potence</string>
     <string name="osm_speed_camera">Radar de vitesse</string>
     <string name="osm_siren">Sirène</string>
-    <string name="osm_pylon">Pylône</string>
+    <string name="osm_pylon">Pylône électrique</string>
     <string name="osm_mineshaft">Puits de mine</string>
     <string name="osm_flagpole">Mât de drapeau</string>
     <string name="osm_optical_telegraph">Télégraphe optique</string>
@@ -702,14 +702,14 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="osm_stone">Pierre remarquable</string>
     <string name="osm_surveillance">Surveillance</string>
     <string name="osm_monitoring_station">Station de surveillance</string>
-    <string name="osm_wayside_shrine">Oratoire (bord de chemin)</string>
+    <string name="osm_wayside_shrine">Oratoire</string>
     <string name="osm_wayside_cross">Croix de chemin</string>
     <string name="osm_tomb">Tombeau</string>
     <string name="osm_traffic_signals">Feux de signalisation</string>
     <string name="osm_hut">Hutte</string>
     <string name="osm_static_caravan">Caravane statique</string>
     <string name="osm_bollard">Borne</string>
-    <string name="osm_block">Bloc</string>
+    <string name="osm_block">Bloc de béton</string>
     <string name="osm_waste_disposal">Point de dépôt des déchets</string>
     <string name="osm_photo_booth">Cabine photo</string>
     <string name="osm_bbq">Barbecue</string>
@@ -758,7 +758,7 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="osm_blood_donation">Centre de don de sang</string>
     <string name="osm_nursing_home">Résidence pour personnes âgées</string>
     <string name="osm_dentist">Dentiste</string>
-    <string name="osm_baby_hatch">Boîte à bébé (dépôt anonyme sécurisé)</string>
+    <string name="osm_baby_hatch">Boîte à bébé</string>
     <string name="osm_language_school">École de langues</string>
     <string name="osm_public_bookcase">Boîte à livres</string>
     <string name="osm_biergarten">Jardin à bière</string>
@@ -770,7 +770,7 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="osm_camp_site">Terrain de camping</string>
     <string name="osm_rugby_league">Terrain de rugby à XIII</string>
     <string name="osm_roller_skating">Patinage à roulettes</string>
-    <string name="osm_multi">Polyvalent (usage multiple)</string>
+    <string name="osm_multi">Installation polyvalente</string>
     <string name="osm_ice_hockey">Hockey sur glace</string>
     <string name="osm_hapkido">Hapkido</string>
     <string name="osm_croquet">Croquet</string>
@@ -892,7 +892,7 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="osm_wrestling">Lutte</string>
     <string name="osm_toboggan">Piste de toboggan</string>
     <string name="osm_skiing">Ski alpin</string>
-    <string name="osm_rc_car">Voiture télécommandée</string>
+    <string name="osm_rc_car">Piste de voitures télécommandées</string>
     <string name="osm_paddle_tennis">Padel</string>
     <string name="osm_hockey">Hockey</string>
     <string name="osm_fencing">Escrime</string>
@@ -929,7 +929,7 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="osm_indoor_play">Centre d'amusement intérieur</string>
     <string name="osm_escape_game">Jeu d'évasion</string>
     <string name="osm_resort">Centre de villégiature</string>
-    <string name="osm_folly">Fabrique</string>
+    <string name="osm_folly">Folie architecturale</string>
     <string name="osm_agrarian">Magasin agricole</string>
     <string name="osm_hairdresser_supply">Fournitures de coiffure</string>
     <string name="osm_doors">Magasin de portes</string>
@@ -982,7 +982,7 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="osm_dormitory">Dortoir</string>
     <string name="osm_apartments">Appartements</string>
     <string name="osm_internet_cafe">Cybercafé</string>
-    <string name="osm_shoe_shop">Boutique de chaussures</string>
+    <string name="osm_shoe_shop">Magasin de chaussures</string>
     <string name="osm_generic_shop">Magasin</string>
     <string name="osm_coffee_shop">Café</string>
     <string name="osm_coworking_space">Espace de coworking</string>
@@ -1039,7 +1039,7 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="osm_clothes">Boutique de vêtements</string>
     <string name="osm_butcher">Boucherie</string>
     <string name="osm_water_utility">Service des eaux</string>
-    <string name="osm_realtor">Agent immobilier</string>
+    <string name="osm_realtor">Agence immobilière</string>
     <string name="osm_company">Entreprise</string>
     <string name="osm_accountant">Comptable</string>
     <string name="osm_bunker_silo">Silo-bunker</string>
@@ -1139,7 +1139,7 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="osm_doctors">Cabinet médical</string>
     <string name="osm_driving_school">École de conduite</string>
     <string name="osm_free_flying">Vol libre</string>
-    <string name="osm_religion">Religion</string>
+    <string name="osm_religion">Lieu religieux</string>
     <string name="osm_kiosk">Kiosque</string>
     <string name="osm_residential">Zone résidentielle</string>
     <string name="osm_food">Commerce alimentaire</string>
@@ -1289,7 +1289,7 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="osm_station">Station</string>
     <string name="osm_toll_booth">Cabine de péage</string>
     <string name="osm_lift">Ascenseur</string>
-    <string name="osm_unmanaged_crossing">Traversée piétonne non contrôlée</string>
+    <string name="osm_unmanaged_crossing">Passage pour piétons sans feux</string>
     <string name="osm_pharmacy">Pharmacie</string>
     <string name="osm_kneipp_water_cure">Cure Kneipp</string>
     <string name="osm_food_court">Aire de restauration</string>
@@ -1327,7 +1327,7 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="osm_cliff">Falaise</string>
     <string name="osm_training_area">Zone d'entraînement</string>
     <string name="osm_log">Tronc</string>
-    <string name="osm_jersey_barrier">Barrière Jersey</string>
+    <string name="osm_jersey_barrier">Glissière en béton</string>
     <string name="osm_construction_site">Chantier</string>
     <string name="osm_ridge">Crête</string>
     <string name="osm_nuclear_explosion_site">Site d'essai nucléaire</string>
@@ -1339,10 +1339,10 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="osm_lock_gate">Porte d'écluse</string>
     <string name="osm_sinkhole">Affaissement du sol</string>
     <string name="osm_range">Champ de tir</string>
-    <string name="osm_ambulance_station">Station d'ambulance</string>
+    <string name="osm_ambulance_station">Station d'ambulances</string>
     <string name="osm_spikes">Bande à pointes</string>
     <string name="osm_generic_hazard">Danger générique</string>
-    <string name="osm_contact_line">Ligne de contact</string>
+    <string name="osm_contact_line">Caténaire</string>
     <string name="osm_danger_area">Zone dangereuse</string>
     <string name="osm_chain">Barrière à chaîne</string>
     <string name="osm_parking_space">Place de stationnement</string>
@@ -1372,14 +1372,14 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="osm_river">Rivière</string>
     <string name="osm_railway">Voie ferrée</string>
     <string name="osm_wood">Bois</string>
-    <string name="osm_pavillion">Pavillon</string>
+    <string name="osm_pavillion">Pavillon sportif</string>
     <string name="osm_sport">Équipement sportif</string>
-    <string name="osm_health_food">Aliments santé</string>
+    <string name="osm_health_food">Magasin d'aliments naturels</string>
     <string name="osm_events_venue">Lieu d'événements</string>
     <string name="menu_help">Aide</string>
     <string name="tour_welcome">Bienvenue dans le tutoriel guidé. Ce tutoriel vous guidera à travers les principales fonctionnalités de l’appli. Vous pouvez arrêter le tutoriel à tout moment en appuyant sur Annuler le tutoriel guidé dans le menu principal. Commençons par Emplacements à proximité. Cela vous permet de trouver des points d’intérêt. Le bouton Emplacements à proximité se trouve sur l’écran d’accueil, juste sous la barre de recherche. Appuyez dessus maintenant pour l’essayer.</string>
     <string name="tour_select_place">Emplacements à proximité regroupe les points d’intérêt par catégorie. Parcourez les lieux dans les listes et sélectionnez-en un.</string>
-    <string name="tour_create_marker_started">Super! Vous êtes maintenant sur l’écran Détails de l’emplacement. Depuis cet écran, vous pouvez enregistrer cet emplacement comme Marqueur, ainsi qu’effectuer d’autres actions. Avec Soundscape, vous pouvez marquer tout lieu qui compte pour vous, comme votre domicile, votre arrêt de bus, ou même l’endroit où vous vous tenez. Essayez maintenant. Enregistrez cet emplacement comme marqueur en appuyant sur Enregistrer en tant que marqueur.</string>
+    <string name="tour_create_marker_started">Super! Vous êtes maintenant sur l’écran Détails de l’emplacement. Depuis cet écran, vous pouvez enregistrer cet emplacement comme Marqueur, ainsi qu’effectuer d’autres actions. Avec Soundscape, vous pouvez marquer tout lieu qui compte pour vous, comme votre domicile, votre arrêt d’autobus, ou même l’endroit où vous vous tenez. Essayez maintenant. Enregistrez cet emplacement comme marqueur en appuyant sur Enregistrer en tant que marqueur.</string>
     <string name="tour_create_marker_done">Super! Lors de la création d’un marqueur, vous pouvez modifier son nom et ajouter des notes. Essayez maintenant, puis, quand vous avez terminé, appuyez sur Terminé.</string>
     <string name="tour_my_location">Maintenant que vous savez comment utiliser les Marqueurs, voyons d’autres fonctionnalités. En bas de l’écran se trouvent quatre boutons. Nous allons les essayer un par un. Le bouton de gauche est Mon emplacement. Il décrit votre position actuelle. Appuyez dessus maintenant.</string>
     <string name="tour_around_me">Le bouton suivant est Autour de moi. Il vous indique ce qui se trouve à proximité dans chaque direction. Appuyez sur Autour de moi.</string>
@@ -1483,7 +1483,7 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="voice_cmd_speech_recognition_error_unknown">Erreur inconnue de la reconnaissance vocale.</string>
     <string name="voice_cmd_speech_recognition_error_unsupported">La reconnaissance vocale n’est pas prise en charge sur ce téléphone.</string>
     <string name="settings_voice_command_listening_prompt">Annoncer l’écoute</string>
-    <string name="settings_voice_command_listening_prompt_description">Lire un message d’annonce avant que la reconnaissance vocale ne commence.</string>
+    <string name="settings_voice_command_listening_prompt_description">Annonce que l’appli écoute avant le début de la reconnaissance vocale.</string>
     <string name="settings_voice_command_microphone">Microphone</string>
     <string name="settings_voice_command_microphone_description">Choisissez quel microphone utiliser pour les commandes vocales.</string>
     <string name="battery_optimization_title">Utilisation de la batterie en arrière‑plan</string>
@@ -1594,7 +1594,7 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="settings_mix_audio_description">Lorsque cette option est désactivée, les autres applis audio seront mises en pause et les contrôles multimédias de l’écran de verrouillage seront disponibles</string>
     <string name="settings_head_tracking">Activer le suivi de la tête</string>
     <string name="settings_head_tracking_description">Positionner l’audio spatial par rapport à l’orientation de votre tête en utilisant les données de mouvement des AirPods compatibles, des Bose Frames ou d’un IMU Bluetooth externe. Se calibre automatiquement pendant la marche.</string>
-    <string name="settings_head_tracking_description_android">L’audio 3D tourne avec votre tête plutôt qu’avec votre téléphone. Fonctionne avec les Bose Frames ou avec un capteur de mouvement Bluetooth WitMotion porté sur la tête. Les 30 premières secondes de déplacement servent à calibrer le suivi de la tête ; ensuite, l’orientation de votre tête détermine la position de tous les sons.</string>
+    <string name="settings_head_tracking_description_android">L’audio 3D tourne avec votre tête plutôt qu’avec votre téléphone. Fonctionne avec les Bose Frames ou avec un capteur de mouvement Bluetooth WitMotion porté sur la tête. Les 30 premières secondes de déplacement servent à calibrer le suivi de la tête; ensuite, l’orientation de votre tête détermine la position de tous les sons.</string>
     <string name="head_tracker_connected">Capteur de suivi de la tête %1$s connecté</string>
     <string name="head_tracker_connected_battery">Capteur de suivi de la tête %1$s connecté, pile à %2$d pour cent</string>
     <string name="head_tracker_calibrated">Suivi de la tête calibré, l’orientation de votre tête contrôle maintenant l’audio</string>
@@ -1609,7 +1609,7 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="osm_motorway">Autoroute</string>
     <string name="osm_trunk">Route nationale</string>
     <string name="osm_path">Sentier</string>
-    <string name="osm_raceway">Piste de course</string>
+    <string name="osm_raceway">Circuit de course</string>
     <string name="osm_busway">Voie réservée aux bus</string>
     <string name="osm_bus_guideway">Voie guidée pour bus</string>
     <string name="osm_ferry">Ligne de traversier</string>
@@ -1621,8 +1621,8 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="directions_transit_stop_street_locality_bound">%1$s, %2$s %3$s</string>
     <string name="directions_transit_stop_common_name_bound">%1$s %2$s</string>
     <string name="directions_transit_stop_with_landmark">%1$s près {fr:de %2$s}</string>
-    <string name="directions_junction_with_ref">Sortie %1$s</string>
-    <string name="directions_junction_with_ref_and_name">Sortie %1$s, %2$s</string>
+    <string name="directions_junction_with_ref">la sortie %1$s</string>
+    <string name="directions_junction_with_ref_and_name">la sortie %1$s, %2$s</string>
     <string name="directions_on_road">{fr:Sur %1$s}</string>
     <string name="directions_on_road_and_settlement">{fr:Sur %1$s} et près {fr:de %2$s}</string>
     <string name="directions_on_road_at_junction">{fr:Sur %1$s} {fr:à %2$s}</string>
@@ -1651,7 +1651,7 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="first_launch_permissions_location_always">Lorsque iOS vous demande l’accès à votre position, choisissez « Autoriser lorsque l’app est active ». Plus tard, iOS vous demandera si Soundscape peut aussi utiliser votre position lorsque vous n’utilisez pas l’appli. Choisissez « Toujours autoriser », sinon Soundscape cessera de fonctionner lorsque votre téléphone sera verrouillé.</string>
     <string name="first_launch_permissions_location_denied">Pas réglée sur « Toujours ». Touchez pour ouvrir Réglages, puis choisissez « Emplacement », sélectionnez « Toujours » et activez « Position exacte ».</string>
     <string name="talkback_double_tap_template">Appuyez deux fois pour %1$s</string>
-    <string name="menu_manage_locale">Paramètres régionaux</string>
+    <string name="menu_manage_locale">Langue et région</string>
     <string name="callouts_audio_beacon_distance">La balise sonore se trouve actuellement à %1$s</string>
     <string name="directions_street_settlement">%1$s, %2$s</string>
     <string name="confect_name_next_to">%1$s à côté {fr:de %2$s}</string>
@@ -1736,7 +1736,7 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="markers_sort_action_distance_ascending">trier par distance, du plus proche au plus éloigné</string>
     <string name="markers_sort_action_distance_descending">trier par distance, du plus éloigné au plus proche</string>
     <string name="callouts_verbosity">Détail des annonces</string>
-    <string name="callouts_verbosity_description">Le détail des annonces contrôle la quantité d’informations que Soundscape vous donne pendant que vous marchez ou vous déplacez. Le mode Détaillé annonce tout ce qui se trouve à proximité. Le mode Simplifié laisse de côté les chemins secondaires et les voies de service, et se répète moins souvent. Le mode Essentiel n’annonce que les rues, les intersections et les repères, et en voiture ou en autobus, seulement les routes principales et numérotées, sans les arrêts de bus. Le mode Silencieux n’émet aucune annonce automatique, ne laissant que les balises sonores, les itinéraires et les boutons de l’écran d’accueil.</string>
+    <string name="callouts_verbosity_description">Le détail des annonces contrôle la quantité d’informations que Soundscape vous donne pendant que vous marchez ou vous déplacez. Le mode Détaillé annonce tout ce qui se trouve à proximité. Le mode Simplifié laisse de côté les chemins secondaires et les voies de service, et se répète moins souvent. Le mode Essentiel n’annonce que les rues, les intersections et les repères, et en voiture ou en autobus, seulement les routes principales et numérotées, sans les arrêts d’autobus. Le mode Silencieux n’émet aucune annonce automatique, ne laissant que les balises sonores, les itinéraires et les boutons de l’écran d’accueil.</string>
     <string name="callouts_verbosity_level_silent">Silencieux</string>
     <string name="callouts_verbosity_level_quiet">Essentiel</string>
     <string name="callouts_verbosity_level_balanced">Simplifié</string>

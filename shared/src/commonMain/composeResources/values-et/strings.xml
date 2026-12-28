@@ -112,7 +112,7 @@
     <string name="waypoint_title">Teekonnapunkt</string>
     <string name="route_not_found">Marsruuti ei leitud</string>
     <string name="universal_links_alert_action_marker">Salvesta markerina</string>
-    <string name="universal_links_marker_share_message">Jagasin sinuga Soundscape'i markerit: „%1$s“.\n\nSelle Soundscape'is avamiseks kasuta %2$s.\n\n Google Mapsis avamiseks kasuta %3$s.</string>
+    <string name="universal_links_marker_share_message">Jagasin sinuga Soundscape'i markerit: „%1$s“.\n\nSelle Soundscape'is avamiseks kasuta %2$s.\n\nGoogle Mapsis avamiseks kasuta %3$s.</string>
     <string name="user_activity_save_marker_title">Salvesta marker</string>
     <string name="routes_title">Marsruudid</string>
     <string name="routes_action_deleted">Marsruut kustutatud</string>
@@ -238,7 +238,7 @@
     <string name="osm_fire_extinguisher">Tulekustuti</string>
     <string name="osm_defibrillator">Defibrillaator</string>
     <string name="osm_guide">Suunaviit</string>
-    <string name="osm_water">Vesi</string>
+    <string name="osm_water">Veekogu</string>
     <string name="osm_fire_hose">Tuletõrjevoolik</string>
     <string name="osm_fire_flapper">Tulelöök</string>
     <string name="osm_information_point">Infopunkt</string>
@@ -273,7 +273,7 @@
     <string name="osm_gallows">Võllas</string>
     <string name="osm_speed_camera">Kiiruskaamera</string>
     <string name="osm_siren">Sireen</string>
-    <string name="osm_pylon">Post</string>
+    <string name="osm_pylon">Elektrimast</string>
     <string name="osm_mineshaft">Kaevandusšaht</string>
     <string name="osm_flagpole">Lipumast</string>
     <string name="osm_optical_telegraph">Optiline telegraaf</string>
@@ -283,7 +283,7 @@
     <string name="osm_traffic_cones">Liikluskoonused</string>
     <string name="osm_firepit">Lõkkease</string>
     <string name="osm_stone">Kivi</string>
-    <string name="osm_surveillance">Valve</string>
+    <string name="osm_surveillance">Valvesüsteem</string>
     <string name="osm_monitoring_station">Seirejaam</string>
     <string name="osm_wayside_shrine">Teeäärne pühamu</string>
     <string name="osm_wayside_cross">Teeäärne rist</string>
@@ -292,7 +292,7 @@
     <string name="osm_hut">Onn</string>
     <string name="osm_static_caravan">Statsionaarne haagissuvila</string>
     <string name="osm_bollard">Tõkkepost</string>
-    <string name="osm_block">Plokk</string>
+    <string name="osm_block">Betoonplokk</string>
     <string name="osm_waste_disposal">Jäätmekäitluspunkt</string>
     <string name="osm_photo_booth">Fotoboks</string>
     <string name="osm_bbq">Grillimiskoht</string>
@@ -353,7 +353,7 @@
     <string name="osm_camp_site">Laagriplats</string>
     <string name="osm_rugby_league">Ragbiväljak</string>
     <string name="osm_roller_skating">Rulluisurada</string>
-    <string name="osm_multi">Mitmeotstarbeline</string>
+    <string name="osm_multi">Mitmeotstarbeline väljak</string>
     <string name="osm_ice_hockey">Jäähoki</string>
     <string name="osm_hapkido">Hapkido</string>
     <string name="osm_croquet">Kroket</string>
@@ -475,7 +475,7 @@
     <string name="settings_media_controls_voice_command">Häälkäsklus</string>
     <string name="settings_media_controls_audio_menu">Helimenüü</string>
     <string name="settings_voice_command_listening_prompt">Teata kuulamisest</string>
-    <string name="settings_voice_command_listening_prompt_description">Ütle enne häältuvastuse algust kuulamisteade.</string>
+    <string name="settings_voice_command_listening_prompt_description">Ütleb enne kõnetuvastuse algust, et rakendus kuulab.</string>
     <string name="settings_voice_command_microphone">Mikrofon</string>
     <string name="settings_voice_command_microphone_description">Vali, millist mikrofoni häälkäskluste jaoks kasutada.</string>
     <string name="settings_theme_light_dark">Hele või tume teema</string>
@@ -557,7 +557,7 @@
     <string name="offline_map_type_country">Kogu riik</string>
     <string name="offline_map_storage_title">Võrguühenduseta kaartide salvestusruum</string>
     <string name="offline_map_storage_description">Saad kaarte alla laadida ja telefoni salvestada, et Soundscape töötaks ka ilma internetiühenduseta. Vaikimisi salvestatakse kaardid telefoni välisele mäluseadmele, kuid siin saad valida muu asukoha.</string>
-    <string name="offline_map_wifi_only">Kasuta kaardi allalaadimiseks ainult WiFit</string>
+    <string name="offline_map_wifi_only">Kasuta kaardi allalaadimiseks ainult Wi-Fit</string>
     <string name="offline_map_download_complete">Allalaadimine lõpetatud</string>
     <string name="offline_map_download_cancelled">Allalaadimine katkestatud</string>
     <string name="offline_map_download_error">Allalaadimise viga</string>
@@ -572,9 +572,9 @@
     <string name="route_description_description_hint">lisada sellele marsruudile valikuline kirjeldus</string>
     <string name="fab_add_item">Lisa üksus</string>
     <string name="fab_add_route">Lisa marsruut</string>
-    <string name="route_waypoint_progress">Marsruut %1$s, teekonnapunkt %2$s / %3$s</string>
+    <string name="route_waypoint_progress">Marsruut %1$s, teekonnapunkt %2$s, kokku %3$s</string>
     <string name="route_beacon_progress">Helimajakas asukohas %1$s</string>
-    <string name="home_screen_title">Soundscape'i avaleht</string>
+    <string name="home_screen_title">Soundscape'i avakuva</string>
     <string name="settings_reset_button">Lähtesta seadistused vaikeväärtustele</string>
     <string name="settings_reset_button_hint">lähtestada seadistused vaikeväärtustele ja taaskäivitada rakendus.</string>
     <string name="settings_reset_dialog_title">Kas oled kindel?</string>
@@ -656,7 +656,7 @@ Palun anna edaspidigi kõigist probleemidest teada, olgu need kui tahes väikese
     <string name="osm_pitch_badminton">Sulgpalliväljak</string>
     <string name="osm_pitch_handball">Käsipalliväljak</string>
     <string name="osm_pitch_boules">Petanki väljak</string>
-    <string name="osm_pitch_athletics">Kergejõustikurada</string>
+    <string name="osm_pitch_athletics">Kergejõustikuväljak</string>
     <string name="osm_pitch_running">Jooksurada</string>
     <string name="osm_pitch_cycling">Jalgrattarada</string>
     <string name="osm_pitch_motocross">Motokrossirada</string>
@@ -677,11 +677,11 @@ Palun anna edaspidigi kõigist probleemidest teada, olgu need kui tahes väikese
     <string name="osm_pitch_climbing">Ronimisala</string>
     <string name="osm_pitch_yoga">Joogaala</string>
     <string name="osm_pitch_gymnastics">Võimlemisala</string>
-    <string name="osm_pitch_free_flying">Varjuliitlemise koht</string>
+    <string name="osm_pitch_free_flying">Paraplaaniala</string>
     <string name="osm_picnic_area">Piknikuala</string>
     <string name="osm_main_entrance">peasissepääs</string>
-    <string name="osm_entrance_named_with_destination">%1$s %2$s %3$s poolt</string>
-    <string name="osm_entrance_with_destination">%1$s %2$s</string>
+    <string name="osm_entrance_named_with_destination">%1$s, %2$s %3$s poolt</string>
+    <string name="osm_entrance_with_destination">%1$s, %2$s</string>
     <string name="osm_tag_ferry_terminal">Praamiterminal</string>
     <string name="osm_tag_ferry_terminal_named">%1$s praamiterminal</string>
     <string name="osm_crossing">Ülekäigurada</string>
@@ -774,7 +774,7 @@ Palun anna edaspidigi kõigist probleemidest teada, olgu need kui tahes väikese
     <string name="osm_doctors">Perearstikeskus</string>
     <string name="osm_driving_school">Autokool</string>
     <string name="osm_free_flying">Vabalend</string>
-    <string name="osm_religion">Religioon</string>
+    <string name="osm_religion">Religioosne paik</string>
     <string name="osm_kiosk">Kiosk</string>
     <string name="osm_residential">Elamurajoon</string>
     <string name="osm_food">Toidukoht</string>
@@ -859,7 +859,7 @@ Palun anna edaspidigi kõigist probleemidest teada, olgu need kui tahes väikese
     <string name="osm_wrestling">Maadlus</string>
     <string name="osm_toboggan">Kelgutamine</string>
     <string name="osm_skiing">Suusatamine</string>
-    <string name="osm_rc_car">Raadiojuhitav auto</string>
+    <string name="osm_rc_car">Raadiojuhitavate autode rada</string>
     <string name="osm_paddle_tennis">Padel</string>
     <string name="osm_hockey">Hoki</string>
     <string name="osm_fencing">Vehklemine</string>
@@ -914,13 +914,13 @@ Palun anna edaspidigi kõigist probleemidest teada, olgu need kui tahes väikese
     <string name="osm_interior_decoration">Sisustuspood</string>
     <string name="osm_houseware">Majapidamistarvete pood</string>
     <string name="osm_erotic">Erootikapood</string>
-    <string name="osm_beauty">Iluäri</string>
+    <string name="osm_beauty">Ilusalong</string>
     <string name="osm_wine">Veinipood</string>
     <string name="osm_dairy">Piimapood</string>
     <string name="osm_cheese">Juustupood</string>
     <string name="osm_bakery">Pagaripood</string>
     <string name="osm_telecommunication">Sidepood</string>
-    <string name="osm_tax">Maksubüroo</string>
+    <string name="osm_tax">Maksunõustamisbüroo</string>
     <string name="osm_real_estate_agent">Kinnisvaramaakler</string>
     <string name="osm_notary">Notar</string>
     <string name="osm_ngo">MTÜ kontor</string>
@@ -974,7 +974,7 @@ Palun anna edaspidigi kõigist probleemidest teada, olgu need kui tahes väikese
     <string name="osm_gaelic_games">Gaeli spordimängud</string>
     <string name="osm_diving">Sukeldumine</string>
     <string name="osm_darts">Noolemäng</string>
-    <string name="osm_climbing_adventure">Seiklusronimine</string>
+    <string name="osm_climbing_adventure">Seikluspark</string>
     <string name="osm_basketball">Korvpall</string>
     <string name="osm_bandy">Jääpall</string>
     <string name="osm_australian_football">Austraalia jalgpall</string>
@@ -1057,7 +1057,7 @@ Palun anna edaspidigi kõigist probleemidest teada, olgu need kui tahes väikese
     <string name="osm_monastery">Klooster</string>
     <string name="osm_locomotive">Vedur</string>
     <string name="osm_fort">Kindlus</string>
-    <string name="osm_services">Teenindusjaam</string>
+    <string name="osm_services">Teeäärne teenindusala</string>
     <string name="osm_lifeguard_tower">Rannavalvetorn</string>
     <string name="osm_temple">Tempel</string>
     <string name="osm_national_park">Rahvuspark</string>
@@ -1089,7 +1089,7 @@ Palun anna edaspidigi kõigist probleemidest teada, olgu need kui tahes väikese
     <string name="osm_castle">Loss</string>
     <string name="osm_aircraft">Lennuk</string>
     <string name="osm_digester">Reovee kääritusmahuti</string>
-    <string name="osm_sally_port">Väljapääsuvärav</string>
+    <string name="osm_sally_port">Turvavärav</string>
     <string name="osm_aerodrome">Aerodroom</string>
     <string name="osm_shopping_mall">Ostukeskus</string>
     <string name="osm_cinema">Kino</string>
@@ -1111,7 +1111,7 @@ Palun anna edaspidigi kõigist probleemidest teada, olgu need kui tahes väikese
     <string name="osm_chemist">Apteek</string>
     <string name="osm_checkpoint">Kontrollpunkt</string>
     <string name="osm_dog_park">Koerteväljak</string>
-    <string name="osm_kissing_gate">Suudlusvärav</string>
+    <string name="osm_kissing_gate">Jalgvärav</string>
     <string name="osm_car_rental">Autorent</string>
     <string name="osm_pedestrianised_area">Jalakäijate ala</string>
     <string name="osm_escalator">Eskalaator</string>
@@ -1166,7 +1166,7 @@ Palun anna edaspidigi kõigist probleemidest teada, olgu need kui tahes väikese
     <string name="directions_transit_stop_street_locality">%1$s, %2$s</string>
     <string name="directions_transit_stop_street_locality_bound">%1$s, %2$s %3$s</string>
     <string name="directions_transit_stop_common_name_bound">%1$s %2$s</string>
-    <string name="directions_transit_stop_with_landmark">%1$s (%2$s jaoks)</string>
+    <string name="directions_transit_stop_with_landmark">%1$s, %2$s lähedal</string>
     <string name="directions_junction_with_ref">ristmiku %1$s</string>
     <string name="directions_junction_with_ref_and_name">ristmiku %1$s, %2$s</string>
     <string name="directions_on_road">{Teel %1$s}</string>
@@ -1196,7 +1196,7 @@ Palun anna edaspidigi kõigist probleemidest teada, olgu need kui tahes väikese
     <string name="first_launch_permissions_denied">Keelatud. Puudutage, et lubada see seadetes.</string>
     <string name="first_launch_permissions_location_always">Kui iOS küsib teie asukoha kohta, valige „Allow While Using App“. Hiljem küsib iOS, kas Soundscape võib teie asukohta kasutada ka siis, kui te rakendust ei kasuta. Valige „Change to Always Allow“, vastasel juhul lõpetab Soundscape töötamise, kui telefon on lukustatud.</string>
     <string name="first_launch_permissions_location_denied">Pole seatud valikule „Always“. Puudutage, et avada seaded, seejärel valige „Location“, valige „Always“ ja lülitage sisse „Precise Location“.</string>
-    <string name="menu_manage_locale">Piirkond</string>
+    <string name="menu_manage_locale">Keel ja piirkond</string>
     <string name="osm_motorway">Kiirtee</string>
     <string name="osm_trunk">Peamaantee</string>
     <string name="osm_path">Rada</string>
@@ -1224,8 +1224,8 @@ Palun anna edaspidigi kõigist probleemidest teada, olgu need kui tahes väikese
     <string name="osm_river">Jõgi</string>
     <string name="osm_railway">Raudtee</string>
     <string name="osm_wood">Mets</string>
-    <string name="osm_pavillion">Paviljon</string>
-    <string name="osm_sport">Sport</string>
+    <string name="osm_pavillion">Spordipaviljon</string>
+    <string name="osm_sport">Spordirajatis</string>
     <string name="osm_health_food">Tervisetoidupood</string>
     <string name="osm_events_venue">Ürituste toimumispaik</string>
     <string name="tour_welcome">Tere tulemast juhendatud õpetusse. See õpetus tutvustab sulle rakenduse põhifunktsioone. Õpetuse saad igal ajal katkestada, puudutades peamenüüs valikut Katkesta juhendatud õpetus. Alustame valikust Lähedal asuvad kohad. See aitab leida huvipunkte. Nupp Lähedal asuvad kohad asub avakuval, otsinguriba all. Puuduta seda nüüd, et proovida.</string>
@@ -1247,9 +1247,9 @@ Palun anna edaspidigi kõigist probleemidest teada, olgu need kui tahes väikese
     <string name="menu_audio_tutorial_cancel">Katkesta juhendatud õpetus</string>
     <string name="tour_continue_button">Jätka</string>
     <string name="tour_continue_hint">sulgeda hüpikaken ja jätkata õpetust</string>
-    <string name="voice_cmd_help_response">Saadaolevad häälkäsud:</string>
+    <string name="voice_cmd_help_response">Saadaolevad häälkäsklused:</string>
     <string name="voice_cmd_listening">Kuulan…</string>
-    <string name="voice_cmd_not_recognized">Vabandust, ma ei leia käsku %1$s. Häälkäsk %2$s loetleb saadaolevad käsud.</string>
+    <string name="voice_cmd_not_recognized">Vabandust, ma ei leia käsklust %1$s. Häälkäsklus „%2$s“ loetleb saadaolevad käsklused.</string>
     <string name="voice_cmd_list_routes">Loetle marsruudid</string>
     <string name="voice_cmd_routes_list">Saadaolevad marsruudid on,</string>
     <string name="voice_cmd_list_markers">Loetle markerid</string>

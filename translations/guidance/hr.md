@@ -126,3 +126,17 @@ Also changed the same day:
 **2026-11-27 — unnamed train/tram line (C30), no speaker involved.** `directions_generic_train` / `directions_generic_tram` named the vehicle; now «pruzi» / «tramvajskoj pruzi», the line, as the English comment asks. Checked against this language's «On %1$s» and «along %1$s» templates (and the grammar markers, where they apply). AI choice, `unconfirmed`.
 
 **2026-12-07 — full review (1697 units), no speaker involved.** 21 fixes in `81827ef8d`: junction callouts in the genitive after «kod» («kod čvora 15»); iOS voices help uses Apple's «Poboljšano», «Čitanje i govorenje», «Pročitani sadržaj»; the lighthouse tautology in `faq_how_to_use_beacon_answer`; share-message quotes restored; `confect_name_joins` → «između» (C10); «na zaslonu *Postavke*» (C28); Serbian «atelje» → «atelijer», English «bowls» → «boćanje na travi»; place types that shared a word split (motorsport, works, transformer tower, confectionery). Held: «Vođeni vodič» (asked in Q9); `osm_skating` «Klizalište za rolanje» kept because «Klizalište» is `osm_ice_rink`.
+
+**2026-12-28 — `osm_track` stays «Staza» (Dave's decision), no speaker involved.** The app speaks it for unnamed farm and forest tracks (`highway=track`), alone or in phrases like "Track to Moor Road". «Zemljani put» was tried the same day and undone: Dave wants this word replaced only where it is misleading. It is the same word as Path, which is accepted.
+
+**2026-12-28 — full review, no speaker involved.** All 1759 units read by `/translation-review`; 52 flagged, all applied. All word choices are AI, `unconfirmed`. Most serious:
+- `directions_transit_stop_with_landmark` «za» read as "intended for" → «blizu».
+- `directions_name_goes_left/_right` «skreće» says the road turns → «ide», as in the help.
+- `relative_left_right_direction_ahead*` «Naprijed» is the command "forward!" (C11) → «Sprijeda».
+- Help on holding the phone flat: «vodoravno» can mean landscape → «vodoravno, zaslonom prema gore».
+- `osm_entrance_with_destination` and `osm_entrance_named_with_destination` ran the place name and the entrance together → a comma between them.
+- `osm_apartment` «Apartman» is a holiday let → «Stan»; `osm_chemist` «Ljekarna» is a pharmacy → «Drogerija»; `osm_sinkhole` «Ponor» → «Vrtača»; `osm_busway` was a bus lane.
+
+Words made consistent: permission «dozvola», note «bilješka», details «Pojedinosti», service road «pristupna cesta», start a beacon «postavi», «trenutačn-», closing quote ”, Wi-Fi. Headphone buttons are now Croatian in the help: *prethodno*, *sljedeće*, *pokreni/pauziraj* (were English). Also changed: `menu_manage_locale` «Jezik i regija», "four quadrants" → «smjera», `faq_why_not_every_business_question`, `osm_block`, `osm_water`, `osm_variety_store`, `osm_observatory` «Zvjezdarnica», and running track, climbing and paragliding names that differed for the same English.
+
+**2026-12-28 — changes from the full review undone after checking the map data, no speaker involved.** `osm_paddle_tennis` is «Padel tenis» again. The English note says padel, and in OpenStreetMap most courts tagged `sport=paddle_tennis` are padel courts: about 91% of the 1,180 are outside the US and Canada, where real paddle tennis is rare. Don't change it to paddle tennis. `osm_mast` is «Stup» again. «Antenski stup» was too narrow: in OpenStreetMap about 60% of masts are for communications, but 30% carry lights.

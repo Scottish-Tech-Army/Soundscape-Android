@@ -267,7 +267,7 @@
     <string name="osm_language_school">语言学校</string>
     <string name="osm_public_bookcase">公共书架</string>
     <string name="osm_biergarten">露天啤酒园</string>
-    <string name="osm_running">跑道</string>
+    <string name="osm_running">跑步道</string>
     <string name="osm_glaziery">玻璃店</string>
     <string name="osm_garages">车库</string>
     <string name="osm_retail">零售店</string>
@@ -459,7 +459,7 @@
     <string name="osm_bakery">面包店</string>
     <string name="osm_telecommunication">通讯店</string>
     <string name="osm_tax">税务事务所</string>
-    <string name="osm_real_estate_agent">房产中介公司</string>
+    <string name="osm_real_estate_agent">房产中介</string>
     <string name="osm_notary">公证处</string>
     <string name="osm_ngo">非政府组织办公室</string>
     <string name="osm_lawyer">律师事务所</string>
@@ -536,7 +536,7 @@
     <string name="osm_doityourself">DIY建材店</string>
     <string name="osm_bathroom_furnishing">卫浴店</string>
     <string name="osm_medical_supply">医疗器械店</string>
-    <string name="osm_variety_store">杂货店</string>
+    <string name="osm_variety_store">平价百货店</string>
     <string name="osm_second_hand">二手店</string>
     <string name="osm_charity">慈善商店</string>
     <string name="osm_fashion">时装店</string>
@@ -584,9 +584,9 @@
     <string name="osm_skating">溜冰场</string>
     <string name="osm_racquet">球拍运动场</string>
     <string name="osm_pelota">回力球场</string>
-    <string name="osm_paragliding">滑翔伞场</string>
+    <string name="osm_paragliding">滑翔伞场地</string>
     <string name="osm_parachuting">跳伞场</string>
-    <string name="osm_motocross">越野摩托赛道</string>
+    <string name="osm_motocross">越野摩托车赛道</string>
     <string name="osm_ice_skating">溜冰场</string>
     <string name="osm_horse_racing">赛马场</string>
     <string name="osm_dog_racing">赛狗场</string>
@@ -649,7 +649,7 @@
     <string name="osm_residential">住宅区</string>
     <string name="osm_food">食品店</string>
     <string name="osm_waterfall">瀑布</string>
-    <string name="osm_boatyard">船坞</string>
+    <string name="osm_boatyard">船艇修造厂</string>
     <string name="osm_theme_park">主题公园</string>
     <string name="osm_roundhouse">机车库</string>
     <string name="osm_generator">发电机</string>
@@ -713,7 +713,7 @@
     <string name="osm_arts_centre">艺术中心</string>
     <string name="osm_ranger_station">护林站</string>
     <string name="osm_hospital">医院</string>
-    <string name="osm_track">跑道</string>
+    <string name="osm_track">土路</string>
     <string name="osm_conference_centre">会议中心</string>
     <string name="osm_viewpoint">观景点</string>
     <string name="osm_supermarket">超市</string>
@@ -855,7 +855,7 @@
     <string name="osm_ambulance_station">急救站</string>
     <string name="osm_spikes">路面钉刺</string>
     <string name="osm_generic_hazard">一般危险区</string>
-    <string name="osm_contact_line">接触线</string>
+    <string name="osm_contact_line">接触网</string>
     <string name="osm_danger_area">危险区域</string>
     <string name="osm_chain">链条路障</string>
     <string name="osm_parking_space">停车位</string>
@@ -871,7 +871,7 @@
     <string name="osm_wood">树林</string>
     <string name="osm_pavillion">体育馆</string>
     <string name="osm_sport">体育场所</string>
-    <string name="osm_health_food">健康食品</string>
+    <string name="osm_health_food">健康食品店</string>
     <string name="osm_events_venue">活动场所</string>
     <string name="tour_welcome">欢迎使用引导教程。本教程将向您介绍应用的主要功能。您可以随时点击主菜单中的取消引导教程来停止教程。我们先从附近地点开始，它可以帮助您查找感兴趣的地点。附近地点按钮位于主屏幕的搜索栏下方。现在点击它试试。</string>
     <string name="tour_select_place">附近地点按类型对兴趣点进行分组。浏览列表中的地点并选择一个。</string>
@@ -897,7 +897,7 @@
     <string name="permissions_required">应用需要位置权限才能运行。</string>
     <string name="permissions_button">在应用设置中更改权限</string>
     <string name="first_launch_beacon_title">选择音频信标</string>
-    <string name="first_launch_beacon_message_1">使用Soundscape导航时，您将听到音频信标从目的地方向传来的声音。跟随信标的声音，您就能始终知道该往哪个方向走。</string>
+    <string name="first_launch_beacon_message_1">使用 Soundscape 导航时，您将听到音频信标从目的地方向传来的声音。跟随信标的声音，您就能始终知道该往哪个方向走。</string>
     <string name="first_launch_beacon_message_2">请收听可用的音频信标并选择您喜欢的。</string>
     <string name="first_launch_beacon_message_3">稍后可以在应用设置中更改。</string>
     <string name="first_launch_prompt_title">一切就绪！</string>
@@ -939,7 +939,7 @@
     <string name="help_text_remote_control_when_ios">只有在没有其他应用播放音频时，这些按钮才会控制 Soundscape。如果您正在播放音乐或播客，按钮控制的是那个应用。\n\n在*设置*中打开*与其他应用同时播放音频*时，按钮同样不会控制 Soundscape。</string>
     <string name="help_text_remote_control_modes">这些按钮有两种工作方式：*经典模式*或*音频菜单*。要进行选择，请打开菜单，依次选择*设置*、*媒体控制*。</string>
     <string name="help_text_remote_control_original">*播放/暂停*会将信标静音。再按一次即可听到信标。\n\n*下一曲*在您沿路线行走时，会把信标移到下一个航点。否则它会播报*周围*。\n\n*上一曲*在您沿路线行走时，会把信标移到上一个航点。否则它会更改*提示详细程度*。每按一次就安静一级：*详细*、*简化*、*基本*，然后是*静音*。再按一次回到*详细*。Soundscape 会说出新级别的名称。</string>
-    <string name="help_text_remote_control_audio_menu">音频菜单让您用同样的三个按钮完成更多操作。Soundscape 会把每个选项读出来。\n\n*下一曲*会移到下一个选项。最后一个选项之后会回到第一个。\n\n*播放/暂停*会选择您刚听到的选项。\n\n*上一曲*会更改*提示详细程度*，与*经典模式*中相同。\n\n菜单以四个分组开始：*聆听周围环境*、*路线控制*、*开始路线*和*启动音频信标*。选择一个分组即可听到其中的操作。*聆听周围环境*和*路线控制*以*顶层菜单*结尾，它会带您回到这四个分组。</string>
+    <string name="help_text_remote_control_audio_menu">音频菜单让您用同样的三个按钮完成更多操作。Soundscape 会把每个选项读出来。\n\n*下一曲*会移到下一个选项。最后一个选项之后会回到第一个。\n\n*播放/暂停*会选择您刚听到的选项。\n\n*上一曲*会更改*提示详细程度*，与*经典模式*中相同。\n\n菜单以四个分组开始：*聆听周围环境*、*路线控制*、*开始路线*和*启动音频信标*。选择一个分组即可听到其中的操作。*聆听周围环境*和*路线控制*以*主菜单*结尾，它会带您回到这四个分组。</string>
     <string name="help_text_markers_content_1">标记点是您保存的一个地点。它可以是任何对您重要的地方：您的家、公交站、建筑物入口或人行横道。</string>
     <string name="help_text_markers_content_2">您经过标记点时，Soundscape 会播报它们。您可以在标记点上设置音频信标，把它添加到路线中，或者用*附近标记点*按钮听最近的几个。</string>
     <string name="help_text_creating_markers_content_1">1. 在主屏幕上选择*标记点*，然后选择*新建*。\n\n2. 选择*当前位置*，或者从*附近地点*中选择一个地点。\n\n3. 如果需要，可以更改名称并添加备注。Soundscape 会连同标记点一起读出备注。\n\n4. 选择*完成*。</string>
@@ -960,7 +960,7 @@
     <string name="faq_title_abbreviated">常见问题</string>
     <string name="faq_tips_title">使用技巧</string>
     <string name="faq_section_what_is_soundscape">关于 Soundscape</string>
-    <string name="faq_when_to_use_soundscape_question">我应该在什么时候使用Soundscape？</string>
+    <string name="faq_when_to_use_soundscape_question">我应该在什么时候使用 Soundscape？</string>
     <string name="faq_when_to_use_soundscape_answer">只要外出，随时都可以使用 Soundscape。它在后台运行，告诉您所在的街道和经过的地点。它也可以帮您完成一件事，比如留意您正步行前往的地点。</string>
     <string name="faq_section_getting_the_best_experience">信标与提示</string>
     <string name="faq_how_to_use_beacon_question">如何充分利用信标？</string>
@@ -973,22 +973,22 @@
     <string name="faq_how_close_to_destination_answer">当您距离约 12 米时，Soundscape 会告诉您并移除信标。手机无法把您的位置定得比这更精确，所以最后几步请运用您的其他技能。要重新听到信标，请再设置一次。</string>
     <string name="faq_road_names_question">为什么在路口会听到同一个路名两次？</string>
     <string name="faq_road_names_answer">Soundscape 会说出从路口延伸出去的每一条道路，声音来自该道路延伸的方向。与您所在道路交叉的那条路既向左又向右，所以您会听到它的名称两次。如果只听到左边和右边，说明您所在的道路在前方到头了。</string>
-    <string name="faq_why_not_every_business_question">为什么Soundscape不会播报我经过的每家商铺？</string>
+    <string name="faq_why_not_every_business_question">为什么 Soundscape 不会播报我经过的每家商铺？</string>
     <string name="faq_why_not_every_business_answer">Soundscape 的地点来自 OpenStreetMap，这是一张由志愿者共同绘制的地图。如果某家商户不在这张地图上，Soundscape 就无法播报它。Soundscape 还会限制提示的数量，以免您听到太多。要听到更多，请把*提示详细程度*设为*详细*，并检查*要播报的地点*。</string>
     <string name="faq_callouts_stopping_in_vehicle_question">乘车时会有什么变化？</string>
     <string name="faq_callouts_stopping_in_vehicle_answer">Soundscape 会停止播报路口和附近的商店，因为它们过得太快。它会改为播报您所在的道路、地标、站点和车站、河流以及隧道。</string>
     <string name="faq_miss_a_callout_question">如果错过了一条提示怎么办？</string>
     <string name="faq_miss_a_callout_answer">Soundscape 不会保留过去提示的列表。请用主屏幕底部的按钮再问一次：*我的位置*、*周围*或*前方*。</string>
     <string name="faq_section_how_soundscape_works">手机、电池和地图</string>
-    <string name="faq_supported_phones_question">Soundscape可以在什么手机上运行？</string>
+    <string name="faq_supported_phones_question">Soundscape 可以在什么手机上运行？</string>
     <string name="faq_supported_phones_answer">Soundscape 可在运行 iOS 16 或更高版本的 iPhone 上使用，也可在运行 Android 11 或更高版本的 Android 手机上使用。</string>
     <string name="faq_supported_headsets_question">我需要耳机吗？</string>
     <string name="faq_supported_headsets_answer">不需要。Soundscape 可以通过手机扬声器使用。立体声耳机能带来清晰得多的方向感，任何有线耳机或蓝牙耳机都可以。</string>
     <string name="faq_battery_impact_question">怎样省电？</string>
     <string name="faq_battery_impact_answer">Soundscape 会一直使用您的位置，这会耗电。要少耗一些电：\n\n1. 不用屏幕时让它保持关闭。\n\n2. 停留一段时间时，选择主屏幕顶部的*休眠*。如果希望您继续前行时 Soundscape 自动唤醒，请选择*离开时唤醒*。\n\n3. 用完后，关闭 Soundscape。</string>
-    <string name="faq_mobile_data_use_question">Soundscape使用多少移动数据？</string>
+    <string name="faq_mobile_data_use_question">Soundscape 使用多少移动数据？</string>
     <string name="faq_mobile_data_use_answer">Soundscape 会在您移动时下载少量地图数据。要大幅减少流量，请在出行前通过 Wi-Fi 下载离线地图。打开菜单并选择*离线地图*。</string>
-    <string name="faq_difference_from_map_apps_question">Soundscape与其他地图应用有何不同？</string>
+    <string name="faq_difference_from_map_apps_question">Soundscape 与其他地图应用有何不同？</string>
     <string name="faq_difference_from_map_apps_answer">大多数地图应用提供逐个转弯的导航。Soundscape 告诉您周围有什么，并从目的地的方向播放信标。走哪条路，您自己选。\n\n两者可以一起使用。先在地图应用中开始导航，再在同一地点设置 Soundscape 信标。</string>
     <string name="faq_controlling_what_you_hear_question">怎样让 Soundscape 安静一些？</string>
     <string name="faq_controlling_what_you_hear_answer">1. 要少听一些提示，请打开*设置*，选择*管理提示*，并调低*提示详细程度*。*静音*会停止所有自动提示。\n\n2. 要让信标不出声，请在主屏幕上选择*静音信标*。\n\n3. 要让 Soundscape 暂停一会儿，请选择主屏幕顶部的*休眠*。</string>
@@ -1071,7 +1071,7 @@
     <string name="offline_map_type_country">整个国家</string>
     <string name="offline_map_storage_title">离线地图存储</string>
     <string name="offline_map_storage_description">为了让 Soundscape 在没有网络连接时也能工作，您可以下载地图并存储在手机上。默认情况下，地图存储在手机的外部存储中，但您可以在此选择其他位置。</string>
-    <string name="offline_map_wifi_only">仅通过WiFi下载地图</string>
+    <string name="offline_map_wifi_only">仅通过 Wi-Fi 下载地图</string>
     <string name="accessibility_title">无障碍</string>
     <string name="accessibility_screen_reader_enabled">由于您启用了屏幕阅读器，我们建议关闭应用中的图形地图。您可以在此更改该设置，或直接继续。</string>
     <string name="accessibility_screen_reader_disabled">由于您未启用屏幕阅读器，我们认为您希望在应用中显示图形地图。您可以在此更改该设置，或直接继续。</string>
@@ -1084,7 +1084,7 @@
     <string name="fab_add_item">添加项目</string>
     <string name="fab_add_route">添加路线</string>
     <string name="route_waypoint_progress">路线%1$s，位于第%2$s个航点，共%3$s个</string>
-    <string name="home_screen_title">Soundscape 主页</string>
+    <string name="home_screen_title">Soundscape 主屏幕</string>
     <string name="settings_reset_button">恢复默认设置</string>
     <string name="settings_reset_button_hint">将设置恢复为默认值，然后重新启动应用。</string>
     <string name="settings_reset_dialog_title">确定要执行此操作吗？</string>
@@ -1161,8 +1161,8 @@
     <string name="osm_pitch_badminton">羽毛球场</string>
     <string name="osm_pitch_handball">手球场</string>
     <string name="osm_pitch_boules">法式滚球场</string>
-    <string name="osm_pitch_athletics">田径跑道</string>
-    <string name="osm_pitch_running">跑道</string>
+    <string name="osm_pitch_athletics">田径场</string>
+    <string name="osm_pitch_running">跑步道</string>
     <string name="osm_pitch_cycling">自行车赛道</string>
     <string name="osm_pitch_motocross">越野摩托车赛道</string>
     <string name="osm_pitch_karting">卡丁车赛道</string>
@@ -1342,7 +1342,7 @@
     <string name="ui_action_button_nearby_markers">附近\n标记点</string>
     <string name="ui_action_button_nearby_markers_acc_hint">收听您已标记的附近地点的信息</string>
     <string name="ui_action_button_around_me">周围</string>
-    <string name="ui_action_button_around_me_acc_hint">收听您周围四个象限内的地点信息</string>
+    <string name="ui_action_button_around_me_acc_hint">收听您周围四个方向的地点信息</string>
     <string name="ui_action_button_ahead_of_me">前方</string>
     <string name="ui_action_button_ahead_of_me_acc_hint">收听您前方的地点信息</string>
     <string name="ui_menu">菜单</string>
@@ -1430,7 +1430,7 @@
     <string name="menu_route_next_waypoint">下一个航点</string>
     <string name="menu_route_previous_waypoint">上一个航点</string>
     <string name="menu_no_routes">尚未保存任何路线</string>
-    <string name="menu_main_menu">顶层菜单</string>
+    <string name="menu_main_menu">主菜单</string>
     <string name="first_launch_permissions_record_audio">录制音频</string>
     <string name="first_launch_permissions_required_for_voice_control">此权限为可选，但如果您想使用语音命令来控制应用，则需要授予此权限</string>
     <string name="first_launch_permissions_physical_activity">身体活动</string>
@@ -1462,8 +1462,8 @@
     <string name="voice_cmd_speech_recognition_error_audio">语音识别录音错误。</string>
     <string name="voice_cmd_speech_recognition_error_server">语音识别服务器错误。</string>
     <string name="voice_cmd_speech_recognition_error_client">语音识别客户端错误。</string>
-    <string name="voice_cmd_speech_recognition_error_speech_timeout">等待语音超时。已停止监听。请重试。</string>
-    <string name="voice_cmd_speech_recognition_not_match">未检测到语音。已停止监听。请重试。</string>
+    <string name="voice_cmd_speech_recognition_error_speech_timeout">等待语音超时。已停止聆听。请重试。</string>
+    <string name="voice_cmd_speech_recognition_not_match">未检测到语音。已停止聆听。请重试。</string>
     <string name="voice_cmd_speech_recognition_busy">语音识别繁忙错误。</string>
     <string name="voice_cmd_speech_recognition_error_permissions">应用没有使用语音识别的权限。</string>
     <string name="voice_cmd_speech_recognition_error_too_many_requests">语音识别请求过多错误。</string>
@@ -1619,7 +1619,7 @@
     <string name="first_launch_permissions_location_always">当 iOS 询问您的位置时，请选择“使用App时允许”。之后，iOS 会询问在您未使用该应用时，Soundscape 是否也可以使用您的位置。请选择“更改为始终允许”，否则手机锁屏时 Soundscape 将停止工作。</string>
     <string name="first_launch_permissions_location_denied">未设为“始终”。轻点以打开“设置”，然后选择“位置”，选择“始终”，并打开“精确位置”。</string>
     <string name="talkback_double_tap_template">双击以%1$s</string>
-    <string name="menu_manage_locale">区域设置</string>
+    <string name="menu_manage_locale">语言和地区</string>
     <string name="callouts_audio_beacon_distance">信标当前距离%1$s</string>
     <string name="directions_street_settlement">%1$s，%2$s</string>
     <string name="confect_name_next_to">%2$s旁的%1$s</string>

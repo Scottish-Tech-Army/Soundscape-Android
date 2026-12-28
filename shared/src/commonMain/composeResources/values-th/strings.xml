@@ -120,8 +120,8 @@
     <string name="osm_information_trail_blaze">สัญลักษณ์เส้นทางเดินป่า</string>
     <string name="osm_information_office">สำนักงานข้อมูลท่องเที่ยว</string>
     <string name="osm_information_terminal">ตู้ข้อมูล</string>
-    <string name="osm_information_tactile_map">แผนที่สัมผัส</string>
-    <string name="osm_information_tactile_model">แบบจำลองสัมผัส</string>
+    <string name="osm_information_tactile_map">แผนที่นูนสำหรับสัมผัส</string>
+    <string name="osm_information_tactile_model">แบบจำลองสำหรับสัมผัส</string>
     <string name="osm_information_audioguide">ออดิโอไกด์</string>
     <string name="osm_alpine_hut">กระท่อมบนเขา</string>
     <string name="osm_plant">โรงงานอุตสาหกรรม</string>
@@ -146,14 +146,14 @@
     <string name="osm_arts_centre">ศูนย์ศิลปะ</string>
     <string name="osm_ranger_station">สถานีเจ้าหน้าที่พิทักษ์ป่า</string>
     <string name="osm_hospital">โรงพยาบาล</string>
-    <string name="osm_track">ลู่แข่ง</string>
+    <string name="osm_track">ทางลูกรัง</string>
     <string name="osm_conference_centre">ศูนย์ประชุม</string>
     <string name="osm_viewpoint">จุดชมวิว</string>
     <string name="osm_supermarket">ซูเปอร์มาร์เก็ต</string>
     <string name="osm_peak">ยอดเขา</string>
     <string name="osm_storage_tank">ถังเก็บของเหลวหรือก๊าซ</string>
     <string name="osm_lighthouse">ประภาคาร</string>
-    <string name="osm_beacon">ทุ่นสัญญาณนำทาง</string>
+    <string name="osm_beacon">สัญญาณนำทาง</string>
     <string name="osm_port">ท่าเรือ</string>
     <string name="osm_archaeological_site">แหล่งโบราณคดี</string>
     <string name="osm_train_station">สถานีรถไฟ</string>
@@ -198,7 +198,7 @@
     <string name="general_alert_done">เสร็จสิ้น</string>
     <string name="general_loading_start">กำลังเตรียมความพร้อม…</string>
     <string name="general_error_location_services_find_location_error">เรากำลังประสบปัญหาในการค้นหาตำแหน่งปัจจุบันของคุณ</string>
-    <string name="general_error_add_marker_error">เรากำลังประสบปัญหาในการทำเครื่องหมายสถานที่นี้ โปรดลองอีกครั้งในภายหลัง</string>
+    <string name="general_error_add_marker_error">เรากำลังประสบปัญหาในการปักหมุดสถานที่นี้ โปรดลองอีกครั้งในภายหลัง</string>
     <string name="general_error_add_marker_duplicate">มีหมุดอยู่ในเส้นทางที่ตำแหน่งนี้แล้ว ไม่สามารถเพิ่มซ้ำได้</string>
     <string name="error_message_route_not_found">ไม่พบเส้นทางในฐานข้อมูล</string>
     <string name="error_message_deleting_route">ลบเส้นทางไม่สำเร็จ</string>
@@ -325,7 +325,7 @@
     <string name="markers_sort_button_sort_by_distance_voiceover">เรียงตามระยะทางแล้ว</string>
     <string name="markers_no_markers_title">เริ่มต้นใช้งานหมุด</string>
     <string name="markers_no_markers_hint_1">สร้างหมุดสำหรับจุดหมายโปรด จุดผ่านทางในเส้นทาง หรือตำแหน่งใด ๆ ที่คุณต้องการให้แจ้งเตือน ใช้ปุ่ม “ใหม่” ที่มุมขวาบนของหน้าจอเพื่อปักหมุดตำแหน่งปัจจุบันหรือสถานที่ใกล้เคียง หรือค้นหาสถานที่บนหน้าจอหลักแล้วเลือก “บันทึกเป็นหมุด”</string>
-    <string name="markers_no_markers_hint_2">ลองทำเครื่องหมายที่บ้าน ทางเข้าที่ทำงาน หรือจุดโปรดในสวนสาธารณะของคุณ</string>
+    <string name="markers_no_markers_hint_2">ลองปักหมุดที่บ้าน ทางเข้าที่ทำงาน หรือจุดโปรดในสวนสาธารณะของคุณ</string>
     <string name="markers_edit_screen_title_edit">แก้ไขหมุด</string>
     <string name="markers_generic_name">หมุด</string>
     <string name="markers_marker_with_name">หมุด. %1$s</string>
@@ -338,7 +338,7 @@
     <string name="search_button_markers_only_accessibility_hint">เลือกหรือแก้ไขหมุดที่บันทึกไว้</string>
     <string name="search_button_routes_accessibility_hint">เลือก เริ่ม หรือแก้ไขเส้นทางที่บันทึกไว้</string>
     <string name="search_button_nearby_accessibility_hint">สำรวจร้านอาหาร ป้ายขนส่งสาธารณะ และอื่น ๆ ที่อยู่ใกล้เคียง</string>
-    <string name="search_button_current_location_accessibility_hint">ดูตัวอย่าง ทำเครื่องหมาย หรือแชร์ตำแหน่งปัจจุบันของคุณกับเพื่อน</string>
+    <string name="search_button_current_location_accessibility_hint">ดูตัวอย่าง ปักหมุด หรือแชร์ตำแหน่งปัจจุบันของคุณกับเพื่อน</string>
     <string name="filter_all">สถานที่ทั้งหมด</string>
     <string name="all_places_nearby_description">ดูรายการสถานที่ใกล้เคียงทั้งหมด</string>
     <string name="public_transit_places_nearby_description">ดูรายการระบบขนส่งสาธารณะใกล้เคียง</string>
@@ -561,7 +561,7 @@
     <string name="directions_transit_stop_street_locality">%1$s, %2$s</string>
     <string name="directions_transit_stop_street_locality_bound">%1$s, %2$s %3$s</string>
     <string name="directions_transit_stop_common_name_bound">%1$s %2$s</string>
-    <string name="directions_transit_stop_with_landmark">%1$s สำหรับ %2$s</string>
+    <string name="directions_transit_stop_with_landmark">%1$s ใกล้ %2$s</string>
     <string name="directions_name_goes_left">%1$s, ไปทางซ้าย</string>
     <string name="directions_name_goes_right">%1$s, ไปทางขวา</string>
     <string name="directions_name_continues_ahead">%1$s, ตรงไปข้างหน้า</string>
@@ -1086,7 +1086,7 @@
     <string name="osm_paddle_tennis">พาเดิลเทนนิส</string>
     <string name="osm_hockey">ฮอกกี้</string>
     <string name="osm_fencing">ฟันดาบ</string>
-    <string name="osm_bowls">โบวล์สนามหญ้า</string>
+    <string name="osm_bowls">โบลส์สนามหญ้า</string>
     <string name="osm_badminton">แบดมินตัน</string>
     <string name="osm_archery">ยิงธนู</string>
     <string name="osm_american_football">อเมริกันฟุตบอล</string>
@@ -1205,7 +1205,7 @@
     <string name="osm_vacant">พื้นที่ว่าง</string>
     <string name="osm_lottery">ร้านลอตเตอรี่</string>
     <string name="osm_trophy">ร้านถ้วยรางวัล</string>
-    <string name="osm_music">ร้านเครื่องดนตรี</string>
+    <string name="osm_music">ร้านขายแผ่นเพลง</string>
     <string name="osm_games">ร้านเกม</string>
     <string name="osm_tyres">ร้านยางรถยนต์</string>
     <string name="osm_sports">ร้านอุปกรณ์กีฬา</string>
@@ -1215,7 +1215,7 @@
     <string name="osm_computer">ร้านคอมพิวเตอร์</string>
     <string name="osm_furniture">ร้านเฟอร์นิเจอร์</string>
     <string name="osm_candles">ร้านเทียน</string>
-    <string name="osm_hardware">ร้านฮาร์ดแวร์</string>
+    <string name="osm_hardware">ร้านขายเครื่องมือช่าง</string>
     <string name="osm_gas">สถานีบริการน้ำมัน</string>
     <string name="osm_energy">บริษัทพลังงาน</string>
     <string name="osm_doityourself">ร้านอุปกรณ์ทำเอง (DIY)</string>
@@ -1256,7 +1256,7 @@
     <string name="osm_casino">คาสิโน</string>
     <string name="osm_ferry_terminal">ท่าเรือเฟอร์รี่</string>
     <string name="osm_ferry_terminal_named">ท่าเรือเฟอร์รี่ %1$s</string>
-    <string name="osm_stadium">สนามกีฬา</string>
+    <string name="osm_stadium">สนามกีฬาขนาดใหญ่</string>
     <string name="osm_dam">เขื่อน</string>
     <string name="osm_dock">ท่าเทียบเรือ</string>
     <string name="osm_geyser">ไกเซอร์</string>
@@ -1277,7 +1277,7 @@
     <string name="osm_digester">ถังย่อยสลายกากตะกอน</string>
     <string name="osm_sally_port">ประตูทางออกลับ</string>
     <string name="osm_aerodrome">สนามบิน</string>
-    <string name="osm_shopping_mall">ห้างสรรพสินค้า</string>
+    <string name="osm_shopping_mall">ศูนย์การค้า</string>
     <string name="osm_cinema">โรงภาพยนตร์</string>
     <string name="osm_rescue_station">สถานีกู้ภัย</string>
     <string name="osm_airport">ท่าอากาศยาน</string>
@@ -1528,7 +1528,7 @@
     <string name="faq_how_close_to_destination_answer">เมื่อคุณอยู่ห่างประมาณ 12 เมตร Soundscape จะบอกคุณและนำบีคอนออก โทรศัพท์ไม่สามารถระบุตำแหน่งของคุณได้แม่นยำกว่านั้น จึงควรใช้ทักษะอื่นของคุณในช่วงไม่กี่ก้าวสุดท้าย หากต้องการฟังบีคอนอีกครั้ง ให้ตั้งบีคอนใหม่</string>
     <string name="faq_road_names_question">ทำไมฉันได้ยินชื่อถนนสองครั้งที่ทางแยก</string>
     <string name="faq_road_names_answer">Soundscape บอกชื่อถนนแต่ละสายที่ออกจากทางแยก จากทิศทางที่ถนนนั้นไป ถนนที่ตัดกับถนนของคุณไปทั้งทางซ้ายและทางขวา คุณจึงได้ยินชื่อถนนนั้นสองครั้ง หากคุณได้ยินเพียงซ้ายและขวา แสดงว่าถนนของคุณสิ้นสุดที่ข้างหน้า</string>
-    <string name="faq_why_not_every_business_question">เหตุใด Soundscape จึงไม่ประกาศร้านค้าทุกแห่งที่ฉันผ่าน?</string>
+    <string name="faq_why_not_every_business_question">เหตุใด Soundscape จึงไม่แจ้งเตือนร้านค้าทุกแห่งที่ฉันผ่าน?</string>
     <string name="faq_why_not_every_business_answer">Soundscape ได้ข้อมูลสถานที่จาก OpenStreetMap ซึ่งเป็นแผนที่ที่อาสาสมัครช่วยกันสร้าง หากร้านค้าใดไม่มีอยู่ในแผนที่นั้น Soundscape ก็แจ้งเตือนร้านนั้นไม่ได้ Soundscape ยังจำกัดการแจ้งเตือนด้วย เพื่อไม่ให้คุณได้ยินมากเกินไป หากต้องการได้ยินมากขึ้น ให้ตั้ง *ระดับรายละเอียดการแจ้งเตือน* เป็น *ละเอียด* และตรวจสอบ *สถานที่ที่จะแจ้งเตือน*</string>
     <string name="faq_callouts_stopping_in_vehicle_question">มีอะไรเปลี่ยนไปเมื่อฉันอยู่บนยานพาหนะ</string>
     <string name="faq_callouts_stopping_in_vehicle_answer">Soundscape จะหยุดแจ้งเตือนทางแยกและร้านค้าใกล้เคียง เพราะผ่านไปเร็วเกินไป และจะแจ้งเตือนถนนที่คุณอยู่ จุดสังเกต ป้ายหยุดรถและสถานี แม่น้ำ และอุโมงค์แทน</string>
@@ -1684,7 +1684,7 @@
     <string name="legacy_migration_failed">ไม่สามารถนำเข้าข้อมูลของคุณได้ Soundscape เวอร์ชันก่อนหน้ายังคงมีข้อมูลอยู่ — กรุณาติดต่อฝ่ายสนับสนุนจากการตั้งค่า ความช่วยเหลือ</string>
     <string name="legacy_migration_continue">ดำเนินการต่อ</string>
     <string name="callouts_bus_and_tram_stops">ป้ายรถประจำทางและป้ายรถราง</string>
-    <string name="callouts_bus_and_tram_stops_description">ประกาศป้ายรถประจำทางและป้ายรถรางเมื่อคุณผ่าน</string>
+    <string name="callouts_bus_and_tram_stops_description">แจ้งเตือนป้ายรถประจำทางและป้ายรถรางเมื่อคุณผ่าน</string>
     <string name="directions_approaching_name">กำลังใกล้ถึง %1$s</string>
     <string name="directions_generic_tram">ทางรถราง</string>
     <string name="ios_permission_location_when_in_use">Soundscape ต้องการตำแหน่งที่ตั้งของคุณเพื่อให้บริการนำทางด้วยเสียงและอธิบายสภาพแวดล้อมรอบตัวคุณ</string>

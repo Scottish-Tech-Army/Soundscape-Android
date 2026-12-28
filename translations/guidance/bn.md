@@ -88,3 +88,17 @@ Most serious fixed:
 **2026-12-04 — five-string check across all languages, no speaker involved.** The three full-screen map buttons are spoken as labels, but had the «-তে» hint form; now commands («…করুন», «…বের হন») (`0172f7236`).
 
 **2026-12-04 — full review (1697 units), no speaker involved.** 12 flagged, 11 applied in `17fd06c95`: a spoken reply that said the command list would be «দেখাবে» (shown), now «শোনাবে»; «নিজের ভাষা» (own language) for your own Siri wording; and mistranslated or misspelt OSM types (trade shop, tax office, builder, stonemason, dyke, sport venue, drinking fountain, perfumery, «দূরবিন»). `osm_water_fountain` now uses «জল», like most of the corpus, which raised Q9. Held: `open_in_app_change`, which TalkBack reads after "Double tap and hold to" (needs «-তে») but iOS uses as an action name (needs a label); one string can't do both, in any language.
+
+**2026-12-28 — `osm_track` stays «ট্র্যাক» (Dave's decision), no speaker involved.** The app speaks it for unnamed farm and forest tracks (`highway=track`), alone or in phrases like "Track to Moor Road". «কাঁচা রাস্তা» was tried the same day and undone: Dave wants this word replaced only where it is misleading.
+
+**2026-12-28 — full review, no speaker involved.** All 1759 units read by `/translation-review`; 28 flagged, 26 applied. All word choices are AI, `unconfirmed`. Most serious:
+- `ui_back_button_title` «পেছনে» is the "behind" of the directions → «ফিরে যান»; `stationary_on_way` «নড়াচড়া করছেন না» was "not fidgeting" → «থেমে আছেন».
+- `osm_lock_gate` «লক গেট» sounded like a locked gate → «খালের লক গেট»; `osm_saddler` «জিন» alone is also jinn, gene and jeans → «ঘোড়ার জিন প্রস্তুতকারী».
+- Split from words they shared: `osm_music` «সঙ্গীত সামগ্রীর দোকান» (not only instruments), `osm_debris` «ভাঙা জিনিসের স্তূপ» (not ruins).
+- Spelling: «বিপজ্জনক» in `osm_danger_area`, «পথ চলুন» in `first_launch_welcome_description`.
+
+Words made consistent: tunnel «সুড়ঙ্গ» (not «টানেল»), offline map «মানচিত্র» (not «ম্যাপ»), service road «সার্ভিস রোড», previous waypoint «আগের ওয়েপয়েন্ট», "3D" with a Western digit, golf «গল্ফ», rink «রিঙ্ক». Swimming, climbing, running, boules and coffee shop strings with the same English now match. Also changed: `osm_bird_hide`, `osm_upholsterer`, and `legacy_migration_failed` names support as the menu does.
+
+Left for a speaker:
+- `osm_pillory` «কাষ্ঠদণ্ড» is just a wooden rod. Is there a word for a pillory?
+- `osm_geyser` has the same words as `osm_hot_spring`, «উষ্ণ প্রস্রবণ». Is there a word that keeps the eruption?

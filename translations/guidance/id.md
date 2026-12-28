@@ -82,3 +82,16 @@ Most serious fixed:
 **2026-11-27 — unnamed train/tram line (C30), no speaker involved.** `directions_generic_train` / `directions_generic_tram` named the vehicle; now «jalur kereta» / «jalur trem», the line, as the English comment asks. Checked against this language's «On %1$s» and «along %1$s» templates (and the grammar markers, where they apply). AI choice, `unconfirmed`.
 
 **2026-12-08 — full review (1697 units), no speaker involved.** 24 fixes in `9b67e68ff`: iOS voices help quotes Apple's «Ditingkatkan», «Baca & Ucapkan», «Konten Lisan»; «%1$s di depan» (was «Lurus %1$s», C24; asked in Q8); full-screen map buttons are labels; «menampilkan» → lists/reads out for spoken text; snooze message «dalam mode tunda»; home screen «layar utama» everywhere; terms-of-use quotes and the service agreement title translated; place names: «Sepak Bola» for the three football codes, mine shaft «Lubang Tambang», bracketed glosses dropped (croquet, lifeguard posts), key cutter, apartments, dock, raceway, builders' merchant and tax adviser. Lifeguard base and lifeguard post both «Pos Penjaga Pantai». No fix: `osm_spending_area` «Area Perbelanjaan».
+
+**2026-12-28 — `osm_track` stays «Trek» (Dave's decision), no speaker involved.** The app speaks it for unnamed farm and forest tracks (`highway=track`), alone or in phrases like "Track to Moor Road". «Jalan Tanah» was tried the same day and undone: Dave wants this word replaced only where it is misleading.
+
+**2026-12-28 — full review, no speaker involved.** All 1759 units read by `/translation-review`; 33 flagged, all applied. All word choices are AI, `unconfirmed`. Most serious:
+- `sleep_wake_on_leave` «Bangun Saat Pergi» told the user to wake up → «Bangunkan Saat Pergi», like «Bangunkan Sekarang», also where the help quotes it.
+- `directions_transit_stop_with_landmark` «untuk» ("intended for") → «dekat»: the second name is a landmark near the stop.
+- `osm_entrance_with_destination` and `osm_entrance_named_with_destination` had English word order → a comma between the two names.
+- `menu_manage_locale` «Lokal» means "local" → «Bahasa dan Wilayah».
+- `osm_path` «Jalur» is any lane → «Jalan Setapak»; `osm_stonemason` «Tukang Batu» is a bricklayer → «Pemahat Batu»; `osm_escape_game` «Ruang Pelarian» was a room for fugitives → «Escape Room»; `osm_boatyard` was a shipyard → «Galangan Perahu».
+
+Words made consistent: to call out «memberitahukan» (not «mengumumkan»), home screen «layar utama», service road «jalan servis», flat «mendatar», Wi-Fi. Also changed: `osm_pylon`, `osm_block`, `osm_water`, `osm_pitch_cycling`, `osm_boules`, `osm_karting`, `osm_netball`, `osm_pitch_bowls`, and athletics, motocross and climbing names that differed for the same English.
+
+**2026-12-28 — changes from the full review undone after checking the map data, no speaker involved.** `osm_mast` is «Tiang» again. «Tiang Antena» was too narrow: in OpenStreetMap about 60% of masts are for communications, but 30% carry lights.

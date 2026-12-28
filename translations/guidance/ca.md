@@ -94,3 +94,17 @@ Also changed the same day:
 **2026-11-27 — unnamed train/tram line (C30), no speaker involved.** `directions_generic_train` / `directions_generic_tram` named the vehicle; now «la via del tren» / «la via del tramvia», the line, as the English comment asks. Checked against this language's «On %1$s» and «along %1$s» templates (and the grammar markers, where they apply). AI choice, `unconfirmed`.
 
 **2026-12-08 — full review (1697 units), no speaker involved.** 49 fixes in `efbd37d76`: 16 facing callouts «Orientat» → gender-free «De cara al» (C15, asked in Q8), «per a tu mateix» → «per a tu»; 11 non-FAQ «vós» strings → «tu» (CA-R2); junction callouts «la sortida %1$s» after «a»; iOS voices help quotes Apple's «Millorada», «Lectura i veu»; terms-of-use quotes; full-screen map buttons are labels; «enumerarà» for the spoken command list; place names: bank «Oficina bancària» (was «Banc», = bench), lawn bowls «Boles sobre gespa» and its pitch («bitlles» is skittles), cattle grid «Pas canadenc», bunker silo «Sitja horitzontal», toboggan «Pista de trineus», chemist «Drogueria», builders' merchant, running track, dormitory, apartments. `osm_fuel` now equals `osm_gas_station` «Estació de servei»: same place.
+
+**2026-12-28 — `osm_track` stays «Pista» (Dave's decision), no speaker involved.** The app speaks it for unnamed farm and forest tracks (`highway=track`), alone or in phrases like "Track to Moor Road". «Pista de terra» was tried the same day and undone: Dave wants this word replaced only where it is misleading.
+
+**2026-12-28 — full review, no speaker involved.** All 1759 units read by `/translation-review`; 33 flagged, 32 applied. All word choices are AI, `unconfirmed`. Most serious:
+- `directions_ahead_road` and its eight `_heading_*` strings: «Endavant %1$s» sounds like "go ahead!" (C11) → «Al davant, %1$s». `directions_name_continues_ahead` «continua endavant» is also a command → «va recte endavant», matching «va cap a l'esquerra».
+- `osm_entrance_with_destination` and `osm_entrance_named_with_destination` had English word order ("Supermercat entrada principal") → «%2$s de %1$s».
+- `directions_transit_stop_with_landmark` «per a» ("intended for", "for the sake of") → «prop de»: the second name is a landmark near the stop.
+- `ios_permission_motion` «estàs orientat» was masculine for the user (C15) → «cap on mires».
+
+Words made consistent: download «descarregar» (not «baixar»), «pantalla principal» (not «pantalla d'inici»), «Quant a Soundscape», «Ves» without the accent (2016 spelling reform), «criquet». Split from words they shared: `osm_spring` «Font natural» (a fountain is «Font»), `osm_helipad` «Helisuperfície». Also changed: `osm_firepit` «Lloc per fer foc», `osm_outdoor`, `osm_gas`, `osm_realtor`, `osm_beachvolleyball`. The «vós» strings (CA-R2) were left for Q4.
+
+Left for a speaker:
+- `osm_road` «Via» is also the railway track («la via del tren»). Would «Carrer» or «Carretera» be clearer for an unnamed road?
+- «Al davant, Carrer Major»: natural by ear?

@@ -107,3 +107,16 @@ Most serious fixed:
 **2026-11-27 — unnamed train/tram line (C30), no speaker involved.** `directions_generic_train` / `directions_generic_tram` named the vehicle; now «raudtee» / «trammitee», the line, as the English comment asks. Checked against this language's «On %1$s» and «along %1$s» templates (and the grammar markers, where they apply). AI choice, `unconfirmed`.
 
 **2026-12-07 — full review (1697 units), no speaker involved.** 54 fixes in `109f0ec7d`: 24 «along %1$s» callouts → «{teel %1$s}» (ET-G2 marker; «mööda» needed the partitive); junction callouts «ristmiku %1$s» before «juures»; «Nimetud teed» (= named) → «Nimeta teed»; the "since" train callout regained «{Teel %1$s}»; import progress «Imporditud %1$s, kokku %2$s» (no read-aloud slash); iOS menu and app names back to English (iOS has no Estonian); full-screen map buttons are labels; place names: hamlet «Väike küla» (alevik is bigger than küla), rock «Rahn», hut «Onn», aerodrome «Aerodroom», rowing «Sõudmine», cliff diving «Kaljuhüpped», animal boarding «Loomahotell», drinking water «Joogikraan», «Ragbi», «Kurling», «Verstapost». No confident fix: `osm_fire_flapper` «Tulelöök», `osm_rigger` «Rigger».
+
+**2026-12-28 — `osm_track` stays «Rada» (Dave's decision), no speaker involved.** The app speaks it for unnamed farm and forest tracks (`highway=track`), alone or in phrases like "Track to Moor Road". «Põllutee» was tried the same day and undone: Dave wants this word replaced only where it is misleading. It is the same word as Path, which is accepted.
+
+**2026-12-28 — full review, no speaker involved.** All 1759 units read by `/translation-review`; 30 flagged, 28 applied. All word choices are AI, `unconfirmed`. Most serious:
+- `directions_transit_stop_with_landmark` «(%2$s jaoks)» said the stop is for the use of the shop → «%1$s, %2$s lähedal».
+- `route_waypoint_progress` had a slash that is read aloud → «teekonnapunkt %2$s, kokku %3$s».
+- `osm_services` was a car repair station → «Teeäärne teenindusala»; `osm_sally_port` was an exit → «Turvavärav»; `osm_kissing_gate` was word for word → «Jalgvärav»; `osm_tax` can be the tax authority → «Maksunõustamisbüroo»; `osm_pylon` → «Elektrimast».
+- `osm_entrance_with_destination` and `osm_entrance_named_with_destination` ran the place name and the entrance together → a comma between them.
+- `settings_voice_command_listening_prompt_description` did not say what is announced → «Ütleb enne kõnetuvastuse algust, et rakendus kuulab.»
+
+Words made consistent: «häälkäsklus»/«käsklus» (not «häälkäsk»/«käsk»), «avakuva» (not «avaleht»), «Wi-Fi». Also changed: `menu_manage_locale` «Keel ja piirkond», `universal_links_marker_share_message` (stray space), `osm_beauty` «Ilusalong», `osm_surveillance` «Valvesüsteem», `osm_water` «Veekogu», `osm_block`, `osm_religion`, `osm_sport`, `osm_rc_car`, `osm_climbing_adventure` «Seikluspark», `osm_multi`, `osm_pavillion`, and athletics and paragliding names that differed for the same English.
+
+Left for a speaker: `osm_chemist` is «Apteek», the same as the pharmacy; is there a word for a shop without prescriptions? `osm_fire_flapper` «Tulelöök» names no tool: «Tuleluud»?

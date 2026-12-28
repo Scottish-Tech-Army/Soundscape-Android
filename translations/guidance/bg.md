@@ -174,3 +174,16 @@ Also changed the same day:
 **2026-11-27 — unnamed train/tram line (C30), no speaker involved.** `directions_generic_train` / `directions_generic_tram` named the vehicle; now «железопътната линия» / «трамвайната линия», the line, as the English comment asks. Checked against this language's «On %1$s» and «along %1$s» templates (and the grammar markers, where they apply). AI choice, `unconfirmed`.
 
 **2026-12-08 — full review (1697 units), no speaker involved.** 19 fixes in `b937355ed`: iOS voices help quotes Apple's «С подобрение» / «Четене и изговаряне», Shortcuts «Бързи команди»; terms-of-use quotes restored; full-screen map buttons capitalised as labels; remote-control help "the same as in Original mode" restored; storage line «където има %2$s»; «Маякът е зададен на %1$s»; place names: services «Крайпътен комплекс» («сервиз» is a car repair shop), winery «Винарска изба», tax adviser «Данъчни консултации», boules «Петанк», DIY «Магазин „Направи си сам“», «Галски игри», builders' merchant, confectionery, running track; chemist «Магазин за здравни и хигиенни стоки» (AI coinage, `unconfirmed`; «Дрогерия» is `osm_drugstore`).
+
+**2026-12-28 — `osm_track`, no speaker involved.** «Писта» → «Черен път». The app speaks it for unnamed farm and forest tracks (`highway=track`), alone or in phrases like "Track to Moor Road"; the old word was a racing track. Don't change it back: the English comment used to describe a racing track, and was corrected the same day. It must not share a word with Routes (`routes_title`). AI choice, `unconfirmed`.
+
+**2026-12-28 — full review, no speaker involved.** All 1759 units read by `/translation-review`; 39 flagged, all applied. All word choices are AI, `unconfirmed`. Most serious:
+- `directions_ahead_road`, its eight `_heading_*` strings and `relative_left_right_direction_ahead*`: «Напред» is the command "forward!" (C11), and the Go button → «Отпред», the pair of «Отзад». `preview_go_title` and the headphone button keep «Напред».
+- `directions_name_goes_left` / `_right` «завива» (the road bends, or you turn) → «води наляво/надясно», as in the help.
+- `directions_transit_stop_with_landmark` «за» ("intended for") → «близо до»: the second name is a landmark near the stop.
+- `osm_entrance_with_destination` and `osm_entrance_named_with_destination` had English word order → a comma between the two names.
+- `osm_viewpoint` «Гледна точка» is a point of view → «Място с панорамна гледка»; `osm_wreck` «Останки» suggested human remains → «Останки от кораб»; `osm_boatyard` was a shipyard → «Лодкостроителница».
+
+Words made consistent: «основно меню», «мултимедийни контроли», «Начален екран», service road «Обслужващ път», Wi-Fi. Also changed: `callouts_streets_and_junctions_description` (now covers vehicles), `osm_pylon`, `osm_bmx`, `osm_table_soccer` «Джаги», `osm_water`, and swimming, climbing, paragliding, estate agent and electronics names that differed for the same English.
+
+**2026-12-28 — changes from the full review undone after checking the map data, no speaker involved.** `osm_mast` is «Мачта» again. «Антенна мачта» was too narrow: in OpenStreetMap about 60% of masts are for communications, but 30% carry lights.

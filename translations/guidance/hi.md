@@ -105,3 +105,16 @@ Most serious fixed:
 **2026-11-27 — full review, no speaker involved.** All 1697 units read by `/translation-review`; 34 flagged, 32 applied. Most serious: `first_launch_callouts_message` had lost "as you approach them" (C16); `confect_name_to_dead_end` and its `_via` variant had the HI-G1 «से … तक» defect and now follow the locked-gate pattern («%1$s, बंद गली तक»); `confect_name_joins` used a masculine verb that agreed with %1$s; the eight `directions_along_facing_*` strings were a bare noun («… की ओर मुख») and now read «… की ओर मुख किए हुए». Left for a speaker: `osm_garages` «गैराज» (in India usually a repair workshop) and `osm_stile` «स्टाइल» (sounds like "style"; also `osm_horse_stile`).
 
 **2026-11-27 — unnamed train/tram line (C30), no speaker involved.** `directions_generic_train` / `directions_generic_tram` named the vehicle; now «रेल लाइन» / «ट्राम लाइन», the line, as the English comment asks. Checked against this language's «On %1$s» and «along %1$s» templates (and the grammar markers, where they apply). AI choice, `unconfirmed`.
+
+**2026-12-28 — `osm_track` stays «ट्रैक» (Dave's decision), no speaker involved.** The app speaks it for unnamed farm and forest tracks (`highway=track`), alone or in phrases like "Track to Moor Road". «कच्चा रास्ता» was tried the same day and undone: Dave wants this word replaced only where it is misleading.
+
+**2026-12-28 — full review, no speaker involved.** All 1759 units read by `/translation-review`; 92 flagged, all applied. All word choices are AI, `unconfirmed`. Most serious:
+- `directions_traveling_*` and `directions_along_traveling_*` were a bare noun («… की ओर यात्रा») → «… यात्रा करते हुए»; `directions_facing_*` → «… की ओर मुख किए हुए», like the versions with a road name.
+- «गीज़र» is a bathroom water heater (`osm_geyser` → «गर्म पानी का प्राकृतिक फव्वारा»); «चश्मा» is a pair of glasses (`osm_spring`, `osm_hot_spring` → «सोता»); «खेत» is one field (`osm_farm` → «फ़ार्म»).
+- `osm_beacon` was the Soundscape beacon word → «नेविगेशन संकेत चिह्न»; `osm_lock_gate` sounded like a locked gate → «नहर का लॉक गेट»; `osm_tax` read as the government tax office → «कर सलाहकार कार्यालय».
+- «कॉलआउट» is masculine: «के कॉलआउट».
+
+Words made consistent: voice command «वॉइस आदेश», map «मानचित्र» (not «नक्शा»), destination «गंतव्य» (not «मंज़िल»), speech recognition «आवाज़ की पहचान» (not «वाणी»), «मुख्य मेनू», background «बैकग्राउंड», «सर्विस रोड», and the spellings «कम्पास», «फ़ोन», «फ़ेरी», Wi-Fi. Also changed: `menu_manage_locale` «भाषा और क्षेत्र», `stationary_on_way`, `location_item_not_selected`, `ui_action_button_around_me_acc_hint`, `osm_block`, `osm_pylon`, `osm_health_food`, `osm_fuel`, `osm_boules`, and shop and sports names that differed for the same English.
+
+Left for a speaker:
+- Voice command: is «आदेश» natural, or do people say «कमांड»?

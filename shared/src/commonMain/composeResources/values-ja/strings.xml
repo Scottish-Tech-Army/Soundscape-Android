@@ -196,7 +196,7 @@
     <string name="ui_action_button_nearby_markers">近くの\nマーカー</string>
     <string name="ui_action_button_nearby_markers_acc_hint">自分でマークした近くの場所について聞きます</string>
     <string name="ui_action_button_around_me">周辺</string>
-    <string name="ui_action_button_around_me_acc_hint">自分の周囲の4つの象限にある場所について聞きます</string>
+    <string name="ui_action_button_around_me_acc_hint">自分の周囲の4つの方向にある場所について聞きます</string>
     <string name="ui_action_button_ahead_of_me">前方</string>
     <string name="ui_action_button_ahead_of_me_acc_hint">前方にある場所について聞きます</string>
     <string name="ui_menu">メニュー</string>
@@ -218,7 +218,7 @@
     <string name="help_basics_buttons">ホーム画面の下部にある 4 つのボタンは、いつでも求めに応じて周囲を説明します。*現在地*、*周辺*、*前方*、*近くのマーカー* の 4 つです。</string>
     <string name="help_basics_beacon">音声ビーコンは、選んだ場所の方向から聞こえる音です。場所がどこにあるかを示し、そこへの行き方は自分で決めます。ヘルプページ *音声ビーコン* をご覧ください。</string>
     <string name="help_basics_direction_heading">向いている方向</string>
-    <string name="help_basics_direction">歩いている間、Soundscape は進行方向を使います。そのため、スマートフォンはポケットやバッグに入れたままでかまいません。立ち止まっているときは、スマートフォンの上端を自分が向いている方向に向けてください。すると Soundscape はスマートフォンをコンパスとして使います。スマートフォンがロックされている場合や、Soundscape が画面に表示されていない場合は、スマートフォンを水平にも持ってください。</string>
+    <string name="help_basics_direction">歩いている間、Soundscape は進行方向を使います。そのため、スマートフォンはポケットやバッグに入れたままでかまいません。立ち止まっているときは、スマートフォンの上端を自分が向いている方向に向けてください。すると Soundscape はスマートフォンをコンパスとして使います。スマートフォンがロックされている場合や、Soundscape が画面に表示されていない場合は、さらにスマートフォンを水平に持ってください。</string>
     <string name="help_basics_headphones_heading">ヘッドホン</string>
     <string name="help_basics_headphones">ステレオヘッドホンを使うと、方向が最もはっきりわかります。Soundscape はスマートフォンのスピーカーでも動作します。</string>
     <string name="help_basics_tutorial">主な機能を順番に試すには、メニューを開いて *ガイド付きチュートリアル* を選択します。</string>
@@ -230,7 +230,7 @@
     <string name="help_offline_limitations_heading">オフラインマップをダウンロードする</string>
     <string name="help_offline_limitations_description">1. メニューを開いて *オフラインマップ* を選択します。\n\n2. *近くのオフラインマップ* から地図を選択します。\n\n3. *オフラインマップをダウンロードする* を選択します。\n\n地図は大きいことがあるので、できれば Wi-Fi を使ってください。</string>
     <string name="help_offline_import_description">オフラインマップをダウンロードできない場合は、ダウンロードできる人にマップのファイルを送ってもらうことができます（メッセージアプリなど）。インストールするには、*オフラインマップ* を開いて *ファイルからオフラインマップをインポート* を選択し、ファイルを選びます。</string>
-    <string name="help_offline_share_description">ダウンロードしたマップをほかの人に渡すには、*オフラインマップ* を開いてマップを選択し、*オフラインマップを共有する* を選択します。マップのファイルはメールで送るには大きすぎることが多いですが、多くのメッセージアプリで送ったり、近くの電話に直接送ったりできます。Android の電話では、*コピーを保存* を使うと、USB ドライブなど、選んだ場所にファイルを保存できます。</string>
+    <string name="help_offline_share_description">ダウンロードしたマップをほかの人に渡すには、*オフラインマップ* を開いてマップを選択し、*オフラインマップを共有する* を選択します。マップのファイルはメールで送るには大きすぎることが多いですが、多くのメッセージアプリで送ったり、近くのスマートフォンに直接送ったりできます。Android スマートフォンでは、*コピーを保存* を使うと、USB ドライブなど、選んだ場所にファイルを保存できます。</string>
     <string name="help_offline_troubleshooting_heading">オフラインマップがない場合</string>
     <string name="help_offline_troubleshooting_description">最近訪れた場所では、コールアウトが引き続き動作することがあります。スマートフォンが一部の地図データをしばらく保持しているためです。検索で見つかるのは自分のマーカーだけです。スマートフォンがオンラインに戻ると、すべて元どおりになります。</string>
     <string name="help_orient_page_title">周辺</string>
@@ -395,7 +395,7 @@
     <string name="osm_pitch_badminton">バドミントンコート</string>
     <string name="osm_pitch_handball">ハンドボールコート</string>
     <string name="osm_pitch_boules">ペタンク場</string>
-    <string name="osm_pitch_athletics">陸上競技場</string>
+    <string name="osm_pitch_athletics">陸上競技トラック</string>
     <string name="osm_pitch_running">ランニングコース</string>
     <string name="osm_pitch_cycling">自転車競技場</string>
     <string name="osm_pitch_motocross">モトクロスコース</string>
@@ -411,13 +411,13 @@
     <string name="osm_pitch_equestrian">乗馬場</string>
     <string name="osm_pitch_table_tennis">卓球台</string>
     <string name="osm_pitch_chess">屋外チェス盤</string>
-    <string name="osm_pitch_swimming">遊泳場</string>
+    <string name="osm_pitch_swimming">遊泳区域</string>
     <string name="osm_pitch_fitness">屋外フィットネスエリア</string>
     <string name="osm_pitch_climbing">クライミングエリア</string>
     <string name="osm_pitch_yoga">ヨガエリア</string>
     <string name="osm_pitch_gymnastics">体操エリア</string>
     <string name="osm_pitch_free_flying">パラグライダー場</string>
-    <string name="osm_swimming_pool">スイミングプール</string>
+    <string name="osm_swimming_pool">プール</string>
     <string name="osm_garden">庭園</string>
     <string name="osm_park">公園</string>
     <string name="osm_picnic_table">ピクニックテーブル</string>
@@ -591,7 +591,7 @@
     <string name="offline_maps_importing">オフラインマップをインポートしています</string>
     <string name="offline_maps_import_done">オフラインマップ「%1$s」をインポートしました</string>
     <string name="offline_maps_import_not_a_map">このファイルは Soundscape のオフラインマップではないか、破損しています。</string>
-    <string name="offline_maps_import_failed">オフラインマップをインポートできませんでした。電話の空き容量が十分にあるか確認してください。</string>
+    <string name="offline_maps_import_failed">オフラインマップをインポートできませんでした。端末の空き容量が十分にあるか確認してください。</string>
     <string name="offline_maps_exporting">オフラインマップ「%1$s」のコピーを保存しています</string>
     <string name="offline_maps_export_done">オフラインマップ「%1$s」のコピーを保存しました</string>
     <string name="offline_maps_export_failed">コピーを保存できませんでした。保存先の空き容量が十分にあるか確認してください。</string>
@@ -619,11 +619,11 @@
 
 下の「リリースノート全文」ボタンをタップすると、リリースノート全文が載っているウェブページが開きます。新機能がたくさんあるので、ぜひお読みください。
 
-新機能の一部は、マップに追加した情報を使用します。オフラインマップをダウンロードしている場合は、メインメニューの「オフラインマップ」を開き、更新を求めているマップをそれぞれ更新してください。
+新機能の一部は、マップに追加した情報を使用します。オフラインマップをダウンロードしている場合は、トップメニューの「オフラインマップ」を開き、更新を求めているマップをそれぞれ更新してください。
 
 私たちは翻訳の改善に常に取り組んでおり、リリースノートと同じウェブサイトに、ご協力いただける方法を説明したページがあります。翻訳の多くは AI によるもので、ネイティブスピーカーの皆さんのご協力があれば、きっとさらに良くなります。
 
-どんなに些細な問題でも、引き続きメインメニューの「サポートに連絡」からご報告ください。
+どんなに些細な問題でも、引き続きトップメニューの「サポートに連絡」からご報告ください。
 </string>
     <string name="menu_open_source_licenses">オープンソースライセンス</string>
     <string name="menu_privacy_policy">プライバシーポリシー</string>
@@ -660,7 +660,7 @@
     <string name="osm_survey_point">測量点</string>
     <string name="osm_snow_net">雪よけネット</string>
     <string name="osm_silo">サイロ</string>
-    <string name="osm_mast">マスト</string>
+    <string name="osm_mast">アンテナ塔</string>
     <string name="osm_bird_hide">野鳥観察小屋</string>
     <string name="osm_transformer_tower">変圧器塔</string>
     <string name="osm_generic_object">汎用オブジェクト</string>
@@ -827,10 +827,10 @@
     <string name="osm_baby_goods">ベビー用品店</string>
     <string name="osm_tea">茶専門店</string>
     <string name="osm_pasta">パスタ店</string>
-    <string name="osm_coffee">カフェ</string>
+    <string name="osm_coffee">喫茶店</string>
     <string name="osm_quango">公的機関</string>
     <string name="osm_political_party">政党事務所</string>
-    <string name="osm_association">非営利団体</string>
+    <string name="osm_association">協会</string>
     <string name="osm_architect">建築家事務所</string>
     <string name="osm_advertising_agency">広告代理店</string>
     <string name="osm_summer_camp">サマーキャンプ</string>
@@ -931,7 +931,7 @@
     <string name="osm_outpost">受け取り拠点</string>
     <string name="osm_exhibition_centre">展示場</string>
     <string name="osm_training">研修センター</string>
-    <string name="osm_video">ビデオ店（レンタル・販売）</string>
+    <string name="osm_video">ビデオ店</string>
     <string name="osm_car_repair">自動車整備工場</string>
     <string name="osm_hifi">オーディオ機器店</string>
     <string name="osm_lamps">照明器具店</string>
@@ -961,7 +961,7 @@
     <string name="osm_tiler">タイル業者</string>
     <string name="osm_chimney_sweeper">煙突掃除業者</string>
     <string name="osm_stand_builder">展示ブース施工業者</string>
-    <string name="osm_saddler">鞍職人（サドル製作・修理）</string>
+    <string name="osm_saddler">鞍職人</string>
     <string name="osm_plumber">配管工</string>
     <string name="osm_plasterer">左官</string>
     <string name="osm_painter">塗装業者</string>
@@ -996,7 +996,7 @@
     <string name="osm_horseshoes">ホースシュー投げ場</string>
     <string name="osm_handball">ハンドボールコート</string>
     <string name="osm_golf">ゴルフ場</string>
-    <string name="osm_gaelic_games">ゲーリックゲーム場（ハーリング等）</string>
+    <string name="osm_gaelic_games">ゲーリックゲーム場</string>
     <string name="osm_diving">ダイビングスポット</string>
     <string name="osm_darts">ダーツ場</string>
     <string name="osm_climbing_adventure">クライミング施設</string>
@@ -1071,7 +1071,7 @@
     <string name="osm_skating">スケート場</string>
     <string name="osm_racquet">ラケットスポーツ施設</string>
     <string name="osm_pelota">バスク・ペロタのコート</string>
-    <string name="osm_paragliding">パラグライディング場</string>
+    <string name="osm_paragliding">パラグライダー場</string>
     <string name="osm_parachuting">スカイダイビング降下場</string>
     <string name="osm_motocross">モトクロスコース</string>
     <string name="osm_ice_skating">アイススケートリンク</string>
@@ -1079,8 +1079,8 @@
     <string name="osm_dog_racing">ドッグレース場</string>
     <string name="osm_climbing">クライミングエリア</string>
     <string name="osm_chess">チェスクラブ</string>
-    <string name="osm_canadian_football">カナディアンフットボール用フィールド</string>
-    <string name="osm_beachvolleyball">ビーチバレーボールコート</string>
+    <string name="osm_canadian_football">カナディアンフットボール場</string>
+    <string name="osm_beachvolleyball">ビーチバレーコート</string>
     <string name="osm_base">活動拠点</string>
     <string name="osm_athletics">陸上競技トラック</string>
     <string name="osm_pawnbroker">質屋</string>
@@ -1127,7 +1127,7 @@
     <string name="osm_terrace">テラス</string>
     <string name="osm_toy_shop">玩具店</string>
     <string name="osm_dive_centre">ダイビングセンター</string>
-    <string name="osm_swingerclub">スウィンガークラブ（成人向け）</string>
+    <string name="osm_swingerclub">スウィンガークラブ</string>
     <string name="osm_doctors">診療所</string>
     <string name="osm_driving_school">自動車教習所</string>
     <string name="osm_free_flying">無動力飛行</string>
@@ -1200,7 +1200,7 @@
     <string name="osm_arts_centre">アートセンター</string>
     <string name="osm_ranger_station">レンジャー事務所</string>
     <string name="osm_hospital">病院</string>
-    <string name="osm_track">競技用トラック</string>
+    <string name="osm_track">未舗装路</string>
     <string name="osm_conference_centre">会議センター</string>
     <string name="osm_viewpoint">展望地</string>
     <string name="osm_supermarket">スーパーマーケット</string>
@@ -1231,7 +1231,7 @@
     <string name="osm_gasometer">ガスホルダー</string>
     <string name="osm_water_park">ウォーターパーク</string>
     <string name="osm_bandstand">バンドスタンド</string>
-    <string name="osm_wreck">残骸</string>
+    <string name="osm_wreck">難破船</string>
     <string name="osm_pillory">さらし台</string>
     <string name="osm_monastery">修道院</string>
     <string name="osm_locomotive">機関車</string>
@@ -1288,7 +1288,7 @@
     <string name="osm_chemist">ドラッグストア</string>
     <string name="osm_checkpoint">検問所</string>
     <string name="osm_dog_park">ドッグラン</string>
-    <string name="osm_kissing_gate">キッシングゲート（人のみ通れる小門）</string>
+    <string name="osm_kissing_gate">キッシングゲート</string>
     <string name="osm_car_rental">レンタカー</string>
     <string name="osm_pedestrianised_area">歩行者専用区域</string>
     <string name="osm_escalator">エスカレーター</string>
@@ -1319,7 +1319,7 @@
     <string name="osm_cliff">崖</string>
     <string name="osm_training_area">訓練場</string>
     <string name="osm_log">丸太</string>
-    <string name="osm_jersey_barrier">ジャージー・バリア</string>
+    <string name="osm_jersey_barrier">コンクリート防護柵</string>
     <string name="osm_construction_site">工事現場</string>
     <string name="osm_ridge">尾根</string>
     <string name="osm_nuclear_explosion_site">核実験跡地</string>
@@ -1332,7 +1332,7 @@
     <string name="osm_sinkhole">陥没穴</string>
     <string name="osm_range">射撃場</string>
     <string name="osm_ambulance_station">救急車基地</string>
-    <string name="osm_spikes">スパイク</string>
+    <string name="osm_spikes">車両侵入防止スパイク</string>
     <string name="osm_generic_hazard">危険箇所</string>
     <string name="osm_contact_line">架線</string>
     <string name="osm_danger_area">危険区域</string>
@@ -1369,7 +1369,7 @@
     <string name="osm_health_food">健康食品店</string>
     <string name="osm_events_venue">イベント会場</string>
     <string name="menu_help">ヘルプ</string>
-    <string name="tour_welcome">ガイド付きチュートリアルへようこそ。本チュートリアルではアプリの主な機能を順にご案内します。チュートリアルはいつでもメインメニューの「ガイド付きチュートリアルをキャンセル」をタップして中止できます。まずは「近くの場所」から始めましょう。周辺のスポットを探すことができます。「近くの場所」ボタンはホーム画面の検索バーのすぐ下にあります。今すぐタップして試してください。</string>
+    <string name="tour_welcome">ガイド付きチュートリアルへようこそ。本チュートリアルではアプリの主な機能を順にご案内します。チュートリアルはいつでもトップメニューの「ガイド付きチュートリアルをキャンセル」をタップして中止できます。まずは「近くの場所」から始めましょう。周辺のスポットを探すことができます。「近くの場所」ボタンはホーム画面の検索バーのすぐ下にあります。今すぐタップして試してください。</string>
     <string name="tour_select_place">「近くの場所」では周辺のスポットを種類別にグループ化しています。リストの場所を見て回り、ひとつ選択してください。</string>
     <string name="tour_create_marker_started">いいですね！現在は「場所の詳細」画面にいます。ここからこの場所をマーカーとして保存できるほか、他の操作も行えます。Soundscape では、自宅やバス停、今立っている地点など、大切な場所を何でもマークできます。今すぐ試してみましょう。「マーカーを保存」をタップして、この場所をマーカーとして保存してください。</string>
     <string name="tour_create_marker_done">いいですね！マーカー作成時は名前を編集したりメモを付けたりできます。今それを試してみて、準備ができたら「完了」をタップしてください。</string>
@@ -1382,8 +1382,8 @@
     <string name="tour_beacon_demo">音声ビーコンが聞こえるはずです。目的地の方向から再生されます。端末を回すと、ビーコンの音が移動して聞こえ方が変わるのが分かります。今試してみてください。</string>
     <string name="tour_beacon_demo_locked">端末がロックされていてもビーコンは再生されます。歩行中や乗り物に乗っているときは、アプリは移動方向を使って音声ビーコンを再生します。ただし端末がロックされていても、コンパスのように端末を水平に前方へ向けて持つことができます。その場合、ビーコンは端末が向いている方向を使用します。今試してみてください。</string>
     <string name="tour_stop_beacon">ビーコンを止める準備ができたら、「ルートを中止する」ボタンをタップしてください。</string>
-    <string name="tour_finish">これでチュートリアルは終了です。メインメニューからいつでも再度実行できます。アプリがお役に立てることを願っています！</string>
-    <string name="tour_cancel">ガイド付きチュートリアルはキャンセルされました。必要であればメインメニューからいつでも再度実行できます。</string>
+    <string name="tour_finish">これでチュートリアルは終了です。トップメニューからいつでも再度実行できます。アプリがお役に立てることを願っています！</string>
+    <string name="tour_cancel">ガイド付きチュートリアルはキャンセルされました。必要であればトップメニューからいつでも再度実行できます。</string>
     <string name="menu_audio_tutorial">ガイド付きチュートリアル</string>
     <string name="menu_audio_tutorial_cancel">ガイド付きチュートリアルをキャンセル</string>
     <string name="search_bar_hint">目的地の名前または住所を入力してください</string>
@@ -1475,7 +1475,7 @@
     <string name="voice_cmd_speech_recognition_error_unknown">音声認識で不明なエラーが発生しました。</string>
     <string name="voice_cmd_speech_recognition_error_unsupported">この端末では音声認識はサポートされていません。</string>
     <string name="settings_voice_command_listening_prompt">聞き取り開始を通知</string>
-    <string name="settings_voice_command_listening_prompt_description">音声認識が開始される前に、聞き取り開始を知らせるプロンプト（合図）を再生します。</string>
+    <string name="settings_voice_command_listening_prompt_description">音声認識が開始される前に、聞き取り開始を知らせる合図を音声で流します。</string>
     <string name="settings_voice_command_microphone">マイク</string>
     <string name="settings_voice_command_microphone_description">音声コマンドに使用するマイクを選択します。</string>
     <string name="battery_optimization_title">バックグラウンドでのバッテリー使用</string>

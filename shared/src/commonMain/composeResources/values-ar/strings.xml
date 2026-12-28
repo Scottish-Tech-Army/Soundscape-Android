@@ -12,7 +12,7 @@
     <string name="osm_speed_camera">كاميرا رصد السرعة</string>
     <string name="osm_siren">صفارة إنذار</string>
     <string name="osm_pylon">برج كهرباء</string>
-    <string name="osm_mineshaft">عمود منجم</string>
+    <string name="osm_mineshaft">بئر منجم</string>
     <string name="osm_flagpole">سارية علم</string>
     <string name="osm_optical_telegraph">تلغراف بصري</string>
     <string name="osm_cannon">مدفع</string>
@@ -89,7 +89,7 @@
     <string name="osm_retail">متجر تجزئة</string>
     <string name="osm_hotel">فندق</string>
     <string name="osm_camp_site">موقع تخييم</string>
-    <string name="osm_rugby_league">رغبي الدوري</string>
+    <string name="osm_rugby_league">رجبي الدوري</string>
     <string name="osm_notary">كاتب عدل</string>
     <string name="osm_ngo">مكتب منظمة غير حكومية</string>
     <string name="osm_lawyer">مكتب محاماة</string>
@@ -129,7 +129,7 @@
     <string name="osm_tennis">ملعب التنس</string>
     <string name="osm_soccer">ملعب كرة القدم</string>
     <string name="osm_shooting">ميدان رماية</string>
-    <string name="osm_rugby_union">ملعب اتحاد الرغبي</string>
+    <string name="osm_rugby_union">ملعب الرجبي</string>
     <string name="osm_orienteering">منطقة رياضة التوجيه</string>
     <string name="osm_netball">ملعب كرة الشبكة</string>
     <string name="osm_motor">محل سيارات</string>
@@ -146,11 +146,11 @@
     <string name="osm_basketball">ملعب كرة السلة</string>
     <string name="osm_bandy">ميدان الباندي</string>
     <string name="osm_australian_football">ملعب كرة القدم الأسترالية</string>
-    <string name="osm_9pin">بولينج تساعي القوارير</string>
+    <string name="osm_9pin">البولينغ بتسع قوارير</string>
     <string name="osm_vacant">عقار شاغر</string>
     <string name="osm_lottery">محل يانصيب</string>
     <string name="osm_trophy">محل جوائز</string>
-    <string name="osm_music">محل آلات موسيقية</string>
+    <string name="osm_music">محل موسيقى</string>
     <string name="osm_games">محل ألعاب</string>
     <string name="osm_tyres">محل إطارات</string>
     <string name="osm_sports">محل رياضة</string>
@@ -246,7 +246,7 @@
     <string name="osm_pelota">ملعب البيلوتا</string>
     <string name="osm_paragliding">موقع الطيران الشراعي</string>
     <string name="osm_parachuting">موقع القفز بالمظلات</string>
-    <string name="osm_motocross">مضمار موتوكروس</string>
+    <string name="osm_motocross">حلبة موتوكروس</string>
     <string name="osm_ice_skating">حلبة تزلج على الجليد</string>
     <string name="osm_horse_racing">مضمار سباق الخيل</string>
     <string name="osm_dog_racing">مضمار سباق الكلاب</string>
@@ -301,7 +301,7 @@
     <string name="osm_toy_shop">محل ألعاب أطفال</string>
     <string name="osm_dive_centre">مركز غوص</string>
     <string name="osm_football">كرة القدم</string>
-    <string name="osm_field_hockey">هوكي الحقل</string>
+    <string name="osm_field_hockey">هوكي الميدان</string>
     <string name="osm_equestrian">ركوب الخيل</string>
     <string name="osm_cycling">ركوب الدراجات</string>
     <string name="osm_curling">الكيرلنغ</string>
@@ -350,7 +350,7 @@
     <string name="osm_telescope">تلسكوب</string>
     <string name="osm_pier">رصيف بحري</string>
     <string name="osm_observatory">مرصد</string>
-    <string name="osm_reservoir">خزان مياه</string>
+    <string name="osm_reservoir">بحيرة خزان</string>
     <string name="osm_monument">نصب تذكاري</string>
     <string name="osm_battlefield">ساحة معركة</string>
     <string name="osm_planetarium">قبة فلكية</string>
@@ -404,7 +404,7 @@
     <string name="osm_arts_centre">مركز فنون</string>
     <string name="osm_ranger_station">محطة حراس الحدائق</string>
     <string name="osm_hospital">مستشفى</string>
-    <string name="osm_track">مضمار</string>
+    <string name="osm_track">طريق ترابي</string>
     <string name="osm_conference_centre">مركز مؤتمرات</string>
     <string name="osm_watches">متجر ساعات</string>
     <string name="osm_jewelry">متجر مجوهرات</string>
@@ -470,7 +470,7 @@
     <string name="osm_toboggan">مضمار زلاجات</string>
     <string name="osm_skiing">التزلج</string>
     <string name="osm_rc_car">سيارة تحكم عن بعد</string>
-    <string name="osm_paddle_tennis">تنس الباديل</string>
+    <string name="osm_paddle_tennis">تنس البادل</string>
     <string name="osm_hockey">الهوكي</string>
     <string name="osm_fencing">المبارزة</string>
     <string name="osm_bowls">البولز</string>
@@ -530,7 +530,7 @@
     <string name="osm_cheese">متجر أجبان</string>
     <string name="osm_bakery">مخبز</string>
     <string name="osm_telecommunication">متجر اتصالات</string>
-    <string name="osm_tax">مكتب ضرائب</string>
+    <string name="osm_tax">مكتب استشارات ضريبية</string>
     <string name="osm_real_estate_agent">وكيل عقارات</string>
     <string name="general_alert_cancel">إلغاء</string>
     <string name="general_alert_done">تم</string>
@@ -740,7 +740,7 @@
     <string name="settings_mix_audio_description">عند التعطيل، ستتوقف تطبيقات الصوت الأخرى مؤقتًا وستتوفر عناصر التحكم بالوسائط على شاشة القفل</string>
     <string name="settings_head_tracking">تفعيل تتبع حركة الرأس</string>
     <string name="settings_head_tracking_description">يضبط موضع الصوت المكاني حسب اتجاه رأسك، باستخدام بيانات الحركة من سماعات AirPods أو نظارات Bose Frames المدعومة أو وحدة قياس بالقصور الذاتي (IMU) خارجية عبر البلوتوث. تتم المعايرة تلقائيًا أثناء المشي.</string>
-    <string name="settings_head_tracking_description_android">يُدير الصوت ثلاثي الأبعاد مع حركة رأسك بدلًا من هاتفك. يعمل مع نظارات Bose Frames، أو مع مستشعر حركة WitMotion عبر البلوتوث تضعه على رأسك. تُستخدم أول 30 ثانية من الحركة لمعايرة تتبع حركة الرأس، وبعدها يُستخدم اتجاه رأسك للتحكم في مواضع جميع الأصوات.</string>
+    <string name="settings_head_tracking_description_android">يدور الصوت ثلاثي الأبعاد مع حركة رأسك بدلًا من هاتفك. يعمل مع نظارات Bose Frames، أو مع مستشعر حركة WitMotion عبر البلوتوث تضعه على رأسك. تُستخدم أول 30 ثانية من الحركة لمعايرة تتبع حركة الرأس، وبعدها يُستخدم اتجاه رأسك للتحكم في مواضع جميع الأصوات.</string>
     <string name="head_tracker_connected">تم توصيل جهاز تتبع حركة الرأس %1$s</string>
     <string name="head_tracker_connected_battery">تم توصيل جهاز تتبع حركة الرأس %1$s، البطارية %2$d بالمئة</string>
     <string name="head_tracker_calibrated">تمت معايرة تتبع حركة الرأس، اتجاه رأسك يتحكم الآن في الصوت</string>
@@ -774,7 +774,7 @@
     <string name="osm_archaeological_site">موقع أثري</string>
     <string name="osm_train_station">محطة قطار</string>
     <string name="osm_train_station_named">محطة قطار %1$s</string>
-    <string name="osm_shrine">ضريح</string>
+    <string name="osm_shrine">مزار</string>
     <string name="osm_church">كنيسة</string>
     <string name="osm_historic_monument">نصب تاريخي</string>
     <string name="osm_generic_landmark">معلم</string>
@@ -919,7 +919,7 @@
     <string name="osm_university">جامعة</string>
     <string name="osm_police">مركز شرطة</string>
     <string name="osm_embassy">سفارة</string>
-    <string name="osm_bus_station">محطة حافلات</string>
+    <string name="osm_bus_station">محطة حافلات رئيسية</string>
     <string name="osm_station">محطة</string>
     <string name="osm_toll_booth">كشك رسوم المرور</string>
     <string name="osm_lift">مصعد</string>
@@ -1012,7 +1012,7 @@
     <string name="osm_rope">حبل</string>
     <string name="osm_debris">ركام</string>
     <string name="osm_road_works">أعمال طرق</string>
-    <string name="osm_lock_gate">بوابة قفل مائي</string>
+    <string name="osm_lock_gate">بوابة هويس</string>
     <string name="osm_sinkhole">حفرة انهيار أرضي</string>
     <string name="osm_range">ميدان رماية</string>
     <string name="osm_ambulance_station">محطة إسعاف</string>
@@ -1227,7 +1227,7 @@
     <string name="osm_pitch_running">مضمار الجري</string>
     <string name="osm_pitch_cycling">مضمار الدراجات</string>
     <string name="osm_pitch_motocross">حلبة موتوكروس</string>
-    <string name="osm_pitch_karting">حلبة الكارتينج</string>
+    <string name="osm_pitch_karting">حلبة كارتينغ</string>
     <string name="osm_pitch_bmx">مضمار BMX</string>
     <string name="osm_pitch_motor">حلبة سباق السيارات</string>
     <string name="osm_pitch_horse_racing">ميدان سباق الخيل</string>

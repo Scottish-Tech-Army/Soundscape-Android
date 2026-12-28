@@ -18,14 +18,14 @@
     <string name="osm_pelota">Kurt na pelotu</string>
     <string name="osm_paragliding">Miesto na paragliding</string>
     <string name="osm_parachuting">Miesto na parašutizmus</string>
-    <string name="osm_motocross">Motokrosová dráha</string>
+    <string name="osm_motocross">Motokrosová trať</string>
     <string name="osm_ice_skating">Klzisko</string>
     <string name="osm_horse_racing">Dostihová dráha</string>
     <string name="osm_dog_racing">Dráha na psie dostihy</string>
-    <string name="osm_climbing">Lezecká oblasť</string>
+    <string name="osm_climbing">Miesto na lezenie</string>
     <string name="osm_chess">Šachový klub</string>
     <string name="osm_canadian_football">Ihrisko na kanadský futbal</string>
-    <string name="osm_beachvolleyball">Kurt na plážový volejbal</string>
+    <string name="osm_beachvolleyball">Ihrisko na plážový volejbal</string>
     <string name="osm_base">Operačná základňa</string>
     <string name="osm_athletics">Atletická dráha</string>
     <string name="osm_pawnbroker">Záložňa</string>
@@ -146,7 +146,7 @@
     <string name="osm_arts_centre">Centrum umenia</string>
     <string name="osm_ranger_station">Stanovište strážcu parku</string>
     <string name="osm_hospital">Nemocnica</string>
-    <string name="osm_track">Dráha</string>
+    <string name="osm_track">Cestička</string>
     <string name="osm_conference_centre">Konferenčné centrum</string>
     <string name="osm_viewpoint">Vyhliadka</string>
     <string name="osm_supermarket">Supermarket</string>
@@ -206,7 +206,7 @@
     <string name="osm_windmill">Veterný mlyn</string>
     <string name="osm_watermill">Vodný mlyn</string>
     <string name="osm_communications_tower">Telekomunikačná veža</string>
-    <string name="osm_swimming_area">Kúpacia oblasť</string>
+    <string name="osm_swimming_area">Miesto na kúpanie</string>
     <string name="osm_slipway">Sklzová rampa pre lode</string>
     <string name="osm_nature_reserve">Prírodná rezervácia</string>
     <string name="osm_marina">Marína</string>
@@ -216,7 +216,7 @@
     <string name="osm_castle">Hrad</string>
     <string name="osm_aircraft">Lietadlo</string>
     <string name="osm_digester">Vyhnívacia nádrž</string>
-    <string name="osm_sally_port">Bránka pevnosti</string>
+    <string name="osm_sally_port">Zabezpečený vchod</string>
     <string name="osm_aerodrome">Letisko</string>
     <string name="osm_shopping_mall">Nákupné centrum</string>
     <string name="osm_cinema">Kino</string>
@@ -229,7 +229,7 @@
     <string name="osm_embassy">Veľvyslanectvo</string>
     <string name="osm_bus_station">Autobusová stanica</string>
     <string name="osm_station">Stanica</string>
-    <string name="osm_toll_booth">Mýtna brána</string>
+    <string name="osm_toll_booth">Mýtna búdka</string>
     <string name="osm_lift">Výťah</string>
     <string name="osm_unmanaged_crossing">Neriadený priechod pre chodcov</string>
     <string name="osm_pharmacy">Lekáreň</string>
@@ -265,7 +265,7 @@
     <string name="osm_boat_sharing">Zdieľanie lodí</string>
     <string name="osm_help_point">Miesto pomoci</string>
     <string name="osm_open_space">Otvorený priestor</string>
-    <string name="osm_spending_area">Obchodná zóna</string>
+    <string name="osm_spending_area">Miesto na krátku zastávku</string>
     <string name="osm_bicycle_repair_station">Stanica na opravu bicyklov</string>
     <string name="osm_motorcycle_barrier">Zábrana pre motocykle</string>
     <string name="osm_kent_carriage_gap">Kentská medzera</string>
@@ -278,7 +278,7 @@
     <string name="osm_ridge">Hrebeň</string>
     <string name="osm_nuclear_explosion_site">Miesto jadrového výbuchu</string>
     <string name="osm_dyke">Hrádza</string>
-    <string name="osm_sump_buster">Priekopová zábrana</string>
+    <string name="osm_sump_buster">Prekážka pre nízke vozidlá</string>
     <string name="osm_rope">Lano</string>
     <string name="osm_debris">Sutina</string>
     <string name="osm_road_works">Práce na ceste</string>
@@ -286,7 +286,7 @@
     <string name="osm_sinkhole">Prepadlina</string>
     <string name="osm_range">Strelnica</string>
     <string name="osm_ambulance_station">Stanica záchrannej zdravotnej služby</string>
-    <string name="osm_spikes">Hroty</string>
+    <string name="osm_spikes">Hroty proti vozidlám</string>
     <string name="osm_generic_hazard">Všeobecné nebezpečenstvo</string>
     <string name="osm_contact_line">Trolejové vedenie</string>
     <string name="osm_danger_area">Nebezpečná oblasť</string>
@@ -302,8 +302,8 @@
     <string name="osm_river">Rieka</string>
     <string name="osm_railway">Železnica</string>
     <string name="osm_wood">Les</string>
-    <string name="osm_pavillion">Pavilón</string>
-    <string name="osm_sport">Šport</string>
+    <string name="osm_pavillion">Športový pavilón</string>
+    <string name="osm_sport">Športové zariadenie</string>
     <string name="osm_health_food">Zdravá výživa</string>
     <string name="osm_events_venue">Miesto konania podujatí</string>
     <string name="tour_welcome">Vitajte v sprievodcovi aplikáciou. Tento návod vás prevedie hlavnými funkciami aplikácie. Návod môžete kedykoľvek zastaviť ťuknutím na Zrušiť sprievodcu aplikáciou v hlavnom menu. Začnime s Miestami v okolí. Umožnia vám nájsť zaujímavé miesta. Tlačidlo Miesta v okolí sa nachádza na domovskej obrazovke, tesne pod vyhľadávacím poľom. Ťuknite naň teraz a vyskúšajte to.</string>
@@ -324,7 +324,7 @@
     <string name="menu_audio_tutorial">Sprievodca aplikáciou</string>
     <string name="menu_audio_tutorial_cancel">Zrušiť sprievodcu aplikáciou</string>
     <string name="tour_continue_button">Pokračovať</string>
-    <string name="tour_continue_hint">zavrieť kontextové okno a pokračovať v návode</string>
+    <string name="tour_continue_hint">zavrieť okno a pokračovať v návode</string>
     <string name="voice_cmd_help_response">Dostupné hlasové príkazy: </string>
     <string name="voice_cmd_listening">Počúvam…</string>
     <string name="voice_cmd_not_recognized">Prepáčte, príkaz %1$s sa nenašiel. Hlasový príkaz %2$s vymenuje dostupné príkazy.</string>
@@ -379,7 +379,7 @@
     <string name="osm_generic_object">Všeobecný objekt</string>
     <string name="osm_signal">Signalizačné zariadenie</string>
     <string name="osm_rock">Skala</string>
-    <string name="osm_kiln">Pec</string>
+    <string name="osm_kiln">Keramická pec</string>
     <string name="osm_crane">Žeriav</string>
     <string name="osm_rune_stone">Runový kameň</string>
     <string name="osm_milestone">Míľnik</string>
@@ -393,9 +393,9 @@
     <string name="osm_petroleum_well">Ropný vrt</string>
     <string name="osm_cross">Kríž</string>
     <string name="osm_gallows">Šibenica</string>
-    <string name="osm_speed_camera">Rýchlostná kamera</string>
+    <string name="osm_speed_camera">Rýchlostný radar</string>
     <string name="osm_siren">Siréna</string>
-    <string name="osm_pylon">Pylón</string>
+    <string name="osm_pylon">Stožiar vysokého napätia</string>
     <string name="osm_mineshaft">Banská šachta</string>
     <string name="osm_flagpole">Vlajkový stožiar</string>
     <string name="osm_optical_telegraph">Optický telegraf</string>
@@ -411,10 +411,10 @@
     <string name="osm_wayside_cross">Prícestný kríž</string>
     <string name="osm_tomb">Hrobka</string>
     <string name="osm_traffic_signals">Semafor</string>
-    <string name="osm_hut">Búda</string>
+    <string name="osm_hut">Chatka</string>
     <string name="osm_static_caravan">Stacionárny karavan</string>
     <string name="osm_bollard">Stĺpik</string>
-    <string name="osm_block">Blok</string>
+    <string name="osm_block">Betónový blok</string>
     <string name="osm_waste_disposal">Miesto na likvidáciu odpadu</string>
     <string name="osm_photo_booth">Fotoautomat</string>
     <string name="osm_bbq">Gril</string>
@@ -558,7 +558,7 @@
     <string name="osm_key_cutter">Výroba kľúčov</string>
     <string name="osm_hvac">Kúrenárske a chladiarenské služby</string>
     <string name="osm_clockmaker">Hodinár</string>
-    <string name="osm_carpenter">Tesár</string>
+    <string name="osm_carpenter">Stolárstvo</string>
     <string name="osm_builder">Stavebná firma</string>
     <string name="osm_bookbinder">Knihár</string>
     <string name="osm_boatbuilder">Staviteľ lodí</string>
@@ -595,9 +595,9 @@
     <string name="osm_motel">Motel</string>
     <string name="osm_guest_house">Penzión</string>
     <string name="osm_wrestling">Zápasenie</string>
-    <string name="osm_toboggan">Sánkovanie</string>
+    <string name="osm_toboggan">Sánkarská dráha</string>
     <string name="osm_skiing">Lyžovanie</string>
-    <string name="osm_rc_car">Auto na diaľkové ovládanie</string>
+    <string name="osm_rc_car">Dráha pre autá na diaľkové ovládanie</string>
     <string name="osm_paddle_tennis">Padel</string>
     <string name="osm_hockey">Hokej</string>
     <string name="osm_fencing">Šerm</string>
@@ -634,7 +634,7 @@
     <string name="osm_indoor_play">Detská herňa</string>
     <string name="osm_escape_game">Úniková hra</string>
     <string name="osm_resort">Rekreačné stredisko</string>
-    <string name="osm_folly">Romantická stavba</string>
+    <string name="osm_folly">Okrasná stavba</string>
     <string name="osm_agrarian">Obchod s poľnohospodárskymi potrebami</string>
     <string name="osm_hairdresser_supply">Obchod s kaderníckymi potrebami</string>
     <string name="osm_doors">Obchod s dverami</string>
@@ -747,7 +747,7 @@
     <string name="osm_realtor">Realitná kancelária</string>
     <string name="osm_company">Spoločnosť</string>
     <string name="osm_accountant">Účtovník</string>
-    <string name="osm_bunker_silo">Silážne silo</string>
+    <string name="osm_bunker_silo">Silážny žľab</string>
     <string name="osm_hackerspace">Hackerspace</string>
     <string name="osm_lifeguard_base">Základňa plavčíkov</string>
     <string name="osm_roofer">Pokrývač</string>
@@ -797,7 +797,7 @@
     <string name="settings_direction_mode_compass">Svetové strany</string>
     <string name="settings_direction_mode_clockface">Ciferník hodín</string>
     <string name="settings_direction_mode_degrees">Stupne</string>
-    <string name="settings_direction_mode_left_right">Vľavo/vpravo</string>
+    <string name="settings_direction_mode_left_right">Vľavo a vpravo</string>
     <string name="settings_collapse_section">zbaliť sekciu</string>
     <string name="settings_expand_section">rozbaliť sekciu</string>
     <string name="settings_collapsed">Zbalené</string>
@@ -844,7 +844,7 @@
     <string name="location_detail_action_save_hint">uložiť toto miesto na neskoršie použitie</string>
     <string name="location_detail_action_edit_hint">zmeniť názov značky alebo pridať ďalšie poznámky</string>
     <string name="location_detail_action_share_hint">zdieľať toto miesto s inou aplikáciou</string>
-    <string name="location_detail_action_preview_hint">spustiť ukážku na tomto mieste</string>
+    <string name="location_detail_action_preview_hint">spustiť simuláciu na tomto mieste</string>
     <string name="location_detail_add_waypoint_existing_hint">odstrániť túto značku z vašej trasy</string>
     <string name="location_detail_add_waypoint_new_hint">pridať túto značku ako bod trasy</string>
     <string name="location_detail_full_screen_hint">Zobraziť mapu na celú obrazovku</string>
@@ -853,12 +853,12 @@
     <string name="route_detail_action_start_route">Spustiť trasu</string>
     <string name="route_detail_action_stop_route">Zastaviť trasu</string>
     <string name="route_detail_action_edit">Upraviť trasu</string>
-    <string name="route_detail_action_start_route_hint">spustiť prehrávanie tejto trasy</string>
+    <string name="route_detail_action_start_route_hint">spustiť túto trasu</string>
     <string name="route_detail_action_start_route_reverse">Spustiť trasu opačným smerom</string>
-    <string name="route_detail_action_start_route_reverse_hint">spustiť prehrávanie tejto trasy opačným smerom</string>
+    <string name="route_detail_action_start_route_reverse_hint">spustiť túto trasu opačným smerom</string>
     <string name="route_reverse_name">%1$s opačným smerom</string>
     <string name="route_detail_edit_no_waypoints">Pred spustením trasy pridajte body trasy.</string>
-    <string name="route_detail_action_stop_route_hint">zastaviť prehrávanie tejto trasy</string>
+    <string name="route_detail_action_stop_route_hint">zastaviť túto trasu</string>
     <string name="route_detail_action_share_hint">zdieľať túto trasu s inou aplikáciou</string>
     <string name="route_detail_action_edit_hint">zmeniť alebo preusporiadať body trasy</string>
     <string name="route_detail_action_create">Nová trasa</string>
@@ -881,7 +881,7 @@
     <string name="waypoint_title">Bod trasy</string>
     <string name="route_not_found">Trasa nebola nájdená</string>
     <string name="universal_links_alert_action_marker">Uložiť ako značku</string>
-    <string name="universal_links_marker_share_message">Zdieľam s vami značku zo Soundscape: „%1$s“.\n\nAk ju chcete otvoriť v Soundscape, použite %2$s.\n\n Ak ju chcete otvoriť v Google Maps, použite %3$s.</string>
+    <string name="universal_links_marker_share_message">Zdieľam s vami značku zo Soundscape: „%1$s“.\n\nAk ju chcete otvoriť v Soundscape, použite %2$s.\n\nAk ju chcete otvoriť v Google Maps, použite %3$s.</string>
     <string name="user_activity_save_marker_title">Uložiť značku</string>
     <string name="routes_title">Trasy</string>
     <string name="routes_action_deleted">Trasa bola odstránená</string>
@@ -912,7 +912,7 @@
     <string name="search_button_markers_only_accessibility_hint">vybrať alebo upraviť uložené značky</string>
     <string name="search_button_routes_accessibility_hint">vybrať, spustiť alebo upraviť uložené trasy</string>
     <string name="search_button_nearby_accessibility_hint">preskúmať okolité reštaurácie, zastávky verejnej dopravy a ďalšie miesta</string>
-    <string name="search_button_current_location_accessibility_hint">zobraziť ukážku, označiť alebo zdieľať svoju aktuálnu polohu s priateľom</string>
+    <string name="search_button_current_location_accessibility_hint">simulovať, označiť alebo zdieľať svoju aktuálnu polohu s priateľom</string>
     <string name="filter_all">Všetky miesta</string>
     <string name="all_places_nearby_description">zobraziť zoznam všetkých miest v okolí</string>
     <string name="public_transit_places_nearby_description">zobraziť zoznam okolitej verejnej dopravy</string>
@@ -1238,7 +1238,7 @@
     <string name="first_launch_callouts_example_4">Hlavná ulica vedie doprava</string>
     <string name="first_launch_permissions_title">Povolenia aplikácie</string>
     <string name="first_launch_permissions_message">Soundscape potrebuje na svoju činnosť určité povolenia. Tieto povolenia umožňujú aplikácii prijímať polohu vášho telefónu aj vtedy, keď je telefón uzamknutý. Ťuknite prosím na každé z nasledujúcich povolení a po zobrazení výzvy ich zapnite:</string>
-    <string name="first_launch_permissions_location">Služby polohy s presnou polohou</string>
+    <string name="first_launch_permissions_location">Polohové služby s presnou polohou</string>
     <string name="first_launch_permissions_motion">Pohyb a fitness</string>
     <string name="first_launch_permissions_required">Toto povolenie je povinné</string>
     <string name="first_launch_permissions_granted">Povolenie udelené</string>
@@ -1270,7 +1270,7 @@
     <string name="help_beacons_arrival_heading">Keď dorazíte</string>
     <string name="help_text_automatic_callouts_what">Keď kráčate, Soundscape ohlasuje, čo je vo vašom okolí. Každý názov počujete zo smeru daného miesta. Oznámenia zahŕňajú ulice, križovatky, obchody, autobusové zastávky, orientačné body a vaše vlastné značky.</string>
     <string name="help_text_automatic_callouts_when_1">Keď sa blížite ku križovatke, Soundscape menuje každú cestu, ktorá z nej vychádza. Počujete, ktorá cesta vedie doľava, ktorá pokračuje rovno a ktorá vedie doprava.</string>
-    <string name="help_text_automatic_callouts_when_2">Otvorte menu a vyberte *Nastavenia* a potom *Spravovať oznámenia*. *Podrobnosť oznámení* má štyri úrovne.\n\n*Podrobný* ohlasuje všetko v okolí.\n\n*Zjednodušený* vynecháva menšie chodníky a obslužné cesty a menej sa opakuje.\n\n*Základný* ohlasuje len ulice, križovatky a orientačné body.\n\n*Bez zvuku* nedáva žiadne automatické oznámenia. Navádzače, trasy a tlačidlá na domovskej obrazovke fungujú ďalej.</string>
+    <string name="help_text_automatic_callouts_when_2">Otvorte menu a vyberte *Nastavenia* a potom *Spravovať oznámenia*. *Podrobnosť oznámení* má štyri úrovne.\n\n*Podrobný* ohlasuje všetko v okolí.\n\n*Zjednodušený* vynecháva menšie cestičky a účelové cesty a menej sa opakuje.\n\n*Základný* ohlasuje len ulice, križovatky a orientačné body.\n\n*Bez zvuku* nedáva žiadne automatické oznámenia. Navádzače, trasy a tlačidlá na domovskej obrazovke fungujú ďalej.</string>
     <string name="help_text_automatic_callouts_when_3">*Spravovať oznámenia* má ešte dve nastavenia. *Ulice a križovatky* zapína alebo vypína oznámenia ulíc a križovatiek. *Miesta na ohlasovanie* určuje, aké druhy miest počujete, napríklad *Verejná doprava* alebo *Jedlo a nápoje*. Vaše značky sa ohlasujú vždy.</string>
     <string name="help_text_automatic_callouts_how_1">Stlačte *predchádzajúce* na ovládaní slúchadiel. Každé stlačenie prejde o jednu úroveň tichšie: *Podrobný*, *Zjednodušený*, *Základný* a potom *Bez zvuku*. Ďalšie stlačenie sa vráti na *Podrobný*. Pozrite si stránku pomocníka *Používanie ovládacích prvkov médií*.</string>
     <string name="help_text_automatic_callouts_how_2">Vyberte tlačidlo *Spánok* v hornej časti domovskej obrazovky. Soundscape prestane používať vašu polohu a mlčí, kým nevyberiete *Prebudiť teraz*. Alebo vyberte *Prebudiť pri odchode* a Soundscape sa prebudí, keď opustíte miesto, kde ste.</string>
@@ -1325,7 +1325,7 @@
     <string name="faq_how_close_to_destination_answer">Keď ste asi 12 metrov od cieľa, Soundscape vám to povie a navádzač odstráni. Presnejšie telefón vašu polohu určiť nedokáže, preto na posledných pár krokov použite svoje ďalšie zručnosti. Ak chcete navádzač znova počuť, nastavte ho znova.</string>
     <string name="faq_road_names_question">Prečo na križovatke počujem názov ulice dvakrát?</string>
     <string name="faq_road_names_answer">Soundscape menuje každú cestu, ktorá z križovatky vychádza, zo smeru, ktorým vedie. Cesta, ktorá križuje tú vašu, vedie doľava aj doprava, takže jej názov počujete dvakrát. Ak počujete len ľavú a pravú stranu, vaša cesta sa pred vami končí.</string>
-    <string name="faq_why_not_every_business_question">Prečo Soundscape neoznamuje každý obchod, popri ktorom prejdem?</string>
+    <string name="faq_why_not_every_business_question">Prečo Soundscape neoznamuje každý podnik, popri ktorom prejdem?</string>
     <string name="faq_why_not_every_business_answer">Soundscape berie miesta z OpenStreetMap, mapy, ktorú tvoria dobrovoľníci. Ak nejaký podnik na tejto mape chýba, Soundscape ho nemôže ohlásiť. Soundscape tiež oznámenia obmedzuje, aby ich nebolo príliš veľa. Ak chcete počuť viac, nastavte *Podrobnosť oznámení* na *Podrobný* a skontrolujte *Miesta na ohlasovanie*.</string>
     <string name="faq_callouts_stopping_in_vehicle_question">Čo sa zmení, keď idem vo vozidle?</string>
     <string name="faq_callouts_stopping_in_vehicle_answer">Soundscape prestane ohlasovať križovatky a obchody v okolí, pretože ich míňate príliš rýchlo. Namiesto toho ohlasuje cestu, po ktorej idete, orientačné body, zastávky a stanice, rieky a tunely.</string>
@@ -1364,7 +1364,7 @@
     <string name="notification_text">Služba polohy aplikácie Soundscape beží aj vtedy, keď je telefón uzamknutý.</string>
     <string name="cancel_search_contentDescription">Zrušiť vyhľadávanie</string>
     <string name="menu_manage_audio">Zvuk</string>
-    <string name="menu_manage_locale">Miestne nastavenia</string>
+    <string name="menu_manage_locale">Jazyk a región</string>
     <string name="menu_manage_accessibility">Prístupnosť</string>
     <string name="menu_media_controls">Ovládanie médií</string>
     <string name="settings_section_media_controls">Režim ovládania médií</string>
@@ -1373,7 +1373,7 @@
     <string name="settings_media_controls_voice_command">Hlasový príkaz</string>
     <string name="settings_media_controls_audio_menu">Zvukové menu</string>
     <string name="settings_voice_command_listening_prompt">Oznámiť počúvanie</string>
-    <string name="settings_voice_command_listening_prompt_description">Pred spustením rozpoznávania hlasu prehrá výzvu na počúvanie.</string>
+    <string name="settings_voice_command_listening_prompt_description">Pred spustením rozpoznávania reči povie, že aplikácia počúva.</string>
     <string name="settings_voice_command_microphone">Mikrofón</string>
     <string name="settings_voice_command_microphone_description">Vyberte, ktorý mikrofón sa má použiť pre hlasové príkazy.</string>
     <string name="settings_theme_light_dark">Svetlá alebo tmavá téma</string>
@@ -1398,7 +1398,7 @@
     <string name="settings_mix_audio">Miešať zvuk s inými aplikáciami</string>
     <string name="settings_mix_audio_description">Keď je táto možnosť vypnutá, ostatné zvukové aplikácie sa pozastavia a na uzamknutej obrazovke budú k dispozícii ovládacie prvky médií</string>
     <string name="settings_head_tracking">Povoliť sledovanie polohy hlavy</string>
-    <string name="settings_head_tracking_description">Umiestňuje priestorový zvuk podľa smeru, ktorým je natočená vaša hlava, pomocou pohybových dát z podporovaných slúchadiel AirPods, okuliarov Bose Frames alebo externej Bluetooth jednotky IMU. Automaticky sa kalibruje počas chôdze.</string>
+    <string name="settings_head_tracking_description">Umiestňuje priestorový zvuk podľa smeru, ktorým je natočená vaša hlava, pomocou pohybových dát z podporovaných slúchadiel AirPods, okuliarov Bose Frames alebo externého pohybového snímača Bluetooth. Automaticky sa kalibruje počas chôdze.</string>
     <string name="settings_head_tracking_description_android">Otáča 3D zvuk podľa vašej hlavy namiesto telefónu. Funguje s okuliarmi Bose Frames alebo s Bluetooth snímačom pohybu WitMotion, ktorý nosíte na hlave. Prvých 30 sekúnd pohybu sa použije na kalibráciu sledovania polohy hlavy a potom smer vašej hlavy určuje umiestnenie všetkého zvuku.</string>
     <string name="head_tracker_connected">Snímač polohy hlavy %1$s je pripojený</string>
     <string name="head_tracker_connected_battery">Snímač polohy hlavy %1$s je pripojený, batéria %2$d percent</string>
@@ -1455,7 +1455,7 @@
     <string name="offline_map_type_country">Celá krajina</string>
     <string name="offline_map_storage_title">Úložisko offline máp</string>
     <string name="offline_map_storage_description">Mapy si môžete stiahnuť a uložiť do telefónu, aby Soundscape fungoval aj bez internetového pripojenia. Predvolene sa mapy ukladajú do externého úložiska telefónu, no tu si môžete zvoliť iné miesto.</string>
-    <string name="offline_map_wifi_only">Sťahovať mapy len cez WiFi</string>
+    <string name="offline_map_wifi_only">Sťahovať mapy len cez Wi-Fi</string>
     <string name="offline_map_download_complete">Sťahovanie dokončené</string>
     <string name="offline_map_download_cancelled">Sťahovanie zrušené</string>
     <string name="offline_map_download_error">Chyba pri sťahovaní</string>
@@ -1570,16 +1570,16 @@ Ak narazíte na akýkoľvek problém, aj keď sa zdá byť malý, dajte nám o �
     <string name="osm_pitch_equestrian">Jazdiareň</string>
     <string name="osm_pitch_table_tennis">Pingpongový stôl</string>
     <string name="osm_pitch_chess">Vonkajšia šachovnica</string>
-    <string name="osm_pitch_swimming">Kúpalisko</string>
+    <string name="osm_pitch_swimming">Miesto na kúpanie</string>
     <string name="osm_pitch_fitness">Vonkajšia posilňovňa</string>
     <string name="osm_pitch_climbing">Miesto na lezenie</string>
     <string name="osm_pitch_yoga">Miesto na jogu</string>
     <string name="osm_pitch_gymnastics">Miesto na gymnastiku</string>
-    <string name="osm_pitch_free_flying">Štartovisko paraglajdov</string>
+    <string name="osm_pitch_free_flying">Miesto na paragliding</string>
     <string name="osm_picnic_area">Piknikové miesto</string>
     <string name="osm_main_entrance">hlavný vchod</string>
-    <string name="osm_entrance_named_with_destination">%1$s %2$s od %3$s</string>
-    <string name="osm_entrance_with_destination">%1$s %2$s</string>
+    <string name="osm_entrance_named_with_destination">%1$s, %2$s od %3$s</string>
+    <string name="osm_entrance_with_destination">%1$s, %2$s</string>
     <string name="osm_tag_ferry_terminal">Trajektový terminál</string>
     <string name="osm_tag_ferry_terminal_named">Trajektový terminál %1$s</string>
     <string name="osm_crossing">Priechod pre chodcov</string>
@@ -1652,7 +1652,7 @@ Ak narazíte na akýkoľvek problém, aj keď sa zdá byť malý, dajte nám o �
     <string name="osm_fire_extinguisher">Hasiaci prístroj</string>
     <string name="osm_defibrillator">Defibrilátor</string>
     <string name="osm_guide">Smerovník</string>
-    <string name="osm_water">Voda</string>
+    <string name="osm_water">Vodná plocha</string>
     <string name="osm_fire_hose">Požiarna hadica</string>
     <string name="osm_fire_flapper">Hasičská plácačka</string>
     <string name="osm_information_point">Informačný bod</string>
@@ -1697,7 +1697,7 @@ Ak narazíte na akýkoľvek problém, aj keď sa zdá byť malý, dajte nám o �
     <string name="action_no_markers_saved">Nie sú uložené žiadne značky</string>
     <string name="action_no_location">Soundscape zatiaľ nepozná vašu polohu</string>
     <string name="action_no_map_data">Soundscape ešte načítava mapu vašej oblasti</string>
-    <string name="action_no_route_active">Neprehráva sa žiadna trasa</string>
+    <string name="action_no_route_active">Nie je spustená žiadna trasa</string>
     <string name="siri_type_callout">Oznámenie</string>
     <string name="siri_type_route_command">Príkaz trasy</string>
     <string name="siri_type_list">Zoznam</string>
@@ -1752,7 +1752,7 @@ Ak narazíte na akýkoľvek problém, aj keď sa zdá byť malý, dajte nám o �
     <string name="markers_sort_action_distance_ascending">zoradiť podľa vzdialenosti, od najbližších</string>
     <string name="markers_sort_action_distance_descending">zoradiť podľa vzdialenosti, od najvzdialenejších</string>
     <string name="callouts_verbosity">Podrobnosť oznámení</string>
-    <string name="callouts_verbosity_description">Podrobnosť oznámení určuje, koľko toho vám Soundscape hovorí, keď kráčate alebo cestujete. Režim Podrobný ohlasuje všetko v okolí. Režim Zjednodušený vynecháva vedľajšie chodníky a účelové cesty a opakuje sa menej často. Režim Základný ohlasuje iba ulice, križovatky a orientačné body a pri jazde autom alebo autobusom iba hlavné a číslované cesty, bez autobusových zastávok. Režim Bez zvuku nevydáva žiadne automatické oznámenia a ponecháva navádzače, trasy a tlačidlá na domovskej obrazovke.</string>
+    <string name="callouts_verbosity_description">Podrobnosť oznámení určuje, koľko toho vám Soundscape hovorí, keď kráčate alebo cestujete. Režim Podrobný ohlasuje všetko v okolí. Režim Zjednodušený vynecháva menšie cestičky a účelové cesty a opakuje sa menej často. Režim Základný ohlasuje iba ulice, križovatky a orientačné body a pri jazde autom alebo autobusom iba hlavné a číslované cesty, bez autobusových zastávok. Režim Bez zvuku nevydáva žiadne automatické oznámenia a ponecháva navádzače, trasy a tlačidlá na domovskej obrazovke.</string>
     <string name="callouts_verbosity_level_silent">Bez zvuku</string>
     <string name="callouts_verbosity_level_quiet">Základný</string>
     <string name="callouts_verbosity_level_balanced">Zjednodušený</string>

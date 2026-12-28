@@ -79,9 +79,9 @@
     <string name="location_detail_action_preview_hint">začetek predogleda na tej lokaciji</string>
     <string name="location_detail_add_waypoint_existing_hint">odstranitev te oznake s poti</string>
     <string name="location_detail_add_waypoint_new_hint">dodajanje te oznake kot točke poti</string>
-    <string name="location_detail_full_screen_hint">preklop zemljevida v celozaslonski način</string>
-    <string name="location_detail_exit_full_screen_hint">zapiranje celozaslonskega zemljevida</string>
-    <string name="location_detail_full_screen_for_edit_hint">preklop zemljevida v celozaslonski način in urejanje lokacije oznake</string>
+    <string name="location_detail_full_screen_hint">Prikaži zemljevid čez cel zaslon</string>
+    <string name="location_detail_exit_full_screen_hint">Zapri celozaslonski zemljevid</string>
+    <string name="location_detail_full_screen_for_edit_hint">Prikaži zemljevid čez cel zaslon in uredi lokacijo oznake</string>
     <string name="route_detail_action_start_route">Zaženi pot</string>
     <string name="route_detail_action_stop_route">Zaustavi pot</string>
     <string name="route_detail_action_edit">Uredi pot</string>
@@ -130,7 +130,7 @@
     <string name="markers_sort_button_sort_by_distance">Razdalja</string>
     <string name="markers_sort_button_sort_by_distance_voiceover">Razvrščeno po razdalji</string>
     <string name="markers_no_markers_title">Prvi koraki z oznakami</string>
-    <string name="markers_no_markers_hint_1">Ustvarite oznake za svoje priljubljene cilje, točke poti ali katero koli lokacijo, ki naj bo napovedana. Z gumbom »Nova« v zgornjem desnem kotu zaslona označite svojo trenutno lokacijo ali kraj v bližini, ali pa na začetnem zaslonu poiščite kraj in izberite »Shrani kot oznako«.</string>
+    <string name="markers_no_markers_hint_1">Ustvarite oznake za svoje priljubljene cilje, točke poti ali katero koli lokacijo, ki naj bo napovedana. Z gumbom »Nova« v zgornjem desnem kotu zaslona označite svojo trenutno lokacijo ali kraj v bližini, ali pa na domačem zaslonu poiščite kraj in izberite »Shrani kot oznako«.</string>
     <string name="markers_no_markers_hint_2">Poskusite označiti svoj dom, vhod v službo ali svoj priljubljeni kotiček v parku.</string>
     <string name="markers_edit_screen_title_edit">Uredi oznako</string>
     <string name="markers_generic_name">Oznaka</string>
@@ -175,7 +175,7 @@
     <string name="sleep_sleep">Spanje</string>
     <string name="sleep_sleeping">V spanju</string>
     <string name="sleep_snoozing">V dremežu</string>
-    <string name="sleep_sleeping_message">Soundscape trenutno spi. Način spanja preprečuje, da bi Soundscape uporabljal storitve lokacije ali prenašal podatke. To varčuje z baterijo, ko Soundscapea ne uporabljate. Dotaknite se spodnjega gumba, da prebudite Soundscape.</string>
+    <string name="sleep_sleeping_message">Soundscape trenutno spi. Način spanja preprečuje, da bi Soundscape uporabljal storitve lokacije ali prenašal podatke. To varčuje z baterijo, ko aplikacije Soundscape ne uporabljate. Dotaknite se spodnjega gumba, da prebudite Soundscape.</string>
     <string name="sleep_sleeping_wake_on_leave_message">Soundscape trenutno dremlje. Ko zapustite trenutno lokacijo, se bo Soundscape samodejno prebudil. Dremanje uporablja storitve lokacije v načinu nizke porabe, da varčuje z baterijo vašega telefona. Dotaknite se spodnjega gumba, da ga zdaj prebudite.</string>
     <string name="sleep_sleep_acc_hint">uspavanje aplikacije Soundscape</string>
     <string name="sleep_wake_up_now">Prebudi zdaj</string>
@@ -189,19 +189,19 @@
     <string name="directions_transit_stop_street_locality">%1$s, %2$s</string>
     <string name="directions_transit_stop_street_locality_bound">%1$s, %2$s %3$s</string>
     <string name="directions_transit_stop_common_name_bound">%1$s %2$s</string>
-    <string name="directions_transit_stop_with_landmark">%1$s za %2$s</string>
+    <string name="directions_transit_stop_with_landmark">%1$s blizu %2$s</string>
     <string name="directions_name_goes_left">%1$s, poteka levo</string>
     <string name="directions_name_goes_right">%1$s, poteka desno</string>
     <string name="directions_name_continues_ahead">%1$s, nadaljuje naravnost</string>
-    <string name="directions_ahead_road">Naravnost %1$s</string>
-    <string name="directions_ahead_road_heading_n">Naravnost %1$s, greste proti severu</string>
-    <string name="directions_ahead_road_heading_ne">Naravnost %1$s, greste proti severovzhodu</string>
-    <string name="directions_ahead_road_heading_e">Naravnost %1$s, greste proti vzhodu</string>
-    <string name="directions_ahead_road_heading_se">Naravnost %1$s, greste proti jugovzhodu</string>
-    <string name="directions_ahead_road_heading_s">Naravnost %1$s, greste proti jugu</string>
-    <string name="directions_ahead_road_heading_sw">Naravnost %1$s, greste proti jugozahodu</string>
-    <string name="directions_ahead_road_heading_w">Naravnost %1$s, greste proti zahodu</string>
-    <string name="directions_ahead_road_heading_nw">Naravnost %1$s, greste proti severozahodu</string>
+    <string name="directions_ahead_road">Pred vami %1$s</string>
+    <string name="directions_ahead_road_heading_n">Pred vami %1$s, greste proti severu</string>
+    <string name="directions_ahead_road_heading_ne">Pred vami %1$s, greste proti severovzhodu</string>
+    <string name="directions_ahead_road_heading_e">Pred vami %1$s, greste proti vzhodu</string>
+    <string name="directions_ahead_road_heading_se">Pred vami %1$s, greste proti jugovzhodu</string>
+    <string name="directions_ahead_road_heading_s">Pred vami %1$s, greste proti jugu</string>
+    <string name="directions_ahead_road_heading_sw">Pred vami %1$s, greste proti jugozahodu</string>
+    <string name="directions_ahead_road_heading_w">Pred vami %1$s, greste proti zahodu</string>
+    <string name="directions_ahead_road_heading_nw">Pred vami %1$s, greste proti severozahodu</string>
     <string name="directions_near_road_and_settlement">Blizu %1$s in v bližini %2$s</string>
     <string name="directions_junction_with_ref">Priključek %1$s</string>
     <string name="directions_junction_with_ref_and_name">Priključek %1$s, %2$s</string>
@@ -337,7 +337,7 @@
         <item quantity="other">%1$s bajtov</item>
     </plurals>
     <string name="route_beacon_progress">Svetilnik pri %1$s</string>
-    <string name="home_screen_title">Soundscape – domov</string>
+    <string name="home_screen_title">Domači zaslon Soundscape</string>
     <string name="settings_reset_button">Ponastavi nastavitve na privzete vrednosti</string>
     <string name="settings_reset_button_hint">ponastavitev nastavitev na privzete vrednosti in vnovični zagon aplikacije.</string>
     <string name="settings_reset_dialog_title">Ste prepričani?</string>
@@ -369,13 +369,13 @@ To je velika beta izdaja aplikacije Soundscape s številnimi izboljšavami in sp
 
 Če ne želite več sodelovati v beta programu, odprite stran aplikacije Soundscape v Trgovini Play, kjer boste našli možnost za prekinitev sodelovanja.
 
-Če spodaj tapnete gumb „Celotne opombe ob izdaji“, se bo odprla spletna stran s celotnimi opombami ob izdaji. Res jih je vredno prebrati, saj je novih funkcij veliko.
+Če spodaj tapnete gumb »Celotne opombe ob izdaji«, se bo odprla spletna stran s celotnimi opombami ob izdaji. Res jih je vredno prebrati, saj je novih funkcij veliko.
 
-Nekatere nove funkcije uporabljajo dodatne podatke, ki smo jih dodali na zemljevide. Če ste prenesli zemljevide brez povezave, v glavnem meniju odprite „Zemljevidi brez povezave“ in posodobite vsak zemljevid, ki vas to prosi.
+Nekatere nove funkcije uporabljajo dodatne podatke, ki smo jih dodali na zemljevide. Če ste prenesli zemljevide brez povezave, v glavnem meniju odprite »Zemljevidi brez povezave« in posodobite vsak zemljevid, ki vas to prosi.
 
 Vedno si prizadevamo izboljšati naše prevode, na istem spletnem mestu kot opombe ob izdaji pa je stran, ki pojasnjuje, kako lahko pomagate. Veliko prevodov je ustvarila umetna inteligenca in jih je s pomočjo naravnih govorcev zagotovo mogoče izboljšati.
 
-Prosimo, da nam še naprej sporočate vse težave, ne glede na to, kako majhne se vam zdijo, prek možnosti „Stik s podporo“ v glavnem meniju.
+Prosimo, da nam še naprej sporočate vse težave, ne glede na to, kako majhne se vam zdijo, prek možnosti »Stik s podporo« v glavnem meniju.
 </string>
     <string name="about_soundscape">Soundscape uporablja inovativno zvočno tehnologijo, ki ljudem pomaga ustvariti bogatejšo zavest o svoji okolici. Zaradi tega so ljudje bolj samozavestni in se lahko samostojno gibljejo.</string>
     <string name="copyright_notices">Soundscape temelji na teh odličnih zunanjih knjižnicah in podatkih. Kliknite povezave, če si želite ogledati njihove licence:</string>
@@ -395,11 +395,11 @@ Prosimo, da nam še naprej sporočate vse težave, ne glede na to, kako majhne s
     <string name="osm_gas_station">Bencinska črpalka</string>
     <string name="osm_bus_stop_named">Avtobusno postajališče: %1$s</string>
     <string name="osm_recycling_bin">Zabojnik za recikliranje</string>
-    <string name="osm_water_fountain">Vodnjak s pitno vodo</string>
+    <string name="osm_water_fountain">Pitnik</string>
     <string name="osm_sports_field">Športno igrišče</string>
     <string name="osm_pitch_soccer">Nogometno igrišče</string>
     <string name="osm_pitch_american_football">Igrišče za ameriški nogomet</string>
-    <string name="osm_pitch_baseball">Igrišče za baseball</string>
+    <string name="osm_pitch_baseball">Igrišče za bejzbol</string>
     <string name="osm_pitch_softball">Igrišče za softball</string>
     <string name="osm_pitch_cricket">Igrišče za kriket</string>
     <string name="osm_pitch_rugby">Igrišče za ragbi</string>
@@ -443,8 +443,8 @@ Prosimo, da nam še naprej sporočate vse težave, ne glede na to, kako majhne s
     <string name="osm_pitch_free_flying">Vzletišče za jadralna padala</string>
     <string name="osm_picnic_area">Prostor za piknik</string>
     <string name="osm_main_entrance">glavni vhod</string>
-    <string name="osm_entrance_named_with_destination">%1$s %2$s od %3$s</string>
-    <string name="osm_entrance_with_destination">%1$s %2$s</string>
+    <string name="osm_entrance_named_with_destination">%1$s, %2$s od %3$s</string>
+    <string name="osm_entrance_with_destination">%1$s, %2$s</string>
     <string name="osm_tag_ferry_terminal">Trajektni terminal</string>
     <string name="osm_tag_ferry_terminal_named">Trajektni terminal %1$s</string>
     <string name="osm_crossing">Prehod za pešce</string>
@@ -501,7 +501,7 @@ Prosimo, da nam še naprej sporočate vse težave, ne glede na to, kako majhne s
     <string name="osm_atm">Bankomat</string>
     <string name="osm_bus_stop">Avtobusno postajališče</string>
     <string name="osm_recycling">Ekološki otok</string>
-    <string name="osm_fountain">Vodnjak</string>
+    <string name="osm_fountain">Fontana</string>
     <string name="osm_place_of_worship">Verski objekt</string>
     <string name="osm_drinking_water">Pitna voda</string>
     <string name="osm_car_wash">Avtopralnica</string>
@@ -552,7 +552,7 @@ Prosimo, da nam še naprej sporočate vse težave, ne glede na to, kako majhne s
     <string name="osm_gallows">Vislice</string>
     <string name="osm_speed_camera">Radar za hitrost</string>
     <string name="osm_siren">Sirena</string>
-    <string name="osm_pylon">Pilon</string>
+    <string name="osm_pylon">Daljnovodni steber</string>
     <string name="osm_mineshaft">Rudniški jašek</string>
     <string name="osm_flagpole">Zastavni drog</string>
     <string name="osm_optical_telegraph">Optični telegraf</string>
@@ -570,7 +570,7 @@ Prosimo, da nam še naprej sporočate vse težave, ne glede na to, kako majhne s
     <string name="osm_traffic_signals">Semafor</string>
     <string name="osm_hut">Koča</string>
     <string name="osm_static_caravan">Stacionarna prikolica</string>
-    <string name="osm_bollard">Količek</string>
+    <string name="osm_bollard">Stebriček</string>
     <string name="osm_block">Betonski blok</string>
     <string name="osm_waste_disposal">Odlagališče odpadkov</string>
     <string name="osm_photo_booth">Fotomat</string>
@@ -582,7 +582,7 @@ Prosimo, da nam še naprej sporočate vse težave, ne glede na to, kako majhne s
     <string name="osm_vacuum_cleaner">Trgovina s sesalniki</string>
     <string name="osm_mobile_phone">Trgovina z mobilnimi telefoni</string>
     <string name="osm_carpet">Trgovina s preprogami</string>
-    <string name="osm_trade">Obrtna trgovina</string>
+    <string name="osm_trade">Trgovina z gradbenim materialom</string>
     <string name="osm_garden_centre">Vrtni center</string>
     <string name="osm_florist">Cvetličarna</string>
     <string name="osm_fireplace">Kamin</string>
@@ -606,7 +606,7 @@ Prosimo, da nam še naprej sporočate vse težave, ne glede na to, kako majhne s
     <string name="osm_metal_construction">Kovinarska delavnica</string>
     <string name="osm_handicraft">Trgovina z ročnimi izdelki</string>
     <string name="osm_cowshed">Hlev za govedo</string>
-    <string name="osm_cabin">Bajta</string>
+    <string name="osm_cabin">Počitniška hišica</string>
     <string name="osm_barn">Skedenj</string>
     <string name="osm_warehouse">Skladišče</string>
     <string name="osm_houseboat">Hišni čoln</string>
@@ -681,7 +681,7 @@ Prosimo, da nam še naprej sporočate vse težave, ne glede na to, kako majhne s
     <string name="osm_bookmaker">Stavnica</string>
     <string name="osm_photo">Fotografska trgovina</string>
     <string name="osm_craft">Trgovina z ročnimi izdelki</string>
-    <string name="osm_motorcycle">Trgovina z motorji</string>
+    <string name="osm_motorcycle">Trgovina z motornimi kolesi</string>
     <string name="osm_hunting">Lovska trgovina</string>
     <string name="osm_window_blind">Trgovina z roletami</string>
     <string name="osm_curtain">Trgovina z zavesami</string>
@@ -746,7 +746,7 @@ Prosimo, da nam še naprej sporočate vse težave, ne glede na to, kako majhne s
     <string name="osm_scuba_diving">Potapljanje</string>
     <string name="osm_fishing">Ribolov</string>
     <string name="osm_optician">Optik</string>
-    <string name="osm_confectionery">Slaščičarna</string>
+    <string name="osm_confectionery">Trgovina s sladkarijami</string>
     <string name="osm_bunker">Bunker</string>
     <string name="osm_sleeping_pods">Kapsulske sobe</string>
     <string name="osm_motel">Motel</string>
@@ -815,7 +815,7 @@ Prosimo, da nam še naprej sporočate vse težave, ne glede na to, kako majhne s
     <string name="osm_cheese">Sirarna</string>
     <string name="osm_bakery">Pekarna</string>
     <string name="osm_telecommunication">Trgovina s telekomunikacijsko opremo</string>
-    <string name="osm_tax">Davčna pisarna</string>
+    <string name="osm_tax">Pisarna za davčno svetovanje</string>
     <string name="osm_real_estate_agent">Nepremičninska agencija</string>
     <string name="osm_notary">Notar</string>
     <string name="osm_ngo">Pisarna nevladne organizacije</string>
@@ -874,7 +874,7 @@ Prosimo, da nam še naprej sporočate vse težave, ne glede na to, kako majhne s
     <string name="osm_bandy">Bandy</string>
     <string name="osm_australian_football">Avstralski nogomet</string>
     <string name="osm_9pin">Kegljanje (9 kegljev)</string>
-    <string name="osm_vacant">Prazen prostor</string>
+    <string name="osm_vacant">Prazna nepremičnina</string>
     <string name="osm_lottery">Loterijska prodajalna</string>
     <string name="osm_trophy">Trgovina s pokali</string>
     <string name="osm_music">Glasbena trgovina</string>
@@ -893,7 +893,7 @@ Prosimo, da nam še naprej sporočate vse težave, ne glede na to, kako majhne s
     <string name="osm_doityourself">Trgovina za domača dela</string>
     <string name="osm_bathroom_furnishing">Trgovina s kopalniško opremo</string>
     <string name="osm_medical_supply">Trgovina z medicinskimi pripomočki</string>
-    <string name="osm_variety_store">Trgovina z mešanim blagom</string>
+    <string name="osm_variety_store">Trgovina z raznovrstnim blagom</string>
     <string name="osm_second_hand">Trgovina z rabljenim blagom</string>
     <string name="osm_charity">Dobrodelna trgovina</string>
     <string name="osm_fashion">Modna trgovina</string>
@@ -901,7 +901,7 @@ Prosimo, da nam še naprej sporočate vse težave, ne glede na to, kako majhne s
     <string name="osm_clothes">Trgovina z oblačili</string>
     <string name="osm_butcher">Mesnica</string>
     <string name="osm_water_utility">Vodovodno podjetje</string>
-    <string name="osm_realtor">Nepremičninski posrednik</string>
+    <string name="osm_realtor">Nepremičninska agencija</string>
     <string name="osm_company">Podjetje</string>
     <string name="osm_accountant">Računovodja</string>
     <string name="osm_bunker_silo">Silos za silažo</string>
@@ -917,7 +917,7 @@ Prosimo, da nam še naprej sporočate vse težave, ne glede na to, kako majhne s
     <string name="osm_house">Hiša</string>
     <string name="osm_helipad">Helidrom</string>
     <string name="osm_apron">Letališka ploščad</string>
-    <string name="osm_consumer_electronics_store">Trgovina s potrošniško elektroniko</string>
+    <string name="osm_consumer_electronics_store">Trgovina z elektroniko</string>
     <string name="osm_speciality_store">Specializirana trgovina</string>
     <string name="osm_defined">Določeno</string>
     <string name="osm_sauna">Savna</string>
@@ -941,13 +941,13 @@ Prosimo, da nam še naprej sporočate vse težave, ne glede na to, kako majhne s
     <string name="osm_skating">Drsališče</string>
     <string name="osm_racquet">Objekt za igre z loparjem</string>
     <string name="osm_pelota">Igrišče za peloto</string>
-    <string name="osm_paragliding">Vzletišče za jadralno padalstvo</string>
+    <string name="osm_paragliding">Vzletišče za jadralna padala</string>
     <string name="osm_parachuting">Območje za padalstvo</string>
-    <string name="osm_motocross">Motokros steza</string>
+    <string name="osm_motocross">Motokros proga</string>
     <string name="osm_ice_skating">Ledeno drsališče</string>
     <string name="osm_horse_racing">Hipodrom</string>
     <string name="osm_dog_racing">Steza za pasje dirke</string>
-    <string name="osm_climbing">Plezalno območje</string>
+    <string name="osm_climbing">Plezališče</string>
     <string name="osm_chess">Šahovski klub</string>
     <string name="osm_canadian_football">Igrišče za kanadski nogomet</string>
     <string name="osm_beachvolleyball">Igrišče za odbojko na mivki</string>
@@ -1078,7 +1078,7 @@ Prosimo, da nam še naprej sporočate vse težave, ne glede na to, kako majhne s
     <string name="osm_peak">Vrh</string>
     <string name="osm_storage_tank">Rezervoar</string>
     <string name="osm_lighthouse">Svetilnik</string>
-    <string name="osm_beacon">Navigacijska oznaka</string>
+    <string name="osm_beacon">Navigacijski signal</string>
     <string name="osm_port">Pristanišče</string>
     <string name="osm_archaeological_site">Arheološko najdišče</string>
     <string name="osm_train_station">Železniška postaja</string>
@@ -1192,10 +1192,10 @@ Prosimo, da nam še naprej sporočate vse težave, ne glede na to, kako majhne s
     <string name="osm_open_space">Odprt prostor</string>
     <string name="osm_spending_area">Območje za postanek</string>
     <string name="osm_bicycle_repair_station">Postaja za popravilo koles</string>
-    <string name="osm_motorcycle_barrier">Ovira za motorje</string>
+    <string name="osm_motorcycle_barrier">Ovira za motorna kolesa</string>
     <string name="osm_kent_carriage_gap">Kentska vrzel za vozičke</string>
     <string name="osm_shared_space">Skupni prostor</string>
-    <string name="osm_cliff">Klif</string>
+    <string name="osm_cliff">Skalna stena</string>
     <string name="osm_training_area">Vadbeno območje</string>
     <string name="osm_log">Hlod</string>
     <string name="osm_jersey_barrier">Betonska delilna ograja</string>
@@ -1217,7 +1217,7 @@ Prosimo, da nam še naprej sporočate vse težave, ne glede na to, kako majhne s
     <string name="osm_danger_area">Nevarno območje</string>
     <string name="osm_chain">Verižna zapora</string>
     <string name="osm_parking_space">Parkirno mesto</string>
-    <string name="osm_motorcycle_parking">Parkirišče za motorje</string>
+    <string name="osm_motorcycle_parking">Parkirišče za motorna kolesa</string>
     <string name="osm_city">Mesto</string>
     <string name="osm_town">Manjše mesto</string>
     <string name="osm_neighbourhood">Soseska</string>
@@ -1229,20 +1229,20 @@ Prosimo, da nam še naprej sporočate vse težave, ne glede na to, kako majhne s
     <string name="osm_wood">Gozd</string>
     <string name="osm_pavillion">Paviljon</string>
     <string name="osm_sport">Šport</string>
-    <string name="osm_health_food">Zdrava prehrana</string>
+    <string name="osm_health_food">Trgovina z zdravo prehrano</string>
     <string name="osm_events_venue">Prizorišče prireditev</string>
-    <string name="tour_welcome">Dobrodošli v vodeni vadnici. Ta vadnica vas bo popeljala skozi glavne funkcije aplikacije. Vadnico lahko kadar koli ustavite tako, da v glavnem meniju tapnete Prekliči vodeno vadnico. Začnimo s Kraji v bližini. Omogočajo vam iskanje zanimivosti. Gumb Kraji v bližini je na začetnem zaslonu, tik pod iskalno vrstico. Tapnite ga zdaj, da ga preizkusite.</string>
+    <string name="tour_welcome">Dobrodošli v vodeni vadnici. Ta vadnica vas bo popeljala skozi glavne funkcije aplikacije. Vadnico lahko kadar koli ustavite tako, da v glavnem meniju tapnete Prekliči vodeno vadnico. Začnimo s Kraji v bližini. Omogočajo vam iskanje zanimivosti. Gumb Kraji v bližini je na domačem zaslonu, tik pod iskalno vrstico. Tapnite ga zdaj, da ga preizkusite.</string>
     <string name="tour_select_place">Kraji v bližini razvrščajo zanimivosti po vrstah. Preglejte kraje na seznamih in enega izberite.</string>
-    <string name="tour_create_marker_started">Odlično! Zdaj ste na zaslonu s podrobnostmi lokacije. Od tu lahko to lokacijo shranite kot oznako in izvedete tudi druga dejanja. S Soundscape lahko označite katero koli mesto, ki vam je pomembno, na primer svoj dom, svojo avtobusno postajo ali celo mesto, kjer trenutno stojite. Poskusite zdaj. To lokacijo shranite kot oznako tako, da tapnete Shrani kot oznako.</string>
+    <string name="tour_create_marker_started">Odlično! Zdaj ste na zaslonu s podrobnostmi lokacije. Od tu lahko to lokacijo shranite kot oznako in izvedete tudi druga dejanja. S Soundscape lahko označite katero koli mesto, ki vam je pomembno, na primer svoj dom, svojo avtobusno postajališče ali celo mesto, kjer trenutno stojite. Poskusite zdaj. To lokacijo shranite kot oznako tako, da tapnete Shrani kot oznako.</string>
     <string name="tour_create_marker_done">Odlično! Pri ustvarjanju oznake lahko uredite njeno ime in dodate opombe. Poskusite zdaj, ko boste pripravljeni, pa tapnite Končano.</string>
     <string name="tour_my_location">Zdaj, ko veste, kako uporabljati oznake, si oglejmo še nekaj drugih funkcij. Na dnu zaslona so štirje gumbi. Preizkusili bomo vsakega. Gumb na levi je Moja lokacija. Opiše vašo trenutno lokacijo. Poskusite ga zdaj tapniti.</string>
     <string name="tour_around_me">Naslednji gumb je Okoli mene. Ta vam pove, kaj se nahaja v bližini v vsaki smeri. Tapnite Okoli mene.</string>
     <string name="tour_ahead">Naslednji gumb je Pred menoj. Pove vam, kaj je pred vami. Tapnite Pred menoj.</string>
-    <string name="tour_nearby_markers">Zadnji gumb je Oznake v bližini, ki naznani shranjena mesta v vaši okolici. Tapnite Oznake v bližini, da to preizkusite.</string>
+    <string name="tour_nearby_markers">Zadnji gumb je Oznake v bližini, ki oznani shranjene kraje v vaši okolici. Tapnite Oznake v bližini, da to preizkusite.</string>
     <string name="tour_markers_and_routes">Uspešno ste ustvarili oznako. Predvajajmo zvočni svetilnik, ki nas bo vodil do te lokacije. Tapnite Oznake, tik pod Kraji v bližini.</string>
     <string name="tour_start_beacon">Zdaj ste na zaslonu Oznake, kjer so navedene vse vaše shranjene oznake. Izberite oznako, in ko se prikaže zaslon s podrobnostmi lokacije, tapnite Zaženi zvočni svetilnik.</string>
     <string name="tour_beacon_demo">Zdaj slišite zvočni svetilnik. Predvaja se iz smeri vašega cilja. Ko obrnete telefon, slišite, kako se svetilnik premika in spreminja svoj zvok. Poskusite zdaj.</string>
-    <string name="tour_beacon_demo_locked">Ko je vaš telefon zaklenjen, se svetilnik še vedno predvaja. Če hodite ali ste v vozilu, aplikacija pri predvajanju zvočnega svetilnika uporabi smer vašega gibanja. Tudi ko je telefon zaklenjen, pa ga lahko držite plosko pred seboj, kot kompas. Svetilnik takrat uporabi smer, v katero je usmerjen telefon. Poskusite zdaj.</string>
+    <string name="tour_beacon_demo_locked">Ko je vaš telefon zaklenjen, se svetilnik še vedno predvaja. Če hodite ali ste v vozilu, aplikacija pri predvajanju zvočnega svetilnika uporabi smer vašega gibanja. Tudi ko je telefon zaklenjen, pa ga lahko držite vodoravno pred seboj, kot kompas. Svetilnik takrat uporabi smer, v katero je usmerjen telefon. Poskusite zdaj.</string>
     <string name="tour_stop_beacon">Ko boste pripravljeni ustaviti svetilnik, tapnite gumb Zaustavi pot.</string>
     <string name="tour_finish">S tem je vadnica končana. Znova jo lahko zaženete iz glavnega menija. Upamo, da vam bo aplikacija koristila!</string>
     <string name="tour_cancel">Vodena vadnica je bila preklicana. Če želite, jo lahko znova zaženete iz glavnega menija.</string>
@@ -1261,8 +1261,8 @@ Prosimo, da nam še naprej sporočate vse težave, ne glede na to, kako majhne s
     <string name="voice_cmd_no_markers">Nimate shranjenih oznak</string>
     <string name="voice_cmd_route_not_found">Pot ni bila najdena: %1$s</string>
     <string name="voice_cmd_starting_route">Zaganjam pot %1$s</string>
-    <string name="voice_cmd_start_route">Začni pot %1$s</string>
-    <string name="voice_cmd_start_beacon_at_marker_with_name">Začni zvočni svetilnik pri %1$s</string>
+    <string name="voice_cmd_start_route">Zaženi pot %1$s</string>
+    <string name="voice_cmd_start_beacon_at_marker_with_name">Zaženi zvočni svetilnik pri %1$s</string>
     <string name="voice_cmd_starting_beacon_at_marker">Zaganjam zvočni svetilnik pri %1$s</string>
     <string name="voice_cmd_marker_not_found">Oznaka ni bila najdena: %1$s</string>
     <string name="voice_cmd_explain_dynamic_markers">Poti in oznake lahko zaženete tudi po imenu, na primer.</string>
@@ -1412,7 +1412,7 @@ Prosimo, da nam še naprej sporočate vse težave, ne glede na to, kako majhne s
     <string name="help_explore_page_title">Pred menoj</string>
     <string name="help_creating_markers_page_title">Ustvarjanje oznak</string>
     <string name="help_edit_markers_page_title">Prilagajanje oznak</string>
-    <string name="help_remote_page_title">Uporaba kontrolnikov predstavnosti</string>
+    <string name="help_remote_page_title">Uporaba kontrolnikov za predstavnost</string>
     <string name="terms_of_use_title">Pogoji uporabe</string>
     <string name="terms_of_use_message">Vaša uporaba aplikacije Soundscape je predmet pogojev iz %1$s in spodaj navedenih pogojev (skupaj *Pogoji uporabe*).</string>
     <string name="terms_of_use_service_agreement">Sporazum o storitvah Scottish Tech Army</string>
@@ -1467,9 +1467,9 @@ Prosimo, da nam še naprej sporočate vse težave, ne glede na to, kako majhne s
     <string name="help_beacons_arrival_heading">Ko prispete</string>
     <string name="help_text_automatic_callouts_what">Med hojo Soundscape oznanja, kaj je v vaši bližini. Vsako ime slišite iz smeri kraja. Zvočna obvestila zajemajo ulice, križišča, trgovine, avtobusna postajališča, znamenitosti in vaše lastne oznake.</string>
     <string name="help_text_automatic_callouts_when_1">Ko se bližate križišču, Soundscape imenuje vsako cesto, ki vodi iz njega. Slišite, katera cesta gre levo, katera se nadaljuje naravnost in katera gre desno.</string>
-    <string name="help_text_automatic_callouts_when_2">Odprite meni in izberite *Nastavitve*, nato *Upravljanje zvočnih obvestil*. *Raven podrobnosti obvestil* ima štiri ravni.\n\n*Podrobno* oznanja vse v bližini.\n\n*Poenostavljeno* izpusti manjše poti in servisne ceste ter se manj ponavlja.\n\n*Osnovno* oznanja samo ulice, križišča in znamenitosti.\n\n*Brez zvoka* ne daje samodejnih zvočnih obvestil. Svetilniki, poti in gumbi na domačem zaslonu delujejo še naprej.</string>
+    <string name="help_text_automatic_callouts_when_2">Odprite meni in izberite *Nastavitve*, nato *Upravljanje zvočnih obvestil*. *Raven podrobnosti obvestil* ima štiri ravni.\n\n*Podrobno* oznanja vse v bližini.\n\n*Poenostavljeno* izpusti manjše poti in dovozne ceste ter se manj ponavlja.\n\n*Osnovno* oznanja samo ulice, križišča in znamenitosti.\n\n*Brez zvoka* ne daje samodejnih zvočnih obvestil. Svetilniki, poti in gumbi na domačem zaslonu delujejo še naprej.</string>
     <string name="help_text_automatic_callouts_when_3">*Upravljanje zvočnih obvestil* ima še dve nastavitvi. *Ulice in križišča* vklopi ali izklopi obvestila o ulicah in križiščih. *Kraji za oznanjanje* določa, katere vrste krajev slišite, na primer *Javni prevoz* ali *Hrana in pijača*. Vaše oznake so vedno oznanjene.</string>
-    <string name="help_text_automatic_callouts_how_1">Pritisnite *nazaj* na upravljalniku slušalk. Vsak pritisk gre eno raven tišje: *Podrobno*, *Poenostavljeno*, *Osnovno*, nato *Brez zvoka*. Še en pritisk se vrne na *Podrobno*. Glejte stran pomoči *Uporaba kontrolnikov predstavnosti*.</string>
+    <string name="help_text_automatic_callouts_how_1">Pritisnite *nazaj* na upravljalniku slušalk. Vsak pritisk gre eno raven tišje: *Podrobno*, *Poenostavljeno*, *Osnovno*, nato *Brez zvoka*. Še en pritisk se vrne na *Podrobno*. Glejte stran pomoči *Uporaba kontrolnikov za predstavnost*.</string>
     <string name="help_text_automatic_callouts_how_2">Izberite gumb *Spanje* na vrhu domačega zaslona. Soundscape preneha uporabljati vašo lokacijo in je tiho, dokler ne izberete *Prebudi zdaj*. Ali izberite *Prebudi ob odhodu* in Soundscape se prebudi, ko zapustite kraj, kjer ste.</string>
     <string name="help_text_automatic_callouts_vehicle">Soundscape zazna, ko se gibljete s hitrostjo vozila. Takrat preneha oznanjati križišča in trgovine v bližini, ker prehitro minejo. Namesto tega oznanja cesto, po kateri se peljete, znamenitosti, postajališča in postaje, reke in predore.</string>
     <string name="help_callouts_intersections_heading">Križišča</string>
@@ -1513,7 +1513,7 @@ Prosimo, da nam še naprej sporočate vse težave, ne glede na to, kako majhne s
     <string name="faq_when_to_use_soundscape_answer">Soundscape uporabljajte vedno, ko ste zunaj. Deluje v ozadju in vam pove, na katerih ulicah ste in mimo katerih krajev greste. Pomaga lahko tudi pri eni sami nalogi, na primer pri spremljanju kraja, proti kateremu hodite.</string>
     <string name="faq_section_getting_the_best_experience">Svetilniki in zvočna obvestila</string>
     <string name="faq_how_to_use_beacon_question">Kako čim bolje izkoristiti svetilnik?</string>
-    <string name="faq_how_to_use_beacon_answer">Svetilnik si predstavljajte kot svetilnik za svoja ušesa. Pokaže, kje je kraj v zračni črti, ne pa poti do njega. Še vedno sami izbirate, kako boste obšli stavbe in prečkali ceste.\n\nSvetilnik spremeni zvok, ko gledate proti kraju. Ta zvok najdete tako, da držite telefon vodoravno in se počasi obračate.\n\nČe večino poti poznate, svetilnik utišajte in ga odtišajte, ko boste blizu.</string>
+    <string name="faq_how_to_use_beacon_answer">Zvočni svetilnik je kot pravi svetilnik na obali, le da je za vaša ušesa. Pokaže, kje je kraj v zračni črti, ne pa poti do njega. Še vedno sami izbirate, kako boste obšli stavbe in prečkali ceste.\n\nSvetilnik spremeni zvok, ko gledate proti kraju. Ta zvok najdete tako, da držite telefon vodoravno in se počasi obračate.\n\nČe večino poti poznate, svetilnik utišajte in ga odtišajte, ko boste blizu.</string>
     <string name="faq_why_does_beacon_disappear_question">Zakaj svetilnik zveni drugače, ko neham hoditi?</string>
     <string name="faq_why_does_beacon_disappear_answer">Ko je telefon v žepu ali torbi, Soundscape iz vaše smeri gibanja ugotovi, v katero smer gledate. Ko se ustavite, tega ne more več ugotoviti, zato svetilnik zveni, kot da je kraj za vami. Začnite spet hoditi ali usmerite zgornji rob telefona v smer, v katero gledate. Če je telefon zaklenjen ali Soundscape ni na zaslonu, držite telefon tudi vodoravno.</string>
     <string name="faq_beacon_on_address_question">Ali lahko nastavim svetilnik na naslov, na primer na svoj dom?</string>
@@ -1652,7 +1652,7 @@ Prosimo, da nam še naprej sporočate vse težave, ne glede na to, kako majhne s
     <string name="offline_map_type_country">Celotna država</string>
     <string name="offline_map_storage_title">Shramba zemljevidov brez povezave</string>
     <string name="offline_map_storage_description">Zemljevide lahko prenesete in shranite na telefon, da Soundscape deluje brez internetne povezave. Privzeto se zemljevidi shranijo v zunanjo shrambo telefona, tukaj pa lahko izberete drugo mesto.</string>
-    <string name="offline_map_wifi_only">Za prenos zemljevidov uporabljaj samo WiFi</string>
+    <string name="offline_map_wifi_only">Za prenos zemljevidov uporabljaj samo Wi-Fi</string>
     <string name="offline_map_download_complete">Prenos dokončan</string>
     <string name="offline_map_download_cancelled">Prenos preklican</string>
     <string name="offline_map_download_error">Napaka pri prenosu</string>
@@ -1693,7 +1693,7 @@ Prosimo, da nam še naprej sporočate vse težave, ne glede na to, kako majhne s
     <string name="action_beacon_stopped">Svetilnik zaustavljen</string>
     <string name="action_no_such_route">Ne najdem poti z imenom %1$s</string>
     <string name="action_no_such_marker">Ne najdem oznake z imenom %1$s</string>
-    <string name="action_item_not_found">To ni več shranjeno v Soundscapu</string>
+    <string name="action_item_not_found">To ni več shranjeno v aplikaciji Soundscape</string>
     <string name="action_no_markers_saved">Ni shranjenih oznak</string>
     <string name="action_no_location">Soundscape še ne pozna vaše lokacije</string>
     <string name="action_no_map_data">Soundscape še nalaga zemljevid vašega območja</string>
@@ -1752,14 +1752,14 @@ Prosimo, da nam še naprej sporočate vse težave, ne glede na to, kako majhne s
     <string name="markers_sort_action_distance_ascending">razvrščanje po razdalji, najprej najbližje</string>
     <string name="markers_sort_action_distance_descending">razvrščanje po razdalji, najprej najbolj oddaljene</string>
     <string name="callouts_verbosity">Raven podrobnosti obvestil</string>
-    <string name="callouts_verbosity_description">Raven podrobnosti obvestil določa, koliko vam Soundscape pove med hojo ali vožnjo. Način Podrobno oznani vse v bližini. Način Poenostavljeno izpusti manjše poti in dovozne ceste ter se redkeje ponavlja. Način Osnovno oznani samo ulice, križišča in znamenitosti, med vožnjo z avtomobilom ali avtobusom pa samo glavne in oštevilčene ceste, brez avtobusnih postajališč. Način Brez zvoka ne poda nobenih samodejnih obvestil, ostanejo pa svetilniki, poti in gumbi na začetnem zaslonu.</string>
+    <string name="callouts_verbosity_description">Raven podrobnosti obvestil določa, koliko vam Soundscape pove med hojo ali vožnjo. Način Podrobno oznani vse v bližini. Način Poenostavljeno izpusti manjše poti in dovozne ceste ter se redkeje ponavlja. Način Osnovno oznani samo ulice, križišča in znamenitosti, med vožnjo z avtomobilom ali avtobusom pa samo glavne in oštevilčene ceste, brez avtobusnih postajališč. Način Brez zvoka ne poda nobenih samodejnih obvestil, ostanejo pa svetilniki, poti in gumbi na domačem zaslonu.</string>
     <string name="callouts_verbosity_level_silent">Brez zvoka</string>
     <string name="callouts_verbosity_level_quiet">Osnovno</string>
     <string name="callouts_verbosity_level_balanced">Poenostavljeno</string>
     <string name="callouts_verbosity_level_detailed">Podrobno</string>
     <string name="callouts_verbosity_set">Raven podrobnosti obvestil: %1$s</string>
     <string name="callouts_streets_and_junctions">Ulice in križišča</string>
-    <string name="callouts_streets_and_junctions_description">Križišča pred vami in cesta, po kateri hodite</string>
+    <string name="callouts_streets_and_junctions_description">Križišča pred vami in cesta, po kateri greste</string>
     <string name="callouts_places_to_call_out">Kraji za oznanjanje</string>
     <string name="callouts_places_to_call_out_description">Katere vrste krajev se oznanijo, ko greste mimo njih. Označite jih poljubno veliko ali označite Vse oziroma Brez krajev. Vaše oznake se vedno oznanijo.</string>
     <string name="callouts_places_everything">Vse</string>

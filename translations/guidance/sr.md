@@ -98,3 +98,23 @@ Also changed the same day:
 **2026-11-27 — unnamed train/tram line (C30), left for a speaker.** `directions_generic_train` / `directions_generic_tram` still name the vehicle: «На %1$s» needs the locative («прузи») and «дуж %1$s» the genitive («пруге»), so no one word fits; a template needs rewording.
 
 **2026-12-07 — full review (1697 units), no speaker involved.** 33 fixes in `9d66343c4`: junction callouts in the genitive after «код»; iOS app names «Подешавања»/«Пречице» → English Settings/Shortcuts (iOS has no Serbian); Android voice setting «Излаз за претварање текста у говор»; beacon style «Капљица» → «Пад» (asked in Q8); «тачке од интереса» made consistent; labels after «у» introduced with «одељку»/«екран» (C28); place types that shared a word split (gambling, scuba diving, lifeguard post, transformer tower, water point, confectionery); shop names given a shop word; «Игроница» → «Играоница»; weir «Преливна брана»; bracketed gloss dropped from Kent carriage gap.
+
+**2026-12-28 — `osm_track` stays «Стаза» (Dave's decision), no speaker involved.** The app speaks it for unnamed farm and forest tracks (`highway=track`), alone or in phrases like "Track to Moor Road". «Земљани пут» was tried the same day and undone: Dave wants this word replaced only where it is misleading. It is the same word as Path, which is accepted.
+
+**2026-12-28 — full review, no speaker involved.** All 1759 units read by `/translation-review`; 70 flagged, 69 applied. All word choices are AI, `unconfirmed`. Most serious:
+- The Places Nearby hint «и још тога» had a word missing → «и још много тога»; the grocery hint and filter said only "shops" → «намирнице».
+- `directions_transit_stop_with_landmark` «за» read as "intended for" → «близу».
+- `directions_ahead_road*` «Напред» is the command "forward!" (C11) → «Испред вас».
+- Bus and tram stops were stations («станица») in the tour, the hint and `osm_tram_stop*` → «стајалиште».
+- iOS steps named the Settings app «Подешавања» → «Settings», since iOS has no Serbian.
+- `voice_cmd_list_*` «Прикажи» (show) → «Наброј», because the list is read aloud.
+- Help on holding the phone flat: «водоравно» can mean landscape → «водоравно, екраном нагоре».
+- `osm_entrance_with_destination` and `osm_entrance_named_with_destination` ran the place name and the entrance together → a comma between them.
+- `osm_barn` was a stable → «Амбар»; `osm_shelter` was a hiding place → «Надстрешница»; `osm_spending_area` was a shopping zone; `osm_busway` was a bus lane; `osm_pylon` «Пилон» → «Далеководни стуб»; `osm_sinkhole` «Понор» → «Вртача».
+
+Words made consistent: «офлајн/онлајн», note «белешка», «Почетни екран», «Управљање медијима», speech recognition «препознавање говора», service road «приступни пут», closing quote “. «чвора» is lower case because it only follows «код». Headphone buttons are now Serbian in the help: *претходно*, *следеће*, *пусти/паузирај* (were English). Also changed: `callouts_streets_and_junctions_description` (now covers vehicles), "four quadrants" → «смера», `faq_why_not_every_business_question`, `osm_block`, `osm_water`, `osm_observatory` «Звездарница», `osm_amusement_arcade`, `osm_art`, `osm_unmanaged_crossing`, `osm_health_food`, and running track, climbing, paragliding, ferry terminal, estate agent and electronics names that differed for the same English.
+
+Left for a speaker:
+- `menu_audio_tutorial` «Вођени водич» is a tautology ("guided guide"), as in Croatian. «Вођено упутство»? It is also quoted in the help and the tour.
+
+**2026-12-28 — changes from the full review undone after checking the map data, no speaker involved.** `osm_paddle_tennis` is «Падел тенис» again. The English note says padel, and in OpenStreetMap most courts tagged `sport=paddle_tennis` are padel courts: about 91% of the 1,180 are outside the US and Canada, where real paddle tennis is rare. Don't change it to paddle tennis. `osm_mast` is «Стуб» again. «Антенски стуб» was too narrow: in OpenStreetMap about 60% of masts are for communications, but 30% carry lights.

@@ -200,7 +200,7 @@
     <string name="callouts_audio_beacon_distance">ਬੀਕਨ ਇਸ ਵੇਲੇ %1$s ਦੂਰ ਹੈ</string>
     <string name="callouts_no_beacon_active">ਕੋਈ ਬੀਕਨ ਚਾਲੂ ਨਹੀਂ ਹੈ</string>
     <string name="callouts_verbosity">ਘੋਸ਼ਣਾ ਦਾ ਵੇਰਵਾ</string>
-    <string name="callouts_verbosity_description">ਘੋਸ਼ਣਾ ਦਾ ਵੇਰਵਾ ਤੈਅ ਕਰਦਾ ਹੈ ਕਿ ਤੁਰਦੇ ਜਾਂ ਸਫ਼ਰ ਕਰਦੇ ਸਮੇਂ Soundscape ਤੁਹਾਨੂੰ ਕਿੰਨਾ ਕੁਝ ਦੱਸੇ। ਵਿਸਤ੍ਰਿਤ ਮੋਡ ਨੇੜੇ ਦੀ ਹਰ ਚੀਜ਼ ਦੀ ਘੋਸ਼ਣਾ ਕਰਦਾ ਹੈ। ਸਰਲ ਮੋਡ ਛੋਟੇ ਰਸਤਿਆਂ ਅਤੇ ਸਰਵਿਸ ਸੜਕਾਂ ਨੂੰ ਛੱਡ ਦਿੰਦਾ ਹੈ, ਅਤੇ ਘੱਟ ਦੁਹਰਾਉਂਦਾ ਹੈ। ਜ਼ਰੂਰੀ ਮੋਡ ਸਿਰਫ਼ ਸੜਕਾਂ, ਚੌਂਕਾਂ ਅਤੇ ਲੈਂਡਮਾਰਕਾਂ ਦੀ ਘੋਸ਼ਣਾ ਕਰਦਾ ਹੈ, ਅਤੇ ਕਾਰ ਜਾਂ ਬੱਸ ਵਿੱਚ ਸਫ਼ਰ ਕਰਦੇ ਸਮੇਂ ਸਿਰਫ਼ ਮੁੱਖ ਅਤੇ ਨੰਬਰ ਵਾਲੀਆਂ ਸੜਕਾਂ ਦੀ, ਬੱਸ ਸਟਾਪਾਂ ਤੋਂ ਬਿਨਾਂ। ਚੁੱਪ ਮੋਡ ਕੋਈ ਆਪਣੇ-ਆਪ ਘੋਸ਼ਣਾ ਨਹੀਂ ਕਰਦਾ, ਪਰ ਬੀਕਨ, ਰੂਟ ਅਤੇ ਹੋਮ ਸਕ੍ਰੀਨ ਦੇ ਬਟਨ ਕੰਮ ਕਰਦੇ ਰਹਿੰਦੇ ਹਨ।</string>
+    <string name="callouts_verbosity_description">ਘੋਸ਼ਣਾ ਦਾ ਵੇਰਵਾ ਤੈਅ ਕਰਦਾ ਹੈ ਕਿ ਤੁਰਦੇ ਜਾਂ ਸਫ਼ਰ ਕਰਦੇ ਸਮੇਂ Soundscape ਤੁਹਾਨੂੰ ਕਿੰਨਾ ਕੁਝ ਦੱਸੇ। ਵਿਸਤ੍ਰਿਤ ਮੋਡ ਨੇੜੇ ਦੀ ਹਰ ਚੀਜ਼ ਦੀ ਘੋਸ਼ਣਾ ਕਰਦਾ ਹੈ। ਸਰਲ ਮੋਡ ਛੋਟੇ ਰਸਤਿਆਂ ਅਤੇ ਸਰਵਿਸ ਰੋਡਾਂ ਨੂੰ ਛੱਡ ਦਿੰਦਾ ਹੈ, ਅਤੇ ਘੱਟ ਦੁਹਰਾਉਂਦਾ ਹੈ। ਜ਼ਰੂਰੀ ਮੋਡ ਸਿਰਫ਼ ਸੜਕਾਂ, ਚੌਂਕਾਂ ਅਤੇ ਲੈਂਡਮਾਰਕਾਂ ਦੀ ਘੋਸ਼ਣਾ ਕਰਦਾ ਹੈ, ਅਤੇ ਕਾਰ ਜਾਂ ਬੱਸ ਵਿੱਚ ਸਫ਼ਰ ਕਰਦੇ ਸਮੇਂ ਸਿਰਫ਼ ਮੁੱਖ ਅਤੇ ਨੰਬਰ ਵਾਲੀਆਂ ਸੜਕਾਂ ਦੀ, ਬੱਸ ਸਟਾਪਾਂ ਤੋਂ ਬਿਨਾਂ। ਚੁੱਪ ਮੋਡ ਕੋਈ ਆਪਣੇ-ਆਪ ਘੋਸ਼ਣਾ ਨਹੀਂ ਕਰਦਾ, ਪਰ ਬੀਕਨ, ਰੂਟ ਅਤੇ ਹੋਮ ਸਕ੍ਰੀਨ ਦੇ ਬਟਨ ਕੰਮ ਕਰਦੇ ਰਹਿੰਦੇ ਹਨ।</string>
     <string name="callouts_verbosity_level_silent">ਚੁੱਪ</string>
     <string name="callouts_verbosity_level_quiet">ਜ਼ਰੂਰੀ</string>
     <string name="callouts_verbosity_level_balanced">ਸਰਲ</string>
@@ -241,7 +241,7 @@
     <string name="directions_transit_stop_street_locality">%1$s, %2$s</string>
     <string name="directions_transit_stop_street_locality_bound">%1$s, %2$s %3$s</string>
     <string name="directions_transit_stop_common_name_bound">%1$s %2$s</string>
-    <string name="directions_transit_stop_with_landmark">%1$s, %2$s ਲਈ</string>
+    <string name="directions_transit_stop_with_landmark">%1$s, %2$s ਦੇ ਨੇੜੇ</string>
     <string name="directions_name_goes_left">%1$s, ਖੱਬੇ ਪਾਸੇ ਜਾਂਦੀ ਹੈ</string>
     <string name="directions_name_goes_right">%1$s, ਸੱਜੇ ਪਾਸੇ ਜਾਂਦੀ ਹੈ</string>
     <string name="directions_name_continues_ahead">%1$s, ਅੱਗੇ ਜਾਰੀ ਰਹਿੰਦੀ ਹੈ</string>
@@ -628,7 +628,7 @@
     <string name="first_launch_permissions_required_for_voice_control">ਇਹ ਇਜਾਜ਼ਤ ਚੋਣਵੀਂ ਹੈ, ਪਰ ਜੇ ਤੁਸੀਂ ਐਪ ਨੂੰ ਆਵਾਜ਼ੀ ਹੁਕਮਾਂ ਨਾਲ ਕੰਟਰੋਲ ਕਰਨਾ ਚਾਹੁੰਦੇ ਹੋ ਤਾਂ ਲੋੜੀਂਦੀ ਹੈ</string>
     <string name="first_launch_permissions_physical_activity">ਸਰੀਰਕ ਗਤੀਵਿਧੀ</string>
     <string name="first_launch_permissions_physical_activity_disclosure">ਲੋੜੀਂਦੀ। Soundscape ਇਹ ਜਾਣਨ ਲਈ ਤੁਹਾਡੇ ਫ਼ੋਨ ਦੇ ਸਟੈਪ ਕਾਊਂਟਰ ਦੀ ਵਰਤੋਂ ਕਰਦਾ ਹੈ ਕਿ ਤੁਸੀਂ ਕਦੋਂ ਤੁਰ ਰਹੇ ਹੋ, ਜਿਵੇਂ ਜਦੋਂ ਤੁਸੀਂ ਕਿਸੇ ਵਾਹਨ ਤੋਂ ਉਤਰੇ ਹੋ ਜਾਂ ਰੁਕ ਗਏ ਹੋ। ਤੁਹਾਡੇ ਕਦਮਾਂ ਦਾ ਡਾਟਾ ਤੁਹਾਡੇ ਫ਼ੋਨ ’ਤੇ ਹੀ ਰਹਿੰਦਾ ਹੈ।</string>
-    <string name="battery_optimization_title">ਪਿਛੋਕੜ ਵਿੱਚ ਬੈਟਰੀ ਦੀ ਵਰਤੋਂ</string>
+    <string name="battery_optimization_title">ਬੈਕਗ੍ਰਾਊਂਡ ਵਿੱਚ ਬੈਟਰੀ ਦੀ ਵਰਤੋਂ</string>
     <string name="battery_optimization_message">ਫ਼ੋਨ ਲਾਕ ਹੋਣ 'ਤੇ ਵੀ ਆਵਾਜ਼ੀ ਨੈਵੀਗੇਸ਼ਨ ਦਿੰਦੇ ਰਹਿਣ ਲਈ Soundscape ਨੂੰ ਬੈਟਰੀ ਦੀ ਬਿਨਾਂ ਰੋਕ ਵਰਤੋਂ ਦੀ ਲੋੜ ਹੈ। ਕਿਰਪਾ ਕਰਕੇ ਅਗਲੇ ਡਾਇਲਾਗ ਵਿੱਚ ਬੈਟਰੀ ਦੀ ਬਿਨਾਂ ਰੋਕ ਵਰਤੋਂ ਦੀ ਇਜਾਜ਼ਤ ਦਿਓ। ਜੇ ਤੁਸੀਂ Soundscape ਬੰਦ ਕਰਦੇ ਹੋ, ਤਾਂ ਸਾਰੀਆਂ ਸੇਵਾਵਾਂ ਰੁਕ ਜਾਣਗੀਆਂ ਅਤੇ ਐਪ ਬੈਟਰੀ ਨਹੀਂ ਵਰਤੇਗੀ।</string>
     <string name="notification_text">Soundscape ਦੀ ਟਿਕਾਣਾ ਸੇਵਾ ਫ਼ੋਨ ਲਾਕ ਹੋਣ 'ਤੇ ਵੀ ਚੱਲਦੀ ਹੈ।</string>
     <string name="cancel_search_contentDescription">ਖੋਜ ਰੱਦ ਕਰੋ</string>
@@ -783,9 +783,9 @@
 
 ਜੇ ਤੁਸੀਂ ਹੁਣ ਬੀਟਾ ਵਿੱਚ ਹਿੱਸਾ ਨਹੀਂ ਲੈਣਾ ਚਾਹੁੰਦੇ, ਤਾਂ Play Store ’ਤੇ Soundscape ਦੇ ਪੰਨੇ ’ਤੇ ਜਾਓ, ਉੱਥੇ ਤੁਹਾਨੂੰ ਹਿੱਸੇਦਾਰੀ ਬੰਦ ਕਰਨ ਦਾ ਵਿਕਲਪ ਮਿਲੇਗਾ।
 
-ਹੇਠਾਂ ਦਿੱਤੇ ‘ਪੂਰੇ ਰਿਲੀਜ਼ ਨੋਟ’ ਬਟਨ ’ਤੇ ਟੈਪ ਕਰਨ ਨਾਲ ਪੂਰੇ ਰਿਲੀਜ਼ ਨੋਟਾਂ ਵਾਲਾ ਵੈੱਬ ਪੰਨਾ ਖੁੱਲ੍ਹ ਜਾਵੇਗਾ। ਇਹ ਜ਼ਰੂਰ ਪੜ੍ਹਨ ਯੋਗ ਹਨ, ਕਿਉਂਕਿ ਇਨ੍ਹਾਂ ਵਿੱਚ ਬਹੁਤ ਸਾਰੀਆਂ ਨਵੀਆਂ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਹਨ।
+ਹੇਠਾਂ ਦਿੱਤੇ ‘ਪੂਰੇ ਰਿਲੀਜ਼ ਨੋਟ’ ਬਟਨ ’ਤੇ ਟੈਪ ਕਰਨ ਨਾਲ ਪੂਰੇ ਰਿਲੀਜ਼ ਨੋਟਾਂ ਵਾਲਾ ਵੈੱਬ ਪੰਨਾ ਖੁੱਲ੍ਹ ਜਾਵੇਗਾ। ਇਹ ਜ਼ਰੂਰ ਪੜ੍ਹਨ ਯੋਗ ਹਨ, ਕਿਉਂਕਿ ਇਨ੍ਹਾਂ ਵਿੱਚ ਬਹੁਤ ਸਾਰੀਆਂ ਨਵੀਆਂ ਸਹੂਲਤਾਂ ਹਨ।
 
-ਕੁਝ ਨਵੀਆਂ ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਉਸ ਵਾਧੂ ਜਾਣਕਾਰੀ ਦੀ ਵਰਤੋਂ ਕਰਦੀਆਂ ਹਨ ਜੋ ਅਸੀਂ ਨਕਸ਼ਿਆਂ ਵਿੱਚ ਜੋੜੀ ਹੈ। ਜੇ ਤੁਸੀਂ ਕੋਈ ਆਫ਼ਲਾਈਨ ਨਕਸ਼ੇ ਡਾਊਨਲੋਡ ਕੀਤੇ ਹਨ, ਤਾਂ ਮੁੱਖ ਮੀਨੂ ਵਿੱਚ ‘ਆਫ਼ਲਾਈਨ ਨਕਸ਼ੇ’ ਖੋਲ੍ਹੋ ਅਤੇ ਹਰ ਉਹ ਨਕਸ਼ਾ ਅੱਪਡੇਟ ਕਰੋ ਜੋ ਅਜਿਹਾ ਕਰਨ ਲਈ ਕਹਿੰਦਾ ਹੈ।
+ਕੁਝ ਨਵੀਆਂ ਸਹੂਲਤਾਂ ਉਸ ਵਾਧੂ ਜਾਣਕਾਰੀ ਦੀ ਵਰਤੋਂ ਕਰਦੀਆਂ ਹਨ ਜੋ ਅਸੀਂ ਨਕਸ਼ਿਆਂ ਵਿੱਚ ਜੋੜੀ ਹੈ। ਜੇ ਤੁਸੀਂ ਕੋਈ ਆਫ਼ਲਾਈਨ ਨਕਸ਼ੇ ਡਾਊਨਲੋਡ ਕੀਤੇ ਹਨ, ਤਾਂ ਮੁੱਖ ਮੀਨੂ ਵਿੱਚ ‘ਆਫ਼ਲਾਈਨ ਨਕਸ਼ੇ’ ਖੋਲ੍ਹੋ ਅਤੇ ਹਰ ਉਹ ਨਕਸ਼ਾ ਅੱਪਡੇਟ ਕਰੋ ਜੋ ਅਜਿਹਾ ਕਰਨ ਲਈ ਕਹਿੰਦਾ ਹੈ।
 
 ਅਸੀਂ ਹਮੇਸ਼ਾ ਆਪਣੇ ਅਨੁਵਾਦਾਂ ਨੂੰ ਬਿਹਤਰ ਬਣਾਉਣ ਦੀ ਕੋਸ਼ਿਸ਼ ਕਰਦੇ ਹਾਂ, ਅਤੇ ਰਿਲੀਜ਼ ਨੋਟਾਂ ਵਾਲੀ ਉਸੇ ਵੈੱਬਸਾਈਟ ’ਤੇ ਇੱਕ ਪੰਨਾ ਹੈ ਜੋ ਦੱਸਦਾ ਹੈ ਕਿ ਤੁਸੀਂ ਕਿਵੇਂ ਮਦਦ ਕਰ ਸਕਦੇ ਹੋ। ਬਹੁਤ ਸਾਰੇ ਅਨੁਵਾਦ AI ਨਾਲ ਕੀਤੇ ਗਏ ਹਨ ਅਤੇ ਮਾਤ-ਭਾਸ਼ਾ ਬੋਲਣ ਵਾਲਿਆਂ ਦੀ ਮਦਦ ਨਾਲ ਇਨ੍ਹਾਂ ਨੂੰ ਜ਼ਰੂਰ ਬਿਹਤਰ ਬਣਾਇਆ ਜਾ ਸਕਦਾ ਹੈ।
 
@@ -822,7 +822,7 @@
     <string name="osm_pitch_rugby">ਰਗਬੀ ਮੈਦਾਨ</string>
     <string name="osm_pitch_field_hockey">ਫ਼ੀਲਡ ਹਾਕੀ ਮੈਦਾਨ</string>
     <string name="osm_pitch_golf">ਗੋਲਫ਼ ਪਟਿੰਗ ਗ੍ਰੀਨ</string>
-    <string name="osm_pitch_bowls">ਲਾਨ ਬਾਊਲਜ਼ ਮੈਦਾਨ</string>
+    <string name="osm_pitch_bowls">ਲਾਅਨ ਬਾਊਲਜ਼ ਮੈਦਾਨ</string>
     <string name="osm_pitch_tennis">ਟੈਨਿਸ ਕੋਰਟ</string>
     <string name="osm_pitch_basketball">ਬਾਸਕਟਬਾਲ ਕੋਰਟ</string>
     <string name="osm_pitch_multi">ਬਹੁ-ਮੰਤਵੀ ਕੋਰਟ</string>
@@ -947,7 +947,7 @@
     <string name="osm_survey_point">ਸਰਵੇਖਣ ਬਿੰਦੂ</string>
     <string name="osm_snow_net">ਬਰਫ਼ ਰੋਕ ਜਾਲ</string>
     <string name="osm_silo">ਸਾਇਲੋ</string>
-    <string name="osm_mast">ਮਸਤੂਲ</string>
+    <string name="osm_mast">ਐਂਟੀਨਾ ਟਾਵਰ</string>
     <string name="osm_bird_hide">ਪੰਛੀ ਦੇਖਣ ਦੀ ਓਟ</string>
     <string name="osm_transformer_tower">ਟ੍ਰਾਂਸਫ਼ਾਰਮਰ ਟਾਵਰ</string>
     <string name="osm_generic_object">ਆਮ ਵਸਤੂ</string>
@@ -999,7 +999,7 @@
     <string name="osm_vacuum_cleaner">ਵੈਕਿਊਮ ਕਲੀਨਰ ਦੀ ਦੁਕਾਨ</string>
     <string name="osm_mobile_phone">ਮੋਬਾਈਲ ਫ਼ੋਨ ਦੀ ਦੁਕਾਨ</string>
     <string name="osm_carpet">ਕਾਲੀਨਾਂ ਦੀ ਦੁਕਾਨ</string>
-    <string name="osm_trade">ਵਪਾਰਕ ਸਮਾਨ ਦੀ ਦੁਕਾਨ</string>
+    <string name="osm_trade">ਉਸਾਰੀ ਸਮਾਨ ਦੀ ਦੁਕਾਨ</string>
     <string name="osm_garden_centre">ਗਾਰਡਨ ਸੈਂਟਰ</string>
     <string name="osm_florist">ਫੁੱਲਾਂ ਦੀ ਦੁਕਾਨ</string>
     <string name="osm_fireplace">ਅੰਗੀਠੀ</string>
@@ -1041,7 +1041,7 @@
     <string name="osm_language_school">ਭਾਸ਼ਾ ਸਕੂਲ</string>
     <string name="osm_public_bookcase">ਜਨਤਕ ਕਿਤਾਬਾਂ ਦੀ ਅਲਮਾਰੀ</string>
     <string name="osm_biergarten">ਬੀਅਰ ਗਾਰਡਨ</string>
-    <string name="osm_running">ਦੌੜ ਟਰੈਕ</string>
+    <string name="osm_running">ਦੌੜਨ ਵਾਲਾ ਟਰੈਕ</string>
     <string name="osm_glaziery">ਸ਼ੀਸ਼ੇ ਦੀ ਦੁਕਾਨ</string>
     <string name="osm_garages">ਗੈਰਾਜ</string>
     <string name="osm_retail">ਪ੍ਰਚੂਨ ਦੁਕਾਨ</string>
@@ -1056,7 +1056,7 @@
     <string name="osm_cricket">ਕ੍ਰਿਕਟ</string>
     <string name="osm_cockfighting">ਮੁਰਗਿਆਂ ਦੀ ਲੜਾਈ</string>
     <string name="osm_boxing">ਮੁੱਕੇਬਾਜ਼ੀ</string>
-    <string name="osm_bmx">BMX</string>
+    <string name="osm_bmx">ਬੀਐੱਮਐਕਸ</string>
     <string name="osm_billiards">ਬਿਲੀਅਰਡਸ</string>
     <string name="osm_toys">ਖਿਡੌਣਿਆਂ ਦੀ ਦੁਕਾਨ</string>
     <string name="osm_pyrotechnics">ਆਤਿਸ਼ਬਾਜ਼ੀ ਦੀ ਦੁਕਾਨ</string>
@@ -1085,7 +1085,7 @@
     <string name="osm_curling">ਕਰਲਿੰਗ</string>
     <string name="osm_cricket_nets">ਕ੍ਰਿਕਟ ਨੈੱਟ</string>
     <string name="osm_cliff_diving">ਚੱਟਾਨ ਤੋਂ ਗੋਤਾਖੋਰੀ</string>
-    <string name="osm_boules">ਬੂਲ</string>
+    <string name="osm_boules">ਪੇਤਾਂਕ</string>
     <string name="osm_bobsleigh">ਬੌਬਸਲੇ</string>
     <string name="osm_baseball">ਬੇਸਬਾਲ</string>
     <string name="osm_aikido">ਆਈਕੀਡੋ</string>
@@ -1175,7 +1175,7 @@
     <string name="osm_paddle_tennis">ਪੈਡਲ ਟੈਨਿਸ</string>
     <string name="osm_hockey">ਹਾਕੀ</string>
     <string name="osm_fencing">ਤਲਵਾਰਬਾਜ਼ੀ</string>
-    <string name="osm_bowls">ਲਾਅਨ ਬੋਲਜ਼</string>
+    <string name="osm_bowls">ਲਾਅਨ ਬਾਊਲਜ਼</string>
     <string name="osm_badminton">ਬੈਡਮਿੰਟਨ</string>
     <string name="osm_archery">ਤੀਰਅੰਦਾਜ਼ੀ</string>
     <string name="osm_american_football">ਅਮਰੀਕੀ ਫੁੱਟਬਾਲ</string>
@@ -1232,7 +1232,7 @@
     <string name="osm_cheese">ਪਨੀਰ ਦੀ ਦੁਕਾਨ</string>
     <string name="osm_bakery">ਬੇਕਰੀ</string>
     <string name="osm_telecommunication">ਦੂਰਸੰਚਾਰ ਦੀ ਦੁਕਾਨ</string>
-    <string name="osm_tax">ਟੈਕਸ ਦਫ਼ਤਰ</string>
+    <string name="osm_tax">ਟੈਕਸ ਸਲਾਹ ਦਫ਼ਤਰ</string>
     <string name="osm_real_estate_agent">ਪ੍ਰਾਪਰਟੀ ਡੀਲਰ</string>
     <string name="osm_notary">ਨੋਟਰੀ</string>
     <string name="osm_ngo">NGO ਦਫ਼ਤਰ</string>
@@ -1298,7 +1298,7 @@
     <string name="osm_games">ਗੇਮਾਂ ਦੀ ਦੁਕਾਨ</string>
     <string name="osm_tyres">ਟਾਇਰਾਂ ਦੀ ਦੁਕਾਨ</string>
     <string name="osm_sports">ਖੇਡ ਸਮਾਨ ਦੀ ਦੁਕਾਨ</string>
-    <string name="osm_outdoor">ਬਾਹਰੀ ਸਮਾਨ ਦੀ ਦੁਕਾਨ</string>
+    <string name="osm_outdoor">ਆਊਟਡੋਰ ਸਮਾਨ ਦੀ ਦੁਕਾਨ</string>
     <string name="osm_car">ਕਾਰ ਡੀਲਰ</string>
     <string name="osm_electronics">ਇਲੈਕਟ੍ਰਾਨਿਕਸ ਦੀ ਦੁਕਾਨ</string>
     <string name="osm_computer">ਕੰਪਿਊਟਰ ਦੀ ਦੁਕਾਨ</string>
@@ -1398,7 +1398,7 @@
     <string name="osm_government">ਸਰਕਾਰੀ ਦਫ਼ਤਰ</string>
     <string name="osm_forestry">ਜੰਗਲਾਤ</string>
     <string name="osm_estate_agent">ਪ੍ਰਾਪਰਟੀ ਏਜੰਟ</string>
-    <string name="osm_spring">ਚਸ਼ਮਾ</string>
+    <string name="osm_spring">ਕੁਦਰਤੀ ਚਸ਼ਮਾ</string>
     <string name="osm_golf_course">ਗੋਲਫ਼ ਕੋਰਸ</string>
     <string name="osm_ses_station">ਐਮਰਜੈਂਸੀ ਸੇਵਾ ਕੇਂਦਰ</string>
     <string name="osm_lifeguard_place">ਲਾਈਫ਼ਗਾਰਡ ਚੌਕੀ</string>
@@ -1542,7 +1542,7 @@
     <string name="osm_stadium">ਸਟੇਡੀਅਮ</string>
     <string name="osm_dam">ਡੈਮ</string>
     <string name="osm_dock">ਗੋਦੀ</string>
-    <string name="osm_geyser">ਗੀਜ਼ਰ</string>
+    <string name="osm_geyser">ਗਰਮ ਪਾਣੀ ਦਾ ਕੁਦਰਤੀ ਫੁਹਾਰਾ</string>
     <string name="osm_bay">ਖਾੜੀ</string>
     <string name="osm_barracks">ਬੈਰਕਾਂ</string>
     <string name="osm_windmill">ਪੌਣ ਚੱਕੀ</string>
@@ -1555,7 +1555,7 @@
     <string name="osm_ice_rink">ਆਈਸ ਰਿੰਕ</string>
     <string name="osm_manor">ਹਵੇਲੀ</string>
     <string name="osm_city_gate">ਸ਼ਹਿਰ ਦਾ ਦਰਵਾਜ਼ਾ</string>
-    <string name="osm_castle">ਮਹਿਲ ਕਿਲ੍ਹਾ</string>
+    <string name="osm_castle">ਕਿਲ੍ਹਾ</string>
     <string name="osm_aircraft">ਹਵਾਈ ਜਹਾਜ਼</string>
     <string name="osm_digester">ਸੀਵਰੇਜ ਡਾਈਜੈਸਟਰ</string>
     <string name="osm_sally_port">ਗੁਪਤ ਦਰਵਾਜ਼ਾ</string>
@@ -1741,7 +1741,7 @@
     <string name="action_no_map_data">Soundscape ਹਾਲੇ ਤੁਹਾਡੇ ਇਲਾਕੇ ਦਾ ਨਕਸ਼ਾ ਲੋਡ ਕਰ ਰਿਹਾ ਹੈ</string>
     <string name="action_no_route_active">ਕੋਈ ਰੂਟ ਨਹੀਂ ਚੱਲ ਰਿਹਾ</string>
     <string name="ios_permission_location_when_in_use">ਆਵਾਜ਼ੀ ਨੈਵੀਗੇਸ਼ਨ ਦੇਣ ਅਤੇ ਤੁਹਾਡੇ ਆਲੇ-ਦੁਆਲੇ ਦਾ ਵਰਣਨ ਕਰਨ ਲਈ Soundscape ਨੂੰ ਤੁਹਾਡੇ ਟਿਕਾਣੇ ਦੀ ਲੋੜ ਹੈ।</string>
-    <string name="ios_permission_location_always">ਐਪ ਪਿਛੋਕੜ ਵਿੱਚ ਹੋਣ 'ਤੇ ਵੀ ਆਵਾਜ਼ੀ ਨੈਵੀਗੇਸ਼ਨ ਦੇਣ ਲਈ Soundscape ਨੂੰ ਤੁਹਾਡੇ ਟਿਕਾਣੇ ਦੀ ਲੋੜ ਹੈ।</string>
+    <string name="ios_permission_location_always">ਐਪ ਬੈਕਗ੍ਰਾਊਂਡ ਵਿੱਚ ਹੋਣ 'ਤੇ ਵੀ ਆਵਾਜ਼ੀ ਨੈਵੀਗੇਸ਼ਨ ਦੇਣ ਲਈ Soundscape ਨੂੰ ਤੁਹਾਡੇ ਟਿਕਾਣੇ ਦੀ ਲੋੜ ਹੈ।</string>
     <string name="ios_permission_motion">Soundscape ਹਰਕਤ ਡਾਟਾ ਵਰਤ ਕੇ ਪਤਾ ਕਰਦਾ ਹੈ ਕਿ ਤੁਹਾਡਾ ਮੂੰਹ ਕਿਸ ਦਿਸ਼ਾ ਵੱਲ ਹੈ ਅਤੇ ਤੁਸੀਂ ਕਦੋਂ ਤੁਰ ਰਹੇ ਹੋ, ਅਤੇ ਘੋਸ਼ਣਾਵਾਂ ਨੂੰ ਤੁਹਾਡੇ ਆਲੇ-ਦੁਆਲੇ ਮੁਤਾਬਕ ਦਿਸ਼ਾ ਦਿੰਦਾ ਹੈ।</string>
     <string name="ios_permission_bluetooth">Soundscape ਸਿਰ ਦੀ ਟਰੈਕਿੰਗ ਵਾਲੇ ਹੈੱਡਫ਼ੋਨ ਅਤੇ ਹੋਰ ਆਡੀਓ ਡਿਵਾਈਸਾਂ ਲੱਭਣ ਅਤੇ ਉਨ੍ਹਾਂ ਨਾਲ ਜੁੜਨ ਲਈ ਬਲੂਟੁੱਥ ਵਰਤਦਾ ਹੈ।</string>
     <string name="siri_type_callout">ਘੋਸ਼ਣਾ</string>

@@ -72,7 +72,7 @@
     <string name="routes_action_created">Ruten er opprettet</string>
     <string name="routes_no_routes_title">Kom i gang med ruter</string>
     <string name="routes_no_routes_hint_1">Opprett en rute for deg selv eller for noen andre. Bruk knappen «Ny» øverst til høyre på skjermen, og legg deretter til et sett med markører som veipunkter for å bygge opp ruten.</string>
-    <string name="routes_no_routes_hint_2">Mens du går ruten din, kunngjør Soundscape hvert veipunkt når du kommer frem. Lydsignalet flytter seg deretter automatisk til neste veipunkt.</string>
+    <string name="routes_no_routes_hint_2">Mens du går ruten din, leser Soundscape opp hvert veipunkt når du kommer frem. Lydsignalet flytter seg deretter automatisk til neste veipunkt.</string>
     <string name="routes_sort_by_name">Sorter etter navn</string>
     <string name="routes_sort_by_distance">Sorter etter avstand</string>
     <string name="markers_title">Markører</string>
@@ -96,7 +96,7 @@
     <string name="search_button_markers_only_accessibility_hint">velge eller redigere lagrede markører</string>
     <string name="search_button_routes_accessibility_hint">velge, starte eller redigere lagrede ruter</string>
     <string name="search_button_nearby_accessibility_hint">utforske restauranter, holdeplasser og mer i nærheten</string>
-    <string name="search_button_current_location_accessibility_hint">forhåndsvise, merke eller dele din nåværende posisjon med en venn</string>
+    <string name="search_button_current_location_accessibility_hint">forhåndsvise, markere eller dele din nåværende posisjon med en venn</string>
     <string name="filter_all">Alle steder</string>
     <string name="filter_transit">Offentlig transport</string>
     <string name="filter_food_drink">Mat og drikke</string>
@@ -227,14 +227,14 @@
     <string name="help_basics_headphones">Stereohodetelefoner gir den tydeligste følelsen av retning. Soundscape fungerer også gjennom høyttaleren på telefonen.</string>
     <string name="help_basics_tutorial">Hvis du vil prøve hovedfunksjonene trinn for trinn, åpner du menyen og velger *Veiledet gjennomgang*.</string>
     <string name="settings_help_section_beacons_and_pois">Lydsignaler og meldinger</string>
-    <string name="settings_help_section_home_screen_buttons">Posisjons‑ og utforskningsknapper</string>
+    <string name="settings_help_section_home_screen_buttons">Posisjons- og utforskningsknapper</string>
     <string name="help_config_voices_content">Soundscape kan bruke alle stemmer som er installert på telefonen din. For å legge til stemmer åpner du telefonens innstillinger og finner *Tekst-til-tale-utdata*. For å velge en stemme i Soundscape åpner du menyen og velger *Innstillinger*, deretter *Lyd* og deretter *Stemmer*.</string>
     <string name="help_offline_page_title">Bruke Soundscape offline</string>
     <string name="help_offline_description">Soundscape laster vanligvis ned kartdata mens du beveger deg. Uten internettforbindelse går ikke det. Last ned et offlinekart før du reiser, så fortsetter alt å fungere.</string>
     <string name="help_offline_limitations_heading">Laste ned et offlinekart</string>
-    <string name="help_offline_limitations_description">1. Åpne menyen og velg *Offline-kart*.\n\n2. Velg et kart under *Offlinekart i nærheten*.\n\n3. Velg *Last ned offlinekart*.\n\nKart kan være store, så bruk Wi-Fi hvis du kan.</string>
-    <string name="help_offline_import_description">Hvis du ikke kan laste ned et offlinekart, kan noen som kan, sende deg kartfilen, for eksempel i en meldingsapp. For å installere det åpner du *Offline-kart*, velger *Importer offlinekart fra fil* og velger filen.</string>
-    <string name="help_offline_share_description">For å gi et nedlastet kart videre til noen andre åpner du *Offline-kart*, velger kartet og velger deretter *Del offlinekart*. Kartfiler er ofte for store for e-post, men kan sendes i mange meldingsapper eller direkte til en telefon i nærheten. På Android-telefoner lagrer *Lagre en kopi* filen der du velger, for eksempel på en USB-minnepinne.</string>
+    <string name="help_offline_limitations_description">1. Åpne menyen og velg *Offlinekart*.\n\n2. Velg et kart under *Offlinekart i nærheten*.\n\n3. Velg *Last ned offlinekart*.\n\nKart kan være store, så bruk Wi-Fi hvis du kan.</string>
+    <string name="help_offline_import_description">Hvis du ikke kan laste ned et offlinekart, kan noen som kan, sende deg kartfilen, for eksempel i en meldingsapp. For å installere det åpner du *Offlinekart*, velger *Importer offlinekart fra fil* og velger filen.</string>
+    <string name="help_offline_share_description">For å gi et nedlastet kart videre til noen andre åpner du *Offlinekart*, velger kartet og velger deretter *Del offlinekart*. Kartfiler er ofte for store for e-post, men kan sendes i mange meldingsapper eller direkte til en telefon i nærheten. På Android-telefoner lagrer *Lagre en kopi* filen der du velger, for eksempel på en USB-minnepinne.</string>
     <string name="help_offline_troubleshooting_heading">Uten offlinekart</string>
     <string name="help_offline_troubleshooting_description">Meldinger kan fortsatt fungere på steder du nylig har besøkt, fordi telefonen beholder noe kartdata en stund. Søk finner bare markørene dine. Alt blir som normalt når telefonen er på nett igjen.</string>
     <string name="help_orient_page_title">Rundt meg</string>
@@ -305,10 +305,10 @@
     <string name="help_text_buttons_direction">Hvis du står stille, peker du først toppen av telefonen i den retningen du er vendt. Hvis telefonen er låst, eller Soundscape ikke er på skjermen, holder du også telefonen flatt.</string>
     <string name="help_text_remote_control_what">Du kan styre Soundscape med medieknappene på hodetelefonene dine: *spill av/pause*, *neste* og *forrige*. Dette fungerer med kablede hodetelefoner og Bluetooth-hodetelefoner. Det fungerer også når Soundscape er i bakgrunnen eller telefonen er låst.\n\nIkke alle hodetelefoner har alle tre knappene.</string>
     <string name="help_text_remote_control_when">Knappene styrer bare Soundscape når ingen annen app spiller av lyd. Hvis du spiller musikk eller en podkast, styrer knappene den appen i stedet.</string>
-    <string name="help_text_remote_control_when_ios">Knappene styrer bare Soundscape når ingen annen app spiller av lyd. Hvis du spiller musikk eller en podkast, styrer knappene den appen i stedet.\n\nKnappene styrer heller ikke Soundscape mens *Blande lyd med andre apper* er slått på i *Innstillinger*.</string>
+    <string name="help_text_remote_control_when_ios">Knappene styrer bare Soundscape når ingen annen app spiller av lyd. Hvis du spiller musikk eller en podkast, styrer knappene den appen i stedet.\n\nKnappene styrer heller ikke Soundscape mens *Bland lyd med andre apper* er slått på i *Innstillinger*.</string>
     <string name="help_text_remote_control_modes">Knappene kan fungere på to måter: *Originalmodus* eller *Lydmeny*. For å velge åpner du menyen og velger *Innstillinger* og deretter *Mediekontroller*.</string>
     <string name="help_text_remote_control_original">*Spill av/pause* slår av lyden på lydsignalet. Trykk igjen for å høre lydsignalet.\n\n*Neste* flytter lydsignalet til neste veipunkt når du følger en rute. Ellers leser den opp *Rundt meg*.\n\n*Forrige* flytter lydsignalet til forrige veipunkt når du følger en rute. Ellers endrer den *Detaljnivå for meldinger*. Hvert trykk går ett nivå stillere: *Detaljert*, *Forenklet*, *Grunnleggende* og så *Lydløs*. Ett trykk til går tilbake til *Detaljert*. Soundscape sier navnet på det nye nivået.</string>
-    <string name="help_text_remote_control_audio_menu">Lydmenyen gir deg flere handlinger med de samme tre knappene. Soundscape leser hvert alternativ høyt.\n\n*Neste* går til neste alternativ. Etter det siste alternativet går den tilbake til det første.\n\n*Spill av/pause* velger alternativet du nettopp hørte.\n\n*Forrige* endrer *Detaljnivå for meldinger*, akkurat som i *Originalmodus*.\n\nMenyen starter med fire grupper: *Hør omgivelsene mine*, *Rutekontroll*, *Start rute* og *Start lydsignal*. Velg en gruppe for å høre handlingene i den. *Hør omgivelsene mine* og *Rutekontroll* slutter med *Toppmeny*, som tar deg tilbake til de fire gruppene.</string>
+    <string name="help_text_remote_control_audio_menu">Lydmenyen gir deg flere handlinger med de samme tre knappene. Soundscape leser hvert alternativ høyt.\n\n*Neste* går til neste alternativ. Etter det siste alternativet går den tilbake til det første.\n\n*Spill av/pause* velger alternativet du nettopp hørte.\n\n*Forrige* endrer *Detaljnivå for meldinger*, akkurat som i *Originalmodus*.\n\nMenyen starter med fire grupper: *Hør omgivelsene mine*, *Rutekontroll*, *Start rute* og *Start lydsignal*. Velg en gruppe for å høre handlingene i den. *Hør omgivelsene mine* og *Rutekontroll* slutter med *Hovedmeny*, som tar deg tilbake til de fire gruppene.</string>
     <string name="help_text_markers_content_1">En markør er et sted du har lagret. Det kan være et hvilket som helst sted som betyr noe for deg: hjemmet ditt, et busstopp, en inngang til en bygning eller et fotgjengerfelt.</string>
     <string name="help_text_markers_content_2">Soundscape leser opp markørene dine når du passerer dem. Du kan sette et lydsignal på en markør, legge den til i en rute eller høre de nærmeste med knappen *Markører i nærheten*.</string>
     <string name="help_text_creating_markers_content_1">1. Velg *Markører* på startskjermen, og velg deretter *Ny*.\n\n2. Velg *Nåværende posisjon*, eller et sted fra *Steder i nærheten*.\n\n3. Endre navnet hvis du vil, og legg til notater. Soundscape leser opp notatene sammen med markøren.\n\n4. Velg *Ferdig*.</string>
@@ -319,7 +319,7 @@
     <string name="help_text_routes_content_how_1">1. Velg *Ruter* på startskjermen, og velg deretter *Ny*.\n\n2. Gi ruten et navn. Du kan legge til en beskrivelse.\n\n3. Velg *Legg til veipunkter* og velg markører. Du kan også legge til den nåværende posisjonen din eller et sted i nærheten.\n\n4. Velg *Ferdig*.</string>
     <string name="help_text_routes_content_how_2">Velg ruten på skjermen *Ruter*, og velg deretter *Rediger rute*. Du kan legge til, fjerne og endre rekkefølgen på veipunkter, endre navnet og beskrivelsen, eller slette ruten.</string>
     <string name="help_text_routes_content_how_3">Velg ruten på skjermen *Ruter*, og velg deretter *Del*.</string>
-    <string name="help_text_routes_content_how_start">Velg ruten på skjermen *Ruter*, og velg deretter *Start rute*. For å følge den baklengs velger du *Start rute i revers*. På startskjermen flytter *Neste veipunkt* og *Forrige veipunkt* lydsignalet langs ruten. *Stopp rute* avslutter den.</string>
+    <string name="help_text_routes_content_how_start">Velg ruten på skjermen *Ruter*, og velg deretter *Start rute*. For å følge den baklengs velger du *Start rute i omvendt rekkefølge*. På startskjermen flytter *Neste veipunkt* og *Forrige veipunkt* lydsignalet langs ruten. *Stopp rute* avslutter den.</string>
     <string name="help_routes_create_heading">Opprette en rute</string>
     <string name="help_routes_follow_heading">Følge en rute</string>
     <string name="help_routes_edit_heading">Endre en rute</string>
@@ -343,7 +343,7 @@
     <string name="osm_merging_lane">Flettefelt</string>
     <string name="osm_office_building">Kontorbygg</string>
     <string name="osm_school_building">Skolebygg</string>
-    <string name="osm_covered_pavilion">Paviljong</string>
+    <string name="osm_covered_pavilion">Overbygd paviljong</string>
     <string name="osm_convenience_store">Nærbutikk</string>
     <string name="osm_building_entrance">Bygningsinngang</string>
     <string name="osm_assembly_point">Samlingspunkt</string>
@@ -440,12 +440,12 @@
     <string name="faq_why_does_beacon_disappear_answer">Når telefonen er i en lomme eller veske, regner Soundscape ut hvilken vei du er vendt, ut fra bevegelsesretningen din. Når du stopper, går ikke det lenger, så lydsignalet høres ut som om du var vendt bort fra stedet. Begynn å gå igjen, eller pek toppen av telefonen i den retningen du er vendt. Hvis telefonen er låst, eller Soundscape ikke er på skjermen, holder du også telefonen flatt.</string>
     <string name="faq_beacon_on_address_question">Kan jeg sette et lydsignal på en adresse, for eksempel hjemmet mitt?</string>
     <string name="faq_beacon_on_address_answer">Ja. Skriv adressen i søkefeltet på startskjermen og velg den i resultatene. Velg deretter *Start lydsignal*. For å beholde adressen til neste gang velger du *Lagre som markør*.</string>
-    <string name="faq_how_close_to_destination_question">Hva skjer når jeg kommer frem til målet?</string>
+    <string name="faq_how_close_to_destination_question">Hva skjer når jeg kommer frem til destinasjonen?</string>
     <string name="faq_how_close_to_destination_answer">Når du er omtrent 12 meter unna, sier Soundscape fra og fjerner lydsignalet. Telefonen kan ikke finne posisjonen din mer nøyaktig enn det, så bruk de andre ferdighetene dine de siste skrittene. For å høre lydsignalet igjen setter du det på nytt.</string>
     <string name="faq_road_names_question">Hvorfor hører jeg et veinavn to ganger i et veikryss?</string>
     <string name="faq_road_names_answer">Soundscape nevner hver vei som går ut fra veikrysset, fra retningen den går i. En vei som krysser din, går både til venstre og til høyre, så du hører navnet to ganger. Hvis du bare hører en venstre og en høyre, slutter veien din foran deg.</string>
     <string name="faq_why_not_every_business_question">Hvorfor kunngjør ikke Soundscape hver virksomhet jeg går forbi?</string>
-    <string name="faq_why_not_every_business_answer">Soundscape henter stedene sine fra OpenStreetMap, et kart som er laget av frivillige. Hvis en bedrift mangler på det kartet, kan ikke Soundscape lese den opp. Soundscape begrenser også meldingene, slik at du ikke hører for mange. For å høre flere setter du *Detaljnivå for meldinger* til *Detaljert* og sjekker *Steder som skal leses opp*.</string>
+    <string name="faq_why_not_every_business_answer">Soundscape henter stedene sine fra OpenStreetMap, et kart som er laget av frivillige. Hvis en virksomhet mangler på det kartet, kan ikke Soundscape lese den opp. Soundscape begrenser også meldingene, slik at du ikke hører for mange. For å høre flere setter du *Detaljnivå for meldinger* til *Detaljert* og sjekker *Steder som skal leses opp*.</string>
     <string name="faq_callouts_stopping_in_vehicle_question">Hva endrer seg når jeg er i et kjøretøy?</string>
     <string name="faq_callouts_stopping_in_vehicle_answer">Soundscape slutter å lese opp veikryss og butikker i nærheten, fordi de passerer for fort. I stedet leser appen opp veien du er på, landemerker, holdeplasser og stasjoner, elver og tunneler.</string>
     <string name="faq_miss_a_callout_question">Hva om jeg går glipp av en melding?</string>
@@ -458,9 +458,9 @@
     <string name="faq_battery_impact_question">Hvordan sparer jeg batteri?</string>
     <string name="faq_battery_impact_answer">Soundscape bruker posisjonen din hele tiden, og det bruker batteri. Slik bruker du mindre:\n\n1. Ha skjermen av når du ikke bruker den.\n\n2. Når du stopper en stund, velger du *Sett i dvalemodus* øverst på startskjermen. Velg *Vekk meg når jeg forlater stedet* hvis du vil at Soundscape skal våkne når du går videre.\n\n3. Lukk Soundscape når du er ferdig.</string>
     <string name="faq_mobile_data_use_question">Hvor mye mobildata bruker Soundscape?</string>
-    <string name="faq_mobile_data_use_answer">Soundscape laster ned en liten mengde kartdata mens du beveger deg. For å bruke mye mindre laster du ned et offlinekart over Wi-Fi før du reiser. Åpne menyen og velg *Offline-kart*.</string>
+    <string name="faq_mobile_data_use_answer">Soundscape laster ned en liten mengde kartdata mens du beveger deg. For å bruke mye mindre laster du ned et offlinekart over Wi-Fi før du reiser. Åpne menyen og velg *Offlinekart*.</string>
     <string name="faq_difference_from_map_apps_question">Hvordan skiller Soundscape seg fra andre kartapper?</string>
-    <string name="faq_difference_from_map_apps_answer">De fleste kartapper gir veibeskrivelse sving for sving. Soundscape forteller deg hva som er rundt deg, og spiller et lydsignal fra retningen til målet ditt. Du velger veien.\n\nDu kan bruke begge sammen. Start veibeskrivelsen i kartappen din, og sett deretter et lydsignal i Soundscape på det samme stedet.</string>
+    <string name="faq_difference_from_map_apps_answer">De fleste kartapper gir veibeskrivelse sving for sving. Soundscape forteller deg hva som er rundt deg, og spiller et lydsignal fra retningen til destinasjonen din. Du velger veien.\n\nDu kan bruke begge sammen. Start veibeskrivelsen i kartappen din, og sett deretter et lydsignal i Soundscape på det samme stedet.</string>
     <string name="faq_controlling_what_you_hear_question">Hvordan gjør jeg Soundscape stillere?</string>
     <string name="faq_controlling_what_you_hear_answer">1. For å høre færre meldinger åpner du *Innstillinger*, velger *Administrer meldinger* og senker *Detaljnivå for meldinger*. *Lydløs* stopper alle automatiske meldinger.\n\n2. For å gjøre lydsignalet stille velger du *Slå av lydsignal* på startskjermen.\n\n3. For å stoppe Soundscape en stund velger du *Sett i dvalemodus* øverst på startskjermen.</string>
     <string name="faq_holding_phone_flat_question">Må jeg holde telefonen i hånden hele tiden?</string>
@@ -512,18 +512,18 @@
     <string name="first_launch_change_language_hint">endre språket som appen bruker</string>
     <string name="osm_entrance">Inngang</string>
     <string name="osm_main_entrance">hovedinngang</string>
-    <string name="osm_entrance_named_with_destination">%1$s %2$s fra %3$s</string>
-    <string name="osm_entrance_with_destination">%1$s %2$s</string>
-    <string name="notification_text">Soundscape‑stedstjenesten kjører selv når telefonen er låst.</string>
+    <string name="osm_entrance_named_with_destination">%1$s, %2$s fra %3$s</string>
+    <string name="osm_entrance_with_destination">%1$s, %2$s</string>
+    <string name="notification_text">Soundscape-stedstjenesten kjører selv når telefonen er låst.</string>
     <string name="cancel_search_contentDescription">Avbryt søk</string>
     <string name="osm_train_station">Togstasjon</string>
-    <string name="osm_train_station_named">%1$s-togstasjon</string>
+    <string name="osm_train_station_named">%1$s togstasjon</string>
     <string name="osm_tram_stop">Trikkestopp</string>
     <string name="osm_tram_stop_named">Trikkestopp: %1$s</string>
     <string name="osm_subway">T-banestasjon</string>
     <string name="osm_subway_named">%1$s T-banestasjon</string>
     <string name="osm_ferry_terminal">Fergeterminal</string>
-    <string name="osm_ferry_terminal_named">%1$s-fergeterminal</string>
+    <string name="osm_ferry_terminal_named">%1$s fergeterminal</string>
     <string name="menu_manage_audio">Lyd</string>
     <string name="menu_manage_accessibility">Tilgjengelighet</string>
     <string name="settings_theme_light_dark">Lyst eller mørkt tema</string>
@@ -552,11 +552,11 @@
     <string name="confect_name_to">%1$s til %2$s</string>
     <string name="confect_name_joins">%1$s som forbinder %2$s og %3$s</string>
     <string name="confect_name_via">%1$s via %2$s</string>
-    <string name="confect_name_pavement_next_to">Fortau ved %1$s</string>
+    <string name="confect_name_pavement_next_to">Fortau ved siden av %1$s</string>
     <string name="confect_name_pavement">Fortau</string>
     <string name="confect_name_dead_end">blindvei</string>
-    <string name="offline_maps_title">Offline-kart</string>
-    <string name="offline_map_details_title">Detaljer for offline-kart</string>
+    <string name="offline_maps_title">Offlinekart</string>
+    <string name="offline_map_details_title">Detaljer for offlinekart</string>
     <string name="offline_maps_loading">Laster…</string>
     <string name="offline_maps_downloading">Laster ned %1$s</string>
     <string name="offline_maps_caching">Serveren forbereder %1$s for nedlasting. Dette kan ta noen minutter, og deretter starter nedlastingen automatisk.</string>
@@ -578,11 +578,11 @@
     <string name="offline_map_type_country">Hele landet</string>
     <string name="offline_map_storage_title">Lagring av offlinekart</string>
     <string name="offline_map_storage_description">Du kan laste ned kart og lagre dem på telefonen slik at Soundscape fungerer uten Internett-tilkobling. Som standard lagres kart på telefonens eksterne lagring, men du kan velge et annet sted her.</string>
-    <string name="offline_map_wifi_only">Bruk kun Wi‑Fi for nedlasting av kart</string>
+    <string name="offline_map_wifi_only">Bruk kun Wi-Fi for nedlasting av kart</string>
     <string name="text_field_clear_text">Tøm tekst</string>
     <string name="text_field_paste">Lim inn</string>
     <string name="marker_name_description_hint">redigere markørnavnet</string>
-    <string name="annotation_description_hint">legge til en valgfri merknad som hjelper deg å kjenne igjen denne markøren senere</string>
+    <string name="annotation_description_hint">legge til et valgfritt notat som hjelper deg å kjenne igjen denne markøren senere</string>
     <string name="route_name_description_hint">redigere rutenavnet</string>
     <string name="route_description_description_hint">legge til en valgfri beskrivelse for denne ruten</string>
     <string name="fab_add_item">Legg til element</string>
@@ -590,7 +590,7 @@
     <string name="route_waypoint_progress">Rute %1$s ved veipunkt %2$s av %3$s</string>
     <string name="home_screen_title">Soundscape-startskjerm</string>
     <string name="about_soundscape">Soundscape bruker nyskapende lydbasert teknologi for å hjelpe folk med å få en rikere bevissthet om omgivelsene sine. Dette gjør folk mer selvsikre og i stand til å ta seg rundt på egen hånd.</string>
-    <string name="offline_maps_manifest_failed">Kunne ikke laste ned data for offline-kart</string>
+    <string name="offline_maps_manifest_failed">Kunne ikke laste ned data for offlinekart</string>
     <string name="offline_maps_import">Importer offlinekart fra fil</string>
     <string name="offline_maps_importing">Importerer offlinekart</string>
     <string name="offline_maps_import_done">Offlinekartet %1$s er importert</string>
@@ -619,11 +619,11 @@
     <string name="new_version_info_details">
 Dette er en stor betautgivelse av Soundscape med mange forbedringer og endringer.
 
-Hvis du ikke lenger vil delta i betaen, kan du gå til Soundscape-siden i Play Butikk, der finner du et alternativ for å avslutte deltakelsen.
+Hvis du ikke lenger vil delta i betaen, kan du gå til Soundscape-siden i Play Butikk, der du finner et alternativ for å avslutte deltakelsen.
 
 Når du trykker på knappen «Fullstendige versjonsmerknader» nedenfor, kommer du til nettsiden med de fullstendige versjonsmerknadene. De er absolutt verdt å lese, for det er mange nye funksjoner.
 
-Noen av de nye funksjonene bruker ekstra informasjon som vi har lagt til i kartene. Hvis du har lastet ned offline-kart, åpner du «Offline-kart» i hovedmenyen og oppdaterer hvert kart som ber deg om det.
+Noen av de nye funksjonene bruker ekstra informasjon som vi har lagt til i kartene. Hvis du har lastet ned offlinekart, åpner du «Offlinekart» i hovedmenyen og oppdaterer hvert kart som ber deg om det.
 
 Vi jobber hele tiden med å forbedre oversettelsene våre, og på det samme nettstedet som versjonsmerknadene finnes det en side som forklarer hvordan du kan hjelpe. Mange av oversettelsene er laget med KI og kan helt sikkert forbedres med hjelp fra folk som har språket som morsmål.
 
@@ -632,7 +632,7 @@ Fortsett gjerne å rapportere eventuelle problemer, uansett hvor små de er, via
     <string name="menu_open_source_licenses">Lisenser for åpen kildekode</string>
     <string name="menu_privacy_policy">Personvernerklæring</string>
     <string name="osm_tag_ferry_terminal">Fergeterminal</string>
-    <string name="osm_tag_ferry_terminal_named">%1$s-fergeterminal</string>
+    <string name="osm_tag_ferry_terminal_named">%1$s fergeterminal</string>
     <string name="osm_office">Kontor</string>
     <string name="osm_school">Skole</string>
     <string name="osm_roof">Tak</string>
@@ -686,7 +686,7 @@ Fortsett gjerne å rapportere eventuelle problemer, uansett hvor små de er, via
     <string name="osm_gallows">Galge</string>
     <string name="osm_speed_camera">Hastighetskamera</string>
     <string name="osm_siren">Sirene</string>
-    <string name="osm_pylon">Pylon</string>
+    <string name="osm_pylon">Høyspentmast</string>
     <string name="osm_mineshaft">Gruvesjakt</string>
     <string name="osm_flagpole">Flaggstang</string>
     <string name="osm_optical_telegraph">Optisk telegraf</string>
@@ -770,7 +770,7 @@ Fortsett gjerne å rapportere eventuelle problemer, uansett hvor små de er, via
     <string name="osm_ice_hockey">Ishockeybane</string>
     <string name="osm_hapkido">Hapkido</string>
     <string name="osm_croquet">Krokettbane</string>
-    <string name="osm_cricket">Krikettbane</string>
+    <string name="osm_cricket">Cricketbane</string>
     <string name="osm_cockfighting">Hanekamp</string>
     <string name="osm_boxing">Boksearena</string>
     <string name="osm_bmx">BMX-bane</string>
@@ -801,7 +801,7 @@ Fortsett gjerne å rapportere eventuelle problemer, uansett hvor små de er, via
     <string name="osm_cycling">Sykling</string>
     <string name="osm_curling">Curling</string>
     <string name="osm_cricket_nets">Cricketnett</string>
-    <string name="osm_cliff_diving">Klippestup</string>
+    <string name="osm_cliff_diving">Klippestuping</string>
     <string name="osm_boules">Boules</string>
     <string name="osm_bobsleigh">Bobbane</string>
     <string name="osm_baseball">Baseball</string>
@@ -847,7 +847,7 @@ Fortsett gjerne å rapportere eventuelle problemer, uansett hvor små de er, via
     <string name="osm_sawmill">Sagbruk</string>
     <string name="osm_pottery">Keramikkverksted</string>
     <string name="osm_key_cutter">Nøkkelkopiering</string>
-    <string name="osm_hvac">Varme‑ og kjøleentreprenør</string>
+    <string name="osm_hvac">Varme- og kjøleentreprenør</string>
     <string name="osm_clockmaker">Urmaker</string>
     <string name="osm_carpenter">Tømrer</string>
     <string name="osm_builder">Bygningsentreprenør</string>
@@ -888,7 +888,7 @@ Fortsett gjerne å rapportere eventuelle problemer, uansett hvor små de er, via
     <string name="osm_wrestling">Bryting</string>
     <string name="osm_toboggan">Akebakke</string>
     <string name="osm_skiing">Skibakke</string>
-    <string name="osm_rc_car">Fjernstyrt bil</string>
+    <string name="osm_rc_car">Bane for fjernstyrte biler</string>
     <string name="osm_paddle_tennis">Padeltennis</string>
     <string name="osm_hockey">Hockey</string>
     <string name="osm_fencing">Fekting</string>
@@ -949,7 +949,7 @@ Fortsett gjerne å rapportere eventuelle problemer, uansett hvor små de er, via
     <string name="osm_cheese">Ostebutikk</string>
     <string name="osm_bakery">Bakeri</string>
     <string name="osm_telecommunication">Telekommunikasjonsbutikk</string>
-    <string name="osm_tax">Skattekontor</string>
+    <string name="osm_tax">Skatterådgiver</string>
     <string name="osm_real_estate_agent">Eiendomsmegler</string>
     <string name="osm_notary">Notarius publicus</string>
     <string name="osm_ngo">NGO-kontor</string>
@@ -1075,7 +1075,7 @@ Fortsett gjerne å rapportere eventuelle problemer, uansett hvor små de er, via
     <string name="osm_skating">Skøytebane</string>
     <string name="osm_racquet">Racketsportanlegg</string>
     <string name="osm_pelota">Pelota-bane</string>
-    <string name="osm_paragliding">Paraglidersted</string>
+    <string name="osm_paragliding">Paraglidingområde</string>
     <string name="osm_parachuting">Fallskjermhoppsted</string>
     <string name="osm_motocross">Motocrossbane</string>
     <string name="osm_ice_skating">Isbane</string>
@@ -1084,7 +1084,7 @@ Fortsett gjerne å rapportere eventuelle problemer, uansett hvor små de er, via
     <string name="osm_climbing">Klatreområde</string>
     <string name="osm_chess">Sjakkklubb</string>
     <string name="osm_canadian_football">Kanadisk fotballbane</string>
-    <string name="osm_beachvolleyball">Strandvolleyballbane</string>
+    <string name="osm_beachvolleyball">Sandvolleyballbane</string>
     <string name="osm_base">Operasjonsbase</string>
     <string name="osm_athletics">Friidrettsbane</string>
     <string name="osm_pawnbroker">Pantelånerforretning</string>
@@ -1129,13 +1129,13 @@ Fortsett gjerne å rapportere eventuelle problemer, uansett hvor små de er, via
     <string name="osm_dressmaker">Syerske</string>
     <string name="osm_caterer">Cateringtjeneste</string>
     <string name="osm_terrace">Terrasse</string>
-    <string name="osm_toy_shop">Lekebutikk</string>
+    <string name="osm_toy_shop">Leketøysbutikk</string>
     <string name="osm_dive_centre">Dykkersenter</string>
     <string name="osm_swingerclub">Swingerklubb</string>
     <string name="osm_doctors">Legekontor</string>
     <string name="osm_driving_school">Kjøreskole</string>
     <string name="osm_free_flying">Friflyging</string>
-    <string name="osm_religion">Religion</string>
+    <string name="osm_religion">Religiøst sted</string>
     <string name="osm_kiosk">Kiosk</string>
     <string name="osm_residential">Boligområde</string>
     <string name="osm_food">Matutsalg</string>
@@ -1204,7 +1204,7 @@ Fortsett gjerne å rapportere eventuelle problemer, uansett hvor små de er, via
     <string name="osm_arts_centre">Kultursenter</string>
     <string name="osm_ranger_station">Parkvokterstasjon</string>
     <string name="osm_hospital">Sykehus</string>
-    <string name="osm_track">Bane</string>
+    <string name="osm_track">Sti</string>
     <string name="osm_conference_centre">Konferansesenter</string>
     <string name="osm_viewpoint">Utsiktspunkt</string>
     <string name="osm_supermarket">Supermarked</string>
@@ -1240,7 +1240,7 @@ Fortsett gjerne å rapportere eventuelle problemer, uansett hvor små de er, via
     <string name="osm_monastery">Kloster</string>
     <string name="osm_locomotive">Lokomotiv</string>
     <string name="osm_fort">Fort</string>
-    <string name="osm_services">Serviceområde</string>
+    <string name="osm_services">Rasteplass</string>
     <string name="osm_lifeguard_tower">Livreddertårn</string>
     <string name="osm_temple">Tempel</string>
     <string name="osm_national_park">Nasjonalpark</string>
@@ -1256,11 +1256,11 @@ Fortsett gjerne å rapportere eventuelle problemer, uansett hvor små de er, via
     <string name="osm_dock">Dokk</string>
     <string name="osm_geyser">Geysir</string>
     <string name="osm_bay">Bukt</string>
-    <string name="osm_barracks">Barakker</string>
+    <string name="osm_barracks">Kaserne</string>
     <string name="osm_windmill">Vindmølle</string>
     <string name="osm_watermill">Vannmølle</string>
     <string name="osm_communications_tower">Kommunikasjonstårn</string>
-    <string name="osm_swimming_area">Badeområde</string>
+    <string name="osm_swimming_area">Badeplass</string>
     <string name="osm_slipway">Båtrampe</string>
     <string name="osm_nature_reserve">Naturreservat</string>
     <string name="osm_marina">Marina</string>
@@ -1296,7 +1296,7 @@ Fortsett gjerne å rapportere eventuelle problemer, uansett hvor små de er, via
     <string name="osm_car_rental">Bilutleie</string>
     <string name="osm_pedestrianised_area">Fotgjengerområde</string>
     <string name="osm_escalator">Rulletrapp</string>
-    <string name="osm_shelter">Overbygg</string>
+    <string name="osm_shelter">Leskur</string>
     <string name="osm_water_point">Vannpost</string>
     <string name="osm_subway_entrance">Inngang til T-bane</string>
     <string name="osm_cave_entrance">Huleinngang</string>
@@ -1323,7 +1323,7 @@ Fortsett gjerne å rapportere eventuelle problemer, uansett hvor små de er, via
     <string name="osm_cliff">Klippe</string>
     <string name="osm_training_area">Øvingsområde</string>
     <string name="osm_log">Tømmerstokk</string>
-    <string name="osm_jersey_barrier">Jerseybarriere</string>
+    <string name="osm_jersey_barrier">Betongbarriere</string>
     <string name="osm_construction_site">Byggeplass</string>
     <string name="osm_ridge">Åsrygg</string>
     <string name="osm_nuclear_explosion_site">Sted for kjernefysisk eksplosjon</string>
@@ -1358,7 +1358,7 @@ Fortsett gjerne å rapportere eventuelle problemer, uansett hvor små de er, via
     <string name="location_item_move_down">Flytt ned i listen</string>
     <string name="street_description_between">På %1$s mellom %2$s og %3$s</string>
     <string name="street_description_until">På %1$s, %2$s til %3$s</string>
-    <string name="street_description_since">På %1$s, %2$s siden %3$s</string>
+    <string name="street_description_since">På %1$s, %2$s etter %3$s</string>
     <string name="osm_city">By</string>
     <string name="osm_town">Tettsted</string>
     <string name="osm_neighbourhood">Nabolag</string>
@@ -1368,9 +1368,9 @@ Fortsett gjerne å rapportere eventuelle problemer, uansett hvor små de er, via
     <string name="osm_river">Elv</string>
     <string name="osm_railway">Jernbane</string>
     <string name="osm_wood">Skog</string>
-    <string name="osm_pavillion">Paviljong</string>
-    <string name="osm_sport">Idrett</string>
-    <string name="osm_health_food">Helsekost</string>
+    <string name="osm_pavillion">Klubbhus</string>
+    <string name="osm_sport">Idrettsanlegg</string>
+    <string name="osm_health_food">Helsekostbutikk</string>
     <string name="osm_events_venue">Arrangementslokale</string>
     <string name="menu_help">Hjelp</string>
     <string name="tour_welcome">Velkommen til den veiledede gjennomgangen. Denne gjennomgangen vil lede deg gjennom appens hovedfunksjoner. Du kan stoppe gjennomgangen når som helst ved å trykke på Avbryt veiledet gjennomgang i hovedmenyen. La oss starte med Steder i nærheten. Den lar deg finne interessepunkter. Knappen Steder i nærheten ligger på startskjermen, rett under søkefeltet. Trykk på den nå for å prøve.</string>
@@ -1384,7 +1384,7 @@ Fortsett gjerne å rapportere eventuelle problemer, uansett hvor små de er, via
     <string name="tour_markers_and_routes">Du har nå opprettet en markør. La oss spille av et lydsignal som kan veilede oss til dette stedet. Trykk på Markører, rett under Steder i nærheten.</string>
     <string name="tour_start_beacon">Du er nå på skjermen Markører, som viser alle lagrede markører. Velg en markør, og når skjermen Posisjonsinformasjon vises, trykk på Start lydsignal.</string>
     <string name="tour_beacon_demo">Nå kan du høre lydsignalet. Det spilles fra retningen til destinasjonen din. Når du snur telefonen, kan du høre at lydsignalet beveger seg og endrer lyd. Prøv det nå.</string>
-    <string name="tour_beacon_demo_locked">Når telefonen er låst, vil lydsignalet fortsatt spilles. Hvis du går eller er i et kjøretøy, bruker appen reiseretningen din til å spille av lydsignalet. Selv når telefonen er låst kan du imidlertid holde den flatt foran deg, som et kompass. Da bruker lydsignalet retningen telefonen peker mot. Prøv det nå.</string>
+    <string name="tour_beacon_demo_locked">Når telefonen er låst, vil lydsignalet fortsatt spilles. Hvis du går eller er i et kjøretøy, bruker appen bevegelsesretningen din til å spille av lydsignalet. Selv når telefonen er låst kan du imidlertid holde den flatt foran deg, som et kompass. Da bruker lydsignalet retningen telefonen peker mot. Prøv det nå.</string>
     <string name="tour_stop_beacon">Når du er klar til å stoppe lydsignalet, trykker du på knappen Stopp rute.</string>
     <string name="tour_finish">Det var alt i gjennomgangen. Du kan kjøre den igjen fra hovedmenyen. Vi håper appen er nyttig for deg!</string>
     <string name="tour_cancel">Den veiledede gjennomgangen er avbrutt. Hvis du ønsker det, kan du kjøre den igjen fra hovedmenyen.</string>
@@ -1419,12 +1419,12 @@ Fortsett gjerne å rapportere eventuelle problemer, uansett hvor små de er, via
     <string name="callouts_places_and_landmarks_description">Steder i nærheten, som butikker og restauranter</string>
     <string name="callouts_mobility_description">Informasjon om veikryss og transport</string>
     <string name="callouts_audio_beacon_description">Oppdateringer om avstanden til lydsignalet når det er angitt</string>
-    <string name="settings_search_results_language_description">Du kan la online‑søk bruke resultatets lokale språk, eller tvinge det til å returnere engelsk, fransk eller tysk.</string>
+    <string name="settings_search_results_language_description">Du kan la online-søk bruke resultatets lokale språk, eller tvinge det til å returnere engelsk, fransk eller tysk.</string>
     <string name="preview_go_hint">bevege deg i denne retningen til neste veikryss</string>
     <string name="error_message_route_not_found">Kunne ikke finne ruten i databasen.</string>
     <string name="error_message_deleting_route">Kunne ikke slette ruten.</string>
     <string name="error_message_saving_route">Kunne ikke lagre ruten.</string>
-    <string name="service_still_running">Soundscape‑stedstjenesten kjører fortsatt.</string>
+    <string name="service_still_running">Soundscape-stedstjenesten kjører fortsatt.</string>
     <string name="offline_map_download_complete">Nedlasting fullført</string>
     <string name="offline_map_download_cancelled">Nedlasting avbrutt</string>
     <string name="offline_map_download_error">Feil ved nedlasting</string>
@@ -1434,8 +1434,8 @@ Fortsett gjerne å rapportere eventuelle problemer, uansett hvor små de er, via
     <string name="menu_route_next_waypoint">Neste veipunkt</string>
     <string name="menu_route_previous_waypoint">Forrige veipunkt</string>
     <string name="menu_no_routes">Ingen ruter lagret</string>
-    <string name="menu_main_menu">Toppmeny</string>
-    <string name="first_launch_permissions_record_audio">Spille inn lyd</string>
+    <string name="menu_main_menu">Hovedmeny</string>
+    <string name="first_launch_permissions_record_audio">Ta opp lyd</string>
     <string name="first_launch_permissions_required_for_voice_control">Denne tillatelsen er valgfri, men kreves hvis du vil bruke talekommandoer for å styre appen</string>
     <string name="first_launch_permissions_physical_activity">Fysisk aktivitet</string>
     <string name="first_launch_permissions_physical_activity_disclosure">Obligatorisk. Soundscape bruker skritteller på telefonen for å vite når du går, for eksempel når du har gått ut av et kjøretøy eller har stoppet. Skrittdataene dine blir værende på telefonen.</string>
@@ -1479,12 +1479,12 @@ Fortsett gjerne å rapportere eventuelle problemer, uansett hvor små de er, via
     <string name="voice_cmd_speech_recognition_error_unknown">Talegjenkjenning: ukjent feil.</string>
     <string name="voice_cmd_speech_recognition_error_unsupported">Talegjenkjenning støttes ikke på denne telefonen.</string>
     <string name="settings_voice_command_listening_prompt">Varsle ved lytting</string>
-    <string name="settings_voice_command_listening_prompt_description">Les opp en lyttebeskjed før talegjenkjenningen starter.</string>
+    <string name="settings_voice_command_listening_prompt_description">Sier fra at appen lytter før talegjenkjenningen starter.</string>
     <string name="settings_voice_command_microphone">Mikrofon</string>
     <string name="settings_voice_command_microphone_description">Velg hvilken mikrofon som skal brukes til talekommandoer.</string>
     <string name="battery_optimization_title">Batteribruk i bakgrunnen</string>
     <string name="battery_optimization_message">Soundscape krever ubegrenset batteribruk for å fortsette å gi lydnavigasjon når telefonen er låst. Tillat ubegrenset batteribruk i neste dialog. Hvis du lukker Soundscape, stopper alle tjenester og appen vil ikke lenger bruke batteri.</string>
-    <string name="route_detail_action_start_route_reverse">Start rute i revers</string>
+    <string name="route_detail_action_start_route_reverse">Start rute i omvendt rekkefølge</string>
     <string name="route_detail_action_start_route_reverse_hint">starte avspilling av denne ruten i omvendt rekkefølge</string>
     <string name="route_reverse_name">%1$s i omvendt rekkefølge</string>
     <string name="route_detail_edit_no_waypoints">Legg til veipunkter før du starter ruten.</string>
@@ -1506,8 +1506,8 @@ Fortsett gjerne å rapportere eventuelle problemer, uansett hvor små de er, via
     <string name="relative_left_right_direction_ahead">Foran</string>
     <string name="relative_left_right_direction_ahead_left">Foran til venstre</string>
     <string name="relative_left_right_direction_ahead_right">Foran til høyre</string>
-    <string name="relative_left_right_direction_left">Venstre</string>
-    <string name="relative_left_right_direction_right">Høyre</string>
+    <string name="relative_left_right_direction_left">Til venstre</string>
+    <string name="relative_left_right_direction_right">Til høyre</string>
     <string name="relative_left_right_direction_behind_left">Bak til venstre</string>
     <string name="relative_left_right_direction_behind_right">Bak til høyre</string>
     <string name="relative_left_right_direction_behind">Bak</string>
@@ -1574,10 +1574,10 @@ Fortsett gjerne å rapportere eventuelle problemer, uansett hvor små de er, via
         <item quantity="other">%1$s terabyte</item>
     </plurals>
     <string name="help_config_voices_content_ios">Soundscape kan bruke alle stemmer som er installert på iPhonen din, bortsett fra Siri-stemmene. Stemmene merket *Forbedret* låter best, men du må laste dem ned først. Gå til Tilgjengelighet &gt; Opplesing og tale &gt; Stemmer i Innstillinger-appen på iOS, og velg en stemme. Før iOS 26 heter *Opplesing og tale* i stedet *Opplest innhold*. For å velge en stemme i Soundscape åpner du menyen og velger *Innstillinger*, deretter *Lyd* og deretter *Stemmer*.</string>
-    <string name="settings_mix_audio">Blande lyd med andre apper</string>
+    <string name="settings_mix_audio">Bland lyd med andre apper</string>
     <string name="settings_mix_audio_description">Når dette er slått av, settes andre lydapper på pause, og mediekontrollene på låseskjermen blir tilgjengelige</string>
     <string name="settings_head_tracking">Aktiver hodesporing</string>
-    <string name="settings_head_tracking_description">Posisjoner den romlige lyden i forhold til hvilken retning hodet ditt peker ved å bruke bevegelsesdata fra støttede AirPods, Bose Frames eller en ekstern Bluetooth‑IMU. Kalibreres automatisk mens du går.</string>
+    <string name="settings_head_tracking_description">Posisjoner den romlige lyden i forhold til hvilken retning hodet ditt peker ved å bruke bevegelsesdata fra støttede AirPods, Bose Frames eller en ekstern Bluetooth-IMU. Kalibreres automatisk mens du går.</string>
     <string name="settings_head_tracking_description_android">Snu 3D-lyden med hodet i stedet for telefonen. Fungerer med Bose Frames eller med en WitMotion Bluetooth-bevegelsessensor som du har på hodet. De første 30 sekundene med bevegelse brukes til å kalibrere hodesporingen, og deretter styrer retningen på hodet ditt plasseringen av all lyd.</string>
     <string name="head_tracker_connected">%1$s-hodesporingsenhet tilkoblet</string>
     <string name="head_tracker_connected_battery">%1$s-hodesporingsenhet tilkoblet, batteri %2$d prosent</string>
@@ -1588,7 +1588,7 @@ Fortsett gjerne å rapportere eventuelle problemer, uansett hvor små de er, via
     <string name="head_tracker_status_calibrated">%1$s-hodesporingsenhet kalibrert</string>
     <string name="head_tracker_status_calibrated_battery">%1$s-hodesporingsenhet kalibrert, batteri %2$d prosent</string>
     <string name="sleep_snoozing">I pausemodus</string>
-    <string name="sleep_sleeping_wake_on_leave_message">Soundscape er for øyeblikket i pausemodus. Når du forlater din nåværende posisjon, vil Soundscape våkne automatisk. Pausemodus bruker Stedstjenester i lavstrømsmodus for å spare telefonens batteri. Trykk på knappen nedenfor for å vekke Soundscape nå.</string>
+    <string name="sleep_sleeping_wake_on_leave_message">Soundscape er for øyeblikket i pausemodus. Når du forlater din nåværende posisjon, vil Soundscape våkne automatisk. Pausemodus bruker stedstjenester i lavstrømsmodus for å spare telefonens batteri. Trykk på knappen nedenfor for å vekke Soundscape nå.</string>
     <string name="sleep_wake_on_leave">Vekk meg når jeg forlater stedet</string>
     <string name="osm_motorway">Motorvei</string>
     <string name="osm_trunk">Hovedvei</string>
@@ -1611,7 +1611,7 @@ Fortsett gjerne å rapportere eventuelle problemer, uansett hvor små de er, via
     <string name="directions_on_road_and_settlement">På %1$s og i nærheten av %2$s</string>
     <string name="directions_on_road_at_junction">På %1$s ved %2$s</string>
     <string name="directions_at_junction_inline">ved %1$s</string>
-    <string name="directions_on_road_and_settlement_since">På %1$s og i nærheten av %2$s, %3$s siden %4$s</string>
+    <string name="directions_on_road_and_settlement_since">På %1$s og i nærheten av %2$s, %3$s etter %4$s</string>
     <string name="directions_towards_settlement">mot %1$s, %2$s unna</string>
     <string name="directions_away_from_settlement">bort fra %1$s, %2$s bak deg</string>
     <string name="directions_near_settlement_inline">nær %1$s</string>
@@ -1635,7 +1635,7 @@ Fortsett gjerne å rapportere eventuelle problemer, uansett hvor små de er, via
     <string name="first_launch_permissions_location_always">Når iOS spør om posisjonen din, velger du «Tillat mens appen er i bruk». Senere spør iOS om Soundscape også kan bruke posisjonen din når du ikke bruker appen. Velg «Bytt til tillat alltid», ellers slutter Soundscape å virke når telefonen er låst.</string>
     <string name="first_launch_permissions_location_denied">Ikke satt til «Alltid». Trykk for å åpne Innstillinger, velg deretter «Sted», velg «Alltid» og slå på «Nøyaktig posisjon».</string>
     <string name="talkback_double_tap_template">Dobbelttrykk for å %1$s</string>
-    <string name="menu_manage_locale">Region</string>
+    <string name="menu_manage_locale">Språk og region</string>
     <string name="callouts_audio_beacon_distance">Lydsignalet er for øyeblikket %1$s unna</string>
     <string name="directions_street_settlement">%1$s, %2$s</string>
     <string name="confect_name_next_to">%1$s ved siden av %2$s</string>
@@ -1705,7 +1705,7 @@ Fortsett gjerne å rapportere eventuelle problemer, uansett hvor små de er, via
     <string name="directions_generic_tram">trikkelinjen</string>
     <string name="ios_permission_location_when_in_use">Soundscape trenger posisjonen din for å gi lydnavigasjon og beskrive omgivelsene dine.</string>
     <string name="ios_permission_location_always">Soundscape trenger posisjonen din for å gi lydnavigasjon også når appen kjører i bakgrunnen.</string>
-    <string name="ios_permission_motion">Soundscape bruker bevegelsesdata for å registrere hvilken retning du står mot, når du går, og plassere lydmeldingene i forhold til omgivelsene dine.</string>
+    <string name="ios_permission_motion">Soundscape bruker bevegelsesdata for å registrere hvilken retning du vender mot, forstå når du går, og plassere lydmeldingene i forhold til omgivelsene dine.</string>
     <string name="ios_permission_bluetooth">Soundscape bruker Bluetooth for å finne og koble til hodetelefoner med hodesporing og andre lydenheter.</string>
     <string name="route_detail_edit_remove_waypoint_hint">fjerne dette veipunktet fra ruten</string>
     <string name="route_detail_edit_remove_waypoint_alert_message">%1$s blir fjernet fra denne ruten. Selve markøren blir ikke slettet. Vil du fortsette?</string>
@@ -1727,7 +1727,7 @@ Fortsett gjerne å rapportere eventuelle problemer, uansett hvor små de er, via
     <string name="callouts_verbosity_level_detailed">Detaljert</string>
     <string name="callouts_verbosity_set">Detaljnivå for meldinger: %1$s</string>
     <string name="callouts_streets_and_junctions">Gater og veikryss</string>
-    <string name="callouts_streets_and_junctions_description">Veikryss foran deg og veien du går på</string>
+    <string name="callouts_streets_and_junctions_description">Veikryss foran deg og veien du er på</string>
     <string name="callouts_places_to_call_out">Steder som skal leses opp</string>
     <string name="callouts_places_to_call_out_description">Hvilke typer steder som leses opp når du passerer dem. Kryss av så mange du vil, eller kryss av Alt eller Ingen steder. Markørene dine leses alltid opp.</string>
     <string name="callouts_places_everything">Alt</string>
@@ -1740,9 +1740,9 @@ Fortsett gjerne å rapportere eventuelle problemer, uansett hvor små de er, via
     <string name="siri_desc_callout_detail">Angir hvor mye Soundscape sier mens du går.</string>
     <string name="intersection_approaching_intersection_distance">Veikryss %1$s unna</string>
     <string name="microsoft_copyright">[Den opprinnelige Soundscape-appen ©Microsoft Corporation](https://github.com/microsoft/soundscape) leverte lydene til lydsignalet og mange av oversettelsene, og er gjort tilgjengelig for bruk under [MIT-lisensen](https://github.com/microsoft/soundscape/blob/main/LICENSE.txt).</string>
-    <string name="soundscape_community_copyright">Frivillige i [Soundscape Community ©Soundscape Community contributors](https://github.com/soundscape-community/soundscape) har forbedret flere av oversettelsene, som er gjort tilgjengelige for bruk under [MIT-lisensen](https://github.com/soundscape-community/soundscape/blob/main/LICENSE.txt).</string>
+    <string name="soundscape_community_copyright">Frivillige i [Soundscape Community ©Soundscape Community-bidragsytere](https://github.com/soundscape-community/soundscape) har forbedret flere av oversettelsene, som er gjort tilgjengelige for bruk under [MIT-lisensen](https://github.com/soundscape-community/soundscape/blob/main/LICENSE.txt).</string>
     <string name="help_gps_accuracy_page_title">GPS-nøyaktighet</string>
-    <string name="help_gps_accuracy_description">Soundscape kan bare beskrive omgivelsene dine så godt som telefonen vet hvor du er. En nøyaktighet på 10 meter eller bedre er bra. Opptil 20 meter er greit. Over det kan meldinger nevne feil side av gaten eller komme for sent.\n\nNøyaktigheten er vanligvis dårligst innendørs, mellom høye bygninger og det første minuttet etter at du har gått ut. Hvis tallet nedenfor fortsatt er dårlig mens du er ute i det fri, slår du posisjonstjenestene på telefonen av og på igjen.</string>
+    <string name="help_gps_accuracy_description">Soundscape kan bare beskrive omgivelsene dine så godt som telefonen vet hvor du er. En nøyaktighet på 10 meter eller bedre er bra. Opptil 20 meter er greit. Over det kan meldinger nevne feil side av gaten eller komme for sent.\n\nNøyaktigheten er vanligvis dårligst innendørs, mellom høye bygninger og det første minuttet etter at du har gått ut. Hvis tallet nedenfor fortsatt er dårlig mens du er ute i det fri, slår du stedstjenestene på telefonen av og på igjen.</string>
     <string name="help_gps_accuracy_current">Nåværende nøyaktighet: %1$s (%2$s)</string>
     <string name="help_gps_accuracy_good">god</string>
     <string name="help_gps_accuracy_ok">brukbar</string>

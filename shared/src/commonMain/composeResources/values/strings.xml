@@ -2915,7 +2915,7 @@ Please continue to report any problems, however small, through “Contact suppor
     <string name="osm_ranger_station">Ranger Station</string>
     <!-- OpenStreetMap term hospital. Medical facility providing inpatient and outpatient care-->
     <string name="osm_hospital">Hospital</string>
-    <!-- OpenStreetMap term track. Linear route for racing, athletics, or transport-->
+    <!-- OpenStreetMap term track (highway=track). A rough, usually unsurfaced way for farm or forest vehicles, e.g. a dirt road between fields. Spoken as the name of a track that has no name of its own, on its own or in phrases like "Track to Moor Road". Not a racing, running or railway track: those have their own strings. Must not share a word with Routes. -->
     <string name="osm_track">Track</string>
     <!-- OpenStreetMap term conference_centre. Venue for conferences, meetings, and events-->
     <string name="osm_conference_centre">Conference Centre</string>
