@@ -1,0 +1,432 @@
+{
+  "different_meanings": {
+    "Beacon": "The app's audio beacon, and a navigation beacon on the map (C19)",
+    "Signal": "The name of a beacon sound, and a railway signal",
+    "%1$s %2$s": "A bus stop with its direction, and a place with its entrance",
+    "Entering a tunnel": "On foot, and in a vehicle (C29)",
+    "Entering %1$s": "On foot, and in a vehicle (C29)",
+    "Beacons and Callouts": "Two headings, one of which can be shorter",
+    "About Soundscape": "A settings row, and a heading in the FAQ",
+    "Search": "A noun as a heading, and a verb on a button"
+  },
+  "avoid": {
+    "nl": [
+      {
+        "pattern": "\\b(je|jij|jouw|jullie)\\b",
+        "why": "the app says «u» (register, confirmed)"
+      }
+    ],
+    "de": [
+      {
+        "pattern": "\\b(du|dein|deine|deinen|deiner|dir|dich)\\b",
+        "why": "the app says «Sie» (register, confirmed)"
+      }
+    ],
+    "fr": [
+      {
+        "pattern": "balises? audio",
+        "why": "sounds like an HTML tag; «balise sonore» (confirmed)"
+      },
+      {
+        "pattern": "\\b(tu|ton|tes)\\b",
+        "why": "the app says «vous» (FR-R1)"
+      }
+    ],
+    "es": [
+      {
+        "pattern": "\\btoca\\b",
+        "why": "the verb for tapping is «Pulsa» (ES-R2, confirmed)"
+      },
+      {
+        "pattern": "audífonos",
+        "why": "headphones are «auriculares» (confirmed)"
+      }
+    ],
+    "pl": [
+      {
+        "pattern": "pinezk",
+        "why": "Marker is «znacznik» (PL-I1)"
+      },
+      {
+        "pattern": "ogłasza|ogłosz",
+        "why": "to call out is «powiadamiać o» (PL-V1)"
+      },
+      {
+        "pattern": "\\bpatrzysz\\b",
+        "why": "facing is «zwrócony» (PL-F1, confirmed)"
+      },
+      {
+        "pattern": "\\badnotacj",
+        "why": "notes are «notatki»"
+      }
+    ],
+    "en-rGB": [
+      {
+        "pattern": "\\bsidewalk",
+        "why": "«pavement» (EN-T3, confirmed)"
+      }
+    ],
+    "et": [
+      {
+        "pattern": "\\bavaleh",
+        "why": "the home screen is «avakuva»"
+      }
+    ],
+    "fa": [
+      {
+        "pattern": "هدفون",
+        "why": "headphones are «هندزفری»"
+      }
+    ],
+    "ca": [
+      {
+        "pattern": "\\bbaixa(r|da|des)\\b",
+        "why": "to download is «descarregar»"
+      }
+    ],
+    "cs": [
+      {
+        "pattern": "\\bsmazat\\b",
+        "why": "delete is «odstranit»"
+      },
+      {
+        "pattern": "\\bmůžu\\b",
+        "why": "«mohu»"
+      }
+    ],
+    "hi": [
+      {
+        "pattern": "नक्श",
+        "why": "map is «मानचित्र»"
+      },
+      {
+        "pattern": "मंज़िल",
+        "why": "destination is «गंतव्य»"
+      }
+    ],
+    "bn": [
+      {
+        "pattern": "টানেল",
+        "why": "tunnel is «সুড়ঙ্গ»"
+      },
+      {
+        "pattern": "অফলাইন ম্যাপ",
+        "why": "offline map is «অফলাইন মানচিত্র»"
+      }
+    ],
+    "ja": [
+      {
+        "pattern": "象限",
+        "why": "the four directions are «4つの方向»"
+      }
+    ],
+    "pt": [
+      {
+        "pattern": "\\btelefone\\b",
+        "why": "phone is «telemóvel»"
+      }
+    ],
+    "ta": [
+      {
+        "pattern": "ஃபோன்|மொபைல்",
+        "why": "phone is «தொலைபேசி»"
+      }
+    ],
+    "te": [
+      {
+        "pattern": "సంస్కరణ",
+        "why": "version is «వెర్షన్»"
+      }
+    ],
+    "th": [
+      {
+        "pattern": "ประกาศ",
+        "why": "callouts are «แจ้งเตือน»"
+      }
+    ],
+    "vi": [
+      {
+        "pattern": "nằm ngang",
+        "why": "flat is «nằm phẳng»"
+      }
+    ],
+    "in": [
+      {
+        "pattern": "mengumumkan",
+        "why": "to call out is «memberitahukan»"
+      }
+    ]
+  },
+  "terms": {
+    "de": {
+      "waypoint": "wegpunkt",
+      "marker": "markierung",
+      "audio beacon": "beacon",
+      "intersection": "kreuzung"
+    },
+    "da": {
+      "marker": "mærke",
+      "audio beacon": "lydfyr",
+      "intersection": "kryds"
+    },
+    "nb": {
+      "waypoint": "veipunkt",
+      "marker": "markør",
+      "audio beacon": "lydsignal",
+      "intersection": "kryss"
+    },
+    "sv": {
+      "waypoint": "brytpunkt",
+      "marker": "markör",
+      "audio beacon": "ljudfyr",
+      "intersection": "korsning"
+    },
+    "nl": {
+      "waypoint": "routepunt",
+      "marker": "markering",
+      "audio beacon": "audiobaken",
+      "intersection": "kruispunt"
+    },
+    "es": {
+      "waypoint": "puntos?( de| en)?( una| la)? ruta",
+      "marker": "marcador"
+    },
+    "fr": {
+      "waypoint": "étape",
+      "audio beacon": "balise",
+      "intersection": "intersection"
+    },
+    "it": {
+      "waypoint": "waypoint",
+      "marker": "indicator",
+      "audio beacon": "audiofar",
+      "intersection": "incroci"
+    },
+    "pt": {
+      "waypoint": "pontos? de passagem",
+      "marker": "marco",
+      "audio beacon": "sina(l|is)",
+      "intersection": "cruzamento"
+    },
+    "pt-rBR": {
+      "waypoint": "localizador",
+      "marker": "favorito",
+      "audio beacon": "sinalizador",
+      "intersection": "cruzamento"
+    },
+    "pl": {
+      "waypoint": "pun\\w+ tras",
+      "marker": "znacznik",
+      "intersection": "skrzyżowa"
+    },
+    "fi": {
+      "waypoint": "reittipiste",
+      "marker": "merkitsi",
+      "audio beacon": "majak",
+      "intersection": "risteyk|risteys"
+    },
+    "ru": {
+      "waypoint": "путев\\w+ точ",
+      "marker": "отмет",
+      "audio beacon": "маяк",
+      "intersection": "перекр[её]ст"
+    },
+    "uk": {
+      "waypoint": "зупин",
+      "marker": "міт",
+      "audio beacon": "маяч"
+    },
+    "is": {
+      "waypoint": "leiðarpunkt",
+      "marker": "merk",
+      "audio beacon": "hljóðvit",
+      "intersection": "gatnam"
+    },
+    "lt": {
+      "waypoint": "tašk|waypoint",
+      "marker": "žym",
+      "audio beacon": "švytur",
+      "intersection": "sankryž"
+    },
+    "el": {
+      "waypoint": "σημεί\\w+ πορείας",
+      "marker": "δείκτ|δεικτ",
+      "audio beacon": "ηχητικ\\w+ σήμα|ηχητικ\\w+ σημά",
+      "intersection": "διασταύρωσ|διασταυρώσ"
+    }
+  },
+  "accepted": {
+    "es": {
+      "avoid": {
+        "osm_hearing_aids": "Hearing aids, not headphones"
+      },
+      "shared": {
+        "osm_bank": "«Banco» is the everyday word for both"
+      },
+      "terms": {
+        "routes_no_routes_hint_1": "«puntos» beside «ruta» is clear"
+      }
+    },
+    "hu": {
+      "shared": {
+        "osm_church": "«Templom» is the everyday word for a church of any faith"
+      }
+    },
+    "it": {
+      "shared": {
+        "osm_bar": "An Italian bar is where you go for coffee"
+      }
+    },
+    "pt": {
+      "avoid": {
+        "osm_telephone": "A public telephone"
+      }
+    },
+    "ta": {
+      "avoid": {
+        "faq_mobile_data_use_question": "Mobile data",
+        "osm_mobile_phone": "A mobile phone shop",
+        "search_synonyms_phone_shop": "Words people search for"
+      }
+    },
+    "th": {
+      "avoid": {
+        "terms_of_use_medical_safety_disclaimer": "Legal notice, not a callout"
+      }
+    }
+  },
+  "synonyms": [
+    [
+      "ice skating rink",
+      "skating rink"
+    ],
+    [
+      "gambling arcade",
+      "gambling venue"
+    ],
+    [
+      "casino",
+      "gambling venue"
+    ],
+    [
+      "football",
+      "soccer field"
+    ],
+    [
+      "baseball",
+      "baseball field"
+    ],
+    [
+      "field hockey",
+      "field hockey field"
+    ],
+    [
+      "field hockey",
+      "hockey"
+    ],
+    [
+      "field hockey field",
+      "hockey"
+    ],
+    [
+      "bowling green",
+      "bowls"
+    ],
+    [
+      "boules",
+      "boules court"
+    ],
+    [
+      "ski slope",
+      "skiing"
+    ],
+    [
+      "horse riding",
+      "riding arena"
+    ],
+    [
+      "public building",
+      "public facility"
+    ],
+    [
+      "civic building",
+      "public facility"
+    ],
+    [
+      "beacon",
+      "navigation aid"
+    ],
+    [
+      "government office",
+      "public body"
+    ],
+    [
+      "lifeguard platform",
+      "lifeguard tower"
+    ],
+    [
+      "information",
+      "information point"
+    ],
+    [
+      "parking lot",
+      "parking space"
+    ],
+    [
+      "commercial building",
+      "office building"
+    ],
+    [
+      "boutique shop",
+      "fashion shop"
+    ],
+    [
+      "memorial",
+      "monument"
+    ],
+    [
+      "water point",
+      "water tap"
+    ],
+    [
+      "mobile phone shop",
+      "telecommunication shop"
+    ],
+    [
+      "covered pavilion",
+      "pavilion"
+    ],
+    [
+      "key cutter",
+      "locksmith"
+    ],
+    [
+      "rugby league",
+      "rugby union"
+    ],
+    [
+      "retail shop",
+      "shop"
+    ],
+    [
+      "bar",
+      "pub"
+    ],
+    [
+      "station",
+      "train station"
+    ],
+    [
+      "school",
+      "school building"
+    ],
+    [
+      "food outlet",
+      "restaurant"
+    ],
+    [
+      "bunker silo",
+      "silo"
+    ]
+  ]
+}

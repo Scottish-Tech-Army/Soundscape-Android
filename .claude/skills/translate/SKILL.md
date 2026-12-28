@@ -150,6 +150,10 @@ indistinguishable from this run's. `fetch` deletes its own outputs before writin
   `translations/guidance/_common.md`). After a bulk pass, run
   `python3 .claude/skills/translate/scripts/truncation_check.py <dir> <code>` and
   check every flag against the English.
+- **Check for repeated faults before committing**: run
+  `python3 scripts/check-translations.py --lang <qualifier>` (the `values-*` one) and look
+  at anything new. It catches labels quoted wrongly in help, two features sharing a name,
+  and words that recorded decisions rule out.
 - **Write quotes bare or typographic, never escaped.** Compose Resources shows `\"` and
   `\'` literally ([[composeresources-no-quote-escaping]]); `validate` refuses them. French
   no-break spaces before `: ; ? !` are added at build time (`composeResourcesForBuild`), so

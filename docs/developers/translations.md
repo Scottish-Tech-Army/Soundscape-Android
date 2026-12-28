@@ -72,6 +72,17 @@ A fault that shows up in many languages usually belongs to the template or to th
 
 The `callout-review` skill has these callouts reviewed blind. One agent sees only the translation and writes down what a listener would understand, and a second compares that with the English. It finds wording that reads well but says something else, such as a "Facing north" that is heard as moving north. It doesn't change anything, and it marks wording that a named translator chose, so that a doubt about it becomes a question for a speaker.
 
+### Checking for repeated faults
+
+`scripts/check-translations.py` looks for faults that reviews have found more than once. It takes about a second, and needs no build:
+```
+scripts/check-translations.py                 # every language
+scripts/check-translations.py --lang nl pl    # only these
+```
+It reports help text that quotes a label differently from how the app shows it, one English text translated in two ways, two map features that share a name where hardly any other language does that, words that a recorded decision rules out, and agreed terms that are missing. Features that no current map tag produces are skipped.
+
+The rules are in `translations/checks.json`. When a decision in `translations/guidance/` can be checked by looking for a word, add it there too. A finding is a reason to look, not proof of a fault: if the wording is right, add it to `accepted` with the reason, or to `synonyms` or `different_meanings` if that is true in every language.
+
 ### Feedback from native speakers
 
 Questionnaire answers, emails and Weblate suggestions are turned into recorded decisions in `translations/guidance/<code>.md`, with a corpus-wide sweep for every other string each decision affects. `translations/guidance/_common.md` holds the rules that apply to every language. These files are what every later translation and review pass starts from, so a correction isn't undone by the next pass. The `translation-feedback` and `translation-review` skills do this work. Weblate suggestions are collected with `.claude/skills/translate/scripts/weblate_sync.py suggestions`, which writes one file per language with open suggestions for the feedback skill to review.
