@@ -70,6 +70,8 @@ Run it again after changing strings: the other commands read what the last run w
 
 A fault that shows up in many languages usually belongs to the template or to the code that joins the pieces, not to the translations.
 
+The `callout-review` skill has these callouts reviewed blind. One agent sees only the translation and writes down what a listener would understand, and a second compares that with the English. It finds wording that reads well but says something else, such as a "Facing north" that is heard as moving north. It doesn't change anything, and it marks wording that a named translator chose, so that a doubt about it becomes a question for a speaker.
+
 ### Feedback from native speakers
 
 Questionnaire answers, emails and Weblate suggestions are turned into recorded decisions in `translations/guidance/<code>.md`, with a corpus-wide sweep for every other string each decision affects. `translations/guidance/_common.md` holds the rules that apply to every language. These files are what every later translation and review pass starts from, so a correction isn't undone by the next pass. The `translation-feedback` and `translation-review` skills do this work. Weblate suggestions are collected with `.claude/skills/translate/scripts/weblate_sync.py suggestions`, which writes one file per language with open suggestions for the feedback skill to review.
