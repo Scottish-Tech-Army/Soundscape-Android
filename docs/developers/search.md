@@ -32,6 +32,8 @@ Online searching runs simultaneous searches with the Android system geocoder and
 
 Another complication is that Photon searches are done with a bias towards our current location. We limit Android geocoder searches to about a country size around our current location. However, for local searching this works okay. International cities can be searched on (with Photon providing results), and country wide street addresses can be searched on with Android providing street addresses and Photon perhaps the business address.
 
+The Android geocoder's street address normally comes first in the list. The same address can be in several towns though, and the one it picks may be hundreds of kilometres away. So when a search is nothing more than a house number and street, every result which is exactly that address is listed nearest first, ahead of the rest. If the search says more, such as which town, the geocoders' own order is kept.
+
 ## Displaying the results
 We use a library to format the results of our searches based on the current locale. We also now give the type of the result. This can be city/village/neighbourhood, or a POI type e.g. restaurant, bakery. This is useful information to help users figure out which is the result they are interested in.
 
