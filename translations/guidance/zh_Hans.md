@@ -105,3 +105,16 @@ Most serious fixed:
 Held for a person: `confect_name_to` (reviewer: Open question).
 
 **2026-11-27 — full review, no speaker involved.** All 1697 units read by `/translation-review`; 29 flagged, 27 applied. Most serious: `directions_generic_train`/`_tram` named the vehicle where the note asks for the line, so travel callouts said «沿列车向北行驶»; the eight `directions_along_facing_*` strings («在%1$s上面向北») ran together as «上面» ("above") and now read «在%1$s上，面朝北»; two help strings said «路由您自己选», heard as «路由» ("routing"); `osm_adult_gaming_centre` «成人游戏中心» suggested sexual content and `osm_nightclub` «夜总会» a hostess venue. Left for a human: `help_config_voices_content_ios` keeps the iOS Settings path in English (quote the zh-Hans iOS labels from applelocalization.com), and `siri_short_detail` «详细» is the same word as the Detailed level («详细程度» suggested) but feeds the Siri catalog via `scripts/generate-ios-siri-strings.py`, so change it with the Siri phrases (ZH-C1).
+
+**2026-12-28 — `osm_track`, no speaker involved.** «跑道» → «土路». The app speaks it for unnamed farm and forest tracks (`highway=track`), alone or in phrases like "Track to Moor Road"; the old word was the same word as Running Track, and also a runway. Don't change it back: the English comment used to describe a racing track, and was corrected the same day. It must not share a word with Routes (`routes_title`). AI choice, `unconfirmed`.
+
+**2026-12-28 — full review, no speaker involved.** All 1759 units read by `/translation-review`; 25 flagged, 24 applied. All word choices are AI, `unconfirmed`. Most serious:
+- Speech errors: «已停止监听» suggests eavesdropping → «已停止聆听», matching «正在聆听».
+- `menu_main_menu` «顶层菜单» → «主菜单», the name used elsewhere, with its quote in the audio menu help.
+- `osm_boatyard` «船坞» was the same as Dock → «船艇修造厂»; `osm_variety_store` was the same as General Store → «平价百货店»; `osm_pitch_running` / `osm_running` «跑道» is also a runway → «跑步道»; `osm_contact_line` → «接触网».
+
+Words made consistent: home screen «主屏幕», spaces around "Soundscape" in Chinese text, Wi-Fi. Also changed: `menu_manage_locale` «语言和地区», "four quadrants" → «四个方向», `osm_health_food`, and athletics track, motocross, paragliding and estate agent names that differed for the same English.
+
+Left for a speaker:
+- `osm_service_road` «辅路» is mostly a frontage road beside a main road; the English covers access roads and alleys. «内部道路»? It is also in the callout detail description and help.
+- Do the travel callouts «向北行驶» / «向北前行» sound like instructions to go north (C11)?

@@ -212,7 +212,7 @@
     <string name="menu_rate">Arvostele</string>
     <string name="ui_back_button_title">Takaisin</string>
     <string name="behavior_experiences_route_nav_title">Reitin tiedot</string>
-    <string name="behavior_scavenger_hunt_callout_next_flag">Majakka on asetettu kohteeseen %1$s, %2$s etäisyydellä, reittipiste %3$s (yhteensä %4$s)</string>
+    <string name="behavior_scavenger_hunt_callout_next_flag">Majakka on asetettu kohteeseen %1$s, etäisyys %2$s, reittipiste %3$s (yhteensä %4$s)</string>
     <string name="help_configuration_section_title">Soundscapen konfigurointi</string>
     <string name="help_getting_started_section_title">Näin pääset alkuun</string>
     <string name="help_more_help_section_title">Lisää ohjeita</string>
@@ -399,7 +399,7 @@
     <string name="osm_pitch_badminton">Sulkapallokenttä</string>
     <string name="osm_pitch_handball">Käsipallokenttä</string>
     <string name="osm_pitch_boules">Petanque-kenttä</string>
-    <string name="osm_pitch_athletics">Yleisurheilukenttä</string>
+    <string name="osm_pitch_athletics">Yleisurheilurata</string>
     <string name="osm_pitch_running">Juoksurata</string>
     <string name="osm_pitch_cycling">Pyöräilyrata</string>
     <string name="osm_pitch_motocross">Motocross-rata</string>
@@ -512,8 +512,8 @@
     <string name="first_launch_change_language_hint">muuttaaksesi sovelluksen käyttämää kieltä</string>
     <string name="osm_entrance">Sisäänkäynti</string>
     <string name="osm_main_entrance">pääsisäänkäynti</string>
-    <string name="osm_entrance_named_with_destination">%1$s %2$s osoitteesta %3$s</string>
-    <string name="osm_entrance_with_destination">%1$s %2$s</string>
+    <string name="osm_entrance_named_with_destination">%1$s, %2$s, %3$s</string>
+    <string name="osm_entrance_with_destination">%1$s, %2$s</string>
     <string name="notification_text">Soundscapen sijaintipalvelu toimii myös, kun puhelin on lukittu.</string>
     <string name="cancel_search_contentDescription">Peruuta haku</string>
     <string name="osm_train_station">Rautatieasema</string>
@@ -570,7 +570,7 @@
     <string name="offline_map_details_created">Kartta luotu: %1$s</string>
     <string name="offline_map_details_size_on_phone">Koko puhelimessa: %1$s</string>
     <string name="offline_map_details_size_on_server">Latauskoko: %1$s</string>
-    <string name="offline_map_details_name">Karttanimi: %1$s</string>
+    <string name="offline_map_details_name">Kartan nimi: %1$s</string>
     <string name="offline_map_details_city_list">Kartta sisältää nämä paikat: %1$s</string>
     <string name="offline_map_details_alternate_city_list">Nämä paikat tunnetaan myös nimillä: %1$s</string>
     <string name="offline_map_type_city">Kaupunki ja sen ympäristö</string>
@@ -651,7 +651,7 @@ Ilmoita meille jatkossakin kaikista ongelmista, olivatpa ne kuinka pieniä tahan
     <string name="osm_fire_extinguisher">Sammutin</string>
     <string name="osm_defibrillator">Defibrillaattori</string>
     <string name="osm_guide">Opaste</string>
-    <string name="osm_water">Vesi</string>
+    <string name="osm_water">Vesialue</string>
     <string name="osm_fire_hose">Palosammutusletku</string>
     <string name="osm_fire_flapper">Palontukahdutin</string>
     <string name="osm_information_point">Tietopiste</string>
@@ -668,9 +668,9 @@ Ilmoita meille jatkossakin kaikista ongelmista, olivatpa ne kuinka pieniä tahan
     <string name="osm_bird_hide">Lintuhavaintokoju</string>
     <string name="osm_transformer_tower">Muuntajatorni</string>
     <string name="osm_generic_object">Yleinen kohde</string>
-    <string name="osm_signal">Signaali</string>
+    <string name="osm_signal">Opastin</string>
     <string name="osm_rock">Kivilohkare</string>
-    <string name="osm_kiln">Polttouuni</string>
+    <string name="osm_kiln">Keramiikkauuni</string>
     <string name="osm_crane">Nosturi</string>
     <string name="osm_rune_stone">Riimukivi</string>
     <string name="osm_milestone">Kilometripylväs</string>
@@ -686,7 +686,7 @@ Ilmoita meille jatkossakin kaikista ongelmista, olivatpa ne kuinka pieniä tahan
     <string name="osm_gallows">Hirsipuu</string>
     <string name="osm_speed_camera">Nopeusvalvontakamera</string>
     <string name="osm_siren">Sireeni</string>
-    <string name="osm_pylon">Pyloni</string>
+    <string name="osm_pylon">Suurjännitepylväs</string>
     <string name="osm_mineshaft">Kaivoskuilu</string>
     <string name="osm_flagpole">Lipputanko</string>
     <string name="osm_optical_telegraph">Optinen lennätin</string>
@@ -705,7 +705,7 @@ Ilmoita meille jatkossakin kaikista ongelmista, olivatpa ne kuinka pieniä tahan
     <string name="osm_hut">Maja</string>
     <string name="osm_static_caravan">Kiinteä asuntovaunu</string>
     <string name="osm_bollard">Pollari</string>
-    <string name="osm_block">Este</string>
+    <string name="osm_block">Betonieste</string>
     <string name="osm_waste_disposal">Jätteiden keräyspiste</string>
     <string name="osm_photo_booth">Valokuva-automaatti</string>
     <string name="osm_bbq">Grillipaikka</string>
@@ -796,7 +796,7 @@ Ilmoita meille jatkossakin kaikista ongelmista, olivatpa ne kuinka pieniä tahan
     <string name="osm_ice_stock">Eisstock</string>
     <string name="osm_gymnastics">Voimistelu</string>
     <string name="osm_football">Jalkapallo</string>
-    <string name="osm_field_hockey">Kenttähockey</string>
+    <string name="osm_field_hockey">Maahockey</string>
     <string name="osm_equestrian">Ratsastus</string>
     <string name="osm_cycling">Pyöräily</string>
     <string name="osm_curling">Curling</string>
@@ -888,7 +888,7 @@ Ilmoita meille jatkossakin kaikista ongelmista, olivatpa ne kuinka pieniä tahan
     <string name="osm_wrestling">Paini</string>
     <string name="osm_toboggan">Kelkkarata</string>
     <string name="osm_skiing">Laskettelu</string>
-    <string name="osm_rc_car">Radio-ohjattava auto</string>
+    <string name="osm_rc_car">Radio-ohjattavien autojen rata</string>
     <string name="osm_paddle_tennis">Padel</string>
     <string name="osm_hockey">Maahockey</string>
     <string name="osm_fencing">Miekkailu</string>
@@ -949,8 +949,8 @@ Ilmoita meille jatkossakin kaikista ongelmista, olivatpa ne kuinka pieniä tahan
     <string name="osm_cheese">Juustokauppa</string>
     <string name="osm_bakery">Leipomo</string>
     <string name="osm_telecommunication">Teleliike</string>
-    <string name="osm_tax">Verotoimisto</string>
-    <string name="osm_real_estate_agent">Kiinteistönvälitystoimisto</string>
+    <string name="osm_tax">Veroneuvonta</string>
+    <string name="osm_real_estate_agent">Kiinteistönvälittäjä</string>
     <string name="osm_notary">Notaarin toimisto</string>
     <string name="osm_ngo">Kansalaisjärjestön toimisto</string>
     <string name="osm_lawyer">Asianajaja</string>
@@ -992,7 +992,7 @@ Ilmoita meille jatkossakin kaikista ongelmista, olivatpa ne kuinka pieniä tahan
     <string name="osm_shooting">Ampumarata</string>
     <string name="osm_rugby_union">Rugby</string>
     <string name="osm_orienteering">Suunnistus</string>
-    <string name="osm_netball">Netball</string>
+    <string name="osm_netball">Verkkopallo</string>
     <string name="osm_motor">Moottoriliike</string>
     <string name="osm_kitesurfing">Kitesurffaus</string>
     <string name="osm_karting">Karting</string>
@@ -1003,7 +1003,7 @@ Ilmoita meille jatkossakin kaikista ongelmista, olivatpa ne kuinka pieniä tahan
     <string name="osm_gaelic_games">Gaelilajit</string>
     <string name="osm_diving">Sukellus</string>
     <string name="osm_darts">Tikanheitto</string>
-    <string name="osm_climbing_adventure">Kiipeilyseikkailu</string>
+    <string name="osm_climbing_adventure">Kiipeilypuisto</string>
     <string name="osm_basketball">Koripallo</string>
     <string name="osm_bandy">Jääpallo</string>
     <string name="osm_australian_football">Australialainen jalkapallo</string>
@@ -1081,7 +1081,7 @@ Ilmoita meille jatkossakin kaikista ongelmista, olivatpa ne kuinka pieniä tahan
     <string name="osm_ice_skating">Jääluistelurata</string>
     <string name="osm_horse_racing">Hevoskilparata</string>
     <string name="osm_dog_racing">Koirakilparata</string>
-    <string name="osm_climbing">Kiipeilyalue</string>
+    <string name="osm_climbing">Kiipeilypaikka</string>
     <string name="osm_chess">Shakkikerho</string>
     <string name="osm_canadian_football">Kanadalaisen jalkapallon kenttä</string>
     <string name="osm_beachvolleyball">Rantalentopallokenttä</string>
@@ -1135,7 +1135,7 @@ Ilmoita meille jatkossakin kaikista ongelmista, olivatpa ne kuinka pieniä tahan
     <string name="osm_doctors">Lääkärivastaanotto</string>
     <string name="osm_driving_school">Ajokoulu</string>
     <string name="osm_free_flying">Vapaalento</string>
-    <string name="osm_religion">Uskonto</string>
+    <string name="osm_religion">Uskonnollinen paikka</string>
     <string name="osm_kiosk">Kioski</string>
     <string name="osm_residential">Asuinalue</string>
     <string name="osm_food">Ruokapaikka</string>
@@ -1204,7 +1204,7 @@ Ilmoita meille jatkossakin kaikista ongelmista, olivatpa ne kuinka pieniä tahan
     <string name="osm_arts_centre">Taidekeskus</string>
     <string name="osm_ranger_station">Metsänvartijan asema</string>
     <string name="osm_hospital">Sairaala</string>
-    <string name="osm_track">Rata</string>
+    <string name="osm_track">Polku</string>
     <string name="osm_conference_centre">Konferenssikeskus</string>
     <string name="osm_viewpoint">Näköalapaikka</string>
     <string name="osm_supermarket">Supermarketti</string>
@@ -1285,7 +1285,7 @@ Ilmoita meille jatkossakin kaikista ongelmista, olivatpa ne kuinka pieniä tahan
     <string name="osm_station">Asema</string>
     <string name="osm_toll_booth">Maksupiste</string>
     <string name="osm_lift">Hissi</string>
-    <string name="osm_unmanaged_crossing">Ohjaamaton suojatie</string>
+    <string name="osm_unmanaged_crossing">Suojatie ilman liikennevaloja</string>
     <string name="osm_pharmacy">Apteekki</string>
     <string name="osm_kneipp_water_cure">Kneipp-vesihoitola</string>
     <string name="osm_food_court">Ruokailualue</string>
@@ -1323,7 +1323,7 @@ Ilmoita meille jatkossakin kaikista ongelmista, olivatpa ne kuinka pieniä tahan
     <string name="osm_cliff">Jyrkänne</string>
     <string name="osm_training_area">Harjoitusalue</string>
     <string name="osm_log">Tukki</string>
-    <string name="osm_jersey_barrier">Jersey-kaide</string>
+    <string name="osm_jersey_barrier">Betonikaide</string>
     <string name="osm_construction_site">Rakennustyömaa</string>
     <string name="osm_ridge">Harjanne</string>
     <string name="osm_nuclear_explosion_site">Ydinkoepaikka</string>
@@ -1428,7 +1428,7 @@ Ilmoita meille jatkossakin kaikista ongelmista, olivatpa ne kuinka pieniä tahan
     <string name="offline_map_download_complete">Lataus valmis</string>
     <string name="offline_map_download_cancelled">Lataus peruutettu</string>
     <string name="offline_map_download_error">Latausvirhe</string>
-    <string name="behavior_scavenger_hunt_callout_next_flag_short_route">Majakka on asetettu kohteeseen %1$s, %2$s etäisyydellä</string>
+    <string name="behavior_scavenger_hunt_callout_next_flag_short_route">Majakka on asetettu kohteeseen %1$s, etäisyys %2$s</string>
     <string name="route_beacon_progress">Majakka kohteessa %1$s</string>
     <string name="menu_route">Reitin hallinta</string>
     <string name="menu_route_next_waypoint">Seuraava reittipiste</string>
@@ -1479,7 +1479,7 @@ Ilmoita meille jatkossakin kaikista ongelmista, olivatpa ne kuinka pieniä tahan
     <string name="voice_cmd_speech_recognition_error_unknown">Tuntematon virhe puheentunnistuksessa.</string>
     <string name="voice_cmd_speech_recognition_error_unsupported">Tässä puhelimessa ei tueta puheentunnistusta.</string>
     <string name="settings_voice_command_listening_prompt">Ilmoita kuuntelun aloitus</string>
-    <string name="settings_voice_command_listening_prompt_description">Lausu kuuntelukehotus ennen puheentunnistuksen alkamista.</string>
+    <string name="settings_voice_command_listening_prompt_description">Sovellus kertoo kuuntelevansa, ennen kuin puheentunnistus alkaa.</string>
     <string name="settings_voice_command_microphone">Mikrofoni</string>
     <string name="settings_voice_command_microphone_description">Valitse, mitä mikrofonia käytetään puhekomentoja varten.</string>
     <string name="battery_optimization_title">Akun käyttö taustalla</string>
@@ -1588,7 +1588,7 @@ Ilmoita meille jatkossakin kaikista ongelmista, olivatpa ne kuinka pieniä tahan
     <string name="head_tracker_status_calibrated">Pään seurantalaite %1$s kalibroitu</string>
     <string name="head_tracker_status_calibrated_battery">Pään seurantalaite %1$s kalibroitu, akku %2$d prosenttia</string>
     <string name="sleep_snoozing">Odotustila</string>
-    <string name="sleep_sleeping_wake_on_leave_message">Soundscape on tällä hetkellä odotustilassa. Kun poistut nykyisestä sijainnistasi, Soundscape herää automaattisesti. Odotustila käyttää Sijaintipalveluita vähävirtaisessa tilassa puhelimesi akun säästämiseksi. Napauta alla olevaa painiketta herättääksesi Soundscapen nyt.</string>
+    <string name="sleep_sleeping_wake_on_leave_message">Soundscape on tällä hetkellä odotustilassa. Kun poistut nykyisestä sijainnistasi, Soundscape herää automaattisesti. Odotustila käyttää sijaintipalveluita vähävirtaisessa tilassa puhelimesi akun säästämiseksi. Napauta alla olevaa painiketta herättääksesi Soundscapen nyt.</string>
     <string name="sleep_wake_on_leave">Herää kun poistut</string>
     <string name="osm_motorway">Moottoritie</string>
     <string name="osm_trunk">Pääväylä</string>
@@ -1612,7 +1612,7 @@ Ilmoita meille jatkossakin kaikista ongelmista, olivatpa ne kuinka pieniä tahan
     <string name="directions_on_road_at_junction">{Tiellä %1$s}, %2$s</string>
     <string name="directions_at_junction_inline">kohdassa %1$s</string>
     <string name="directions_on_road_and_settlement_since">{Tiellä %1$s} ja lähellä kohdetta %2$s, %3$s asemalta %4$s</string>
-    <string name="directions_towards_settlement">kohti kohdetta %1$s, %2$s päässä</string>
+    <string name="directions_towards_settlement">kohti kohdetta %1$s, etäisyys %2$s</string>
     <string name="directions_away_from_settlement">poispäin kohteesta %1$s, %2$s takanasi</string>
     <string name="directions_near_settlement_inline">lähellä kohdetta %1$s</string>
     <string name="directions_close_to_settlement_inline">lähellä kohdetta %1$s</string>
@@ -1636,7 +1636,7 @@ Ilmoita meille jatkossakin kaikista ongelmista, olivatpa ne kuinka pieniä tahan
     <string name="first_launch_permissions_location_denied">Asetuksena ei ole ”Aina”. Napauta avataksesi Asetukset, valitse sitten ”Sijainti”, valitse ”Aina” ja ota ”Tarkka sijainti” käyttöön.</string>
     <string name="talkback_double_tap_template">Kaksoisnapauta %1$s</string>
     <string name="menu_manage_locale">Alueasetukset</string>
-    <string name="callouts_audio_beacon_distance">Majakka on tällä hetkellä %1$s päässä</string>
+    <string name="callouts_audio_beacon_distance">Etäisyys majakkaan on tällä hetkellä %1$s</string>
     <string name="directions_street_settlement">%1$s, %2$s</string>
     <string name="confect_name_next_to">%1$s kohteen %2$s vieressä</string>
     <string name="street_description_relative_near">{Kadulla %1$s} lähellä kohdetta %2$s</string>
@@ -1646,12 +1646,12 @@ Ilmoita meille jatkossakin kaikista ongelmista, olivatpa ne kuinka pieniä tahan
     <string name="directions_entering_tunnel_named">Siirryt kohteeseen %1$s</string>
     <string name="directions_entering_tunnel_vehicle">Ajetaan tunneliin</string>
     <string name="directions_entering_tunnel_named_vehicle">Siirryt kohteeseen %1$s</string>
-    <string name="help_assistant_page_title">Sirin äänikomennot</string>
+    <string name="help_assistant_page_title">Sirin puhekomennot</string>
     <string name="help_assistant_how_heading">Näin pyydät</string>
     <string name="help_assistant_commands_heading">Mitä voit pyytää</string>
     <string name="help_assistant_notes_heading">Hyvä tietää</string>
     <string name="help_text_assistant_what_ios">iPhonessa voit pyytää Siriä tekemään asioita Soundscapessa koskematta puhelimeen. Voit esimerkiksi kuunnella ilmoituksen, aloittaa reitin tai asettaa majakan merkitsimeen.\n\nSoundscape vastaa omalla äänellään, tutuilla ilmoituksillaan ja majakan äänillä. Näin kuulet jokaisen äänen edelleen paikan suunnasta.</string>
-    <string name="help_text_assistant_when">Käytä äänikomentoja, kun puhelin on taskussa tai kätesi ovat täynnä. Ne toimivat, kun Soundscape on taustalla ja kun puhelin on lukittu. Ilmoituksen pyytäminen ei avaa sovellusta.\n\nKuuntelijana on Siri, ei Soundscape. Soundscape ei siis koskaan käytä mikrofoniasi, ja Bluetooth-kuulokkeidesi äänenlaatu pysyy korkeana.</string>
+    <string name="help_text_assistant_when">Käytä puhekomentoja, kun puhelin on taskussa tai kätesi ovat täynnä. Ne toimivat, kun Soundscape on taustalla ja kun puhelin on lukittu. Ilmoituksen pyytäminen ei avaa sovellusta.\n\nKuuntelijana on Siri, ei Soundscape. Soundscape ei siis koskaan käytä mikrofoniasi, ja Bluetooth-kuulokkeidesi äänenlaatu pysyy korkeana.</string>
     <string name="help_text_assistant_how_ios">Kaikilla komennoilla on sama muoto: *”Soundscape”*, sitten ryhmä ja sitten valintasi. Esimerkiksi *”Soundscape ympäristö Lähiympäristö”*.\n\nVoit myös pysähtyä ryhmän jälkeen, jolloin Siri kysyy, minkä valinnan haluat. Näin jokainen ryhmä toimii puhuttuna valikkona. Muistettavia ryhmiä on vain seitsemän.</string>
     <string name="help_text_assistant_commands_ios">*”Soundscape ympäristö”* — sitten *Oma sijaintini*, *Lähiympäristö*, *Edessäpäin*, *Lähiympäristön merkitsimet*, *Ilmoita majakasta* tai *Majakan tiedot*.\n\n*”Soundscape reitti”* — sitten *Seuraava reittipiste*, *Edellinen reittipiste*, *Hiljennä majakka* tai *Pysäytä*.\n\n*”Soundscape aloita reitti”* — sitten jonkin reittisi nimi.\n\n*”Soundscape majakka”* — sitten jonkin merkitsimesi nimi.\n\n*”Soundscape pysäytä majakka”*.\n\n*”Soundscape yksityiskohdat”* — sitten *Äänetön*, *Olennainen*, *Yksinkertaistettu* tai *Yksityiskohtainen*. *Äänetön* kytkee automaattiset ilmoitukset pois.\n\n*”Soundscape luettelo”* — sitten *Reitit*, *Merkitsimet* tai *Komennot*. *Komennot* lukee tämän luettelon sinulle.</string>
     <string name="help_text_assistant_notes_ios">Komennot näkyvät myös Pikakomennot-sovelluksessa ja iOS:n Asetukset-sovelluksessa kohdassa *Siri*. Siellä näet koko luettelon ja voit lisätä mille tahansa komennolle oman sanamuotosi.</string>
@@ -1738,7 +1738,7 @@ Ilmoita meille jatkossakin kaikista ongelmista, olivatpa ne kuinka pieniä tahan
     <string name="siri_short_detail">Yksityiskohdat</string>
     <string name="siri_param_level">Taso</string>
     <string name="siri_desc_callout_detail">Määrittää, kuinka paljon Soundscape puhuu kävellessäsi.</string>
-    <string name="intersection_approaching_intersection_distance">Risteys %1$s päässä</string>
+    <string name="intersection_approaching_intersection_distance">Risteykseen %1$s</string>
     <string name="microsoft_copyright">[Alkuperäinen Soundscape-sovellus ©Microsoft Corporation](https://github.com/microsoft/soundscape) tarjosi äänimajakan äänet ja monet käännöksistä, ja se on saatavilla käytettäväksi [MIT-lisenssin](https://github.com/microsoft/soundscape/blob/main/LICENSE.txt) nojalla.</string>
     <string name="soundscape_community_copyright">[Soundscape Community ©Soundscape Community contributors](https://github.com/soundscape-community/soundscape) -yhteisön vapaaehtoiset paransivat useita käännöksiä, jotka ovat saatavilla käytettäväksi [MIT-lisenssin](https://github.com/soundscape-community/soundscape/blob/main/LICENSE.txt) nojalla.</string>
     <string name="help_gps_accuracy_page_title">GPS-tarkkuus</string>

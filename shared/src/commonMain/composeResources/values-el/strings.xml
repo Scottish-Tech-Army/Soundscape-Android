@@ -250,7 +250,7 @@
     <string name="first_launch_soundscape_language">Γλώσσα Soundscape</string>
     <string name="first_launch_soundscape_language_text">Επιλέξτε τη γλώσσα που θέλετε να χρησιμοποιεί το Soundscape. Μπορείτε πάντα να αλλάξετε την επιλογή σας στις ρυθμίσεις της εφαρμογής.</string>
     <string name="first_launch_welcome_title">Καλώς ήρθατε!</string>
-    <string name="first_launch_welcome_description">Περιηγηθείτε με εμπιστοσύνη χρησιμοποιώντας τον χωρικό ήχο του Soundscape</string>
+    <string name="first_launch_welcome_description">Περιηγηθείτε με σιγουριά χρησιμοποιώντας τον χωρικό ήχο του Soundscape</string>
     <string name="first_launch_welcome_button">Ξεκινήστε</string>
     <string name="first_launch_headphones_title">Ακρόαση του Soundscape</string>
     <string name="first_launch_headphones_message_1">Το Soundscape λειτουργεί τέλεια με οποιοδήποτε ζεύγος ακουστικών. Εάν θέλετε να χρησιμοποιήσετε ακουστικά, πάρτε τα τώρα.</string>
@@ -400,7 +400,7 @@
     <string name="osm_pitch_handball">Γήπεδο χάντμπολ</string>
     <string name="osm_pitch_boules">Γήπεδο πετάνκ</string>
     <string name="osm_pitch_athletics">Στίβος</string>
-    <string name="osm_pitch_running">Διάδρομος τρεξίματος</string>
+    <string name="osm_pitch_running">Πίστα τρεξίματος</string>
     <string name="osm_pitch_cycling">Ποδηλατοδρόμιο</string>
     <string name="osm_pitch_motocross">Πίστα μοτοκρός</string>
     <string name="osm_pitch_karting">Πίστα καρτ</string>
@@ -420,7 +420,7 @@
     <string name="osm_pitch_climbing">Χώρος αναρρίχησης</string>
     <string name="osm_pitch_yoga">Χώρος γιόγκα</string>
     <string name="osm_pitch_gymnastics">Χώρος γυμναστικής</string>
-    <string name="osm_pitch_free_flying">Χώρος αλεξιπτωτισμού πλαγιάς</string>
+    <string name="osm_pitch_free_flying">Χώρος παραπέντε</string>
     <string name="osm_swimming_pool">Πισίνα</string>
     <string name="osm_garden">Κήπος</string>
     <string name="osm_park">Πάρκο</string>
@@ -512,8 +512,8 @@
     <string name="first_launch_change_language_hint">αλλάξτε τη γλώσσα που χρησιμοποιεί η εφαρμογή</string>
     <string name="osm_entrance">Είσοδος</string>
     <string name="osm_main_entrance">κύρια είσοδος</string>
-    <string name="osm_entrance_named_with_destination">%1$s %2$s από %3$s</string>
-    <string name="osm_entrance_with_destination">%1$s %2$s</string>
+    <string name="osm_entrance_named_with_destination">%1$s, %2$s από %3$s</string>
+    <string name="osm_entrance_with_destination">%1$s, %2$s</string>
     <string name="notification_text">Η υπηρεσία τοποθεσίας του Soundscape λειτουργεί ακόμα και όταν το τηλέφωνο είναι κλειδωμένο.</string>
     <string name="cancel_search_contentDescription">Ακύρωση αναζήτησης</string>
     <string name="osm_train_station">Σιδηροδρομικός σταθμός</string>
@@ -577,7 +577,7 @@
     <string name="offline_map_type_state">Ολόκληρη η πολιτεία ή η επαρχία</string>
     <string name="offline_map_type_country">Ολόκληρη η χώρα</string>
     <string name="offline_map_storage_title">Αποθήκευση χαρτών εκτός σύνδεσης</string>
-    <string name="offline_map_storage_description">Μπορείτε να κατεβάσετε χάρτες και να τους αποθηκεύσετε στο τηλέφωνό σας ώστε το Soundscape να λειτουργεί χωρίς σύνδεση στο Internet. Από προεπιλογή, οι χάρτες αποθηκεύονται στον εξωτερικό αποθηκευτικό χώρο του τηλεφώνου σας, αλλά μπορείτε να επιλέξετε εδώ διαφορετική τοποθεσία.</string>
+    <string name="offline_map_storage_description">Μπορείτε να κατεβάσετε χάρτες και να τους αποθηκεύσετε στο τηλέφωνό σας ώστε το Soundscape να λειτουργεί χωρίς σύνδεση στο διαδίκτυο. Από προεπιλογή, οι χάρτες αποθηκεύονται στον εξωτερικό αποθηκευτικό χώρο του τηλεφώνου σας, αλλά μπορείτε να επιλέξετε εδώ διαφορετική τοποθεσία.</string>
     <string name="offline_map_wifi_only">Χρησιμοποιήστε μόνο Wi‑Fi για τη λήψη χαρτών</string>
     <string name="text_field_clear_text">Καθαρισμός κειμένου</string>
     <string name="text_field_paste">Επικόλληση</string>
@@ -636,8 +636,8 @@
     <string name="osm_office">Γραφείο</string>
     <string name="osm_school">Σχολείο</string>
     <string name="osm_roof">Στέγη</string>
-    <string name="osm_convenience">Παντοπωλείο</string>
-    <string name="osm_lift_gate">Ανασηκούμενη πύλη</string>
+    <string name="osm_convenience">Ψιλικατζίδικο</string>
+    <string name="osm_lift_gate">Μπάρα εισόδου</string>
     <string name="osm_toilets">Τουαλέτες</string>
     <string name="osm_parking">Χώρος στάθμευσης</string>
     <string name="osm_taxi">Στάση ταξί</string>
@@ -651,7 +651,7 @@
     <string name="osm_fire_extinguisher">Πυροσβεστήρας</string>
     <string name="osm_defibrillator">Απινιδωτής</string>
     <string name="osm_guide">Πινακίδα κατεύθυνσης</string>
-    <string name="osm_water">Νερό</string>
+    <string name="osm_water">Υδάτινη επιφάνεια</string>
     <string name="osm_fire_hose">Σωλήνας πυρόσβεσης</string>
     <string name="osm_fire_flapper">Χειροκίνητο εργαλείο κατάσβεσης</string>
     <string name="osm_information_point">Πληροφοριακό σημείο</string>
@@ -705,7 +705,7 @@
     <string name="osm_hut">Οικίσκος</string>
     <string name="osm_static_caravan">Σταθερό τροχόσπιτο</string>
     <string name="osm_bollard">Κολωνάκι</string>
-    <string name="osm_block">Μπλοκ</string>
+    <string name="osm_block">Τσιμεντένιο μπλοκ</string>
     <string name="osm_waste_disposal">Σημείο απόθεσης απορριμμάτων</string>
     <string name="osm_photo_booth">Θάλαμος φωτογραφιών</string>
     <string name="osm_bbq">Μπάρμπεκιου</string>
@@ -888,7 +888,7 @@
     <string name="osm_wrestling">Χώρος πάλης</string>
     <string name="osm_toboggan">Πίστα τομπογκάν</string>
     <string name="osm_skiing">Σκι</string>
-    <string name="osm_rc_car">Τηλεκατευθυνόμενο αυτοκίνητο</string>
+    <string name="osm_rc_car">Πίστα τηλεκατευθυνόμενων αυτοκινήτων</string>
     <string name="osm_paddle_tennis">Γήπεδο πάντελ</string>
     <string name="osm_hockey">Χόκεϊ</string>
     <string name="osm_fencing">Ξιφασκία</string>
@@ -943,13 +943,13 @@
     <string name="osm_interior_decoration">Κατάστημα διακόσμησης</string>
     <string name="osm_houseware">Κατάστημα οικιακών ειδών</string>
     <string name="osm_erotic">Κατάστημα ερωτικών ειδών</string>
-    <string name="osm_beauty">Κατάστημα καλλυντικών</string>
+    <string name="osm_beauty">Ινστιτούτο αισθητικής</string>
     <string name="osm_wine">Κατάστημα κρασιού</string>
     <string name="osm_dairy">Γαλακτοπωλείο</string>
     <string name="osm_cheese">Τυροπωλείο</string>
     <string name="osm_bakery">Αρτοποιείο</string>
     <string name="osm_telecommunication">Κατάστημα τηλεπικοινωνιών</string>
-    <string name="osm_tax">Γραφείο φορολογίας</string>
+    <string name="osm_tax">Φοροτεχνικό γραφείο</string>
     <string name="osm_real_estate_agent">Μεσιτικό γραφείο</string>
     <string name="osm_notary">Συμβολαιογράφος</string>
     <string name="osm_ngo">Γραφείο ΜΚΟ</string>
@@ -975,7 +975,7 @@
     <string name="osm_carpet_layer">Τοποθετητής χαλιών</string>
     <string name="osm_beekeeper">Μελισσοκόμος</string>
     <string name="osm_public">Δημόσια εγκατάσταση</string>
-    <string name="osm_dormitory">Εστία</string>
+    <string name="osm_dormitory">Φοιτητική εστία</string>
     <string name="osm_apartments">Διαμερίσματα</string>
     <string name="osm_internet_cafe">Ίντερνετ καφέ</string>
     <string name="osm_shoe_shop">Κατάστημα υποδημάτων</string>
@@ -1003,7 +1003,7 @@
     <string name="osm_gaelic_games">Γαελικά παιχνίδια</string>
     <string name="osm_diving">Καταδύσεις</string>
     <string name="osm_darts">Βελάκια</string>
-    <string name="osm_climbing_adventure">Περιπετειώδης αναρρίχηση</string>
+    <string name="osm_climbing_adventure">Πάρκο αναρρίχησης</string>
     <string name="osm_basketball">Μπάσκετ</string>
     <string name="osm_bandy">Μπάντι</string>
     <string name="osm_australian_football">Αυστραλιανό ποδόσφαιρο</string>
@@ -1012,7 +1012,7 @@
     <string name="osm_lottery">Πρακτορείο λαχείων</string>
     <string name="osm_trophy">Κατάστημα βραβείων</string>
     <string name="osm_music">Μουσικό κατάστημα</string>
-    <string name="osm_games">Κατάστημα παιχνιδιών</string>
+    <string name="osm_games">Κατάστημα επιτραπέζιων και βιντεοπαιχνιδιών</string>
     <string name="osm_tyres">Κατάστημα ελαστικών</string>
     <string name="osm_sports">Κατάστημα αθλητικών ειδών</string>
     <string name="osm_outdoor">Κατάστημα υπαίθριου εξοπλισμού</string>
@@ -1035,7 +1035,7 @@
     <string name="osm_clothes">Κατάστημα ρούχων</string>
     <string name="osm_butcher">Κρεοπωλείο</string>
     <string name="osm_water_utility">Υπηρεσία ύδρευσης</string>
-    <string name="osm_realtor">Μεσίτης ακινήτων</string>
+    <string name="osm_realtor">Μεσιτικό γραφείο</string>
     <string name="osm_company">Εταιρεία</string>
     <string name="osm_accountant">Λογιστής</string>
     <string name="osm_bunker_silo">Σιλό αποθήκευσης (bunker)</string>
@@ -1070,7 +1070,7 @@
     <string name="osm_caravan_site">Χώρος τροχόσπιτων</string>
     <string name="osm_weightlifting">Κέντρο άρσης βαρών</string>
     <string name="osm_taekwondo">Όμιλος ταεκβοντό</string>
-    <string name="osm_swimming">Κολυμβητήριο</string>
+    <string name="osm_swimming">Πισίνα</string>
     <string name="osm_surfing">Περιοχή για σερφ</string>
     <string name="osm_skating">Πίστα πατινάζ</string>
     <string name="osm_racquet">Εγκατάσταση αθλημάτων ρακέτας</string>
@@ -1126,7 +1126,7 @@
     <string name="osm_photographer">Φωτογράφος</string>
     <string name="osm_insulation">Μόνωση</string>
     <string name="osm_electrician">Ηλεκτρολόγος</string>
-    <string name="osm_dressmaker">Ράφτης</string>
+    <string name="osm_dressmaker">Μοδίστρα</string>
     <string name="osm_caterer">Υπηρεσία τροφοδοσίας</string>
     <string name="osm_terrace">Βεράντα</string>
     <string name="osm_toy_shop">Κατάστημα παιχνιδιών</string>
@@ -1135,7 +1135,7 @@
     <string name="osm_doctors">Ιατρείο</string>
     <string name="osm_driving_school">Σχολή οδηγών</string>
     <string name="osm_free_flying">Ελεύθερη πτήση</string>
-    <string name="osm_religion">Θρησκεία</string>
+    <string name="osm_religion">Θρησκευτικός χώρος</string>
     <string name="osm_kiosk">Περίπτερο</string>
     <string name="osm_residential">Κατοικημένη περιοχή</string>
     <string name="osm_food">Κατάστημα τροφίμων</string>
@@ -1151,7 +1151,7 @@
     <string name="osm_telescope">Τηλεσκόπιο</string>
     <string name="osm_pier">Αποβάθρα</string>
     <string name="osm_observatory">Αστεροσκοπείο</string>
-    <string name="osm_reservoir">Δεξαμενή νερού</string>
+    <string name="osm_reservoir">Ταμιευτήρας νερού</string>
     <string name="osm_monument">Μνημείο</string>
     <string name="osm_battlefield">Πεδίο μάχης</string>
     <string name="osm_planetarium">Πλανητάριο</string>
@@ -1184,7 +1184,7 @@
     <string name="osm_alpine_hut">Ορεινό καταφύγιο</string>
     <string name="osm_plant">Βιομηχανική μονάδα</string>
     <string name="osm_insurance">Γραφείο ασφάλισης</string>
-    <string name="osm_airfield">Αεροδρόμιο</string>
+    <string name="osm_airfield">Μικρό αεροδρόμιο</string>
     <string name="osm_water_tower">Υδατόπυργος</string>
     <string name="osm_pumping_station">Αντλιοστάσιο</string>
     <string name="osm_hot_water_tank">Δεξαμενή ζεστού νερού</string>
@@ -1204,7 +1204,7 @@
     <string name="osm_arts_centre">Πολιτιστικό κέντρο</string>
     <string name="osm_ranger_station">Σταθμός δασοφυλάκων</string>
     <string name="osm_hospital">Νοσοκομείο</string>
-    <string name="osm_track">Πίστα</string>
+    <string name="osm_track">Χωματόδρομος</string>
     <string name="osm_conference_centre">Κέντρο συνεδρίων</string>
     <string name="osm_viewpoint">Σημείο θέας</string>
     <string name="osm_supermarket">Σούπερ μάρκετ</string>
@@ -1240,7 +1240,7 @@
     <string name="osm_monastery">Μοναστήρι</string>
     <string name="osm_locomotive">Μηχανή τρένου</string>
     <string name="osm_fort">Φρούριο</string>
-    <string name="osm_services">Σταθμός εξυπηρέτησης</string>
+    <string name="osm_services">Σταθμός εξυπηρέτησης αυτοκινητιστών</string>
     <string name="osm_lifeguard_tower">Πύργος ναυαγοσώστη</string>
     <string name="osm_temple">Ναός</string>
     <string name="osm_national_park">Εθνικό πάρκο</string>
@@ -1260,7 +1260,7 @@
     <string name="osm_windmill">Ανεμόμυλος</string>
     <string name="osm_watermill">Υδρόμυλος</string>
     <string name="osm_communications_tower">Πύργος επικοινωνιών</string>
-    <string name="osm_swimming_area">Περιοχή κολύμβησης</string>
+    <string name="osm_swimming_area">Χώρος κολύμβησης</string>
     <string name="osm_slipway">Ράμπα καθέλκυσης σκαφών</string>
     <string name="osm_nature_reserve">Φυσικό καταφύγιο</string>
     <string name="osm_marina">Μαρίνα</string>
@@ -1285,7 +1285,7 @@
     <string name="osm_station">Σταθμός</string>
     <string name="osm_toll_booth">Θάλαμος διοδίων</string>
     <string name="osm_lift">Ανελκυστήρας</string>
-    <string name="osm_unmanaged_crossing">Διάβαση πεζών χωρίς έλεγχο</string>
+    <string name="osm_unmanaged_crossing">Διάβαση πεζών χωρίς φανάρι</string>
     <string name="osm_pharmacy">Φαρμακείο</string>
     <string name="osm_kneipp_water_cure">Θεραπεία Kneipp με νερό</string>
     <string name="osm_food_court">Χώρος εστίασης</string>
@@ -1338,7 +1338,7 @@
     <string name="osm_ambulance_station">Σταθμός ασθενοφόρων</string>
     <string name="osm_spikes">Ταινία ακίδων (εμπόδιο ελαστικών)</string>
     <string name="osm_generic_hazard">Γενικός κίνδυνος</string>
-    <string name="osm_contact_line">Γραμμή επαφής</string>
+    <string name="osm_contact_line">Εναέρια γραμμή τροφοδοσίας</string>
     <string name="osm_danger_area">Επικίνδυνη περιοχή</string>
     <string name="osm_chain">Αλυσίδα (εμπόδιο πρόσβασης)</string>
     <string name="osm_parking_space">Θέση στάθμευσης</string>
@@ -1384,7 +1384,7 @@
     <string name="tour_markers_and_routes">Έχετε πλέον δημιουργήσει επιτυχώς έναν δείκτη. Ας αναπαράξουμε ένα ηχητικό σήμα για να μας καθοδηγήσει σε αυτήν την τοποθεσία. Πατήστε «Δείκτες», ακριβώς κάτω από τις «Κοντινές τοποθεσίες».</string>
     <string name="tour_start_beacon">Τώρα βρίσκεστε στην οθόνη Δείκτες, όπου εμφανίζονται όλοι οι αποθηκευμένοι δείκτες σας. Επιλέξτε έναν δείκτη και όταν εμφανιστεί η οθόνη «Λεπτομέρειες τοποθεσίας», πατήστε «Έναρξη ηχητικού σήματος».</string>
     <string name="tour_beacon_demo">Τώρα μπορείτε να ακούσετε το ηχητικό σήμα. Παίζει από την κατεύθυνση του προορισμού σας. Καθώς στρέφετε το τηλέφωνό σας, θα ακούτε το ηχητικό σήμα να μετακινείται και να αλλάζει ήχο. Δοκιμάστε το τώρα.</string>
-    <string name="tour_beacon_demo_locked">Όταν το τηλέφωνό σας είναι κλειδωμένο, το ηχητικό σήμα θα συνεχίσει να παίζει. Εάν περπατάτε ή βρίσκεστε σε όχημα, η εφαρμογή χρησιμοποιεί την κατεύθυνση της κίνησής σας για την αναπαραγωγή του ηχητικού σήματος. Ωστόσο, ακόμη και όταν το τηλέφωνό σας είναι κλειδωμένο, μπορείτε να το κρατήσετε επίπεδο μπροστά σας, σαν πυξίδα. Τότε το ηχητικό σήμα χρησιμοποιεί την κατεύθυνση προς την οποία δείχνει το τηλέφωνό σας. Δοκιμάστε το τώρα.</string>
+    <string name="tour_beacon_demo_locked">Όταν το τηλέφωνό σας είναι κλειδωμένο, το ηχητικό σήμα θα συνεχίσει να παίζει. Εάν περπατάτε ή βρίσκεστε σε όχημα, η εφαρμογή χρησιμοποιεί την κατεύθυνση της κίνησής σας για την αναπαραγωγή του ηχητικού σήματος. Ωστόσο, ακόμη και όταν το τηλέφωνό σας είναι κλειδωμένο, μπορείτε να το κρατήσετε οριζόντια μπροστά σας, σαν πυξίδα. Τότε το ηχητικό σήμα χρησιμοποιεί την κατεύθυνση προς την οποία δείχνει το τηλέφωνό σας. Δοκιμάστε το τώρα.</string>
     <string name="tour_stop_beacon">Όταν είστε έτοιμοι να σταματήσετε το ηχητικό σήμα, πατήστε το κουμπί «Διακοπή διαδρομής».</string>
     <string name="tour_finish">Αυτό ολοκληρώνει τον οδηγό. Μπορείτε να τον εκτελέσετε ξανά από το κύριο μενού. Ελπίζουμε να βρείτε την εφαρμογή χρήσιμη!</string>
     <string name="tour_cancel">Ο καθοδηγούμενος οδηγός ακυρώθηκε. Εάν θέλετε, μπορείτε να τον εκτελέσετε ξανά από το κύριο μενού.</string>
@@ -1429,7 +1429,7 @@
     <string name="offline_map_download_cancelled">Η λήψη ακυρώθηκε</string>
     <string name="offline_map_download_error">Σφάλμα κατά τη λήψη</string>
     <string name="behavior_scavenger_hunt_callout_next_flag_short_route">Το ηχητικό σήμα ορίζεται σε %1$s, σε απόσταση %2$s</string>
-    <string name="route_beacon_progress">Το ηχητικό σήμα στο %1$s</string>
+    <string name="route_beacon_progress">Ηχητικό σήμα σε %1$s</string>
     <string name="menu_route">Έλεγχος διαδρομής</string>
     <string name="menu_route_next_waypoint">Επόμενο σημείο πορείας</string>
     <string name="menu_route_previous_waypoint">Προηγούμενο σημείο πορείας</string>
@@ -1575,7 +1575,7 @@
     </plurals>
     <string name="help_config_voices_content_ios">Το Soundscape μπορεί να χρησιμοποιήσει οποιαδήποτε φωνή είναι εγκατεστημένη στο iPhone σας, εκτός από τις φωνές της Siri. Οι φωνές *Enhanced* ακούγονται καλύτερα, αλλά πρέπει πρώτα να τις κατεβάσετε. Στην εφαρμογή Ρυθμίσεις του iOS, μεταβείτε στο Προσβασιμότητα &gt; Ανάγνωση και ομιλία &gt; Φωνές και επιλέξτε μια φωνή. Πριν από το iOS 26, το *Ανάγνωση και ομιλία* λέγεται *Εκφωνούμενο περιεχόμενο*. Για να επιλέξετε φωνή στο Soundscape, ανοίξτε το μενού και επιλέξτε *Ρυθμίσεις*, μετά *Ήχος* και μετά *Φωνές*.</string>
     <string name="settings_mix_audio">Μείξη ήχου με άλλες εφαρμογές</string>
-    <string name="settings_mix_audio_description">Όταν είναι απενεργοποιημένη, άλλες εφαρμογές ήχου θα παύουν και θα είναι διαθέσιμοι οι έλεγχοι πολυμέσων στην οθόνη κλειδώματος</string>
+    <string name="settings_mix_audio_description">Όταν είναι απενεργοποιημένη, άλλες εφαρμογές ήχου θα μπαίνουν σε παύση και θα είναι διαθέσιμα τα στοιχεία ελέγχου πολυμέσων στην οθόνη κλειδώματος</string>
     <string name="settings_head_tracking">Ενεργοποίηση παρακολούθησης κεφαλής</string>
     <string name="settings_head_tracking_description">Τοποθετήστε τον χωρικό ήχο σε σχέση με την κατεύθυνση που κοιτάει το κεφάλι σας, χρησιμοποιώντας δεδομένα κίνησης από υποστηριζόμενα AirPods, Bose Frames ή εξωτερικό Bluetooth IMU. Η βαθμονόμηση γίνεται αυτόματα όσο περπατάτε.</string>
     <string name="settings_head_tracking_description_android">Ο τρισδιάστατος ήχος περιστρέφεται με το κεφάλι σας αντί για το τηλέφωνο. Λειτουργεί με Bose Frames ή με αισθητήρα κίνησης Bluetooth της WitMotion που φοράτε στο κεφάλι. Τα πρώτα 30 δευτερόλεπτα κίνησης χρησιμοποιούνται για τη βαθμονόμηση της παρακολούθησης κεφαλής και στη συνέχεια η κατεύθυνση του κεφαλιού σας ελέγχει τη θέση όλων των ήχων.</string>
@@ -1632,7 +1632,7 @@
     <string name="first_launch_permissions_granted">Η άδεια χορηγήθηκε</string>
     <string name="first_launch_permissions_not_granted">Δεν έχει χορηγηθεί ακόμα</string>
     <string name="first_launch_permissions_denied">Απορρίφθηκε. Πατήστε για να την επιτρέψετε από τις Ρυθμίσεις.</string>
-    <string name="first_launch_permissions_location_always">Όταν το iOS σάς ρωτήσει για την τοποθεσία σας, επιλέξτε «Κατά τη χρήση της εφαρμογής». Αργότερα, το iOS θα σάς ρωτήσει αν το Soundscape μπορεί να χρησιμοποιεί την τοποθεσία σας και όταν δεν χρησιμοποιείτε την εφαρμογή. Επιλέξτε «Αλλαγή σε “Επιτρέπεται πάντα”», διαφορετικά το Soundscape σταματά να λειτουργεί όταν το τηλέφωνό σας είναι κλειδωμένο.</string>
+    <string name="first_launch_permissions_location_always">Όταν το iOS σάς ρωτήσει για την τοποθεσία σας, επιλέξτε «Κατά τη χρήση της εφαρμογής». Αργότερα, το iOS θα σας ρωτήσει αν το Soundscape μπορεί να χρησιμοποιεί την τοποθεσία σας και όταν δεν χρησιμοποιείτε την εφαρμογή. Επιλέξτε «Αλλαγή σε “Επιτρέπεται πάντα”», διαφορετικά το Soundscape σταματά να λειτουργεί όταν το τηλέφωνό σας είναι κλειδωμένο.</string>
     <string name="first_launch_permissions_location_denied">Δεν έχει οριστεί σε «Πάντα». Πατήστε για να ανοίξετε τις Ρυθμίσεις, μετά επιλέξτε «Τοποθεσία», επιλέξτε «Πάντα» και ενεργοποιήστε την «Ακριβής τοποθεσία».</string>
     <string name="talkback_double_tap_template">Πατήστε δύο φορές για να %1$s</string>
     <string name="menu_manage_locale">Τοπικές ρυθμίσεις</string>
@@ -1693,7 +1693,7 @@
     <string name="legacy_migration_title">Εισαγωγή των αποθηκευμένων δεδομένων σας</string>
     <string name="legacy_migration_description">Οι δείκτες και οι διαδρομές σας μεταφέρονται από την προηγούμενη έκδοση του Soundscape. Η αναζήτηση των τοποθεσιών στις οποίες αναφέρονται μπορεί να πάρει λίγη ώρα.</string>
     <string name="legacy_migration_progress">Εισήχθησαν %1$s από %2$s</string>
-    <string name="legacy_migration_complete">Οι δείκτες και οι διαδρομές σας είναι έτοιμα για χρήση.</string>
+    <string name="legacy_migration_complete">Οι δείκτες και οι διαδρομές σας είναι έτοιμοι για χρήση.</string>
     <string name="legacy_migration_needs_map_data">Το Soundscape χρειάζεται σύνδεση στο διαδίκτυο για να αναζητήσει τις τοποθεσίες που αποθηκεύσατε. Συνδεθείτε και δοκιμάστε ξανά ή επανέλθετε την επόμενη φορά που θα ανοίξετε το Soundscape.</string>
     <string name="legacy_migration_try_again">Δοκιμάστε ξανά</string>
     <string name="legacy_migration_not_now">Όχι τώρα</string>
@@ -1720,7 +1720,7 @@
     <string name="markers_sort_action_distance_ascending">ταξινομήσετε κατά απόσταση, πρώτα τα πλησιέστερα</string>
     <string name="markers_sort_action_distance_descending">ταξινομήσετε κατά απόσταση, πρώτα τα πιο μακρινά</string>
     <string name="callouts_verbosity">Λεπτομέρεια επεξηγήσεων</string>
-    <string name="callouts_verbosity_description">Η λεπτομέρεια επεξηγήσεων ελέγχει πόσα σας λέει το Soundscape καθώς περπατάτε ή ταξιδεύετε. Η λειτουργία Λεπτομερές ανακοινώνει όλα όσα βρίσκονται κοντά. Η λειτουργία Απλοποιημένο παραλείπει τα μικρότερα μονοπάτια και τους δρόμους εξυπηρέτησης και επαναλαμβάνεται λιγότερο συχνά. Η λειτουργία Βασικό ανακοινώνει μόνο δρόμους, διασταυρώσεις και ορόσημα, και όταν ταξιδεύετε με αυτοκίνητο ή λεωφορείο, μόνο κύριους και αριθμημένους δρόμους, χωρίς στάσεις λεωφορείου. Η λειτουργία Σιωπηλό δεν κάνει καθόλου αυτόματες επεξηγήσεις, αφήνοντας τα ηχητικά σήματα, τις διαδρομές και τα κουμπιά στην αρχική οθόνη.</string>
+    <string name="callouts_verbosity_description">Η λεπτομέρεια επεξηγήσεων ελέγχει πόσα σας λέει το Soundscape καθώς περπατάτε ή ταξιδεύετε. Η λειτουργία Λεπτομερές ανακοινώνει όλα όσα βρίσκονται κοντά. Η λειτουργία Απλοποιημένο παραλείπει τα μικρότερα μονοπάτια και τους βοηθητικούς δρόμους και επαναλαμβάνεται λιγότερο συχνά. Η λειτουργία Βασικό ανακοινώνει μόνο δρόμους, διασταυρώσεις και ορόσημα, και όταν ταξιδεύετε με αυτοκίνητο ή λεωφορείο, μόνο κύριους και αριθμημένους δρόμους, χωρίς στάσεις λεωφορείου. Η λειτουργία Σιωπηλό δεν κάνει καθόλου αυτόματες επεξηγήσεις, αφήνοντας τα ηχητικά σήματα, τις διαδρομές και τα κουμπιά στην αρχική οθόνη.</string>
     <string name="callouts_verbosity_level_silent">Σιωπηλό</string>
     <string name="callouts_verbosity_level_quiet">Βασικό</string>
     <string name="callouts_verbosity_level_balanced">Απλοποιημένο</string>

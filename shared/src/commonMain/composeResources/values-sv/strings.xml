@@ -250,13 +250,13 @@
     <string name="first_launch_soundscape_language">Soundscape-språk</string>
     <string name="first_launch_soundscape_language_text">Välj vilket språk du vill ska användas i Soundscape. Du kan ändra det senare i appens inställningar.</string>
     <string name="first_launch_welcome_title">Välkommen!</string>
-    <string name="first_launch_welcome_description">Navigera säkert med rumsbestämt ljud i Soundscape</string>
+    <string name="first_launch_welcome_description">Navigera tryggt med rumsbestämt ljud i Soundscape</string>
     <string name="first_launch_welcome_button">Kom i gång</string>
     <string name="first_launch_headphones_title">Lyssna på Soundscape</string>
     <string name="first_launch_headphones_message_1">Du kan använda valfria hörlurar tillsammans med Soundscape. Om du vill använda hörlurar tar du fram dem nu.</string>
     <string name="first_launch_headphones_message_2">Du behöver inga hörlurar. Soundscape fungerar bra även med högtalaren på telefonen.</string>
     <string name="first_launch_callouts_title">Hör dina omgivningar</string>
-    <string name="first_launch_callouts_message">Med Soundscape vet du var du är och vart du är på väg genom att läsa upp vägar, vägkorsningar och intressepunkter medan du närmar dig dem.</string>
+    <string name="first_launch_callouts_message">Soundscape hjälper dig att veta var du är och vart du är på väg genom att läsa upp vägar, vägkorsningar och intressepunkter medan du närmar dig dem.</string>
     <string name="first_launch_callouts_listen">Lyssna på ett exempel på vad Soundscape kan läsa upp under din nästa promenad</string>
     <string name="first_launch_callouts_listen_accessibility_label">Lyssna</string>
     <string name="first_launch_callouts_example_1">Kafé</string>
@@ -554,8 +554,8 @@
     <string name="route_detail_action_next_disabled_hint">Inaktiv eftersom rutten redan är vid slutpunkten</string>
     <string name="osm_entrance">Ingång</string>
     <string name="osm_main_entrance">huvudentré</string>
-    <string name="osm_entrance_named_with_destination">%1$s %2$s från %3$s</string>
-    <string name="osm_entrance_with_destination">%1$s %2$s</string>
+    <string name="osm_entrance_named_with_destination">%1$s, %2$s från %3$s</string>
+    <string name="osm_entrance_with_destination">%1$s, %2$s</string>
     <string name="offline_maps_title">Offlinekartor</string>
     <string name="offline_map_details_title">Detaljer om offlinekarta</string>
     <string name="offline_maps_loading">Läser in…</string>
@@ -579,7 +579,7 @@
     <string name="offline_map_type_country">Hela landet</string>
     <string name="offline_map_storage_title">Lagring av offlinekartor</string>
     <string name="offline_map_storage_description">Du kan ladda ned kartor och lagra dem på telefonen så att Soundscape fungerar utan internetanslutning. Som standard sparas kartor på telefonens externa lagring, men du kan välja en annan plats här.</string>
-    <string name="offline_map_wifi_only">Använd endast Wi‑Fi för att ladda ned kartor</string>
+    <string name="offline_map_wifi_only">Använd endast wifi för att ladda ned kartor</string>
     <string name="text_field_clear_text">Rensa text</string>
     <string name="text_field_paste">Klistra in</string>
     <string name="marker_name_description_hint">redigera platsmarkörens namn</string>
@@ -651,16 +651,16 @@ Fortsätt gärna rapportera eventuella problem, hur små de än är, via ”Kont
     <string name="osm_fire_extinguisher">Brandsläckare</string>
     <string name="osm_defibrillator">Hjärtstartare</string>
     <string name="osm_guide">Vägvisare</string>
-    <string name="osm_water">Vatten</string>
+    <string name="osm_water">Vattenområde</string>
     <string name="osm_fire_hose">Brandslang</string>
-    <string name="osm_fire_flapper">Verktyg för att kväva små bränder</string>
+    <string name="osm_fire_flapper">Branddaska</string>
     <string name="osm_information_point">Informationspunkt</string>
     <string name="osm_wetland">Våtmark</string>
     <string name="osm_mud">Lera</string>
     <string name="osm_access_point">Åtkomstpunkt</string>
     <string name="osm_life_ring">Livboj</string>
     <string name="osm_generic_info">Allmän information</string>
-    <string name="osm_turntable">Vändplatta</string>
+    <string name="osm_turntable">Vändskiva</string>
     <string name="osm_survey_point">Mätpunkt</string>
     <string name="osm_snow_net">Snönät</string>
     <string name="osm_silo">Silo</string>
@@ -686,7 +686,7 @@ Fortsätt gärna rapportera eventuella problem, hur små de än är, via ”Kont
     <string name="osm_gallows">Galge</string>
     <string name="osm_speed_camera">Hastighetskamera</string>
     <string name="osm_siren">Siren</string>
-    <string name="osm_pylon">Pylon</string>
+    <string name="osm_pylon">Kraftledningsstolpe</string>
     <string name="osm_mineshaft">Gruvschakt</string>
     <string name="osm_flagpole">Flaggstång</string>
     <string name="osm_optical_telegraph">Optisk telegraf</string>
@@ -705,7 +705,7 @@ Fortsätt gärna rapportera eventuella problem, hur små de än är, via ”Kont
     <string name="osm_hut">Koja</string>
     <string name="osm_static_caravan">Fast husvagn</string>
     <string name="osm_bollard">Pollare</string>
-    <string name="osm_block">Block</string>
+    <string name="osm_block">Betongblock</string>
     <string name="osm_waste_disposal">Avfallsstation</string>
     <string name="osm_photo_booth">Fotobås</string>
     <string name="osm_bbq">Grillplats</string>
@@ -949,7 +949,7 @@ Fortsätt gärna rapportera eventuella problem, hur små de än är, via ”Kont
     <string name="osm_cheese">Ostbutik</string>
     <string name="osm_bakery">Bageri</string>
     <string name="osm_telecommunication">Telekombutik</string>
-    <string name="osm_tax">Skattekontor</string>
+    <string name="osm_tax">Skatterådgivning</string>
     <string name="osm_real_estate_agent">Fastighetsmäklare</string>
     <string name="osm_notary">Notarius publicus</string>
     <string name="osm_ngo">NGO-kontor</string>
@@ -1003,7 +1003,7 @@ Fortsätt gärna rapportera eventuella problem, hur små de än är, via ”Kont
     <string name="osm_gaelic_games">Gäliska sporter</string>
     <string name="osm_diving">Dykning</string>
     <string name="osm_darts">Dart</string>
-    <string name="osm_climbing_adventure">Klätteräventyr</string>
+    <string name="osm_climbing_adventure">Klätterpark</string>
     <string name="osm_basketball">Basket</string>
     <string name="osm_bandy">Bandy</string>
     <string name="osm_australian_football">Australisk fotboll</string>
@@ -1075,7 +1075,7 @@ Fortsätt gärna rapportera eventuella problem, hur små de än är, via ”Kont
     <string name="osm_skating">Skridskobana</string>
     <string name="osm_racquet">Anläggning för racketsporter</string>
     <string name="osm_pelota">Pelotaplan</string>
-    <string name="osm_paragliding">Plats för skärmflygning</string>
+    <string name="osm_paragliding">Skärmflygningsplats</string>
     <string name="osm_parachuting">Fallskärmshoppningsplats</string>
     <string name="osm_motocross">Motocrossbana</string>
     <string name="osm_ice_skating">Isrink</string>
@@ -1084,7 +1084,7 @@ Fortsätt gärna rapportera eventuella problem, hur små de än är, via ”Kont
     <string name="osm_climbing">Klätterområde</string>
     <string name="osm_chess">Schackklubb</string>
     <string name="osm_canadian_football">Plan för kanadensisk fotboll</string>
-    <string name="osm_beachvolleyball">Beachvolleyplan</string>
+    <string name="osm_beachvolleyball">Beachvolleybollplan</string>
     <string name="osm_base">Operationsbas</string>
     <string name="osm_athletics">Friidrottsbana</string>
     <string name="osm_pawnbroker">Pantbank</string>
@@ -1135,7 +1135,7 @@ Fortsätt gärna rapportera eventuella problem, hur små de än är, via ”Kont
     <string name="osm_doctors">Läkarmottagning</string>
     <string name="osm_driving_school">Körskola</string>
     <string name="osm_free_flying">Friflygning</string>
-    <string name="osm_religion">Religion</string>
+    <string name="osm_religion">Religiös plats</string>
     <string name="osm_kiosk">Kiosk</string>
     <string name="osm_residential">Bostadsområde</string>
     <string name="osm_food">Matställe</string>
@@ -1204,7 +1204,7 @@ Fortsätt gärna rapportera eventuella problem, hur små de än är, via ”Kont
     <string name="osm_arts_centre">Kulturcentrum</string>
     <string name="osm_ranger_station">Parkvaktsstation</string>
     <string name="osm_hospital">Sjukhus</string>
-    <string name="osm_track">Bana</string>
+    <string name="osm_track">Stig</string>
     <string name="osm_conference_centre">Konferenscentrum</string>
     <string name="osm_viewpoint">Utsiktsplats</string>
     <string name="osm_supermarket">Snabbköp</string>
@@ -1296,7 +1296,7 @@ Fortsätt gärna rapportera eventuella problem, hur små de än är, via ”Kont
     <string name="osm_car_rental">Biluthyrning</string>
     <string name="osm_pedestrianised_area">Gågata</string>
     <string name="osm_escalator">Rulltrappa</string>
-    <string name="osm_shelter">Skydd</string>
+    <string name="osm_shelter">Vindskydd</string>
     <string name="osm_water_point">Vattenpunkt</string>
     <string name="osm_subway_entrance">Tunnelbaneingång</string>
     <string name="osm_cave_entrance">Grottöppning</string>
@@ -1323,7 +1323,7 @@ Fortsätt gärna rapportera eventuella problem, hur små de än är, via ”Kont
     <string name="osm_cliff">Stup</string>
     <string name="osm_training_area">Övningsområde</string>
     <string name="osm_log">Stock</string>
-    <string name="osm_jersey_barrier">Jerseybarriär</string>
+    <string name="osm_jersey_barrier">Betongbarriär</string>
     <string name="osm_construction_site">Byggarbetsplats</string>
     <string name="osm_ridge">Ås</string>
     <string name="osm_nuclear_explosion_site">Plats för kärnvapentest</string>
@@ -1368,9 +1368,9 @@ Fortsätt gärna rapportera eventuella problem, hur små de än är, via ”Kont
     <string name="osm_river">Flod</string>
     <string name="osm_railway">Järnväg</string>
     <string name="osm_wood">Skog</string>
-    <string name="osm_pavillion">Paviljong</string>
-    <string name="osm_sport">Sport</string>
-    <string name="osm_health_food">Hälsokost</string>
+    <string name="osm_pavillion">Klubbhus</string>
+    <string name="osm_sport">Idrottsanläggning</string>
+    <string name="osm_health_food">Hälsokostbutik</string>
     <string name="osm_events_venue">Evenemangslokal</string>
     <string name="menu_help">Hjälp</string>
     <string name="tour_welcome">Välkommen till den guidade självstudien. Denna självstudie går igenom appens huvudfunktioner. Du kan avbryta självstudien när som helst genom att trycka på Avbryt guidad självstudie i huvudmenyn. Vi börjar med Platser i närheten. Med den hittar du intressepunkter. Knappen Platser i närheten finns på startskärmen, precis under sökfältet. Tryck på den nu för att prova.</string>
@@ -1418,7 +1418,7 @@ Fortsätt gärna rapportera eventuella problem, hur små de än är, via ”Kont
     <string name="callouts_allow_callouts_description">Aktivera eller inaktivera alla informationsljud</string>
     <string name="callouts_places_and_landmarks_description">Närliggande platser som butiker och restauranger</string>
     <string name="callouts_mobility_description">Information om vägkorsningar och transporter</string>
-    <string name="callouts_audio_beacon_description">Uppdateringar om avstånd till ljudfyren när den är aktiverad</string>
+    <string name="callouts_audio_beacon_description">Uppdateringar om avståndet till ljudfyren när en sådan ställts in</string>
     <string name="settings_search_results_language_description">Du kan låta onlinesökning använda resultatets lokala språk, eller tvinga den att returnera engelska, franska eller tyska.</string>
     <string name="preview_go_hint">gå i den här riktningen till nästa korsning</string>
     <string name="error_message_route_not_found">Det gick inte att hitta rutten i databasen.</string>
@@ -1493,7 +1493,7 @@ Fortsätt gärna rapportera eventuella problem, hur små de än är, via ”Kont
     <string name="settings_direction_mode_text">Läge för riktningar</string>
     <string name="settings_direction_mode_description">Ändra hur riktningen till en plats beskrivs. Riktningen du rör dig i anges alltid som väderstreck.</string>
     <string name="settings_direction_mode_compass">Väderstreck</string>
-    <string name="settings_direction_mode_clockface">Klockslag</string>
+    <string name="settings_direction_mode_clockface">Urtavla</string>
     <string name="settings_direction_mode_degrees">Grader</string>
     <string name="settings_direction_mode_left_right">Vänster/Höger</string>
     <string name="callout_settings_position_text">Inkludera avstånd och riktning när intressepunkter läses upp</string>
@@ -1506,8 +1506,8 @@ Fortsätt gärna rapportera eventuella problem, hur små de än är, via ”Kont
     <string name="relative_left_right_direction_ahead">rakt fram</string>
     <string name="relative_left_right_direction_ahead_left">framåt till vänster</string>
     <string name="relative_left_right_direction_ahead_right">framåt till höger</string>
-    <string name="relative_left_right_direction_left">vänster</string>
-    <string name="relative_left_right_direction_right">höger</string>
+    <string name="relative_left_right_direction_left">till vänster</string>
+    <string name="relative_left_right_direction_right">till höger</string>
     <string name="relative_left_right_direction_behind_left">bakom till vänster</string>
     <string name="relative_left_right_direction_behind_right">bakom till höger</string>
     <string name="relative_left_right_direction_behind">bakom</string>
@@ -1594,8 +1594,8 @@ Fortsätt gärna rapportera eventuella problem, hur små de än är, via ”Kont
     <string name="osm_trunk">Stamväg</string>
     <string name="osm_path">Stig</string>
     <string name="osm_raceway">Tävlingsbana</string>
-    <string name="osm_busway">Bussled</string>
-    <string name="osm_bus_guideway">Guidad bussled</string>
+    <string name="osm_busway">Bussgata</string>
+    <string name="osm_bus_guideway">Spårbussbana</string>
     <string name="osm_ferry">Färjerutt</string>
     <string name="osm_transit">Kollektivtrafikrutt</string>
     <string name="osm_tunnel">Tunnel</string>
@@ -1635,7 +1635,7 @@ Fortsätt gärna rapportera eventuella problem, hur små de än är, via ”Kont
     <string name="first_launch_permissions_location_always">När iOS frågar om din plats väljer du ”Tillåt medan appen används”. Senare frågar iOS om Soundscape även får använda din plats när du inte använder appen. Välj ”Ändra till Tillåt alltid”, annars slutar Soundscape att fungera när telefonen är låst.</string>
     <string name="first_launch_permissions_location_denied">Inte inställt på ”Alltid”. Tryck för att öppna Inställningar, välj sedan ”Plats”, välj ”Alltid” och aktivera ”Exakt platsinformation”.</string>
     <string name="talkback_double_tap_template">Dubbeltryck för att %1$s</string>
-    <string name="menu_manage_locale">Regioninställningar</string>
+    <string name="menu_manage_locale">Språk och region</string>
     <string name="callouts_audio_beacon_distance">Ljudfyren är just nu %1$s bort</string>
     <string name="directions_street_settlement">%1$s, %2$s</string>
     <string name="confect_name_next_to">%1$s intill %2$s</string>
@@ -1705,7 +1705,7 @@ Fortsätt gärna rapportera eventuella problem, hur små de än är, via ”Kont
     <string name="directions_generic_tram">spårvägen</string>
     <string name="ios_permission_location_when_in_use">Soundscape behöver din plats för att kunna ge ljudnavigering och beskriva dina omgivningar.</string>
     <string name="ios_permission_location_always">Soundscape behöver din plats för att kunna ge ljudnavigering även när appen körs i bakgrunden.</string>
-    <string name="ios_permission_motion">Soundscape använder rörelsedata för att känna av vilken riktning du är vänd mot, när du går och placera informationsljuden i förhållande till dina omgivningar.</string>
+    <string name="ios_permission_motion">Soundscape använder rörelsedata för att känna av vilken riktning du är vänd mot, märka när du går och placera informationsljuden i förhållande till dina omgivningar.</string>
     <string name="ios_permission_bluetooth">Soundscape använder Bluetooth för att hitta och ansluta till hörlurar med huvudspårning och andra ljudenheter.</string>
     <string name="route_detail_edit_remove_waypoint_hint">ta bort den här brytpunkten från rutten</string>
     <string name="route_detail_edit_remove_waypoint_alert_message">%1$s tas bort från den här rutten. Själva platsmarkören finns kvar. Vill du fortsätta?</string>
@@ -1727,7 +1727,7 @@ Fortsätt gärna rapportera eventuella problem, hur små de än är, via ”Kont
     <string name="callouts_verbosity_level_detailed">Detaljerad</string>
     <string name="callouts_verbosity_set">Detaljnivå för informationsljud: %1$s</string>
     <string name="callouts_streets_and_junctions">Gator och vägkorsningar</string>
-    <string name="callouts_streets_and_junctions_description">Vägkorsningar framför dig och gatan du går på</string>
+    <string name="callouts_streets_and_junctions_description">Vägkorsningar framför dig och gatan du är på</string>
     <string name="callouts_places_to_call_out">Platser att läsa upp</string>
     <string name="callouts_places_to_call_out_description">Vilka slags platser som läses upp när du passerar dem. Kryssa i hur många du vill, eller kryssa i Allt eller Inga platser. Dina platsmarkörer läses alltid upp.</string>
     <string name="callouts_places_everything">Allt</string>

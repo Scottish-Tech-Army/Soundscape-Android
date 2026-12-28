@@ -100,3 +100,13 @@ Most serious fixed:
 **2026-11-27 — unnamed train/tram line (C30), no speaker involved.** `directions_generic_train` / `directions_generic_tram` named the vehicle; now «ਰੇਲ ਲਾਈਨ» / «ਟਰਾਮ ਲਾਈਨ», the line, as the English comment asks. Checked against this language's «On %1$s» and «along %1$s» templates (and the grammar markers, where they apply). AI choice, `unconfirmed`.
 
 **2026-12-04 — full review (1697 units), no speaker involved.** 21 flagged, 20 applied in `768783b5a`. Six help/FAQ strings still said «ਸਿੱਧਾ ਪੱਧਰਾ» and are now «ਪੱਧਰਾ» (PA-S3). The three full-screen map buttons are spoken as labels, so they lost the «…ਲਈ» hint form. Also quoted option names, «ਸਟੀਕਤਾ» throughout the accuracy help, a grammar fix, and mistranslated OSM types (caravan, cowshed, rowing, games shop, sculpture, outdoor pitches). Held: `beacon_styles_drop` (Q10). Sheet Q7 now quotes a real string; the English it quoted had been rewritten.
+
+**2026-12-28 — full review, no speaker involved.** All 1759 units read by `/translation-review`; 18 flagged, 17 applied. All word choices are AI, `unconfirmed`. Most serious:
+- `directions_transit_stop_with_landmark` «ਲਈ» ("intended for", "for the sake of") → «ਦੇ ਨੇੜੇ»: the second name is a landmark near the stop.
+- `osm_mast` «ਮਸਤੂਲ» is a ship's mast → «ਐਂਟੀਨਾ ਟਾਵਰ»; `osm_geyser` «ਗੀਜ਼ਰ» is a household water heater → «ਗਰਮ ਪਾਣੀ ਦਾ ਕੁਦਰਤੀ ਫੁਹਾਰਾ»; `osm_spring` «ਚਸ਼ਮਾ» is also a pair of glasses → «ਕੁਦਰਤੀ ਚਸ਼ਮਾ».
+- `osm_trade` read as "commercial goods" → «ਉਸਾਰੀ ਸਮਾਨ ਦੀ ਦੁਕਾਨ»; `osm_tax` read as the tax authority → «ਟੈਕਸ ਸਲਾਹ ਦਫ਼ਤਰ»; `osm_outdoor` «ਆਊਟਡੋਰ ਸਮਾਨ ਦੀ ਦੁਕਾਨ»; `osm_castle` «ਕਿਲ੍ਹਾ».
+
+Words made consistent: background is «ਬੈਕਗ੍ਰਾਊਂਡ» (not «ਪਿਛੋਕੜ», which is someone's history), service roads «ਸਰਵਿਸ ਰੋਡ», features «ਸਹੂਲਤਾਂ». Bowls, boules, BMX and running track now match their `osm_pitch_*` strings.
+
+Left for a speaker:
+- `osm_campanile` «ਘੰਟਾਘਰ» usually means a clock tower. Is there a word for a bell tower?

@@ -38,7 +38,7 @@
     <string name="osm_hut">Koliba</string>
     <string name="osm_static_caravan">Stacionirana kamp-kućica</string>
     <string name="osm_bollard">Stupić</string>
-    <string name="osm_block">Blok</string>
+    <string name="osm_block">Betonski blok</string>
     <string name="osm_waste_disposal">Odlagalište otpada</string>
     <string name="osm_photo_booth">Fotokabina</string>
     <string name="osm_bbq">Roštilj</string>
@@ -115,7 +115,7 @@
     <string name="osm_dry_cleaning">Kemijska čistionica</string>
     <string name="osm_copyshop">Kopirnica</string>
     <string name="osm_chalet">Planinska kućica</string>
-    <string name="osm_apartment">Apartman</string>
+    <string name="osm_apartment">Stan</string>
     <string name="osm_water_ski">Skijanje na vodi</string>
     <string name="osm_water_polo">Vaterpolo</string>
     <string name="osm_table_soccer">Stolni nogomet</string>
@@ -357,10 +357,10 @@
     <string name="osm_hardware">Željezarija</string>
     <string name="osm_gas">Benzinska postaja</string>
     <string name="osm_energy">Energetska tvrtka</string>
-    <string name="osm_doityourself">Trgovina „Uradi sam“</string>
+    <string name="osm_doityourself">Trgovina „Uradi sam”</string>
     <string name="osm_bathroom_furnishing">Trgovina kupaonskom opremom</string>
     <string name="osm_medical_supply">Trgovina medicinskim potrepštinama</string>
-    <string name="osm_variety_store">Trgovina mješovitom robom</string>
+    <string name="osm_variety_store">Trgovina jeftinom robom</string>
     <string name="osm_second_hand">Trgovina rabljenom robom</string>
     <string name="osm_charity">Dobrotvorna trgovina</string>
     <string name="osm_fashion">Modna trgovina</string>
@@ -414,7 +414,7 @@
     <string name="osm_ice_skating">Klizalište na ledu</string>
     <string name="osm_horse_racing">Hipodrom</string>
     <string name="osm_dog_racing">Staza za pseće utrke</string>
-    <string name="osm_climbing">Područje za penjanje</string>
+    <string name="osm_climbing">Penjalište</string>
     <string name="osm_chess">Šahovski klub</string>
     <string name="osm_canadian_football">Igralište za kanadski nogomet</string>
     <string name="osm_beachvolleyball">Igralište za odbojku na pijesku</string>
@@ -483,7 +483,7 @@
     <string name="osm_water_works">Vodovodno postrojenje</string>
     <string name="osm_telescope">Teleskop</string>
     <string name="osm_pier">Mol</string>
-    <string name="osm_observatory">Opservatorij</string>
+    <string name="osm_observatory">Zvjezdarnica</string>
     <string name="osm_reservoir">Akumulacijsko jezero</string>
     <string name="osm_monument">Spomenik</string>
     <string name="osm_battlefield">Bojište</string>
@@ -627,7 +627,7 @@
     <string name="osm_pharmacy">Ljekarna</string>
     <string name="osm_kneipp_water_cure">Kneippovo liječenje vodom</string>
     <string name="osm_food_court">Restoranska zona</string>
-    <string name="osm_chemist">Ljekarna</string>
+    <string name="osm_chemist">Drogerija</string>
     <string name="osm_checkpoint">Kontrolna točka</string>
     <string name="osm_dog_park">Park za pse</string>
     <string name="osm_kissing_gate">Uska prolazna vrata</string>
@@ -675,7 +675,7 @@
     <string name="osm_debris">Krhotine</string>
     <string name="osm_road_works">Radovi na cesti</string>
     <string name="osm_lock_gate">Vrata prevodnice</string>
-    <string name="osm_sinkhole">Ponor</string>
+    <string name="osm_sinkhole">Vrtača</string>
     <string name="osm_range">Streljana</string>
     <string name="osm_ambulance_station">Stanica hitne pomoći</string>
     <string name="osm_spikes">Šiljci</string>
@@ -702,7 +702,7 @@
     <string name="tour_select_place">Mjesta u blizini grupiraju zanimljive točke prema vrsti. Pregledajte mjesta na popisima i odaberite jedno.</string>
     <string name="tour_create_marker_started">Odlično! Sada ste na zaslonu Pojedinosti o lokaciji. Odavde možete spremiti ovu lokaciju kao oznaku, kao i izvesti druge radnje. Uz Soundscape možete označiti bilo koje mjesto koje vam je važno, poput svog doma, autobusnog stajališta ili čak mjesta na kojem trenutačno stojite. Isprobajte to sada. Spremite ovu lokaciju kao oznaku dodirom na Spremi kao oznaku.</string>
     <string name="tour_create_marker_done">Odlično! Prilikom stvaranja oznake možete urediti njezin naziv i dodati bilješke. Isprobajte to sada, a kada budete spremni, dodirnite Gotovo.</string>
-    <string name="tour_my_location">Sada kada znate kako koristiti oznake, pogledajmo neke druge značajke. Pri dnu zaslona nalaze se četiri gumba. Isprobat ćemo svaki od njih. Gumb s lijeve strane je Moja lokacija. Opisuje vašu trenutnu lokaciju. Pokušajte ga dodirnuti sada.</string>
+    <string name="tour_my_location">Sada kada znate kako koristiti oznake, pogledajmo neke druge značajke. Pri dnu zaslona nalaze se četiri gumba. Isprobat ćemo svaki od njih. Gumb s lijeve strane je Moja lokacija. Opisuje vašu trenutačnu lokaciju. Pokušajte ga dodirnuti sada.</string>
     <string name="tour_around_me">Sljedeći gumb je Oko mene. On vam govori što se nalazi u blizini u svakom smjeru. Dodirnite Oko mene.</string>
     <string name="tour_ahead">Sljedeći gumb je Ispred mene. On vam govori što se nalazi ispred vas. Dodirnite Ispred mene.</string>
     <string name="tour_nearby_markers">Posljednji gumb je Oznake u blizini, koji najavljuje spremljena mjesta oko vas. Dodirnite Oznake u blizini kako biste to isprobali.</string>
@@ -729,8 +729,8 @@
     <string name="voice_cmd_route_not_found">Ruta nije pronađena: %1$s</string>
     <string name="voice_cmd_starting_route">Pokretanje rute %1$s</string>
     <string name="voice_cmd_start_route">Pokreni rutu %1$s</string>
-    <string name="voice_cmd_start_beacon_at_marker_with_name">Pokreni zvučni svjetionik na %1$s</string>
-    <string name="voice_cmd_starting_beacon_at_marker">Pokretanje zvučnog svjetionika na %1$s</string>
+    <string name="voice_cmd_start_beacon_at_marker_with_name">Postavi zvučni svjetionik na %1$s</string>
+    <string name="voice_cmd_starting_beacon_at_marker">Postavljanje zvučnog svjetionika na %1$s</string>
     <string name="voice_cmd_marker_not_found">Oznaka nije pronađena: %1$s</string>
     <string name="voice_cmd_explain_dynamic_markers">Rute i oznake također možete pokrenuti prema nazivu, na primjer.</string>
     <string name="voice_cmd_speech_recognition_error_network_timeout">Greška prepoznavanja govora: isteklo je vrijeme čekanja mreže.</string>
@@ -741,10 +741,10 @@
     <string name="voice_cmd_speech_recognition_error_speech_timeout">Isteklo je vrijeme čekanja na govor. Slušanje je zaustavljeno. Pokušajte ponovno.</string>
     <string name="voice_cmd_speech_recognition_not_match">Nije zabilježen nikakav govor. Slušanje je zaustavljeno. Pokušajte ponovno.</string>
     <string name="voice_cmd_speech_recognition_busy">Greška zauzetosti prepoznavanja govora.</string>
-    <string name="voice_cmd_speech_recognition_error_permissions">Aplikacija nema dopuštenje za korištenje prepoznavanja govora.</string>
+    <string name="voice_cmd_speech_recognition_error_permissions">Aplikacija nema dozvolu za korištenje prepoznavanja govora.</string>
     <string name="voice_cmd_speech_recognition_error_too_many_requests">Greška prevelikog broja zahtjeva za prepoznavanje govora.</string>
     <string name="voice_cmd_speech_recognition_error_server_disconnected">Poslužitelj za prepoznavanje govora prekinuo je vezu.</string>
-    <string name="voice_cmd_speech_recognition_error_language_not_supported">Trenutni jezik nije podržan za prepoznavanje govora na Androidu.</string>
+    <string name="voice_cmd_speech_recognition_error_language_not_supported">Trenutačni jezik nije podržan za prepoznavanje govora na Androidu.</string>
     <string name="voice_cmd_speech_recognition_error_language_unavailable">Ovaj jezik je podržan, ali njegovi govorni podaci još nisu preuzeti na ovaj telefon.</string>
     <string name="voice_cmd_speech_recognition_error_cannot_check_support">Greška provjere podrške za prepoznavanje govora.</string>
     <string name="voice_cmd_speech_recognition_error_cannot_listen_to_download_events">Greška praćenja preuzimanja za prepoznavanje govora.</string>
@@ -756,9 +756,9 @@
         <item quantity="few">na %1$s stupnjeva</item>
         <item quantity="other">na %1$s stupnjeva</item>
     </plurals>
-    <string name="relative_left_right_direction_ahead">Naprijed</string>
-    <string name="relative_left_right_direction_ahead_left">Naprijed lijevo</string>
-    <string name="relative_left_right_direction_ahead_right">Naprijed desno</string>
+    <string name="relative_left_right_direction_ahead">Sprijeda</string>
+    <string name="relative_left_right_direction_ahead_left">Sprijeda lijevo</string>
+    <string name="relative_left_right_direction_ahead_right">Sprijeda desno</string>
     <string name="relative_left_right_direction_left">Lijevo</string>
     <string name="relative_left_right_direction_right">Desno</string>
     <string name="relative_left_right_direction_behind_left">Iza lijevo</string>
@@ -776,7 +776,7 @@
     <string name="error_message_route_not_found">Nije moguće pronaći rutu u bazi podataka.</string>
     <string name="error_message_deleting_route">Brisanje rute nije uspjelo.</string>
     <string name="error_message_saving_route">Spremanje rute nije uspjelo.</string>
-    <string name="service_still_running">Usluga lokacije Soundscape i dalje radi.</string>
+    <string name="service_still_running">Usluga lokacije Soundscapea i dalje radi.</string>
     <string name="settings_screen_title">Postavke</string>
     <string name="settings_explanation">Postavke aplikacije grupirane su u nastavku. Dodirnite skupinu da biste je proširili i vidjeli dostupne opcije.</string>
     <string name="settings_about_app">O aplikaciji Soundscape</string>
@@ -956,9 +956,9 @@
     <string name="directions_transit_stop_street_locality">%1$s, %2$s</string>
     <string name="directions_transit_stop_street_locality_bound">%1$s, %2$s %3$s</string>
     <string name="directions_transit_stop_common_name_bound">%1$s %2$s</string>
-    <string name="directions_transit_stop_with_landmark">%1$s za %2$s</string>
-    <string name="directions_name_goes_left">%1$s, skreće lijevo</string>
-    <string name="directions_name_goes_right">%1$s, skreće desno</string>
+    <string name="directions_transit_stop_with_landmark">%1$s blizu %2$s</string>
+    <string name="directions_name_goes_left">%1$s, ide lijevo</string>
+    <string name="directions_name_goes_right">%1$s, ide desno</string>
     <string name="directions_name_continues_ahead">%1$s, nastavlja ravno</string>
     <string name="directions_ahead_road">Sprijeda %1$s</string>
     <string name="directions_ahead_road_heading_n">Sprijeda %1$s, krećete se prema sjeveru</string>
@@ -1141,7 +1141,7 @@
     <string name="ui_action_button_nearby_markers">Oznake\nu blizini</string>
     <string name="ui_action_button_nearby_markers_acc_hint">čuli podatke o obližnjim mjestima koja ste označili</string>
     <string name="ui_action_button_around_me">Oko\nmene</string>
-    <string name="ui_action_button_around_me_acc_hint">čuli podatke o mjestima u sva četiri kvadranta oko sebe</string>
+    <string name="ui_action_button_around_me_acc_hint">čuli podatke o mjestima u sva četiri smjera oko sebe</string>
     <string name="ui_action_button_ahead_of_me">Ispred\nmene</string>
     <string name="ui_action_button_ahead_of_me_acc_hint">čuli podatke o mjestima ispred sebe</string>
     <string name="menu_route">Upravljanje rutom</string>
@@ -1153,7 +1153,7 @@
     <string name="ui_menu_hint">otvorili izbornik</string>
     <string name="ui_menu_close">Zatvori izbornik</string>
     <string name="ui_continue">Nastavi</string>
-    <string name="ui_grant_permission">Dodijeli dopuštenje</string>
+    <string name="ui_grant_permission">Dodijeli dozvolu</string>
     <string name="menu_manage_callouts">Upravljanje najavama</string>
     <string name="menu_manage_search">Pretraživanje</string>
     <string name="menu_help_and_tutorials">Pomoć i vodiči</string>
@@ -1179,7 +1179,7 @@
     <string name="help_basics_buttons">Četiri gumba na dnu početnog zaslona opisuju vašu okolinu kad god to zatražite. To su *Moja lokacija*, *Oko mene*, *Ispred mene* i *Oznake u blizini*.</string>
     <string name="help_basics_beacon">Zvučni svjetionik je zvuk koji dolazi iz smjera mjesta koje odaberete. Pokazuje vam gdje je mjesto, a vi odlučujete kako ćete doći do njega. Pogledajte stranicu pomoći *Zvučni svjetionik*.</string>
     <string name="help_basics_direction_heading">U kojem smjeru gledate</string>
-    <string name="help_basics_direction">Dok hodate, Soundscape koristi vaš smjer kretanja. Zato telefon može ostati u džepu ili torbi. Kad stojite na mjestu, usmjerite vrh telefona u smjeru u kojem gledate. Soundscape tada koristi telefon kao kompas. Ako je telefon zaključan ili Soundscape nije na zaslonu, držite telefon i vodoravno.</string>
+    <string name="help_basics_direction">Dok hodate, Soundscape koristi vaš smjer kretanja. Zato telefon može ostati u džepu ili torbi. Kad stojite na mjestu, usmjerite vrh telefona u smjeru u kojem gledate. Soundscape tada koristi telefon kao kompas. Ako je telefon zaključan ili Soundscape nije na zaslonu, držite telefon i vodoravno, zaslonom prema gore.</string>
     <string name="help_basics_headphones_heading">Slušalice</string>
     <string name="help_basics_headphones">Stereo slušalice daju najjasniji osjećaj smjera. Soundscape radi i preko zvučnika telefona.</string>
     <string name="help_basics_tutorial">Da biste glavne značajke isprobali korak po korak, otvorite izbornik i odaberite *Vođeni vodič*.</string>
@@ -1218,8 +1218,8 @@
     <string name="first_launch_callouts_listen">Poslušajte primjer onoga što bi vam Soundscape mogao najaviti tijekom sljedeće šetnje</string>
     <string name="first_launch_callouts_listen_accessibility_label">Poslušaj</string>
     <string name="first_launch_callouts_example_1">Kafić</string>
-    <string name="first_launch_callouts_example_3">Glavna ulica skreće lijevo</string>
-    <string name="first_launch_callouts_example_4">Glavna ulica skreće desno</string>
+    <string name="first_launch_callouts_example_3">Glavna ulica ide lijevo</string>
+    <string name="first_launch_callouts_example_4">Glavna ulica ide desno</string>
     <string name="first_launch_permissions_title">Dozvole aplikacije</string>
     <string name="first_launch_permissions_message">Soundscapeu su za rad potrebne određene dozvole. Te dozvole omogućuju aplikaciji da prima lokaciju vašeg telefona, čak i kada je telefon zaključan. Dodirnite svaku od sljedećih dozvola i uključite ih kada se to zatraži:</string>
     <string name="first_launch_permissions_location">Usluge lociranja s preciznom lokacijom</string>
@@ -1237,12 +1237,12 @@
     <string name="first_launch_beacon_message_2">Poslušajte dostupne zvučne svjetionike i odaberite onaj koji vam najviše odgovara.</string>
     <string name="first_launch_beacon_message_3">Ovo kasnije možete promijeniti u postavkama aplikacije.</string>
     <string name="first_launch_prompt_title">Spremni ste!</string>
-    <string name="first_launch_prompt_message">Spremni ste za svoju prvu šetnju uz Soundscape. Za početak odaberite obližnje odredište i pokrenite zvučni svjetionik — čut ćete ga kako se reproducira iz smjera vašeg odredišta.</string>
+    <string name="first_launch_prompt_message">Spremni ste za svoju prvu šetnju uz Soundscape. Za početak odaberite obližnje odredište i postavite zvučni svjetionik — čut ćete ga kako se reproducira iz smjera vašeg odredišta.</string>
     <string name="first_launch_prompt_button">Završi</string>
     <string name="first_launch_change_language">Promijeni jezik</string>
     <string name="first_launch_change_language_hint">promijenili jezik koji aplikacija koristi</string>
     <string name="help_text_destination_beacons_what">Zvučni svjetionik je zvuk koji dolazi iz smjera mjesta koje odaberete. Govori vam gdje je mjesto zračnom linijom. Ne daje upute skretanje po skretanje, pa sami birate put do njega.</string>
-    <string name="help_text_destination_beacons_when">Svjetionik mijenja zvuk kad gledate prema mjestu ili hodate ravno prema njemu. Da biste pronašli taj zvuk, držite telefon vodoravno i polako se okrećite. Drugi zvuk svjetionika možete odabrati na zaslonu *Postavke*.</string>
+    <string name="help_text_destination_beacons_when">Svjetionik mijenja zvuk kad gledate prema mjestu ili hodate ravno prema njemu. Da biste pronašli taj zvuk, držite telefon vodoravno, zaslonom prema gore, i polako se okrećite. Drugi zvuk svjetionika možete odabrati na zaslonu *Postavke*.</string>
     <string name="help_text_destination_beacons_how_1">1. Pronađite mjesto. Upotrijebite traku za pretraživanje, *Mjesta u blizini*, *Oznake* ili *Trenutačna lokacija* na početnom zaslonu.\n\n2. Odaberite mjesto da biste otvorili *Pojedinosti o lokaciji*.\n\n3. Odaberite *Postavi zvučni svjetionik*.\n\nSoundscape se vraća na početni zaslon i svjetionik počinje. Početni zaslon prikazuje naziv mjesta i koliko je udaljeno.</string>
     <string name="help_text_destination_beacons_how_2">Odaberite *Zaustavi rutu* na početnom zaslonu. Gumb ima taj naziv i kad svjetionik nije dio rute.</string>
     <string name="help_text_destination_beacons_how_3">Odaberite *Utišaj svjetionik* na početnom zaslonu. Soundscape vam i dalje govori koliko je mjesto udaljeno dok se krećete. Odaberite *Uključi zvuk svjetionika* da biste ponovno čuli svjetionik.</string>
@@ -1254,9 +1254,9 @@
     <string name="help_beacons_arrival_heading">Kad stignete</string>
     <string name="help_text_automatic_callouts_what">Dok hodate, Soundscape najavljuje što je u vašoj blizini. Svaki naziv čujete iz smjera mjesta. Najave obuhvaćaju ulice, raskrižja, trgovine, autobusna stajališta, znamenitosti i vaše vlastite oznake.</string>
     <string name="help_text_automatic_callouts_when_1">Kad se približavate raskrižju, Soundscape imenuje svaku cestu koja iz njega izlazi. Čujete koja cesta ide lijevo, koja se nastavlja ravno i koja ide desno.</string>
-    <string name="help_text_automatic_callouts_when_2">Otvorite izbornik i odaberite *Postavke*, zatim *Upravljanje najavama*. *Razina detalja najava* ima četiri razine.\n\n*Detaljno* najavljuje sve u blizini.\n\n*Pojednostavljeno* izostavlja manje staze i servisne ceste te se manje ponavlja.\n\n*Osnovno* najavljuje samo ulice, raskrižja i znamenitosti.\n\n*Bez zvuka* ne daje automatske najave. Svjetionici, rute i gumbi na početnom zaslonu i dalje rade.</string>
+    <string name="help_text_automatic_callouts_when_2">Otvorite izbornik i odaberite *Postavke*, zatim *Upravljanje najavama*. *Razina detalja najava* ima četiri razine.\n\n*Detaljno* najavljuje sve u blizini.\n\n*Pojednostavljeno* izostavlja manje staze i pristupne ceste te se manje ponavlja.\n\n*Osnovno* najavljuje samo ulice, raskrižja i znamenitosti.\n\n*Bez zvuka* ne daje automatske najave. Svjetionici, rute i gumbi na početnom zaslonu i dalje rade.</string>
     <string name="help_text_automatic_callouts_when_3">*Upravljanje najavama* ima još dvije postavke. *Ulice i raskrižja* uključuje ili isključuje najave ulica i raskrižja. *Mjesta za najavu* određuje koje vrste mjesta čujete, na primjer *Javni prijevoz* ili *Hrana i piće*. Vaše se oznake uvijek najavljuju.</string>
-    <string name="help_text_automatic_callouts_how_1">Pritisnite *previous* na upravljaču slušalica. Svaki pritisak prelazi jednu razinu tiše: *Detaljno*, *Pojednostavljeno*, *Osnovno*, zatim *Bez zvuka*. Još jedan pritisak vraća na *Detaljno*. Pogledajte stranicu pomoći *Upotreba upravljanja medijima*.</string>
+    <string name="help_text_automatic_callouts_how_1">Pritisnite *prethodno* na upravljaču slušalica. Svaki pritisak prelazi jednu razinu tiše: *Detaljno*, *Pojednostavljeno*, *Osnovno*, zatim *Bez zvuka*. Još jedan pritisak vraća na *Detaljno*. Pogledajte stranicu pomoći *Upotreba upravljanja medijima*.</string>
     <string name="help_text_automatic_callouts_how_2">Odaberite gumb *Mirovanje* na vrhu početnog zaslona. Soundscape prestaje koristiti vašu lokaciju i ne proizvodi nikakav zvuk dok ne odaberete *Probudi odmah*. Ili odaberite *Probudi pri odlasku*, pa se Soundscape probudi kad napustite mjesto na kojem ste.</string>
     <string name="help_text_automatic_callouts_vehicle">Soundscape primjećuje kad se krećete brzinom vozila. Tada prestaje najavljivati raskrižja i obližnje trgovine jer prebrzo prolaze. Umjesto toga najavljuje cestu kojom se krećete, znamenitosti, stajališta i kolodvore, rijeke i tunele.</string>
     <string name="help_callouts_intersections_heading">Raskrižja</string>
@@ -1269,13 +1269,13 @@
     <string name="help_text_nearby_markers_what">*Oznake u blizini* najavljuje do četiri vaše oznake, one koje su vam najbliže. Svaku čujete iz njezina smjera, s udaljenošću. Upotrijebite ih da biste se orijentirali prema mjestima koja već poznajete. Oznake udaljene više od oko 2 kilometra izostavljaju se.</string>
     <string name="help_text_around_me_what">*Oko mene* najavljuje do četiri mjesta u vašoj blizini: jedno ispred, jedno desno, jedno iza i jedno lijevo. Svako čujete iz njegova smjera, s udaljenošću. Upotrijebite ga da biste se orijentirali kad negdje stignete.</string>
     <string name="help_text_ahead_of_me_what">*Ispred mene* najavljuje do pet mjesta ispred vas. Svako čujete iz njegova smjera, s udaljenošću. Upotrijebite ga u ulici koju ne poznajete da biste saznali što slijedi.</string>
-    <string name="help_text_buttons_direction">Ako stojite na mjestu, najprije usmjerite vrh telefona u smjeru u kojem gledate. Ako je telefon zaključan ili Soundscape nije na zaslonu, držite telefon i vodoravno.</string>
-    <string name="help_text_remote_control_what">Soundscapeom možete upravljati medijskim gumbima na slušalicama: *play/pause*, *next* i *previous*. To radi sa žičnim i Bluetooth slušalicama. Radi i kad je Soundscape u pozadini ili je telefon zaključan.\n\nNemaju sve slušalice sva tri gumba.</string>
+    <string name="help_text_buttons_direction">Ako stojite na mjestu, najprije usmjerite vrh telefona u smjeru u kojem gledate. Ako je telefon zaključan ili Soundscape nije na zaslonu, držite telefon i vodoravno, zaslonom prema gore.</string>
+    <string name="help_text_remote_control_what">Soundscapeom možete upravljati medijskim gumbima na slušalicama: *pokreni/pauziraj*, *sljedeće* i *prethodno*. To radi sa žičnim i Bluetooth slušalicama. Radi i kad je Soundscape u pozadini ili je telefon zaključan.\n\nNemaju sve slušalice sva tri gumba.</string>
     <string name="help_text_remote_control_when">Gumbi upravljaju Soundscapeom samo kad nijedna druga aplikacija ne reproducira zvuk. Ako slušate glazbu ili podcast, gumbi upravljaju tom aplikacijom.</string>
     <string name="help_text_remote_control_when_ios">Gumbi upravljaju Soundscapeom samo kad nijedna druga aplikacija ne reproducira zvuk. Ako slušate glazbu ili podcast, gumbi upravljaju tom aplikacijom.\n\nGumbi ne upravljaju Soundscapeom ni dok je na zaslonu *Postavke* uključena opcija *Miješaj zvuk s drugim aplikacijama*.</string>
     <string name="help_text_remote_control_modes">Gumbi mogu raditi na dva načina: *Izvorni način* ili *Zvučni izbornik*. Da biste odabrali, otvorite izbornik i odaberite *Postavke*, zatim *Upravljanje medijima*.</string>
-    <string name="help_text_remote_control_original">*Play/pause* utišava svjetionik. Pritisnite ponovno da biste čuli svjetionik.\n\n*Next* pomiče svjetionik na sljedeću putnu točku kad pratite rutu. Inače najavljuje *Oko mene*.\n\n*Previous* pomiče svjetionik na prethodnu putnu točku kad pratite rutu. Inače mijenja postavku *Razina detalja najava*. Svaki pritisak prelazi jednu razinu tiše: *Detaljno*, *Pojednostavljeno*, *Osnovno*, zatim *Bez zvuka*. Još jedan pritisak vraća na *Detaljno*. Soundscape izgovara naziv nove razine.</string>
-    <string name="help_text_remote_control_audio_menu">Zvučni izbornik daje vam više radnji s ista tri gumba. Soundscape naglas čita svaku opciju.\n\n*Next* prelazi na sljedeću opciju. Nakon posljednje opcije vraća se na prvu.\n\n*Play/pause* odabire opciju koju ste upravo čuli.\n\n*Previous* mijenja postavku *Razina detalja najava*, isto kao *Izvorni način*.\n\nIzbornik počinje s četiri skupine: *Poslušajte svoju okolinu*, *Upravljanje rutom*, *Pokreni rutu* i *Postavi zvučni svjetionik*. Odaberite skupinu da biste čuli njezine radnje. *Poslušajte svoju okolinu* i *Upravljanje rutom* završavaju stavkom *Glavni izbornik*, koja vas vraća na četiri skupine.</string>
+    <string name="help_text_remote_control_original">*Pokreni/pauziraj* utišava svjetionik. Pritisnite ponovno da biste čuli svjetionik.\n\n*Sljedeće* pomiče svjetionik na sljedeću putnu točku kad pratite rutu. Inače najavljuje *Oko mene*.\n\n*Prethodno* pomiče svjetionik na prethodnu putnu točku kad pratite rutu. Inače mijenja postavku *Razina detalja najava*. Svaki pritisak prelazi jednu razinu tiše: *Detaljno*, *Pojednostavljeno*, *Osnovno*, zatim *Bez zvuka*. Još jedan pritisak vraća na *Detaljno*. Soundscape izgovara naziv nove razine.</string>
+    <string name="help_text_remote_control_audio_menu">Zvučni izbornik daje vam više radnji s ista tri gumba. Soundscape naglas čita svaku opciju.\n\n*Sljedeće* prelazi na sljedeću opciju. Nakon posljednje opcije vraća se na prvu.\n\n*Pokreni/pauziraj* odabire opciju koju ste upravo čuli.\n\n*Prethodno* mijenja postavku *Razina detalja najava*, isto kao *Izvorni način*.\n\nIzbornik počinje s četiri skupine: *Poslušajte svoju okolinu*, *Upravljanje rutom*, *Pokreni rutu* i *Postavi zvučni svjetionik*. Odaberite skupinu da biste čuli njezine radnje. *Poslušajte svoju okolinu* i *Upravljanje rutom* završavaju stavkom *Glavni izbornik*, koja vas vraća na četiri skupine.</string>
     <string name="help_text_markers_content_1">Oznaka je mjesto koje ste spremili. To može biti bilo koje mjesto koje vam je važno: vaš dom, autobusno stajalište, ulaz u zgradu ili pješački prijelaz.</string>
     <string name="help_text_markers_content_2">Soundscape najavljuje vaše oznake dok prolazite pokraj njih. Na oznaku možete postaviti zvučni svjetionik, dodati je ruti ili čuti najbliže oznake gumbom *Oznake u blizini*.</string>
     <string name="help_text_creating_markers_content_1">1. Odaberite *Oznake* na početnom zaslonu, zatim odaberite *Nova*.\n\n2. Odaberite *Trenutačna lokacija* ili mjesto s popisa *Mjesta u blizini*.\n\n3. Ako želite, promijenite naziv i dodajte bilješke. Soundscape čita bilješke zajedno s oznakom.\n\n4. Odaberite *Gotovo*.</string>
@@ -1300,16 +1300,16 @@
     <string name="faq_when_to_use_soundscape_answer">Koristite Soundscape kad god ste vani. Radi u pozadini i govori vam u kojim ste ulicama i pokraj kojih mjesta prolazite. Može pomoći i s jednim zadatkom, na primjer pratiti mjesto prema kojem hodate.</string>
     <string name="faq_section_getting_the_best_experience">Svjetionici i najave</string>
     <string name="faq_how_to_use_beacon_question">Kako izvući najviše iz zvučnog svjetionika?</string>
-    <string name="faq_how_to_use_beacon_answer">Zamislite zvučni svjetionik kao pravi svjetionik, ali za uši. Pokazuje gdje je mjesto zračnom linijom, a ne put do njega. I dalje sami birate kako ćete zaobići zgrade i prijeći ceste.\n\nSvjetionik mijenja zvuk kad gledate prema mjestu. Da biste pronašli taj zvuk, držite telefon vodoravno i polako se okrećite.\n\nAko poznajete veći dio puta, utišajte svjetionik i ponovno mu uključite zvuk kad budete blizu.</string>
+    <string name="faq_how_to_use_beacon_answer">Zamislite zvučni svjetionik kao pravi svjetionik, ali za uši. Pokazuje gdje je mjesto zračnom linijom, a ne put do njega. I dalje sami birate kako ćete zaobići zgrade i prijeći ceste.\n\nSvjetionik mijenja zvuk kad gledate prema mjestu. Da biste pronašli taj zvuk, držite telefon vodoravno, zaslonom prema gore, i polako se okrećite.\n\nAko poznajete veći dio puta, utišajte svjetionik i ponovno mu uključite zvuk kad budete blizu.</string>
     <string name="faq_why_does_beacon_disappear_question">Zašto svjetionik zvuči drukčije kad prestanem hodati?</string>
-    <string name="faq_why_does_beacon_disappear_answer">Kad je telefon u džepu ili torbi, Soundscape iz vašeg smjera kretanja određuje u kojem smjeru gledate. Kad stanete, to više ne može odrediti, pa svjetionik zvuči kao da je mjesto iza vas. Krenite ponovno ili usmjerite vrh telefona u smjeru u kojem gledate. Ako je telefon zaključan ili Soundscape nije na zaslonu, držite telefon i vodoravno.</string>
+    <string name="faq_why_does_beacon_disappear_answer">Kad je telefon u džepu ili torbi, Soundscape iz vašeg smjera kretanja određuje u kojem smjeru gledate. Kad stanete, to više ne može odrediti, pa svjetionik zvuči kao da je mjesto iza vas. Krenite ponovno ili usmjerite vrh telefona u smjeru u kojem gledate. Ako je telefon zaključan ili Soundscape nije na zaslonu, držite telefon i vodoravno, zaslonom prema gore.</string>
     <string name="faq_beacon_on_address_question">Mogu li postaviti svjetionik na adresu, na primjer na svoj dom?</string>
     <string name="faq_beacon_on_address_answer">Da. Upišite adresu u traku za pretraživanje na početnom zaslonu i odaberite je u rezultatima. Zatim odaberite *Postavi zvučni svjetionik*. Da biste adresu sačuvali za sljedeći put, odaberite *Spremi kao oznaku*.</string>
     <string name="faq_how_close_to_destination_question">Što se događa kad stignem na odredište?</string>
     <string name="faq_how_close_to_destination_answer">Kad ste oko 12 metara daleko, Soundscape vam to kaže i uklanja svjetionik. Telefon ne može točnije odrediti vaš položaj, pa za posljednjih nekoliko koraka koristite svoje druge vještine. Da biste ponovno čuli svjetionik, postavite ga ponovno.</string>
     <string name="faq_road_names_question">Zašto na raskrižju dvaput čujem naziv ulice?</string>
     <string name="faq_road_names_answer">Soundscape imenuje svaku cestu koja izlazi iz raskrižja, iz smjera u kojem ide. Cesta koja presijeca vašu ide i lijevo i desno, pa njezin naziv čujete dvaput. Ako čujete samo lijevu i desnu stranu, vaša cesta završava ispred vas.</string>
-    <string name="faq_why_not_every_business_question">Zašto Soundscape ne najavljuje svaku trgovinu pored koje prođem?</string>
+    <string name="faq_why_not_every_business_question">Zašto Soundscape ne najavljuje svaki objekt pored kojeg prođem?</string>
     <string name="faq_why_not_every_business_answer">Soundscape uzima mjesta iz OpenStreetMapa, karte koju izrađuju volonteri. Ako neki objekt nedostaje na toj karti, Soundscape ga ne može najaviti. Soundscape također ograničava najave kako ih ne biste čuli previše. Da biste čuli više, postavite *Razina detalja najava* na *Detaljno* i provjerite *Mjesta za najavu*.</string>
     <string name="faq_callouts_stopping_in_vehicle_question">Što se mijenja kad sam u vozilu?</string>
     <string name="faq_callouts_stopping_in_vehicle_answer">Soundscape prestaje najavljivati raskrižja i obližnje trgovine jer prebrzo prolaze. Umjesto toga najavljuje cestu kojom se krećete, znamenitosti, stajališta i kolodvore, rijeke i tunele.</string>
@@ -1329,7 +1329,7 @@
     <string name="faq_controlling_what_you_hear_question">Kako stišati Soundscape?</string>
     <string name="faq_controlling_what_you_hear_answer">1. Da biste čuli manje najava, otvorite *Postavke*, odaberite *Upravljanje najavama* i snizite postavku *Razina detalja najava*. *Bez zvuka* zaustavlja sve automatske najave.\n\n2. Da biste ušutkali svjetionik, odaberite *Utišaj svjetionik* na početnom zaslonu.\n\n3. Da biste Soundscape zaustavili na neko vrijeme, odaberite *Mirovanje* na vrhu početnog zaslona.</string>
     <string name="faq_holding_phone_flat_question">Moram li cijelo vrijeme držati telefon u ruci?</string>
-    <string name="faq_holding_phone_flat_answer">Ne. Dok hodate, Soundscape koristi vaš smjer kretanja. Zato telefon može ostati u džepu ili torbi. Izvadite ga kad stojite na mjestu i želite da smjerovi budu točni. Usmjerite vrh telefona u smjeru u kojem gledate. Ako je telefon zaključan ili Soundscape nije na zaslonu, držite telefon i vodoravno.</string>
+    <string name="faq_holding_phone_flat_answer">Ne. Dok hodate, Soundscape koristi vaš smjer kretanja. Zato telefon može ostati u džepu ili torbi. Izvadite ga kad stojite na mjestu i želite da smjerovi budu točni. Usmjerite vrh telefona u smjeru u kojem gledate. Ako je telefon zaključan ili Soundscape nije na zaslonu, držite telefon i vodoravno, zaslonom prema gore.</string>
     <string name="faq_what_is_osm_question">Što je OpenStreetMap?</string>
     <string name="faq_what_is_osm_answer">OpenStreetMap je slobodna karta svijeta koju izrađuju volonteri. Soundscape je koristi za ulice i mjesta. Svatko može dodati ili ispraviti mjesto na www.openstreetmap.org, a promjena stiže u Soundscape s kasnijim ažuriranjem karte.</string>
     <string name="faq_tip_finding_bus_stops">Da biste pronašli obližnja autobusna stajališta, odaberite *Mjesta u blizini*, zatim *Javni prijevoz*.</string>
@@ -1348,7 +1348,7 @@
     <string name="notification_text">Usluga lokacije Soundscapea radi čak i kada je telefon zaključan.</string>
     <string name="cancel_search_contentDescription">Odustani od pretraživanja</string>
     <string name="menu_manage_audio">Zvuk</string>
-    <string name="menu_manage_locale">Regionalne postavke</string>
+    <string name="menu_manage_locale">Jezik i regija</string>
     <string name="menu_manage_accessibility">Pristupačnost</string>
     <string name="menu_media_controls">Upravljanje medijima</string>
     <string name="settings_section_media_controls">Način upravljanja medijima</string>
@@ -1404,7 +1404,7 @@
     <string name="confect_name_pavement">Pločnik</string>
     <string name="confect_name_dead_end">slijepe ulice</string>
     <string name="offline_maps_title">Izvanmrežne karte</string>
-    <string name="offline_map_details_title">Detalji izvanmrežne karte</string>
+    <string name="offline_map_details_title">Pojedinosti o izvanmrežnoj karti</string>
     <string name="offline_maps_loading">Učitavanje…</string>
     <string name="offline_maps_downloading">Preuzimanje %1$s</string>
     <string name="offline_maps_caching">Poslužitelj priprema %1$s za preuzimanje. To može potrajati nekoliko minuta, a zatim će preuzimanje automatski započeti.</string>
@@ -1439,7 +1439,7 @@
     <string name="offline_map_type_country">Cijela zemlja</string>
     <string name="offline_map_storage_title">Pohrana izvanmrežnih karata</string>
     <string name="offline_map_storage_description">Karte možete preuzeti i pohraniti na telefon kako bi Soundscape radio bez internetske veze. Karte se prema zadanim postavkama spremaju na vanjsku pohranu telefona, ali ovdje možete odabrati drugu lokaciju.</string>
-    <string name="offline_map_wifi_only">Koristi samo WiFi za preuzimanje karata</string>
+    <string name="offline_map_wifi_only">Koristi samo Wi-Fi za preuzimanje karata</string>
     <string name="offline_map_download_complete">Preuzimanje dovršeno</string>
     <string name="offline_map_download_cancelled">Preuzimanje otkazano</string>
     <string name="offline_map_download_error">Pogreška pri preuzimanju</string>
@@ -1449,7 +1449,7 @@
     <string name="text_field_clear_text">Obriši tekst</string>
     <string name="text_field_paste">Zalijepi</string>
     <string name="marker_name_description_hint">uredili naziv oznake</string>
-    <string name="annotation_description_hint">dodali neobaveznu napomenu koja će vam kasnije pomoći prepoznati ovu oznaku</string>
+    <string name="annotation_description_hint">dodali neobaveznu bilješku koja će vam kasnije pomoći prepoznati ovu oznaku</string>
     <string name="route_name_description_hint">uredili naziv rute</string>
     <string name="route_description_description_hint">dodali neobavezan opis ove rute</string>
     <string name="fab_add_item">Dodaj stavku</string>
@@ -1488,13 +1488,13 @@ Ovo je veliko beta izdanje aplikacije Soundscape s mnogo poboljšanja i promjena
 
 Ako više ne želite sudjelovati u beta programu, otvorite stranicu aplikacije Soundscape u Trgovini Play, gdje ćete pronaći opciju za prekid sudjelovanja.
 
-Dodirom gumba „Cjelovite bilješke o izdanju“ ispod otvorit ćete web-stranicu s cjelovitim bilješkama o izdanju. Svakako ih vrijedi pročitati jer ima mnogo novih značajki.
+Dodirom gumba „Cjelovite bilješke o izdanju” ispod otvorit ćete web-stranicu s cjelovitim bilješkama o izdanju. Svakako ih vrijedi pročitati jer ima mnogo novih značajki.
 
-Neke od novih značajki koriste dodatne podatke koje smo dodali na karte. Ako ste preuzeli izvanmrežne karte, otvorite „Izvanmrežne karte“ u glavnom izborniku i ažurirajte svaku kartu koja to od vas traži.
+Neke od novih značajki koriste dodatne podatke koje smo dodali na karte. Ako ste preuzeli izvanmrežne karte, otvorite „Izvanmrežne karte” u glavnom izborniku i ažurirajte svaku kartu koja to od vas traži.
 
 Uvijek nastojimo poboljšati naše prijevode, a na istom web-mjestu gdje su bilješke o izdanju nalazi se stranica koja objašnjava kako možete pomoći. Velik dio prijevoda izradila je umjetna inteligencija i sigurno se mogu poboljšati uz pomoć izvornih govornika.
 
-Molimo vas da nam i dalje prijavljujete sve probleme, koliko god bili mali, putem opcije „Kontaktiraj podršku“ u glavnom izborniku.
+Molimo vas da nam i dalje prijavljujete sve probleme, koliko god bili mali, putem opcije „Kontaktiraj podršku” u glavnom izborniku.
 </string>
     <string name="about_soundscape">Soundscape koristi inovativnu tehnologiju temeljenu na zvuku kako bi ljudima pomogao izgraditi bogatiju svijest o svojoj okolini. To ljude čini samopouzdanijima i sposobnijima za samostalno kretanje.</string>
     <string name="copyright_notices">Soundscape se oslanja na ove izvrsne vanjske biblioteke i podatke. Kliknite na poveznice kako biste vidjeli njihove licence:</string>
@@ -1539,7 +1539,7 @@ Molimo vas da nam i dalje prijavljujete sve probleme, koliko god bili mali, pute
     <string name="osm_pitch_handball">Rukometno igralište</string>
     <string name="osm_pitch_boules">Boćalište</string>
     <string name="osm_pitch_athletics">Atletska staza</string>
-    <string name="osm_pitch_running">Trkaća staza</string>
+    <string name="osm_pitch_running">Staza za trčanje</string>
     <string name="osm_pitch_cycling">Velodrom</string>
     <string name="osm_pitch_motocross">Motokros staza</string>
     <string name="osm_pitch_karting">Karting staza</string>
@@ -1559,11 +1559,11 @@ Molimo vas da nam i dalje prijavljujete sve probleme, koliko god bili mali, pute
     <string name="osm_pitch_climbing">Penjalište</string>
     <string name="osm_pitch_yoga">Prostor za jogu</string>
     <string name="osm_pitch_gymnastics">Prostor za gimnastiku</string>
-    <string name="osm_pitch_free_flying">Poletište za paraglajding</string>
+    <string name="osm_pitch_free_flying">Mjesto za paragliding</string>
     <string name="osm_picnic_area">Prostor za piknik</string>
     <string name="osm_main_entrance">glavni ulaz</string>
-    <string name="osm_entrance_named_with_destination">%1$s %2$s od %3$s</string>
-    <string name="osm_entrance_with_destination">%1$s %2$s</string>
+    <string name="osm_entrance_named_with_destination">%1$s, %2$s od %3$s</string>
+    <string name="osm_entrance_with_destination">%1$s, %2$s</string>
     <string name="osm_tag_ferry_terminal">Trajektni terminal</string>
     <string name="osm_tag_ferry_terminal_named">Trajektni terminal %1$s</string>
     <string name="osm_crossing">Pješački prijelaz</string>
@@ -1582,7 +1582,7 @@ Molimo vas da nam i dalje prijavljujete sve probleme, koliko god bili mali, pute
     <string name="osm_trunk">Magistralna cesta</string>
     <string name="osm_path">Staza</string>
     <string name="osm_raceway">Trkalište</string>
-    <string name="osm_busway">Autobusna traka</string>
+    <string name="osm_busway">Cesta samo za autobuse</string>
     <string name="osm_bus_guideway">Vođena autobusna traka</string>
     <string name="osm_ferry">Trajektna linija</string>
     <string name="osm_transit">Linija javnog prijevoza</string>
@@ -1636,7 +1636,7 @@ Molimo vas da nam i dalje prijavljujete sve probleme, koliko god bili mali, pute
     <string name="osm_fire_extinguisher">Vatrogasni aparat</string>
     <string name="osm_defibrillator">Defibrilator</string>
     <string name="osm_guide">Putokaz</string>
-    <string name="osm_water">Voda</string>
+    <string name="osm_water">Vodena površina</string>
     <string name="osm_fire_hose">Vatrogasno crijevo</string>
     <string name="osm_fire_flapper">Ručni alat za gašenje požara</string>
     <string name="osm_information_point">Informativna točka</string>
@@ -1736,14 +1736,14 @@ Molimo vas da nam i dalje prijavljujete sve probleme, koliko god bili mali, pute
     <string name="markers_sort_action_distance_ascending">razvrstali po udaljenosti, najbliže prvo</string>
     <string name="markers_sort_action_distance_descending">razvrstali po udaljenosti, najdalje prvo</string>
     <string name="callouts_verbosity">Razina detalja najava</string>
-    <string name="callouts_verbosity_description">Razina detalja najava određuje koliko vam Soundscape govori dok hodate ili putujete. Način Detaljno najavljuje sve u blizini. Način Pojednostavljeno izostavlja sporedne staze i servisne ceste te se rjeđe ponavlja. Način Osnovno najavljuje samo ulice, raskrižja i znamenitosti, a dok putujete automobilom ili autobusom samo glavne i numerirane ceste, bez autobusnih stajališta. Način Bez zvuka ne izgovara nikakve automatske najave, a ostaju svjetionici, rute i gumbi na početnom zaslonu.</string>
+    <string name="callouts_verbosity_description">Razina detalja najava određuje koliko vam Soundscape govori dok hodate ili putujete. Način Detaljno najavljuje sve u blizini. Način Pojednostavljeno izostavlja sporedne staze i pristupne ceste te se rjeđe ponavlja. Način Osnovno najavljuje samo ulice, raskrižja i znamenitosti, a dok putujete automobilom ili autobusom samo glavne i numerirane ceste, bez autobusnih stajališta. Način Bez zvuka ne izgovara nikakve automatske najave, a ostaju svjetionici, rute i gumbi na početnom zaslonu.</string>
     <string name="callouts_verbosity_level_silent">Bez zvuka</string>
     <string name="callouts_verbosity_level_quiet">Osnovno</string>
     <string name="callouts_verbosity_level_balanced">Pojednostavljeno</string>
     <string name="callouts_verbosity_level_detailed">Detaljno</string>
     <string name="callouts_verbosity_set">Razina detalja najava: %1$s</string>
     <string name="callouts_streets_and_junctions">Ulice i raskrižja</string>
-    <string name="callouts_streets_and_junctions_description">Raskrižja ispred vas i ulica kojom idete</string>
+    <string name="callouts_streets_and_junctions_description">Raskrižja ispred vas i ulica kojom se krećete</string>
     <string name="callouts_places_to_call_out">Mjesta za najavu</string>
     <string name="callouts_places_to_call_out_description">Koje se vrste mjesta najavljuju dok prolazite pokraj njih. Označite koliko god želite ili označite Sve ili Bez mjesta. Vaše se oznake uvijek najavljuju.</string>
     <string name="callouts_places_everything">Sve</string>

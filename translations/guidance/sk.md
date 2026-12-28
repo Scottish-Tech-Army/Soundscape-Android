@@ -16,7 +16,7 @@ answered the first questionnaire (Q1–Q9). The current sheet, `docs/translation
 Their answers settled the main terms (callout, beacon, snooze, facing), the
 register and the iOS template. The detail level names are still open (Q7).
 Fixes from that round: `/tmp/translation-review/sk-findings.json`, 111 strings,
-**not yet applied**.
+applied the same day in `deefdfef0`.
 
 ## Glossary
 
@@ -134,4 +134,16 @@ Held for a person: `talkback_double_tap_template` (reviewer: candidate).
 
 **2026-12-07 — full review (1697 units), no speaker involved.** 44 fixes in `4295da99e`: junction callouts declined after «pri» («pri križovatke 15»); 16 facing callouts «Otočený» → gender-free «Čelom na» (C15, asked in Q8); iOS voices help uses Apple's «Vylepšené», «Čítanie a rozprávanie», «Predčítanie obsahu», with the read-aloud «(Enhanced)» gloss gone; «Lokalizačné služby» → «Polohové služby»; «míňajú» ("spend") → «ich míňate» in the vehicle help; «v časti *Nastavenia*» before bare labels (C28); `confect_name_joins` → «medzi» (C10); shop names that named a factory or tea room (dairy, cheese, tea), pools («Bazén»), key cutter, water tank, 9-pin «Kolky», rugby league, ambulance station. Swimming and swimming pool share «Bazén», ice skating and ice rink share «Klzisko»: same places.
 
-**2026-12-09 — first native-speaker input (questionnaire Q1–Q9).** Agreed: callout «oznámenie» (SK-T1), beacon «zvukový navádzač» (SK-T2), snooze «Stíšené» (SK-T3), facing «Smerom na» (SK-T4), template «Ak chcete %1$s, dvakrát ťuknite» (SK-B1), «Všetko je pripravené!» (SK-R1). Vykanie confirmed (SK-R2). Crosswalk «prechod» rejected: Dave chose to keep the official «priechod». Detail level names still open (SK-T5). 111 fixes in `/tmp/translation-review/sk-findings.json`, not applied.
+**2026-12-09 — first native-speaker input (questionnaire Q1–Q9).** Agreed: callout «oznámenie» (SK-T1), beacon «zvukový navádzač» (SK-T2), snooze «Stíšené» (SK-T3), facing «Smerom na» (SK-T4), template «Ak chcete %1$s, dvakrát ťuknite» (SK-B1), «Všetko je pripravené!» (SK-R1). Vykanie confirmed (SK-R2). Crosswalk «prechod» rejected: Dave chose to keep the official «priechod». Detail level names still open (SK-T5). 111 fixes in `/tmp/translation-review/sk-findings.json`, applied the same day in `deefdfef0`.
+
+**2026-12-28 — `osm_track` is «Cestička», the same word as Path (Dave's decision), no speaker involved.** The app speaks it for unnamed farm and forest tracks (`highway=track`), alone or in phrases like "Track to Moor Road". The word before the review was misleading or unclear, and «Poľná cesta» was tried the same day and undone: Dave prefers Path to a forest or field road. The shared word is deliberate.
+
+**2026-12-28 — full review, no speaker involved.** All 1759 units read by `/translation-review`; 44 flagged, 43 applied. All word choices are AI, `unconfirmed`. Most serious:
+- `osm_spending_area` was a shopping area → «Miesto na krátku zastávku»; `osm_sump_buster` was a ditch barrier → «Prekážka pre nízke vozidlá»; `osm_toll_booth` was a motorway gantry → «Mýtna búdka»; `osm_hut` «Búda» is often a dog kennel → «Chatka».
+- `callouts_verbosity_description` and `help_text_automatic_callouts_when_2`: minor paths were «chodníky», the word used for a pavement → «menšie cestičky», as Path is «Cestička»; both now say «účelové cesty» for service roads.
+- `route_detail_action_start_route_hint`, `route_detail_action_start_route_reverse_hint`, `route_detail_action_stop_route_hint` and `action_no_route_active` spoke of playback, as if a route were a recording → «spustiť túto trasu» and so on.
+- `osm_entrance_with_destination` and `osm_entrance_named_with_destination` ran the place name and the entrance together → a comma between them.
+
+Also changed: `settings_direction_mode_left_right`, `location_detail_action_preview_hint`, `search_button_current_location_accessibility_hint`, `first_launch_permissions_location`, `faq_why_not_every_business_question`, `menu_manage_locale`, `settings_voice_command_listening_prompt_description`, `settings_head_tracking_description`, `offline_map_wifi_only`, `tour_continue_hint`, `universal_links_marker_share_message`, `osm_sally_port` «Zabezpečený vchod», `osm_speed_camera` «Rýchlostný radar», `osm_carpenter` «Stolárstvo», `osm_toboggan` «Sánkarská dráha», `osm_folly` «Okrasná stavba», `osm_bunker_silo` «Silážny žľab», `osm_spikes` «Hroty proti vozidlám», `osm_kiln` «Keramická pec», `osm_water` «Vodná plocha», `osm_block` «Betónový blok», `osm_pylon` «Stožiar vysokého napätia», `osm_sport` «Športové zariadenie», `osm_pavillion` «Športový pavilón», `osm_rc_car` «Dráha pre autá na diaľkové ovládanie», `osm_beachvolleyball` «Ihrisko na plážový volejbal», `osm_motocross` «Motokrosová trať», `osm_climbing` «Miesto na lezenie», `osm_pitch_free_flying` «Miesto na paragliding», `osm_pitch_swimming` «Miesto na kúpanie», `osm_swimming_area` «Miesto na kúpanie».
+
+Left for a speaker: `osm_fire_flapper` «Hasičská plácačka»; is «tlmica» the usual name of the tool?

@@ -156,14 +156,14 @@
     <string name="directions_facing_sw">Þú snýrð í suðvestur</string>
     <string name="directions_facing_w">Þú snýrð í vestur</string>
     <string name="directions_facing_nw">Þú snýrð í norðvestur</string>
-    <string name="directions_heading_n">Á leið í norður</string>
-    <string name="directions_heading_ne">Á leið í norðaustur</string>
-    <string name="directions_heading_e">Á leið í austur</string>
-    <string name="directions_heading_se">Á leið í suðaustur</string>
-    <string name="directions_heading_s">Á leið í suður</string>
-    <string name="directions_heading_sw">Á leið í suðvestur</string>
-    <string name="directions_heading_w">Á leið í vestur</string>
-    <string name="directions_heading_nw">Á leið í norðvestur</string>
+    <string name="directions_heading_n">Þú stefnir í norður</string>
+    <string name="directions_heading_ne">Þú stefnir í norðaustur</string>
+    <string name="directions_heading_e">Þú stefnir í austur</string>
+    <string name="directions_heading_se">Þú stefnir í suðaustur</string>
+    <string name="directions_heading_s">Þú stefnir í suður</string>
+    <string name="directions_heading_sw">Þú stefnir í suðvestur</string>
+    <string name="directions_heading_w">Þú stefnir í vestur</string>
+    <string name="directions_heading_nw">Þú stefnir í norðvestur</string>
     <string name="directions_along_traveling_n">Ferðast í norður eftir %1$s</string>
     <string name="directions_along_traveling_ne">Ferðast í norðaustur eftir %1$s</string>
     <string name="directions_along_traveling_e">Ferðast í austur eftir %1$s</string>
@@ -504,8 +504,8 @@
     <string name="help_text_customizing_markers_content_1">Veldu merkið á skjánum *Merki* og veldu síðan *Breyta merki*. Þú getur breytt heiti þess, athugasemdum og staðsetningu, eða valið *Eyða merki*. Þegar merki er eytt er það líka fjarlægt úr leiðunum þínum.</string>
     <string name="osm_entrance">Inngangur</string>
     <string name="osm_main_entrance">aðalinngangur</string>
-    <string name="osm_entrance_named_with_destination">%1$s %2$s frá %3$s</string>
-    <string name="osm_entrance_with_destination">%1$s %2$s</string>
+    <string name="osm_entrance_named_with_destination">%1$s, %2$s frá %3$s</string>
+    <string name="osm_entrance_with_destination">%1$s, %2$s</string>
     <string name="faq_what_is_osm_answer">OpenStreetMap er frjálst kort af heiminum, búið til af sjálfboðaliðum. Soundscape notar það fyrir götur og staði. Hver sem er getur bætt við eða leiðrétt stað á www.openstreetmap.org, og breytingin berst til Soundscape í síðari kortauppfærslu.</string>
     <string name="faq_tip_finding_bus_stops">Til að finna nálægar stoppistöðvar skaltu velja *Nálægir staðir* og síðan *Almenningssamgöngur*.</string>
     <string name="faq_tip_turning_beacon_off">Þú getur slökkt á hljóði hljóðvitans og samt heyrt hversu langt í burtu staðurinn er. Soundscape segir fjarlægðina öðru hverju á meðan þú ert á ferð.</string>
@@ -660,7 +660,7 @@ Vinsamlegast haltu áfram að láta okkur vita af öllum vandamálum, sama hvers
     <string name="osm_access_point">Aðgangsstaður</string>
     <string name="osm_life_ring">Björgunarhringur</string>
     <string name="osm_generic_info">Almennar upplýsingar</string>
-    <string name="osm_turntable">Snúningsplata</string>
+    <string name="osm_turntable">Snúningspallur</string>
     <string name="osm_survey_point">Landmælingapunktur</string>
     <string name="osm_snow_net">Snjónet</string>
     <string name="osm_silo">Síló</string>
@@ -686,7 +686,7 @@ Vinsamlegast haltu áfram að láta okkur vita af öllum vandamálum, sama hvers
     <string name="osm_gallows">Gálgi</string>
     <string name="osm_speed_camera">Hraðamyndavél</string>
     <string name="osm_siren">Viðvörunarsírena</string>
-    <string name="osm_pylon">Stoðstaur</string>
+    <string name="osm_pylon">Háspennumastur</string>
     <string name="osm_mineshaft">Aðgangsgöng í námu</string>
     <string name="osm_flagpole">Fánastöng</string>
     <string name="osm_optical_telegraph">Sjónmerkjastöð</string>
@@ -705,7 +705,7 @@ Vinsamlegast haltu áfram að láta okkur vita af öllum vandamálum, sama hvers
     <string name="osm_hut">Kofi</string>
     <string name="osm_static_caravan">Fast staðsett hjólhýsi</string>
     <string name="osm_bollard">Staur</string>
-    <string name="osm_block">Kubbur</string>
+    <string name="osm_block">Steypuklumpur</string>
     <string name="osm_waste_disposal">Úrgangsstaður</string>
     <string name="osm_photo_booth">Myndabás</string>
     <string name="osm_bbq">Grillstæði</string>
@@ -764,7 +764,7 @@ Vinsamlegast haltu áfram að láta okkur vita af öllum vandamálum, sama hvers
     <string name="osm_retail">Smásöluverslun</string>
     <string name="osm_hotel">Hótel</string>
     <string name="osm_camp_site">Tjaldsvæði</string>
-    <string name="osm_rugby_league">Rugbývöllur (rugby league)</string>
+    <string name="osm_rugby_league">Völlur fyrir rugby league</string>
     <string name="osm_roller_skating">Rúlluskautabraut</string>
     <string name="osm_multi">Fjölnota</string>
     <string name="osm_ice_hockey">Íshokkí</string>
@@ -831,7 +831,7 @@ Vinsamlegast haltu áfram að láta okkur vita af öllum vandamálum, sama hvers
     <string name="osm_baby_goods">Barnavöruverslun</string>
     <string name="osm_tea">Tebúð</string>
     <string name="osm_pasta">Pastabúð</string>
-    <string name="osm_coffee">Kaffiverslun</string>
+    <string name="osm_coffee">Kaffihús</string>
     <string name="osm_quango">Opinber stofnun</string>
     <string name="osm_political_party">Stjórnmálaflokkur</string>
     <string name="osm_association">Samtök</string>
@@ -862,7 +862,7 @@ Vinsamlegast haltu áfram að láta okkur vita af öllum vandamálum, sama hvers
     <string name="osm_bungalow">Einhæðarhús</string>
     <string name="osm_detached">Einbýlishús</string>
     <string name="osm_hair_dresser">Hárgreiðslustofa</string>
-    <string name="osm_clothing_store">Fatabúð</string>
+    <string name="osm_clothing_store">Fataverslun</string>
     <string name="osm_user">Notandi</string>
     <string name="osm_dojo">Dójo</string>
     <string name="osm_nightclub">Næturklúbbur</string>
@@ -888,7 +888,7 @@ Vinsamlegast haltu áfram að láta okkur vita af öllum vandamálum, sama hvers
     <string name="osm_wrestling">Glíma</string>
     <string name="osm_toboggan">Sleðabraut</string>
     <string name="osm_skiing">Skíðasvæði</string>
-    <string name="osm_rc_car">Fjarstýrður bíll</string>
+    <string name="osm_rc_car">Braut fyrir fjarstýrða bíla</string>
     <string name="osm_paddle_tennis">Padel</string>
     <string name="osm_hockey">Hokkí</string>
     <string name="osm_fencing">Sverðfimi</string>
@@ -943,13 +943,13 @@ Vinsamlegast haltu áfram að láta okkur vita af öllum vandamálum, sama hvers
     <string name="osm_interior_decoration">Innanhússskreytingaverslun</string>
     <string name="osm_houseware">Heimilisvöruverslun</string>
     <string name="osm_erotic">Kynlífsvöruverslun</string>
-    <string name="osm_beauty">Snyrtibúð</string>
+    <string name="osm_beauty">Snyrtistofa</string>
     <string name="osm_wine">Vínverslun</string>
     <string name="osm_dairy">Mjólkurverslun</string>
     <string name="osm_cheese">Ostaverslun</string>
     <string name="osm_bakery">Bakarí</string>
     <string name="osm_telecommunication">Síma- og fjarskiptaverslun</string>
-    <string name="osm_tax">Skattstofa</string>
+    <string name="osm_tax">Skattaráðgjöf</string>
     <string name="osm_real_estate_agent">Fasteignasali</string>
     <string name="osm_notary">Lögbókandi</string>
     <string name="osm_ngo">Skrifstofa frjálsra félagasamtaka</string>
@@ -990,7 +990,7 @@ Vinsamlegast haltu áfram að láta okkur vita af öllum vandamálum, sama hvers
     <string name="osm_tennis">Tennisvöllur</string>
     <string name="osm_soccer">Fótboltavöllur</string>
     <string name="osm_shooting">Skotæfingasvæði</string>
-    <string name="osm_rugby_union">Rugbývöllur (rugby union)</string>
+    <string name="osm_rugby_union">Rugbývöllur</string>
     <string name="osm_orienteering">Rötunarsvæði</string>
     <string name="osm_netball">Netboltavöllur</string>
     <string name="osm_motor">Ökutækjaverslun</string>
@@ -1003,7 +1003,7 @@ Vinsamlegast haltu áfram að láta okkur vita af öllum vandamálum, sama hvers
     <string name="osm_gaelic_games">Völlur fyrir gelískar íþróttir</string>
     <string name="osm_diving">Köfunarsvæði</string>
     <string name="osm_darts">Pílukastsstaður</string>
-    <string name="osm_climbing_adventure">Klifurævintýri</string>
+    <string name="osm_climbing_adventure">Klifurgarður</string>
     <string name="osm_basketball">Körfuboltavöllur</string>
     <string name="osm_bandy">Bandy-ísvöllur</string>
     <string name="osm_australian_football">Völlur fyrir ástralskan fótbolta</string>
@@ -1077,7 +1077,7 @@ Vinsamlegast haltu áfram að láta okkur vita af öllum vandamálum, sama hvers
     <string name="osm_pelota">Pelotavöllur</string>
     <string name="osm_paragliding">Svifvængjasvæði</string>
     <string name="osm_parachuting">Fallhlífasvæði</string>
-    <string name="osm_motocross">Motocrossbraut</string>
+    <string name="osm_motocross">Mótorkrossbraut</string>
     <string name="osm_ice_skating">Íshöll</string>
     <string name="osm_horse_racing">Kappreiðavöllur</string>
     <string name="osm_dog_racing">Hundaskeiðvöllur</string>
@@ -1086,7 +1086,7 @@ Vinsamlegast haltu áfram að láta okkur vita af öllum vandamálum, sama hvers
     <string name="osm_canadian_football">Kanadískur fótboltavöllur</string>
     <string name="osm_beachvolleyball">Strandblakvöllur</string>
     <string name="osm_base">Bækistöð</string>
-    <string name="osm_athletics">Frjálsíþróttabraut</string>
+    <string name="osm_athletics">Frjálsíþróttavöllur</string>
     <string name="osm_pawnbroker">Veðlánsbúð</string>
     <string name="osm_ticket">Miðasala</string>
     <string name="osm_stationery">Ritfangaverslun</string>
@@ -1126,7 +1126,7 @@ Vinsamlegast haltu áfram að láta okkur vita af öllum vandamálum, sama hvers
     <string name="osm_photographer">Ljósmyndari</string>
     <string name="osm_insulation">Einangrun</string>
     <string name="osm_electrician">Rafvirki</string>
-    <string name="osm_dressmaker">Klæðskeri</string>
+    <string name="osm_dressmaker">Saumastofa</string>
     <string name="osm_caterer">Veitingafyrirtæki</string>
     <string name="osm_terrace">Verönd</string>
     <string name="osm_toy_shop">Leikfangabúð</string>
@@ -1135,7 +1135,7 @@ Vinsamlegast haltu áfram að láta okkur vita af öllum vandamálum, sama hvers
     <string name="osm_doctors">Læknastofa</string>
     <string name="osm_driving_school">Ökuskóli</string>
     <string name="osm_free_flying">Frjálst flug</string>
-    <string name="osm_religion">Trúarbrögð</string>
+    <string name="osm_religion">Trúarlegur staður</string>
     <string name="osm_kiosk">Söluturn</string>
     <string name="osm_residential">Íbúðarsvæði</string>
     <string name="osm_food">Matstaður</string>
@@ -1204,7 +1204,7 @@ Vinsamlegast haltu áfram að láta okkur vita af öllum vandamálum, sama hvers
     <string name="osm_arts_centre">Listamiðstöð</string>
     <string name="osm_ranger_station">Landvarðarstöð</string>
     <string name="osm_hospital">Sjúkrahús</string>
-    <string name="osm_track">Braut</string>
+    <string name="osm_track">Slóði</string>
     <string name="osm_conference_centre">Ráðstefnumiðstöð</string>
     <string name="osm_viewpoint">Útsýnisstaður</string>
     <string name="osm_supermarket">Matvöruverslun</string>
@@ -1260,7 +1260,7 @@ Vinsamlegast haltu áfram að láta okkur vita af öllum vandamálum, sama hvers
     <string name="osm_windmill">Vindmylla</string>
     <string name="osm_watermill">Vatnsmylla</string>
     <string name="osm_communications_tower">Samskiptaturn</string>
-    <string name="osm_swimming_area">Sundsvæði</string>
+    <string name="osm_swimming_area">Baðstaður</string>
     <string name="osm_slipway">Bátaslippur</string>
     <string name="osm_nature_reserve">Náttúruverndarsvæði</string>
     <string name="osm_marina">Smábátahöfn</string>
@@ -1285,7 +1285,7 @@ Vinsamlegast haltu áfram að láta okkur vita af öllum vandamálum, sama hvers
     <string name="osm_station">Stöð</string>
     <string name="osm_toll_booth">Gjaldskýli</string>
     <string name="osm_lift">Lyfta</string>
-    <string name="osm_unmanaged_crossing">Óstýrð gangbraut</string>
+    <string name="osm_unmanaged_crossing">Gangbraut án umferðarljósa</string>
     <string name="osm_pharmacy">Apótek</string>
     <string name="osm_kneipp_water_cure">Kneipp-vatnsmeðferð</string>
     <string name="osm_food_court">Veitingasvæði</string>
@@ -1297,7 +1297,7 @@ Vinsamlegast haltu áfram að láta okkur vita af öllum vandamálum, sama hvers
     <string name="osm_pedestrianised_area">Göngusvæði</string>
     <string name="osm_escalator">Rúllustigi</string>
     <string name="osm_shelter">Skýli</string>
-    <string name="osm_water_point">Vatnsbrunnur</string>
+    <string name="osm_water_point">Vatnspóstur</string>
     <string name="osm_subway_entrance">Inngangur að neðanjarðarlestarstöð</string>
     <string name="osm_cave_entrance">Hellisop</string>
     <string name="osm_swing_gate">Hlið sem sveiflast</string>
@@ -1320,10 +1320,10 @@ Vinsamlegast haltu áfram að láta okkur vita af öllum vandamálum, sama hvers
     <string name="osm_motorcycle_barrier">Mótorhjólahindrun</string>
     <string name="osm_kent_carriage_gap">Kent-vagnagap</string>
     <string name="osm_shared_space">Sameiginlegt rými</string>
-    <string name="osm_cliff">Klettur</string>
+    <string name="osm_cliff">Þverhnípi</string>
     <string name="osm_training_area">Æfingasvæði</string>
     <string name="osm_log">Tréstokkur</string>
-    <string name="osm_jersey_barrier">Jersey-hindrun</string>
+    <string name="osm_jersey_barrier">Steyptur vegatálmi</string>
     <string name="osm_construction_site">Byggingarsvæði</string>
     <string name="osm_ridge">Hryggur</string>
     <string name="osm_nuclear_explosion_site">Staður kjarnorkutilraunar</string>
@@ -1336,7 +1336,7 @@ Vinsamlegast haltu áfram að láta okkur vita af öllum vandamálum, sama hvers
     <string name="osm_sinkhole">Jarðfall</string>
     <string name="osm_range">Skotæfingasvæði</string>
     <string name="osm_ambulance_station">Sjúkrabílastöð</string>
-    <string name="osm_spikes">Dekkjagaddar</string>
+    <string name="osm_spikes">Naglamotta</string>
     <string name="osm_generic_hazard">Almenn hætta</string>
     <string name="osm_contact_line">Loftlína fyrir sporvagna</string>
     <string name="osm_danger_area">Hættusvæði</string>
@@ -1368,7 +1368,7 @@ Vinsamlegast haltu áfram að láta okkur vita af öllum vandamálum, sama hvers
     <string name="osm_river">Á</string>
     <string name="osm_railway">Járnbraut</string>
     <string name="osm_wood">Skógur</string>
-    <string name="osm_pavillion">Paviljón</string>
+    <string name="osm_pavillion">Íþróttaskáli</string>
     <string name="osm_sport">Íþróttasvæði</string>
     <string name="osm_health_food">Heilsuvöruverslun</string>
     <string name="osm_events_venue">Viðburðastaður</string>
@@ -1455,7 +1455,7 @@ Vinsamlegast haltu áfram að láta okkur vita af öllum vandamálum, sama hvers
     <string name="voice_cmd_no_routes">Þú átt engar vistaðar leiðir</string>
     <string name="voice_cmd_no_markers">Þú átt engin vistuð merki</string>
     <string name="voice_cmd_route_not_found">Leið fannst ekki: %1$s</string>
-    <string name="voice_cmd_starting_route">Hefja leið: %1$s</string>
+    <string name="voice_cmd_starting_route">Ræsi leið %1$s</string>
     <string name="voice_cmd_start_route">Hefja leið %1$s</string>
     <string name="voice_cmd_start_beacon_at_marker_with_name">Kveikja á hljóðvita á %1$s</string>
     <string name="voice_cmd_starting_beacon_at_marker">Hljóðviti settur á %1$s</string>
@@ -1465,7 +1465,7 @@ Vinsamlegast haltu áfram að láta okkur vita af öllum vandamálum, sama hvers
     <string name="voice_cmd_speech_recognition_error_network">Nettengingarvilla við talgreiningu.</string>
     <string name="voice_cmd_speech_recognition_error_audio">Villa við upptöku hljóðs fyrir talgreiningu.</string>
     <string name="voice_cmd_speech_recognition_error_server">Þjónsvilla í talgreiningu.</string>
-    <string name="voice_cmd_speech_recognition_error_client">Villa í viðmóti talgreiningar.</string>
+    <string name="voice_cmd_speech_recognition_error_client">Biðlaravilla í talgreiningu.</string>
     <string name="voice_cmd_speech_recognition_error_speech_timeout">Bið eftir tali rann út. Hlustun var hætt. Reyndu aftur.</string>
     <string name="voice_cmd_speech_recognition_not_match">Ekkert tal heyrðist. Hlustun var hætt. Reyndu aftur.</string>
     <string name="voice_cmd_speech_recognition_busy">Talgreining upptekin - villa.</string>
@@ -1479,7 +1479,7 @@ Vinsamlegast haltu áfram að láta okkur vita af öllum vandamálum, sama hvers
     <string name="voice_cmd_speech_recognition_error_unknown">Óþekkt villa í talgreiningu.</string>
     <string name="voice_cmd_speech_recognition_error_unsupported">Talgreining er ekki stutt á þessum síma.</string>
     <string name="settings_voice_command_listening_prompt">Tilkynna hlustun</string>
-    <string name="settings_voice_command_listening_prompt_description">Spila tilkynningu um hlustun áður en talgreining hefst.</string>
+    <string name="settings_voice_command_listening_prompt_description">Segir frá því að forritið sé að hlusta áður en talgreining hefst.</string>
     <string name="settings_voice_command_microphone">Hljóðnemi</string>
     <string name="settings_voice_command_microphone_description">Veldu hvaða hljóðnemi á að nota fyrir raddskipanir.</string>
     <string name="battery_optimization_title">Notkun rafhlöðu í bakgrunni</string>
@@ -1573,7 +1573,7 @@ Vinsamlegast haltu áfram að láta okkur vita af öllum vandamálum, sama hvers
         <item quantity="one">%1$s terabæti</item>
         <item quantity="other">%1$s terabæti</item>
     </plurals>
-    <string name="help_config_voices_content_ios">Soundscape getur notað hvaða rödd sem er uppsett í iPhone-símanum þínum, nema Siri-raddirnar. *Enhanced* raddirnar hljóma best, en þú þarft fyrst að hlaða þeim niður. Í iOS-forritinu Settings skaltu fara í Accessibility &gt; Read &amp; Speak &gt; Voices og velja rödd. Fyrir iOS 26 heitir *Read &amp; Speak* *Spoken Content*. Til að velja rödd í Soundscape skaltu opna valmyndina og velja *Stillingar*, síðan *Hljóðstillingar* og síðan *Raddir*.</string>
+    <string name="help_config_voices_content_ios">Soundscape getur notað hvaða rödd sem er uppsett í iPhone-símanum þínum, nema Siri-raddirnar. *Enhanced* raddirnar hljóma best, en þú þarft fyrst að hlaða þeim niður. Í iOS-forritinu Settings skaltu fara í Accessibility &gt; Read &amp; Speak &gt; Voices og velja rödd. Fyrir iOS 26 heitir *Read &amp; Speak* í staðinn *Spoken Content*. Til að velja rödd í Soundscape skaltu opna valmyndina og velja *Stillingar*, síðan *Hljóðstillingar* og síðan *Raddir*.</string>
     <string name="settings_mix_audio">Blanda hljóði með öðrum forritum</string>
     <string name="settings_mix_audio_description">Ef þetta er óvirkt munu önnur hljóðforrit stöðvast og fjölmiðlahnappar á læstum skjá verða tiltækir</string>
     <string name="settings_head_tracking">Virkja höfuðrakningu</string>
@@ -1635,7 +1635,7 @@ Vinsamlegast haltu áfram að láta okkur vita af öllum vandamálum, sama hvers
     <string name="first_launch_permissions_location_always">Þegar iOS spyr um staðsetninguna þína skaltu velja „Allow While Using App“. Síðar spyr iOS hvort Soundscape megi einnig nota staðsetninguna þína þegar þú ert ekki að nota forritið. Veldu „Change to Always Allow“, annars hættir Soundscape að virka þegar síminn er læstur.</string>
     <string name="first_launch_permissions_location_denied">Ekki stillt á „Always“. Ýttu til að opna „Settings“, veldu síðan „Location“, veldu „Always“ og kveiktu á „Precise Location“.</string>
     <string name="talkback_double_tap_template">Tvíbankaðu til að %1$s</string>
-    <string name="menu_manage_locale">Staðfærsla</string>
+    <string name="menu_manage_locale">Tungumál og svæði</string>
     <string name="callouts_audio_beacon_distance">Hljóðvitinn er nú í %1$s fjarlægð</string>
     <string name="directions_street_settlement">%1$s, %2$s</string>
     <string name="confect_name_next_to">%1$s við %2$s</string>

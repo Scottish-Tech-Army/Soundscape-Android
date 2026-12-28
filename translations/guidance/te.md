@@ -79,3 +79,17 @@ Held for a person: `terms_of_use_medical_safety_disclaimer` (legal text).
 **2026-11-27 — unnamed train/tram line (C30), no speaker involved.** `directions_generic_train` / `directions_generic_tram` named the vehicle; now «రైలు మార్గం» / «ట్రామ్ మార్గం», the line, as the English comment asks. Checked against this language's «On %1$s» and «along %1$s» templates (and the grammar markers, where they apply). AI choice, `unconfirmed`.
 
 **2026-12-04 — full review (1697 units), no speaker involved.** 12 flagged, 10 applied in `65066e663`. The three full-screen map buttons are spoken as labels, so they became polite commands («-ండి») instead of the «-డానికి» hint form. Also the bus/tram stops setting (the app announces, not the user), Telugu words in the home-screen buttons help heading, and five OSM types (lift gate, trade shop, perfumery, life ring, planetarium). Held: `osm_neighbourhood` (Q8); `first_launch_permissions_location_always` quotes the iOS button "Allow While Using App" without «అనుమతించండి», to be fixed once the Telugu iOS label is checked on a device.
+
+**2026-12-28 — `osm_track` stays «ట్రాక్» (Dave's decision), no speaker involved.** The app speaks it for unnamed farm and forest tracks (`highway=track`), alone or in phrases like "Track to Moor Road". «మట్టి రోడ్డు» was tried the same day and undone: Dave wants this word replaced only where it is misleading.
+
+**2026-12-28 — full review, no speaker involved.** All 1759 units read by `/translation-review`; 83 flagged, 82 applied. All word choices are AI, `unconfirmed`. Most serious:
+- 48 direction callouts (`Travelling`, `Facing` and `Heading`, with and without "along") said "it is" («నడుస్తోంది», «ప్రయాణిస్తోంది», «ముఖం పెట్టి ఉంది») → «…న్నారు», which goes with «మీరు». The nine "Ahead" strings already did this. Use the «-న్నారు» form for anything the user is doing.
+- `voice_cmd_speech_recognition_error_cannot_listen_to_download_events` said «వినికిడి లోపం», hearing impairment.
+- `directions_transit_stop_with_landmark` «కోసం» ("intended for", "for the sake of") → «సమీపంలో»: the second name is a landmark near the stop.
+- Reverse routes said «వెనుకవైపు» ("at the back") → «వ్యతిరేక దిశలో», in the button, hint, name and help.
+- `osm_grave_yard` had the word for a cremation ground → «సమాధుల స్థలం»; `osm_geyser` «గీజర్» is a bathroom water heater → «ఎగజిమ్మే వేడి నీటి ఊట»; `osm_tax` read as the tax authority → «పన్ను సలహా కార్యాలయం»; `osm_adult_gaming_centre` → «జూదం ఆర్కేడ్»; `osm_vacant` → «ఖాళీ ఆస్తి».
+
+Words made consistent: «మార్కర్‌లు» (not «మార్కర్లు»), version «వెర్షన్» (not «సంస్కరణ»), simulation «స్థాన అనుకరణ», court «కోర్టు». Split from words they shared: `osm_rock` «బండరాయి», `osm_debris` «శిథిలాల కుప్ప», `osm_boules` «పెటాంక్», `osm_bowls` «లాన్ బౌల్స్». Also changed: `settings_reset_dialog_title`, `callouts_streets_and_junctions_description`, `osm_observatory`, `osm_climbing_adventure`.
+
+Left for a speaker:
+- Landmark is «ప్రముఖ స్థలం» in `osm_generic_landmark` but «మైలురాళ్లు» in settings and help, which is also `osm_milestone`. Bears on Q3.

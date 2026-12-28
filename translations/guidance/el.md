@@ -103,3 +103,19 @@ Held for a person: `ui_menu_hint` (reviewer: open question). The two `osm_tag_fe
 **2026-12-04 — five-string check across all languages, no speaker involved.** `settings_keep_value` / `settings_use_value` were nouns («Διατήρηση», «Χρήση»); now «διατηρήσετε» / «χρησιμοποιήσετε» to fit today's «για να» template (`0172f7236`). If EL-B1 settles on imperatives, they change with the other hints.
 
 **2026-12-04 — full review (1697 units), no speaker involved.** 24 flagged, 22 applied in `e34969458`. Junction callouts said «σε Κόμβος 15»: the junction strings are now accusative («κόμβο %1$s») and both templates use «στον» (Q6). English glosses in brackets the screen reader read aloud are gone (`osm_stile`, `osm_horse_stile`, `osm_10pin`, `osm_9pin`), the headphones FAQ no longer calques "will do", and mistranslated OSM types are fixed (garages, trade shop, signal, orienteering, beach volleyball, builder, village green), plus two accents and four stray capitals. Held: `settings_reset_button_hint` (EL-B1, Q1); «Enhanced» in `help_config_voices_content_ios`, which needs the Greek iOS label («Βελτιωμένη»?) checked on a device.
+
+**2026-12-28 — `osm_track`, no speaker involved.** «Πίστα» → «Χωματόδρομος». The app speaks it for unnamed farm and forest tracks (`highway=track`), alone or in phrases like "Track to Moor Road"; the old word was a racing track. Don't change it back: the English comment used to describe a racing track, and was corrected the same day. It must not share a word with Routes (`routes_title`). AI choice, `unconfirmed`.
+
+**2026-12-28 — full review, no speaker involved.** All 1759 units read by `/translation-review`; 35 flagged, 32 applied. All word choices are AI, `unconfirmed`. Microsoft's wording was judged by the four checks in C14. Most serious:
+- `osm_pitch_running` «Διάδρομος τρεξίματος» is a treadmill → «Πίστα τρεξίματος».
+- `first_launch_welcome_description` «με εμπιστοσύνη» (Microsoft's) is trust in someone → «με σιγουριά». Don't restore it under C14: it fails check 4.
+- `legacy_migration_complete` had a neuter adjective for masculine and feminine nouns → «έτοιμοι».
+- `settings_mix_audio_description` «θα παύουν» ("will cease to exist") → «θα μπαίνουν σε παύση».
+- `osm_tax` → «Φοροτεχνικό γραφείο»; `osm_lift_gate` → «Μπάρα εισόδου»; `osm_beauty` was the cosmetics shop → «Ινστιτούτο αισθητικής»; `osm_contact_line` → «Εναέρια γραμμή τροφοδοσίας».
+- `osm_entrance_with_destination` and `osm_entrance_named_with_destination` ran the place name and the entrance together → a comma between them.
+
+Words made consistent: service road «βοηθητικός δρόμος», holding the phone flat «οριζόντια», «διαδίκτυο». Also changed: `route_beacon_progress` (no article), `osm_services` «Σταθμός εξυπηρέτησης αυτοκινητιστών», `osm_reservoir`, `osm_airfield`, `osm_games`, `osm_dormitory`, `osm_dressmaker`, `osm_water`, `osm_block`, `osm_religion`, `osm_unmanaged_crossing`, and convenience shop, swimming, paragliding and estate agent names that differed for the same English.
+
+Kept as Microsoft's: `osm_telephone`.
+
+Left for a speaker: `osm_dock` «Δεξαμενή» is also a tank («Προβλήτα»?); `osm_pavillion` «Κιόσκι» is a kiosk, but a sports pavilion is meant; `osm_chemist` is «Φαρμακείο», the same as the pharmacy.

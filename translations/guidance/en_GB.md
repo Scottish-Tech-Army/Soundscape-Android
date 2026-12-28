@@ -119,3 +119,11 @@ Also changed the same day:
 - `c85663f73`: `help_text_remote_control_how` now names the real Around Me button, following the English fix.
 
 **2026-12-08 — full review (1697 units), no speaker involved.** 3 fixes in `f0994cf00`: «Homeware Shop» (US «Houseware»); «Underground Station» (Title Case); `tour_welcome` quotes the menu item «Cancel guided tutorial» (the US source had been corrected, en_GB lagged).
+
+**2026-12-28 — full review, no speaker involved.** Read by `/translation-review`: the units that differ from the US source and every `osm_*` name; the rest searched for American words; 17 flagged, 16 applied. All word choices are AI, `unconfirmed`. Most serious:
+- `osm_tax` "Tax Office" suggests HMRC; an office giving tax advice is meant → «Tax Adviser's Office».
+- `osm_beach_resort` "Seaside Resort" is a whole town → «Beach Resort»; `osm_trade` → «Builders' Merchant», as its note says; `osm_raceway` → «Racing Circuit»; `osm_water_fountain` → «Drinking Fountain».
+
+Also changed: `osm_health_food` «Health Food Shop», `osm_surveillance` «Surveillance System», `osm_multi` «Multi-use Sports Facility», `osm_religion` «Religious Site», `osm_sport` «Sports Venue», `osm_rc_car` «Remote-Control Car Track», `osm_block` «Concrete Block», `osm_pavillion` «Sports Pavilion», `osm_toys` «Toy Shop», `osm_subway_named`, `menu_manage_locale`.
+
+Left for a person: `osm_water_tap` «Drinking Water Tap» promises that the water is safe. The note says potable; does OpenStreetMap use the tag for other taps too?

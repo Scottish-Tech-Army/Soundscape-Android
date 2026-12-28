@@ -120,3 +120,19 @@ Also changed the same day:
 **2026-11-27 — unnamed train/tram line (C30), no speaker involved.** `directions_generic_train` / `directions_generic_tram` named the vehicle; now «linha férrea» / «linha do bonde», the line, as the English comment asks. Checked against this language's «On %1$s» and «along %1$s» templates (and the grammar markers, where they apply). AI choice, `unconfirmed`.
 
 **2026-12-04 — full review (1697 units), no speaker involved.** 25 flagged, all applied in `601dbd639`: «Classificar» → «Avaliar» for Rate (it is also the sort verb), missing «a» before distances, the unmarked «a» in `confect_name_joins`, English left in `osm_rugby_league` and `osm_kissing_gate`, «o ajude» → «ajude você», and mistranslated OSM types («Cancela», «Mata-burro», «Gesseiro», «Marmoraria» and others).
+
+**2026-12-28 — `osm_track` stays «Pista» (Dave's decision), no speaker involved.** The app speaks it for unnamed farm and forest tracks (`highway=track`), alone or in phrases like "Track to Moor Road". «Estrada de terra» was tried the same day and undone: Dave wants this word replaced only where it is misleading.
+
+**2026-12-28 — full review, no speaker involved.** All 1759 units read by `/translation-review`; 37 flagged, 36 applied. All word choices are AI, `unconfirmed`. Microsoft's wording was judged by the four checks in C14. Most serious:
+- `osm_raceway` was the same as Running Track → «Circuito de corridas»; `osm_sump_buster` said low height, not low clearance → «Barreira para veículos rebaixados»; `osm_tax` → «Consultoria tributária»; `osm_pylon` was the same as Tower → «Torre de alta tensão».
+- `settings_voice_command_listening_prompt` and `_description` now say what is announced, with «reconhecimento de fala» as in the messages.
+- `settings_head_tracking_description` was an order to the user → «Posiciona».
+- `relative_left_right_direction_left`/`_right` → «À esquerda»/«À direita», like the other positions.
+
+Words made consistent: «aplicativo» (not «app») in `settings_mix_audio_description` and `tour_beacon_demo_locked`, bus stop «ponto de ônibus». Glosses in brackets, which are read aloud, removed from `osm_contact_line` «Fiação aérea», `osm_table_soccer`, `osm_dojo`, `osm_greenhouse`, `osm_bungalow` «Casa térrea», `osm_kindergarten`, `osm_scuba_diving`, `osm_bowls`, `osm_swingerclub`, `osm_sinkhole` and `osm_kent_carriage_gap`. Also changed: `menu_manage_locale` «Idioma e região», `osm_gas` (Microsoft's «Posto de Gasolina»), `osm_ferry_terminal`, `osm_kiln`, `osm_water`, `osm_block`, `osm_religion`, `osm_rc_car`, `osm_climbing_adventure`, `osm_jersey_barrier`, `osm_unmanaged_crossing` «Faixa de Pedestres sem Semáforo», and paragliding and estate agent names that differed for the same English.
+
+Not changed: `osm_prep_school` «Curso preparatório», which is what the map tag means.
+
+Left for a speaker: `beacon_styles_drop` «Queda» (Microsoft's, "a fall"): «Gota»?
+
+**2026-12-28 — motorway exits, no speaker involved.** `directions_junction_with_ref` and `directions_junction_with_ref_and_name` always follow a preposition, and had no article: «em Saída 12» → «A saída …», giving «na saída 12». Keep the capital «A»: the grammar code only joins a capitalised article to the preposition. AI choice, `unconfirmed`.

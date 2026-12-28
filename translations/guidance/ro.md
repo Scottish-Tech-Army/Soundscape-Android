@@ -85,3 +85,16 @@ Also changed the same day:
 **2026-11-27 — unnamed train/tram line (C30), no speaker involved.** `directions_generic_train` / `directions_generic_tram` named the vehicle; now «calea ferată» / «linia de tramvai», the line, as the English comment asks. Checked against this language's «On %1$s» and «along %1$s» templates (and the grammar markers, where they apply). AI choice, `unconfirmed`.
 
 **2026-12-08 — full review (1697 units), no speaker involved.** 30 fixes in `31ed08b75`: iOS voices help quotes Apple's «Îmbunătățită» («Vocile de tip *Îmbunătățită*»), «Citire și enunțare», «Conținut enunțat»; credit link text translated; agreement fixes (delete-marker message, damaged-map status «Deteriorată»); gender-free «Sigur vrei să continui?» and «ești cu fața» (C15); battery «aproape descărcată»; «ieși din casă»; place names: brewery «Fabrică de bere», antenna mast, speed camera «Radar de viteză», bollard, horse stile «Trecere pentru cai», toboggan «Pârtie de sănius», bracketed glosses dropped, and cabin/cowshed/helipad/adult gaming centre/works split from the types they shared a word with.
+
+**2026-12-28 — full review, no speaker involved.** All 1759 units read by `/translation-review`; 19 flagged, 17 applied. All word choices are AI, `unconfirmed`. Most serious:
+- `osm_track` «Pistă» → «Drum de pământ». The app speaks it for unnamed farm and forest tracks (`highway=track`), and the old word was a racing or running track. Don't change it back: the English comment used to describe a racing track, and was corrected the same day.
+- `osm_fountain` «Fântână» is a water well → «Fântână arteziană»; `osm_cliff` «Faleză» is also a seaside promenade → «Stâncă abruptă»; `osm_leather` read as "skin shop" → «Magazin de articole din piele».
+- Split from words they shared: `osm_bench` «Băncuță» (a bank is «Bancă»), `osm_bay` «Golf marin» (the sport is «Golf»).
+- `accessibility_screen_reader_enabled` / `_disabled`: «sau pur și simplu să continui» had no verb to depend on → «sau poți pur și simplu să continui».
+- `callouts_streets_and_junctions_description` said "the street you are walking on", which excludes vehicles → «strada pe care te afli».
+
+Also changed: `osm_tax` «Birou de consultanță fiscală» (an adviser, not the authority), `osm_water_works` «Stație de tratare a apei», `osm_bathroom_furnishing` «Magazin de obiecte sanitare», `osm_horseshoes` «Aruncarea potcoavei», `osm_biergarten` «Berărie în aer liber», `osm_escape_game` «Escape room», `osm_multi` «Spațiu multifuncțional», `osm_motocross` spelled «motocros».
+
+Left for a speaker:
+- `directions_ahead_road` and the eight `directions_ahead_road_heading_*` strings: «Înainte %1$s» may be heard as "before X". «În față, %1$s» would match the relative directions.
+- `first_launch_prompt_title` «Ești pregătit!» is masculine (RO-R1).

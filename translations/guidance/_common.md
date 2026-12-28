@@ -308,8 +308,8 @@ en_GB 2.
 **Dave's policy (2026-09-25):** *"We want iOS users to have as few
 differences as possible."* Legacy iOS users are moving to this app, so in
 the Microsoft-origin languages **Microsoft's wording is the target, not just
-a default**. A drift away from it needs a reason: a real error in Microsoft's
-text (like the ones below), or a string whose English has changed. First
+a default**, as long as it passes the four checks below. A drift away from it
+needs a reason. First
 applied to the whole Sleep/Snooze family (`sleep_sleep`, `sleep_sleeping`,
 `sleep_snoozing`): 13 units in da, de, el, es, fi, fr, fr_CA and sv were
 restored to Microsoft's wording and verified live. **Spanish uses a newer reference:** JJ's
@@ -331,9 +331,37 @@ Soundscape Community translation by a native speaker is a stronger
 reference than Microsoft's where it exists (Spanish; Finnish, for Ricky
 Tigg's edits).
 
+**When Microsoft's wording counts (Dave, 2026-12-28).** The app keeps changing
+and Microsoft's files don't, so a match with Microsoft proves nothing by
+itself. Prefer its wording only if all four are true:
+
+1. **It is the same string**, not a similar one. Look it up by key, then by
+   English text, because some keys were renamed (`callouts.audio_beacon.info`
+   is now `callouts_audio_beacon_description`).
+2. **The English still means the same.** Compare our English with Microsoft's
+   `en-US.lproj`, not only the two translations. Changes such as "&" to "and"
+   don't matter.
+3. **The app still uses it the same way**: same screen or callout, same
+   purpose, same kind of value in each placeholder.
+4. **It is correct, and clear when spoken.**
+
+If any of them fails, review the string like any other. That alone doesn't
+make the translation wrong. A native speaker's decision outranks Microsoft's
+either way. In a review, don't drop or raise a finding because of Microsoft's
+wording without making these checks.
+
+> **Case (it, 2026-12-28):** `markers_annotation` was still Microsoft's
+> «Annotazione» after the English changed from "Annotation" to "Additional
+> notes" (check 2; es and fr_CA have the same leftover).
+>
+> **Case (fi, 2026-12-28):** the English of
+> `behavior_scavenger_hunt_callout_next_flag` is unchanged, but our distances
+> are spelled out, so Microsoft's «%2$s etäisyydellä» becomes the
+> ungrammatical «50 metriä etäisyydellä» (check 3).
+
 How to use this:
 
-- **Microsoft's term is the default** when a term is disputed and no native
+- **Microsoft's term is the default**, subject to those checks, when a term is disputed and no native
   speaker has spoken. It was chosen by professional translators, and it's
   what long-time Soundscape users have heard for years.
 - **But it isn't infallible.** Some drift is an AI fixing Microsoft's errors:

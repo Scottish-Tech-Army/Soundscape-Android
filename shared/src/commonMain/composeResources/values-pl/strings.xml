@@ -42,7 +42,7 @@
     <string name="location_detail_action_beacon">Uruchom dźwięk naprowadzający</string>
     <string name="location_detail_action_beacon_hint">poprowadzić do tej lokalizacji dźwiękiem</string>
     <string name="location_detail_action_save_hint">zapisać tę lokalizację do późniejszego użycia</string>
-    <string name="location_detail_action_edit_hint">zmienić nazwę znacznika lub dodać dodatkowe adnotacje</string>
+    <string name="location_detail_action_edit_hint">zmienić nazwę znacznika lub dodać dodatkowe notatki</string>
     <string name="location_detail_action_share_hint">udostępnić tę lokalizację innej aplikacji</string>
     <string name="location_detail_action_preview_hint">rozpocząć podgląd tej lokalizacji</string>
     <string name="location_detail_add_waypoint_existing_hint">usunąć ten znacznik z trasy</string>
@@ -73,7 +73,7 @@
     <string name="route_update_success_title">Aktualizacja zakończona!</string>
     <string name="waypoint_title">Punkt trasy</string>
     <string name="universal_links_alert_action_marker">Zapisz jako znacznik</string>
-    <string name="universal_links_marker_share_message">Udostępniam Ci znacznik Soundscape: „%1$s”.\n\nAby otworzyć w Soundscape, użyj %2$s.\n\n Aby otworzyć w Mapach Google, użyj %3$s.</string>
+    <string name="universal_links_marker_share_message">Udostępniam Ci znacznik Soundscape: „%1$s”.\n\nAby otworzyć w Soundscape, użyj %2$s.\n\nAby otworzyć w Mapach Google, użyj %3$s.</string>
     <string name="user_activity_save_marker_title">Zapisz znacznik</string>
     <string name="routes_title">Zapisane trasy</string>
     <string name="routes_action_deleted">Trasa usunięta</string>
@@ -96,7 +96,7 @@
     <string name="markers_generic_name">Znacznik</string>
     <string name="markers_marker_with_name">Znacznik. %1$s</string>
     <string name="markers_marker_created">Znacznik utworzony</string>
-    <string name="markers_annotation">Adnotacje użytkownika</string>
+    <string name="markers_annotation">Dodatkowe notatki</string>
     <string name="search_choose_destination">Wybierz miejsce docelowe</string>
     <string name="search_use_current_location">Bieżąca lokalizacja</string>
     <string name="search_nearby_screen_title">Miejsca w pobliżu</string>
@@ -280,7 +280,7 @@
     <string name="help_creating_markers_page_title">Tworzenie znaczników</string>
     <string name="help_edit_markers_page_title">Dostosowywanie znaczników</string>
     <string name="help_remote_page_title">Sterowanie przyciskami multimedialnymi</string>
-    <string name="terms_of_use_title">Warunki korzystania z Soundscape</string>
+    <string name="terms_of_use_title">Warunki użytkowania</string>
     <string name="terms_of_use_message">Korzystanie z Soundscape podlega warunkom %1$s oraz warunkom przedstawionym poniżej (łącznie zwanymi *„Warunkami użytkowania”*).</string>
     <string name="terms_of_use_service_agreement">Umowa o świadczenie usług Scottish Tech Army</string>
     <string name="terms_of_use_accept_checkbox_acc_label">Akceptuję warunki użytkowania</string>
@@ -462,7 +462,7 @@
     <string name="osm_pitch_climbing">Miejsce do wspinaczki</string>
     <string name="osm_pitch_yoga">Miejsce do jogi</string>
     <string name="osm_pitch_gymnastics">Miejsce do gimnastyki</string>
-    <string name="osm_pitch_free_flying">Startowisko paralotni</string>
+    <string name="osm_pitch_free_flying">Miejsce do paralotniarstwa</string>
     <string name="osm_swimming_pool">Basen</string>
     <string name="osm_garden">Ogród</string>
     <string name="osm_park">Park</string>
@@ -562,8 +562,8 @@
     <string name="route_detail_action_next_disabled_hint">Nieaktywne, ponieważ trasa jest już na końcu</string>
     <string name="osm_entrance">Wejście</string>
     <string name="osm_main_entrance">główne wejście</string>
-    <string name="osm_entrance_named_with_destination">%1$s %2$s od %3$s</string>
-    <string name="osm_entrance_with_destination">%1$s %2$s</string>
+    <string name="osm_entrance_named_with_destination">%1$s, %2$s od %3$s</string>
+    <string name="osm_entrance_with_destination">%1$s, %2$s</string>
     <string name="offline_maps_title">Mapy offline</string>
     <string name="offline_map_details_title">Szczegóły mapy offline</string>
     <string name="offline_maps_loading">Wczytywanie listy map…</string>
@@ -585,19 +585,19 @@
     <string name="offline_map_type_city">Miasto i okolice</string>
     <string name="offline_map_type_state">Cały stan, prowincja lub województwo</string>
     <string name="offline_map_type_country">Cały kraj</string>
-    <string name="offline_map_storage_title">Ścieżka zapisu map offline</string>
+    <string name="offline_map_storage_title">Miejsce zapisu map offline</string>
     <string name="offline_map_storage_description">Możesz pobierać mapy i zapisywać je w telefonie, aby Soundscape działał bez połączenia z internetem. Domyślnie mapy są zapisywane w pamięci zewnętrznej telefonu, ale tutaj możesz wybrać inną lokalizację.</string>
-    <string name="offline_map_wifi_only">Pobieranie map tylko przez sieci WiFi</string>
+    <string name="offline_map_wifi_only">Pobieranie map tylko przez Wi-Fi</string>
     <string name="text_field_clear_text">Usuń tekst</string>
     <string name="text_field_paste">Wklej</string>
     <string name="marker_name_description_hint">edytować nazwę znacznika</string>
-    <string name="annotation_description_hint">dodać opcjonalną adnotację, aby łatwiej rozpoznawać ten znacznik później</string>
+    <string name="annotation_description_hint">dodać opcjonalną notatkę, aby łatwiej rozpoznawać ten znacznik później</string>
     <string name="route_name_description_hint">edytować nazwę trasy</string>
     <string name="route_description_description_hint">dodać opcjonalny opis trasy</string>
     <string name="fab_add_item">Dodaj element</string>
     <string name="fab_add_route">Dodaj trasę</string>
     <string name="route_waypoint_progress">Trasa %1$s, punkt trasy %2$s z %3$s</string>
-    <string name="home_screen_title">Soundscape - Ekran główny</string>
+    <string name="home_screen_title">Ekran główny Soundscape</string>
     <string name="offline_maps_manifest_failed">Nie udało się pobrać danych map offline</string>
     <string name="offline_maps_import">Importuj mapę offline z pliku</string>
     <string name="offline_maps_importing">Importowanie mapy offline</string>
@@ -645,7 +645,7 @@ Prosimy o dalsze zgłaszanie wszelkich problemów, nawet najmniejszych, za pomoc
     <string name="osm_school">Szkoła</string>
     <string name="osm_roof">Dach</string>
     <string name="osm_convenience">Sklep osiedlowy</string>
-    <string name="osm_lift_gate">Brama podnoszona</string>
+    <string name="osm_lift_gate">Szlaban</string>
     <string name="osm_toilets">Toalety</string>
     <string name="osm_parking">Parking</string>
     <string name="osm_taxi">Postój taksówek</string>
@@ -659,7 +659,7 @@ Prosimy o dalsze zgłaszanie wszelkich problemów, nawet najmniejszych, za pomoc
     <string name="osm_fire_extinguisher">Gaśnica</string>
     <string name="osm_defibrillator">Defibrylator</string>
     <string name="osm_guide">Drogowskaz</string>
-    <string name="osm_water">Woda</string>
+    <string name="osm_water">Akwen</string>
     <string name="osm_fire_hose">Wąż przeciwpożarowy</string>
     <string name="osm_fire_flapper">Narzędzie do tłumienia ognia</string>
     <string name="osm_information_point">Punkt informacyjny</string>
@@ -689,12 +689,12 @@ Prosimy o dalsze zgłaszanie wszelkich problemów, nawet najmniejszych, za pomoc
     <string name="osm_terminal">Terminal</string>
     <string name="osm_water_tap">Kran z wodą pitną</string>
     <string name="osm_water_well">Studnia</string>
-    <string name="osm_petroleum_well">Studnia naftowa</string>
+    <string name="osm_petroleum_well">Szyb naftowy</string>
     <string name="osm_cross">Krzyż</string>
     <string name="osm_gallows">Szubienica</string>
     <string name="osm_speed_camera">Fotoradar</string>
     <string name="osm_siren">Syrena</string>
-    <string name="osm_pylon">Pylon</string>
+    <string name="osm_pylon">Słup wysokiego napięcia</string>
     <string name="osm_mineshaft">Szyb kopalniany</string>
     <string name="osm_flagpole">Maszt flagowy</string>
     <string name="osm_optical_telegraph">Telegraf optyczny</string>
@@ -762,11 +762,11 @@ Prosimy o dalsze zgłaszanie wszelkich problemów, nawet najmniejszych, za pomoc
     <string name="osm_blood_donation">Punkt krwiodawstwa</string>
     <string name="osm_nursing_home">Dom opieki</string>
     <string name="osm_dentist">Gabinet stomatologiczny</string>
-    <string name="osm_baby_hatch">Okienko życia</string>
+    <string name="osm_baby_hatch">Okno życia</string>
     <string name="osm_language_school">Szkoła językowa</string>
     <string name="osm_public_bookcase">Publiczna biblioteczka</string>
     <string name="osm_biergarten">Ogródek piwny</string>
-    <string name="osm_running">Tor biegowy</string>
+    <string name="osm_running">Bieżnia</string>
     <string name="osm_glaziery">Zakład szklarski</string>
     <string name="osm_garages">Garaże</string>
     <string name="osm_retail">Sklep detaliczny</string>
@@ -837,7 +837,7 @@ Prosimy o dalsze zgłaszanie wszelkich problemów, nawet najmniejszych, za pomoc
     <string name="osm_jewelry">Sklep jubilerski</string>
     <string name="osm_boutique">Butik</string>
     <string name="osm_baby_goods">Sklep z artykułami dla niemowląt</string>
-    <string name="osm_tea">Herbaciarnia</string>
+    <string name="osm_tea">Sklep z herbatą</string>
     <string name="osm_pasta">Sklep z makaronami</string>
     <string name="osm_coffee">Kawiarnia</string>
     <string name="osm_quango">Instytucja publiczna</string>
@@ -969,7 +969,7 @@ Prosimy o dalsze zgłaszanie wszelkich problemów, nawet najmniejszych, za pomoc
     <string name="osm_adoption_agency">Agencja adopcyjna</string>
     <string name="osm_miniature_golf">Minigolf</string>
     <string name="osm_building">Budynek</string>
-    <string name="osm_winery">Winnica</string>
+    <string name="osm_winery">Wytwórnia win</string>
     <string name="osm_tiler">Glazurnik</string>
     <string name="osm_chimney_sweeper">Kominiarz</string>
     <string name="osm_stand_builder">Firma budująca stoiska</string>
@@ -1000,7 +1000,7 @@ Prosimy o dalsze zgłaszanie wszelkich problemów, nawet najmniejszych, za pomoc
     <string name="osm_shooting">Strzelnica</string>
     <string name="osm_rugby_union">Boisko do rugby</string>
     <string name="osm_orienteering">Teren do biegu na orientację</string>
-    <string name="osm_netball">Boisko do netballu</string>
+    <string name="osm_netball">Boisko do netballa</string>
     <string name="osm_motor">Sklep motoryzacyjny</string>
     <string name="osm_kitesurfing">Miejsce do kitesurfingu</string>
     <string name="osm_karting">Tor kartingowy</string>
@@ -1043,10 +1043,10 @@ Prosimy o dalsze zgłaszanie wszelkich problemów, nawet najmniejszych, za pomoc
     <string name="osm_clothes">Sklep odzieżowy</string>
     <string name="osm_butcher">Sklep mięsny</string>
     <string name="osm_water_utility">Przedsiębiorstwo wodociągowe</string>
-    <string name="osm_realtor">Pośrednik nieruchomości</string>
+    <string name="osm_realtor">Biuro nieruchomości</string>
     <string name="osm_company">Firma</string>
     <string name="osm_accountant">Księgowy</string>
-    <string name="osm_bunker_silo">Silos bunkrowy</string>
+    <string name="osm_bunker_silo">Silos przejazdowy</string>
     <string name="osm_hackerspace">Hakerspace</string>
     <string name="osm_lifeguard_base">Baza ratowników</string>
     <string name="osm_roofer">Dekarz</string>
@@ -1089,7 +1089,7 @@ Prosimy o dalsze zgłaszanie wszelkich problemów, nawet najmniejszych, za pomoc
     <string name="osm_ice_skating">Lodowisko</string>
     <string name="osm_horse_racing">Tor wyścigów konnych</string>
     <string name="osm_dog_racing">Tor wyścigów psów</string>
-    <string name="osm_climbing">Miejsce wspinaczki</string>
+    <string name="osm_climbing">Miejsce do wspinaczki</string>
     <string name="osm_chess">Klub szachowy</string>
     <string name="osm_canadian_football">Boisko do futbolu kanadyjskiego</string>
     <string name="osm_beachvolleyball">Boisko do siatkówki plażowej</string>
@@ -1134,7 +1134,7 @@ Prosimy o dalsze zgłaszanie wszelkich problemów, nawet najmniejszych, za pomoc
     <string name="osm_photographer">Fotograf</string>
     <string name="osm_insulation">Izolacja</string>
     <string name="osm_electrician">Elektryk</string>
-    <string name="osm_dressmaker">Krawiec</string>
+    <string name="osm_dressmaker">Pracownia krawiecka</string>
     <string name="osm_caterer">Firma cateringowa</string>
     <string name="osm_terrace">Taras</string>
     <string name="osm_toy_shop">Sklep z zabawkami</string>
@@ -1143,7 +1143,7 @@ Prosimy o dalsze zgłaszanie wszelkich problemów, nawet najmniejszych, za pomoc
     <string name="osm_doctors">Przychodnia lekarska</string>
     <string name="osm_driving_school">Szkoła nauki jazdy</string>
     <string name="osm_free_flying">Loty swobodne</string>
-    <string name="osm_religion">Religia</string>
+    <string name="osm_religion">Obiekt religijny</string>
     <string name="osm_kiosk">Kiosk</string>
     <string name="osm_residential">Obszar mieszkaniowy</string>
     <string name="osm_food">Punkt z żywnością</string>
@@ -1212,7 +1212,7 @@ Prosimy o dalsze zgłaszanie wszelkich problemów, nawet najmniejszych, za pomoc
     <string name="osm_arts_centre">Centrum sztuki</string>
     <string name="osm_ranger_station">Posterunek strażników parku</string>
     <string name="osm_hospital">Szpital</string>
-    <string name="osm_track">Tor</string>
+    <string name="osm_track">Ścieżka</string>
     <string name="osm_conference_centre">Centrum konferencyjne</string>
     <string name="osm_viewpoint">Punkt widokowy</string>
     <string name="osm_supermarket">Supermarket</string>
@@ -1268,7 +1268,7 @@ Prosimy o dalsze zgłaszanie wszelkich problemów, nawet najmniejszych, za pomoc
     <string name="osm_windmill">Wiatrak</string>
     <string name="osm_watermill">Młyn wodny</string>
     <string name="osm_communications_tower">Wieża telekomunikacyjna</string>
-    <string name="osm_swimming_area">Strefa pływania</string>
+    <string name="osm_swimming_area">Kąpielisko</string>
     <string name="osm_slipway">Rampa do wodowania łodzi</string>
     <string name="osm_nature_reserve">Rezerwat przyrody</string>
     <string name="osm_marina">Marina</string>
@@ -1331,7 +1331,7 @@ Prosimy o dalsze zgłaszanie wszelkich problemów, nawet najmniejszych, za pomoc
     <string name="osm_cliff">Klif</string>
     <string name="osm_training_area">Teren szkoleniowy</string>
     <string name="osm_log">Kłoda</string>
-    <string name="osm_jersey_barrier">Bariera typu Jersey</string>
+    <string name="osm_jersey_barrier">Betonowa bariera drogowa</string>
     <string name="osm_construction_site">Plac budowy</string>
     <string name="osm_ridge">Grzbiet</string>
     <string name="osm_nuclear_explosion_site">Miejsce testu nuklearnego</string>
@@ -1376,7 +1376,7 @@ Prosimy o dalsze zgłaszanie wszelkich problemów, nawet najmniejszych, za pomoc
     <string name="osm_river">Rzeka</string>
     <string name="osm_railway">Linia kolejowa</string>
     <string name="osm_wood">Las</string>
-    <string name="osm_pavillion">Pawilon</string>
+    <string name="osm_pavillion">Pawilon sportowy</string>
     <string name="osm_sport">Obiekt sportowy</string>
     <string name="osm_health_food">Sklep ze zdrową żywnością</string>
     <string name="osm_events_venue">Miejsce wydarzeń</string>
@@ -1384,7 +1384,7 @@ Prosimy o dalsze zgłaszanie wszelkich problemów, nawet najmniejszych, za pomoc
     <string name="tour_welcome">Witamy w samouczku prowadzonym. Ten samouczek przeprowadzi Cię przez główne funkcje aplikacji. W każdym momencie możesz przerwać samouczek, wybierając w Menu głównym opcję „Anuluj samouczek prowadzony”. Zaczniemy od „Miejsca w pobliżu”. Pozwala to znaleźć punkty zainteresowania. Przycisk „Miejsca w pobliżu” znajduje się na ekranie głównym, tuż pod paskiem wyszukiwania. Stuknij go teraz, aby wypróbować.</string>
     <string name="tour_select_place">„Miejsca w pobliżu” grupują punkty zainteresowania według kategorii. Przejrzyj miejsca na listach i wybierz jedno.</string>
     <string name="tour_create_marker_started">Świetnie! Jesteś teraz na ekranie „Szczegóły lokalizacji”. Stąd możesz zapisać tę lokalizację jako znacznik, a także wykonać inne akcje. W Soundscape możesz oznaczyć każde miejsce, które jest dla Ciebie ważne — na przykład dom, przystanek autobusowy, a nawet miejsce, w którym właśnie stoisz. Spróbuj teraz. Zapisz tę lokalizację jako znacznik, stukając „Zapisz jako znacznik”.</string>
-    <string name="tour_create_marker_done">Świetnie! Podczas tworzenia znacznika możesz edytować jego nazwę i dodać adnotacje. Zrób to teraz, a na koniec stuknij „Gotowe”.</string>
+    <string name="tour_create_marker_done">Świetnie! Podczas tworzenia znacznika możesz edytować jego nazwę i dodać notatki. Zrób to teraz, a na koniec stuknij „Gotowe”.</string>
     <string name="tour_my_location">Skoro wiesz już, jak korzystać ze znaczników, przyjrzyjmy się innym funkcjom. Na dole ekranu znajdują się cztery przyciski. Wypróbujemy każdy z nich. Przycisk po lewej to „Moja lokalizacja”. Opisuje on Twoje bieżące położenie. Stuknij go teraz.</string>
     <string name="tour_around_me">Kolejny przycisk to „Wokół mnie”. Informuje o tym, co jest w pobliżu w każdym kierunku. Stuknij „Wokół mnie”.</string>
     <string name="tour_ahead">Następny przycisk to „Przede mną”. Mówi o tym, co znajduje się przed Tobą. Stuknij „Przede mną”.</string>
@@ -1414,7 +1414,7 @@ Prosimy o dalsze zgłaszanie wszelkich problemów, nawet najmniejszych, za pomoc
     <string name="location_detail_action_beacon_from_markers">Uruchom dźwięk naprowadzający na tym znaczniku</string>
     <string name="location_detail_full_screen_for_edit_hint">Wyświetl mapę na pełnym ekranie i edytuj lokalizację znacznika</string>
     <string name="street_description_relative_before">Na %1$s tuż przed %2$s</string>
-    <string name="street_description_relative_after">Na %1$s tuż po %2$s</string>
+    <string name="street_description_relative_after">Na %1$s tuż za %2$s</string>
     <string name="street_description_intersection">W pobliżu skrzyżowania %1$s</string>
     <string name="general_error_add_marker_duplicate">W tej trasie już znajduje się znacznik w tej lokalizacji. Nie możesz dodać go ponownie.</string>
     <string name="settings_explanation">Ustawienia aplikacji pogrupowano poniżej. Stuknij grupę, aby ją rozwinąć i zobaczyć dostępne opcje.</string>
@@ -1667,7 +1667,7 @@ Prosimy o dalsze zgłaszanie wszelkich problemów, nawet najmniejszych, za pomoc
     <string name="first_launch_permissions_location_always">Gdy iOS zapyta o Twoją lokalizację, wybierz „Pozwalaj, gdy używam aplikacji”. Później iOS zapyta, czy Soundscape może używać Twojej lokalizacji także wtedy, gdy nie używasz aplikacji. Wybierz „Zmień na Zawsze pozwalaj”, w przeciwnym razie Soundscape przestanie działać, gdy telefon będzie zablokowany.</string>
     <string name="first_launch_permissions_location_denied">Nie ustawiono „Zawsze”. Stuknij, aby otworzyć Ustawienia, następnie wybierz „Miejsce”, zaznacz „Zawsze” i włącz „Dokładne położenie”.</string>
     <string name="talkback_double_tap_template">Stuknij dwukrotnie, aby %1$s</string>
-    <string name="menu_manage_locale">Ustawienia regionalne</string>
+    <string name="menu_manage_locale">Język i region</string>
     <string name="callouts_audio_beacon_distance">Do celu: %1$s</string>
     <string name="directions_street_settlement">%1$s, %2$s</string>
     <string name="confect_name_next_to">%1$s obok %2$s</string>

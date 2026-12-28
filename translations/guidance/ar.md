@@ -85,3 +85,13 @@ Also changed the same day:
 - `f4fd7a092`: `relative_degrees_direction` is a plural now, and this language's forms differ by angle (C25).
 
 **2026-11-27 — full review, no speaker involved.** All 1697 units read by `/translation-review`; 21 flagged, 19 applied. Most serious: `directions_generic_train`/`_tram` named the vehicle where the note asks for the line («خط السكة الحديدية», «خط الترام»); the six compound `relative_left_right_direction_*` labels were bare prepositions («أمام», «خلف يسار») and now read «أمامك», «خلفك إلى اليسار»…; `osm_boules` «لعبة البول» was heard as "urine"; `osm_platform` «رصيف» sounded like the pavement and is now «رصيف المحطة»; the shared-marker message had lost the quotes round the name. Left for a speaker: `osm_crossing` «ممر مشاة» sounds like walking path «ممر للمشي» (help text already says «معبر مشاة»; `osm_unmanaged_crossing` would move with it), and `help_config_voices_content_ios` needs Apple's real Arabic iOS labels (probably «تسهيلات الاستخدام», «محسّن»).
+
+**2026-12-28 — full review, no speaker involved.** All 1759 units read by `/translation-review`; 17 flagged, 16 applied. All word choices are AI, `unconfirmed`. Most serious:
+- `osm_track` «مضمار» → «طريق ترابي». The app speaks it for unnamed farm and forest tracks (`highway=track`), and the old word was a racing or running track. Don't change it back: the English comment used to describe a racing track, and was corrected the same day.
+- `osm_mineshaft` «عمود منجم» was a pillar → «بئر منجم»; `osm_lock_gate` «بوابة قفل مائي» was a padlock → «بوابة هويس»; `osm_shrine` «ضريح» is a mausoleum → «مزار», like the wayside shrine.
+- `settings_head_tracking_description_android` «يُدير الصوت» read as "manages the sound" → «يدور الصوت»: the sound turns with the head.
+- `osm_music` said "musical instrument shop", which is another string → «محل موسيقى».
+
+Also changed: `osm_tax` «مكتب استشارات ضريبية» (an adviser, not the authority), `osm_bus_station` «محطة حافلات رئيسية» (was the same as bus stop), `osm_reservoir` «بحيرة خزان» (was the same as water tank). Sports now match their pitch strings: rugby «الرجبي», motocross «حلبة موتوكروس», field hockey «هوكي الميدان», padel «البادل», karting «كارتينغ», bowling «البولينغ» (`osm_9pin`).
+
+Left for a speaker: `directions_ahead_road` and the eight `directions_ahead_road_heading_*` strings: «للأمام %1$s» is "forwards"; «أمامك %1$s» would match the relative directions. `osm_crossing` and `help_config_voices_content_ios` are still open, both described under 2026-11-27.

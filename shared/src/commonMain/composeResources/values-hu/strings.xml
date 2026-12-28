@@ -19,7 +19,7 @@
     <string name="osm_gallows">Bitófa</string>
     <string name="osm_speed_camera">Sebességmérő kamera</string>
     <string name="osm_siren">Sziréna</string>
-    <string name="osm_pylon">Pilon</string>
+    <string name="osm_pylon">Távvezetékoszlop</string>
     <string name="osm_mineshaft">Bányaakna</string>
     <string name="osm_flagpole">Zászlórúd</string>
     <string name="osm_optical_telegraph">Optikai távíró</string>
@@ -30,7 +30,7 @@
     <string name="osm_firepit">Tűzrakóhely</string>
     <string name="osm_stone">Kő</string>
     <string name="osm_surveillance">Megfigyelés</string>
-    <string name="osm_monitoring_station">Megfigyelőállomás</string>
+    <string name="osm_monitoring_station">Mérőállomás</string>
     <string name="osm_wayside_shrine">Útmenti szentély</string>
     <string name="osm_wayside_cross">Útmenti kereszt</string>
     <string name="osm_tomb">Sírbolt</string>
@@ -38,7 +38,7 @@
     <string name="osm_hut">Kunyhó</string>
     <string name="osm_static_caravan">Állandó lakókocsi</string>
     <string name="osm_bollard">Korlátozó oszlop</string>
-    <string name="osm_block">Tömb</string>
+    <string name="osm_block">Betontömb</string>
     <string name="osm_waste_disposal">Hulladékgyűjtő hely</string>
     <string name="osm_photo_booth">Fényképfülke</string>
     <string name="osm_bbq">Grillező hely</string>
@@ -99,7 +99,7 @@
     <string name="osm_camp_site">Kemping</string>
     <string name="osm_rugby_league">Tizenhármas rögbi</string>
     <string name="osm_roller_skating">Görkorcsolyázás</string>
-    <string name="osm_multi">Többfunkciós</string>
+    <string name="osm_multi">Többfunkciós sportlétesítmény</string>
     <string name="osm_ice_hockey">Jégkorong</string>
     <string name="osm_hapkido">Hapkido</string>
     <string name="osm_croquet">Krokett</string>
@@ -221,7 +221,7 @@
     <string name="osm_wrestling">Birkózás</string>
     <string name="osm_toboggan">Szánkózás</string>
     <string name="osm_skiing">Síelés</string>
-    <string name="osm_rc_car">Távirányítós autó</string>
+    <string name="osm_rc_car">Távirányítós autók pályája</string>
     <string name="osm_paddle_tennis">Padel tenisz</string>
     <string name="osm_hockey">Hoki</string>
     <string name="osm_fencing">Vívás</string>
@@ -326,7 +326,7 @@
     <string name="osm_rugby_union">Tizenötös rögbi</string>
     <string name="osm_orienteering">Tájékozódási futás</string>
     <string name="osm_netball">Netball</string>
-    <string name="osm_motor">Motoralkatrész-bolt</string>
+    <string name="osm_motor">Gépjárműbolt</string>
     <string name="osm_kitesurfing">Kitesurf</string>
     <string name="osm_karting">Gokartozás</string>
     <string name="osm_judo">Cselgáncs</string>
@@ -360,7 +360,7 @@
     <string name="osm_doityourself">Barkácsbolt</string>
     <string name="osm_bathroom_furnishing">Fürdőszoba-felszerelési bolt</string>
     <string name="osm_medical_supply">Gyógyászatisegédeszköz-bolt</string>
-    <string name="osm_variety_store">Vegyesbolt</string>
+    <string name="osm_variety_store">Bazár</string>
     <string name="osm_second_hand">Használtcikk-bolt</string>
     <string name="osm_charity">Jótékonysági bolt</string>
     <string name="osm_fashion">Divatárubolt</string>
@@ -384,7 +384,7 @@
     <string name="osm_house">Ház</string>
     <string name="osm_helipad">Helikopter-leszállóhely</string>
     <string name="osm_apron">Repülőgép-előtér</string>
-    <string name="osm_consumer_electronics_store">Szórakoztatóelektronikai bolt</string>
+    <string name="osm_consumer_electronics_store">Elektronikai bolt</string>
     <string name="osm_speciality_store">Szaküzlet</string>
     <string name="osm_defined">Meghatározott</string>
     <string name="osm_sauna">Szauna</string>
@@ -410,11 +410,11 @@
     <string name="osm_pelota">Pelotapálya</string>
     <string name="osm_paragliding">Siklóernyőzőhely</string>
     <string name="osm_parachuting">Ejtőernyőzőhely</string>
-    <string name="osm_motocross">Motocrosspálya</string>
+    <string name="osm_motocross">Motokrosszpálya</string>
     <string name="osm_ice_skating">Jégpálya</string>
     <string name="osm_horse_racing">Lóversenypálya</string>
     <string name="osm_dog_racing">Kutyaversenypálya</string>
-    <string name="osm_climbing">Mászóterület</string>
+    <string name="osm_climbing">Mászóhely</string>
     <string name="osm_chess">Sakkklub</string>
     <string name="osm_canadian_football">Kanadai futballpálya</string>
     <string name="osm_beachvolleyball">Strandröplabdapálya</string>
@@ -468,7 +468,7 @@
     <string name="osm_doctors">Orvosi rendelő</string>
     <string name="osm_driving_school">Autósiskola</string>
     <string name="osm_free_flying">Szabadrepülés</string>
-    <string name="osm_religion">Vallás</string>
+    <string name="osm_religion">Vallási hely</string>
     <string name="osm_kiosk">Kioszk</string>
     <string name="osm_residential">Lakóterület</string>
     <string name="osm_food">Élelmiszerüzlet</string>
@@ -538,7 +538,7 @@
     <string name="osm_arts_centre">Művészeti központ</string>
     <string name="osm_ranger_station">Természetvédelmi őrállomás</string>
     <string name="osm_hospital">Kórház</string>
-    <string name="osm_track">Pálya</string>
+    <string name="osm_track">Földút</string>
     <string name="osm_conference_centre">Konferenciaközpont</string>
     <string name="osm_viewpoint">Kilátópont</string>
     <string name="osm_supermarket">Szupermarket</string>
@@ -612,7 +612,7 @@
     <string name="osm_aerodrome">Repülőtér</string>
     <string name="osm_shopping_mall">Bevásárlóközpont</string>
     <string name="osm_cinema">Mozi</string>
-    <string name="osm_rescue_station">Mentőállomás</string>
+    <string name="osm_rescue_station">Műszaki mentőbázis</string>
     <string name="osm_airport">Repülőtér</string>
     <string name="osm_theatre">Színház</string>
     <string name="osm_library">Könyvtár</string>
@@ -623,7 +623,7 @@
     <string name="osm_station">Állomás</string>
     <string name="osm_toll_booth">Fizetőkapu</string>
     <string name="osm_lift">Felvonó</string>
-    <string name="osm_unmanaged_crossing">Jelzés nélküli gyalogátkelőhely</string>
+    <string name="osm_unmanaged_crossing">Jelzőlámpa nélküli gyalogátkelőhely</string>
     <string name="osm_pharmacy">Gyógyszertár</string>
     <string name="osm_kneipp_water_cure">Kneipp-vízikúra</string>
     <string name="osm_food_court">Étkezőudvar</string>
@@ -634,7 +634,7 @@
     <string name="osm_car_rental">Autókölcsönző</string>
     <string name="osm_pedestrianised_area">Gyalogos övezet</string>
     <string name="osm_escalator">Mozgólépcső</string>
-    <string name="osm_shelter">Menedék</string>
+    <string name="osm_shelter">Esőbeálló</string>
     <string name="osm_water_point">Ivóvízvételi hely</string>
     <string name="osm_subway_entrance">Metróbejárat</string>
     <string name="osm_cave_entrance">Barlangbejárat</string>
@@ -657,7 +657,7 @@
     <string name="osm_boat_sharing">Csónakmegosztás</string>
     <string name="osm_help_point">Segélyhívó pont</string>
     <string name="osm_open_space">Nyílt terület</string>
-    <string name="osm_spending_area">Vásárlási terület</string>
+    <string name="osm_spending_area">Rövid tartózkodásra szolgáló terület</string>
     <string name="osm_bicycle_repair_station">Kerékpárszerviz-állomás</string>
     <string name="osm_motorcycle_barrier">Motorkerékpár-korlát</string>
     <string name="osm_kent_carriage_gap">Kenti kocsiáthajtó rés</string>
@@ -670,14 +670,14 @@
     <string name="osm_ridge">Hegygerinc</string>
     <string name="osm_nuclear_explosion_site">Nukleáris robbantás helyszíne</string>
     <string name="osm_dyke">Töltés</string>
-    <string name="osm_sump_buster">Alvázvédő küszöb</string>
+    <string name="osm_sump_buster">Alacsony járműveket megállító akadály</string>
     <string name="osm_rope">Kötél</string>
     <string name="osm_debris">Törmelék</string>
     <string name="osm_road_works">Útmunkálatok</string>
     <string name="osm_lock_gate">Zsilipkapu</string>
     <string name="osm_sinkhole">Víznyelő</string>
     <string name="osm_range">Lőtér</string>
-    <string name="osm_ambulance_station">Mentőautó-állomás</string>
+    <string name="osm_ambulance_station">Mentőállomás</string>
     <string name="osm_spikes">Tüskés útakadály</string>
     <string name="osm_generic_hazard">Általános veszélyforrás</string>
     <string name="osm_contact_line">Felsővezeték</string>
@@ -694,14 +694,14 @@
     <string name="osm_river">Folyó</string>
     <string name="osm_railway">Vasútvonal</string>
     <string name="osm_wood">Erdő</string>
-    <string name="osm_pavillion">Pavilon</string>
+    <string name="osm_pavillion">Sportpavilon</string>
     <string name="osm_sport">Sportlétesítmény</string>
     <string name="osm_health_food">Reformélelmiszer-bolt</string>
     <string name="osm_events_venue">Rendezvényhelyszín</string>
     <string name="tour_welcome">Üdvözöljük a vezetett bemutatóban. Ez a bemutató végigvezeti az alkalmazás legfontosabb funkcióin. A bemutatót bármikor leállíthatja a Vezetett bemutató megszakítása gombra koppintva a Főmenüben. Kezdjük a Közeli helyek funkcióval. Ezzel érdekes pontokat találhat. A Közeli helyek gomb a kezdőképernyőn, közvetlenül a keresősáv alatt található. Koppintson rá most, hogy kipróbálja.</string>
     <string name="tour_select_place">A Közeli helyek funkció típus szerint csoportosítja az érdekes pontokat. Nézzen körül a listákban lévő helyek között, és válasszon ki egyet.</string>
     <string name="tour_create_marker_started">Nagyszerű! Most a Helyszín adatai képernyőn van. Innen elmentheti ezt a helyet jelölőként, és további műveleteket is végezhet. A Soundscape segítségével bármilyen helyet megjelölhet, ami fontos az Ön számára, például az otthonát, a buszmegállóját, vagy akár azt a pontot, ahol most áll. Próbálja ki most! Mentse el ezt a helyet jelölőként a Mentés jelölőként gombra koppintva.</string>
-    <string name="tour_create_marker_done">Nagyszerű! Jelölő létrehozásakor szerkesztheti a nevét, és megjegyzéseket is hozzáadhat. Próbálja ki most, és amikor kész van, koppintson a Kész gombra.</string>
+    <string name="tour_create_marker_done">Nagyszerű! Jelölő létrehozásakor szerkesztheti a nevét, és jegyzeteket is hozzáadhat. Próbálja ki most, és amikor kész van, koppintson a Kész gombra.</string>
     <string name="tour_my_location">Most, hogy már tudja, hogyan kell használni a jelölőket, nézzünk meg néhány további funkciót. A képernyő alján négy gomb található. Mindegyiket kipróbáljuk. A bal oldali gomb a Saját helyzetem. Ez leírja a jelenlegi tartózkodási helyét. Próbálja ki most, koppintson rá.</string>
     <string name="tour_around_me">A következő gomb a Körülöttem. Ez elmondja, hogy mi található a közelben minden irányban. Koppintson a Körülöttem gombra.</string>
     <string name="tour_ahead">A következő gomb az Előttem. Ez elmondja, hogy mi van Ön előtt. Koppintson az Előttem gombra.</string>
@@ -879,7 +879,7 @@
     <string name="waypoint_title">Útvonalpont</string>
     <string name="route_not_found">Az útvonal nem található</string>
     <string name="universal_links_alert_action_marker">Mentés jelölőként</string>
-    <string name="universal_links_marker_share_message">Megosztottam veled egy Soundscape jelölőt: „%1$s”.\n\nA Soundscape-ben való megnyitáshoz használd: %2$s.\n\n A Google Térképen való megnyitáshoz használd: %3$s.</string>
+    <string name="universal_links_marker_share_message">Megosztottam veled egy Soundscape jelölőt: „%1$s”.\n\nA Soundscape-ben való megnyitáshoz használd: %2$s.\n\nA Google Térképen való megnyitáshoz használd: %3$s.</string>
     <string name="user_activity_save_marker_title">Jelölő mentése</string>
     <string name="routes_title">Útvonalak</string>
     <string name="routes_action_deleted">Útvonal törölve</string>
@@ -896,7 +896,7 @@
     <string name="markers_sort_button_sort_by_distance">Távolság</string>
     <string name="markers_sort_button_sort_by_distance_voiceover">Távolság szerint rendezve</string>
     <string name="markers_no_markers_title">Első lépések a jelölőkkel</string>
-    <string name="markers_no_markers_hint_1">Hozzon létre jelölőket kedvenc célpontjaihoz, útvonalpontokhoz vagy bármely helyhez, amelyről szeretné, hogy az alkalmazás bemondja. A képernyő jobb felső sarkában lévő „Új” gombbal megjelölheti a jelenlegi tartózkodási helyét vagy egy közeli helyet, vagy keressen rá egy helyre a kezdőképernyőn, és válassza a „Mentés jelölőként” lehetőséget.</string>
+    <string name="markers_no_markers_hint_1">Hozzon létre jelölőket kedvenc célpontjaihoz, útvonalpontokhoz vagy bármely helyhez, amelynek a bemondását szeretné. A képernyő jobb felső sarkában lévő „Új” gombbal megjelölheti a jelenlegi tartózkodási helyét vagy egy közeli helyet, vagy keressen rá egy helyre a kezdőképernyőn, és válassza a „Mentés jelölőként” lehetőséget.</string>
     <string name="markers_no_markers_hint_2">Próbálja megjelölni az otthonát, a munkahelye bejáratát, vagy kedvenc helyét a parkban.</string>
     <string name="markers_edit_screen_title_edit">Jelölő szerkesztése</string>
     <string name="markers_generic_name">Jelölő</string>
@@ -1152,7 +1152,7 @@
     <string name="advanced_markers_and_routes_description">Ezen a képernyőn exportálhatja vagy importálhatja a jelölőket és útvonalakat, és törölheti az összes meglévő jelölőt és útvonalat.</string>
     <string name="ui_back_button_title">Vissza</string>
     <string name="behavior_experiences_route_nav_title">Útvonal adatai</string>
-    <string name="behavior_scavenger_hunt_callout_next_flag">Irányjelző hang beállítva itt: %1$s, %2$s távolságra, %3$s / %4$s</string>
+    <string name="behavior_scavenger_hunt_callout_next_flag">Irányjelző hang beállítva itt: %1$s, %2$s távolságra, %3$s. útvonalpont, összesen %4$s</string>
     <string name="behavior_scavenger_hunt_callout_next_flag_short_route">Irányjelző hang beállítva itt: %1$s, %2$s távolságra</string>
     <string name="help_configuration_section_title">A Soundscape beállítása</string>
     <string name="help_getting_started_section_title">Első lépések</string>
@@ -1238,7 +1238,7 @@
     <string name="help_beacons_arrival_heading">Amikor megérkezik</string>
     <string name="help_text_automatic_callouts_what">Séta közben a Soundscape bemondja, mi van a közelében. Minden nevet a hely irányából hall. A bemondások utcákra, kereszteződésekre, üzletekre, buszmegállókra, nevezetességekre és a saját jelölőire vonatkoznak.</string>
     <string name="help_text_automatic_callouts_when_1">Amikor egy kereszteződéshez közeledik, a Soundscape megnevez minden utat, amely onnan kiindul. Hallja, melyik út megy balra, melyik folytatódik egyenesen, és melyik megy jobbra.</string>
-    <string name="help_text_automatic_callouts_when_2">Nyissa meg a menüt, és válassza a *Beállítások*, majd a *Bemondások kezelése* lehetőséget. A *Bemondások részletessége* beállításnak négy szintje van.\n\nA *Részletes* mindent bemond, ami a közelben van.\n\nAz *Egyszerűsített* kihagyja a kisebb ösvényeket és a szervizutakat, és kevesebbet ismétel.\n\nAz *Alapvető* csak az utcákat, a kereszteződéseket és a nevezetességeket mondja be.\n\nA *Néma* nem ad automatikus bemondást. Az irányjelző hangok, az útvonalak és a kezdőképernyő gombjai továbbra is működnek.</string>
+    <string name="help_text_automatic_callouts_when_2">Nyissa meg a menüt, és válassza a *Beállítások*, majd a *Bemondások kezelése* lehetőséget. A *Bemondások részletessége* beállításnak négy szintje van.\n\nA *Részletes* mindent bemond, ami a közelben van.\n\nAz *Egyszerűsített* kihagyja a kisebb ösvényeket és a kiszolgálóutakat, és kevesebbet ismétel.\n\nAz *Alapvető* csak az utcákat, a kereszteződéseket és a nevezetességeket mondja be.\n\nA *Néma* nem ad automatikus bemondást. Az irányjelző hangok, az útvonalak és a kezdőképernyő gombjai továbbra is működnek.</string>
     <string name="help_text_automatic_callouts_when_3">A *Bemondások kezelése* részben van még két beállítás. Az *Utcák és kereszteződések* be- vagy kikapcsolja az utcák és kereszteződések bemondását. A *Bemondandó helyek* azt választja ki, milyen típusú helyeket hall, például *Tömegközlekedés* vagy *Étel és ital*. A jelölőit a Soundscape mindig bemondja.</string>
     <string name="help_text_automatic_callouts_how_1">Nyomja meg az *előző* gombot a fejhallgató vezérlőjén. Minden megnyomás egy szinttel halkabbra lép: *Részletes*, *Egyszerűsített*, *Alapvető*, majd *Néma*. Még egy megnyomás visszatér a *Részletes* szintre. Lásd a *Médiavezérlők használata* súgóoldalt.</string>
     <string name="help_text_automatic_callouts_how_2">Válassza az *Alvás* gombot a kezdőképernyő tetején. A Soundscape nem használja tovább a helyzetét, és nem ad hangot, amíg a *Felébresztés most* lehetőséget nem választja. Vagy válassza a *Felébredés távozáskor* lehetőséget, és a Soundscape felébred, amikor elhagyja azt a helyet, ahol éppen van.</string>
@@ -1329,7 +1329,7 @@
     <string name="first_launch_permissions_physical_activity_disclosure">Kötelező. A Soundscape a telefonja lépésszámlálóját használja annak felismerésére, hogy mikor sétál, például amikor kiszállt egy járműből vagy megállt. A lépésadatai a telefonján maradnak.</string>
     <string name="battery_optimization_title">Háttérbeli akkumulátorhasználat</string>
     <string name="battery_optimization_message">A Soundscape-nek korlátlan akkumulátorhasználatra van szüksége ahhoz, hogy a telefon zárolt állapotában is folytatni tudja a hangos navigációt. Kérjük, engedélyezze a korlátlan akkumulátorhasználatot a következő párbeszédpanelen. Ha bezárja a Soundscape-et, minden szolgáltatás leáll, és az alkalmazás többé nem fog akkumulátort használni.</string>
-    <string name="notification_text">A Soundscape helyszolgáltatása akkor is fut, amikor a telefon zárolva van.</string>
+    <string name="notification_text">A Soundscape helymeghatározó szolgáltatása akkor is fut, amikor a telefon zárolva van.</string>
     <string name="cancel_search_contentDescription">Keresés megszakítása</string>
     <string name="menu_manage_audio">Hang</string>
     <string name="menu_manage_locale">Nyelvi beállítások</string>
@@ -1341,7 +1341,7 @@
     <string name="settings_media_controls_voice_command">Hangparancs</string>
     <string name="settings_media_controls_audio_menu">Hangmenü</string>
     <string name="settings_voice_command_listening_prompt">Figyelés bejelentése</string>
-    <string name="settings_voice_command_listening_prompt_description">Hangos jelzés lejátszása, mielőtt a hangfelismerés elindul.</string>
+    <string name="settings_voice_command_listening_prompt_description">Bemondja, hogy az alkalmazás figyel, mielőtt a beszédfelismerés elindul.</string>
     <string name="settings_voice_command_microphone">Mikrofon</string>
     <string name="settings_voice_command_microphone_description">Válassza ki, melyik mikrofont használja az alkalmazás a hangparancsokhoz.</string>
     <string name="settings_theme_light_dark">Világos vagy sötét téma</string>
@@ -1433,12 +1433,12 @@
     <string name="text_field_clear_text">Szöveg törlése</string>
     <string name="text_field_paste">Beillesztés</string>
     <string name="marker_name_description_hint">a jelölő nevének szerkesztése</string>
-    <string name="annotation_description_hint">opcionális megjegyzés hozzáadása, amely segít később felismerni ezt a jelölőt</string>
+    <string name="annotation_description_hint">opcionális jegyzet hozzáadása, amely segít később felismerni ezt a jelölőt</string>
     <string name="route_name_description_hint">az útvonal nevének szerkesztése</string>
     <string name="route_description_description_hint">opcionális leírás hozzáadása ehhez az útvonalhoz</string>
     <string name="fab_add_item">Elem hozzáadása</string>
     <string name="fab_add_route">Útvonal hozzáadása</string>
-    <string name="route_waypoint_progress">%1$s útvonal, %2$s. útvonalpont (összesen %3$s)</string>
+    <string name="route_waypoint_progress">%1$s útvonal, %2$s. útvonalpont, összesen %3$s</string>
     <string name="route_beacon_progress">Irányjelző hang itt: %1$s</string>
     <string name="home_screen_title">Soundscape kezdőképernyő</string>
     <string name="settings_reset_button">Beállítások visszaállítása alapértelmezettre</string>
@@ -1459,7 +1459,7 @@
     <string name="location_item_move_down">Lejjebb a listában</string>
     <string name="street_description_between">A(z) %1$s{úton}, a(z) %2$s és a(z) %3$s között</string>
     <string name="street_description_until">A(z) %1$s{úton}, %2$s a(z) %3$s{-ig}</string>
-    <string name="street_description_since">A(z) %1$s{úton}, %2$s a(z) %3$s óta</string>
+    <string name="street_description_since">A(z) %1$s{úton}, a(z) %3$s után %2$s</string>
     <string name="street_description_relative_before">A(z) %1$s{úton}, közvetlenül a(z) %2$s előtt</string>
     <string name="street_description_relative_after">A(z) %1$s{úton}, közvetlenül a(z) %2$s után</string>
     <string name="street_description_intersection">A(z) %1$s kereszteződése közelében</string>
@@ -1513,7 +1513,7 @@ Kérjük, továbbra is jelezze nekünk a felmerülő problémákat, bármilyen k
     <string name="osm_pitch_basketball">Kosárlabdapálya</string>
     <string name="osm_pitch_multi">Többfunkciós sportpálya</string>
     <string name="osm_pitch_volleyball">Röplabdapálya</string>
-    <string name="osm_pitch_beachvolleyball">Strandröplabda-pálya</string>
+    <string name="osm_pitch_beachvolleyball">Strandröplabdapálya</string>
     <string name="osm_pitch_pickleball">Pickleballpálya</string>
     <string name="osm_pitch_futsal">Futsalpálya</string>
     <string name="osm_pitch_padel">Padelpálya</string>
@@ -1543,11 +1543,11 @@ Kérjük, továbbra is jelezze nekünk a felmerülő problémákat, bármilyen k
     <string name="osm_pitch_climbing">Mászóhely</string>
     <string name="osm_pitch_yoga">Jógahely</string>
     <string name="osm_pitch_gymnastics">Tornahely</string>
-    <string name="osm_pitch_free_flying">Siklóernyős starthely</string>
+    <string name="osm_pitch_free_flying">Siklóernyőzőhely</string>
     <string name="osm_picnic_area">Piknikező terület</string>
     <string name="osm_main_entrance">főbejárat</string>
-    <string name="osm_entrance_named_with_destination">%1$s %2$s, innen: %3$s</string>
-    <string name="osm_entrance_with_destination">%1$s %2$s</string>
+    <string name="osm_entrance_named_with_destination">%1$s, %2$s, innen: %3$s</string>
+    <string name="osm_entrance_with_destination">%1$s, %2$s</string>
     <string name="osm_tag_ferry_terminal">Kompkikötő</string>
     <string name="osm_tag_ferry_terminal_named">%1$s kompkikötő</string>
     <string name="osm_crossing">Gyalogátkelőhely</string>
@@ -1586,7 +1586,7 @@ Kérjük, továbbra is jelezze nekünk a felmerülő problémákat, bármilyen k
     <string name="osm_cattle_grid">Terelőrács</string>
     <string name="osm_gate">Kapu</string>
     <string name="osm_lift_gate">Sorompó</string>
-    <string name="osm_toilets">Illemhely</string>
+    <string name="osm_toilets">Nyilvános WC</string>
     <string name="osm_parking">Parkoló</string>
     <string name="osm_parking_entrance">Parkoló bejárata</string>
     <string name="osm_bench">Pad</string>
@@ -1620,7 +1620,7 @@ Kérjük, továbbra is jelezze nekünk a felmerülő problémákat, bármilyen k
     <string name="osm_fire_extinguisher">Tűzoltó készülék</string>
     <string name="osm_defibrillator">Defibrillátor</string>
     <string name="osm_guide">Útjelző oszlop</string>
-    <string name="osm_water">Víz</string>
+    <string name="osm_water">Vízfelület</string>
     <string name="osm_fire_hose">Tűzoltótömlő</string>
     <string name="osm_fire_flapper">Tűzcsapó</string>
     <string name="osm_information_point">Információs pont</string>
@@ -1692,7 +1692,7 @@ Kérjük, továbbra is jelezze nekünk a felmerülő problémákat, bármilyen k
     <string name="action_service_not_running">Először nyissa meg a Soundscape-et</string>
     <string name="legacy_migration_title">A mentett adatai importálása</string>
     <string name="legacy_migration_description">A jelölői és útvonalai átkerülnek a Soundscape korábbi verziójából. Az általuk hivatkozott helyek megkeresése eltarthat egy pillanatig.</string>
-    <string name="legacy_migration_progress">%1$s / %2$s importálva</string>
+    <string name="legacy_migration_progress">%1$s importálva, összesen %2$s</string>
     <string name="legacy_migration_complete">A jelölői és útvonalai készen állnak a használatra.</string>
     <string name="legacy_migration_needs_map_data">A Soundscape-nek internetkapcsolatra van szüksége az Ön által mentett helyek megkereséséhez. Csatlakozzon és próbálja újra, vagy térjen vissza rá, amikor legközelebb megnyitja a Soundscape-et.</string>
     <string name="legacy_migration_try_again">Próbálja újra</string>
@@ -1720,7 +1720,7 @@ Kérjük, továbbra is jelezze nekünk a felmerülő problémákat, bármilyen k
     <string name="markers_sort_action_distance_ascending">rendezés távolság szerint, a legközelebbiek elöl</string>
     <string name="markers_sort_action_distance_descending">rendezés távolság szerint, a legtávolabbiak elöl</string>
     <string name="callouts_verbosity">Bemondások részletessége</string>
-    <string name="callouts_verbosity_description">A bemondások részletessége szabályozza, hogy a Soundscape mennyi mindenről tájékoztat séta vagy utazás közben. A Részletes mód mindent bemond a közelben. Az Egyszerűsített mód kihagyja a kisebb ösvényeket és a kiszolgáló utakat, és ritkábban ismétli magát. Az Alapvető mód csak utcákat, kereszteződéseket és nevezetességeket mond be, autós vagy buszos utazáskor pedig csak a főutakat és a számozott utakat, buszmegállók nélkül. A Néma mód egyáltalán nem ad automatikus bemondásokat, de az irányjelző hangok, az útvonalak és a kezdőképernyő gombjai megmaradnak.</string>
+    <string name="callouts_verbosity_description">A bemondások részletessége szabályozza, hogy a Soundscape mennyi mindenről tájékoztat séta vagy utazás közben. A Részletes mód mindent bemond a közelben. Az Egyszerűsített mód kihagyja a kisebb ösvényeket és a kiszolgálóutakat, és ritkábban ismétli magát. Az Alapvető mód csak utcákat, kereszteződéseket és nevezetességeket mond be, autós vagy buszos utazáskor pedig csak a főutakat és a számozott utakat, buszmegállók nélkül. A Néma mód egyáltalán nem ad automatikus bemondásokat, de az irányjelző hangok, az útvonalak és a kezdőképernyő gombjai megmaradnak.</string>
     <string name="callouts_verbosity_level_silent">Néma</string>
     <string name="callouts_verbosity_level_quiet">Alapvető</string>
     <string name="callouts_verbosity_level_balanced">Egyszerűsített</string>
@@ -1805,8 +1805,8 @@ Kérjük, továbbra is jelezze nekünk a felmerülő problémákat, bármilyen k
     <string name="open_in_app_dialog_title">Alkalmazás kiválasztása a megnyitáshoz</string>
     <string name="open_in_app_remember">Mindig ezzel az alkalmazással</string>
     <string name="open_in_app_change">Másik alkalmazás kiválasztása</string>
-    <string name="confect_name_to_dead_end">%1$s a(z) zsákutca felé</string>
-    <string name="confect_name_to_dead_end_via">%1$s a(z) zsákutca felé, %2$s érintésével</string>
+    <string name="confect_name_to_dead_end">%1$s, zsákutca</string>
+    <string name="confect_name_to_dead_end_via">%1$s, zsákutca, %2$s érintésével</string>
     <string name="confect_name_to_locked_gate">%1$s bezárt kapuhoz</string>
     <string name="confect_name_to_locked_gate_via">%1$s bezárt kapuhoz, %2$s érintésével</string>
     <string name="confect_name_locked_gate">Bezárt kapu</string>

@@ -83,3 +83,18 @@ Also changed the same day:
 **2026-11-27 — unnamed train/tram line (C30), no speaker involved.** `directions_generic_train` / `directions_generic_tram` named the vehicle; now «ریلوے لائن» / «ٹرام لائن», the line, as the English comment asks. Checked against this language's «On %1$s» and «along %1$s» templates (and the grammar markers, where they apply). AI choice, `unconfirmed`.
 
 **2026-12-04 — full review (1697 units), no speaker involved.** 22 flagged, all applied in `9de80ae8a`. The three full-screen map buttons are spoken as labels, so they lost the «…نے» hint form; `settings_keep_value` / `settings_use_value` gained it (UR-B1). Also «اپنی سفر» → «اپنے سفر», a visual «دکھائے گی» in a spoken reply, garbled quotes around the iOS button, «سیدھا» for "flat", «میرے اردگرد» (C27), and mistranslated OSM types (drinking fountain, lift gate, cliff, shrine, «کُشتی» and others). Sheet Q6 now quotes the real detail-levels text.
+
+**2026-12-28 — `osm_track` stays «ٹریک» (Dave's decision), no speaker involved.** The app speaks it for unnamed farm and forest tracks (`highway=track`), alone or in phrases like "Track to Moor Road". «کچا راستہ» was tried the same day and undone: Dave wants this word replaced only where it is misleading.
+
+**2026-12-28 — full review, no speaker involved.** All 1759 units read by `/translation-review`; 58 flagged, 57 applied. All word choices are AI, `unconfirmed`. Most serious:
+- `sleep_wake_up_now` / `sleep_wake_on_leave` «جاگیں» told the user to wake up → «جگائیں» (wake Soundscape), also where the help quotes them.
+- `menu_rate` «درجہ بندی کریں» is "classify" → «ریٹنگ دیں»; accessibility «رسائی» is just "access" → «ایکسیسبیلٹی».
+- `confect_name_joins` had a masculine verb, wrong for «سڑک» → «%1$s، %2$s اور %3$s کے درمیان», which agrees with nothing (C15). The `confect_name_*_via` strings ran two names together → «… تک، بذریعہ …».
+- `directions_transit_stop_with_landmark` «برائے» ("intended for", "for the sake of") → «کے قریب»: the second name is a landmark near the stop.
+- `osm_architect` «معمار» is a bricklayer → «آرکیٹیکٹ»; `osm_geyser` «گیزر» is a water heater → «ابلتا ہوا گرم چشمہ»; `osm_spring` «چشمہ» is also a pair of glasses → «قدرتی چشمہ»; `osm_mast` «مستول» is a ship's mast → «انٹینا ٹاور»; `osm_tax` read as the tax authority → «ٹیکس مشاورت کا دفتر».
+- The quotation marks round the Siri phrases in the two assistant help strings were the wrong way round → “…”, as in the other strings.
+
+Words made consistent: the app's Settings «ترتیبات» (the phone's stay «سیٹنگز»), main menu «مرکزی مینو», voice command «صوتی کمانڈ», location «مقام», accuracy «درستی», «اردگرد» as one word. Split from words they shared: `osm_wine` «وائن», `osm_games` «گیمز». Also changed: `osm_milestone` «سنگِ میل», `osm_vacant` «خالی جائیداد», `directions_on_road_and_settlement_since`, and sports, petrol and motorcycle spellings that differed for the same English.
+
+Left for a speaker:
+- `preview_title` «مقام کی نقالی» is "mimicry of a location", and a noun on a button. Is it understood as trying out a place?

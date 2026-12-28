@@ -99,3 +99,20 @@ Most serious fixed:
 **2026-12-04 — five-string check across all languages, no speaker involved.** `settings_keep_value` / `settings_use_value` follow "Double tap to" but had been left as commands; now the hint form (`0172f7236`).
 
 **2026-12-04 — full review (1697 units), no speaker involved.** 15 flagged, all applied in `17a551320`. OSM mistranslations: sailmaker «Jadrar» (a sailor) → «Izdelovalec jader», mast «Jambor» (a ship's mast) → «Antenski drog», debris «Ruševine» (same word as ruins) → «Drobir», navigation aid → «Navigacijska oznaka», plumber → «Vodoinštalater», karting/motocross track words that don't exist, bowling green with English "bowls" left in, «Ledeno drsališče», «Videonadzor». Restored the quotes around the marker name in `universal_links_marker_share_message`. Visual «prikaži» for things read aloud: `voice_cmd_not_recognized` → «bo navedel», and the spoken commands `voice_cmd_list_routes` / `voice_cmd_list_markers` → «Naštej poti» / «Naštej oznake» (users now say these). `callouts_nothing_to_call_out_now` lost a nonstandard «za + infinitive». All AI choices, `unconfirmed`.
+
+**2026-12-28 — `osm_track` stays «Steza» (Dave's decision), no speaker involved.** The app speaks it for unnamed farm and forest tracks (`highway=track`), alone or in phrases like "Track to Moor Road". «Kolovoz» was tried the same day and undone: Dave wants this word replaced only where it is misleading.
+
+**2026-12-28 — full review, no speaker involved.** All 1759 units read by `/translation-review`; 56 flagged, 55 applied. All word choices are AI, `unconfirmed`. Most serious:
+- `directions_ahead_road` and its eight `_heading_*` strings: «Naravnost %1$s» sounds like the instruction "straight on!" (C11) → «Pred vami %1$s».
+- `directions_transit_stop_with_landmark` «za» ("intended for", or "behind") → «blizu»: the second name is a landmark near the stop.
+- `faq_how_to_use_beacon_answer` said "imagine the lighthouse as a lighthouse", because «svetilnik» is both → «Zvočni svetilnik je kot pravi svetilnik na obali, le da je za vaša ušesa.»
+- `osm_entrance_with_destination` and `osm_entrance_named_with_destination` had English word order → a comma between the two names, which needs no case.
+- `callouts_streets_and_junctions_description` said "the road you are walking on", which excludes vehicles → «po kateri greste». The tutorial's «avtobusno postajo» (a bus station) → «avtobusno postajališče».
+- The three full-screen map buttons are spoken as labels → «Prikaži zemljevid čez cel zaslon», «Zapri celozaslonski zemljevid».
+- Split from words they shared: `osm_fountain` «Fontana» (a well is «Vodnjak»), `osm_beacon` «Navigacijski signal», `osm_confectionery` «Trgovina s sladkarijami», `osm_variety_store` «Trgovina z raznovrstnim blagom».
+
+Words made consistent: «domači zaslon», service roads «dovozne ceste», «kontrolniki za predstavnost», start «Zaženi», «aplikacija Soundscape» instead of declining the name, »…« quotation marks, motorcycles «motorna kolesa» (not «motorji», engines), «bejzbol». Also changed: `osm_water_fountain`, `osm_trade`, `osm_tax`, `osm_pylon`, `osm_bollard`, `osm_cabin`, `osm_cliff`, `osm_vacant`, `osm_health_food`.
+
+Left for a speaker:
+- `osm_path` «Pot» is also the word for Routes. Would «Steza» be clearer for an unnamed path?
+- «Pred vami Glavna ulica»: natural by ear?

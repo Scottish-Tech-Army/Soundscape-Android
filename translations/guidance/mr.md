@@ -94,3 +94,18 @@ Also changed the same day:
 **2026-11-27 — unnamed train/tram line (C30), no speaker involved.** `directions_generic_train` / `directions_generic_tram` named the vehicle; now «रेल्वे मार्ग» / «ट्राम मार्ग», the line, as the English comment asks. Checked against this language's «On %1$s» and «along %1$s» templates (and the grammar markers, where they apply). AI choice, `unconfirmed`.
 
 **2026-12-04 — full review (1697 units), no speaker involved.** 17 flagged, all applied in `6eeb98a7c`. The three full-screen map buttons are spoken as labels, so they lost the «-ण्या» hint form; `settings_keep_value` / `settings_use_value` gained it (MR-B1). `confect_name_joins` no longer agrees with the way type (Q8, which also asks about `confect_name_to`). Also «रचना» for a command's shape, and mistranslated or inconsistent OSM types (wreck, contact line, garages, trade shop, lifeguard, «बॉलिंग» and others).
+
+**2026-12-28 — `osm_track` stays «ट्रॅक» (Dave's decision), no speaker involved.** The app speaks it for unnamed farm and forest tracks (`highway=track`), alone or in phrases like "Track to Moor Road". «कच्चा रस्ता» was tried the same day and undone: Dave wants this word replaced only where it is misleading.
+
+**2026-12-28 — full review, no speaker involved.** All 1759 units read by `/translation-review`; 97 flagged, 96 applied. All word choices are AI, `unconfirmed`. Most serious:
+- 44 direction callouts (`Travelling`, `Heading` and `Passing over/under`) said "it is" («जात आहे», «प्रवास करत आहे») → «…त आहात», which goes with «तुम्ही». Use that form for anything the user is doing.
+- `sleep_wake_up_now` / `sleep_wake_on_leave` «जागे व्हा» told the user to wake up → «जागे करा» (wake Soundscape), also where the help quotes them.
+- `directions_transit_stop_with_landmark` «साठी» ("intended for") → «जवळ»: the second name is a landmark near the stop.
+- «बीकन» is masculine: «बीकन सेट केला», «बीकन थांबवला», «तो … वाजतो».
+- Hints with two or three verbs: only the last ends in «-ण्या» (the template adds «साठी»); the earlier ones need «-ण्यासाठी» themselves (MR-B1).
+- `osm_geyser` «गिझर» is a household water heater → «गरम पाण्याचा नैसर्गिक फवारा»; `osm_tax` read as the tax authority → «कर सल्ला कार्यालय»; `osm_lock_gate` sounded like a locked gate → «कालव्याचे लॉक गेट».
+
+Words made consistent: voice command «व्हॉइस आदेश», share «शेअर», notes «नोंदी», main screen «मुख्य स्क्रीन», save «जतन», speech «बोलणे» (not «वाक्»). Also changed: `menu_manage_locale` «भाषा», `settings_theme_contrast_regular` «सामान्य», `osm_mast`, `osm_debris`, `osm_boules`, `osm_9pin`, `osm_fuel`, `osm_barracks`, `osm_games`, `osm_lifeguard_place`, and sports and toy shop names that differed for the same English.
+
+Left for a speaker:
+- `osm_campanile` «घंटाघर» usually means a clock tower. Is there a word for a bell tower?

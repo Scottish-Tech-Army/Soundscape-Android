@@ -94,3 +94,11 @@ Also changed the same day:
 **2026-11-27 — unnamed train/tram line (C30), no speaker involved.** `directions_generic_train` / `directions_generic_tram` named the vehicle; now «ทางรถไฟ» / «ทางรถราง», the line, as the English comment asks. Checked against this language's «On %1$s» and «along %1$s» templates (and the grammar markers, where they apply). AI choice, `unconfirmed`.
 
 **2026-12-04 — full review (1697 units), no speaker involved.** 5 flagged, all applied in `7cb8e97de`. Garages «อู่ซ่อมรถ» (a repair workshop, same as `osm_car_repair`) → «โรงจอดรถ»; trade shop «ร้านค้าทั่วไป» (general store) → «ร้านวัสดุก่อสร้าง»; tax office read as the revenue department → «สำนักงานที่ปรึกษาภาษี». `callouts_streets_and_junctions_description` said "the road you are walking on", which excludes travel → «ถนนที่คุณอยู่». `voice_cmd_not_recognized` said the list would be «แสดง» (shown); it is read aloud → «บอก». All AI choices, `unconfirmed`.
+
+**2026-12-28 — full review, no speaker involved.** All 1759 units read by `/translation-review`; 15 flagged, 15 applied. All word choices are AI, `unconfirmed`. Most serious:
+- `osm_track` «ลู่แข่ง» → «ทางลูกรัง». The app speaks it for unnamed farm and forest tracks (`highway=track`), and the old word was a racing or running track. Don't change it back: the English comment used to describe a racing track, and was corrected the same day.
+- `osm_beacon` «ทุ่นสัญญาณนำทาง» was a floating buoy → «สัญญาณนำทาง»; `osm_hardware` «ร้านฮาร์ดแวร์» suggested computer hardware → «ร้านขายเครื่องมือช่าง»; `osm_music` said "musical instrument shop", which is another string → «ร้านขายแผ่นเพลง».
+- `osm_information_tactile_map` / `_model` could be taken for a touchscreen → «แผนที่นูนสำหรับสัมผัส», «แบบจำลองสำหรับสัมผัส».
+- `directions_transit_stop_with_landmark` «สำหรับ» ("intended for") → «ใกล้».
+
+Words made consistent: marking a place is «ปักหมุด» (not «ทำเครื่องหมาย»), and callouts are «แจ้งเตือน» (not «ประกาศ»). Also changed: `osm_shopping_mall` «ศูนย์การค้า» and `osm_stadium` «สนามกีฬาขนาดใหญ่» (shared words with department store and sports field), `osm_bowls` «โบลส์สนามหญ้า». Nothing new left for a speaker.

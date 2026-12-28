@@ -514,8 +514,8 @@
     <string name="offline_map_storage_description">Poți descărca hărți și le poți stoca pe telefon pentru ca Soundscape să funcționeze fără conexiune la internet. În mod implicit, hărțile sunt salvate în stocarea externă a telefonului, dar poți alege aici o altă locație.</string>
     <string name="offline_map_wifi_only">Folosește doar WiFi pentru descărcarea hărților</string>
     <string name="accessibility_title">Accesibilitate</string>
-    <string name="accessibility_screen_reader_enabled">Deoarece ai un cititor de ecran activat, îți recomandăm să dezactivezi hărțile grafice din aplicație. Poți modifica această setare aici sau pur și simplu să continui.</string>
-    <string name="accessibility_screen_reader_disabled">Deoarece nu ai un cititor de ecran activat, presupunem că vrei să vezi hărțile grafice din aplicație. Poți modifica această setare aici sau pur și simplu să continui.</string>
+    <string name="accessibility_screen_reader_enabled">Deoarece ai un cititor de ecran activat, îți recomandăm să dezactivezi hărțile grafice din aplicație. Poți modifica această setare aici sau poți pur și simplu să continui.</string>
+    <string name="accessibility_screen_reader_disabled">Deoarece nu ai un cititor de ecran activat, presupunem că vrei să vezi hărțile grafice din aplicație. Poți modifica această setare aici sau poți pur și simplu să continui.</string>
     <string name="text_field_clear_text">Șterge textul</string>
     <string name="text_field_paste">Lipește</string>
     <string name="marker_name_description_hint">a edita numele marcajului</string>
@@ -661,7 +661,7 @@ Te rugăm să continui să ne raportezi orice problemă, oricât de mică, prin 
     <string name="osm_toilets">Toalete</string>
     <string name="osm_parking">Parcare</string>
     <string name="osm_parking_entrance">Intrare parcare</string>
-    <string name="osm_bench">Bancă</string>
+    <string name="osm_bench">Băncuță</string>
     <string name="osm_taxi">Stație de taxi</string>
     <string name="osm_post_office">Oficiu poștal</string>
     <string name="osm_post_box">Cutie poștală</string>
@@ -676,7 +676,7 @@ Te rugăm să continui să ne raportezi orice problemă, oricât de mică, prin 
     <string name="osm_atm">Bancomat</string>
     <string name="osm_bus_stop">Stație de autobuz</string>
     <string name="osm_recycling">Reciclare</string>
-    <string name="osm_fountain">Fântână</string>
+    <string name="osm_fountain">Fântână arteziană</string>
     <string name="osm_place_of_worship">Lăcaș de cult</string>
     <string name="osm_drinking_water">Apă potabilă</string>
     <string name="osm_car_wash">Spălătorie auto</string>
@@ -798,7 +798,7 @@ Te rugăm să continui să ne raportezi orice problemă, oricât de mică, prin 
     <string name="osm_baby_hatch">Cutie pentru bebeluși abandonați</string>
     <string name="osm_language_school">Școală de limbi străine</string>
     <string name="osm_public_bookcase">Bibliotecă publică stradală</string>
-    <string name="osm_biergarten">Grădină de bere</string>
+    <string name="osm_biergarten">Berărie în aer liber</string>
     <string name="osm_running">Pistă de alergare</string>
     <string name="osm_glaziery">Geamgerie</string>
     <string name="osm_garages">Garaje</string>
@@ -807,7 +807,7 @@ Te rugăm să continui să ne raportezi orice problemă, oricât de mică, prin 
     <string name="osm_camp_site">Loc de campare</string>
     <string name="osm_rugby_league">Rugby în treisprezece</string>
     <string name="osm_roller_skating">Patinaj cu rotile</string>
-    <string name="osm_multi">Utilizare multiplă</string>
+    <string name="osm_multi">Spațiu multifuncțional</string>
     <string name="osm_ice_hockey">Hochei pe gheață</string>
     <string name="osm_hapkido">Hapkido</string>
     <string name="osm_croquet">Crochet</string>
@@ -964,7 +964,7 @@ Te rugăm să continui să ne raportezi orice problemă, oricât de mică, prin 
     <string name="osm_tool_hire">Închiriere de scule</string>
     <string name="osm_cannabis">Magazin de canabis</string>
     <string name="osm_indoor_play">Loc de joacă interior</string>
-    <string name="osm_escape_game">Cameră de evadare</string>
+    <string name="osm_escape_game">Escape room</string>
     <string name="osm_resort">Complex de vacanță</string>
     <string name="osm_folly">Construcție decorativă</string>
     <string name="osm_agrarian">Magazin agricol</string>
@@ -990,7 +990,7 @@ Te rugăm să continui să ne raportezi orice problemă, oricât de mică, prin 
     <string name="osm_cheese">Magazin de brânzeturi</string>
     <string name="osm_bakery">Brutărie</string>
     <string name="osm_telecommunication">Magazin de telecomunicații</string>
-    <string name="osm_tax">Birou fiscal</string>
+    <string name="osm_tax">Birou de consultanță fiscală</string>
     <string name="osm_real_estate_agent">Agenție imobiliară</string>
     <string name="osm_notary">Notar</string>
     <string name="osm_ngo">Birou ONG</string>
@@ -1038,7 +1038,7 @@ Te rugăm să continui să ne raportezi orice problemă, oricât de mică, prin 
     <string name="osm_kitesurfing">Kitesurfing</string>
     <string name="osm_karting">Karting</string>
     <string name="osm_judo">Judo</string>
-    <string name="osm_horseshoes">Potcoave</string>
+    <string name="osm_horseshoes">Aruncarea potcoavei</string>
     <string name="osm_handball">Handbal</string>
     <string name="osm_golf">Golf</string>
     <string name="osm_gaelic_games">Sporturi gaelice</string>
@@ -1066,7 +1066,7 @@ Te rugăm să continui să ne raportezi orice problemă, oricât de mică, prin 
     <string name="osm_gas">Benzinărie</string>
     <string name="osm_energy">Companie de energie</string>
     <string name="osm_doityourself">Magazin de bricolaj</string>
-    <string name="osm_bathroom_furnishing">Magazin de băi</string>
+    <string name="osm_bathroom_furnishing">Magazin de obiecte sanitare</string>
     <string name="osm_medical_supply">Magazin de echipamente medicale</string>
     <string name="osm_variety_store">Magazin de diverse</string>
     <string name="osm_second_hand">Magazin second hand</string>
@@ -1118,7 +1118,7 @@ Te rugăm să continui să ne raportezi orice problemă, oricât de mică, prin 
     <string name="osm_pelota">Teren de pelotă</string>
     <string name="osm_paragliding">Zonă de parapantă</string>
     <string name="osm_parachuting">Zonă de parașutism</string>
-    <string name="osm_motocross">Pistă de motocross</string>
+    <string name="osm_motocross">Pistă de motocros</string>
     <string name="osm_ice_skating">Patinoar</string>
     <string name="osm_horse_racing">Hipodrom</string>
     <string name="osm_dog_racing">Cinodrom</string>
@@ -1144,7 +1144,7 @@ Te rugăm să continui să ne raportezi orice problemă, oricât de mică, prin 
     <string name="osm_hairdresser">Coafor</string>
     <string name="osm_drugstore">Drogherie</string>
     <string name="osm_shoes">Magazin de încălțăminte</string>
-    <string name="osm_leather">Magazin de piele</string>
+    <string name="osm_leather">Magazin de articole din piele</string>
     <string name="osm_general">Magazin general</string>
     <string name="osm_seafood">Pescărie</string>
     <string name="osm_organic">Magazin de produse bio</string>
@@ -1188,7 +1188,7 @@ Te rugăm să continui să ne raportezi orice problemă, oricât de mică, prin 
     <string name="osm_beach">Plajă</string>
     <string name="osm_naval_base">Bază navală</string>
     <string name="osm_works">Fabrică</string>
-    <string name="osm_water_works">Stație de apă</string>
+    <string name="osm_water_works">Stație de tratare a apei</string>
     <string name="osm_telescope">Telescop</string>
     <string name="osm_pier">Ponton</string>
     <string name="osm_observatory">Observator astronomic</string>
@@ -1245,7 +1245,7 @@ Te rugăm să continui să ne raportezi orice problemă, oricât de mică, prin 
     <string name="osm_arts_centre">Centru de artă</string>
     <string name="osm_ranger_station">Post de rangeri</string>
     <string name="osm_hospital">Spital</string>
-    <string name="osm_track">Pistă</string>
+    <string name="osm_track">Drum de pământ</string>
     <string name="osm_conference_centre">Centru de conferințe</string>
     <string name="osm_viewpoint">Punct panoramic</string>
     <string name="osm_supermarket">Supermarket</string>
@@ -1300,7 +1300,7 @@ Te rugăm să continui să ne raportezi orice problemă, oricât de mică, prin 
     <string name="osm_dam">Baraj</string>
     <string name="osm_dock">Doc</string>
     <string name="osm_geyser">Gheizer</string>
-    <string name="osm_bay">Golf</string>
+    <string name="osm_bay">Golf marin</string>
     <string name="osm_barracks">Cazarmă</string>
     <string name="osm_windmill">Moară de vânt</string>
     <string name="osm_watermill">Moară de apă</string>
@@ -1369,7 +1369,7 @@ Te rugăm să continui să ne raportezi orice problemă, oricât de mică, prin 
     <string name="osm_motorcycle_barrier">Barieră pentru motociclete</string>
     <string name="osm_kent_carriage_gap">Trecere Kent pentru atelaje</string>
     <string name="osm_shared_space">Spațiu partajat</string>
-    <string name="osm_cliff">Faleză</string>
+    <string name="osm_cliff">Stâncă abruptă</string>
     <string name="osm_training_area">Teren de antrenament</string>
     <string name="osm_log">Buștean</string>
     <string name="osm_jersey_barrier">Barieră Jersey</string>
@@ -1743,7 +1743,7 @@ Te rugăm să continui să ne raportezi orice problemă, oricât de mică, prin 
     <string name="callouts_verbosity_level_detailed">Detaliat</string>
     <string name="callouts_verbosity_set">Detaliul anunțurilor: %1$s</string>
     <string name="callouts_streets_and_junctions">Străzi și intersecții</string>
-    <string name="callouts_streets_and_junctions_description">Intersecțiile din față și strada pe care mergi</string>
+    <string name="callouts_streets_and_junctions_description">Intersecțiile din față și strada pe care te afli</string>
     <string name="callouts_places_to_call_out">Locuri de anunțat</string>
     <string name="callouts_places_to_call_out_description">Ce tipuri de locuri sunt anunțate pe măsură ce treci pe lângă ele. Bifează câte dorești sau bifează Tot ori Niciun loc. Marcajele tale sunt anunțate întotdeauna.</string>
     <string name="callouts_places_everything">Tot</string>
