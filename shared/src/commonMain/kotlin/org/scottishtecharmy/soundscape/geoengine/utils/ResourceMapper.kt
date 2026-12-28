@@ -731,7 +731,7 @@ import org.scottishtecharmy.soundscape.resources.osm_tailor
 import org.scottishtecharmy.soundscape.resources.osm_tattoo
 import org.scottishtecharmy.soundscape.resources.osm_tax
 import org.scottishtecharmy.soundscape.resources.osm_tax_advisor
-import org.scottishtecharmy.soundscape.resources.osm_taxi_waiting_area
+import org.scottishtecharmy.soundscape.resources.osm_taxi
 import org.scottishtecharmy.soundscape.resources.osm_tea
 import org.scottishtecharmy.soundscape.resources.osm_telecommunication
 import org.scottishtecharmy.soundscape.resources.osm_telephone
@@ -894,7 +894,7 @@ class ResourceMapper {
                 put("parking", Res.string.osm_parking_lot)
                 put("parking_entrance", Res.string.osm_parking_entrance)
                 put("bench", Res.string.osm_bench)
-                put("taxi", Res.string.osm_taxi_waiting_area)
+                put("taxi", Res.string.osm_taxi)
                 put("post_office", Res.string.osm_post_office)
                 put("parcel_locker", Res.string.osm_parcel_locker)
                 put("post_box", Res.string.osm_post_box)
