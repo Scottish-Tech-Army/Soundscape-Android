@@ -638,6 +638,7 @@
     <string name="osm_bench">இருக்கை</string>
     <string name="osm_taxi">டாக்ஸி நிலையம்</string>
     <string name="osm_post_office">அஞ்சலகம்</string>
+    <string name="osm_parcel_locker">பார்சல் லாக்கர்</string>
     <string name="osm_post_box">தபால் பெட்டி</string>
     <string name="osm_waste_basket">குப்பைக் கூடை</string>
     <string name="osm_shower">குளியல் அறை</string>

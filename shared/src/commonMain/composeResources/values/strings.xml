@@ -1751,6 +1751,8 @@ Please continue to report any problems, however small, through “Contact suppor
     <string name="osm_taxi">Taxi Stand</string>
     <!-- OpenStreetMap amenity=post_office. A facility offering postal services. -->
     <string name="osm_post_office">Post Office</string>
+    <!-- OpenStreetMap amenity=parcel_locker. A bank of locked boxes where people collect or send parcels, opened with a code or an app. Not a post box or a post office. -->
+    <string name="osm_parcel_locker">Parcel Locker</string>
     <!-- OpenStreetMap amenity=post_box. A street post box that people put letters into to send them, e.g. a red pillar box. Not a P.O. box (a rented box at a post office for receiving mail). -->
     <string name="osm_post_box">Post Box</string>
     <!-- OpenStreetMap amenity=waste_basket. A bin for disposing of litter. -->

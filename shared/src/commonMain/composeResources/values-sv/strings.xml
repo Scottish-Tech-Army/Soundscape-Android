@@ -357,6 +357,7 @@
     <string name="osm_bench">Bänk</string>
     <string name="osm_taxi_waiting_area">Väntplats för taxi</string>
     <string name="osm_post_office">Postkontor</string>
+    <string name="osm_parcel_locker">Paketautomat</string>
     <string name="osm_post_box">Brevlåda</string>
     <string name="osm_waste_basket">Papperskorg</string>
     <string name="osm_shower">Dusch</string>

@@ -361,6 +361,7 @@
     <string name="osm_bench">Panchina</string>
     <string name="osm_taxi_waiting_area">Stazione taxi</string>
     <string name="osm_post_office">Ufficio postale</string>
+    <string name="osm_parcel_locker">Armadietto per pacchi</string>
     <string name="osm_post_box">Buca delle lettere</string>
     <string name="osm_waste_basket">Contenitore per rifiuti</string>
     <string name="osm_shower">Doccia</string>

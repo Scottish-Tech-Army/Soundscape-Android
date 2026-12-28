@@ -579,6 +579,7 @@ Vui lòng tiếp tục báo cáo bất kỳ vấn đề nào bạn gặp phải,
     <string name="osm_bench">Ghế băng</string>
     <string name="osm_taxi">Bến taxi</string>
     <string name="osm_post_office">Bưu điện</string>
+    <string name="osm_parcel_locker">Tủ nhận bưu kiện</string>
     <string name="osm_post_box">Hộp thư</string>
     <string name="osm_waste_basket">Thùng rác</string>
     <string name="osm_shower">Vòi sen</string>

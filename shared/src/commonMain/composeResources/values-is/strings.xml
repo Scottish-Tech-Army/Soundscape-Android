@@ -346,6 +346,7 @@
     <string name="osm_bench">Bekkur</string>
     <string name="osm_taxi_waiting_area">Leigubílasvæði</string>
     <string name="osm_post_office">Pósthús</string>
+    <string name="osm_parcel_locker">Bögglaskápur</string>
     <string name="osm_post_box">Póstkassi</string>
     <string name="osm_waste_basket">Ruslatunna</string>
     <string name="osm_shower">Sturta</string>

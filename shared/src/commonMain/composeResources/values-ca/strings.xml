@@ -841,6 +841,7 @@ Continua informant-nos de qualsevol problema, per petit que sigui, mitjançant �
     <string name="osm_bench">Banc</string>
     <string name="osm_taxi">Parada de taxis</string>
     <string name="osm_post_office">Oficina de correus</string>
+    <string name="osm_parcel_locker">Taquilla de paquets</string>
     <string name="osm_post_box">Bústia de correus</string>
     <string name="osm_waste_basket">Paperera</string>
     <string name="osm_shower">Dutxa</string>

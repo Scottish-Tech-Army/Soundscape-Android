@@ -210,6 +210,7 @@
     <string name="osm_bench">Pink</string>
     <string name="osm_taxi">Taksopeatus</string>
     <string name="osm_post_office">Postkontor</string>
+    <string name="osm_parcel_locker">Pakiautomaat</string>
     <string name="osm_post_box">Postkast</string>
     <string name="osm_waste_basket">Prügikast</string>
     <string name="osm_shower">Dušš</string>

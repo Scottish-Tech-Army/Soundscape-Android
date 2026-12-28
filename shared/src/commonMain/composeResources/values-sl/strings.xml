@@ -489,6 +489,7 @@ Prosimo, da nam še naprej sporočate vse težave, ne glede na to, kako majhne s
     <string name="osm_bench">Klop</string>
     <string name="osm_taxi">Postajališče za taksije</string>
     <string name="osm_post_office">Pošta</string>
+    <string name="osm_parcel_locker">Paketomat</string>
     <string name="osm_post_box">Poštni nabiralnik</string>
     <string name="osm_waste_basket">Koš za smeti</string>
     <string name="osm_shower">Prha</string>

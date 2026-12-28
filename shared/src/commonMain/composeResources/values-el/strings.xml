@@ -357,6 +357,7 @@
     <string name="osm_bench">Παγκάκι</string>
     <string name="osm_taxi_waiting_area">Χώρος αναμονής ταξί</string>
     <string name="osm_post_office">Ταχυδρομείο</string>
+    <string name="osm_parcel_locker">Θυρίδα δεμάτων</string>
     <string name="osm_post_box">Γραμματοκιβώτιο</string>
     <string name="osm_waste_basket">Καλάθι αχρήστων</string>
     <string name="osm_shower">Ντους</string>

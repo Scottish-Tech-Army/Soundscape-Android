@@ -664,6 +664,7 @@ Te rugăm să continui să ne raportezi orice problemă, oricât de mică, prin 
     <string name="osm_bench">Băncuță</string>
     <string name="osm_taxi">Stație de taxi</string>
     <string name="osm_post_office">Oficiu poștal</string>
+    <string name="osm_parcel_locker">Locker pentru colete</string>
     <string name="osm_post_box">Cutie poștală</string>
     <string name="osm_waste_basket">Coș de gunoi</string>
     <string name="osm_shower">Duș</string>

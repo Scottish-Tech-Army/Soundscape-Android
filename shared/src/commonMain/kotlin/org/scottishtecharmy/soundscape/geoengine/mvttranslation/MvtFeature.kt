@@ -340,8 +340,9 @@ open class MvtFeature : Feature() {
      * class names are broad - every pitch is a "Sports Field", and OpenMapTiles puts artworks,
      * galleries and arts centres all in "art_gallery" - so a skate park and a mural would
      * otherwise be called out as a Sports Field and a Gallery, and a guidepost and a tactile map
-     * both as Information. Other classes keep their class name first: a subclass such as a
-     * place of worship's religion isn't a name for the place.
+     * both as Information. The [GROUPING_CLASSES] put different kinds of place together too. Other
+     * classes keep their class name first: a subclass such as a place of worship's religion isn't a
+     * name for the place.
      *
      * Category search uses the same key, so that searching for "Map Board" finds exactly the
      * places that are called out as one.
@@ -369,6 +370,25 @@ open class MvtFeature : Feature() {
         // A platform mapped as an area is class path, subclass platform - see isPlatform. By its
         // class it would be a "Path", and a path leading onto it "Path to Path".
         "path" -> if (featureSubClass == "platform") "platform" else null
+        in GROUPING_CLASSES -> featureSubClass
         else -> null
+    }
+
+    private companion object {
+        /**
+         * The OpenMapTiles classes which group several kinds of place, with the OSM tag's own value
+         * in the subclass. Named by its class, a pub (class "beer") is an "Alcohol Shop", a charging
+         * station a "Gas Station", a bookshop a "Library" and a ruin a "Castle". A subclass with no
+         * name of its own falls back to the class.
+         *
+         * "entrance" isn't one of these, as its subclass is the kind of entrance: entrance=service
+         * would become a "Road". See the class mapping in OpenMapTiles' layers/poi/class.sql.
+         */
+        val GROUPING_CLASSES = setOf(
+            "alcohol_shop", "bar", "beer", "campsite", "car", "castle", "cemetery",
+            "clothing_store", "college", "fast_food", "fuel", "golf", "grocery", "harbor",
+            "hospital", "laundry", "library", "lodging", "music", "office", "park", "post",
+            "school", "shop", "stadium", "swimming", "town_hall",
+        )
     }
 }

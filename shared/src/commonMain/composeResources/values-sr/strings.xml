@@ -1608,6 +1608,7 @@
     <string name="osm_bench">Клупа</string>
     <string name="osm_taxi">Такси стајалиште</string>
     <string name="osm_post_office">Пошта</string>
+    <string name="osm_parcel_locker">Пакетомат</string>
     <string name="osm_post_box">Поштанско сандуче</string>
     <string name="osm_waste_basket">Канта за отпатке</string>
     <string name="osm_shower">Туш</string>

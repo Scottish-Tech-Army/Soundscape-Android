@@ -353,6 +353,7 @@
     <string name="osm_bench">ベンチ</string>
     <string name="osm_taxi_waiting_area">タクシー乗り場</string>
     <string name="osm_post_office">郵便局</string>
+    <string name="osm_parcel_locker">宅配便ロッカー</string>
     <string name="osm_post_box">郵便ポスト</string>
     <string name="osm_waste_basket">ごみ箱</string>
     <string name="osm_shower">シャワー</string>

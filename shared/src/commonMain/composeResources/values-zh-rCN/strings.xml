@@ -1223,6 +1223,7 @@
     <string name="osm_bench">长椅</string>
     <string name="osm_taxi">出租车站</string>
     <string name="osm_post_office">邮局</string>
+    <string name="osm_parcel_locker">快递柜</string>
     <string name="osm_post_box">邮筒</string>
     <string name="osm_waste_basket">垃圾桶</string>
     <string name="osm_shower">淋浴间</string>

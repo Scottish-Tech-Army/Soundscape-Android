@@ -1608,6 +1608,7 @@ Molimo vas da nam i dalje prijavljujete sve probleme, koliko god bili mali, pute
     <string name="osm_bench">Klupa</string>
     <string name="osm_taxi">Stajalište za taksi</string>
     <string name="osm_post_office">Poštanski ured</string>
+    <string name="osm_parcel_locker">Paketomat</string>
     <string name="osm_post_box">Poštanski sandučić</string>
     <string name="osm_waste_basket">Koš za otpatke</string>
     <string name="osm_shower">Tuš</string>

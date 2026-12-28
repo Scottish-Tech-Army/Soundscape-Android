@@ -995,6 +995,7 @@
     <string name="osm_bench">ม้านั่ง</string>
     <string name="osm_taxi">จุดจอดแท็กซี่</string>
     <string name="osm_post_office">ที่ทำการไปรษณีย์</string>
+    <string name="osm_parcel_locker">ตู้ล็อกเกอร์พัสดุ</string>
     <string name="osm_post_box">ตู้ไปรษณีย์</string>
     <string name="osm_waste_basket">ถังขยะ</string>
     <string name="osm_shower">ห้องอาบน้ำ</string>

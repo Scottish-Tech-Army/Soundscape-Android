@@ -978,6 +978,7 @@
     <string name="osm_bench">బెంచ్</string>
     <string name="osm_taxi">టాక్సీ స్టాండ్</string>
     <string name="osm_post_office">పోస్టాఫీసు</string>
+    <string name="osm_parcel_locker">పార్శిల్ లాకర్</string>
     <string name="osm_post_box">పోస్ట్ బాక్స్</string>
     <string name="osm_waste_basket">చెత్త బుట్ట</string>
     <string name="osm_shower">షవర్</string>
