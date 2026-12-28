@@ -65,23 +65,35 @@ class FusedGeocoder(
 
         val results: MutableList<LocationDescription> = mutableListOf()
         val platformResults = if (geocoderList.size > 1) geocoderResults[0] else null
-        var streetResult: LocationDescription? = null
-        if (platformResults != null) {
-            for (platformResult in platformResults) {
-                logger.d { "Platform: $platformResult" }
-                if (platformResult.locationType == LocationType.StreetNumber) {
-                    streetResult = platformResult
-                    if (locationName.containsNumber()) {
-                        streetResult.name =
-                            streetResult.description?.substringBefore(", ") ?: streetResult.name
-                        logger.d { "Platform contains number: ${streetResult.name}" }
-                    }
+        val houseNumberSearch = locationName.containsNumber()
+        val normalizedSearch = normalizeForSearch(locationName)
 
-                    results.add(streetResult)
-                    logger.d { "Use platform result" }
-                    break
-                }
+        // Whether a result is the whole of the address searched for, with nothing in the search
+        // left over to say which town it's in. Several towns can have the same address, and then
+        // only the distance tells them apart.
+        fun isWholeSearch(result: LocationDescription) =
+            houseNumberSearch &&
+                (result.locationType == LocationType.StreetNumber) &&
+                (normalizeForSearch(result.name) == normalizedSearch)
+
+        fun distanceTo(result: LocationDescription) =
+            gridState.ruler.distance(nearbyLocation, result.location)
+
+        val platformStreetNumbers = platformResults.orEmpty().filter { platformResult ->
+            logger.d { "Platform: $platformResult" }
+            platformResult.locationType == LocationType.StreetNumber
+        }
+        if (houseNumberSearch) {
+            for (platformResult in platformStreetNumbers) {
+                platformResult.name =
+                    platformResult.description?.substringBefore(", ") ?: platformResult.name
             }
+        }
+        val streetResult = platformStreetNumbers.filter(::isWholeSearch).minByOrNull(::distanceTo)
+            ?: platformStreetNumbers.firstOrNull()
+        if (streetResult != null) {
+            logger.d { "Use platform result ${streetResult.name}" }
+            results.add(streetResult)
         }
         val photonResults = if (geocoderList.size > 1) geocoderResults[1] else geocoderResults[0]
         if (photonResults != null) {
@@ -115,7 +127,10 @@ class FusedGeocoder(
             }
         }
 
-        return results
+        // The platform geocoder's answer is first in the list, but it can be the same address in
+        // a town hundreds of kilometres away from one which Photon has found around the corner
+        val (wholeSearch, others) = results.partition(::isWholeSearch)
+        return wholeSearch.sortedBy(::distanceTo) + others
     }
 
     override suspend fun getAddressFromLngLat(

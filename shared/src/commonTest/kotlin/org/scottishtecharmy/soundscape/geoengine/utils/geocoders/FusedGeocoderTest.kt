@@ -17,6 +17,7 @@ import org.scottishtecharmy.soundscape.i18n.LocalizedStrings
 import org.scottishtecharmy.soundscape.network.PhotonSearch
 import org.scottishtecharmy.soundscape.screens.home.data.LocationDescription
 import org.scottishtecharmy.soundscape.screens.home.data.LocationType
+import org.scottishtecharmy.soundscape.utils.process
 import kotlin.test.Test
 import kotlin.test.assertEquals
 import kotlin.test.assertNull
@@ -307,6 +308,92 @@ class FusedGeocoderTest {
         assertSame(platformResult, results[0])
         assertEquals("Platform House", results[0].name)
         assertEquals("Photon House", results[1].featureName?.text)
+    }
+
+    private fun platformAddress(location: LngLatAlt, description: String) = LocationDescription(
+        name = "As Typed",
+        location = location,
+        locationType = LocationType.StreetNumber,
+        description = description,
+    )
+
+    @Test
+    fun getAddressFromLocationName_sameAddressInTwoTowns_nearestIsFirst() = runTest {
+        // The platform geocoder only has the one 269km away, and Photon has the one nearby
+        val far = platformAddress(
+            getDestinationCoordinate(origin, 180.0, 269000.0), "8 Test Drive, United Kingdom"
+        )
+        // A house as Photon has it: without a name, and named from its address as in production
+        val near = Feature().apply {
+            geometry = Point(getDestinationCoordinate(origin, 45.0, 420.0))
+            properties = hashMapOf(
+                "osm_key" to "building",
+                "osm_value" to "house",
+                "housenumber" to "8",
+                "street" to "Test Drive",
+                "city" to "Near Town",
+                "countrycode" to "GB",
+            )
+        }
+        val photonGeocoder = PhotonGeocoder(
+            FusedFakePhotonSearch(FeatureCollection().apply { addFeature(near) }),
+            processor = { it.process() },
+        )
+        val fused = FusedGeocoder(
+            buildGridState(),
+            photonGeocoder,
+            FakePlatformGeocoder(locationNameResult = listOf(far)),
+        )
+
+        // With the trailing space that a phone's keyboard leaves
+        val results = fused.getAddressFromLocationName("8 Test drive ", origin, null)
+
+        assertEquals(2, results.size)
+        assertEquals("8 Test Drive", results[0].name)
+        assertEquals("8 Test Drive, Near Town", results[0].description)
+        assertSame(far, results[1])
+    }
+
+    @Test
+    fun getAddressFromLocationName_severalPlatformAddresses_usesTheNearest() = runTest {
+        val far = platformAddress(
+            getDestinationCoordinate(origin, 180.0, 269000.0), "8 Test Drive, Far Town"
+        )
+        val near = platformAddress(
+            getDestinationCoordinate(origin, 45.0, 420.0), "8 Test Drive, Near Town"
+        )
+        val fused = FusedGeocoder(
+            buildGridState(),
+            photonGeocoderReturningNothing(),
+            FakePlatformGeocoder(locationNameResult = listOf(far, near)),
+        )
+
+        val results = fused.getAddressFromLocationName("8 Test Drive", origin, null)
+
+        assertEquals(1, results.size)
+        assertSame(near, results[0])
+    }
+
+    @Test
+    fun getAddressFromLocationName_searchNamesATown_keepsTheGeocodersOrder() = runTest {
+        // Somebody who typed the far town wants the one there, not the nearest
+        val far = platformAddress(
+            getDestinationCoordinate(origin, 180.0, 269000.0), "8 Test Drive, Far Town"
+        )
+        val nearPlatform = platformAddress(
+            getDestinationCoordinate(origin, 45.0, 420.0), "8 Test Drive, Near Town"
+        )
+        val near = fusedPhotonFeature(getDestinationCoordinate(origin, 45.0, 420.0), "8 Test Drive")
+        val fused = FusedGeocoder(
+            buildGridState(),
+            photonGeocoderReturning(near, markResultsAsStreetNumber = true),
+            FakePlatformGeocoder(locationNameResult = listOf(far, nearPlatform)),
+        )
+
+        val results = fused.getAddressFromLocationName("8 Test Drive, Far Town", origin, null)
+
+        assertEquals(2, results.size)
+        assertSame(far, results[0])
     }
 
     @Test
