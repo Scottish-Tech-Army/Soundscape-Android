@@ -724,7 +724,7 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="osm_wildlife_hide">Cache d'observation de la faune</string>
     <string name="osm_watchmaker">Boutique d'horloger</string>
     <string name="osm_tinsmith">Atelier de ferblanterie</string>
-    <string name="osm_sun_protection">Boutique de protection solaire</string>
+    <string name="osm_sun_protection">Installateur de stores et d'auvents</string>
     <string name="osm_sculptor">Atelier de sculpteur</string>
     <string name="osm_metal_construction">Atelier de construction métallique</string>
     <string name="osm_handicraft">Boutique d'artisanat</string>
@@ -803,7 +803,7 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="osm_books">Librairie</string>
     <string name="osm_bookmaker">Bureau de paris</string>
     <string name="osm_photo">Magasin de photo</string>
-    <string name="osm_craft">Boutique d'artisanat</string>
+    <string name="osm_craft">Magasin de loisirs créatifs</string>
     <string name="osm_motorcycle">Magasin de motos</string>
     <string name="osm_hunting">Magasin de chasse</string>
     <string name="osm_window_blind">Magasin de stores</string>
@@ -964,7 +964,7 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="osm_carpet_layer">Poseur de moquette</string>
     <string name="osm_beekeeper">Apiculteur</string>
     <string name="osm_public">Équipement public</string>
-    <string name="osm_dormitory">Dortoir</string>
+    <string name="osm_dormitory">Résidence étudiante</string>
     <string name="osm_apartments">Appartements</string>
     <string name="osm_internet_cafe">Cybercafé</string>
     <string name="osm_shoe_shop">Magasin de chaussures</string>
@@ -990,7 +990,7 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="osm_handball">Handball</string>
     <string name="osm_golf">Golf</string>
     <string name="osm_gaelic_games">Jeux gaéliques</string>
-    <string name="osm_diving">Plongée</string>
+    <string name="osm_diving">Plongeon</string>
     <string name="osm_darts">Fléchettes</string>
     <string name="osm_climbing_adventure">Parcours aventure</string>
     <string name="osm_basketball">Basket-ball</string>

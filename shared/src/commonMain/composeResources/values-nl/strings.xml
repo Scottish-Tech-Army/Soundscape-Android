@@ -642,7 +642,7 @@ Meld eventuele problemen, hoe klein ook, via “Contact opnemen met ondersteunin
     <string name="osm_information_point">Informatiepunt</string>
     <string name="osm_wetland">Moerasgebied</string>
     <string name="osm_mud">Modder</string>
-    <string name="osm_access_point">Toegangspunt</string>
+    <string name="osm_access_point">Locatiebord voor noodgevallen</string>
     <string name="osm_life_ring">Reddingsboei</string>
     <string name="osm_generic_info">Algemene informatie</string>
     <string name="osm_turntable">Draaischijf</string>
@@ -704,7 +704,7 @@ Meld eventuele problemen, hoe klein ook, via “Contact opnemen met ondersteunin
     <string name="osm_trade">Bouwmaterialenhandel</string>
     <string name="osm_garden_centre">Tuincentrum</string>
     <string name="osm_florist">Bloemist</string>
-    <string name="osm_fireplace">Haard</string>
+    <string name="osm_fireplace">Haardenwinkel</string>
     <string name="osm_massage">Massagesalon</string>
     <string name="osm_herbalist">Kruidenspeciaalzaak</string>
     <string name="osm_bag">Tassenwinkel</string>
@@ -1027,7 +1027,7 @@ Meld eventuele problemen, hoe klein ook, via “Contact opnemen met ondersteunin
     <string name="osm_hackerspace">Hackerspace</string>
     <string name="osm_lifeguard_base">Reddingspost</string>
     <string name="osm_roofer">Dakdekker</string>
-    <string name="osm_rigger">Hijsmonteur</string>
+    <string name="osm_rigger">Scheepstuiger</string>
     <string name="osm_parquet_layer">Parketlegger</string>
     <string name="osm_gardener">Hovenier</string>
     <string name="osm_stable">Stal</string>
@@ -1196,7 +1196,7 @@ Meld eventuele problemen, hoe klein ook, via “Contact opnemen met ondersteunin
     <string name="osm_peak">Bergtop</string>
     <string name="osm_storage_tank">Opslagtank</string>
     <string name="osm_lighthouse">Vuurtoren</string>
-    <string name="osm_beacon">Baken</string>
+    <string name="osm_beacon">Scheepvaartbaken</string>
     <string name="osm_port">Haven</string>
     <string name="osm_archaeological_site">Archeologische vindplaats</string>
     <string name="osm_shrine">Heiligdom</string>
@@ -1368,7 +1368,7 @@ Meld eventuele problemen, hoe klein ook, via “Contact opnemen met ondersteunin
     <string name="tour_markers_and_routes">U hebt nu succesvol een markering gemaakt. Laten we een audiobaken afspelen om ons naar die locatie te leiden. Tik op Markeringen, net onder Plaatsen in de buurt.</string>
     <string name="tour_start_beacon">U bevindt zich nu op het scherm Markeringen met al uw opgeslagen markeringen. Selecteer een markering en zodra het scherm Locatiedetails verschijnt, tikt u op Audiobaken starten.</string>
     <string name="tour_beacon_demo">U hoort nu het audiobaken. Het klinkt vanuit de richting van uw bestemming. Als u uw telefoon draait, hoort u het baken verschuiven en van klank veranderen. Probeer het nu.</string>
-    <string name="tour_beacon_demo_locked">Wanneer uw telefoon vergrendeld is, blijft het baken toch spelen. Als u loopt of in een voertuig zit, gebruikt de app de richting van uw beweging om het audiobaken af te spelen. Ook wanneer uw telefoon vergrendeld is, kunt u hem echter vlak voor u houden als een kompas. Het baken gebruikt dan de richting waarin uw telefoon wijst. Probeer het nu.</string>
+    <string name="tour_beacon_demo_locked">Wanneer uw telefoon vergrendeld is, blijft het baken toch spelen. Als u loopt of in een voertuig zit, gebruikt de app de richting van uw beweging om het audiobaken af te spelen. Ook wanneer uw telefoon vergrendeld is, kunt u hem echter plat voor u houden, als een kompas. Het baken gebruikt dan de richting waarin uw telefoon wijst. Probeer het nu.</string>
     <string name="tour_stop_beacon">Als u het baken wilt stoppen, tikt u op de knop Route stoppen.</string>
     <string name="tour_finish">Hiermee is de zelfstudie voltooid. U kunt deze opnieuw starten via het hoofdmenu. We hopen dat u de app nuttig vindt!</string>
     <string name="tour_cancel">De geleide zelfstudie is geannuleerd. Als u wilt, kunt u deze opnieuw starten via het hoofdmenu.</string>

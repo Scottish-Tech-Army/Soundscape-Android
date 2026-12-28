@@ -492,3 +492,8 @@ Also changed: `markers_annotation`, `location_detail_action_edit_hint`, `annotat
 - Passing over and under: «Pod tobą %1$s» / «Nad tobą %1$s». «Przejazd» is only for vehicles, and these are also spoken on foot. The name stays in the nominative.
 
 Not changed: the app's own place words stay in the nominative after «do» and «Na» («do Kosz na recykling»), which needs code or a label form (C17).
+
+**2026-12-28 — serious faults found by a full review, no speaker involved.** The English comments of the map feature strings had been corrected since the review before. All `unconfirmed`.
+- `osm_coffee` «Kawiarnia» is a cafe, and was also the name of `osm_cafe` → «Sklep z kawą»
+- `osm_diving` «Miejsce do nurkowania» is underwater diving → «Miejsce do skoków do wody»
+- `osm_access_point` «Punkt dostępu» is a Wi-Fi access point → «Ratunkowy punkt lokalizacyjny»
