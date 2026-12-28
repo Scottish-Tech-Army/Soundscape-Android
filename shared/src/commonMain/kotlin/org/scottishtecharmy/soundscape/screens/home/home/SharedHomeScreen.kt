@@ -37,6 +37,7 @@ import org.scottishtecharmy.soundscape.resources.search_bar_hint
 import org.scottishtecharmy.soundscape.screens.home.HomeState
 import org.scottishtecharmy.soundscape.screens.home.data.LocationDescription
 import org.scottishtecharmy.soundscape.screens.home.troubleshooting.SystemCheck
+import org.scottishtecharmy.soundscape.screens.home.ongoingActivity
 
 @Composable
 fun keyboardAsState(): State<Boolean> {
@@ -215,6 +216,7 @@ fun SharedHomeScreen(
                 tutorialRunning = tutorialRunning,
                 recordingEnabled = recordingEnabled,
                 exitApp = exitApp,
+                ongoingActivity = state.ongoingActivity(tutorialRunning),
             )
         }
     }

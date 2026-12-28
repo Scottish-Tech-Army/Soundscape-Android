@@ -28,6 +28,7 @@ fun MarkersAndRoutesList(
     onStartPlayback: (LocationDescription) -> Unit = {},
     onStartBeacon: (LocationDescription) -> Unit = {},
     itemActions: LocationListActions = LocationListActions(),
+    canStartRoute: Boolean = true,
 ) {
     val extraActions = rememberLocationItemActions(itemActions)
     val startBeaconHint = stringResource(Res.string.location_detail_action_beacon_from_markers)
@@ -47,7 +48,7 @@ fun MarkersAndRoutesList(
                         functionLocation = onSelect
                     ),
                     startPlayback = EnabledFunction(
-                        enabled = true,
+                        enabled = if (uiState.markers) itemActions.canStartBeacon else canStartRoute,
                         functionLocation = if (uiState.markers) onStartBeacon else onStartPlayback,
                         hint = if (uiState.markers) startBeaconHint else startRouteHint
                     ),

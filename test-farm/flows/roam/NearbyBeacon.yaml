@@ -4,6 +4,9 @@ appId: org.scottishtecharmy.soundscape
 # The walk reorders the list, so the flow doesn't care which place it gets.
 ---
 - runFlow: ../LaunchHome.yaml
+# A RouteWalk cut short (the farm restarting mid-walk) or the monkey can leave
+# a route playing, and Start Audio Beacon is disabled until it's stopped.
+- runFlow: ../StopBeacon.yaml
 
 - tapOn:
     id: homePlacesNearby

@@ -6,6 +6,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.derivedStateOf
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -35,6 +36,7 @@ import org.scottishtecharmy.soundscape.resources.general_error_add_marker_error
 import org.scottishtecharmy.soundscape.resources.markers_marker_created
 import org.scottishtecharmy.soundscape.resources.universal_links_marker_share_message
 import org.scottishtecharmy.soundscape.screens.home.HomeState
+import org.scottishtecharmy.soundscape.screens.home.OngoingActivity
 import org.scottishtecharmy.soundscape.screens.home.data.LocationDescription
 import org.scottishtecharmy.soundscape.screens.home.home.AudioTourInstructionDialog
 import org.scottishtecharmy.soundscape.screens.home.home.OpenSourceLicensesViewModel
@@ -51,6 +53,7 @@ import org.scottishtecharmy.soundscape.screens.home.locationDetails.SharedSaveAn
 import org.scottishtecharmy.soundscape.screens.home.offlinemaps.NearbyExtractsState
 import org.scottishtecharmy.soundscape.screens.home.offlinemaps.OfflineMapsUiState
 import org.scottishtecharmy.soundscape.screens.home.offlinemaps.SharedOfflineMapsScreen
+import org.scottishtecharmy.soundscape.screens.home.ongoingActivity
 import org.scottishtecharmy.soundscape.screens.home.placesnearby.PlacesNearbyScreen
 import org.scottishtecharmy.soundscape.screens.home.placesnearby.PlacesNearbyUiState
 import org.scottishtecharmy.soundscape.screens.home.settings.SharedSettingsScreen
@@ -282,7 +285,7 @@ fun SharedNavHost(
                     onStartBeacon = { desc ->
                         holder.startBeacon(desc.location, desc.name)
                     },
-                    itemActions = rememberLocationListActions(callbacks, preferencesProvider),
+                    itemActions = rememberLocationListActions(flows, callbacks, preferencesProvider),
                 )
             } else {
                 // Fallback path: external state holder publishes via flows.
@@ -310,7 +313,7 @@ fun SharedNavHost(
                             desc.name
                         )
                     },
-                    itemActions = rememberLocationListActions(callbacks, preferencesProvider),
+                    itemActions = rememberLocationListActions(flows, callbacks, preferencesProvider),
                 )
             }
         }
@@ -320,7 +323,7 @@ fun SharedNavHost(
                 flows = flows,
                 callbacks = callbacks,
                 audioTour = audioTour,
-                itemActions = rememberLocationListActions(callbacks, preferencesProvider),
+                itemActions = rememberLocationListActions(flows, callbacks, preferencesProvider),
                 onBack = { navController.navigateBack() },
                 onAddMarker = { navController.navigate(SharedRoutes.ADD_MARKER) },
                 onSelectMarker = { desc ->
@@ -394,6 +397,7 @@ fun SharedNavHost(
                             navController, SharedRoutes.OFFLINE_MAPS, locationDesc.location,
                         )
                     },
+                    ongoingActivity = ongoingActivity(flows),
                 )
             }
         }
@@ -602,6 +606,7 @@ fun SharedNavHost(
                             navController, SharedRoutes.LOCATION_DETAILS, waypoint,
                         )
                     },
+                    ongoingActivity = ongoingActivity(flows),
                 )
             }
         }
@@ -823,6 +828,7 @@ fun SharedNavHost(
  */
 @Composable
 private fun rememberLocationListActions(
+    flows: AppFlows,
     callbacks: AppCallbacks,
     preferencesProvider: PreferencesProvider?,
 ): LocationListActions {
@@ -836,7 +842,23 @@ private fun rememberLocationListActions(
             SharedAnalytics.logEvent("shareLocation")
             callbacks.onShareLocation(desc, shareMessage)
         },
+        canStartBeacon = ongoingActivity(flows).startBeaconBlockedBy == null,
     )
+}
+
+/**
+ * What the user is in the middle of, which decides what the screens offer. The home state changes
+ * with every heading, so this is derived from it to recompose the screens only when it matters.
+ */
+@Composable
+private fun ongoingActivity(flows: AppFlows): OngoingActivity {
+    val homeState = flows.homeState?.collectAsState() ?: remember { mutableStateOf(HomeState()) }
+    val tutorialRunning = flows.audioTourRunning?.collectAsState()
+        ?: remember { mutableStateOf(false) }
+    val ongoingActivity by remember(homeState, tutorialRunning) {
+        derivedStateOf { homeState.value.ongoingActivity(tutorialRunning.value) }
+    }
+    return ongoingActivity
 }
 
 /** The platform's open-in-map-app callback, logging which app; null when there are no map apps. */
@@ -908,6 +930,7 @@ private fun RoutesContainer(
 ) {
     val location by flows.locationFlow?.collectAsState() ?: remember { mutableStateOf(null) }
     val userLocation = location?.let { LngLatAlt(it.longitude, it.latitude) }
+    val canStartRoute = ongoingActivity(flows).startRouteBlockedBy == null
 
     val routesFactory = callbacks.createRoutesViewModel
     if (routesFactory != null) {
@@ -925,6 +948,7 @@ private fun RoutesContainer(
             onStartPlayback = { holder.startRoute(it) },
             onNavigateUp = onBack,
             onAddRoute = onAddRoute,
+            canStartRoute = canStartRoute,
         )
     } else {
         val uiState by flows.routesUiState?.collectAsState()
@@ -938,6 +962,7 @@ private fun RoutesContainer(
             onStartPlayback = { callbacks.onStartRoute(it) },
             onNavigateUp = onBack,
             onAddRoute = onAddRoute,
+            canStartRoute = canStartRoute,
         )
     }
 }
