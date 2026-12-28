@@ -31,7 +31,9 @@ plugged into this PC. Each phone loops forever:
    (a `reset` event).
 5. Collect crashes and ANRs (from dropbox), logcat, memory (PSS), battery
    and how long the app process has been up (`app_uptime_s`; a value that
-   resets without a crash means something else restarted the app).
+   resets without a crash means something else restarted the app). Crashes in
+   Android itself listed in `IGNORED_CRASHES` are kept as `ignored` events and
+   don't fail the cycle.
 
 All the while, `LogWatcher` follows everything the app writes to logcat, saves it
 as `app.log` in the cycle's folder, and records an `audio_stall` event, with the

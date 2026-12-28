@@ -155,6 +155,22 @@ class DropboxTest(ShellTestCase):
         self.assertEqual([kind for kind, _ in found], ["crash", "anr"])
         self.assertIn("2026-10-02 10:00:00", found[0][1])
 
+    def test_scroll_capture_crash_is_ignored(self):
+        npe = ("java.lang.NullPointerException: Attempt to invoke interface method 'void "
+               "android.view.ScrollCaptureCallback.onScrollCaptureStart("
+               "android.view.ScrollCaptureSession, android.os.CancellationSignal, "
+               "java.lang.Runnable)' on a null object reference\n")
+        framework = "\tat android.view.ScrollCaptureConnection.lambda$startCapture$0(ScrollCaptureConnection.java:118)\n"
+        ours = f"\tat {farm.PACKAGE}.MainActivity.onCreate(MainActivity.kt:1)\n"
+        other = "java.lang.NullPointerException: something else\n"
+        for body, kind in ((npe + framework, "ignored"), (npe + ours, "crash"),
+                           (other + framework, "crash")):
+            with self.subTest(body=body):
+                self.fake_shell({"data_app_crash": self.entry(
+                    "2026-10-02 10:00:00", "data_app_crash", f"Process: {farm.PACKAGE}\n\n{body}")})
+                found = farm.collect_dropbox("S", "2026-10-02 00:00:00")
+                self.assertEqual([k for k, _ in found], [kind])
+
     def test_asks_for_one_tag_per_call(self):
         # dumpsys dropbox only prints entries matching every argument, so
         # several tags in one call print nothing.

@@ -790,9 +790,21 @@ SENSOR_MODE = "dumpsys sensorservice 2> /dev/null | grep -m1 '^Mode'"
 
 DROPBOX_TAGS = ("data_app_crash", "data_app_anr", "data_app_native_crash", "SYSTEM_TOMBSTONE")
 
+# Crashes in Android itself that aren't Soundscape's to fix. They are recorded as "ignored"
+# events and don't fail the cycle. Each pattern has to match the exception and the top of its
+# stack, so that a different crash in the same area still counts.
+IGNORED_CRASHES = (
+    # A scrolling screenshot that ends before the app's main thread has started it: the queued
+    # start finds its callback already cleared. The monkey does it (A52, Android 15, 2026-12-27).
+    re.compile(r"^java\.lang\.NullPointerException: .*ScrollCaptureCallback\.onScrollCaptureStart\("
+               r".*on a null object reference\s*\n"
+               r"\s*at android\.view\.ScrollCaptureConnection\.", re.M),
+)
+
 
 def collect_dropbox(serial, since):
     """Returns (kind, text) for every crash/ANR of our app logged at or after `since`.
+    The kind is "crash", "anr", or "ignored" for a crash in IGNORED_CRASHES.
 
     `since` is a device-local "YYYY-MM-DD HH:MM:SS" string, which is also the
     format dropbox prints entries with, so plain string comparison works.
@@ -806,6 +818,8 @@ def collect_dropbox(serial, since):
         m = re.search(r"^(\d{4}-\d\d-\d\d \d\d:\d\d:\d\d) (\S+)", entry.strip(), re.M)
         if m and m.group(1) >= since and PACKAGE in entry:
             kind = "anr" if "anr" in m.group(2) else "crash"
+            if kind == "crash" and any(p.search(entry) for p in IGNORED_CRASHES):
+                kind = "ignored"
             found.append((kind, entry.strip()))
     return found
 
@@ -1766,9 +1780,9 @@ class Worker(threading.Thread):
                 f.write(text)
             self.db.event(s, kind, version, text)
         crashes = sum(1 for k, _ in problems if k == "crash")
-        anrs = len(problems) - crashes
+        anrs = sum(1 for k, _ in problems if k == "anr")
         level, temp = battery(s)
-        status = "pass" if failed == 0 and not problems else "fail"
+        status = "pass" if failed == 0 and not crashes and not anrs else "fail"
         self.last_cycle_ok = failed == 0
         uptime = app_uptime_s(s)
         self.db.execute(
