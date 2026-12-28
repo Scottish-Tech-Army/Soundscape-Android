@@ -125,6 +125,9 @@ class PhotonGeocoder(
         mvt.featureClass = properties?.get("osm_value")?.toString()
         if ((mvt.featureType == "highway") && (mvt.featureClass == "residential"))
             mvt.featureClass = "residential_street"
+        // "track" is the word for a farm or forest track, which a sports track isn't
+        if ((mvt.featureType == "leisure") && (mvt.featureClass == "track"))
+            mvt.featureClass = "running"
         return deferredToLocationDescription(
             LocationSource.PhotonGeocoder,
             featureName = mvt.getText(localizedStrings)

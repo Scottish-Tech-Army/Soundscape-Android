@@ -251,6 +251,37 @@ class PhotonGeocoderTest {
             assertEquals("OSM Feature residential_street null", result!![0].featureName?.text)
         }
 
+    @Test
+    fun getAddressFromLocationName_sportsTrack_isNotDescribedAsAFarmTrack() = runTest {
+        val sportsTrack = photonFeature(
+            getDestinationCoordinate(origin, 0.0, 5.0),
+            name = null,
+            osmKey = "leisure",
+            osmValue = "track",
+        )
+        val farmTrack = photonFeature(
+            getDestinationCoordinate(origin, 0.0, 500.0),
+            name = null,
+            osmKey = "highway",
+            osmValue = "track",
+        )
+        val geocoder = PhotonGeocoder(
+            FakePhotonSearch(
+                searchResult = FeatureCollection().apply {
+                    addFeature(sportsTrack)
+                    addFeature(farmTrack)
+                }
+            )
+        )
+
+        val result = geocoder.getAddressFromLocationName("track", origin, null)
+
+        assertEquals(
+            listOf("OSM Feature running null", "OSM Feature track null"),
+            result?.map { it.featureName?.text }
+        )
+    }
+
     // ---- getAddressFromLngLat -------------------------------------------------------------------
 
     @Test
