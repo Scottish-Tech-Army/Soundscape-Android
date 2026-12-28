@@ -1436,7 +1436,7 @@ Kérjük, továbbra is jelezze nekünk a felmerülő problémákat, bármilyen k
     <string name="osm_office_building">Irodaépület</string>
     <string name="osm_school_building">Iskolaépület</string>
     <string name="osm_covered_pavilion">Fedett pavilon</string>
-    <string name="osm_convenience_store">Vegyesbolt</string>
+    <string name="osm_convenience_store">Kisbolt</string>
     <string name="osm_building_entrance">Épület bejárata</string>
     <string name="osm_restroom">Mosdó</string>
     <string name="osm_parking_lot">Parkoló</string>

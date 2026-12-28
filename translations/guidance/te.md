@@ -93,3 +93,7 @@ Words made consistent: «మార్కర్‌లు» (not «మార్క
 
 Left for a speaker:
 - Landmark is «ప్రముఖ స్థలం» in `osm_generic_landmark` but «మైలురాళ్లు» in settings and help, which is also `osm_milestone`. Bears on Q3.
+
+**2026-12-28 — findings of `scripts/check-translations.py`, no speaker involved.** Names that two different features shared, or that differed for the same English, compared with the names in OpenStreetMap's editor where it has them. All `unconfirmed`.
+- `osm_beauty` «సౌందర్య సాధనాల దుకాణం» → «బ్యూటీ పార్లర్»
+- `osm_pitch_climbing` «అధిరోహణ ప్రాంతం» → «రాక్ క్లైంబింగ్ ప్రాంతం»

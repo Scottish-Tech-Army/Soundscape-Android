@@ -95,3 +95,7 @@ Most serious fixed:
 Words made consistent: to call out «memberitahukan» (not «mengumumkan»), home screen «layar utama», service road «jalan servis», flat «mendatar», Wi-Fi. Also changed: `osm_pylon`, `osm_block`, `osm_water`, `osm_pitch_cycling`, `osm_boules`, `osm_karting`, `osm_netball`, `osm_pitch_bowls`, and athletics, motocross and climbing names that differed for the same English.
 
 **2026-12-28 — changes from the full review undone after checking the map data, no speaker involved.** `osm_mast` is «Tiang» again. «Tiang Antena» was too narrow: in OpenStreetMap about 60% of masts are for communications, but 30% carry lights.
+
+**2026-12-28 — findings of `scripts/check-translations.py`, no speaker involved.** Names that two different features shared, or that differed for the same English, compared with the names in OpenStreetMap's editor where it has them. All `unconfirmed`.
+- `osm_variety_store` «Toko Serba Ada» → «Toko Serba Murah»
+- `osm_general` «Toko Serba Ada» → «Toko Kelontong»

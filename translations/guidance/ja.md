@@ -125,3 +125,6 @@ Words made consistent: main menu «トップメニュー» (its label), phone «
 **2026-12-28 — "from path to" corrected, no speaker involved.** `confect_name_to` no longer read as a journey starting at the path (JA-G1, C10). Earlier notes that hold `confect_name_to` for a person are out of date; the question sheet now asks about the new wording.
 
 **2026-12-28 — 3 faults found by blind review (one agent read only the translation, another compared it with the English), no speaker involved.** `directions_cardinal_*_bound` «北方面» after a place name was heard as a destination ("for northern Milngavie") → «北行き», with a «、» before it in both `directions_transit_stop_*_bound` strings. `osm_entrance_named_with_destination` «（X から）» → «、X». `directions_at_junction_inline` ended on a bare «で» → «付近».
+
+**2026-12-28 — findings of `scripts/check-translations.py`, no speaker involved.** Names that two different features shared, or that differed for the same English, compared with the names in OpenStreetMap's editor where it has them. All `unconfirmed`.
+- `osm_games` «ゲームショップ» → «ボードゲームショップ»

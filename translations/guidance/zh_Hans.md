@@ -118,3 +118,6 @@ Words made consistent: home screen «主屏幕», spaces around "Soundscape" in 
 Left for a speaker:
 - `osm_service_road` «辅路» is mostly a frontage road beside a main road; the English covers access roads and alleys. «内部道路»? It is also in the callout detail description and help.
 - Do the travel callouts «向北行驶» / «向北前行» sound like instructions to go north (C11)?
+
+**2026-12-28 — findings of `scripts/check-translations.py`, no speaker involved.** Names that two different features shared, or that differed for the same English, compared with the names in OpenStreetMap's editor where it has them. All `unconfirmed`.
+- `osm_music` «乐器店» → «唱片店»

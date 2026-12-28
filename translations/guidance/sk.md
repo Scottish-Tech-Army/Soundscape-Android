@@ -155,3 +155,6 @@ Left for a speaker: `osm_fire_flapper` «Hasičská plácačka»; is «tlmica» 
 - `directions_near_name` «Blízko pri %1$s»: «pri» takes the same case as the junction strings («križovatke 5»).
 
 Not changed: «do» with the app's own place words («do Poštová schránka»), and «značka» for Marker, which can be heard as a road sign.
+
+**2026-12-28 — findings of `scripts/check-translations.py`, no speaker involved.** Names that two different features shared, or that differed for the same English, compared with the names in OpenStreetMap's editor where it has them. All `unconfirmed`.
+- `osm_airfield` «Letisko» → «Vojenské letisko»

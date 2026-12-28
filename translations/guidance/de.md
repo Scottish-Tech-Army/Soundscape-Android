@@ -139,3 +139,6 @@ Also changed the same day:
 Also changed: `menu_manage_locale` «Sprache und Region», `voice_engine` «Text-in-Sprache-Engine» (as in Android's «Text-in-Sprache-Ausgabe»), `osm_block`, `osm_religion`, `osm_sport` «Sportanlage», `osm_pavillion` «Sportheim», `osm_jersey_barrier` «Betonschutzwand», `osm_unmanaged_crossing` «Fußgängerüberweg ohne Ampel», `osm_dressmaker` «Damenschneiderei» (was the same as Tailor), and beach volleyball, athletics, running, swimming, climbing, paragliding and toy shop names that differed for the same English.
 
 **2026-12-28 — 8 faults found by blind review (one agent read only the translation, another compared it with the English), no speaker involved.** DE-G1 fixed, in `confect_name_to`, `confect_name_to_dead_end` and the `_via` strings. `osm_entrance_named_with_destination` lost its «von» («Haupteingang von X» is the main entrance *of* X). `osm_recycling_bin` «Recyclingtonne» (a household bin) → «Recyclingcontainer». `relative_left_right_direction_ahead_left`/`_right` «voraus links» → «vorne links», to match «hinten links».
+
+**2026-12-28 — findings of `scripts/check-translations.py`, no speaker involved.** Names that two different features shared, or that differed for the same English, compared with the names in OpenStreetMap's editor where it has them. All `unconfirmed`.
+- `osm_fountain` «Brunnen» → «Springbrunnen»

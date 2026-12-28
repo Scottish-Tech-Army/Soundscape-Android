@@ -130,3 +130,6 @@ Left for a speaker:
 - `directions_name_is_currently…` «इतनी दूर है:»; `callouts_no_nearby_markers`, `action_no_markers_saved`, `menu_no_routes`.
 
 Not changed: `directions_ahead_road…` is still a question on the sheet, but the blind reader heard «पथ, X तक आगे» as "carry on as far as X", which supports «आगे %1$s».
+
+**2026-12-28 — findings of `scripts/check-translations.py`, no speaker involved.** Names that two different features shared, or that differed for the same English, compared with the names in OpenStreetMap's editor where it has them. All `unconfirmed`.
+- `osm_water_tank` «पानी की टंकी» → «अग्निशमन जल टंकी»

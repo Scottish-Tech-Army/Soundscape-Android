@@ -256,6 +256,11 @@
     }
   },
   "accepted": {
+    "bn": {
+      "shared": {
+        "osm_geyser": "Waiting for a speaker, see the guidance file"
+      }
+    },
     "es": {
       "avoid": {
         "osm_hearing_aids": "Hearing aids, not headphones"
@@ -267,19 +272,63 @@
         "routes_no_routes_hint_1": "«puntos» beside «ruta» is clear"
       }
     },
+    "et": {
+      "same": {
+        "osm_swimming_pool": "The pool itself, and a place for swimming as a sport"
+      }
+    },
+    "fa": {
+      "shared": {
+        "osm_city": "«شهر» is the word for both, and iD uses it for both"
+      }
+    },
+    "fi": {
+      "shared": {
+        "osm_ses_station": "Waiting for a speaker, see the guidance file"
+      }
+    },
     "hu": {
       "shared": {
         "osm_church": "«Templom» is the everyday word for a church of any faith"
+      },
+      "same": {
+        "osm_swimming_pool": "The pool itself, and a place for swimming as a sport"
+      }
+    },
+    "is": {
+      "same": {
+        "settings_search_auto": "Agrees with «leit» in one place and «þema» in the other"
       }
     },
     "it": {
       "shared": {
-        "osm_bar": "An Italian bar is where you go for coffee"
+        "osm_bar": "An Italian bar is where you go for coffee",
+        "osm_town": "Waiting for a speaker, see the guidance file"
+      }
+    },
+    "mr": {
+      "shared": {
+        "osm_convenience_store": "The everyday name for both"
+      }
+    },
+    "pa": {
+      "shared": {
+        "osm_dormitory": "The everyday word for both"
       }
     },
     "pt": {
       "avoid": {
         "osm_telephone": "A public telephone"
+      }
+    },
+    "sv": {
+      "shared": {
+        "osm_sport": "The same map tag, with and without a known sport"
+      }
+    },
+    "sw": {
+      "same": {
+        "osm_pitch_free_flying": "Waiting for a speaker, see the guidance file"
       }
     },
     "ta": {
@@ -289,9 +338,25 @@
         "search_synonyms_phone_shop": "Words people search for"
       }
     },
+    "te": {
+      "shared": {
+        "osm_sport": "Both are a sports ground where the sport isn't known"
+      }
+    },
     "th": {
       "avoid": {
         "terms_of_use_medical_safety_disclaimer": "Legal notice, not a callout"
+      }
+    },
+    "tr": {
+      "shared": {
+        "osm_convenience_store": "«Bakkal» is the everyday name for both",
+        "osm_roller_skating": "«Paten» covers both kinds of skate, and the map doesn't say which",
+        "osm_photo": "«Fotoğrafçı» is the word for both, and iD uses it for both"
+      },
+      "same": {
+        "osm_tag_ferry_terminal": "Waiting for a speaker, see the guidance file",
+        "osm_tag_ferry_terminal_named": "Waiting for a speaker, see the guidance file"
       }
     }
   },
@@ -427,6 +492,10 @@
     [
       "bunker silo",
       "silo"
+    ],
+    [
+      "general store",
+      "variety store"
     ]
   ]
 }

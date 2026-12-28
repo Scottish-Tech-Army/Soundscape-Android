@@ -16,7 +16,7 @@
     <string name="osm_skating">ลานสเก็ต</string>
     <string name="osm_racquet">สถานที่กีฬาแร็กเกต</string>
     <string name="osm_pelota">สนามเปโลตา</string>
-    <string name="osm_paragliding">พื้นที่ร่อนร่มบิน</string>
+    <string name="osm_paragliding">จุดร่มร่อน</string>
     <string name="osm_parachuting">พื้นที่กระโดดร่ม</string>
     <string name="osm_motocross">สนามโมโตครอส</string>
     <string name="osm_ice_skating">ลานสเก็ตน้ำแข็ง</string>
@@ -930,7 +930,7 @@
     <string name="osm_pitch_chess">กระดานหมากรุกกลางแจ้ง</string>
     <string name="osm_pitch_swimming">พื้นที่ว่ายน้ำ</string>
     <string name="osm_pitch_fitness">ลานออกกำลังกายกลางแจ้ง</string>
-    <string name="osm_pitch_climbing">ลานปีนผา</string>
+    <string name="osm_pitch_climbing">พื้นที่ปีนผา</string>
     <string name="osm_pitch_yoga">ลานโยคะ</string>
     <string name="osm_pitch_gymnastics">ลานยิมนาสติก</string>
     <string name="osm_pitch_free_flying">จุดร่มร่อน</string>
@@ -1237,7 +1237,7 @@
     <string name="osm_ferry_terminal_named">ท่าเรือเฟอร์รี่ %1$s</string>
     <string name="osm_stadium">สนามกีฬาขนาดใหญ่</string>
     <string name="osm_dam">เขื่อน</string>
-    <string name="osm_dock">ท่าเทียบเรือ</string>
+    <string name="osm_dock">อู่เรือ</string>
     <string name="osm_geyser">ไกเซอร์</string>
     <string name="osm_bay">อ่าว</string>
     <string name="osm_barracks">ค่ายทหาร</string>
@@ -1384,7 +1384,7 @@
     <string name="first_launch_callouts_message">Soundscape ช่วยให้คุณรับรู้ว่าคุณอยู่ที่ไหนและกำลังจะไปที่ไหน โดยแจ้งเตือนด้วยเสียงเกี่ยวกับถนน ทางแยก และสถานที่น่าสนใจเมื่อคุณเข้าใกล้</string>
     <string name="first_launch_callouts_listen">ฟังตัวอย่างสิ่งที่ Soundscape อาจแจ้งเตือนในการเดินครั้งต่อไปของคุณ</string>
     <string name="first_launch_callouts_listen_accessibility_label">ฟัง</string>
-    <string name="first_launch_callouts_example_1">คาเฟ่</string>
+    <string name="first_launch_callouts_example_1">ร้านกาแฟ</string>
     <string name="first_launch_callouts_example_3">ถนนเมนสตรีท ไปทางซ้าย</string>
     <string name="first_launch_callouts_example_4">ถนนเมนสตรีท ไปทางขวา</string>
     <string name="first_launch_permissions_title">สิทธิ์การเข้าถึงของแอป</string>

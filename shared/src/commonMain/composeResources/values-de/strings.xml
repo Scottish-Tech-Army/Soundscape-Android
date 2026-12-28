@@ -371,7 +371,7 @@
     <string name="osm_bus_stop">Bushaltestelle</string>
     <string name="osm_bus_stop_named">Bushaltestelle: %1$s</string>
     <string name="osm_recycling_bin">Recyclingcontainer</string>
-    <string name="osm_fountain">Brunnen</string>
+    <string name="osm_fountain">Springbrunnen</string>
     <string name="osm_place_of_worship">Gotteshaus</string>
     <string name="osm_water_fountain">Trinkbrunnen</string>
     <string name="osm_car_wash">Autowaschanlage</string>

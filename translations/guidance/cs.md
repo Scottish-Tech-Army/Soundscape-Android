@@ -114,3 +114,9 @@ Words made consistent: menu «nabídka» (was also «menu»), service road «ú�
 - `stationary_on_way` «Stojíte na»; `directions_name_is_currently…` «vzdálenost nyní»; `osm_ticket` «Prodej lístků»; `intersection_approaching_intersection_distance` «Křižovatka za %1$s».
 
 Not changed: «do» with the app's own place words («do Poštovní schránka»), and «značka» for Marker, which can be heard as a road sign.
+
+**2026-12-28 — findings of `scripts/check-translations.py`, no speaker involved.** Names that two different features shared, or that differed for the same English, compared with the names in OpenStreetMap's editor where it has them. All `unconfirmed`.
+- `osm_chalet` «Horská chata» → «Prázdninová chata»
+- `offline_maps_extract_damaged` «Poškozeno – smazat a stáhnout znovu» → «Poškozeno – odstranit a stáhnout znovu»
+- `offline_map_details_delete` «Smazat offline mapu» → «Odstranit offline mapu»
+- `advanced_markers_and_routes_clear_all_button` «Smazat všechny značky a trasy» → «Odstranit všechny značky a trasy»

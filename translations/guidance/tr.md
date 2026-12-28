@@ -165,3 +165,6 @@ Words made consistent: «ana menü» (was also «Üst Menü»), «çevrimiçi/ç
 - `action_beacon_started` and the two `behavior_scavenger_hunt_callout_next_flag…` strings: «için», because «üzerinde» put the beacon on top of the building.
 
 Not changed: «5. Kavşak» is still a question on the sheet, but the blind reader did hear it as "the fifth junction". «Barınak» was heard as an animal shelter; no replacement is certain, so ask a speaker.
+
+**2026-12-28 — findings of `scripts/check-translations.py`, no speaker involved.** Names that two different features shared, or that differed for the same English, compared with the names in OpenStreetMap's editor where it has them. All `unconfirmed`.
+- `osm_wilderness_hut` «Dağ Kulübesi» → «Dağ Sığınağı»

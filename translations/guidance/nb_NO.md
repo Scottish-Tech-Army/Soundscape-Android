@@ -106,3 +106,7 @@ Words made consistent: main menu «Hovedmeny» (was «Toppmeny»), «offlinekart
 Kept as Microsoft's: «Korsbom», «Parkeringsinngang», «Telefon», «kunngjør» in `faq_why_not_every_business_question`, «angitt» in the beacon messages.
 
 Left for a speaker: setting a beacon is «angi» in Microsoft's text and the beacon messages but «sette» in our help pages, so which one everywhere? `beacon_styles_drop` «Slipp» (Microsoft's, "let go"): «Dråpe»? `osm_chemist` is «Apotek», the same as the pharmacy. `osm_fire_flapper` is a whole phrase: «Brannsmekker»?
+
+**2026-12-28 — findings of `scripts/check-translations.py`, no speaker involved.** Names that two different features shared, or that differed for the same English, compared with the names in OpenStreetMap's editor where it has them. All `unconfirmed`.
+- `osm_newsagent` «Kiosk» → «Aviskiosk»
+- `osm_chalet` «Hytte» → «Feriehytte»

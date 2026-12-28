@@ -104,3 +104,9 @@ Also changed the same day:
 - «توقفگاه» (a car park) removed from the vehicle help and FAQ: «ایستگاه» covers both stops and stations.
 
 Also changed: `osm_running` «پیست دویدن» («مسیر» is the Routes word), `osm_internet_cafe` «کافی‌نت», `osm_photographic_laboratory` «لابراتوار عکاسی», `osm_slipway` «رمپ به‌آب‌اندازی قایق», `osm_multi` «مجموعهٔ چندمنظوره», `osm_9pin` «بولینگ نه‌پین», `offline_map_storage_title` «محل ذخیره‌ی نقشه‌های آفلاین». Words made consistent: headphones «هندزفری» (not «هدفون»), the phone «گوشی» (not «تلفن»), voice command «فرمان» (not «دستور»), service road «راه سرویس». Still left for a speaker: `directions_ahead_road` (and now the eight `directions_ahead_road_heading_*` strings, which share its «مستقیم») and `osm_caravan_site`, both described under 2026-11-27.
+
+**2026-12-28 — findings of `scripts/check-translations.py`, no speaker involved.** Names that two different features shared, or that differed for the same English, compared with the names in OpenStreetMap's editor where it has them. All `unconfirmed`.
+- `osm_pitch_swimming` «محل شنا» → «منطقهٔ شنا»
+- `osm_pitch_climbing` «محوطهٔ صخره‌نوردی» → «محل صخره‌نوردی»
+- `osm_clothes` «فروشگاه پوشاک» → «فروشگاه لباس»
+- `osm_reservoir` «مخزن آب» → «دریاچهٔ سد»

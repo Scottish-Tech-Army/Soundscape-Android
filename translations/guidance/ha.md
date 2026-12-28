@@ -93,3 +93,16 @@ Left for a speaker:
 - `directions_name_goes_left` «ta juya hagu» (HA-S1): the first-run example's «ya nufi hagu» ("heads left") is a candidate.
 - `route_detail_action_start_route_reverse` and the three strings like it: «a baya» may be heard as "behind" or "earlier", not "in reverse".
 - `voice_cmd_speech_recognition_error_language_not_supported`: the closing «ba» was added on 2026-12-08, but the continuous «ba ya…» normally takes none.
+
+**2026-12-28 — findings of `scripts/check-translations.py`, no speaker involved.** Names that two different features shared, or that differed for the same English, compared with the names in OpenStreetMap's editor where it has them. All `unconfirmed`.
+- `osm_terminal` «Tasha» → «Tashar Filin Jirgin Sama»
+- `osm_substation` «Tashar Wutar Lantarki» → «Tashar Rarraba Wutar Lantarki»
+- `osm_running` «Filin Gudu» → «Hanyar Gudu»
+- `settings_search_auto` «Ta Kansa» → «Atomatik»
+- `osm_pitch_swimming` «Yankin Iyo» → «Wurin Iyo»
+- `osm_tag_ferry_terminal` «Tashar Jirgin Ruwa» → «Tashar Jirgin Ruwan Fasinja»
+- `osm_tag_ferry_terminal_named` «Tashar Jirgin Ruwa ta %1$s» → «Tashar Jirgin Ruwan Fasinja ta %1$s»
+- `osm_swimming` «Wurin Ninkaya» → «Tafkin Iyo»
+- `osm_motocross` «Filin Tseren Babura» → «Hanyar Motocross»
+- `osm_beachvolleyball` «Filin Wasan Ƙwallon Raga a Bakin Teku» → «Filin Ƙwallon Raga na Bakin Teku»
+- `osm_athletics` «Filin Wasannin Guje-guje» → «Hanyar Wasannin Guje-guje»
