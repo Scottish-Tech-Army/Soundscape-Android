@@ -313,6 +313,7 @@
     <string name="osm_bench">Скамейка</string>
     <string name="osm_taxi_waiting_area">Зона ожидания такси</string>
     <string name="osm_post_office">Почта</string>
+    <string name="osm_parcel_locker">Постамат</string>
     <string name="osm_post_box">Почтовый ящик</string>
     <string name="osm_waste_basket">Мусорная корзина</string>
     <string name="osm_shower">Душ</string>

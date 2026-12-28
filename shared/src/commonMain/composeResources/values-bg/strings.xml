@@ -475,6 +475,7 @@
     <string name="osm_bench">Пейка</string>
     <string name="osm_taxi">Таксиметрова стоянка</string>
     <string name="osm_post_office">Поща</string>
+    <string name="osm_parcel_locker">Автомат за пратки</string>
     <string name="osm_post_box">Пощенска кутия</string>
     <string name="osm_waste_basket">Кошче за боклук</string>
     <string name="osm_shower">Душ</string>

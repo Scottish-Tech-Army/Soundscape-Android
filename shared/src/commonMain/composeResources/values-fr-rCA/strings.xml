@@ -361,6 +361,7 @@
     <string name="osm_bench">Banc</string>
     <string name="osm_taxi_waiting_area">Station de taxis</string>
     <string name="osm_post_office">Bureau de poste</string>
+    <string name="osm_parcel_locker">Casier à colis</string>
     <string name="osm_post_box">Boîte aux lettres</string>
     <string name="osm_waste_basket">Poubelle</string>
     <string name="osm_shower">Douche</string>

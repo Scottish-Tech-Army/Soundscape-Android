@@ -1293,6 +1293,7 @@
     <string name="osm_bench">مقعد</string>
     <string name="osm_taxi">موقف سيارات أجرة</string>
     <string name="osm_post_office">مكتب بريد</string>
+    <string name="osm_parcel_locker">خزانة استلام الطرود</string>
     <string name="osm_post_box">صندوق بريد</string>
     <string name="osm_waste_basket">سلة مهملات</string>
     <string name="osm_shower">دُش</string>

@@ -906,6 +906,7 @@
     <string name="osm_bench">ਬੈਂਚ</string>
     <string name="osm_taxi">ਟੈਕਸੀ ਸਟੈਂਡ</string>
     <string name="osm_post_office">ਡਾਕਖਾਨਾ</string>
+    <string name="osm_parcel_locker">ਪਾਰਸਲ ਲਾਕਰ</string>
     <string name="osm_post_box">ਡਾਕ ਪੇਟੀ</string>
     <string name="osm_waste_basket">ਕੂੜੇਦਾਨ</string>
     <string name="osm_shower">ਸ਼ਾਵਰ</string>

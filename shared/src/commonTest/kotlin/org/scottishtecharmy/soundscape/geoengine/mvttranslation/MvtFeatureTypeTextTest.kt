@@ -123,9 +123,49 @@ class MvtFeatureTypeTextTest {
     }
 
     @Test
+    fun placesInAGroupingClassAreCalledWhatTheyAre() {
+        // Each of these was called by the name of its class, given in the comment
+        assertEquals("Osm_pub", text("beer", "pub")) // Alcohol Shop
+        assertEquals("Osm_charging_station", text("fuel", "charging_station")) // Gas Station
+        assertEquals("Osm_books", text("library", "books")) // Library
+        assertEquals("Osm_car_repair", text("car", "car_repair")) // Car Dealer
+        assertEquals("Osm_supermarket", text("grocery", "supermarket")) // Convenience Store
+        assertEquals("Osm_post_office", text("post", "post_office")) // Post Box
+        assertEquals("Osm_parcel_locker", text("post", "parcel_locker")) // Post Box
+        assertEquals("Osm_community_centre", text("town_hall", "community_centre")) // Town Hall
+        assertEquals("Osm_kindergarten", text("school", "kindergarten")) // School
+        assertEquals("Osm_hostel", text("lodging", "hostel")) // Hotel
+        assertEquals("Osm_clinic", text("hospital", "clinic")) // Hospital
+        assertEquals("Osm_ruins", text("castle", "ruins")) // Castle
+        assertEquals("Osm_lawyer", text("office", "lawyer")) // Office
+        assertEquals("Osm_hardware", text("shop", "hardware")) // Shop
+    }
+
+    @Test
+    fun groupingClassWithoutKnownSubclassUsesTheClassName() {
+        assertEquals("Osm_shop", text("shop", "not_a_real_shop"))
+        assertEquals("Osm_office", text("office", null))
+        assertEquals("Osm_castle", text("castle", "castle"))
+        assertEquals("Osm_post_box", text("post", "post_box"))
+    }
+
+    @Test
+    fun namedPlaceInAGroupingClassHasItsOwnTypeBesideItsName() {
+        val pub = MvtFeature().apply {
+            name = "The Horseshoe"
+            featureClass = "beer"
+            featureSubClass = "pub"
+        }.getText(localized)
+        assertEquals("The Horseshoe", pub.text)
+        assertEquals("osm_pub", pub.additionalText)
+    }
+
+    @Test
     fun otherClassesStillUseTheClassName() {
         // place_of_worship's subclass is the religion, not a name for the place
         assertEquals("Osm_place_of_worship", text("place_of_worship", "christian"))
+        // and an entrance's is the kind of entrance: "service" on its own is a road
+        assertEquals("Osm_entrance", text("entrance", "service"))
     }
 
     @Test

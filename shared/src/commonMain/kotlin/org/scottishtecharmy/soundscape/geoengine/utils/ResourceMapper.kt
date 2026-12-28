@@ -236,6 +236,7 @@ import org.scottishtecharmy.soundscape.resources.osm_electrician
 import org.scottishtecharmy.soundscape.resources.osm_electronics
 import org.scottishtecharmy.soundscape.resources.osm_elevator
 import org.scottishtecharmy.soundscape.resources.osm_childcare
+import org.scottishtecharmy.soundscape.resources.osm_parcel_locker
 import org.scottishtecharmy.soundscape.resources.osm_sports_hall
 import org.scottishtecharmy.soundscape.resources.osm_prep_school
 import org.scottishtecharmy.soundscape.resources.osm_public_bath
@@ -895,6 +896,7 @@ class ResourceMapper {
                 put("bench", Res.string.osm_bench)
                 put("taxi", Res.string.osm_taxi_waiting_area)
                 put("post_office", Res.string.osm_post_office)
+                put("parcel_locker", Res.string.osm_parcel_locker)
                 put("post_box", Res.string.osm_post_box)
                 put("waste_basket", Res.string.osm_waste_basket)
                 put("shower", Res.string.osm_shower)

@@ -811,6 +811,7 @@
     <string name="osm_bench">벤치</string>
     <string name="osm_taxi">택시 승강장</string>
     <string name="osm_post_office">우체국</string>
+    <string name="osm_parcel_locker">택배 보관함</string>
     <string name="osm_post_box">우체통</string>
     <string name="osm_waste_basket">쓰레기통</string>
     <string name="osm_shower">샤워실</string>

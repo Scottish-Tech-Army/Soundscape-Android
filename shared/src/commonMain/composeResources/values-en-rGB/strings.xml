@@ -356,6 +356,7 @@
     <string name="osm_bench">Bench</string>
     <string name="osm_taxi_waiting_area">Taxi Rank</string>
     <string name="osm_post_office">Post Office</string>
+    <string name="osm_parcel_locker">Parcel Locker</string>
     <string name="osm_post_box">Post Box</string>
     <string name="osm_waste_basket">Waste Bin</string>
     <string name="osm_shower">Shower</string>

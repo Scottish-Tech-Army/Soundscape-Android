@@ -361,6 +361,7 @@
     <string name="osm_bench">Banco de sentar</string>
     <string name="osm_taxi_waiting_area">Ponto de Táxi</string>
     <string name="osm_post_office">Agência Postal</string>
+    <string name="osm_parcel_locker">Armário de encomendas</string>
     <string name="osm_post_box">Caixa de Correio</string>
     <string name="osm_waste_basket">Cesta de Lixo</string>
     <string name="osm_shower">Chuveiro</string>

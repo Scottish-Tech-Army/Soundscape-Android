@@ -421,6 +421,7 @@ Silakan terus laporkan masalah apa pun, sekecil apa pun itu, melalui “Hubungi 
     <string name="osm_bench">Bangku</string>
     <string name="osm_taxi">Pangkalan Taksi</string>
     <string name="osm_post_office">Kantor Pos</string>
+    <string name="osm_parcel_locker">Loker Paket</string>
     <string name="osm_post_box">Kotak Pos</string>
     <string name="osm_waste_basket">Tempat Sampah</string>
     <string name="osm_shower">Pancuran</string>

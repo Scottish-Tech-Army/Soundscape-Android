@@ -599,6 +599,7 @@
     <string name="osm_bench">بینچ</string>
     <string name="osm_taxi">ٹیکسی اسٹینڈ</string>
     <string name="osm_post_office">ڈاکخانہ</string>
+    <string name="osm_parcel_locker">پارسل لاکر</string>
     <string name="osm_post_box">ڈاک بکس</string>
     <string name="osm_waste_basket">کوڑا دان</string>
     <string name="osm_shower">شاور</string>

@@ -1624,6 +1624,7 @@ Ak narazíte na akýkoľvek problém, aj keď sa zdá byť malý, dajte nám o �
     <string name="osm_bench">Lavička</string>
     <string name="osm_taxi">Stanovisko taxíkov</string>
     <string name="osm_post_office">Pošta</string>
+    <string name="osm_parcel_locker">Box na balíky</string>
     <string name="osm_post_box">Poštová schránka</string>
     <string name="osm_waste_basket">Odpadkový kôš</string>
     <string name="osm_shower">Sprcha</string>

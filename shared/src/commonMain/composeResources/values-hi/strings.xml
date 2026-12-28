@@ -660,6 +660,7 @@
     <string name="osm_bench">बेंच</string>
     <string name="osm_taxi">टैक्सी स्टैंड</string>
     <string name="osm_post_office">डाकघर</string>
+    <string name="osm_parcel_locker">पार्सल लॉकर</string>
     <string name="osm_post_box">डाक पेटी</string>
     <string name="osm_waste_basket">कूड़ादान</string>
     <string name="osm_shower">शावर</string>

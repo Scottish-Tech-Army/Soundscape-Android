@@ -385,6 +385,7 @@
     <string name="osm_bench">نیمکت</string>
     <string name="osm_taxi_waiting_area">ایستگاه تاکسی</string>
     <string name="osm_post_office">اداره‌ی پست</string>
+    <string name="osm_parcel_locker">صندوق تحویل بسته</string>
     <string name="osm_post_box">صندوق پست</string>
     <string name="osm_waste_basket">سطل زباله</string>
     <string name="osm_shower">دوش آب</string>

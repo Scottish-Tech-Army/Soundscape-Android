@@ -399,6 +399,7 @@
     <string name="osm_bench">Ławka</string>
     <string name="osm_taxi_waiting_area">Postój taksówek</string>
     <string name="osm_post_office">Poczta</string>
+    <string name="osm_parcel_locker">Automat paczkowy</string>
     <string name="osm_post_box">Skrzynka pocztowa</string>
     <string name="osm_waste_basket">Kosz na śmieci</string>
     <string name="osm_shower">Prysznic</string>

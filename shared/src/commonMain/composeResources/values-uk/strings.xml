@@ -389,6 +389,7 @@
     <string name="osm_bench">Лава</string>
     <string name="osm_taxi_waiting_area">Стоянка таксі</string>
     <string name="osm_post_office">Поштове відділення</string>
+    <string name="osm_parcel_locker">Поштомат</string>
     <string name="osm_post_box">Поштова скринька</string>
     <string name="osm_waste_basket">Кошик для сміття</string>
     <string name="osm_shower">Душ</string>

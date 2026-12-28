@@ -936,6 +936,7 @@ Ir toliau praneškite apie visas, net ir smulkias, problemas per pagrindinio men
     <string name="osm_bench">Suoliukas</string>
     <string name="osm_taxi">Taksi stotelė</string>
     <string name="osm_post_office">Paštas</string>
+    <string name="osm_parcel_locker">Paštomatas</string>
     <string name="osm_post_box">Pašto dėžutė</string>
     <string name="osm_waste_basket">Šiukšliadėžė</string>
     <string name="osm_shower">Dušas</string>

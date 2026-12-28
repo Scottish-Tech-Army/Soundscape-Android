@@ -357,6 +357,7 @@
     <string name="osm_bench">Bankje</string>
     <string name="osm_taxi_waiting_area">Taxistandplaats</string>
     <string name="osm_post_office">Postkantoor</string>
+    <string name="osm_parcel_locker">Pakketautomaat</string>
     <string name="osm_post_box">Brievenbus</string>
     <string name="osm_waste_basket">Prullenbak</string>
     <string name="osm_shower">Douche</string>

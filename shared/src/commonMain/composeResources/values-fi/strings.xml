@@ -357,6 +357,7 @@
     <string name="osm_bench">Penkki</string>
     <string name="osm_taxi_waiting_area">Taksin odotusalue</string>
     <string name="osm_post_office">Postitoimisto</string>
+    <string name="osm_parcel_locker">Pakettiautomaatti</string>
     <string name="osm_post_box">Postilaatikko</string>
     <string name="osm_waste_basket">Roskakori</string>
     <string name="osm_shower">Suihku</string>

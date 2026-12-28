@@ -1592,6 +1592,7 @@ Kérjük, továbbra is jelezze nekünk a felmerülő problémákat, bármilyen k
     <string name="osm_bench">Pad</string>
     <string name="osm_taxi">Taxiállomás</string>
     <string name="osm_post_office">Posta</string>
+    <string name="osm_parcel_locker">Csomagautomata</string>
     <string name="osm_post_box">Postaláda</string>
     <string name="osm_waste_basket">Szemetes</string>
     <string name="osm_shower">Zuhanyzó</string>
