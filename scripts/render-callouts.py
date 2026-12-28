@@ -56,6 +56,12 @@ def load(qualifier):
     return {line["id"]: line for line in json.loads(path.read_text())}
 
 
+def same_places(lines, english):
+    """The callouts that English has too. A few differ, where the map has a name for a place in one
+    language but not in another, and that changes which of two places is called out first."""
+    return {id: line for id, line in lines.items() if id in english and line.get("at") == english[id].get("at")}
+
+
 def rendered():
     return sorted(p.stem for p in OUT.glob("*.json") if p.stem != "en")
 
@@ -75,12 +81,12 @@ def run(languages):
 
 
 def show_language(qualifier, english, everything):
-    lines = load(qualifier)
-    if lines.keys() != english.keys():
-        sys.exit(f"{qualifier} and English made different callouts: run --run again for both")
+    lines = same_places(load(qualifier), english)
     print(f"\n# {qualifier}")
     shown, seen = Counter(), set()
     for id, en in english.items():
+        if id not in lines:
+            continue
         line = lines[id]
         strings = tuple(sorted(set(en["strings"]) | set(line["strings"])))
         if not everything:
@@ -100,18 +106,18 @@ def show_string(name, english, languages):
             ids.append(id)
     if not ids:
         sys.exit(f"No journey uses {name}")
-    texts = {qualifier: load(qualifier) for qualifier in languages}
+    texts = {qualifier: same_places(load(qualifier), english) for qualifier in languages}
     for id in ids[:3]:
         print(f"\n{id}\n  {'en':8}{english[id]['text']}")
         for qualifier, lines in texts.items():
-            print(f"  {qualifier:8}{lines[id]['text']}")
+            print(f"  {qualifier:8}{lines[id]['text'] if id in lines else '(another place was called out)'}")
 
 
 def show_problems(english, languages):
     found = 0
     for qualifier in languages:
         seen = set()
-        for id, line in load(qualifier).items():
+        for id, line in same_places(load(qualifier), english).items():
             for problem, pattern in PROBLEMS.items():
                 if not pattern.search(line["text"]) or pattern.search(english[id]["text"]):
                     continue

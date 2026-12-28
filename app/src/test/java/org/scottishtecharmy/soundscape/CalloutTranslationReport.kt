@@ -115,9 +115,13 @@ abstract class CalloutTranslationReport(private val shard: Int) {
                 CheapRuler(geometry?.location?.latitude ?: 0.0), mode
             )
             speech.spoken.forEachIndexed { index, text ->
+                val place = callout?.positionedStrings?.getOrNull(index)?.location ?: callout?.location
                 lines.put(
                     JSONObject()
                         .put("id", "${clip.name}/$id/$index")
+                        // Names from the map can differ between languages, and change which of two
+                        // places is called out first, so the scripts only compare the same place
+                        .put("at", place?.let { "%.5f,%.5f".format(Locale.ROOT, it.latitude, it.longitude) } ?: "")
                         .put("text", text)
                         .put("strings", JSONArray(strings.heardIn(text)))
                 )
