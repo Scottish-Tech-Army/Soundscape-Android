@@ -131,6 +131,18 @@ jobs:
           search_provider_api_key: ${{ secrets.SEARCH_PROVIDER_API_KEY }}
           extract_provider_url: ${{ secrets.EXTRACT_PROVIDER_URL }}
 
+      # Robolectric downloads its Android jars itself, into ~/.m2, which
+      # setup-gradle doesn't cache. Without this every run fetches nearly 200MB
+      # from Maven Central, and all the Robolectric tests fail when it refuses.
+      # The scheduled run on main saves the copy that PR runs restore. An entry
+      # is never updated, so change the prefix if a test's @Config sdk changes.
+      - name: Cache Robolectric's Android jars
+        uses: actions/cache@v6
+        with:
+          path: ~/.m2/repository/org/robolectric
+          key: robolectric-sdk35-${{ hashFiles('gradle/libs.versions.toml') }}
+          restore-keys: robolectric-sdk35-
+
       - name: Run tests
         run: ./gradlew test :shared:testAndroidHostTest
 
