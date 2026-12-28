@@ -532,6 +532,11 @@ tasks.withType<Test>().configureEach {
         systemProperty("osmStringReport", it)
         outputs.upToDateWhen { false }
     }
+    // CalloutTranslationReport only runs when -PcalloutReport names the languages ("all" for all).
+    (project.findProperty("calloutReport") as String?)?.let {
+        systemProperty("calloutReport", it)
+        outputs.upToDateWhen { false }
+    }
     for (property in listOf("farmTrackSeed", "farmTrackJourneys")) {
         (project.findProperty(property) as String?)?.let { systemProperty(property, it) }
     }

@@ -45,6 +45,7 @@ import org.scottishtecharmy.soundscape.geoengine.mvttranslation.EntranceMatching
 import org.scottishtecharmy.soundscape.geoengine.mvttranslation.Intersection
 import org.scottishtecharmy.soundscape.geoengine.mvttranslation.IntersectionType
 import org.scottishtecharmy.soundscape.components.LocationSource
+import org.scottishtecharmy.soundscape.geoengine.getNameTranslationKeys
 import org.scottishtecharmy.soundscape.geoengine.nearestSettlement
 import org.scottishtecharmy.soundscape.geoengine.roadNameWithRef
 import org.scottishtecharmy.soundscape.geoengine.mvttranslation.MvtFeature
@@ -4589,11 +4590,23 @@ class MvtTileTest {
         useSteps: Boolean = true,
         // Directory of .pmtiles extracts to replay against - see replayExternalGpx
         extractPath: String = offlineExtractPath,
+        // Null replays without translated strings, so a type of place is "OSM Feature ...".
+        // CalloutTranslationReport passes the app's own, for the current locale.
+        localized: LocalizedStrings? = null,
+        // Called for each fix before its automatic callouts, and for each automatic callout
+        onFix: ((Int, UserGeometry, GridState, GridState) -> Unit)? = null,
+        onCallout: ((Int, TrackedCallout) -> Unit)? = null,
     ): Int {
 
         val gridState = FileGridState()
-        gridState.start(extractPath)
         val settlementGrid = FileGridState(12, 3)
+        if (localized != null) {
+            // As GeoEngine does: map names in the app's language, where the map has them
+            gridState.nameKeys = getNameTranslationKeys()
+            settlementGrid.nameKeys = gridState.nameKeys
+            gridState.settlementNameProvider = { nearestSettlement(settlementGrid, it).displayName }
+        }
+        gridState.start(extractPath)
         settlementGrid.start(extractPath)
         val mapMatchFilter = MapMatchFilter()
         val railMapMatchFilter = MapMatchFilter(networkTree = TreeId.TRANSIT)
@@ -4610,7 +4623,7 @@ class MvtTileTest {
         val recordsCourses = gps.features.any { it.properties?.get("heading") != null }
         val travelHeadingEstimator = TravelHeadingEstimator()
         val collection = FeatureCollection()
-        val autoCallout = AutoCallout(null, preferences)
+        val autoCallout = AutoCallout(localized, preferences)
         val callOutText = FileOutputStream(testOutputFile(calloutFilename))
         var calloutCount = 0
 
@@ -4723,7 +4736,7 @@ class MvtTileTest {
                     namesConfected = true
                     val roads = gridState.getFeatureCollection(TreeId.WAYS_SELECTION)
                     for (road in roads) {
-                        confectNamesForRoad(road as Way, gridState, null)
+                        confectNamesForRoad(road as Way, gridState, localized)
                     }
                 }
 
@@ -4876,6 +4889,7 @@ class MvtTileTest {
                 }
 
                 junctionTracer?.update(index + startIndex, userGeometry, gridState)
+                onFix?.invoke(index + startIndex, userGeometry, gridState, settlementGrid)
                 val callout = autoCallout.updateLocation(
                     userGeometry,
                     gridState,
@@ -4883,6 +4897,7 @@ class MvtTileTest {
                 )
                 if (callout != null) {
                     junctionTracer?.callout(index + startIndex, callout)
+                    onCallout?.invoke(index + startIndex, callout)
                     // Clips number their callouts by GPX point, so they can be found in the trace
                     if (junctionTracer != null)
                         callOutText.write("\n[${index + startIndex}]".toByteArray())

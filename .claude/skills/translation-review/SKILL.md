@@ -68,6 +68,21 @@ of output for the user to sift through, so don't default to "all" the way
       wrong. Recorded decisions still come first. If the English label itself
       names the wrong thing, report it as a source problem.
 
+      Then read whole callouts, as a listener would hear them:
+      ```
+      python3 scripts/render-callouts.py --run --lang <qualifier>
+      python3 scripts/render-callouts.py --lang <qualifier>
+      ```
+      `<qualifier>` is the `values-` one, such as `pt-rBR`. Skip `--run` if
+      `app/build/test-output/callouts/` was written since the strings last
+      changed, and never start two runs at once. Look for what only goes
+      wrong in place: a feature name in the wrong case or missing its article
+      after a preposition, word order that changes the meaning ("from path to
+      X" for "path to X"), and commas or capitals in the middle of a
+      sentence. The strings each callout was made from are in brackets:
+      report the finding against the one that has to change, and quote the
+      whole callout.
+
    c. Go through `<code>-translated.json` in batches of roughly 40-50 units
       (review is lighter-weight per unit than translating, so larger batches
       are fine). For each unit, compare `target` against `source` and flag it
