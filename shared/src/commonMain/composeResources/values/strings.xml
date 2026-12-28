@@ -44,8 +44,6 @@
     <string name="settings_section_search_network">Search mode</string>
     <!-- This is the description for the search mode -->
     <string name="settings_section_search_network_description">Control whether search uses only offline data</string>
-    <!-- The option for setting the search to use the online search engines -->
-    <string name="settings_search_online">Online</string>
     <!-- The option for setting the search to use the offline search engine -->
     <string name="settings_search_offline">Offline</string>
     <!-- The option for setting the search to automatically pick the best engine based on network and device capabilities -->
@@ -156,14 +154,10 @@
     <string name="talkback_default_activate">activate</string>
     <!-- Template combining the double-tap gesture instruction with a specific action hint on iOS VoiceOver, e.g. "Double tap to move in this direction to the next intersection". %1$s is one of the many short action-hint strings passed to talkbackHint() throughout the app (see e.g. preview_go_hint, ui_menu_hint, route_detail_action_next_hint) - translators should place %1$s wherever their language's grammar requires "to <action>" to go, and phrase those action-hint strings as an infinitive/nominal fragment that fits there rather than as a standalone imperative sentence. -->
     <string name="talkback_double_tap_template">Double tap to %1$s</string>
-    <!-- Initial location simulation state for Go button which is indicating that pressing the button will take the user to the nearest intersection -->
-    <string name="preview_go_nearest_intersection">Go to nearest intersection</string>
     <!-- Notification, %s is the last entry in a comma delimited list e.g. roads within an intersection. e.g. " and Moor Road". The app adds the space before it itself, so a leading space is optional. -->
     <string name="last_entry_in_list"> and %1$s</string>
     <!-- Title for a setting to include unnamed roads -->
     <string name="preview_include_unnamed_roads_title">Unnamed Roads</string>
-    <!-- A description for the setting that includes unnamed roads during location simulation-->
-    <string name="preview_include_unnamed_roads_title_description">Include unnamed roads during location simulation</string>
     <!-- Location Details page title. This page shows information about the location including the address and a map. -->
     <string name="location_detail_title_default">Location Details</string>
     <!-- Title for the action to start playing an audio beacon -->
@@ -378,20 +372,10 @@
     <string name="callouts_panel_title">Hear My Surroundings</string>
     <!-- Settings option to allow audio callouts - callouts are the descriptions of the nearby roads. -->
     <string name="callouts_allow_callouts">Allow Callouts</string>
-    <!-- A description for the audio callouts setting. -->
-    <string name="callouts_allow_callouts_description">Turn all callouts on or off</string>
     <!-- Settings option to allow finer control of which places are called out - in this case places and landmarks -->
     <string name="callouts_places_and_landmarks">Places and Landmarks</string>
-    <!-- A description for the places and landmarks callout setting. -->
-    <string name="callouts_places_and_landmarks_description">Nearby places like shops and restaurants</string>
     <!-- Settings option to allow finer control of which places are called out - in this case mobility relates places -->
     <string name="callouts_mobility">Mobility</string>
-    <!-- A description for the mobility callouts setting. -->
-    <string name="callouts_mobility_description">Intersection and transportation information</string>
-    <!-- Settings option under Manage Callouts which turns callouts for bus stops and tram stops on or off. -->
-    <string name="callouts_bus_and_tram_stops">Bus and Tram Stops</string>
-    <!-- A description for the bus and tram stops callout setting. -->
-    <string name="callouts_bus_and_tram_stops_description">Announce bus stops and tram stops as you pass them</string>
     <!-- Title for a setting under the Manage Callouts settings section. This toggle enables or disables periodic callouts that inform the user about their distance from the location of the audio beacon. -->
     <string name="callouts_audio_beacon">Distance to the Audio Beacon</string>
     <!-- A description for the distance to audio beacon setting. -->
@@ -992,8 +976,6 @@
     <string name="first_launch_prompt_button">Finish</string>
     <!-- Button to change the configured language for the UI -->
     <string name="first_launch_change_language">Change Language</string>
-    <!-- Hint for configuring the language -->
-    <string name="first_launch_change_language_hint">change the language used for the app</string>
     <!-- Help content: what an audio beacon is -->
     <string name="help_text_destination_beacons_what">An audio beacon is a sound that plays from the direction of a place you choose. It tells you where the place is in a straight line. It does not give turn-by-turn directions, so you choose your own way there.</string>
     <!-- Help content: how the beacon sound changes when the user faces the place -->
@@ -1200,10 +1182,6 @@
     <string name="no_language_selected">No language selected</string>
     <!-- Notifications are a type of Android permission required to run the app -->
     <string name="first_launch_permissions_notification">Notifications</string>
-    <!-- For voice commands to work we need permission to access the microphone and record audio -->
-    <string name="first_launch_permissions_record_audio">Record audio</string>
-    <!-- The app will run without record audio permissions, but voice control won't be available -->
-    <string name="first_launch_permissions_required_for_voice_control">This permission is optional, but is required if you want to use voice commands to control the app</string>
     <!-- Physical activity is the Android permission that lets the app read the phone's step counter -->
     <string name="first_launch_permissions_physical_activity">Physical activity</string>
     <!-- Shown before the app asks for the physical activity permission, as Google Play requires: what the data is, what it's for, and that it stays on the phone -->
@@ -1230,17 +1208,7 @@
     <!--  -->
     <string name="settings_media_controls_original">Original mode</string>
     <!--  -->
-    <string name="settings_media_controls_voice_command">Voice command</string>
-    <!--  -->
     <string name="settings_media_controls_audio_menu">Audio menu</string>
-    <!--  -->
-    <string name="settings_voice_command_listening_prompt">Announce listening</string>
-    <!--  -->
-    <string name="settings_voice_command_listening_prompt_description">Speak a listening prompt before voice recognition starts.</string>
-    <!--  -->
-    <string name="settings_voice_command_microphone">Microphone</string>
-    <!--  -->
-    <string name="settings_voice_command_microphone_description">Choose which microphone to use for voice commands.</string>
     <!-- App theme light/dark description -->
     <string name="settings_theme_light_dark">Light or Dark Theme</string>
     <!-- App theme setting for automatic light/dark based on system -->
@@ -1259,8 +1227,6 @@
     <string name="settings_theme_contrast_medium">Medium</string>
     <!-- App theme options for contrast setting - high has the most contrast-->
     <string name="settings_theme_contrast_high">High</string>
-    <!-- Description for an item in a list e.g. "Blah is choice 2 out of 3" -->
-    <string name="settings_list_item_description">%1$s is choice %2$s out of %3$s</string>
     <!-- Screen reader hint for the item in a settings list that is already selected. Always follows "Double tap to" (TalkBack, and our own talkback_double_tap_template on iOS), so it must continue that phrase: "Double tap to keep". Write it in the same form as the other *_hint strings in your language (usually an infinitive), not as a command. -->
     <string name="settings_keep_value">keep</string>
     <!-- Screen reader hint for an item in a settings list that is not selected. Always follows "Double tap to", so it must continue that phrase: "Double tap to use". Same form as settings_keep_value. -->
@@ -1348,8 +1314,6 @@
     <string name="offline_maps_title">Offline maps</string>
     <!-- Offscreen maps details title - this screen describes a single offline map extract that can be downloaded. -->
     <string name="offline_map_details_title">Offline map details</string>
-    <!-- Offscreen maps still loading message -->
-    <string name="offline_maps_loading">Loading…</string>
     <!-- Offscreen maps downloading message - this indicates to the user that the map is being downloaded. The %s is the name of the map -->
     <string name="offline_maps_downloading">Downloading %1$s</string>
     <!-- Offscreen maps caching message - This message appear whilst the server is preparing the offline map named %s for download. -->
@@ -1416,14 +1380,6 @@
     <string name="offline_map_storage_title">Offline map storage</string>
     <!-- Offscreen map storage description of use -->
     <string name="offline_map_storage_description">You can download maps and store them on your phone so that Soundscape works without an Internet connection. By default, maps are saved to external storage on your phone, but you can choose a different location here.</string>
-    <!-- Offscreen map download option to use WiFi Only and not mobile data -->
-    <string name="offline_map_wifi_only">Use WiFi only for map download</string>
-    <!-- Offscreen map message when download has successfully completed -->
-    <string name="offline_map_download_complete">Download complete</string>
-    <!-- Offscreen map message when download has been cancelled -->
-    <string name="offline_map_download_cancelled">Download cancelled</string>
-    <!-- Offscreen map message when there is an error during download -->
-    <string name="offline_map_download_error">Download error</string>
     <!-- Accessibility onboarding screen title -->
     <string name="accessibility_title">Accessibility</string>
     <!-- If there is a screen reader enabled, then this text is shown to the user during onboarding. -->
@@ -1442,10 +1398,6 @@
     <string name="route_name_description_hint">edit the route name</string>
     <!-- Content description for route description edit text field - always preceded by "Double tap to " -->
     <string name="route_description_description_hint">add an optional description for this route</string>
-    <!-- Content description for floating action button which adds an item -->
-    <string name="fab_add_item">Add Item</string>
-    <!-- Content description for floating action button which adds a route -->
-    <string name="fab_add_route">Add Route</string>
     <!-- Describes current waypoint in route. -->
     <string name="route_waypoint_progress">Route %1$s at waypoint %2$s of %3$s</string>
     <!-- Describes beacon destination. -->
@@ -1721,10 +1673,6 @@ Please continue to report any problems, however small, through “Contact suppor
     <string name="osm_office">Office</string>
     <!-- OpenStreetMap amenity=school. An educational institution building. -->
     <string name="osm_school">School</string>
-    <!-- OpenStreetMap term roof. The top covering of a building.-->
-    <string name="osm_roof">Roof</string>
-    <!-- OpenStreetMap term convenience. A small store selling everyday items.-->
-    <string name="osm_convenience">Convenience Shop</string>
     <!-- OpenStreetMap entrance=*. An entrance to a building or enclosed area. Also used as %2$s in osm_entrance_with_destination. -->
     <string name="osm_entrance">Entrance</string>
     <!-- OpenStreetMap emergency=assembly_point. The place where people gather in an emergency or after an evacuation. -->
@@ -1739,10 +1687,6 @@ Please continue to report any problems, however small, through “Contact suppor
     <string name="osm_gate">Gate</string>
     <!-- OpenStreetMap term lift_gate. A boom barrier: a pole that swings up to let vehicles through, as at a car park entrance or level crossing. Not a gate that rises vertically. -->
     <string name="osm_lift_gate">Lift Gate</string>
-    <!-- OpenStreetMap term toilets. Public or private restroom facilities.-->
-    <string name="osm_toilets">Toilets</string>
-    <!-- OpenStreetMap term parking. An area designated for vehicle parking.-->
-    <string name="osm_parking">Parking</string>
     <!-- OpenStreetMap amenity=parking_entrance. The entrance to an underground or multi-storey car park. -->
     <string name="osm_parking_entrance">Parking Entrance</string>
     <!-- OpenStreetMap amenity=bench. A seat for public use. -->
@@ -1759,8 +1703,6 @@ Please continue to report any problems, however small, through “Contact suppor
     <string name="osm_waste_basket">Waste Basket</string>
     <!-- OpenStreetMap amenity=shower. A facility for washing under running water. -->
     <string name="osm_shower">Shower</string>
-    <!-- OpenStreetMap term bicycle_parking. A place to park or lock bicycles.-->
-    <string name="osm_bicycle_parking">Bicycle Parking</string>
     <!-- OpenStreetMap amenity=cafe. An establishment serving coffee and light meals. -->
     <string name="osm_cafe">Cafe</string>
     <!-- OpenStreetMap amenity=restaurant. A place where meals are served to customers. -->
@@ -1775,22 +1717,16 @@ Please continue to report any problems, however small, through “Contact suppor
     <string name="osm_atm">ATM</string>
     <!-- OpenStreetMap highway=bus_stop. A designated place where buses stop to pick up passengers. -->
     <string name="osm_bus_stop">Bus Stop</string>
-    <!-- OpenStreetMap term recycling. A point for depositing recyclable materials.-->
-    <string name="osm_recycling">Recycling</string>
     <!-- OpenStreetMap amenity=fountain. A decorative or historic fountain. Not for drinking: that is osm_water_fountain. -->
     <string name="osm_fountain">Fountain</string>
     <!-- OpenStreetMap amenity=place_of_worship. A building used for religious activities. -->
     <string name="osm_place_of_worship">Place Of Worship</string>
-    <!-- OpenStreetMap term drinking_water. A tap or point providing potable water.-->
-    <string name="osm_drinking_water">Drinking Water</string>
     <!-- OpenStreetMap amenity=car_wash. A facility for washing vehicles. -->
     <string name="osm_car_wash">Car Wash</string>
     <!-- OpenStreetMap amenity=vending_machine. A machine that sells food, drinks, tickets or other goods. -->
     <string name="osm_vending_machine">Vending Machine</string>
     <!-- OpenStreetMap leisure=playground. An outdoor play area for children. -->
     <string name="osm_playground">Playground</string>
-    <!-- OpenStreetMap term pitch. A marked sports field or playing area.-->
-    <string name="osm_pitch">Pitch</string>
     <!-- OpenStreetMap leisure=swimming_pool. A facility for swimming, indoor or outdoor. -->
     <string name="osm_swimming_pool">Swimming Pool</string>
     <!-- OpenStreetMap leisure=garden. A planted area for ornament or cultivation. -->
@@ -1799,8 +1735,6 @@ Please continue to report any problems, however small, through “Contact suppor
     <string name="osm_park">Park</string>
     <!-- OpenStreetMap leisure=picnic_table. A table provided for outdoor dining. -->
     <string name="osm_picnic_table">Picnic Table</string>
-    <!-- OpenStreetMap term picnic_site. A site designated for picnics and outdoor eating.-->
-    <string name="osm_picnic_site">Picnic Site</string>
     <!-- OpenStreetMap tourism=information. Information for visitors of an unknown kind: a sign, a board, a map or an office. -->
     <string name="osm_information">Information</string>
     <!-- OpenStreetMap emergency=fire_extinguisher. A device to put out small fires. -->
@@ -3276,56 +3210,10 @@ Please continue to report any problems, however small, through “Contact suppor
     <string name="tour_continue_button">Continue</string>
     <!-- Tutorial dialog continue button hint. This is always preceded by "Double tap to " -->
     <string name="tour_continue_hint">close the popup and continue the tutorial</string>
-    <!-- Spoken response listing all available commands -->
-    <string name="voice_cmd_help_response">Available voice commands: </string>
-    <!-- Text shown on screen and spoken when the microphone is turned on -->
-    <string name="voice_cmd_listening">Listening…</string>
-    <!-- Spoken response when the user's speech wasn't understood. -->
-    <string name="voice_cmd_not_recognized">I'm sorry, I can't find the command %1$s. The voice command, %2$s, will list available commands.</string>
-    <!-- Voice command to list saved routes -->
-    <string name="voice_cmd_list_routes">List routes</string>
     <!-- Text read out before list of saved routes -->
     <string name="voice_cmd_routes_list">Available routes are,</string>
-    <!-- Voice command to list saved markers -->
-    <string name="voice_cmd_list_markers">List markers</string>
     <!-- Text read out before list of saved markers -->
     <string name="voice_cmd_markers_list">Available markers are,</string>
-    <!-- Spoken when there are no saved routes -->
-    <string name="voice_cmd_no_routes">You have no saved routes</string>
-    <!-- Spoken when there are no saved markers -->
-    <string name="voice_cmd_no_markers">You have no saved markers</string>
-    <!-- Spoken when a named route could not be found. %s = the name spoken by the user -->
-    <string name="voice_cmd_route_not_found">Route not found: %1$s</string>
-    <!-- Spoken when a route is being started. %s = the route name -->
-    <string name="voice_cmd_starting_route">Starting route %1$s</string>
-    <!-- Command to start a route. %s = the route name -->
-    <string name="voice_cmd_start_route">Start route %1$s</string>
-    <!-- Command to start an audio beacon at a marker. %s = the marker name -->
-    <string name="voice_cmd_start_beacon_at_marker_with_name">Start audio beacon at %1$s</string>
-    <!-- Spoken when an audio beacon is being started. %s = the marker name -->
-    <string name="voice_cmd_starting_beacon_at_marker">Starting audio beacon at %1$s</string>
-    <!-- Spoken when a named marker could not be found. %s = the name spoken by the user -->
-    <string name="voice_cmd_marker_not_found">Marker not found: %1$s</string>
-    <!-- Spoken text to explain dynamic routes and markers -->
-    <string name="voice_cmd_explain_dynamic_markers">You can also start routes and markers by name, for example.</string>
-    <!-- Spoken responses when there are errors in the speech recognition  -->
-    <string name="voice_cmd_speech_recognition_error_network_timeout">Speech recognition network timeout error.</string>
-    <string name="voice_cmd_speech_recognition_error_network">Speech recognition network error.</string>
-    <string name="voice_cmd_speech_recognition_error_audio">Speech recognition error recording the audio.</string>
-    <string name="voice_cmd_speech_recognition_error_server">Speech recognition server error.</string>
-    <string name="voice_cmd_speech_recognition_error_client">Speech recognition client error.</string>
-    <string name="voice_cmd_speech_recognition_error_speech_timeout">Listening for speech timed out. Listening has stopped. Please try again.</string>
-    <string name="voice_cmd_speech_recognition_not_match">No speech was heard. Listening has stopped. Please try again.</string>
-    <string name="voice_cmd_speech_recognition_busy">Speech recognition busy error.</string>
-    <string name="voice_cmd_speech_recognition_error_permissions">The app does not have permission to use speech recognition.</string>
-    <string name="voice_cmd_speech_recognition_error_too_many_requests">Speech recognition too many requests error.</string>
-    <string name="voice_cmd_speech_recognition_error_server_disconnected">Speech recognition server disconnected error.</string>
-    <string name="voice_cmd_speech_recognition_error_language_not_supported">The current language is not supported by Android for speech recognition.</string>
-    <string name="voice_cmd_speech_recognition_error_language_unavailable">This language is supported, but its speech data has not been downloaded to this phone yet.</string>
-    <string name="voice_cmd_speech_recognition_error_cannot_check_support">Speech recognition support check error.</string>
-    <string name="voice_cmd_speech_recognition_error_cannot_listen_to_download_events">Speech recognition download listen error.</string>
-    <string name="voice_cmd_speech_recognition_error_unknown">Speech recognition unknown error.</string>
-    <string name="voice_cmd_speech_recognition_error_unsupported">Speech recognition is not supported on this phone.</string>
     <!-- Relative directions using clock face notation, %s is time in hours e.g. at 3 o'clock -->
     <string name="relative_clock_direction">at %1$s o'clock</string>
     <!-- A clock position, substituted into relative_clock_direction as %1$s. Leave it as the digit unless your language's speech synthesiser misreads the digit in that sentence, e.g. where the position must be an ordinal in a grammatical case (Polish "na godzinie dziewiątej", not "dziewięciu"). Then write the word that fits your relative_clock_direction -->

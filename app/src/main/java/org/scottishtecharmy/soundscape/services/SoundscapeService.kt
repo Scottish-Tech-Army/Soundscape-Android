@@ -110,11 +110,7 @@ import org.scottishtecharmy.soundscape.resources.notification_text
 import org.scottishtecharmy.soundscape.resources.preview_go_title
 import org.scottishtecharmy.soundscape.resources.service_still_running
 import org.scottishtecharmy.soundscape.resources.voice_cmd_markers_list
-import org.scottishtecharmy.soundscape.resources.voice_cmd_no_markers
-import org.scottishtecharmy.soundscape.resources.voice_cmd_no_routes
 import org.scottishtecharmy.soundscape.resources.voice_cmd_routes_list
-import org.scottishtecharmy.soundscape.resources.voice_cmd_starting_beacon_at_marker
-import org.scottishtecharmy.soundscape.resources.voice_cmd_starting_route
 import org.scottishtecharmy.soundscape.screens.home.data.LocationDescription
 import org.scottishtecharmy.soundscape.services.SoundscapeService.Companion.TICKER_PERIOD_SECONDS
 import org.scottishtecharmy.soundscape.services.mediacontrol.AudioMenu
