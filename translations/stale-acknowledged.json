@@ -1,7 +1,6 @@
 {
  "ar": {
   "beacon_settings_style_description": "a5a039ea45e5",
-  "callouts_mobility_description": "3a88353a4e78",
   "directions_ahead_road": "7669f09978d8",
   "directions_going_under_railway": "a3b326cd2c7e",
   "directions_going_under_railway_generic": "1e3e45540d2e",
@@ -46,7 +45,6 @@
  "bg": {
   "advanced_markers_and_routes_clear_all_alert_message": "fb738568e46f",
   "beacon_settings_style_description": "a5a039ea45e5",
-  "callouts_mobility_description": "3a88353a4e78",
   "directions_ahead_road": "7669f09978d8",
   "directions_going_under_railway": "a3b326cd2c7e",
   "directions_going_under_railway_generic": "1e3e45540d2e",
@@ -91,7 +89,6 @@
  },
  "bn": {
   "beacon_settings_style_description": "a5a039ea45e5",
-  "callouts_mobility_description": "3a88353a4e78",
   "directions_going_under_railway": "a3b326cd2c7e",
   "directions_going_under_railway_generic": "1e3e45540d2e",
   "faq_background_battery_impact_question": "3906dd7facda",
@@ -130,7 +127,6 @@
  "ca": {
   "advanced_markers_and_routes_clear_all_alert_message": "fb738568e46f",
   "beacon_settings_style_description": "a5a039ea45e5",
-  "callouts_mobility_description": "3a88353a4e78",
   "directions_ahead_road": "7669f09978d8",
   "directions_going_under_railway": "a3b326cd2c7e",
   "directions_going_under_railway_generic": "1e3e45540d2e",
@@ -175,7 +171,6 @@
  "cs": {
   "advanced_markers_and_routes_clear_all_alert_message": "fb738568e46f",
   "beacon_settings_style_description": "a5a039ea45e5",
-  "callouts_mobility_description": "3a88353a4e78",
   "directions_ahead_road": "7669f09978d8",
   "directions_going_under_railway": "a3b326cd2c7e",
   "directions_going_under_railway_generic": "1e3e45540d2e",
@@ -221,7 +216,6 @@
  },
  "da": {
   "advanced_markers_and_routes_clear_all_alert_message": "fb738568e46f",
-  "callouts_mobility_description": "3a88353a4e78",
   "directions_ahead_road": "7669f09978d8",
   "faq_background_battery_impact_question": "3906dd7facda",
   "faq_controlling_what_you_hear_answer": "449eb0d42df9",
@@ -259,7 +253,6 @@
  },
  "de": {
   "advanced_markers_and_routes_clear_all_alert_message": "fb738568e46f",
-  "callouts_mobility_description": "3a88353a4e78",
   "directions_ahead_road": "7669f09978d8",
   "directions_crossing_railway_generic": "06c6595ad265",
   "directions_crossing_waterway": "794dccf05d48",
@@ -299,7 +292,6 @@
  "el": {
   "advanced_markers_and_routes_clear_all_alert_message": "fb738568e46f",
   "beacon_settings_style_description": "a5a039ea45e5",
-  "callouts_mobility_description": "3a88353a4e78",
   "directions_ahead_road": "7669f09978d8",
   "directions_going_under_railway": "a3b326cd2c7e",
   "directions_going_under_railway_generic": "1e3e45540d2e",
@@ -337,7 +329,6 @@
   "universal_links_marker_share_message": "c2c264c1f073"
  },
  "en-rGB": {
-  "callouts_mobility_description": "3a88353a4e78",
   "directions_ahead_road": "7669f09978d8",
   "faq_background_battery_impact_answer": "8ebaf0756398",
   "faq_background_battery_impact_question": "3906dd7facda",
@@ -386,7 +377,6 @@
   "universal_links_marker_share_message": "c2c264c1f073"
  },
  "es": {
-  "callouts_mobility_description": "3a88353a4e78",
   "directions_ahead_road": "7669f09978d8",
   "directions_going_under_railway_generic": "1e3e45540d2e",
   "faq_background_battery_impact_answer": "8ebaf0756398",
@@ -442,7 +432,6 @@
  "et": {
   "advanced_markers_and_routes_clear_all_alert_message": "fb738568e46f",
   "beacon_settings_style_description": "a5a039ea45e5",
-  "callouts_mobility_description": "3a88353a4e78",
   "directions_ahead_road": "7669f09978d8",
   "directions_going_under_railway": "a3b326cd2c7e",
   "directions_going_under_railway_generic": "1e3e45540d2e",
@@ -481,7 +470,6 @@
  "fa": {
   "advanced_markers_and_routes_clear_all_alert_message": "fb738568e46f",
   "beacon_settings_style_description": "a5a039ea45e5",
-  "callouts_mobility_description": "3a88353a4e78",
   "directions_ahead_road": "7669f09978d8",
   "directions_going_under_railway": "a3b326cd2c7e",
   "directions_going_under_railway_generic": "1e3e45540d2e",
@@ -531,7 +519,6 @@
  },
  "fi": {
   "beacon_settings_style_description": "a5a039ea45e5",
-  "callouts_mobility_description": "3a88353a4e78",
   "directions_ahead_road": "7669f09978d8",
   "directions_crossing_railway_generic": "06c6595ad265",
   "directions_crossing_waterway": "794dccf05d48",
@@ -616,7 +603,6 @@
   "universal_links_marker_share_message": "c2c264c1f073"
  },
  "fr-rCA": {
-  "callouts_mobility_description": "3a88353a4e78",
   "directions_ahead_road": "7669f09978d8",
   "directions_going_under_railway": "a3b326cd2c7e",
   "directions_going_under_railway_generic": "1e3e45540d2e",
@@ -654,7 +640,6 @@
  },
  "ha": {
   "beacon_settings_style_description": "a5a039ea45e5",
-  "callouts_mobility_description": "3a88353a4e78",
   "directions_ahead_road": "7669f09978d8",
   "directions_going_under_railway": "a3b326cd2c7e",
   "directions_going_under_railway_generic": "1e3e45540d2e",
@@ -696,7 +681,6 @@
  },
  "hi": {
   "beacon_settings_style_description": "a5a039ea45e5",
-  "callouts_mobility_description": "3a88353a4e78",
   "directions_going_under_railway": "a3b326cd2c7e",
   "directions_going_under_railway_generic": "1e3e45540d2e",
   "faq_background_battery_impact_question": "3906dd7facda",
@@ -757,7 +741,6 @@
  },
  "hr": {
   "beacon_settings_style_description": "a5a039ea45e5",
-  "callouts_mobility_description": "3a88353a4e78",
   "directions_ahead_road": "7669f09978d8",
   "directions_going_under_railway": "a3b326cd2c7e",
   "directions_going_under_railway_generic": "1e3e45540d2e",
@@ -800,7 +783,6 @@
  "hu": {
   "advanced_markers_and_routes_clear_all_alert_message": "fb738568e46f",
   "beacon_settings_style_description": "a5a039ea45e5",
-  "callouts_mobility_description": "3a88353a4e78",
   "directions_ahead_road": "7669f09978d8",
   "directions_going_under_railway": "a3b326cd2c7e",
   "directions_going_under_railway_generic": "1e3e45540d2e",
@@ -885,7 +867,6 @@
  "is": {
   "advanced_markers_and_routes_clear_all_alert_message": "fb738568e46f",
   "beacon_settings_style_description": "a5a039ea45e5",
-  "callouts_mobility_description": "3a88353a4e78",
   "directions_ahead_road": "7669f09978d8",
   "directions_crossing_railway_generic": "06c6595ad265",
   "directions_crossing_waterway": "794dccf05d48",
@@ -931,7 +912,6 @@
  },
  "it": {
   "advanced_markers_and_routes_clear_all_alert_message": "fb738568e46f",
-  "callouts_mobility_description": "3a88353a4e78",
   "directions_ahead_road": "7669f09978d8",
   "directions_going_under_railway": "a3b326cd2c7e",
   "directions_going_under_railway_generic": "1e3e45540d2e",
@@ -974,7 +954,6 @@
  "ja": {
   "advanced_markers_and_routes_clear_all_alert_message": "fb738568e46f",
   "beacon_settings_style_description": "a5a039ea45e5",
-  "callouts_mobility_description": "3a88353a4e78",
   "directions_going_under_railway": "a3b326cd2c7e",
   "directions_going_under_railway_generic": "1e3e45540d2e",
   "faq_background_battery_impact_question": "3906dd7facda",
@@ -1012,14 +991,11 @@
   "tour_continue_hint": "b987060e7600",
   "tour_markers_and_routes": "b70e8feb3e4c",
   "tour_welcome": "666a4a282e29",
-  "universal_links_marker_share_message": "c2c264c1f073",
-  "voice_cmd_no_markers": "fea7206cacb4",
-  "voice_cmd_no_routes": "07577e54c674"
+  "universal_links_marker_share_message": "c2c264c1f073"
  },
  "ko": {
   "advanced_markers_and_routes_clear_all_alert_message": "fb738568e46f",
   "beacon_settings_style_description": "a5a039ea45e5",
-  "callouts_mobility_description": "3a88353a4e78",
   "directions_going_under_railway": "a3b326cd2c7e",
   "directions_going_under_railway_generic": "1e3e45540d2e",
   "faq_background_battery_impact_question": "3906dd7facda",
@@ -1053,16 +1029,13 @@
   "tour_markers_and_routes": "b70e8feb3e4c",
   "tour_select_place": "1c22aa155fdc",
   "tour_welcome": "666a4a282e29",
-  "universal_links_marker_share_message": "c2c264c1f073",
-  "voice_cmd_no_markers": "fea7206cacb4",
-  "voice_cmd_no_routes": "07577e54c674"
+  "universal_links_marker_share_message": "c2c264c1f073"
  },
  "lt": {
   "osm_e_cigarette": "1f8ca80b93d2"
  },
  "mr": {
   "beacon_settings_style_description": "a5a039ea45e5",
-  "callouts_mobility_description": "3a88353a4e78",
   "directions_going_under_railway": "a3b326cd2c7e",
   "directions_going_under_railway_generic": "1e3e45540d2e",
   "faq_background_battery_impact_question": "3906dd7facda",
@@ -1104,7 +1077,6 @@
  },
  "nb": {
   "advanced_markers_and_routes_clear_all_alert_message": "fb738568e46f",
-  "callouts_mobility_description": "3a88353a4e78",
   "directions_ahead_road": "7669f09978d8",
   "faq_background_battery_impact_question": "3906dd7facda",
   "faq_controlling_what_you_hear_answer": "449eb0d42df9",
@@ -1149,7 +1121,6 @@
  "nl": {
   "advanced_markers_and_routes_clear_all_alert_message": "fb738568e46f",
   "beacon_settings_style_description": "a5a039ea45e5",
-  "callouts_mobility_description": "3a88353a4e78",
   "directions_ahead_road": "7669f09978d8",
   "directions_going_under_railway": "a3b326cd2c7e",
   "directions_going_under_railway_generic": "1e3e45540d2e",
@@ -1212,7 +1183,6 @@
  },
  "pl": {
   "beacon_settings_style_description": "a5a039ea45e5",
-  "callouts_mobility_description": "3a88353a4e78",
   "directions_ahead_road": "7669f09978d8",
   "directions_going_under_railway": "a3b326cd2c7e",
   "directions_going_under_railway_generic": "1e3e45540d2e",
@@ -1249,7 +1219,6 @@
  "pt": {
   "advanced_markers_and_routes_clear_all_alert_message": "fb738568e46f",
   "beacon_settings_style_description": "a5a039ea45e5",
-  "callouts_mobility_description": "3a88353a4e78",
   "directions_ahead_road": "7669f09978d8",
   "directions_going_under_railway_generic": "1e3e45540d2e",
   "faq_background_battery_impact_question": "3906dd7facda",
@@ -1306,7 +1275,6 @@
  "pt-rBR": {
   "advanced_markers_and_routes_clear_all_alert_message": "fb738568e46f",
   "beacon_settings_style_description": "a5a039ea45e5",
-  "callouts_mobility_description": "3a88353a4e78",
   "directions_ahead_road": "7669f09978d8",
   "directions_going_under_railway_generic": "1e3e45540d2e",
   "faq_background_battery_impact_question": "3906dd7facda",
@@ -1344,7 +1312,6 @@
   "universal_links_marker_share_message": "c2c264c1f073"
  },
  "ro": {
-  "callouts_mobility_description": "3a88353a4e78",
   "directions_ahead_road": "7669f09978d8",
   "directions_going_under_railway": "a3b326cd2c7e",
   "directions_going_under_railway_generic": "1e3e45540d2e",
@@ -1387,7 +1354,6 @@
  },
  "ru": {
   "beacon_settings_style_description": "a5a039ea45e5",
-  "callouts_mobility_description": "3a88353a4e78",
   "directions_ahead_road": "7669f09978d8",
   "directions_going_under_railway": "a3b326cd2c7e",
   "directions_going_under_railway_generic": "1e3e45540d2e",
@@ -1428,7 +1394,6 @@
  "sk": {
   "advanced_markers_and_routes_clear_all_alert_message": "fb738568e46f",
   "beacon_settings_style_description": "a5a039ea45e5",
-  "callouts_mobility_description": "3a88353a4e78",
   "directions_ahead_road": "7669f09978d8",
   "directions_going_under_railway": "a3b326cd2c7e",
   "faq_background_battery_impact_question": "3906dd7facda",
@@ -1474,7 +1439,6 @@
  "sl": {
   "advanced_markers_and_routes_clear_all_alert_message": "fb738568e46f",
   "beacon_settings_style_description": "a5a039ea45e5",
-  "callouts_mobility_description": "3a88353a4e78",
   "directions_ahead_road": "7669f09978d8",
   "directions_going_under_railway": "a3b326cd2c7e",
   "directions_going_under_railway_generic": "1e3e45540d2e",
@@ -1521,7 +1485,6 @@
  },
  "sr": {
   "beacon_settings_style_description": "a5a039ea45e5",
-  "callouts_mobility_description": "3a88353a4e78",
   "directions_ahead_road": "7669f09978d8",
   "directions_going_under_railway": "a3b326cd2c7e",
   "directions_going_under_railway_generic": "1e3e45540d2e",
@@ -1567,7 +1530,6 @@
  "sv": {
   "advanced_markers_and_routes_clear_all_alert_message": "fb738568e46f",
   "beacon_settings_style_description": "a5a039ea45e5",
-  "callouts_mobility_description": "3a88353a4e78",
   "directions_ahead_road": "7669f09978d8",
   "faq_background_battery_impact_question": "3906dd7facda",
   "faq_controlling_what_you_hear_answer": "449eb0d42df9",
@@ -1612,7 +1574,6 @@
  "sw": {
   "advanced_markers_and_routes_clear_all_alert_message": "fb738568e46f",
   "beacon_settings_style_description": "a5a039ea45e5",
-  "callouts_mobility_description": "3a88353a4e78",
   "directions_ahead_road": "7669f09978d8",
   "faq_background_battery_impact_question": "3906dd7facda",
   "faq_controlling_what_you_hear_answer": "449eb0d42df9",
@@ -1656,7 +1617,6 @@
  },
  "ta": {
   "beacon_settings_style_description": "a5a039ea45e5",
-  "callouts_mobility_description": "3a88353a4e78",
   "directions_going_under_railway": "a3b326cd2c7e",
   "directions_going_under_railway_generic": "1e3e45540d2e",
   "faq_background_battery_impact_question": "3906dd7facda",
@@ -1698,7 +1658,6 @@
  },
  "te": {
   "beacon_settings_style_description": "a5a039ea45e5",
-  "callouts_mobility_description": "3a88353a4e78",
   "directions_going_under_railway": "a3b326cd2c7e",
   "directions_going_under_railway_generic": "1e3e45540d2e",
   "faq_background_battery_impact_question": "3906dd7facda",
@@ -1749,7 +1708,6 @@
  "th": {
   "advanced_markers_and_routes_clear_all_alert_message": "fb738568e46f",
   "beacon_settings_style_description": "a5a039ea45e5",
-  "callouts_mobility_description": "3a88353a4e78",
   "directions_ahead_road": "7669f09978d8",
   "faq_background_battery_impact_question": "3906dd7facda",
   "faq_controlling_what_you_hear_answer": "449eb0d42df9",
@@ -1802,7 +1760,6 @@
  },
  "tr": {
   "beacon_settings_style_description": "a5a039ea45e5",
-  "callouts_mobility_description": "3a88353a4e78",
   "directions_ahead_road": "7669f09978d8",
   "directions_going_under_railway": "a3b326cd2c7e",
   "faq_background_battery_impact_question": "3906dd7facda",
@@ -1852,7 +1809,6 @@
  "uk": {
   "all_places_nearby_description": "472149d07f9d",
   "beacon_settings_style_description": "a5a039ea45e5",
-  "callouts_mobility_description": "3a88353a4e78",
   "directions_ahead_road": "7669f09978d8",
   "directions_going_under_railway": "a3b326cd2c7e",
   "directions_going_under_railway_generic": "1e3e45540d2e",
@@ -1906,7 +1862,6 @@
  },
  "ur": {
   "beacon_settings_style_description": "a5a039ea45e5",
-  "callouts_mobility_description": "3a88353a4e78",
   "directions_going_under_railway": "a3b326cd2c7e",
   "directions_going_under_railway_generic": "1e3e45540d2e",
   "faq_background_battery_impact_question": "3906dd7facda",
@@ -1958,7 +1913,6 @@
  "vi": {
   "all_places_nearby_description": "472149d07f9d",
   "beacon_settings_style_description": "a5a039ea45e5",
-  "callouts_mobility_description": "3a88353a4e78",
   "directions_ahead_road": "7669f09978d8",
   "faq_background_battery_impact_question": "3906dd7facda",
   "faq_controlling_what_you_hear_answer": "449eb0d42df9",
@@ -2008,7 +1962,6 @@
  "zh-rCN": {
   "all_places_nearby_description": "472149d07f9d",
   "beacon_settings_style_description": "a5a039ea45e5",
-  "callouts_mobility_description": "3a88353a4e78",
   "directions_ahead_road": "7669f09978d8",
   "directions_going_under_railway": "a3b326cd2c7e",
   "directions_going_under_railway_generic": "1e3e45540d2e",
