@@ -650,7 +650,7 @@ Prosimy o dalsze zgłaszanie wszelkich problemów, nawet najmniejszych, za pomoc
     <string name="osm_information_point">Punkt informacyjny</string>
     <string name="osm_wetland">Obszar podmokły</string>
     <string name="osm_mud">Błoto</string>
-    <string name="osm_access_point">Punkt dostępu</string>
+    <string name="osm_access_point">Ratunkowy punkt lokalizacyjny</string>
     <string name="osm_life_ring">Koło ratunkowe</string>
     <string name="osm_generic_info">Informacja ogólna</string>
     <string name="osm_turntable">Platforma obrotowa</string>
@@ -824,7 +824,7 @@ Prosimy o dalsze zgłaszanie wszelkich problemów, nawet najmniejszych, za pomoc
     <string name="osm_baby_goods">Sklep z artykułami dla niemowląt</string>
     <string name="osm_tea">Sklep z herbatą</string>
     <string name="osm_pasta">Sklep z makaronami</string>
-    <string name="osm_coffee">Kawiarnia</string>
+    <string name="osm_coffee">Sklep z kawą</string>
     <string name="osm_quango">Instytucja publiczna</string>
     <string name="osm_political_party">Partia polityczna</string>
     <string name="osm_association">Stowarzyszenie</string>
@@ -994,7 +994,7 @@ Prosimy o dalsze zgłaszanie wszelkich problemów, nawet najmniejszych, za pomoc
     <string name="osm_handball">Boisko do piłki ręcznej</string>
     <string name="osm_golf">Pole golfowe</string>
     <string name="osm_gaelic_games">Boisko do gier gaelickich</string>
-    <string name="osm_diving">Miejsce do nurkowania</string>
+    <string name="osm_diving">Miejsce do skoków do wody</string>
     <string name="osm_darts">Miejsce do gry w rzutki</string>
     <string name="osm_climbing_adventure">Park wspinaczkowy</string>
     <string name="osm_basketball">Boisko do koszykówki</string>

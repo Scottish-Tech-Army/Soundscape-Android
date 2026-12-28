@@ -462,3 +462,9 @@ Left for a person: `terms_of_use_message` lacks the English emphasis (asterisks)
 
 **2026-12-28 — findings of `scripts/check-translations.py`, no speaker involved.** Names that two different features shared, or that differed for the same English, compared with the names in OpenStreetMap's editor where it has them. All `unconfirmed`.
 - `osm_shed` «Abri» → «Cabanon»
+
+**2026-12-28 — serious faults found by a full review, no speaker involved.** The English comments of the map feature strings had been corrected since the review before. All `unconfirmed`.
+- `osm_diving` «Plongée» is underwater diving → «Plongeon»
+- `osm_dormitory` «Dortoir» is a room with many beds → «Résidence étudiante»
+- `osm_craft` «Boutique d'artisanat» sells finished handmade things, and was also the name of `osm_handicraft` → «Magasin de loisirs créatifs»
+- `osm_sun_protection` «Boutique de protection solaire» is heard as sun cream → «Installateur de stores et d'auvents»
