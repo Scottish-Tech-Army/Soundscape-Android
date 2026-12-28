@@ -82,21 +82,22 @@ Problem über eine Form gelöst werden, die mit dem Infinitiv funktioniert.
 - „**Audiobeacon stummschalten – doppeltippen**“
 - oder etwas anderes?
 
-### Q2 — „Fußweg nach Sackgasse“ *(Dead-end way description)*
+### Q2 — „Pfad Richtung Moor Road“ *(Path and dead-end descriptions, changed 2026-12-28)*
 
 **Wann man es hört:** beim Gehen, wenn man an einer Abzweigung vorbeikommt.
 Die App sagt, wohin der abzweigende Weg führt.
 
-**Auf Englisch:** „Path to Moor Road“, „Path to dead end“.
+**Auf Englisch:** „Path to Moor Road“, „Path to Moor Road via Tunnel“, „Path to dead end“.
 
-**Derzeit auf Deutsch:** „Fußweg nach Moor Road“, „Fußweg nach Sackgasse“.
+**Derzeit auf Deutsch:** „Pfad Richtung Moor Road“, „Pfad mit Tunnel Richtung
+Moor Road“, „Pfad, Sackgasse“.
 
-**Was uns unsicher macht:** „nach“ passt zu Orten („nach Berlin“), klingt vor
-einem Straßennamen oder vor „Sackgasse“ aber ungewohnt. Die App kann den
-Artikel des Straßennamens nicht kennen.
+**Was uns unsicher macht:** Vorher hieß es „Pfad nach Moor Road“ und „Pfad nach
+Sackgasse“, was falsch klang. Die App kann den Artikel des Straßennamens nicht
+kennen. Wir haben das selbst geändert; niemand mit Deutsch als Muttersprache
+hat es bisher geprüft.
 
-**Die Frage:** Wäre „Fußweg zur Sackgasse“ bzw. „Fußweg Richtung Moor Road“
-besser, oder etwas anderes?
+**Die Frage:** Klingt das beim Hören natürlich, oder würden Sie es anders sagen?
 
 ### Q3 — Die vier Detailstufen *(Four detail levels, renamed 2026-09-30)*
 

@@ -123,3 +123,5 @@ Held for a person: `confect_name_to` (reviewer: Candidate); `terms_of_use_messag
 Words made consistent: main menu «トップメニュー» (its label), phone «スマートフォン» or «端末» (not «電話»), "four directions" «4つの方向» (not «象限»). Also changed: `osm_jersey_barrier` «コンクリート防護柵», `osm_canadian_football`, and sports, pool and coffee shop names that differed for the same English. `confect_name_to` still says "from … to" and waits on Q2 (JA-G1).
 
 **2026-12-28 — "from path to" corrected, no speaker involved.** `confect_name_to` no longer read as a journey starting at the path (JA-G1, C10). Earlier notes that hold `confect_name_to` for a person are out of date; the question sheet now asks about the new wording.
+
+**2026-12-28 — 3 faults found by blind review (one agent read only the translation, another compared it with the English), no speaker involved.** `directions_cardinal_*_bound` «北方面» after a place name was heard as a destination ("for northern Milngavie") → «北行き», with a «、» before it in both `directions_transit_stop_*_bound` strings. `osm_entrance_named_with_destination` «（X から）» → «、X». `directions_at_junction_inline` ended on a bare «で» → «付近».
