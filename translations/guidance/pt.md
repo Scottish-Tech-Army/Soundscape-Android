@@ -125,3 +125,6 @@ Words made consistent: phone «telemóvel» (not «telefone»), holding the phon
 Left for a speaker: `beacon_styles_drop` «Queda» (Microsoft's, "a fall"): «Gota»? `terms_of_use_medical_safety_disclaimer` (Microsoft's) leaves out "or judgment" twice; legal text, for a person to decide.
 
 **2026-12-28 — motorway exits, no speaker involved.** `directions_junction_with_ref` and `directions_junction_with_ref_and_name` always follow a preposition, and had no article: «em Saída 12» → «A saída …», giving «na saída 12». Keep the capital «A»: the grammar code only joins a capitalised article to the preposition. AI choice, `unconfirmed`.
+
+**2026-12-28 — findings of `scripts/check-translations.py`, no speaker involved.** Names that two different features shared, or that differed for the same English, compared with the names in OpenStreetMap's editor where it has them. All `unconfirmed`.
+- `osm_fountain` «Fonte» → «Fonte decorativa»

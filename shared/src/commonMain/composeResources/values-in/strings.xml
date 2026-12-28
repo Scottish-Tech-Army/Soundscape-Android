@@ -182,7 +182,7 @@
     <string name="osm_doityourself">Toko DIY</string>
     <string name="osm_bathroom_furnishing">Toko Perlengkapan Kamar Mandi</string>
     <string name="osm_medical_supply">Toko Alat Kesehatan</string>
-    <string name="osm_variety_store">Toko Serba Ada</string>
+    <string name="osm_variety_store">Toko Serba Murah</string>
     <string name="osm_second_hand">Toko Barang Bekas</string>
     <string name="osm_charity">Toko Amal</string>
     <string name="osm_fashion">Toko Fesyen</string>
@@ -673,7 +673,7 @@ Silakan terus laporkan masalah apa pun, sekecil apa pun itu, melalui “Hubungi 
     <string name="osm_drugstore">Toko Obat</string>
     <string name="osm_shoes">Toko Sepatu</string>
     <string name="osm_leather">Toko Barang Kulit</string>
-    <string name="osm_general">Toko Serba Ada</string>
+    <string name="osm_general">Toko Kelontong</string>
     <string name="osm_seafood">Toko Makanan Laut</string>
     <string name="osm_organic">Toko Organik</string>
     <string name="osm_greengrocer">Toko Sayur dan Buah</string>

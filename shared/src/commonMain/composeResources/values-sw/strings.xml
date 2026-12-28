@@ -11,7 +11,7 @@
     <string name="osm_water_tank">Tangi la Maji</string>
     <string name="osm_sty">Zizi la Nguruwe</string>
     <string name="osm_navigationaid">Kifaa cha Urambazaji</string>
-    <string name="osm_terminal">Kituo cha Usafiri</string>
+    <string name="osm_terminal">Jengo la Abiria la Uwanja wa Ndege</string>
     <string name="osm_water_tap">Bomba la Maji</string>
     <string name="osm_water_well">Kisima cha Maji</string>
     <string name="osm_petroleum_well">Kisima cha Mafuta</string>
@@ -410,7 +410,7 @@
     <string name="osm_pelota">Uwanja wa Pelota</string>
     <string name="osm_paragliding">Eneo la Kuruka kwa Parasela</string>
     <string name="osm_parachuting">Eneo la Kuruka kwa Parashuti</string>
-    <string name="osm_motocross">Uwanja wa Mbio za Motokrosi</string>
+    <string name="osm_motocross">Njia ya Motocross</string>
     <string name="osm_ice_skating">Uwanja wa Kuteleza kwenye Barafu</string>
     <string name="osm_horse_racing">Uwanja wa Mbio za Farasi</string>
     <string name="osm_dog_racing">Uwanja wa Mbio za Mbwa</string>
@@ -1141,7 +1141,7 @@ Tafadhali endelea kuripoti tatizo lolote, hata liwe dogo kiasi gani, kupitia “
     <string name="osm_pitch_badminton">Uwanja wa Badminton</string>
     <string name="osm_pitch_handball">Uwanja wa Mpira wa Mikono</string>
     <string name="osm_pitch_boules">Uwanja wa Boules</string>
-    <string name="osm_pitch_athletics">Njia ya Riadha</string>
+    <string name="osm_pitch_athletics">Uwanja wa Riadha</string>
     <string name="osm_pitch_running">Njia ya Kukimbia</string>
     <string name="osm_pitch_cycling">Njia ya Mashindano ya Baiskeli</string>
     <string name="osm_pitch_motocross">Njia ya Motocross</string>

@@ -442,9 +442,9 @@
     <string name="osm_pitch_equestrian">میدان سوارکاری</string>
     <string name="osm_pitch_table_tennis">میز پینگ‌پنگ</string>
     <string name="osm_pitch_chess">صفحهٔ شطرنج فضای باز</string>
-    <string name="osm_pitch_swimming">محل شنا</string>
+    <string name="osm_pitch_swimming">منطقهٔ شنا</string>
     <string name="osm_pitch_fitness">محوطهٔ ورزش در فضای باز</string>
-    <string name="osm_pitch_climbing">محوطهٔ صخره‌نوردی</string>
+    <string name="osm_pitch_climbing">محل صخره‌نوردی</string>
     <string name="osm_pitch_yoga">محوطهٔ یوگا</string>
     <string name="osm_pitch_gymnastics">محوطهٔ ژیمناستیک</string>
     <string name="osm_pitch_free_flying">محل پاراگلایدر</string>
@@ -1018,7 +1018,7 @@
     <string name="osm_charity">فروشگاه خیریه</string>
     <string name="osm_fashion">فروشگاه مد</string>
     <string name="osm_fabric">فروشگاه پارچه</string>
-    <string name="osm_clothes">فروشگاه پوشاک</string>
+    <string name="osm_clothes">فروشگاه لباس</string>
     <string name="osm_butcher">قصابی</string>
     <string name="osm_water_utility">شرکت تأمین آب</string>
     <string name="osm_realtor">مشاور املاک</string>
@@ -1137,7 +1137,7 @@
     <string name="osm_telescope">تلسکوپ</string>
     <string name="osm_pier">اسکله</string>
     <string name="osm_observatory">رصدخانه</string>
-    <string name="osm_reservoir">مخزن آب</string>
+    <string name="osm_reservoir">دریاچهٔ سد</string>
     <string name="osm_monument">بنای یادبود</string>
     <string name="osm_battlefield">محل نبرد (تاریخی)</string>
     <string name="osm_planetarium">آسمان‌نما</string>

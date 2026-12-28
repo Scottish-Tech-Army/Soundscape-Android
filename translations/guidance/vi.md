@@ -93,3 +93,7 @@ Most serious fixed:
 - `osm_observatory` «Đài quan sát» is a lookout → «Đài thiên văn»; `osm_escape_game` read as an emergency exit → «Phòng trò chơi thoát hiểm»; `osm_tax` read as the government tax office → «Văn phòng tư vấn thuế»; `osm_boatyard` was a shipyard → «Xưởng đóng và sửa thuyền».
 
 Words made consistent: `menu_manage_callouts` is now «Quản lý thông báo âm thanh» (was «thông báo thoại»), also in the help; «điểm dừng xe buýt», «màn hình chính», «ki-lô-mét», Wi-Fi, and sentence case in four labels. Also changed: `osm_assembly_point`, `osm_access_point`, `osm_pylon`, `osm_water`, `osm_fuel`, `osm_netball`, `osm_golf_course`, and motocross, climbing and paragliding names that differed for the same English. VI-G1 («rẽ trái/phải») still waits on Q1.
+
+**2026-12-28 — findings of `scripts/check-translations.py`, no speaker involved.** Names that two different features shared, or that differed for the same English, compared with the names in OpenStreetMap's editor where it has them. All `unconfirmed`.
+- `osm_music` «Cửa hàng nhạc cụ» → «Cửa hàng băng đĩa nhạc»
+- `osm_lifeguard_base` «Trạm cứu hộ» → «Trạm nhân viên cứu hộ»

@@ -99,3 +99,8 @@ Most serious fixed:
 Also changed: `osm_garage` «Banda la Kuegesha Gari» («Karakana» is a workshop), `osm_apartments` «Jengo la Fleti», `osm_tax` «Ofisi ya Ushauri wa Kodi» (an adviser, not the authority), `osm_rc_car` «Magari ya Rimoti», `osm_kiosk` «Kioski» (a hut is «Kibanda»), stadium and running track split from sports field and raceway, `ios_permission_motion` «unaoelekea», `tour_finish`. Sports made consistent: rugby «Raga», volleyball «Mpira wa Wavu», chess «Sataranji».
 
 Left for a speaker: `menu_media_controls` «Vidhibiti vya Sauti» reads as volume or voice controls, while the help says «vitufe vya midia». «Vidhibiti vya Midia» is a candidate; every label and help page that quotes it would have to change together.
+
+**2026-12-28 — findings of `scripts/check-translations.py`, no speaker involved.** Names that two different features shared, or that differed for the same English, compared with the names in OpenStreetMap's editor where it has them. All `unconfirmed`.
+- `osm_terminal` «Kituo cha Usafiri» → «Jengo la Abiria la Uwanja wa Ndege»
+- `osm_motocross` «Uwanja wa Mbio za Motokrosi» → «Njia ya Motocross»
+- `osm_pitch_athletics` «Njia ya Riadha» → «Uwanja wa Riadha»

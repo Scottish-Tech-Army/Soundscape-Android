@@ -833,7 +833,7 @@
     <string name="osm_pitch_climbing">ਚੜ੍ਹਾਈ ਖੇਤਰ</string>
     <string name="osm_pitch_yoga">ਯੋਗਾ ਖੇਤਰ</string>
     <string name="osm_pitch_gymnastics">ਜਿਮਨਾਸਟਿਕਸ ਖੇਤਰ</string>
-    <string name="osm_pitch_free_flying">ਪੈਰਾਗਲਾਈਡਿੰਗ ਥਾਂ</string>
+    <string name="osm_pitch_free_flying">ਪੈਰਾਗਲਾਈਡਿੰਗ ਦੀ ਥਾਂ</string>
     <string name="osm_picnic_area">ਪਿਕਨਿਕ ਖੇਤਰ</string>
     <string name="osm_main_entrance">ਮੁੱਖ ਦਰਵਾਜ਼ਾ</string>
     <string name="osm_entrance_named_with_destination">%3$s ਤੋਂ %1$s %2$s</string>
@@ -926,7 +926,7 @@
     <string name="osm_rune_stone">ਰੂਨ ਪੱਥਰ</string>
     <string name="osm_milestone">ਮੀਲ ਪੱਥਰ</string>
     <string name="osm_lifeguard_platform">ਲਾਈਫ਼ਗਾਰਡ ਮੰਚ</string>
-    <string name="osm_water_tank">ਪਾਣੀ ਦੀ ਟੈਂਕੀ</string>
+    <string name="osm_water_tank">ਅੱਗ ਬੁਝਾਊ ਪਾਣੀ ਦੀ ਟੈਂਕੀ</string>
     <string name="osm_sty">ਸੂਰਾਂ ਦਾ ਵਾੜਾ</string>
     <string name="osm_navigationaid">ਨੇਵੀਗੇਸ਼ਨ ਸਹਾਇਕ</string>
     <string name="osm_terminal">ਟਰਮੀਨਲ</string>
@@ -1516,7 +1516,7 @@
     <string name="osm_windmill">ਪੌਣ ਚੱਕੀ</string>
     <string name="osm_watermill">ਪਣ ਚੱਕੀ</string>
     <string name="osm_communications_tower">ਸੰਚਾਰ ਟਾਵਰ</string>
-    <string name="osm_swimming_area">ਤੈਰਾਕੀ ਖੇਤਰ</string>
+    <string name="osm_swimming_area">ਤੈਰਾਕੀ ਵਾਲੀ ਥਾਂ</string>
     <string name="osm_slipway">ਕਿਸ਼ਤੀ ਰੈਂਪ</string>
     <string name="osm_nature_reserve">ਕੁਦਰਤੀ ਰੱਖ</string>
     <string name="osm_marina">ਮਰੀਨਾ</string>

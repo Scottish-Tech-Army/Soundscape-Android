@@ -611,7 +611,7 @@ Te rugăm să continui să ne raportezi orice problemă, oricât de mică, prin 
     <string name="osm_pitch_climbing">Zonă de escaladă</string>
     <string name="osm_pitch_yoga">Zonă de yoga</string>
     <string name="osm_pitch_gymnastics">Zonă de gimnastică</string>
-    <string name="osm_pitch_free_flying">Loc de parapantă</string>
+    <string name="osm_pitch_free_flying">Zonă de parapantă</string>
     <string name="osm_picnic_area">Zonă de picnic</string>
     <string name="osm_main_entrance">intrare principală</string>
     <string name="osm_entrance_named_with_destination">%1$s %2$s dinspre %3$s</string>
@@ -1056,7 +1056,7 @@ Te rugăm să continui să ne raportezi orice problemă, oricât de mică, prin 
     <string name="osm_clothes">Magazin de îmbrăcăminte</string>
     <string name="osm_butcher">Măcelărie</string>
     <string name="osm_water_utility">Companie de apă</string>
-    <string name="osm_realtor">Agent imobiliar</string>
+    <string name="osm_realtor">Agenție imobiliară</string>
     <string name="osm_company">Companie</string>
     <string name="osm_accountant">Contabil</string>
     <string name="osm_bunker_silo">Siloz buncăr</string>

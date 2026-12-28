@@ -114,7 +114,7 @@
     <string name="osm_funeral_directors">Pohřební služba</string>
     <string name="osm_dry_cleaning">Čistírna</string>
     <string name="osm_copyshop">Kopírovací centrum</string>
-    <string name="osm_chalet">Horská chata</string>
+    <string name="osm_chalet">Prázdninová chata</string>
     <string name="osm_apartment">Byt</string>
     <string name="osm_water_ski">Vodní lyžování</string>
     <string name="osm_water_polo">Vodní pólo</string>
@@ -1380,7 +1380,7 @@
     <string name="offline_maps_free_space">Volné místo: %1$s</string>
     <string name="offline_maps_storage">Mapy se ukládají do %1$s, kde je volné místo %2$s</string>
     <string name="offline_maps_already_downloaded">Již stažené mapy</string>
-    <string name="offline_maps_extract_damaged">Poškozeno – smazat a stáhnout znovu</string>
+    <string name="offline_maps_extract_damaged">Poškozeno – odstranit a stáhnout znovu</string>
     <string name="offline_maps_extract_outdated">Aktualizujte tuto mapu, abyste mohli používat nové funkce Soundscape.</string>
     <string name="offline_maps_nearby">Offline mapy v okolí</string>
     <string name="offline_maps_loading_manifest">Načítání seznamu offline map</string>
@@ -1395,7 +1395,7 @@
     <string name="offline_maps_export_failed">Kopii se nepodařilo uložit. Zkontrolujte, zda je v místě, kam ji ukládáte, dost volného místa.</string>
     <string name="offline_map_details_share">Sdílet offline mapu</string>
     <string name="offline_map_details_save_copy">Uložit kopii (%1$s)</string>
-    <string name="offline_map_details_delete">Smazat offline mapu</string>
+    <string name="offline_map_details_delete">Odstranit offline mapu</string>
     <string name="offline_map_details_download">Stáhnout offline mapu</string>
     <string name="offline_map_details_created">Datum vytvoření mapy: %1$s</string>
     <string name="offline_map_details_size_on_phone">Velikost v telefonu: %1$s</string>
@@ -1429,7 +1429,7 @@
     <string name="advanced_markers_and_routes_export">Export</string>
     <string name="markers_and_routes_import_success">Import značek a tras byl dokončen.</string>
     <string name="markers_and_routes_import_failure">Import značek a tras se nezdařil.</string>
-    <string name="advanced_markers_and_routes_clear_all_button">Smazat všechny značky a trasy</string>
+    <string name="advanced_markers_and_routes_clear_all_button">Odstranit všechny značky a trasy</string>
     <string name="advanced_markers_and_routes_clear_all_alert_message">Smazání všech značek a tras nelze vrátit zpět. Chcete pokračovat?</string>
     <string name="menu_advanced_markers_and_routes_clear_all_success">Značky a trasy byly smazány</string>
     <string name="location_item_selected">Vybráno</string>

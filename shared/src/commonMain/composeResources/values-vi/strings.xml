@@ -1184,7 +1184,7 @@ Vui lòng tiếp tục báo cáo bất kỳ vấn đề nào bạn gặp phải,
     <string name="osm_vacant">Mặt bằng bỏ trống</string>
     <string name="osm_lottery">Đại lý vé số</string>
     <string name="osm_trophy">Cửa hàng cúp và huy chương</string>
-    <string name="osm_music">Cửa hàng nhạc cụ</string>
+    <string name="osm_music">Cửa hàng băng đĩa nhạc</string>
     <string name="osm_games">Cửa hàng trò chơi</string>
     <string name="osm_tyres">Cửa hàng lốp xe</string>
     <string name="osm_sports">Cửa hàng thể thao</string>
@@ -1213,7 +1213,7 @@ Vui lòng tiếp tục báo cáo bất kỳ vấn đề nào bạn gặp phải,
     <string name="osm_accountant">Kế toán viên</string>
     <string name="osm_bunker_silo">Silo chứa</string>
     <string name="osm_hackerspace">Không gian công nghệ sáng tạo</string>
-    <string name="osm_lifeguard_base">Trạm cứu hộ</string>
+    <string name="osm_lifeguard_base">Trạm nhân viên cứu hộ</string>
     <string name="osm_roofer">Thợ lợp mái</string>
     <string name="osm_rigger">Thợ dựng giàn</string>
     <string name="osm_parquet_layer">Thợ lát sàn gỗ</string>

@@ -116,3 +116,6 @@ Words made consistent: «domači zaslon», service roads «dovozne ceste», «ko
 Left for a speaker:
 - `osm_path` «Pot» is also the word for Routes. Would «Steza» be clearer for an unnamed path?
 - «Pred vami Glavna ulica»: natural by ear?
+
+**2026-12-28 — findings of `scripts/check-translations.py`, no speaker involved.** Names that two different features shared, or that differed for the same English, compared with the names in OpenStreetMap's editor where it has them. All `unconfirmed`.
+- `osm_newsagent` «Trafika» → «Prodajalna časopisov»

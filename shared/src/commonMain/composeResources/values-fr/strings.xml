@@ -681,7 +681,7 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="osm_optical_telegraph">Télégraphe optique</string>
     <string name="osm_cannon">Canon</string>
     <string name="osm_boundary_stone">Borne frontière</string>
-    <string name="osm_shed">Abri</string>
+    <string name="osm_shed">Cabanon</string>
     <string name="osm_traffic_cones">Cônes de signalisation</string>
     <string name="osm_firepit">Foyer extérieur</string>
     <string name="osm_stone">Pierre</string>

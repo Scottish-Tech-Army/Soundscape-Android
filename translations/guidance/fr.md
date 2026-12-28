@@ -459,3 +459,6 @@ Also changed the same day:
 Also changed: `menu_manage_locale`, `settings_voice_command_listening_prompt_description`, `osm_running` «Piste de course à pied», `osm_water` «Plan d'eau», `osm_block` «Bloc de béton», `osm_religion` «Lieu religieux», `osm_rc_car` «Piste de voitures radiocommandées», `osm_contact_line` «Caténaire», `osm_jersey_barrier` «Séparateur en béton», `osm_kiln` «Four à céramique», `osm_pylon` «Pylône électrique», `osm_multi` «Installation polyvalente», `osm_unmanaged_crossing` «Passage piéton sans feux», `osm_pavillion` «Pavillon sportif», `osm_bag` «Magasin de sacs et bagages», `osm_pitch_climbing` «Site d'escalade», `osm_clothing_store` «Magasin de vêtements», `osm_tag_ferry_terminal_named`.
 
 Left for a person: `terms_of_use_message` lacks the English emphasis (asterisks); legal text.
+
+**2026-12-28 — findings of `scripts/check-translations.py`, no speaker involved.** Names that two different features shared, or that differed for the same English, compared with the names in OpenStreetMap's editor where it has them. All `unconfirmed`.
+- `osm_shed` «Abri» → «Cabanon»

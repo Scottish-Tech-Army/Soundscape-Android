@@ -98,3 +98,7 @@ Also changed: `osm_tax` «Birou de consultanță fiscală» (an adviser, not the
 Left for a speaker:
 - `directions_ahead_road` and the eight `directions_ahead_road_heading_*` strings: «Înainte %1$s» may be heard as "before X". «În față, %1$s» would match the relative directions.
 - `first_launch_prompt_title` «Ești pregătit!» is masculine (RO-R1).
+
+**2026-12-28 — findings of `scripts/check-translations.py`, no speaker involved.** Names that two different features shared, or that differed for the same English, compared with the names in OpenStreetMap's editor where it has them. All `unconfirmed`.
+- `osm_pitch_free_flying` «Loc de parapantă» → «Zonă de parapantă»
+- `osm_realtor` «Agent imobiliar» → «Agenție imobiliară»

@@ -95,3 +95,8 @@ Also changed the same day:
 Also changed: `osm_tax` «مكتب استشارات ضريبية» (an adviser, not the authority), `osm_bus_station` «محطة حافلات رئيسية» (was the same as bus stop), `osm_reservoir` «بحيرة خزان» (was the same as water tank). Sports now match their pitch strings: rugby «الرجبي», motocross «حلبة موتوكروس», field hockey «هوكي الميدان», padel «البادل», karting «كارتينغ», bowling «البولينغ» (`osm_9pin`).
 
 Left for a speaker: `directions_ahead_road` and the eight `directions_ahead_road_heading_*` strings: «للأمام %1$s» is "forwards"; «أمامك %1$s» would match the relative directions. `osm_crossing` and `help_config_voices_content_ios` are still open, both described under 2026-11-27.
+
+**2026-12-28 — findings of `scripts/check-translations.py`, no speaker involved.** Names that two different features shared, or that differed for the same English, compared with the names in OpenStreetMap's editor where it has them. All `unconfirmed`.
+- `osm_realtor` «وكيل عقاري» → «وكيل عقارات»
+- `osm_clothing_store` «متجر ملابس» → «محل ملابس»
+- `osm_pitch_running` «مضمار الجري» → «مضمار جري»

@@ -174,7 +174,7 @@
     <string name="osm_clothes">محل ملابس</string>
     <string name="osm_butcher">محل جزارة</string>
     <string name="osm_water_utility">مرفق المياه</string>
-    <string name="osm_realtor">وكيل عقاري</string>
+    <string name="osm_realtor">وكيل عقارات</string>
     <string name="osm_company">شركة</string>
     <string name="osm_accountant">محاسب</string>
     <string name="osm_bunker_silo">صومعة تخزين</string>
@@ -443,7 +443,7 @@
     <string name="osm_bungalow">بنغالو</string>
     <string name="osm_detached">منزل منفصل</string>
     <string name="osm_hair_dresser">صالون حلاقة</string>
-    <string name="osm_clothing_store">متجر ملابس</string>
+    <string name="osm_clothing_store">محل ملابس</string>
     <string name="osm_user">مستخدم</string>
     <string name="osm_dojo">دوجو</string>
     <string name="osm_nightclub">ملهى ليلي</string>
@@ -1172,7 +1172,7 @@
     <string name="osm_pitch_handball">ملعب كرة اليد</string>
     <string name="osm_pitch_boules">ملعب البيتانك</string>
     <string name="osm_pitch_athletics">مضمار ألعاب القوى</string>
-    <string name="osm_pitch_running">مضمار الجري</string>
+    <string name="osm_pitch_running">مضمار جري</string>
     <string name="osm_pitch_cycling">مضمار الدراجات</string>
     <string name="osm_pitch_motocross">حلبة موتوكروس</string>
     <string name="osm_pitch_karting">حلبة كارتينغ</string>

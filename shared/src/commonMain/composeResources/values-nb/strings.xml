@@ -695,7 +695,7 @@ Fortsett gjerne å rapportere eventuelle problemer, uansett hvor små de er, via
     <string name="osm_photo_booth">Fotoautomat</string>
     <string name="osm_bbq">Grillplass</string>
     <string name="osm_shop">Butikk</string>
-    <string name="osm_newsagent">Kiosk</string>
+    <string name="osm_newsagent">Aviskiosk</string>
     <string name="osm_anime">Animebutikk</string>
     <string name="osm_musical_instrument">Musikkinstrumentbutikk</string>
     <string name="osm_vacuum_cleaner">Støvsuger</string>
@@ -766,7 +766,7 @@ Fortsett gjerne å rapportere eventuelle problemer, uansett hvor små de er, via
     <string name="osm_funeral_directors">Begravelsesbyrå</string>
     <string name="osm_dry_cleaning">Renseri</string>
     <string name="osm_copyshop">Kopisenter</string>
-    <string name="osm_chalet">Hytte</string>
+    <string name="osm_chalet">Feriehytte</string>
     <string name="osm_apartment">Leilighet</string>
     <string name="osm_water_ski">Vannski</string>
     <string name="osm_water_polo">Vannpolo</string>

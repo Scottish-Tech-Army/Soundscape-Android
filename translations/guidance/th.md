@@ -102,3 +102,9 @@ Also changed the same day:
 - `directions_transit_stop_with_landmark` «สำหรับ» ("intended for") → «ใกล้».
 
 Words made consistent: marking a place is «ปักหมุด» (not «ทำเครื่องหมาย»), and callouts are «แจ้งเตือน» (not «ประกาศ»). Also changed: `osm_shopping_mall` «ศูนย์การค้า» and `osm_stadium` «สนามกีฬาขนาดใหญ่» (shared words with department store and sports field), `osm_bowls` «โบลส์สนามหญ้า». Nothing new left for a speaker.
+
+**2026-12-28 — findings of `scripts/check-translations.py`, no speaker involved.** Names that two different features shared, or that differed for the same English, compared with the names in OpenStreetMap's editor where it has them. All `unconfirmed`.
+- `osm_paragliding` «พื้นที่ร่อนร่มบิน» → «จุดร่มร่อน»
+- `osm_pitch_climbing` «ลานปีนผา» → «พื้นที่ปีนผา»
+- `osm_dock` «ท่าเทียบเรือ» → «อู่เรือ»
+- `first_launch_callouts_example_1` «คาเฟ่» → «ร้านกาแฟ»

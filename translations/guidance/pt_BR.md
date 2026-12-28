@@ -136,3 +136,11 @@ Not changed: `osm_prep_school` «Curso preparatório», which is what the map ta
 Left for a speaker: `beacon_styles_drop` «Queda» (Microsoft's, "a fall"): «Gota»?
 
 **2026-12-28 — motorway exits, no speaker involved.** `directions_junction_with_ref` and `directions_junction_with_ref_and_name` always follow a preposition, and had no article: «em Saída 12» → «A saída …», giving «na saída 12». Keep the capital «A»: the grammar code only joins a capitalised article to the preposition. AI choice, `unconfirmed`.
+
+**2026-12-28 — findings of `scripts/check-translations.py`, no speaker involved.** Names that two different features shared, or that differed for the same English, compared with the names in OpenStreetMap's editor where it has them. All `unconfirmed`.
+- `osm_running` «Pista de corrida» → «Pista de Corrida»
+- `osm_clothing_store` «Loja de roupas» → «Loja de Roupas»
+- `osm_motocross` «Pista de motocross» → «Pista de Motocross»
+- `osm_climbing` «Área de escalada» → «Área de Escalada»
+- `osm_beachvolleyball` «Quadra de vôlei de praia» → «Quadra de Vôlei de Praia»
+- `osm_athletics` «Pista de atletismo» → «Pista de Atletismo»

@@ -222,3 +222,6 @@ Held for a person: `terms_of_use_medical_safety_disclaimer` (legal text); `terms
 Also changed: `menu_manage_locale` «Tungumál og svæði», `help_config_voices_content_ios` (two menu names ran together), `voice_cmd_starting_route` «Ræsi leið %1$s», `voice_cmd_speech_recognition_error_client`, `osm_religion`, `osm_rc_car`, `osm_climbing_adventure` «Klifurgarður», `osm_jersey_barrier` «Steyptur vegatálmi», `osm_unmanaged_crossing` «Gangbraut án umferðarljósa», `osm_beauty` «Snyrtistofa», `osm_pavillion` «Íþróttaskáli», and athletics, motocross, swimming, clothing and coffee shop names that differed for the same English. The bracketed rugby glosses of 2026-09-28 are read aloud → «Rugbývöllur» (union), «Völlur fyrir rugby league».
 
 Left for a speaker: `osm_digester` «Rotþró» is a septic tank; is there a usual word for a sewage works digester?
+
+**2026-12-28 — findings of `scripts/check-translations.py`, no speaker involved.** Names that two different features shared, or that differed for the same English, compared with the names in OpenStreetMap's editor where it has them. All `unconfirmed`.
+- `osm_airfield` «Flugvöllur» → «Herflugvöllur»

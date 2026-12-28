@@ -110,3 +110,8 @@ Words made consistent: background is «ਬੈਕਗ੍ਰਾਊਂਡ» (not «�
 
 Left for a speaker:
 - `osm_campanile` «ਘੰਟਾਘਰ» usually means a clock tower. Is there a word for a bell tower?
+
+**2026-12-28 — findings of `scripts/check-translations.py`, no speaker involved.** Names that two different features shared, or that differed for the same English, compared with the names in OpenStreetMap's editor where it has them. All `unconfirmed`.
+- `osm_pitch_free_flying` «ਪੈਰਾਗਲਾਈਡਿੰਗ ਥਾਂ» → «ਪੈਰਾਗਲਾਈਡਿੰਗ ਦੀ ਥਾਂ»
+- `osm_water_tank` «ਪਾਣੀ ਦੀ ਟੈਂਕੀ» → «ਅੱਗ ਬੁਝਾਊ ਪਾਣੀ ਦੀ ਟੈਂਕੀ»
+- `osm_swimming_area` «ਤੈਰਾਕੀ ਖੇਤਰ» → «ਤੈਰਾਕੀ ਵਾਲੀ ਥਾਂ»

@@ -455,7 +455,7 @@
     <string name="osm_interior_decoration">ఇంటీరియర్ డెకరేషన్ దుకాణం</string>
     <string name="osm_houseware">గృహోపకరణాల దుకాణం</string>
     <string name="osm_erotic">వయోజన వస్తువుల దుకాణం</string>
-    <string name="osm_beauty">సౌందర్య సాధనాల దుకాణం</string>
+    <string name="osm_beauty">బ్యూటీ పార్లర్</string>
     <string name="osm_wine">వైన్ దుకాణం</string>
     <string name="osm_dairy">పాల దుకాణం</string>
     <string name="osm_cheese">చీజ్ దుకాణం</string>
@@ -913,7 +913,7 @@
     <string name="osm_pitch_chess">బహిరంగ చదరంగం బోర్డు</string>
     <string name="osm_pitch_swimming">ఈత ప్రాంతం</string>
     <string name="osm_pitch_fitness">బహిరంగ వ్యాయామ ప్రాంతం</string>
-    <string name="osm_pitch_climbing">అధిరోహణ ప్రాంతం</string>
+    <string name="osm_pitch_climbing">రాక్ క్లైంబింగ్ ప్రాంతం</string>
     <string name="osm_pitch_yoga">యోగా ప్రాంతం</string>
     <string name="osm_pitch_gymnastics">జిమ్నాస్టిక్స్ ప్రాంతం</string>
     <string name="osm_pitch_free_flying">పారాగ్లైడింగ్ స్థలం</string>
