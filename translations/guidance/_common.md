@@ -225,8 +225,8 @@ it leads. Translate as 'a %1$s leading to %2$s', not 'from %1$s to %2$s'".
 **Edited 2026-09-24**, together with `confect_name_dead_end`'s comment,
 which now says it only ever lands in these templates' `%2$s` (C9). A comment
 edit reaches translators in Weblate only after the component pulls the new
-English source. Existing translations are not re-flagged, so the hi, ta and
-ja strings still need fixing through their reviewers (HI-G1, TA-G1, JA-G1).
+English source. The hi, ta, ja and tr strings were fixed on 2026-12-28, on Dave's
+decision and without a speaker (HI-G1, TA-G1, JA-G1, TR-G1). zh is unchanged.
 
 ## C11 — "goes left" describes a road; it is not a turn instruction
 

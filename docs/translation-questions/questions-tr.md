@@ -73,18 +73,20 @@ adına göre ("TRT'ye", "ABD'de") seçiyor.
 
 **Soru:** bunlar doğru mu? Yanlış ek aldığını duyduğunuz bir ad olursa bize yazın.
 
-### Q2 — "Patika'dan Moor Road'a" *(Path to X)*
+### Q2 — "Moor Road'a giden Patika" *(Path to X, changed 2026-12-28)*
 
 **Ne zaman duyulur:** yürürken bir yan yolun yanından geçtiğinizde; uygulama o
 yolun nereye gittiğini söyler.
 
 **İngilizcesi:** "Path to Moor Road".
 
-**Şu an nasıl:** "Patika'dan Moor Road'a" (yani "patikadan Moor Road'a").
+**Şu an nasıl:** "Moor Road'a **giden** Patika".
 
-**Bizi düşündüren:** bu, patikanın *başlangıç* noktası olduğunu ima ediyor.
+**Bizi düşündüren:** önceden "Patika'dan Moor Road'a" idi ve patika *başlangıç*
+noktasıymış gibi duyuluyordu. Bunu biz değiştirdik; ana dili Türkçe olan biri
+henüz kontrol etmedi.
 
-**Soru:** "Moor Road'a giden patika" daha doğru mu?
+**Soru:** "Moor Road'a giden Patika" kulağa doğal geliyor mu?
 
 ### Q3 — Ekran okuyucu ipuçları *(Screen reader hint form)*
 

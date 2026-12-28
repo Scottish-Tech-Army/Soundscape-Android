@@ -53,10 +53,12 @@ the oblique infinitive («ऑडियो बीकन म्यूट करन
 bn/ta/ur do) is cleaner, but only do it once a Hindi TalkBack user confirms
 it also reads well on Android. See Q5.
 
-### HI-G1 — `confect_name_to` says "from … to" (`agreed` defect, `unconfirmed` wording)
+### HI-G1 — `confect_name_to` said "from … to" (`agreed` defect, `fixed` 2026-12-28, wording `unconfirmed`)
 
-«%1$s से %2$s तक» means "from the path to Moor Road". See `_common.md` C10.
-Candidate: «%2$s तक जाने वाला %1$s». The same applies to `confect_name_to_via`.
+«%1$s से %2$s तक» meant "from the path to Moor Road". See `_common.md` C10. It is
+now «%1$s, %2$s तक», and `confect_name_to_via` is «%1$s, %3$s के रास्ते %2$s तक», both on
+the pattern of `confect_name_to_dead_end`. The earlier candidate «%2$s तक जाने वाला %1$s»
+is masculine, but `%1$s` can be feminine («सड़क»).
 
 ### HI-C1 — Siri phrases stay in English (`agreed`)
 
@@ -118,3 +120,5 @@ Words made consistent: voice command «वॉइस आदेश», map «मा
 
 Left for a speaker:
 - Voice command: is «आदेश» natural, or do people say «कमांड»?
+
+**2026-12-28 — "from path to" corrected, no speaker involved.** `confect_name_to` and `confect_name_to_via` no longer read as a journey starting at the path (HI-G1, C10). Earlier notes that hold `confect_name_to` for a person are out of date; the question sheet now asks about the new wording.

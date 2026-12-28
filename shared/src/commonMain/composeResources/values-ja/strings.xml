@@ -543,7 +543,7 @@
     <string name="settings_debug_heading">デバッグオプション</string>
     <string name="settings_search_results_language">検索言語</string>
     <string name="confect_name_to_via">%2$s へ続く%1$s（%3$s 経由）</string>
-    <string name="confect_name_to">%1$s から %2$s へ</string>
+    <string name="confect_name_to">%2$s へ続く%1$s</string>
     <string name="confect_name_joins">%2$s と %3$s を結ぶ %1$s</string>
     <string name="confect_name_via">%1$s（%2$s 経由）</string>
     <string name="confect_name_pavement_next_to">%1$s 沿いの歩道</string>
