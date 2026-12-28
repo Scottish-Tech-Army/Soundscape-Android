@@ -66,8 +66,9 @@ Known limits, for the reviewer to judge:
 - The apostrophe is kept even where TDK would drop it for an institution
   name. It isn't heard.
 
-`confect_name_to` «%1$s'{DAn} %2$s'{A}» still means "from X to Y", which is
-a separate C10 question (open question 2).
+`confect_name_to` was «%1$s'{DAn} %2$s'{A}», "from X to Y" (C10). Since 2026-12-28
+it is «%2$s'{A} giden %1$s», the same construction as `_via` (wording
+`unconfirmed`, open question 2).
 
 ### TR-B1 — Mixed hint forms (`agreed` defect, `fixed` 2026-09-29, wording `unconfirmed`)
 
@@ -155,3 +156,5 @@ Also changed the same day:
 Words made consistent: «ana menü» (was also «Üst Menü»), «çevrimiçi/çevrimdışı», «Konum Servisleri», «konuşma tanıma», Wi-Fi. Also changed: `voice_engine` «Metin Okuma Motoru», `menu_manage_locale` «Dil ve Bölge», "four quadrants" → «dört yöndeki», the example sentence after the voice command list, `osm_telephone`, `osm_health_food`, `osm_block`, `osm_water`, and running track, toy shop and electronics names that differed for the same English.
 
 **2026-12-28 — changes from the full review undone after checking the map data, no speaker involved.** `osm_paddle_tennis` is «Padel» again. The English note says padel, and in OpenStreetMap most courts tagged `sport=paddle_tennis` are padel courts: about 91% of the 1,180 are outside the US and Canada, where real paddle tennis is rare. Don't change it to paddle tennis. `osm_mast` is «Direk» again. «Anten Direği» was too narrow: in OpenStreetMap about 60% of masts are for communications, but 30% carry lights.
+
+**2026-12-28 — "from path to" corrected, no speaker involved.** `confect_name_to` no longer read as a journey starting at the path (TR-G1, C10). Earlier notes that hold `confect_name_to` for a person are out of date; the question sheet now asks about the new wording.

@@ -466,7 +466,7 @@
     <string name="settings_search_results_language">Arama dili</string>
     <string name="settings_search_results_language_description">Çevrimiçi arama, sonucun yerel dilini kullanabilir ya da sonuçları İngilizce, Fransızca veya Almanca döndürmeye zorlanabilir.</string>
     <string name="confect_name_to_via">%3$s üzerinden %2$s'{A} giden %1$s</string>
-    <string name="confect_name_to">%1$s'{DAn} %2$s'{A}</string>
+    <string name="confect_name_to">%2$s'{A} giden %1$s</string>
     <string name="confect_name_joins">%2$s ile %3$s'{I} birleştiren %1$s</string>
     <string name="confect_name_via">%2$s üzerinden %1$s</string>
     <string name="confect_name_pavement_next_to">%1$s'{In} yanındaki kaldırım</string>

@@ -34,10 +34,10 @@ VoiceOver hints are «-க்க» infinitives that compose correctly with «%1$
 
 ## Rules
 
-### TA-G1 — `confect_name_to` says "from … to" (`agreed` defect, `unconfirmed` wording)
+### TA-G1 — `confect_name_to` said "from … to" (`agreed` defect, `fixed` 2026-12-28, wording `unconfirmed`)
 
-«%1$s முதல் %2$s வரை» means "from the path up to Moor Road". See C10.
-Candidate: «%2$s நோக்கிச் செல்லும் %1$s». The same applies to `_via`.
+«%1$s முதல் %2$s வரை» meant "from the path up to Moor Road". See C10. It is now
+«%2$s நோக்கிச் செல்லும் %1$s», the same construction as `_via`.
 
 ### TA-T1 — Quiet vs Silent may not be distinct enough (`unconfirmed`)
 
@@ -123,3 +123,5 @@ Left for a speaker:
 - `osm_viewpoint` «காட்சி முனை» (was «பார்வையிடம்») and the geyser wording: understood?
 
 **2026-12-28 — changes from the full review undone after checking the map data, no speaker involved.** `osm_mast` is «கம்பம்» again. «ஆண்டெனா கம்பம்» was too narrow: in OpenStreetMap about 60% of masts are for communications, but 30% carry lights.
+
+**2026-12-28 — "from path to" corrected, no speaker involved.** `confect_name_to` no longer read as a journey starting at the path (TA-G1, C10). Earlier notes that hold `confect_name_to` for a person are out of date; the question sheet now asks about the new wording.

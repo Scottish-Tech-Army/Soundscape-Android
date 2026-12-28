@@ -40,10 +40,10 @@ The authored Siri phrases (`ja.lproj`) match the help text. Questions:
 
 ## Rules
 
-### JA-G1 — `confect_name_to` says "from … to" (`agreed` defect, `unconfirmed` wording)
+### JA-G1 — `confect_name_to` said "from … to" (`agreed` defect, `fixed` 2026-12-28, wording `unconfirmed`)
 
-«%1$s から %2$s へ» means "from the path to Moor Road". See C10. Candidate:
-«%2$s へ続く%1$s». The same applies to `_via`.
+«%1$s から %2$s へ» meant "from the path to Moor Road". See C10. It is now
+«%2$s へ続く%1$s», the same construction as `_via`.
 
 ### JA-T1 — Three words for Callout (`unconfirmed`)
 
@@ -121,3 +121,5 @@ Held for a person: `confect_name_to` (reviewer: Candidate); `terms_of_use_messag
 - The last «水平にも持って» in the help → «さらに…水平に持って», like the other three.
 
 Words made consistent: main menu «トップメニュー» (its label), phone «スマートフォン» or «端末» (not «電話»), "four directions" «4つの方向» (not «象限»). Also changed: `osm_jersey_barrier` «コンクリート防護柵», `osm_canadian_football`, and sports, pool and coffee shop names that differed for the same English. `confect_name_to` still says "from … to" and waits on Q2 (JA-G1).
+
+**2026-12-28 — "from path to" corrected, no speaker involved.** `confect_name_to` no longer read as a journey starting at the path (JA-G1, C10). Earlier notes that hold `confect_name_to` for a person are out of date; the question sheet now asks about the new wording.
