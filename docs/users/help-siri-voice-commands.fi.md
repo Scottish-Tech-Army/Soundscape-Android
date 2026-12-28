@@ -1,5 +1,5 @@
 ---
-title: Sirin äänikomennot
+title: Sirin puhekomennot
 layout: page
 parent: "Soundscapen käyttö"
 has_toc: false
@@ -8,13 +8,13 @@ lang: fi
 permalink: /users/help-siri-voice-commands.html
 ---
 
-# Sirin äänikomennot
+# Sirin puhekomennot
 
 iPhonessa voit pyytää Siriä tekemään asioita Soundscapessa koskematta puhelimeen. Voit esimerkiksi kuunnella ilmoituksen, aloittaa reitin tai asettaa majakan merkitsimeen.
 
 Soundscape vastaa omalla äänellään, tutuilla ilmoituksillaan ja majakan äänillä. Näin kuulet jokaisen äänen edelleen paikan suunnasta.
 
-Käytä äänikomentoja, kun puhelin on taskussa tai kätesi ovat täynnä. Ne toimivat, kun Soundscape on taustalla ja kun puhelin on lukittu. Ilmoituksen pyytäminen ei avaa sovellusta.
+Käytä puhekomentoja, kun puhelin on taskussa tai kätesi ovat täynnä. Ne toimivat, kun Soundscape on taustalla ja kun puhelin on lukittu. Ilmoituksen pyytäminen ei avaa sovellusta.
 
 Kuuntelijana on Siri, ei Soundscape. Soundscape ei siis koskaan käytä mikrofoniasi, ja Bluetooth-kuulokkeidesi äänenlaatu pysyy korkeana.
 

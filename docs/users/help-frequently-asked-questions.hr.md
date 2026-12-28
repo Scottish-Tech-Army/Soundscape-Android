@@ -21,7 +21,7 @@ Većina aplikacija za karte daje upute skretanje po skretanje. Soundscape vam go
 Možete koristiti oboje zajedno. Pokrenite upute u svojoj aplikaciji za karte, a zatim postavite svjetionik u Soundscapeu na isto mjesto.
 
 ### Moram li cijelo vrijeme držati telefon u ruci?
-Ne. Dok hodate, Soundscape koristi vaš smjer kretanja. Zato telefon može ostati u džepu ili torbi. Izvadite ga kad stojite na mjestu i želite da smjerovi budu točni. Usmjerite vrh telefona u smjeru u kojem gledate. Ako je telefon zaključan ili Soundscape nije na zaslonu, držite telefon i vodoravno.
+Ne. Dok hodate, Soundscape koristi vaš smjer kretanja. Zato telefon može ostati u džepu ili torbi. Izvadite ga kad stojite na mjestu i želite da smjerovi budu točni. Usmjerite vrh telefona u smjeru u kojem gledate. Ako je telefon zaključan ili Soundscape nije na zaslonu, držite telefon i vodoravno, zaslonom prema gore.
 
 ## Svjetionici i najave
 
@@ -31,7 +31,7 @@ Da. Upišite adresu u traku za pretraživanje na početnom zaslonu i odaberite j
 ### Kako izvući najviše iz zvučnog svjetionika?
 Zamislite zvučni svjetionik kao pravi svjetionik, ali za uši. Pokazuje gdje je mjesto zračnom linijom, a ne put do njega. I dalje sami birate kako ćete zaobići zgrade i prijeći ceste.
 
-Svjetionik mijenja zvuk kad gledate prema mjestu. Da biste pronašli taj zvuk, držite telefon vodoravno i polako se okrećite.
+Svjetionik mijenja zvuk kad gledate prema mjestu. Da biste pronašli taj zvuk, držite telefon vodoravno, zaslonom prema gore, i polako se okrećite.
 
 Ako poznajete veći dio puta, utišajte svjetionik i ponovno mu uključite zvuk kad budete blizu.
 
@@ -39,12 +39,12 @@ Ako poznajete veći dio puta, utišajte svjetionik i ponovno mu uključite zvuk 
 Kad ste oko 12 metara daleko, Soundscape vam to kaže i uklanja svjetionik. Telefon ne može točnije odrediti vaš položaj, pa za posljednjih nekoliko koraka koristite svoje druge vještine. Da biste ponovno čuli svjetionik, postavite ga ponovno.
 
 ### Zašto svjetionik zvuči drukčije kad prestanem hodati?
-Kad je telefon u džepu ili torbi, Soundscape iz vašeg smjera kretanja određuje u kojem smjeru gledate. Kad stanete, to više ne može odrediti, pa svjetionik zvuči kao da je mjesto iza vas. Krenite ponovno ili usmjerite vrh telefona u smjeru u kojem gledate. Ako je telefon zaključan ili Soundscape nije na zaslonu, držite telefon i vodoravno.
+Kad je telefon u džepu ili torbi, Soundscape iz vašeg smjera kretanja određuje u kojem smjeru gledate. Kad stanete, to više ne može odrediti, pa svjetionik zvuči kao da je mjesto iza vas. Krenite ponovno ili usmjerite vrh telefona u smjeru u kojem gledate. Ako je telefon zaključan ili Soundscape nije na zaslonu, držite telefon i vodoravno, zaslonom prema gore.
 
 ### Zašto na raskrižju dvaput čujem naziv ulice?
 Soundscape imenuje svaku cestu koja izlazi iz raskrižja, iz smjera u kojem ide. Cesta koja presijeca vašu ide i lijevo i desno, pa njezin naziv čujete dvaput. Ako čujete samo lijevu i desnu stranu, vaša cesta završava ispred vas.
 
-### Zašto Soundscape ne najavljuje svaku trgovinu pored koje prođem?
+### Zašto Soundscape ne najavljuje svaki objekt pored kojeg prođem?
 Soundscape uzima mjesta iz OpenStreetMapa, karte koju izrađuju volonteri. Ako neki objekt nedostaje na toj karti, Soundscape ga ne može najaviti. Soundscape također ograničava najave kako ih ne biste čuli previše. Da biste čuli više, postavite *Razina detalja najava* na *Detaljno* i provjerite *Mjesta za najavu*.
 
 ### Što se mijenja kad sam u vozilu?

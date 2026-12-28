@@ -16,7 +16,7 @@ Soundscape beskriver verden omkring dig med lyd. Du hører hvert sted fra den re
 
 Mens du går, annoncerer Soundscape gader, vejkryds og steder i nærheden. Du behøver ikke gøre noget. Se hjælpesiden *Automatiske lydbeskeder*.
 
-## Lokalitets‑ og udforskningsknapper
+## Placerings- og udforskningsknapper
 
 De fire knapper nederst på startskærmen beskriver dine omgivelser, når du beder om det. De hedder *Min placering*, *Omkring mig*, *Foran mig* og *Mærker i nærheden*.
 

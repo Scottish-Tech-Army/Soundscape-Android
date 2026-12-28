@@ -20,25 +20,25 @@ Quem ouve é a Siri, não o Soundscape. Por isso, o Soundscape nunca usa o seu m
 
 ## Como Pedir
 
-Todos os comandos têm a mesma forma: *“Soundscape”*, depois um grupo e depois a sua escolha. Por exemplo, *“Soundscape arredores Em Meu Redor”*.
+Todos os comandos têm a mesma forma: *«Soundscape»*, depois um grupo e depois a sua escolha. Por exemplo, *«Soundscape arredores Em Meu Redor»*.
 
 Também pode parar depois do grupo, e a Siri pergunta que escolha quer. Assim, cada grupo funciona como um menu falado. Há apenas sete grupos para memorizar.
 
 ## O Que Pode Pedir
 
-*“Soundscape arredores”* — depois *A Minha Localização*, *Em Meu Redor*, *À Minha Frente*, *Marcos nas Proximidades*, *Anunciar Sinal* ou *Informações do Sinal*.
+*«Soundscape arredores»* — depois *A Minha Localização*, *Em Meu Redor*, *À Minha Frente*, *Marcos nas Proximidades*, *Anunciar Sinal* ou *Informações do Sinal*.
 
-*“Soundscape rota”* — depois *Ponto de Passagem Seguinte*, *Ponto de Passagem Anterior*, *Desativar Sinal* ou *Parar*.
+*«Soundscape rota»* — depois *Ponto de Passagem Seguinte*, *Ponto de Passagem Anterior*, *Desativar Sinal* ou *Parar*.
 
-*“Soundscape iniciar rota”* — depois o nome de uma das suas rotas.
+*«Soundscape iniciar rota»* — depois o nome de uma das suas rotas.
 
-*“Soundscape sinal”* — depois o nome de um dos seus marcos.
+*«Soundscape sinal»* — depois o nome de um dos seus marcos.
 
-*“Soundscape parar sinal”*.
+*«Soundscape parar sinal»*.
 
-*“Soundscape detalhe”* — depois *Silencioso*, *Essencial*, *Simplificado* ou *Detalhado*. *Silencioso* desativa os avisos automáticos.
+*«Soundscape detalhe»* — depois *Silencioso*, *Essencial*, *Simplificado* ou *Detalhado*. *Silencioso* desativa os avisos automáticos.
 
-*“Soundscape lista”* — depois *Rotas*, *Marcos* ou *Comandos*. *Comandos* lê-lhe esta lista.
+*«Soundscape lista»* — depois *Rotas*, *Marcos* ou *Comandos*. *Comandos* lê-lhe esta lista.
 
 ## Bom Saber
 

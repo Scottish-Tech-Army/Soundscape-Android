@@ -26,7 +26,7 @@ Os mapas podem ser grandes, por isso use Wi-Fi se puder.
 
 Se não conseguir transferir um mapa offline, alguém que consiga pode enviar-lhe o ficheiro do mapa, por exemplo numa aplicação de mensagens. Para o instalar, abra *Mapas offline*, selecione *Importar mapa offline a partir de ficheiro* e escolha o ficheiro.
 
-Para passar um mapa transferido a outra pessoa, abra *Mapas offline*, selecione o mapa e depois selecione *Partilhar mapa offline*. Os ficheiros de mapas são muitas vezes demasiado grandes para e-mail, mas podem ser enviados em muitas aplicações de mensagens ou diretamente para um telefone próximo. Nos telefones Android, *Guardar uma cópia* guarda o ficheiro onde escolher, por exemplo numa pen USB.
+Para passar um mapa transferido a outra pessoa, abra *Mapas offline*, selecione o mapa e depois selecione *Partilhar mapa offline*. Os ficheiros de mapas são muitas vezes demasiado grandes para e-mail, mas podem ser enviados em muitas aplicações de mensagens ou diretamente para um telemóvel próximo. Nos telemóveis Android, *Guardar uma cópia* guarda o ficheiro onde escolher, por exemplo numa pen USB.
 
 ## Sem um mapa offline
 

@@ -22,7 +22,7 @@ Odprite meni in izberite *Nastavitve*, nato *Upravljanje zvočnih obvestil*. *Ra
 
 *Podrobno* oznanja vse v bližini.
 
-*Poenostavljeno* izpusti manjše poti in servisne ceste ter se manj ponavlja.
+*Poenostavljeno* izpusti manjše poti in dovozne ceste ter se manj ponavlja.
 
 *Osnovno* oznanja samo ulice, križišča in znamenitosti.
 
@@ -34,7 +34,7 @@ Odprite meni in izberite *Nastavitve*, nato *Upravljanje zvočnih obvestil*. *Ra
 
 ## Kako utišati Soundscape
 
-Pritisnite *nazaj* na upravljalniku slušalk. Vsak pritisk gre eno raven tišje: *Podrobno*, *Poenostavljeno*, *Osnovno*, nato *Brez zvoka*. Še en pritisk se vrne na *Podrobno*. Glejte stran pomoči *Uporaba kontrolnikov predstavnosti*.
+Pritisnite *nazaj* na upravljalniku slušalk. Vsak pritisk gre eno raven tišje: *Podrobno*, *Poenostavljeno*, *Osnovno*, nato *Brez zvoka*. Še en pritisk se vrne na *Podrobno*. Glejte stran pomoči *Uporaba kontrolnikov za predstavnost*.
 
 ## Zaustavitev aplikacije Soundscape za nekaj časa
 

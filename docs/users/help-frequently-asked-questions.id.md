@@ -44,7 +44,7 @@ Saat ponsel ada di saku atau tas, Soundscape menentukan arah hadap Anda dari ara
 ### Mengapa saya mendengar nama jalan dua kali di persimpangan?
 Soundscape menyebut nama setiap jalan yang keluar dari persimpangan, dari arah jalan itu menuju. Jalan yang memotong jalan Anda mengarah ke kiri dan ke kanan, sehingga Anda mendengar namanya dua kali. Jika Anda hanya mendengar kiri dan kanan, jalan Anda berakhir di depan.
 
-### Mengapa Soundscape tidak mengumumkan setiap bisnis yang saya lewati?
+### Mengapa Soundscape tidak memberitahukan setiap tempat usaha yang saya lewati?
 Soundscape mengambil data tempat dari OpenStreetMap, peta yang dibuat oleh para sukarelawan. Jika sebuah tempat usaha tidak ada di peta itu, Soundscape tidak dapat memberitahukannya. Soundscape juga membatasi pemberitahuan agar Anda tidak mendengar terlalu banyak. Untuk mendengar lebih banyak, atur *Tingkat Detail Pemberitahuan* ke *Rinci* dan periksa *Tempat yang Diberitahukan*.
 
 ### Apa yang berubah saat saya berada di kendaraan?
@@ -73,7 +73,7 @@ Soundscape menggunakan lokasi Anda sepanjang waktu, dan itu memakai baterai. Aga
 
 1. Biarkan layar mati saat Anda tidak menggunakannya.
 
-2. Saat Anda berhenti sebentar, pilih *Tidur* di bagian atas layar utama. Pilih *Bangun Saat Pergi* jika Anda ingin Soundscape bangun saat Anda melanjutkan perjalanan.
+2. Saat Anda berhenti sebentar, pilih *Tidur* di bagian atas layar utama. Pilih *Bangunkan Saat Pergi* jika Anda ingin Soundscape bangun saat Anda melanjutkan perjalanan.
 
 3. Setelah selesai, tutup Soundscape.
 

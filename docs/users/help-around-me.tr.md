@@ -12,5 +12,5 @@ permalink: /users/help-around-me.html
 
 *Etrafımda* yakınınızdaki en fazla dört yeri anons eder: biri önünüzde, biri sağınızda, biri arkanızda ve biri solunuzda. Her birini kendi yönünden, uzaklığıyla birlikte duyarsınız. Bir yere vardığınızda yönünüzü bulmak için kullanın.
 
-Yerinizde duruyorsanız önce telefonun üst kenarını baktığınız yöne doğrultun. Telefonunuz kilitliyse veya Soundscape ekranda değilse telefonu ayrıca yatay tutun.
+Yerinizde duruyorsanız önce telefonun üst kenarını baktığınız yöne doğrultun. Telefonunuz kilitliyse veya Soundscape ekranda değilse telefonu ayrıca ekranı yukarı bakacak şekilde düz tutun.
 

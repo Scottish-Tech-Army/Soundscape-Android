@@ -24,7 +24,7 @@ Soundscape bygger på disse utmerkede tredjepartsbibliotekene og dataene. Klikk 
 
 [Den opprinnelige Soundscape-appen ©Microsoft Corporation](https://github.com/microsoft/soundscape) leverte lydene til lydsignalet og mange av oversettelsene, og er gjort tilgjengelig for bruk under [MIT-lisensen](https://github.com/microsoft/soundscape/blob/main/LICENSE.txt).
 
-Frivillige i [Soundscape Community ©Soundscape Community contributors](https://github.com/soundscape-community/soundscape) har forbedret flere av oversettelsene, som er gjort tilgjengelige for bruk under [MIT-lisensen](https://github.com/soundscape-community/soundscape/blob/main/LICENSE.txt).
+Frivillige i [Soundscape Community ©Soundscape Community-bidragsytere](https://github.com/soundscape-community/soundscape) har forbedret flere av oversettelsene, som er gjort tilgjengelige for bruk under [MIT-lisensen](https://github.com/soundscape-community/soundscape/blob/main/LICENSE.txt).
 
 Alle tredjeparts produktnavn, firmanavn og logoer er varemerker eller registrerte varemerker og tilhører sine respektive eiere.
 

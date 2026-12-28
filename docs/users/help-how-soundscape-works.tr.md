@@ -26,7 +26,7 @@ Sesli işaret, seçtiğiniz bir yerin yönünden gelen bir sestir. Yerin nerede 
 
 ## Hangi Yöne Baktığınız
 
-Siz yürürken Soundscape hareket yönünüzü kullanır. Bu yüzden telefonunuz cebinizde veya çantanızda kalabilir. Yerinizde durduğunuzda telefonun üst kenarını baktığınız yöne doğrultun. Soundscape o zaman telefonunuzu pusula olarak kullanır. Telefonunuz kilitliyse veya Soundscape ekranda değilse telefonu ayrıca yatay tutun.
+Siz yürürken Soundscape hareket yönünüzü kullanır. Bu yüzden telefonunuz cebinizde veya çantanızda kalabilir. Yerinizde durduğunuzda telefonun üst kenarını baktığınız yöne doğrultun. Soundscape o zaman telefonunuzu pusula olarak kullanır. Telefonunuz kilitliyse veya Soundscape ekranda değilse telefonu ayrıca ekranı yukarı bakacak şekilde düz tutun.
 
 ## Kulaklık
 

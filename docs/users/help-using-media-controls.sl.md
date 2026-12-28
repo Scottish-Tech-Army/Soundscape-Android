@@ -1,5 +1,5 @@
 ---
-title: Uporaba kontrolnikov predstavnosti
+title: Uporaba kontrolnikov za predstavnost
 layout: page
 parent: "Uporaba Soundscape"
 has_toc: false
@@ -8,7 +8,7 @@ lang: sl
 permalink: /users/help-using-media-controls.html
 ---
 
-# Uporaba kontrolnikov predstavnosti
+# Uporaba kontrolnikov za predstavnost
 
 Soundscape lahko upravljate s predstavnostnimi gumbi na slušalkah: *predvajaj/premor*, *naprej* in *nazaj*. To deluje z žičnimi slušalkami in slušalkami Bluetooth. Deluje tudi, ko je Soundscape v ozadju ali je telefon zaklenjen.
 

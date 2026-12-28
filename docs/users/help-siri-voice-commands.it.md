@@ -20,25 +20,25 @@ Ad ascoltare è Siri, non Soundscape. Quindi Soundscape non usa mai il tuo micro
 
 ## Come chiedere
 
-Tutti i comandi hanno la stessa forma: *“Soundscape”*, poi un gruppo, poi la tua scelta. Ad esempio, *“Soundscape dintorni Intorno a me”*.
+Tutti i comandi hanno la stessa forma: *«Soundscape»*, poi un gruppo, poi la tua scelta. Ad esempio, *«Soundscape dintorni Intorno a me»*.
 
 Puoi anche fermarti dopo il gruppo, e Siri ti chiede quale scelta vuoi. Ogni gruppo funziona quindi come un menu parlato. Ci sono solo sette gruppi da ricordare.
 
 ## Che cosa puoi chiedere
 
-*“Soundscape dintorni”* — poi *La mia posizione*, *Intorno a me*, *Davanti a me*, *Indicatori nelle vicinanze*, *Annuncia audiofaro* o *Informazioni audiofaro*.
+*«Soundscape dintorni»* — poi *La mia posizione*, *Intorno a me*, *Davanti a me*, *Indicatori nelle vicinanze*, *Annuncia audiofaro* o *Informazioni audiofaro*.
 
-*“Soundscape percorso”* — poi *Waypoint successivo*, *Waypoint precedente*, *Disattiva audio audiofaro* o *Interrompi*.
+*«Soundscape percorso»* — poi *Waypoint successivo*, *Waypoint precedente*, *Disattiva audio audiofaro* o *Interrompi*.
 
-*“Soundscape avvia percorso”* — poi il nome di uno dei tuoi percorsi.
+*«Soundscape avvia percorso»* — poi il nome di uno dei tuoi percorsi.
 
-*“Soundscape audiofaro”* — poi il nome di uno dei tuoi indicatori.
+*«Soundscape audiofaro»* — poi il nome di uno dei tuoi indicatori.
 
-*“Soundscape ferma audiofaro”*.
+*«Soundscape ferma audiofaro»*.
 
-*“Soundscape dettagli”* — poi *Silenzioso*, *Essenziale*, *Semplificato* o *Dettagliato*. *Silenzioso* disattiva le notifiche automatiche.
+*«Soundscape dettagli»* — poi *Silenzioso*, *Essenziale*, *Semplificato* o *Dettagliato*. *Silenzioso* disattiva le notifiche automatiche.
 
-*“Soundscape elenco”* — poi *Percorsi*, *Indicatori* o *Comandi*. *Comandi* ti rilegge questo elenco.
+*«Soundscape elenco»* — poi *Percorsi*, *Indicatori* o *Comandi*. *Comandi* ti rilegge questo elenco.
 
 ## Buono a sapersi
 

@@ -10,7 +10,7 @@ permalink: /users/help-frequently-asked-questions.html
 
 # Preguntes freqüents
 
-## Sobre Soundscape
+## Quant a Soundscape
 
 ### Quan hauria d'utilitzar Soundscape?
 Fes servir Soundscape sempre que surtis. Funciona en segon pla i et diu els carrers on ets i els llocs per on passes. També et pot ajudar amb una tasca concreta, com ara seguir un lloc cap on camines.

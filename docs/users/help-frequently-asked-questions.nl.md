@@ -15,7 +15,7 @@ permalink: /users/help-frequently-asked-questions.html
 ### Wanneer kan ik Soundscape het beste gebruiken?
 Gebruik Soundscape altijd wanneer u op pad bent. Het draait op de achtergrond en vertelt u in welke straten u bent en welke plaatsen u passeert. Het kan ook helpen bij één taak, zoals een plaats volgen waar u naartoe loopt.
 
-### Waarin verschilt Soundscape van andere kaarttoepassingen?
+### Waarin verschilt Soundscape van andere kaart-apps?
 De meeste kaart-apps geven een stapsgewijze routebeschrijving. Soundscape vertelt u wat er om u heen is en speelt een baken af uit de richting van uw bestemming. U kiest de weg.
 
 U kunt beide samen gebruiken. Start de routebeschrijving in uw kaart-app en stel dan in Soundscape een baken in op dezelfde plaats.
@@ -44,7 +44,7 @@ Met uw telefoon in een zak of tas leidt Soundscape uw kijkrichting af uit uw loo
 ### Waarom hoor ik bij een kruispunt een straatnaam twee keer?
 Soundscape noemt elke weg die van het kruispunt weggaat, uit de richting waarin die loopt. Een weg die de uwe kruist, gaat zowel naar links als naar rechts. Daarom hoort u de naam twee keer. Hoort u alleen een links en een rechts, dan eindigt uw weg voor u.
 
-### Waarom geeft Soundscape niet bij elk bedrijf dat ik passeer, een aankondiging?
+### Waarom kondigt Soundscape niet elk bedrijf aan dat ik passeer?
 Soundscape haalt zijn plaatsen uit OpenStreetMap, een kaart die door vrijwilligers wordt gemaakt. Als een zaak op die kaart ontbreekt, kan Soundscape die niet aankondigen. Soundscape beperkt de aankondigingen ook, zodat u er niet te veel hoort. Wilt u meer horen, zet dan *Detailniveau aankondigingen* op *Uitgebreid* en controleer *Aan te kondigen plaatsen*.
 
 ### Wat verandert er wanneer ik in een voertuig zit?

@@ -36,5 +36,5 @@ Lydmenyen gir deg flere handlinger med de samme tre knappene. Soundscape leser h
 
 *Forrige* endrer *Detaljnivå for meldinger*, akkurat som i *Originalmodus*.
 
-Menyen starter med fire grupper: *Hør omgivelsene mine*, *Rutekontroll*, *Start rute* og *Start lydsignal*. Velg en gruppe for å høre handlingene i den. *Hør omgivelsene mine* og *Rutekontroll* slutter med *Toppmeny*, som tar deg tilbake til de fire gruppene.
+Menyen starter med fire grupper: *Hør omgivelsene mine*, *Rutekontroll*, *Start rute* og *Start lydsignal*. Velg en gruppe for å høre handlingene i den. *Hør omgivelsene mine* og *Rutekontroll* slutter med *Hovedmeny*, som tar deg tilbake til de fire gruppene.
 

@@ -1,5 +1,5 @@
 ---
-title: Коришћење апликације Soundscape ван мреже
+title: Коришћење апликације Soundscape офлајн
 layout: page
 parent: "Коришћење Soundscape"
 has_toc: false
@@ -8,9 +8,9 @@ lang: sr
 permalink: /users/help-using-soundscape-offline.html
 ---
 
-# Коришћење апликације Soundscape ван мреже
+# Коришћење апликације Soundscape офлајн
 
-## Коришћење апликације Soundscape ван мреже
+## Коришћење апликације Soundscape офлајн
 
 Soundscape обично преузима податке мапе док се крећете. Без интернет везе то не може. Да би све и даље радило, преузмите офлајн мапу пре пута.
 

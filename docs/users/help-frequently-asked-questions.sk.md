@@ -44,7 +44,7 @@ Keď máte telefón vo vrecku alebo v taške, Soundscape určuje, ktorým smerom
 ### Prečo na križovatke počujem názov ulice dvakrát?
 Soundscape menuje každú cestu, ktorá z križovatky vychádza, zo smeru, ktorým vedie. Cesta, ktorá križuje tú vašu, vedie doľava aj doprava, takže jej názov počujete dvakrát. Ak počujete len ľavú a pravú stranu, vaša cesta sa pred vami končí.
 
-### Prečo Soundscape neoznamuje každý obchod, popri ktorom prejdem?
+### Prečo Soundscape neoznamuje každý podnik, popri ktorom prejdem?
 Soundscape berie miesta z OpenStreetMap, mapy, ktorú tvoria dobrovoľníci. Ak nejaký podnik na tejto mape chýba, Soundscape ho nemôže ohlásiť. Soundscape tiež oznámenia obmedzuje, aby ich nebolo príliš veľa. Ak chcete počuť viac, nastavte *Podrobnosť oznámení* na *Podrobný* a skontrolujte *Miesta na ohlasovanie*.
 
 ### Čo sa zmení, keď idem vo vozidle?

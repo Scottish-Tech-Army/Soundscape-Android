@@ -16,7 +16,7 @@ permalink: /users/help-frequently-asked-questions.html
 Bruk Soundscape når du er ute. Appen kjører i bakgrunnen og forteller deg hvilke gater du er i, og hvilke steder du passerer. Den kan også hjelpe med én oppgave, for eksempel å holde oversikt over et sted du går til.
 
 ### Hvordan skiller Soundscape seg fra andre kartapper?
-De fleste kartapper gir veibeskrivelse sving for sving. Soundscape forteller deg hva som er rundt deg, og spiller et lydsignal fra retningen til målet ditt. Du velger veien.
+De fleste kartapper gir veibeskrivelse sving for sving. Soundscape forteller deg hva som er rundt deg, og spiller et lydsignal fra retningen til destinasjonen din. Du velger veien.
 
 Du kan bruke begge sammen. Start veibeskrivelsen i kartappen din, og sett deretter et lydsignal i Soundscape på det samme stedet.
 
@@ -35,7 +35,7 @@ Lydsignalet skifter lyd når du er vendt mot stedet. For å finne den lyden hold
 
 Hvis du kan det meste av veien, slår du av lyden på lydsignalet og slår den på igjen når du er nær.
 
-### Hva skjer når jeg kommer frem til målet?
+### Hva skjer når jeg kommer frem til destinasjonen?
 Når du er omtrent 12 meter unna, sier Soundscape fra og fjerner lydsignalet. Telefonen kan ikke finne posisjonen din mer nøyaktig enn det, så bruk de andre ferdighetene dine de siste skrittene. For å høre lydsignalet igjen setter du det på nytt.
 
 ### Hvorfor høres lydsignalet annerledes ut når jeg slutter å gå?
@@ -45,7 +45,7 @@ Når telefonen er i en lomme eller veske, regner Soundscape ut hvilken vei du er
 Soundscape nevner hver vei som går ut fra veikrysset, fra retningen den går i. En vei som krysser din, går både til venstre og til høyre, så du hører navnet to ganger. Hvis du bare hører en venstre og en høyre, slutter veien din foran deg.
 
 ### Hvorfor kunngjør ikke Soundscape hver virksomhet jeg går forbi?
-Soundscape henter stedene sine fra OpenStreetMap, et kart som er laget av frivillige. Hvis en bedrift mangler på det kartet, kan ikke Soundscape lese den opp. Soundscape begrenser også meldingene, slik at du ikke hører for mange. For å høre flere setter du *Detaljnivå for meldinger* til *Detaljert* og sjekker *Steder som skal leses opp*.
+Soundscape henter stedene sine fra OpenStreetMap, et kart som er laget av frivillige. Hvis en virksomhet mangler på det kartet, kan ikke Soundscape lese den opp. Soundscape begrenser også meldingene, slik at du ikke hører for mange. For å høre flere setter du *Detaljnivå for meldinger* til *Detaljert* og sjekker *Steder som skal leses opp*.
 
 ### Hva endrer seg når jeg er i et kjøretøy?
 Soundscape slutter å lese opp veikryss og butikker i nærheten, fordi de passerer for fort. I stedet leser appen opp veien du er på, landemerker, holdeplasser og stasjoner, elver og tunneler.
@@ -78,7 +78,7 @@ Soundscape bruker posisjonen din hele tiden, og det bruker batteri. Slik bruker 
 3. Lukk Soundscape når du er ferdig.
 
 ### Hvor mye mobildata bruker Soundscape?
-Soundscape laster ned en liten mengde kartdata mens du beveger deg. For å bruke mye mindre laster du ned et offlinekart over Wi-Fi før du reiser. Åpne menyen og velg *Offline-kart*.
+Soundscape laster ned en liten mengde kartdata mens du beveger deg. For å bruke mye mindre laster du ned et offlinekart over Wi-Fi før du reiser. Åpne menyen og velg *Offlinekart*.
 
 ### Hva er OpenStreetMap?
 OpenStreetMap er et fritt kart over verden, laget av frivillige. Soundscape bruker det til gater og steder. Hvem som helst kan legge til eller rette et sted på www.openstreetmap.org, og endringen kommer til Soundscape i en senere kartoppdatering.

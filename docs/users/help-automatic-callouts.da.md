@@ -22,7 +22,7 @@ Når du nærmer dig et vejkryds, nævner Soundscape hver vej, der fører væk fr
 
 *Detaljeret* annoncerer alt i nærheden.
 
-*Forenklet* udelader mindre stier og serviceveje og gentager sig mindre.
+*Forenklet* udelader mindre stier og stikveje og gentager sig mindre.
 
 *Essentiel* annoncerer kun gader, vejkryds og landemærker.
 

@@ -30,7 +30,7 @@ Ku buɗe menu sannan ku zaɓi *Saitunan*, sai *Sarrafa Sanarwa*. *Matakin Sanarw
 
 ## Abin da Kuke Ji
 
-*Sarrafa Sanarwa* yana da ƙarin saituna biyu. *Titina da Mahaɗun Hanyoyi* yana kunna ko kashe sanarwowin tituna da mahaɗun hanyoyi. *Wuraren da za a Sanar* yana zaɓar irin wuraren da kuke ji, kamar *Sufurin Jama'a* ko *Abinci da Abin Sha*. Ana sanar da alamominku koyaushe.
+*Sarrafa Sanarwa* yana da ƙarin saituna biyu. *Tituna da Mahaɗun Hanyoyi* yana kunna ko kashe sanarwowin tituna da mahaɗun hanyoyi. *Wuraren da za a Sanar* yana zaɓar irin wuraren da kuke ji, kamar *Sufurin Jama'a* ko *Abinci da Abin Sha*. Ana sanar da alamominku koyaushe.
 
 ## Rage Maganar Soundscape
 

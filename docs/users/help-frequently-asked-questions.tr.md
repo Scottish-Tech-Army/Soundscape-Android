@@ -21,7 +21,7 @@ Harita uygulamalarının çoğu adım adım yol tarifi verir. Soundscape çevren
 İkisini birlikte kullanabilirsiniz. Harita uygulamanızda yol tarifini başlatın, sonra aynı yere bir Soundscape işareti ayarlayın.
 
 ### Telefonumu sürekli elimde tutmam gerekir mi?
-Hayır. Siz yürürken Soundscape hareket yönünüzü kullanır. Bu yüzden telefonunuz cebinizde veya çantanızda kalabilir. Yerinizde durduğunuzda ve yönlerin doğru olmasını istediğinizde telefonu çıkarın. Telefonun üst kenarını baktığınız yöne doğrultun. Telefonunuz kilitliyse veya Soundscape ekranda değilse telefonu ayrıca yatay tutun.
+Hayır. Siz yürürken Soundscape hareket yönünüzü kullanır. Bu yüzden telefonunuz cebinizde veya çantanızda kalabilir. Yerinizde durduğunuzda ve yönlerin doğru olmasını istediğinizde telefonu çıkarın. Telefonun üst kenarını baktığınız yöne doğrultun. Telefonunuz kilitliyse veya Soundscape ekranda değilse telefonu ayrıca ekranı yukarı bakacak şekilde düz tutun.
 
 ## İşaretler ve Anonslar
 
@@ -31,7 +31,7 @@ Evet. Adresi ana ekrandaki arama çubuğuna yazın ve sonuçlardan seçin. Sonra
 ### İşaretten en iyi şekilde nasıl yararlanırım?
 İşareti kulaklarınız için bir deniz feneri gibi düşünün. Yerin kuş uçuşu nerede olduğunu gösterir, oraya giden yolu değil. Binaların çevresinden nasıl dolaşacağınızı ve yolları nasıl geçeceğinizi yine siz seçersiniz.
 
-Yüzünüz yere dönükken işaretin sesi değişir. Bu sesi bulmak için telefonunuzu yatay tutun ve yavaşça dönün.
+Yüzünüz yere dönükken işaretin sesi değişir. Bu sesi bulmak için telefonunuzu ekranı yukarı bakacak şekilde düz tutun ve yavaşça dönün.
 
 Yolun çoğunu biliyorsanız işareti sessize alın ve yaklaştığınızda sesini açın.
 
@@ -39,7 +39,7 @@ Yolun çoğunu biliyorsanız işareti sessize alın ve yaklaştığınızda sesi
 Yaklaşık 12 metre kaldığında Soundscape bunu size söyler ve işareti kaldırır. Telefonunuz konumunuzu bundan daha kesin bulamaz, bu yüzden son birkaç adım için diğer becerilerinizi kullanın. İşareti yeniden duymak için onu yeniden ayarlayın.
 
 ### Yürümeyi bıraktığımda işaret neden farklı duyuluyor?
-Telefonunuz cebinizde veya çantanızdayken Soundscape hangi yöne baktığınızı hareket yönünüzden çıkarır. Durduğunuzda bunu artık bilemez, bu yüzden işaret sanki yere sırtınız dönükmüş gibi duyulur. Yeniden yürümeye başlayın ya da telefonun üst kenarını baktığınız yöne doğrultun. Telefonunuz kilitliyse veya Soundscape ekranda değilse telefonu ayrıca yatay tutun.
+Telefonunuz cebinizde veya çantanızdayken Soundscape hangi yöne baktığınızı hareket yönünüzden çıkarır. Durduğunuzda bunu artık bilemez, bu yüzden işaret sanki yere sırtınız dönükmüş gibi duyulur. Yeniden yürümeye başlayın ya da telefonun üst kenarını baktığınız yöne doğrultun. Telefonunuz kilitliyse veya Soundscape ekranda değilse telefonu ayrıca ekranı yukarı bakacak şekilde düz tutun.
 
 ### Bir kavşakta neden bir yol adını iki kez duyuyorum?
 Soundscape kavşaktan ayrılan her yolun adını, yolun gittiği yönden söyler. Sizin yolunuzu kesen bir yol hem sola hem sağa gider, bu yüzden adını iki kez duyarsınız. Yalnızca bir sol ve bir sağ duyuyorsanız yolunuz ileride bitiyor demektir.

@@ -15,7 +15,7 @@ permalink: /users/help-frequently-asked-questions.html
 ### Yaushe ya kamata in yi amfani da Soundscape?
 Ku yi amfani da Soundscape duk lokacin da kuke waje. Yana aiki a bayan fage kuma yana gaya muku titunan da kuke kai da wuraren da kuke wucewa. Yana kuma iya taimakawa da aiki guda ɗaya, kamar bin diddigin wurin da kuke tafiya zuwa gare shi.
 
-### Ta yaya Soundscape ta bambanta da sauran manhajojin taswira?
+### Ta yaya Soundscape ya bambanta da sauran manhajojin taswira?
 Yawancin manhajojin taswira suna ba da umarnin hanya mataki-mataki. Soundscape yana gaya muku abin da ke kewaye da ku kuma yana kunna sigina daga ɓangaren inda za ku je. Ku ne kuke zaɓar hanya.
 
 Kuna iya amfani da duka biyun tare. Ku fara umarnin hanya a manhajarku ta taswira, sannan ku saita siginar Soundscape a wurin ɗaya.
@@ -44,7 +44,7 @@ Idan wayarku tana cikin aljihu ko jaka, Soundscape yana gano inda kuke fuskanta 
 ### Me ya sa nake jin sunan hanya sau biyu a mahaɗar hanya?
 Soundscape yana ambaton kowace hanya da ke fita daga mahaɗar, daga ɓangaren da take zuwa. Hanyar da ta ratsa taku tana zuwa hagu da dama, don haka kuna jin sunanta sau biyu. Idan kun ji hagu da dama kawai, hanyarku ta ƙare a gaba.
 
-### Me ya sa Soundscape ba ta sanar da kowane shago da na wuce ba?
+### Me ya sa Soundscape bai sanar da kowane shago da na wuce ba?
 Soundscape yana samun wurarensa daga OpenStreetMap, taswirar da masu sa kai suka gina. Idan wani wurin kasuwanci ba ya cikin wannan taswirar, Soundscape ba zai iya sanar da shi ba. Soundscape yana kuma taƙaita sanarwowi don kada ku ji da yawa. Don jin ƙari, ku saita *Matakin Sanarwa* zuwa *Cikakke* sannan ku duba *Wuraren da za a Sanar*.
 
 ### Me yake canjawa idan ina cikin abin hawa?

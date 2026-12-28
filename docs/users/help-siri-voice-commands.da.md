@@ -20,25 +20,25 @@ Det er Siri, der lytter, ikke Soundscape. Soundscape bruger altså aldrig din mi
 
 ## Sådan spørger du
 
-Alle kommandoer har samme form: *“Soundscape”*, så en gruppe og så dit valg. For eksempel *“Soundscape omgivelser Omkring mig”*.
+Alle kommandoer har samme form: *»Soundscape«*, så en gruppe og så dit valg. For eksempel *»Soundscape omgivelser Omkring mig«*.
 
 Du kan også stoppe efter gruppen, og så spørger Siri, hvilket valg du vil have. Hver gruppe fungerer altså som en talt menu. Der er kun syv grupper at huske.
 
 ## Det kan du bede om
 
-*“Soundscape omgivelser”* — derefter *Min placering*, *Omkring mig*, *Foran mig*, *Mærker i nærheden*, *Lydbesked om lydfyr* eller *Oplysninger om lydfyr*.
+*»Soundscape omgivelser«* — derefter *Min placering*, *Omkring mig*, *Foran mig*, *Mærker i nærheden*, *Lydbesked om lydfyr* eller *Oplysninger om lydfyr*.
 
-*“Soundscape rute”* — derefter *Næste vejpunkt*, *Forrige vejpunkt*, *Slå lydfyr fra* eller *Stop*.
+*»Soundscape rute«* — derefter *Næste vejpunkt*, *Forrige vejpunkt*, *Slå lydfyr fra* eller *Stop*.
 
-*“Soundscape start rute”* — derefter navnet på en af dine ruter.
+*»Soundscape start rute«* — derefter navnet på en af dine ruter.
 
-*“Soundscape lydfyr”* — derefter navnet på et af dine mærker.
+*»Soundscape lydfyr«* — derefter navnet på et af dine mærker.
 
-*“Soundscape stop lydfyr”*.
+*»Soundscape stop lydfyr«*.
 
-*“Soundscape detaljer”* — derefter *Lydløs*, *Essentiel*, *Forenklet* eller *Detaljeret*. *Lydløs* slår de automatiske lydbeskeder fra.
+*»Soundscape detaljer«* — derefter *Lydløs*, *Essentiel*, *Forenklet* eller *Detaljeret*. *Lydløs* slår de automatiske lydbeskeder fra.
 
-*“Soundscape liste”* — derefter *Ruter*, *Mærker* eller *Kommandoer*. *Kommandoer* læser denne liste op for dig.
+*»Soundscape liste«* — derefter *Ruter*, *Mærker* eller *Kommandoer*. *Kommandoer* læser denne liste op for dig.
 
 ## Godt at vide
 

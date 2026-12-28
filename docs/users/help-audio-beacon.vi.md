@@ -24,7 +24,7 @@ Soundscape quay lại màn hình chính và đèn hiệu bắt đầu. Màn hìn
 
 ## Tìm hướng
 
-Đèn hiệu đổi âm thanh khi bạn quay mặt về phía địa điểm hoặc đi thẳng về phía đó. Để tìm âm thanh đó, hãy giữ điện thoại nằm ngang và xoay người chậm. Bạn có thể chọn âm thanh đèn hiệu khác trong *Cài đặt*.
+Đèn hiệu đổi âm thanh khi bạn quay mặt về phía địa điểm hoặc đi thẳng về phía đó. Để tìm âm thanh đó, hãy giữ điện thoại nằm phẳng và xoay người chậm. Bạn có thể chọn âm thanh đèn hiệu khác trong *Cài đặt*.
 
 ## Tắt tiếng đèn hiệu
 

@@ -22,7 +22,7 @@ Nyissa meg a menüt, és válassza a *Beállítások*, majd a *Bemondások kezel
 
 A *Részletes* mindent bemond, ami a közelben van.
 
-Az *Egyszerűsített* kihagyja a kisebb ösvényeket és a szervizutakat, és kevesebbet ismétel.
+Az *Egyszerűsített* kihagyja a kisebb ösvényeket és a kiszolgálóutakat, és kevesebbet ismétel.
 
 Az *Alapvető* csak az utcákat, a kereszteződéseket és a nevezetességeket mondja be.
 

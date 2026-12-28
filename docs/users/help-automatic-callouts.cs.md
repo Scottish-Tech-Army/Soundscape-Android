@@ -22,7 +22,7 @@ Otevřete nabídku a vyberte *Nastavení* a pak *Spravovat hlášení*. *Podrobn
 
 *Podrobný* ohlašuje vše v okolí.
 
-*Zjednodušený* vynechává menší pěšiny a obslužné cesty a méně se opakuje.
+*Zjednodušený* vynechává menší pěšiny a účelové komunikace a méně se opakuje.
 
 *Základní* ohlašuje jen ulice, křižovatky a orientační body.
 

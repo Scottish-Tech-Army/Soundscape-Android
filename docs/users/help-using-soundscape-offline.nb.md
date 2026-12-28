@@ -16,7 +16,7 @@ Soundscape laster vanligvis ned kartdata mens du beveger deg. Uten internettforb
 
 ## Laste ned et offlinekart
 
-1. Åpne menyen og velg *Offline-kart*.
+1. Åpne menyen og velg *Offlinekart*.
 
 2. Velg et kart under *Offlinekart i nærheten*.
 
@@ -24,9 +24,9 @@ Soundscape laster vanligvis ned kartdata mens du beveger deg. Uten internettforb
 
 Kart kan være store, så bruk Wi-Fi hvis du kan.
 
-Hvis du ikke kan laste ned et offlinekart, kan noen som kan, sende deg kartfilen, for eksempel i en meldingsapp. For å installere det åpner du *Offline-kart*, velger *Importer offlinekart fra fil* og velger filen.
+Hvis du ikke kan laste ned et offlinekart, kan noen som kan, sende deg kartfilen, for eksempel i en meldingsapp. For å installere det åpner du *Offlinekart*, velger *Importer offlinekart fra fil* og velger filen.
 
-For å gi et nedlastet kart videre til noen andre åpner du *Offline-kart*, velger kartet og velger deretter *Del offlinekart*. Kartfiler er ofte for store for e-post, men kan sendes i mange meldingsapper eller direkte til en telefon i nærheten. På Android-telefoner lagrer *Lagre en kopi* filen der du velger, for eksempel på en USB-minnepinne.
+For å gi et nedlastet kart videre til noen andre åpner du *Offlinekart*, velger kartet og velger deretter *Del offlinekart*. Kartfiler er ofte for store for e-post, men kan sendes i mange meldingsapper eller direkte til en telefon i nærheten. På Android-telefoner lagrer *Lagre en kopi* filen der du velger, for eksempel på en USB-minnepinne.
 
 ## Uten offlinekart
 

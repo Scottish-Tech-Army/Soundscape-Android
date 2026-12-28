@@ -26,7 +26,7 @@ Bruk en rute for å lære en ny strekning, eller for å holde kursen på en du k
 
 ## Følge en rute
 
-Velg ruten på skjermen *Ruter*, og velg deretter *Start rute*. For å følge den baklengs velger du *Start rute i revers*. På startskjermen flytter *Neste veipunkt* og *Forrige veipunkt* lydsignalet langs ruten. *Stopp rute* avslutter den.
+Velg ruten på skjermen *Ruter*, og velg deretter *Start rute*. For å følge den baklengs velger du *Start rute i omvendt rekkefølge*. På startskjermen flytter *Neste veipunkt* og *Forrige veipunkt* lydsignalet langs ruten. *Stopp rute* avslutter den.
 
 ## Endre en rute
 

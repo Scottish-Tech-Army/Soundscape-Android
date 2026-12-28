@@ -22,7 +22,7 @@ Otvorte menu a vyberte *Nastavenia* a potom *Spravovať oznámenia*. *Podrobnos�
 
 *Podrobný* ohlasuje všetko v okolí.
 
-*Zjednodušený* vynecháva menšie chodníky a obslužné cesty a menej sa opakuje.
+*Zjednodušený* vynecháva menšie cestičky a účelové cesty a menej sa opakuje.
 
 *Základný* ohlasuje len ulice, križovatky a orientačné body.
 

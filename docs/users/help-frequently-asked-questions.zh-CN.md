@@ -12,10 +12,10 @@ permalink: /users/help-frequently-asked-questions.html
 
 ## 关于 Soundscape
 
-### 我应该在什么时候使用Soundscape？
+### 我应该在什么时候使用 Soundscape？
 只要外出，随时都可以使用 Soundscape。它在后台运行，告诉您所在的街道和经过的地点。它也可以帮您完成一件事，比如留意您正步行前往的地点。
 
-### Soundscape与其他地图应用有何不同？
+### Soundscape 与其他地图应用有何不同？
 大多数地图应用提供逐个转弯的导航。Soundscape 告诉您周围有什么，并从目的地的方向播放信标。走哪条路，您自己选。
 
 两者可以一起使用。先在地图应用中开始导航，再在同一地点设置 Soundscape 信标。
@@ -44,7 +44,7 @@ permalink: /users/help-frequently-asked-questions.html
 ### 为什么在路口会听到同一个路名两次？
 Soundscape 会说出从路口延伸出去的每一条道路，声音来自该道路延伸的方向。与您所在道路交叉的那条路既向左又向右，所以您会听到它的名称两次。如果只听到左边和右边，说明您所在的道路在前方到头了。
 
-### 为什么Soundscape不会播报我经过的每家商铺？
+### 为什么 Soundscape 不会播报我经过的每家商铺？
 Soundscape 的地点来自 OpenStreetMap，这是一张由志愿者共同绘制的地图。如果某家商户不在这张地图上，Soundscape 就无法播报它。Soundscape 还会限制提示的数量，以免您听到太多。要听到更多，请把*提示详细程度*设为*详细*，并检查*要播报的地点*。
 
 ### 乘车时会有什么变化？
@@ -62,7 +62,7 @@ Soundscape 不会保留过去提示的列表。请用主屏幕底部的按钮再
 
 ## 手机、电池和地图
 
-### Soundscape可以在什么手机上运行？
+### Soundscape 可以在什么手机上运行？
 Soundscape 可在运行 iOS 16 或更高版本的 iPhone 上使用，也可在运行 Android 11 或更高版本的 Android 手机上使用。
 
 ### 我需要耳机吗？
@@ -77,7 +77,7 @@ Soundscape 会一直使用您的位置，这会耗电。要少耗一些电：
 
 3. 用完后，关闭 Soundscape。
 
-### Soundscape使用多少移动数据？
+### Soundscape 使用多少移动数据？
 Soundscape 会在您移动时下载少量地图数据。要大幅减少流量，请在出行前通过 Wi-Fi 下载离线地图。打开菜单并选择*离线地图*。
 
 ### 什么是 OpenStreetMap？

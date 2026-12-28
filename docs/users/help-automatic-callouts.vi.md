@@ -18,7 +18,7 @@ Khi bạn đến gần một giao lộ, Soundscape nêu tên từng con đườn
 
 ## Bạn nghe nhiều hay ít
 
-Mở menu và chọn *Cài đặt*, rồi *Quản lý thông báo thoại*. *Mức chi tiết thông báo* có bốn mức.
+Mở menu và chọn *Cài đặt*, rồi *Quản lý thông báo âm thanh*. *Mức chi tiết thông báo* có bốn mức.
 
 *Chi tiết* thông báo mọi thứ ở gần.
 
@@ -30,7 +30,7 @@ Mở menu và chọn *Cài đặt*, rồi *Quản lý thông báo thoại*. *M�
 
 ## Bạn nghe những gì
 
-*Quản lý thông báo thoại* còn hai cài đặt nữa. *Đường phố và giao lộ* bật hoặc tắt thông báo về đường phố và giao lộ. *Địa điểm cần thông báo* chọn những loại địa điểm bạn nghe, chẳng hạn *Phương tiện công cộng* hoặc *Ăn uống*. Các điểm đánh dấu của bạn luôn được thông báo.
+*Quản lý thông báo âm thanh* còn hai cài đặt nữa. *Đường phố và giao lộ* bật hoặc tắt thông báo về đường phố và giao lộ. *Địa điểm cần thông báo* chọn những loại địa điểm bạn nghe, chẳng hạn *Phương tiện công cộng* hoặc *Ăn uống*. Các điểm đánh dấu của bạn luôn được thông báo.
 
 ## Làm cho Soundscape ít nói hơn
 
@@ -38,7 +38,7 @@ Nhấn *trước* trên bộ điều khiển của tai nghe. Mỗi lần nhấn 
 
 ## Tạm dừng Soundscape một lúc
 
-Chọn nút *Ngủ* ở đầu màn hình chính. Soundscape ngừng dùng vị trí của bạn và không phát âm thanh cho đến khi bạn chọn *Đánh thức ngay*. Hoặc chọn *Thức dậy khi rời đi*, và Soundscape thức dậy khi bạn rời khỏi nơi đang ở.
+Chọn nút *Ngủ* ở đầu màn hình chính. Soundscape ngừng dùng vị trí của bạn và không phát âm thanh cho đến khi bạn chọn *Đánh thức ngay*. Hoặc chọn *Đánh thức khi rời đi*, và Soundscape thức dậy khi bạn rời khỏi nơi đang ở.
 
 ## Trên xe hoặc trên tàu
 

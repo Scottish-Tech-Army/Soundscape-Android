@@ -22,7 +22,7 @@ Otvorite izbornik i odaberite *Postavke*, zatim *Upravljanje najavama*. *Razina 
 
 *Detaljno* najavljuje sve u blizini.
 
-*Pojednostavljeno* izostavlja manje staze i servisne ceste te se manje ponavlja.
+*Pojednostavljeno* izostavlja manje staze i pristupne ceste te se manje ponavlja.
 
 *Osnovno* najavljuje samo ulice, raskrižja i znamenitosti.
 
@@ -34,7 +34,7 @@ Otvorite izbornik i odaberite *Postavke*, zatim *Upravljanje najavama*. *Razina 
 
 ## Kako stišati Soundscape
 
-Pritisnite *previous* na upravljaču slušalica. Svaki pritisak prelazi jednu razinu tiše: *Detaljno*, *Pojednostavljeno*, *Osnovno*, zatim *Bez zvuka*. Još jedan pritisak vraća na *Detaljno*. Pogledajte stranicu pomoći *Upotreba upravljanja medijima*.
+Pritisnite *prethodno* na upravljaču slušalica. Svaki pritisak prelazi jednu razinu tiše: *Detaljno*, *Pojednostavljeno*, *Osnovno*, zatim *Bez zvuka*. Još jedan pritisak vraća na *Detaljno*. Pogledajte stranicu pomoći *Upotreba upravljanja medijima*.
 
 ## Zaustavljanje Soundscapea na neko vrijeme
 

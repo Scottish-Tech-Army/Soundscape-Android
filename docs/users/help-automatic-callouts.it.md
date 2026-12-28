@@ -22,7 +22,7 @@ Apri il menu e seleziona *Impostazioni*, poi *Gestisci notifiche*. *Dettaglio de
 
 *Dettagliato* annuncia tutto ciò che è nelle vicinanze.
 
-*Semplificato* tralascia i sentieri minori e le strade di servizio, e si ripete meno.
+*Semplificato* tralascia i sentieri minori e le strade d'accesso, e si ripete meno.
 
 *Essenziale* annuncia solo strade, incroci e punti di riferimento.
 

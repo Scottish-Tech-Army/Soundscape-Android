@@ -22,7 +22,7 @@ Buka menu dan pilih *Pengaturan*, lalu *Kelola Pemberitahuan*. *Tingkat Detail P
 
 *Rinci* memberitahukan semua yang ada di sekitar.
 
-*Sederhana* melewatkan jalan setapak kecil dan jalan layanan, dan lebih jarang mengulang.
+*Sederhana* melewatkan jalan setapak kecil dan jalan servis, dan lebih jarang mengulang.
 
 *Esensial* hanya memberitahukan jalan, persimpangan, dan landmark.
 
@@ -38,7 +38,7 @@ Tekan *sebelumnya* pada kontrol headphone Anda. Setiap tekanan turun satu tingka
 
 ## Menghentikan Soundscape Sementara
 
-Pilih tombol *Tidur* di bagian atas layar utama. Soundscape berhenti menggunakan lokasi Anda dan tidak bersuara sampai Anda memilih *Bangunkan Sekarang*. Atau pilih *Bangun Saat Pergi*, dan Soundscape bangun saat Anda meninggalkan tempat Anda berada.
+Pilih tombol *Tidur* di bagian atas layar utama. Soundscape berhenti menggunakan lokasi Anda dan tidak bersuara sampai Anda memilih *Bangunkan Sekarang*. Atau pilih *Bangunkan Saat Pergi*, dan Soundscape bangun saat Anda meninggalkan tempat Anda berada.
 
 ## Di Kendaraan atau Kereta
 

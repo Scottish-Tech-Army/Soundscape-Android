@@ -24,7 +24,7 @@ Soundscape ana ekrana döner ve işaret başlar. Ana ekran yerin adını ve ne k
 
 ## Yönü Bulma
 
-Yüzünüz yere dönükken veya doğrudan ona doğru yürürken işaretin sesi değişir. Bu sesi bulmak için telefonunuzu yatay tutun ve yavaşça dönün. *Ayarlar* bölümünden farklı bir işaret sesi seçebilirsiniz.
+Yüzünüz yere dönükken veya doğrudan ona doğru yürürken işaretin sesi değişir. Bu sesi bulmak için telefonunuzu ekranı yukarı bakacak şekilde düz tutun ve yavaşça dönün. *Ayarlar* bölümünden farklı bir işaret sesi seçebilirsiniz.
 
 ## İşareti Sessize Alma
 

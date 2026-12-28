@@ -29,7 +29,7 @@ Ne. Med hojo Soundscape uporablja vašo smer gibanja. Zato lahko telefon ostane 
 Da. Vnesite naslov v iskalno polje na domačem zaslonu in ga izberite med rezultati. Nato izberite *Zaženi zvočni svetilnik*. Če želite naslov ohraniti za naslednjič, izberite *Shrani kot oznako*.
 
 ### Kako čim bolje izkoristiti svetilnik?
-Svetilnik si predstavljajte kot svetilnik za svoja ušesa. Pokaže, kje je kraj v zračni črti, ne pa poti do njega. Še vedno sami izbirate, kako boste obšli stavbe in prečkali ceste.
+Zvočni svetilnik je kot pravi svetilnik na obali, le da je za vaša ušesa. Pokaže, kje je kraj v zračni črti, ne pa poti do njega. Še vedno sami izbirate, kako boste obšli stavbe in prečkali ceste.
 
 Svetilnik spremeni zvok, ko gledate proti kraju. Ta zvok najdete tako, da držite telefon vodoravno in se počasi obračate.
 

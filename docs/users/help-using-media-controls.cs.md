@@ -16,7 +16,7 @@ Ne všechna sluchátka mají všechna tři tlačítka.
 
 Tlačítka ovládají Soundscape jen tehdy, když zvuk nepřehrává žádná jiná aplikace. Pokud posloucháte hudbu nebo podcast, tlačítka ovládají tuto aplikaci.
 
-Tlačítka mohou fungovat dvěma způsoby: *Původní režim* nebo *Zvukové menu*. Způsob vyberete tak, že otevřete nabídku a vyberete *Nastavení* a pak *Ovládání médií*.
+Tlačítka mohou fungovat dvěma způsoby: *Původní režim* nebo *Zvuková nabídka*. Způsob vyberete tak, že otevřete nabídku a vyberete *Nastavení* a pak *Ovládání médií*.
 
 ## Původní režim
 
@@ -26,9 +26,9 @@ Tlačítka mohou fungovat dvěma způsoby: *Původní režim* nebo *Zvukové men
 
 *Předchozí* přesune maják na předchozí trasový bod, když jdete po trase. Jinak změní *Podrobnost hlášení*. Každé stisknutí přejde o jednu úroveň tišeji: *Podrobný*, *Zjednodušený*, *Základní* a pak *Bez zvuku*. Další stisknutí se vrátí na *Podrobný*. Soundscape řekne název nové úrovně.
 
-## Zvukové menu
+## Zvuková nabídka
 
-Zvukové menu vám dává víc akcí se stejnými třemi tlačítky. Soundscape každou možnost přečte nahlas.
+Zvuková nabídka vám dává víc akcí se stejnými třemi tlačítky. Soundscape každou možnost přečte nahlas.
 
 *Další* přejde na další možnost. Po poslední možnosti se vrátí na první.
 
@@ -36,5 +36,5 @@ Zvukové menu vám dává víc akcí se stejnými třemi tlačítky. Soundscape 
 
 *Předchozí* změní *Podrobnost hlášení*, stejně jako *Původní režim*.
 
-Menu začíná čtyřmi skupinami: *Slyšet své okolí*, *Ovládání trasy*, *Spustit trasu* a *Spustit zvukový maják*. Vyberte skupinu a uslyšíte její akce. *Slyšet své okolí* a *Ovládání trasy* končí položkou *Hlavní nabídka*, která vás vrátí ke čtyřem skupinám.
+Nabídka začíná čtyřmi skupinami: *Slyšet své okolí*, *Ovládání trasy*, *Spustit trasu* a *Spustit zvukový maják*. Vyberte skupinu a uslyšíte její akce. *Slyšet své okolí* a *Ovládání trasy* končí položkou *Hlavní nabídka*, která vás vrátí ke čtyřem skupinám.
 

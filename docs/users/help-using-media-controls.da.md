@@ -36,5 +36,5 @@ Lydmenuen giver dig flere handlinger med de samme tre knapper. Soundscape læser
 
 *Forrige* ændrer *Detaljeniveau for lydbeskeder*, ligesom i *Originaltilstand*.
 
-Menuen begynder med fire grupper: *Hør mine omgivelser*, *Rutekontrol*, *Start rute* og *Start lydfyr*. Vælg en gruppe for at høre dens handlinger. *Hør mine omgivelser* og *Rutekontrol* slutter med *Topmenu*, som fører dig tilbage til de fire grupper.
+Menuen begynder med fire grupper: *Hør mine omgivelser*, *Rutekontrol*, *Start rute* og *Start lydfyr*. Vælg en gruppe for at høre dens handlinger. *Hør mine omgivelser* og *Rutekontrol* slutter med *Hovedmenu*, som fører dig tilbage til de fire grupper.
 

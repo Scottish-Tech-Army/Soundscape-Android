@@ -18,7 +18,7 @@ Soundscape এই চমৎকার তৃতীয় পক্ষের ল�
 
 আমরা যে ম্যাপিং টাইলগুলি ব্যবহার করি তা তৈরি করতে [©OpenMapTiles](https://github.com/openmaptiles/openmaptiles/blob/master/LICENSE.md) ব্যবহার করা হয়।
 
-৩ডি অডিও তৈরি করতে [Steam Audio library ©Valve Corporation](https://github.com/ValveSoftware/steam-audio) ব্যবহার করা হয়, এবং এটি [Apache 2.0 license](https://github.com/ValveSoftware/steam-audio/blob/master/LICENSE.md)-এর অধীনে ব্যবহারের জন্য উপলব্ধ।
+3D অডিও তৈরি করতে [Steam Audio library ©Valve Corporation](https://github.com/ValveSoftware/steam-audio) ব্যবহার করা হয়, এবং এটি [Apache 2.0 license](https://github.com/ValveSoftware/steam-audio/blob/master/LICENSE.md)-এর অধীনে ব্যবহারের জন্য উপলব্ধ।
 
 কম লেটেন্সিতে অডিও চালাতে [Oboe library ©The Android Open Source Project](https://github.com/google/oboe) ব্যবহার করা হয়, এবং এটি [Apache 2.0 license](https://github.com/google/oboe/blob/main/LICENSE)-এর অধীনে ব্যবহারের জন্য উপলব্ধ।
 

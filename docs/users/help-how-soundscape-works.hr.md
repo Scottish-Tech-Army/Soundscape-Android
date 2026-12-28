@@ -26,7 +26,7 @@ Zvučni svjetionik je zvuk koji dolazi iz smjera mjesta koje odaberete. Pokazuje
 
 ## U kojem smjeru gledate
 
-Dok hodate, Soundscape koristi vaš smjer kretanja. Zato telefon može ostati u džepu ili torbi. Kad stojite na mjestu, usmjerite vrh telefona u smjeru u kojem gledate. Soundscape tada koristi telefon kao kompas. Ako je telefon zaključan ili Soundscape nije na zaslonu, držite telefon i vodoravno.
+Dok hodate, Soundscape koristi vaš smjer kretanja. Zato telefon može ostati u džepu ili torbi. Kad stojite na mjestu, usmjerite vrh telefona u smjeru u kojem gledate. Soundscape tada koristi telefon kao kompas. Ako je telefon zaključan ili Soundscape nije na zaslonu, držite telefon i vodoravno, zaslonom prema gore.
 
 ## Slušalice
 

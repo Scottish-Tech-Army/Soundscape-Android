@@ -12,5 +12,5 @@ permalink: /users/help-my-location.html
 
 *Konumum* nerede olduğunuzu söyler. Hangi yöne baktığınızı veya ilerlediğinizi, sonra da bulunduğunuz sokağı veya adresi söyler. Otobüsten indiğinizde, bir binadan çıktığınızda veya yönünüzü kaybettiğinizde kullanın.
 
-Yerinizde duruyorsanız önce telefonun üst kenarını baktığınız yöne doğrultun. Telefonunuz kilitliyse veya Soundscape ekranda değilse telefonu ayrıca yatay tutun.
+Yerinizde duruyorsanız önce telefonun üst kenarını baktığınız yöne doğrultun. Telefonunuz kilitliyse veya Soundscape ekranda değilse telefonu ayrıca ekranı yukarı bakacak şekilde düz tutun.
 

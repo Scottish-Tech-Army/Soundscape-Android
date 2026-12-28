@@ -36,5 +36,5 @@ Sesli menü aynı üç düğmeyle size daha fazla işlem sunar. Soundscape her s
 
 *Geri* tıpkı *Orijinal Mod* gibi *Anons Ayrıntısı* ayarını değiştirir.
 
-Menü dört grupla başlar: *Çevreyi Duyur*, *Rota kontrolü*, *Rotayı Başlat* ve *Sesli İşareti Başlat*. İşlemlerini duymak için bir grup seçin. *Çevreyi Duyur* ve *Rota kontrolü* grupları *Üst Menü* seçeneğiyle biter; bu seçenek sizi dört gruba geri götürür.
+Menü dört grupla başlar: *Çevreyi Duyur*, *Rota kontrolü*, *Rotayı Başlat* ve *Sesli İşareti Başlat*. İşlemlerini duymak için bir grup seçin. *Çevreyi Duyur* ve *Rota kontrolü* grupları *Ana Menü* seçeneğiyle biter; bu seçenek sizi dört gruba geri götürür.
 
