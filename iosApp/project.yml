@@ -301,7 +301,24 @@ targets:
           - soundscape
         NSExtension:
           NSExtensionAttributes:
-            NSExtensionActivationRule: 'SUBQUERY(extensionItems, $extensionItem, SUBQUERY($extensionItem.attachments, $attachment, ANY $attachment.registeredTypeIdentifiers UTI-CONFORMS-TO "com.apple.mapkit.map-item" || ANY $attachment.registeredTypeIdentifiers UTI-CONFORMS-TO "public.url" || ANY $attachment.registeredTypeIdentifiers UTI-CONFORMS-TO "public.plain-text").@count > 0).@count > 0'
+            # The second half turns the extension down for a shared file: an offline map,
+            # route or GPX file. A file URL conforms to public.url, and a messaging app may
+            # add a text caption, so without it the extension accepted files it can only
+            # throw away. Where it accepts, the share sheet shows it as "Soundscape" in
+            # place of the app itself, so opening a map from WhatsApp did nothing. Turned
+            # down, the share sheet hands the file to the app through
+            # CFBundleDocumentTypes, as Files and AirDrop do.
+            NSExtensionActivationRule: >-
+              SUBQUERY(extensionItems, $extensionItem, SUBQUERY($extensionItem.attachments, $attachment,
+              ANY $attachment.registeredTypeIdentifiers UTI-CONFORMS-TO "com.apple.mapkit.map-item" ||
+              ANY $attachment.registeredTypeIdentifiers UTI-CONFORMS-TO "public.url" ||
+              ANY $attachment.registeredTypeIdentifiers UTI-CONFORMS-TO "public.plain-text").@count > 0).@count > 0
+              AND SUBQUERY(extensionItems, $extensionItem, SUBQUERY($extensionItem.attachments, $attachment,
+              ANY $attachment.registeredTypeIdentifiers UTI-CONFORMS-TO "public.file-url" ||
+              ANY $attachment.registeredTypeIdentifiers UTI-CONFORMS-TO "org.scottishtecharmy.soundscape.pmtiles" ||
+              ANY $attachment.registeredTypeIdentifiers UTI-CONFORMS-TO "org.scottishtecharmy.soundscape.route-json" ||
+              ANY $attachment.registeredTypeIdentifiers UTI-CONFORMS-TO "public.json" ||
+              ANY $attachment.registeredTypeIdentifiers UTI-CONFORMS-TO "com.topografix.gpx").@count > 0).@count == 0
           NSExtensionPointIdentifier: com.apple.share-services
           NSExtensionPrincipalClass: $(PRODUCT_MODULE_NAME).ShareViewController
     settings:

@@ -86,6 +86,13 @@ file in the app's own Inbox is moved into place. Files opens the user's own file
 that one is copied, never moved; on the phone's own storage the copy is an APFS clone, which takes
 no extra space.
 
+From a share sheet (WhatsApp's, for one), the file reaches the app only if the Share Extension
+turns it down. When both accept an item, the share sheet's "Soundscape" is the extension, which
+handles Apple Maps places and links but can't hand a file to the app. A file URL conforms to
+`public.url`, and a messaging app may add a text caption, so the extension's
+`NSExtensionActivationRule` in `project.yml` turns down any item that has a file, an offline
+map, a route or a GPX file in it.
+
 ### Sharing a downloaded extract
 The details of a downloaded map have *Share offline map*, and on Android *Save a copy* as well.
 Neither is offered for a damaged map. Extracts are large, so sharing never makes a copy first:
