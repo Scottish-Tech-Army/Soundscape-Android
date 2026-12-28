@@ -189,4 +189,24 @@ class MvtFeatureTypeTextTest {
     fun platformIsCalledAPlatformNotAPath() {
         assertEquals("Osm_platform", text("path", "platform"))
     }
+
+    @Test
+    fun naptanLandmarkIsOnlyThePlaceItself() {
+        assertEquals("Primary School", naptanLandmarkName("at Primary School"))
+        assertEquals("Library", naptanLandmarkName("Opp. Library"))
+        assertEquals("St Mary's Church", naptanLandmarkName("o/s St Mary's Church"))
+        assertEquals("Town Hall", naptanLandmarkName(" adjacent to Town Hall "))
+        // A place whose name only starts with the same letters is left alone
+        assertEquals("Marks & Spencer", naptanLandmarkName("Marks & Spencer"))
+        assertEquals("Nearby Stores", naptanLandmarkName("Nearby Stores"))
+        assertEquals("Atholl Arms", naptanLandmarkName("Atholl Arms"))
+        assertEquals("9 Maulsford Avenue", naptanLandmarkName("at 9 Maulsford Avenue"))
+    }
+
+    @Test
+    fun naptanLandmarkThatIsOnlyAHouseNumberIsLeftOut() {
+        for (landmark in listOf("at 44-66", "at 19", "Opp 23/24", "1A", "No 235", "outside No. 7", "")) {
+            assertNull(naptanLandmarkName(landmark), landmark)
+        }
+    }
 }

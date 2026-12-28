@@ -27,6 +27,25 @@ private val naptanBearingDirections = mapOf(
 
 private data class NaptanBusStopName(val displayName: String, val landmark: String?)
 
+// The words that some of NaPTAN's landmarks start with, to say where the stop is
+private val naptanLandmarkPosition = Regex(
+    "^(at|opp|opposite|o/s|outside|adj|adjacent|nr|near|before|after|next)\\.?\\s+(to\\s+)?",
+    RegexOption.IGNORE_CASE
+)
+
+// "19", "44-66", "12a" or "No 235", which is a house number and not something anyone would recognise
+private val houseNumbersOnly = Regex("(no\\.?\\s*)?\\d[\\d\\s,/&-]*[a-z]?\\.?", RegexOption.IGNORE_CASE)
+
+/**
+ * The place that a `naptanLandmark` names, or null if it doesn't name one. Around one in five of
+ * Glasgow's begin with a word saying where the stop is relative to it ("at Primary School", "opp
+ * Library", "o/s Church"). That can't follow the "for" that callouts put in front of a landmark, and
+ * the abbreviations aren't words to a speech engine, so only the place itself is kept.
+ */
+internal fun naptanLandmarkName(landmark: String): String? =
+    landmark.trim().replace(naptanLandmarkPosition, "").trim()
+        .takeIf { it.isNotEmpty() && !houseNumbersOnly.matches(it) }
+
 /**
  * Reformats a NaPTAN-imported bus stop's callout as "CommonName, Locality" - or "CommonName,
  * Locality Directionbound" when the stop's `naptanBearing` tag is present - e.g. "Main Street,
@@ -70,8 +89,8 @@ private fun formatNaptanBusStopName(feature: MvtFeature, name: String, localized
         commonName
     }
 
-    val landmark = (properties["naptanLandmark"] as? String)?.trim()?.takeIf {
-        it.isNotEmpty() && !it.equals(commonName, ignoreCase = true) && !it.equals(locality, ignoreCase = true)
+    val landmark = (properties["naptanLandmark"] as? String)?.let { naptanLandmarkName(it) }?.takeIf {
+        !it.equals(commonName, ignoreCase = true) && !it.equals(locality, ignoreCase = true)
     }
     return NaptanBusStopName(displayName, landmark)
 }
