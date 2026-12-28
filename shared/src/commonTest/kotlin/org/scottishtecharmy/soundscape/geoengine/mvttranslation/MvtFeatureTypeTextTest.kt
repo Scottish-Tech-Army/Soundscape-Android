@@ -138,6 +138,7 @@ class MvtFeatureTypeTextTest {
         assertEquals("Osm_clinic", text("hospital", "clinic")) // Hospital
         assertEquals("Osm_ruins", text("castle", "ruins")) // Castle
         assertEquals("Osm_lawyer", text("office", "lawyer")) // Office
+        assertEquals("Osm_taxi", text("office", "taxi")) // Office
         assertEquals("Osm_hardware", text("shop", "hardware")) // Shop
     }
 

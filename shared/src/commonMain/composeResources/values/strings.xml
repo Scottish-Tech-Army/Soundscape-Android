@@ -1553,7 +1553,7 @@ Please continue to report any problems, however small, through “Contact suppor
     <string name="osm_restroom">Restroom</string>
     <!-- OpenStreetMap amenity=parking. Used to describe a facility used by the public, customers, or other authorised users for parking motor vehicles, such as cars and trucks, commonly known as a car park (British English) or parking lot (American English). -->
     <string name="osm_parking_lot">Parking Lot</string>
-    <!-- OpenStreetMap amenity=taxi. A taxi rank: where taxis wait for passengers and where you go to get one. -->
+    <!-- Not used: taxi ranks are osm_taxi. -->
     <string name="osm_taxi_waiting_area">Taxi Waiting Area</string>
     <!-- OpenStreetMap amenity=bicycle_parking. Refers to any parking space designed for bicycles, where one can leave a pedal cycle unattended in reasonable security. -->
     <string name="osm_bike_parking">Bike Parking</string>
@@ -1747,7 +1747,7 @@ Please continue to report any problems, however small, through “Contact suppor
     <string name="osm_parking_entrance">Parking Entrance</string>
     <!-- OpenStreetMap amenity=bench. A seat for public use. -->
     <string name="osm_bench">Bench</string>
-    <!-- OpenStreetMap term taxi. A taxi stand or rank for hire vehicles.-->
+    <!-- OpenStreetMap amenity=taxi. A taxi rank: where taxis wait for passengers and where you go to get one. Also heard for office=taxi, a taxi company's office. -->
     <string name="osm_taxi">Taxi Stand</string>
     <!-- OpenStreetMap amenity=post_office. A facility offering postal services. -->
     <string name="osm_post_office">Post Office</string>

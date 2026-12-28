@@ -645,7 +645,7 @@ Continue a comunicar quaisquer problemas, por pequenos que sejam, através de «
     <string name="osm_lift_gate">Cancela</string>
     <string name="osm_toilets">Sanitários</string>
     <string name="osm_parking">Estacionamento</string>
-    <string name="osm_taxi">Paragem de táxis</string>
+    <string name="osm_taxi">Praça de táxis</string>
     <string name="osm_bicycle_parking">Estacionamento para bicicletas</string>
     <string name="osm_fuel">Posto de combustível</string>
     <string name="osm_recycling">Reciclagem</string>
