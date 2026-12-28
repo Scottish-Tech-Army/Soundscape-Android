@@ -31,6 +31,29 @@ scripts/find-stale-translations.py --lang de --acknowledge <key> ...
 ```
 This records the current English for that string in `translations/stale-acknowledged.json`, and the string stays quiet until the English changes again.
 
+### Comments on map feature names
+
+The `osm_*` strings name kinds of place on the map, and most are one or two words that could mean several things. Their comments follow a fixed form:
+
+```
+<!-- OpenStreetMap shop=gas. A shop that sells or refills bottles of gas for cooking or heating. Not a petrol station: that is osm_gas_station. -->
+```
+
+* Start with `OpenStreetMap` and the exact tag, then a full stop. Join two tags with ` + `, as in `leisure=pitch + sport=tennis`. Find the right tag from how the value reaches the app, not from the English word: `office=religion` is the office of a church, not a church. [taginfo](https://taginfo.openstreetmap.org) shows how often each tag is used and what it means.
+* Say what the user would find there, in plain words. If the English could be misread, say what it is not.
+* If no current tag has the value, say so instead of naming one.
+
+The tag is also read by `scripts/compare-id-translations.py`, so a wrong one compares the string with the wrong feature.
+
+### Comparing with OpenStreetMap's translations
+
+`scripts/compare-id-translations.py` compares our `osm_*` translations with the names that volunteers wrote for iD, OpenStreetMap's editor. It is a check that doesn't depend on AI:
+```
+scripts/compare-id-translations.py --lang de   # German strings that have nothing in common with iD's
+scripts/compare-id-translations.py --by-key    # strings that differ from iD in many languages
+```
+A difference is a reason to look, not an error. iD names features for people who edit maps, and some of its translations are wrong. A string that differs in most languages usually has an English label or comment that says the wrong thing. iD has nothing for Hausa, Marathi and Swahili, almost nothing for Hindi, and only a little for Bengali, Punjabi, Tamil, Telugu and Urdu. French (Canada) is compared with French.
+
 ### Feedback from native speakers
 
 Questionnaire answers, emails and Weblate suggestions are turned into recorded decisions in `translations/guidance/<code>.md`, with a corpus-wide sweep for every other string each decision affects. `translations/guidance/_common.md` holds the rules that apply to every language. These files are what every later translation and review pass starts from, so a correction isn't undone by the next pass. The `translation-feedback` and `translation-review` skills do this work. Weblate suggestions are collected with `.claude/skills/translate/scripts/weblate_sync.py suggestions`, which writes one file per language with open suggestions for the feedback skill to review.
