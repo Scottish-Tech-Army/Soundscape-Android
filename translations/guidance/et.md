@@ -182,3 +182,9 @@ Left for a speaker: `osm_chemist` is «Apteek», the same as the pharmacy; is th
 - `confect_name_to_dead_end_via` «%1$s kuni ummiktee, vahepeal %2$s» → «%1$s kuni ummiktee, teepeal %2$s»
 - `confect_name_to_locked_gate_via` «%1$s lukustatud väravani, vahepeal %2$s» → «%1$s lukustatud väravani, teepeal %2$s»
 - `confect_name_to_no_access_gate_via` «%1$s läbipääsukeeluga väravani, vahepeal %2$s» → «%1$s läbipääsukeeluga väravani, teepeal %2$s»
+
+**2026-12-29 — map names whose English was vague or wrong, no speaker involved.** Eight English names changed, and the comment of `osm_water_tap`: it is any public tap, so its name must not promise that the water is safe. All `unconfirmed`.
+- `osm_9pin` «Kägel» → «Keegel»
+- `osm_works` «Tööstusettevõte» → «Tehas»
+- `osm_stand_builder` «Stendiehitaja» → «Messistendide ehitaja»
+- `osm_public` «Avalik rajatis» → «Avalik hoone»

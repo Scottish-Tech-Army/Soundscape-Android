@@ -198,3 +198,6 @@ Not changed: the comma in «Herää kun poistut» (see 2026-12-07).
 - `directions_name_is_currently` «%1$s on tällä hetkellä %2$s.» → «%1$s, etäisyys tällä hetkellä %2$s.». "X on tällä hetkellä 700 metriä" sounds like the size of the place; "etäisyys" makes it a distance, as in the other distance callouts.
 - `osm_toll_booth` «Maksupiste» → «Tietullipiste». "Maksupiste" is any place to pay, such as a till; it doesn't say road toll.
 - `osm_hampshire_gate` «Hampshire-portti» → «Lanka-aitaportti».
+
+**2026-12-29 — map names whose English was vague or wrong, no speaker involved.** Eight English names changed, and the comment of `osm_water_tap`: it is any public tap, so its name must not promise that the water is safe. All `unconfirmed`.
+- `osm_public` «Julkinen tila» → «Julkinen rakennus»

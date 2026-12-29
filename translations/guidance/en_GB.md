@@ -173,3 +173,25 @@ Left for a person: `osm_water_tap` «Drinking Water Tap» promises that the wate
 **2026-12-29 — obstacles, "via" phrases, distances and crossings, no speaker involved.** Medium findings of the review in `translations/review/2026-12-28-corrected-comments/`. In English, `osm_hampshire_gate` is now "Wire Fence Gate" and `osm_swing_gate` "Swing Barrier". All `unconfirmed`.
 - `osm_hampshire_gate` «Hampshire Gate» → «Wire Fence Gate».
 - `osm_swing_gate` «Swing Gate» → «Swing Barrier».
+
+**2026-12-29 — review of the strings changed since `upstream/main`, approved by Dave.** The nine marked * were wrong in the US English too, which changed with them. The question about `osm_water_tap` is settled: OpenStreetMap uses the tag for any public tap, and about 10% are marked as not drinkable, so the name must not promise that the water is safe.
+- `osm_water_tap` «Drinking Water Tap» → «Water Tap» *
+- `osm_car_sharing` «Car Sharing» → «Car Club Bay»
+- `osm_shoemaker` «Shoemaker» → «Cobbler»
+- `osm_public` «Public Facility» → «Public Building» *
+- `osm_paddle_tennis` «Paddle Tennis» → «Padel» *
+- `osm_9pin` «9-Pin» → «Ninepin Bowling» *
+- `osm_watering_place` «Watering Place» → «Animal Watering Place» *
+- `osm_variety_store` «Variety Shop» → «Discount Shop»
+- `osm_grave_yard` «Graveyard» → «Cemetery» *
+- `osm_dyke` «Dyke» → «Flood Bank»
+- `osm_field_hockey` «Field Hockey» → «Hockey»
+- `osm_horse_racing` «Horse Racing Track» → «Racecourse»
+- `osm_confectionery` «Confectionery Shop» → «Sweet Shop»
+- `osm_tobacco` «Tobacco Shop» → «Tobacconist»
+- `osm_kindergarten` «Nursery» → «Nursery School»
+- `osm_works` «Industrial Works» → «Factory» *
+- `osm_stand_builder` «Stand Builder» → «Exhibition Stand Builder» *
+- `osm_frame` «Frame Shop» → «Picture Framer»
+- `osm_ses_station` «Emergency Service Station» → «State Emergency Service Station» *
+- `osm_bicycle_rental` «Bicycle Hire» → «Cycle Hire»

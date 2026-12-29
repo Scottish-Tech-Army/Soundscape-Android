@@ -217,3 +217,10 @@ Left for a person: `terms_of_use_message` lacks the English emphasis (asterisks)
 **2026-12-29 — "to" says that the path arrives (C10, Dave's point), no speaker involved.** «vers» can mean only "towards". «menant à» is what French says. «vers» had been kept because «à» needs an article, which the {fr:…} marker now supplies. All `unconfirmed`. `directions_towards_settlement` does mean "towards" and is unchanged.
 - `confect_name_to` «%1$s {fr:vers %2$s}» → «%1$s menant {fr:à %2$s}»
 - `confect_name_to_via` «%1$s {fr:vers %2$s} via %3$s» → «%1$s menant {fr:à %2$s} via %3$s»
+
+**2026-12-29 — map names whose English was vague or wrong, no speaker involved.** Eight English names changed, and the comment of `osm_water_tap`: it is any public tap, so its name must not promise that the water is safe. All `unconfirmed`.
+- `osm_water_tap` «Robinet d'eau potable» → «Robinet d'eau»
+- `osm_works` «Site industriel» → «Usine»
+- `osm_stand_builder` «Constructeur de stands» → «Constructeur de stands d'exposition»
+- `osm_ses_station` «Station des services d'urgence» → «Poste de la sécurité civile»
+- `osm_public` «Équipement public» → «Bâtiment public»

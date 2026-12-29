@@ -87,7 +87,7 @@
     <string name="osm_generator">Máy phát điện</string>
     <string name="osm_beach">Bãi biển</string>
     <string name="osm_naval_base">Căn cứ hải quân</string>
-    <string name="osm_works">Nhà máy công nghiệp</string>
+    <string name="osm_works">Nhà máy</string>
     <string name="osm_water_works">Nhà máy nước</string>
     <string name="osm_telescope">Kính thiên văn</string>
     <string name="osm_pier">Cầu tàu</string>
@@ -1062,7 +1062,7 @@ Vui lòng tiếp tục báo cáo bất kỳ vấn đề nào bạn gặp phải,
     <string name="osm_toboggan">Trượt máng</string>
     <string name="osm_skiing">Trượt tuyết</string>
     <string name="osm_rc_car">Đường đua xe điều khiển từ xa</string>
-    <string name="osm_paddle_tennis">Quần vợt Paddle</string>
+    <string name="osm_paddle_tennis">Padel</string>
     <string name="osm_hockey">Khúc côn cầu</string>
     <string name="osm_fencing">Đấu kiếm</string>
     <string name="osm_bowls">Bóng Bowls trên cỏ</string>
@@ -1147,7 +1147,7 @@ Vui lòng tiếp tục báo cáo bất kỳ vấn đề nào bạn gặp phải,
     <string name="osm_distillery">Nhà máy chưng cất rượu</string>
     <string name="osm_carpet_layer">Thợ trải thảm</string>
     <string name="osm_beekeeper">Người nuôi ong</string>
-    <string name="osm_public">Công trình công cộng</string>
+    <string name="osm_public">Tòa nhà công cộng</string>
     <string name="osm_dormitory">Ký túc xá</string>
     <string name="osm_apartments">Chung cư</string>
     <string name="osm_internet_cafe">Quán cà phê Internet</string>

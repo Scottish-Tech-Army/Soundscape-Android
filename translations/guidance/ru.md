@@ -192,3 +192,8 @@ Held for a speaker, because the wording is Yurt Page's: `directions_traveling_*`
 - `osm_horse_stile` «Проход для лошадей» → «Перелаз для лошадей».
 - `osm_sump_buster` «Барьер для низко расположенных автомобилей» → «Препятствие для легковых автомобилей». «Низко расположенных автомобилей» means cars located low down; the feature stops ordinary cars.
 - `osm_toll_booth` «Пункт оплаты» → «Пункт оплаты проезда». «Пункт оплаты» does not mention a road toll and is easily confused with the bill payment office («Пункт приёма платежей»).
+
+**2026-12-29 — map names whose English was vague or wrong, no speaker involved.** Eight English names changed, and the comment of `osm_water_tap`: it is any public tap, so its name must not promise that the water is safe. All `unconfirmed`.
+- `osm_water_tap` «Кран с питьевой водой» → «Водопроводный кран»
+- `osm_works` «Промышленное предприятие» → «Завод»
+- `osm_public` «Общественный объект» → «Общественное здание»

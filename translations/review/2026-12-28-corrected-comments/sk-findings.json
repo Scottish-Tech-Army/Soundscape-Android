@@ -357,7 +357,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Stanica záchrannej služby' sounds like an ambulance station, which is almost the same name; this service handles floods, storms and rescue.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_free_flying",

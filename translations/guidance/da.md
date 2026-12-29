@@ -183,3 +183,8 @@ Left for a speaker: `sleep_wake_up_now` «Aktivér nu» (Microsoft's, "activate 
 - `directions_name_is_currently_street_address` «%1$s er i øjeblikket %2$s. Adressen er %3$s.» → «%1$s er i øjeblikket i en afstand af %2$s. Adressen er %3$s.». "X er i øjeblikket 700 meter" doesn't say it is a distance away and can sound like a size when no direction follows.
 - `directions_name_is_currently` «%1$s er i øjeblikket %2$s.» → «%1$s er i øjeblikket i en afstand af %2$s.». "X er i øjeblikket 700 meter" doesn't say it is a distance away and can sound like a size when no direction follows.
 - `osm_hampshire_gate` «Hampshire-låge» → «Trådlåge».
+
+**2026-12-29 — map names whose English was vague or wrong, no speaker involved.** Eight English names changed, and the comment of `osm_water_tap`: it is any public tap, so its name must not promise that the water is safe. All `unconfirmed`.
+- `osm_works` «Industrianlæg» → «Fabrik»
+- `osm_stand_builder` «Standbygger» → «Messestandbygger»
+- `osm_public` «Offentligt anlæg» → «Offentlig bygning»

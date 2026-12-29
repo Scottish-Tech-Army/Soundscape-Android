@@ -154,3 +154,7 @@ Words made consistent: service road «서비스 도로», details «세부 정�
 - `osm_kent_carriage_gap` «켄트 캐리지 갭» → «마차 통로». «켄트 캐리지 갭» is a transliteration that means nothing in Korean; it is a gap between posts for horse-drawn carriages.
 - `osm_sally_port` «샐리 포트» → «이중 보안 출입문». «샐리 포트» is a transliteration that means nothing in Korean; it is a secure entrance with two sets of doors.
 - `osm_kissing_gate` «키싱 게이트» → «가축 방지 쪽문». «키싱 게이트» is a transliteration that means nothing in Korean; it is a small gate for one person that keeps livestock in.
+
+**2026-12-29 — map names whose English was vague or wrong, no speaker involved.** Eight English names changed, and the comment of `osm_water_tap`: it is any public tap, so its name must not promise that the water is safe. All `unconfirmed`.
+- `osm_water_tap` «급수대» → «수도꼭지»
+- `osm_public` «공공시설» → «공공 건물»

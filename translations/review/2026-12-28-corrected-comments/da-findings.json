@@ -297,7 +297,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Offentligt anlæg\" is heard as public grounds or public works, but this is a building.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_airfield",

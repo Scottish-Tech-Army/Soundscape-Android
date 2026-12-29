@@ -166,3 +166,7 @@ Left for a speaker:
 - `directions_name_is_currently` «%1$s yana %2$s a yanzu.» → «%1$s yana a nisan %2$s a yanzu.». Same fault as directions_name_is_currently_street_address: no word for distance.
 - `osm_log` «Katakon Itace» → «Gungumen Itace». 'Katako' is a sawn plank; the obstacle is a tree trunk ('gungume').
 - `menu_manage_locale` «Yanki» → «Harshe da Yanki». Only says 'area'; the settings group also covers language, which is what the user will look for.
+
+**2026-12-29 — map names whose English was vague or wrong, no speaker involved.** Eight English names changed, and the comment of `osm_water_tap`: it is any public tap, so its name must not promise that the water is safe. All `unconfirmed`.
+- `osm_paddle_tennis` «Tanis na Paddle» → «Wasan Padel»
+- `osm_public` «Wurin Jama'a» → «Ginin Jama'a»

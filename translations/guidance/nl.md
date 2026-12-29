@@ -200,3 +200,9 @@ Also changed: `relative_left_right_direction_ahead_left`, `relative_left_right_d
 **2026-12-29 — obstacles, "via" phrases, distances and crossings, no speaker involved.** Medium findings of the review in `translations/review/2026-12-28-corrected-comments/`. In English, `osm_hampshire_gate` is now "Wire Fence Gate" and `osm_swing_gate` "Swing Barrier". All `unconfirmed`.
 - `osm_hampshire_gate` «Hampshire-poort» → «Draadpoort».
 - `osm_swing_gate` «Draaipoort» → «Draaiboom».
+
+**2026-12-29 — map names whose English was vague or wrong, no speaker involved.** Eight English names changed, and the comment of `osm_water_tap`: it is any public tap, so its name must not promise that the water is safe. All `unconfirmed`.
+- `osm_paddle_tennis` «Paddletennis» → «Padel»
+- `osm_works` «Fabriekscomplex» → «Fabriek»
+- `osm_stand_builder` «Standbouwer» → «Beursstandbouwer»
+- `osm_public` «Openbare voorziening» → «Openbaar gebouw»

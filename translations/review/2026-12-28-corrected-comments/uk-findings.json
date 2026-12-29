@@ -247,7 +247,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "The comment says this is a padel court, not North American paddle tennis; use the same words as osm_pitch_padel.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_diving",
@@ -307,7 +307,7 @@
     "severity": "low",
     "category": "terminology",
     "reason": "«9-кегельний боулінг» is a word-for-word copy; the Ukrainian word for a ninepin alley is «кегельбан».",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_energy",

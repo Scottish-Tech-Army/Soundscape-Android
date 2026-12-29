@@ -1215,7 +1215,7 @@
     <string name="osm_winery">ਵਾਈਨਰੀ</string>
     <string name="osm_tiler">ਟਾਈਲਾਂ ਲਾਉਣ ਵਾਲਾ</string>
     <string name="osm_chimney_sweeper">ਚਿਮਨੀ ਸਾਫ਼ ਕਰਨ ਵਾਲਾ</string>
-    <string name="osm_stand_builder">ਸਟੈਂਡ ਬਣਾਉਣ ਵਾਲਾ</string>
+    <string name="osm_stand_builder">ਪ੍ਰਦਰਸ਼ਨੀ ਸਟਾਲ ਬਣਾਉਣ ਵਾਲਾ</string>
     <string name="osm_saddler">ਕਾਠੀਆਂ ਬਣਾਉਣ ਵਾਲਾ</string>
     <string name="osm_plumber">ਪਲੰਬਰ</string>
     <string name="osm_plasterer">ਪਲਸਤਰ ਕਰਨ ਵਾਲਾ</string>
@@ -1225,7 +1225,7 @@
     <string name="osm_distillery">ਸ਼ਰਾਬ ਦਾ ਕਾਰਖਾਨਾ</string>
     <string name="osm_carpet_layer">ਕਾਲੀਨ ਵਿਛਾਉਣ ਵਾਲਾ</string>
     <string name="osm_beekeeper">ਮਧੂ-ਮੱਖੀ ਪਾਲਕ</string>
-    <string name="osm_public">ਜਨਤਕ ਸਹੂਲਤ</string>
+    <string name="osm_public">ਜਨਤਕ ਇਮਾਰਤ</string>
     <string name="osm_dormitory">ਹੋਸਟਲ</string>
     <string name="osm_apartments">ਅਪਾਰਟਮੈਂਟ</string>
     <string name="osm_internet_cafe">ਇੰਟਰਨੈੱਟ ਕੈਫ਼ੇ</string>

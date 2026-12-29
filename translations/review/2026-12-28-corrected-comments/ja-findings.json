@@ -247,7 +247,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "A technical word that sounds like other common words such as \"flushing\" and \"daffodil\"; the everyday word for a tap is clear by ear.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_surveillance",

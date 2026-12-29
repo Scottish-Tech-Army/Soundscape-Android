@@ -205,3 +205,8 @@ Not changed: «preko» in the `_via` strings has the wrong case with the app's o
 - `confect_name_to_dead_end_via` «%1$s bez izlaza preko %2$s» → «%1$s bez izlaza, usput %2$s». "preko" says "over the top of" (wrong for a tunnel) and needs a genitive that the filled-in word lacks; hr.md holds this for a speaker.
 - `confect_name_to_locked_gate_via` «%1$s do zaključanih vrata preko %2$s» → «%1$s do zaključanih vrata, usput %2$s». "preko" says "over the top of" (wrong for a tunnel) and needs a genitive that the filled-in word lacks; hr.md holds this for a speaker.
 - `confect_name_to_no_access_gate_via` «%1$s do vrata sa zabranom prolaza preko %2$s» → «%1$s do vrata sa zabranom prolaza, usput %2$s». "preko" says "over the top of" (wrong for a tunnel) and needs a genitive that the filled-in word lacks; hr.md holds this for a speaker.
+
+**2026-12-29 — map names whose English was vague or wrong, no speaker involved.** Eight English names changed, and the comment of `osm_water_tap`: it is any public tap, so its name must not promise that the water is safe. All `unconfirmed`.
+- `osm_stand_builder` «Izrada štandova» → «Izrada sajamskih štandova»
+- `osm_ses_station` «Postaja hitne službe» → «Postaja civilne zaštite»
+- `osm_public` «Javni objekt» → «Javna zgrada»

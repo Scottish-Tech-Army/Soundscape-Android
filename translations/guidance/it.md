@@ -187,3 +187,10 @@ Left for a speaker: `relative_left_right_direction_ahead` and its left and right
 - `confect_name_to_locked_gate_via` «%1$s fino a un cancello chiuso a chiave tramite %2$s» → «%1$s fino a un cancello chiuso a chiave, passando per %2$s». Tramite means by means of, so this is heard as a gate locked by means of a bridge or steps.
 - `confect_name_to_no_access_gate_via` «%1$s fino a un cancello con divieto di accesso tramite %2$s» → «%1$s fino a un cancello con divieto di accesso, passando per %2$s». Tramite means by means of and attaches to the gate or the access, not to what the path passes.
 - `osm_stile` «Scalino per recinzione» → «Scaletta sulla recinzione». A step for a fence is hard to understand and doesn't convey steps for climbing over it.
+
+**2026-12-29 — map names whose English was vague or wrong, no speaker involved.** Eight English names changed, and the comment of `osm_water_tap`: it is any public tap, so its name must not promise that the water is safe. All `unconfirmed`.
+- `osm_water_tap` «Rubinetto dell'acqua potabile» → «Rubinetto dell'acqua»
+- `osm_works` «Stabilimento industriale» → «Fabbrica»
+- `osm_stand_builder` «Allestitore di stand» → «Allestitore di stand fieristici»
+- `osm_ses_station` «Stazione dei servizi di emergenza» → «Postazione della protezione civile»
+- `osm_public` «Struttura pubblica» → «Edificio pubblico»

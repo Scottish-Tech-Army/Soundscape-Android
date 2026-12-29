@@ -314,3 +314,10 @@ Also changed: `callouts_streets_and_junctions_description` (now covers vehicles)
 - `directions_going_under_railway_generic` «Проїзд під залізницею» → «Ви під залізницею». «Проїзд» only fits driving, but this is also spoken on foot.
 
 **2026-12-29 — kept as it is.** «напрямок: …» in `confect_name_to` was checked against C10 ("to" arrives) and kept: the reporter confirmed the label form (UK-G2). Worth asking whether another label would say that the path arrives.
+
+**2026-12-29 — map names whose English was vague or wrong, no speaker involved.** Eight English names changed, and the comment of `osm_water_tap`: it is any public tap, so its name must not promise that the water is safe. All `unconfirmed`.
+- `osm_water_tap` «Кран з питною водою» → «Водопровідний кран»
+- `osm_paddle_tennis` «Корт для падл‑тенісу» → «Падел»
+- `osm_9pin` «9-кегельний боулінг» → «Кегельбан»
+- `osm_works` «Промислове підприємство» → «Завод»
+- `osm_public` «Громадський об'єкт» → «Громадська будівля»

@@ -874,7 +874,7 @@ Meld eventuele problemen, hoe klein ook, via “Contact opnemen met ondersteunin
     <string name="osm_toboggan">Rodelbaan</string>
     <string name="osm_skiing">Skiën</string>
     <string name="osm_rc_car">Baan voor radiografisch bestuurde auto’s</string>
-    <string name="osm_paddle_tennis">Paddletennis</string>
+    <string name="osm_paddle_tennis">Padel</string>
     <string name="osm_hockey">Hockeyveld</string>
     <string name="osm_fencing">Schermclub</string>
     <string name="osm_bowls">Bowlsbaan</string>
@@ -949,7 +949,7 @@ Meld eventuele problemen, hoe klein ook, via “Contact opnemen met ondersteunin
     <string name="osm_winery">Wijnmakerij</string>
     <string name="osm_tiler">Tegelzetter</string>
     <string name="osm_chimney_sweeper">Schoorsteenveger</string>
-    <string name="osm_stand_builder">Standbouwer</string>
+    <string name="osm_stand_builder">Beursstandbouwer</string>
     <string name="osm_saddler">Zadelmaker</string>
     <string name="osm_plumber">Loodgieter</string>
     <string name="osm_plasterer">Stucadoor</string>
@@ -959,7 +959,7 @@ Meld eventuele problemen, hoe klein ook, via “Contact opnemen met ondersteunin
     <string name="osm_distillery">Distilleerderij</string>
     <string name="osm_carpet_layer">Tapijtlegger</string>
     <string name="osm_beekeeper">Imker</string>
-    <string name="osm_public">Openbare voorziening</string>
+    <string name="osm_public">Openbaar gebouw</string>
     <string name="osm_dormitory">Studentenhuis</string>
     <string name="osm_apartments">Appartementen</string>
     <string name="osm_internet_cafe">Internetcafé</string>
@@ -1131,7 +1131,7 @@ Meld eventuele problemen, hoe klein ook, via “Contact opnemen met ondersteunin
     <string name="osm_generator">Generator</string>
     <string name="osm_beach">Strand</string>
     <string name="osm_naval_base">Marinebasis</string>
-    <string name="osm_works">Fabriekscomplex</string>
+    <string name="osm_works">Fabriek</string>
     <string name="osm_water_works">Drinkwaterinstallatie</string>
     <string name="osm_telescope">Telescoop</string>
     <string name="osm_pier">Pier</string>

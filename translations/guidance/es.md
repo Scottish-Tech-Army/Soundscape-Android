@@ -505,3 +505,9 @@ Left for a speaker: `street_description_until` «a 50 metros hasta …»; would 
 - `osm_cattle_grid` «Reja para ganado» → «Guardaganado». «Reja para ganado» sounds like an upright fence or grille, not bars underfoot in the road.
 
 **2026-12-29 — kept as it is.** «hacia» in `confect_name_to` was checked against C10 ("to" arrives) and kept: JJ confirmed it (ES-G1). Worth asking JJ whether «hasta» or «que lleva a» would be more exact.
+
+**2026-12-29 — map names whose English was vague or wrong, no speaker involved.** Eight English names changed, and the comment of `osm_water_tap`: it is any public tap, so its name must not promise that the water is safe. All `unconfirmed`.
+- `osm_works` «Instalaciones industriales» → «Fábrica»
+- `osm_stand_builder` «Constructor de stands» → «Constructor de stands para ferias»
+- `osm_ses_station` «Estación de servicios de emergencia» → «Puesto de protección civil»
+- `osm_public` «Instalación pública» → «Edificio público»

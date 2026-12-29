@@ -401,7 +401,7 @@
     <string name="osm_toboggan">Hawan Sledi</string>
     <string name="osm_skiing">Wasan Ski</string>
     <string name="osm_rc_car">Filin Tseren Motocin Rimot</string>
-    <string name="osm_paddle_tennis">Tanis na Paddle</string>
+    <string name="osm_paddle_tennis">Wasan Padel</string>
     <string name="osm_hockey">Hoki</string>
     <string name="osm_fencing">Wasan Takobi</string>
     <string name="osm_bowls">Wasan Bowls</string>
@@ -486,7 +486,7 @@
     <string name="osm_distillery">Masana'antar Barasa</string>
     <string name="osm_carpet_layer">Mai Shimfiɗa Kafet</string>
     <string name="osm_beekeeper">Mai Kiwon Ƙudan Zuma</string>
-    <string name="osm_public">Wurin Jama'a</string>
+    <string name="osm_public">Ginin Jama'a</string>
     <string name="osm_dormitory">Ɗakin Kwana na Ɗalibai</string>
     <string name="osm_apartments">Gidajen Haya</string>
     <string name="osm_internet_cafe">Kafen Intanet</string>

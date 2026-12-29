@@ -160,3 +160,7 @@ Left for a speaker: setting a beacon is «angi» in Microsoft's text and the bea
 - `directions_name_is_currently_street_address` «%1$s er nå %2$s. Adressen er %3$s.» → «Avstanden til %1$s er nå %2$s. Adressen er %3$s.». When only a distance is given, X er nå 700 meter sounds like the size of the place, not how far away it is.
 - `directions_name_is_currently` «%1$s er nå %2$s.» → «Avstanden til %1$s er nå %2$s.». When only a distance is given, X er nå 700 meter sounds like the size of the place, not how far away it is.
 - `osm_debris` «Rusk» → «Hindringer på bakken». Rusk means specks or bits of litter; this is rubble or material blocking the way.
+
+**2026-12-29 — map names whose English was vague or wrong, no speaker involved.** Eight English names changed, and the comment of `osm_water_tap`: it is any public tap, so its name must not promise that the water is safe. All `unconfirmed`.
+- `osm_stand_builder` «Standbygger» → «Messestandbygger»
+- `osm_public` «Offentlig anlegg» → «Offentlig bygning»

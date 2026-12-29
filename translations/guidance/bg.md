@@ -239,3 +239,8 @@ Words made consistent: «основно меню», «мултимедийни �
 - `osm_horse_stile` «Прелаз за коне» → «Ниска преграда за коне».
 - `osm_jersey_barrier` «Джърси бариера» → «Пътна разделителна преграда». A half-translated name that says only 'Jersey barrier'; it doesn't tell a listener that it is a heavy traffic barrier.
 - `osm_sally_port` «Потерна» → «Охраняем вход». 'Потерна' is a fortification term few people know, and it doesn't fit a prison entrance.
+
+**2026-12-29 — map names whose English was vague or wrong, no speaker involved.** Eight English names changed, and the comment of `osm_water_tap`: it is any public tap, so its name must not promise that the water is safe. All `unconfirmed`.
+- `osm_works` «Промишлено предприятие» → «Фабрика»
+- `osm_stand_builder` «Строител на щандове» → «Строител на изложбени щандове»
+- `osm_public` «Обществен обект» → «Обществена сграда»

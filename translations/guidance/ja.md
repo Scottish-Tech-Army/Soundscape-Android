@@ -181,3 +181,8 @@ Words made consistent: main menu «トップメニュー» (its label), phone «
 - `osm_kissing_gate` «キッシングゲート» → «家畜よけゲート». A transliteration that is heard as "kissing", which the comment rules out, and doesn't say what the gate is.
 - `osm_cycle_barrier` «歩行者自転車用柵» → «自転車止め». This is the term for railings that protect pedestrians and cyclists, not a barrier that restricts bicycles.
 - `osm_swing_gate` «スイングゲート» → «旋回式遮断機».
+
+**2026-12-29 — map names whose English was vague or wrong, no speaker involved.** Eight English names changed, and the comment of `osm_water_tap`: it is any public tap, so its name must not promise that the water is safe. All `unconfirmed`.
+- `osm_water_tap` «水栓» → «蛇口»
+- `osm_works` «工場・製造所» → «工場»
+- `osm_public` «公共施設» → «公共建築物»

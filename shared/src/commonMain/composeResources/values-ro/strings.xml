@@ -985,7 +985,7 @@ Te rugăm să continui să ne raportezi orice problemă, oricât de mică, prin 
     <string name="osm_winery">Cramă</string>
     <string name="osm_tiler">Faianțar</string>
     <string name="osm_chimney_sweeper">Coșar</string>
-    <string name="osm_stand_builder">Constructor de standuri</string>
+    <string name="osm_stand_builder">Constructor de standuri expoziționale</string>
     <string name="osm_saddler">Șelar</string>
     <string name="osm_plumber">Instalator</string>
     <string name="osm_plasterer">Tencuitor</string>
@@ -995,7 +995,7 @@ Te rugăm să continui să ne raportezi orice problemă, oricât de mică, prin 
     <string name="osm_distillery">Distilerie</string>
     <string name="osm_carpet_layer">Montator de covoare</string>
     <string name="osm_beekeeper">Apicultor</string>
-    <string name="osm_public">Obiectiv public</string>
+    <string name="osm_public">Clădire publică</string>
     <string name="osm_dormitory">Cămin</string>
     <string name="osm_apartments">Apartamente</string>
     <string name="osm_internet_cafe">Internet cafe</string>
@@ -1028,7 +1028,7 @@ Te rugăm să continui să ne raportezi orice problemă, oricât de mică, prin 
     <string name="osm_basketball">Baschet</string>
     <string name="osm_bandy">Bandy</string>
     <string name="osm_australian_football">Fotbal australian</string>
-    <string name="osm_9pin">Popice cu 9 birili</string>
+    <string name="osm_9pin">Popice</string>
     <string name="osm_vacant">Spațiu comercial gol</string>
     <string name="osm_lottery">Agenție de loterie</string>
     <string name="osm_trophy">Magazin de trofee</string>

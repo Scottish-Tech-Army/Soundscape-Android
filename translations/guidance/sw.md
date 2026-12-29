@@ -153,3 +153,6 @@ Left for a speaker: `menu_media_controls` «Vidhibiti vya Sauti» reads as volum
 **2026-12-29 — obstacles, "via" phrases, distances and crossings, no speaker involved.** Medium findings of the review in `translations/review/2026-12-28-corrected-comments/`. In English, `osm_hampshire_gate` is now "Wire Fence Gate" and `osm_swing_gate` "Swing Barrier". All `unconfirmed`.
 - `osm_hampshire_gate` «Lango la Hampshire» → «Lango la Waya».
 - `osm_swing_gate` «Lango Linalofunguka» → «Kizuizi cha Kufunguka Pembeni».
+
+**2026-12-29 — map names whose English was vague or wrong, no speaker involved.** Eight English names changed, and the comment of `osm_water_tap`: it is any public tap, so its name must not promise that the water is safe. All `unconfirmed`.
+- `osm_public` «Kituo cha Umma» → «Jengo la Umma»

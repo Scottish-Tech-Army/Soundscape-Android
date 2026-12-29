@@ -227,7 +227,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Stánek\" alone is a kiosk or market stall; trade fair stands need the qualifier.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_trophy",
@@ -457,6 +457,6 @@
     "severity": "low",
     "category": "tone",
     "reason": "The normal Czech term is \"vodovodní kohoutek\".",
-    "status": "open"
+    "status": "changed"
   }
 ]

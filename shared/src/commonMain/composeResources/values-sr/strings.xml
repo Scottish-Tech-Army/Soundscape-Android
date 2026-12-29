@@ -307,7 +307,7 @@
     <string name="osm_distillery">Дестилерија</string>
     <string name="osm_carpet_layer">Полагач тепиха</string>
     <string name="osm_beekeeper">Пчелар</string>
-    <string name="osm_public">Јавни објекат</string>
+    <string name="osm_public">Јавна зграда</string>
     <string name="osm_dormitory">Студентски дом</string>
     <string name="osm_apartments">Стамбена зграда</string>
     <string name="osm_internet_cafe">Интернет кафе</string>
@@ -919,7 +919,7 @@
     <string name="osm_generator">Генератор</string>
     <string name="osm_beach">Плажа</string>
     <string name="osm_naval_base">Морнаричка база</string>
-    <string name="osm_works">Индустријско постројење</string>
+    <string name="osm_works">Фабрика</string>
     <string name="osm_water_works">Водопривредно постројење</string>
     <string name="osm_telescope">Телескоп</string>
     <string name="osm_pier">Пристан</string>

@@ -397,7 +397,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Public facility' can be heard as public toilets; it is a building open to the public.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_energy",

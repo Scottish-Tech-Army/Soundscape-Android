@@ -163,3 +163,6 @@ Words made consistent: marking a place is «ปักหมุด» (not «ท�
 **2026-12-29 — obstacles, "via" phrases, distances and crossings, no speaker involved.** Medium findings of the review in `translations/review/2026-12-28-corrected-comments/`. In English, `osm_hampshire_gate` is now "Wire Fence Gate" and `osm_swing_gate` "Swing Barrier". All `unconfirmed`.
 - `osm_hampshire_gate` «ประตูแบบแฮมป์เชียร์» → «ประตูรั้วลวด».
 - `osm_swing_gate` «ประตูบานสวิง» → «ไม้กั้นแบบเปิดด้านข้าง».
+
+**2026-12-29 — map names whose English was vague or wrong, no speaker involved.** Eight English names changed, and the comment of `osm_water_tap`: it is any public tap, so its name must not promise that the water is safe. All `unconfirmed`.
+- `osm_public` «สิ่งอำนวยความสะดวกสาธารณะ» → «อาคารราชการ»

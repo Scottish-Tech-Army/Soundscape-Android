@@ -802,7 +802,7 @@
     <string name="osm_winery">Винарска изба</string>
     <string name="osm_tiler">Плочкаджия</string>
     <string name="osm_chimney_sweeper">Коминочистач</string>
-    <string name="osm_stand_builder">Строител на щандове</string>
+    <string name="osm_stand_builder">Строител на изложбени щандове</string>
     <string name="osm_saddler">Седлар</string>
     <string name="osm_plumber">Водопроводчик</string>
     <string name="osm_plasterer">Мазач</string>
@@ -812,7 +812,7 @@
     <string name="osm_distillery">Дестилерия</string>
     <string name="osm_carpet_layer">Монтажник на килими</string>
     <string name="osm_beekeeper">Пчелар</string>
-    <string name="osm_public">Обществен обект</string>
+    <string name="osm_public">Обществена сграда</string>
     <string name="osm_dormitory">Общежитие</string>
     <string name="osm_apartments">Жилищна сграда</string>
     <string name="osm_internet_cafe">Интернет кафе</string>
@@ -984,7 +984,7 @@
     <string name="osm_generator">Генератор</string>
     <string name="osm_beach">Плаж</string>
     <string name="osm_naval_base">Военноморска база</string>
-    <string name="osm_works">Промишлено предприятие</string>
+    <string name="osm_works">Фабрика</string>
     <string name="osm_water_works">Пречиствателна станция за вода</string>
     <string name="osm_telescope">Телескоп</string>
     <string name="osm_pier">Пристан</string>

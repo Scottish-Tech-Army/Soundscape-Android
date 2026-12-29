@@ -672,7 +672,7 @@
     <string name="osm_sty">Свинарник</string>
     <string name="osm_navigationaid">Аэронавигационный знак</string>
     <string name="osm_terminal">Терминал аэропорта</string>
-    <string name="osm_water_tap">Кран с питьевой водой</string>
+    <string name="osm_water_tap">Водопроводный кран</string>
     <string name="osm_water_well">Колодец</string>
     <string name="osm_petroleum_well">Нефтяная скважина</string>
     <string name="osm_cross">Крест</string>
@@ -967,7 +967,7 @@
     <string name="osm_distillery">Винокурня</string>
     <string name="osm_carpet_layer">Укладчик ковровых покрытий</string>
     <string name="osm_beekeeper">Пчеловод</string>
-    <string name="osm_public">Общественный объект</string>
+    <string name="osm_public">Общественное здание</string>
     <string name="osm_dormitory">Общежитие</string>
     <string name="osm_apartments">Многоквартирный дом</string>
     <string name="osm_internet_cafe">Интернет-кафе</string>
@@ -1139,7 +1139,7 @@
     <string name="osm_generator">Генератор</string>
     <string name="osm_beach">Пляж</string>
     <string name="osm_naval_base">Военно-морская база</string>
-    <string name="osm_works">Промышленное предприятие</string>
+    <string name="osm_works">Завод</string>
     <string name="osm_water_works">Водопроводные сооружения</string>
     <string name="osm_telescope">Телескоп</string>
     <string name="osm_pier">Пирс</string>

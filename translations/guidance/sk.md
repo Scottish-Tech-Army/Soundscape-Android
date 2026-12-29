@@ -205,3 +205,8 @@ Not changed: «do» with the app's own place words («do Poštová schránka»),
 **2026-12-29 — obstacles, "via" phrases, distances and crossings, no speaker involved.** Medium findings of the review in `translations/review/2026-12-28-corrected-comments/`. In English, `osm_hampshire_gate` is now "Wire Fence Gate" and `osm_swing_gate` "Swing Barrier". All `unconfirmed`.
 - `directions_name_is_currently_street_address` «%1$s je momentálne %2$s. Adresa je %3$s.» → «%1$s, momentálna vzdialenosť %2$s. Adresa je %3$s.». 'Je momentálne 700 metrov' never says 'away', so with a distance alone it sounds like a size; the label form matches the app's other distance callouts.
 - `directions_name_is_currently` «%1$s je momentálne %2$s.» → «%1$s, momentálna vzdialenosť %2$s.». 'Je momentálne 700 metrov' never says 'away', so with a distance alone it sounds like a size; same fix as the version with an address.
+
+**2026-12-29 — map names whose English was vague or wrong, no speaker involved.** Eight English names changed, and the comment of `osm_water_tap`: it is any public tap, so its name must not promise that the water is safe. All `unconfirmed`.
+- `osm_works` «Priemyselný závod» → «Továreň»
+- `osm_ses_station` «Stanica záchrannej služby» → «Stanica civilnej ochrany»
+- `osm_public` «Verejné zariadenie» → «Verejná budova»

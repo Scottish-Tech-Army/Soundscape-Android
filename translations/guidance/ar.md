@@ -155,3 +155,7 @@ Left for a speaker: `directions_ahead_road` and the eight `directions_ahead_road
 - `osm_hampshire_gate` «بوابة هامبشير» → «بوابة أسلاك».
 - `osm_kent_carriage_gap` «فجوة كنت للعربات» → «أعمدة لمنع مرور السيارات». «كنت» is read as the Arabic word for “I was”, so the phrase makes no sense; it is a row of posts that stops cars.
 - `osm_swing_gate` «بوابة متأرجحة» → «حاجز يُفتح جانبيًا».
+
+**2026-12-29 — map names whose English was vague or wrong, no speaker involved.** Eight English names changed, and the comment of `osm_water_tap`: it is any public tap, so its name must not promise that the water is safe. All `unconfirmed`.
+- `osm_works` «منشأة صناعية» → «مصنع»
+- `osm_public` «مرفق عام» → «مبنى عام»

@@ -12,7 +12,7 @@
     <string name="osm_sty">Disznóól</string>
     <string name="osm_navigationaid">Légi navigációs berendezés</string>
     <string name="osm_terminal">Repülőtéri terminál</string>
-    <string name="osm_water_tap">Ivóvízcsap</string>
+    <string name="osm_water_tap">Vízcsap</string>
     <string name="osm_water_well">Kút</string>
     <string name="osm_petroleum_well">Olajkút</string>
     <string name="osm_cross">Kereszt</string>
@@ -297,7 +297,7 @@
     <string name="osm_winery">Borászat</string>
     <string name="osm_tiler">Csempéző</string>
     <string name="osm_chimney_sweeper">Kéményseprő</string>
-    <string name="osm_stand_builder">Standépítő</string>
+    <string name="osm_stand_builder">Kiállítási standépítő</string>
     <string name="osm_saddler">Nyerges</string>
     <string name="osm_plumber">Vízvezeték-szerelő</string>
     <string name="osm_plasterer">Vakoló</string>
@@ -307,7 +307,7 @@
     <string name="osm_distillery">Szeszfőzde</string>
     <string name="osm_carpet_layer">Padlószőnyeg-lerakó</string>
     <string name="osm_beekeeper">Méhész</string>
-    <string name="osm_public">Közintézmény</string>
+    <string name="osm_public">Középület</string>
     <string name="osm_dormitory">Kollégium</string>
     <string name="osm_apartments">Társasház</string>
     <string name="osm_internet_cafe">Internetkávézó</string>
@@ -479,7 +479,7 @@
     <string name="osm_generator">Generátor</string>
     <string name="osm_beach">Strand</string>
     <string name="osm_naval_base">Haditengerészeti támaszpont</string>
-    <string name="osm_works">Ipari üzem</string>
+    <string name="osm_works">Gyár</string>
     <string name="osm_water_works">Vízmű</string>
     <string name="osm_telescope">Távcső</string>
     <string name="osm_pier">Móló</string>

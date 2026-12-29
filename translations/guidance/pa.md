@@ -182,3 +182,7 @@ Left for a speaker:
 - `confect_name_to_locked_gate_via` «%1$s, ਤਾਲਾਬੰਦ ਗੇਟ ਵੱਲ, %2$s ਰਾਹੀਂ» → «%1$s, ਤਾਲਾਬੰਦ ਗੇਟ ਤੱਕ, %2$s ਰਾਹੀਂ»
 - `confect_name_to_no_access_gate` «%1$s, ਦਾਖ਼ਲਾ ਮਨ੍ਹਾ ਵਾਲੇ ਗੇਟ ਵੱਲ» → «%1$s, ਦਾਖ਼ਲਾ ਮਨ੍ਹਾ ਵਾਲੇ ਗੇਟ ਤੱਕ»
 - `confect_name_to_no_access_gate_via` «%1$s, ਦਾਖ਼ਲਾ ਮਨ੍ਹਾ ਵਾਲੇ ਗੇਟ ਵੱਲ, %2$s ਰਾਹੀਂ» → «%1$s, ਦਾਖ਼ਲਾ ਮਨ੍ਹਾ ਵਾਲੇ ਗੇਟ ਤੱਕ, %2$s ਰਾਹੀਂ»
+
+**2026-12-29 — map names whose English was vague or wrong, no speaker involved.** Eight English names changed, and the comment of `osm_water_tap`: it is any public tap, so its name must not promise that the water is safe. All `unconfirmed`.
+- `osm_stand_builder` «ਸਟੈਂਡ ਬਣਾਉਣ ਵਾਲਾ» → «ਪ੍ਰਦਰਸ਼ਨੀ ਸਟਾਲ ਬਣਾਉਣ ਵਾਲਾ»
+- `osm_public` «ਜਨਤਕ ਸਹੂਲਤ» → «ਜਨਤਕ ਇਮਾਰਤ»

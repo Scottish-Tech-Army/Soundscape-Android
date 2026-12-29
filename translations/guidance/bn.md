@@ -168,3 +168,6 @@ Left for a speaker:
 - `osm_cattle_grid` «গবাদি পশু বাধা» → «গবাদি পশু আটকানোর গ্রিড». "Livestock obstacle" does not tell a walker that there is a grid of bars in the ground.
 - `osm_sump_buster` «সাম্প বাস্টার» → «গাড়ি আটকানোর উঁচু ব্লক». The transliteration is not understandable; it is a raised block that stops ordinary cars.
 - `osm_swing_gate` «সুইং গেট» → «পাশে ঘোরা ব্যারিয়ার».
+
+**2026-12-29 — map names whose English was vague or wrong, no speaker involved.** Eight English names changed, and the comment of `osm_water_tap`: it is any public tap, so its name must not promise that the water is safe. All `unconfirmed`.
+- `osm_public` «সর্বজনীন স্থাপনা» → «সরকারি ভবন»

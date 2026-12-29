@@ -660,7 +660,7 @@
     <string name="osm_sty">豚小屋</string>
     <string name="osm_navigationaid">航空標識</string>
     <string name="osm_terminal">空港ターミナル</string>
-    <string name="osm_water_tap">水栓</string>
+    <string name="osm_water_tap">蛇口</string>
     <string name="osm_water_well">井戸</string>
     <string name="osm_petroleum_well">油井</string>
     <string name="osm_cross">十字架</string>
@@ -955,7 +955,7 @@
     <string name="osm_distillery">蒸留所</string>
     <string name="osm_carpet_layer">カーペット施工業者</string>
     <string name="osm_beekeeper">養蜂家</string>
-    <string name="osm_public">公共施設</string>
+    <string name="osm_public">公共建築物</string>
     <string name="osm_dormitory">寮</string>
     <string name="osm_apartments">集合住宅</string>
     <string name="osm_internet_cafe">インターネットカフェ</string>
@@ -1127,7 +1127,7 @@
     <string name="osm_generator">発電機</string>
     <string name="osm_beach">ビーチ</string>
     <string name="osm_naval_base">海軍基地</string>
-    <string name="osm_works">工場・製造所</string>
+    <string name="osm_works">工場</string>
     <string name="osm_water_works">水処理・給水施設</string>
     <string name="osm_telescope">望遠鏡</string>
     <string name="osm_pier">桟橋</string>

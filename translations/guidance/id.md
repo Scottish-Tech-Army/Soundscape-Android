@@ -150,3 +150,8 @@ Words made consistent: to call out «memberitahukan» (not «mengumumkan»), hom
 - `osm_horse_stile` «Tangga Pagar Kuda» → «Palang Rendah Jalur Kuda».
 - `osm_hampshire_gate` «Gerbang Hampshire» → «Gerbang Kawat».
 - `osm_swing_gate` «Gerbang Ayun» → «Palang Putar».
+
+**2026-12-29 — map names whose English was vague or wrong, no speaker involved.** Eight English names changed, and the comment of `osm_water_tap`: it is any public tap, so its name must not promise that the water is safe. All `unconfirmed`.
+- `osm_paddle_tennis` «Tenis Paddle» → «Padel»
+- `osm_works` «Pabrik Industri» → «Pabrik»
+- `osm_public` «Fasilitas Umum» → «Gedung Publik»

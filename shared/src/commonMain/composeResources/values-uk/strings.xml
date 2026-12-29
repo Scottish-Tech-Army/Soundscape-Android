@@ -672,7 +672,7 @@
     <string name="osm_sty">Свинарник</string>
     <string name="osm_navigationaid">Аеронавігаційний знак</string>
     <string name="osm_terminal">Термінал аеропорту</string>
-    <string name="osm_water_tap">Кран з питною водою</string>
+    <string name="osm_water_tap">Водопровідний кран</string>
     <string name="osm_water_well">Криниця</string>
     <string name="osm_petroleum_well">Нафтова свердловина</string>
     <string name="osm_cross">Хрест</string>
@@ -882,7 +882,7 @@
     <string name="osm_toboggan">Санна траса</string>
     <string name="osm_skiing">Гірськолижна зона</string>
     <string name="osm_rc_car">Траса для радіокерованих авто</string>
-    <string name="osm_paddle_tennis">Корт для падл‑тенісу</string>
+    <string name="osm_paddle_tennis">Падел</string>
     <string name="osm_hockey">Хокей</string>
     <string name="osm_fencing">Фехтування</string>
     <string name="osm_bowls">Поле для боулз</string>
@@ -967,7 +967,7 @@
     <string name="osm_distillery">Дистилерія</string>
     <string name="osm_carpet_layer">Укладач килимових покриттів</string>
     <string name="osm_beekeeper">Пасічник</string>
-    <string name="osm_public">Громадський об'єкт</string>
+    <string name="osm_public">Громадська будівля</string>
     <string name="osm_dormitory">Гуртожиток</string>
     <string name="osm_apartments">Багатоквартирний будинок</string>
     <string name="osm_internet_cafe">Інтернет-кафе</string>
@@ -1000,7 +1000,7 @@
     <string name="osm_basketball">Майданчик для баскетболу</string>
     <string name="osm_bandy">Поле для бенді</string>
     <string name="osm_australian_football">Поле для австралійського футболу</string>
-    <string name="osm_9pin">9-кегельний боулінг</string>
+    <string name="osm_9pin">Кегельбан</string>
     <string name="osm_vacant">Порожній магазин</string>
     <string name="osm_lottery">Пункт продажу лотерей</string>
     <string name="osm_trophy">Магазин кубків і нагород</string>
@@ -1139,7 +1139,7 @@
     <string name="osm_generator">Генератор</string>
     <string name="osm_beach">Пляж</string>
     <string name="osm_naval_base">Військово-морська база</string>
-    <string name="osm_works">Промислове підприємство</string>
+    <string name="osm_works">Завод</string>
     <string name="osm_water_works">Водопровідні споруди</string>
     <string name="osm_telescope">Телескоп</string>
     <string name="osm_pier">Пірс</string>

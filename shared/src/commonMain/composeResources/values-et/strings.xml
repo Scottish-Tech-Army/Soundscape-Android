@@ -756,7 +756,7 @@ Palun anna edaspidigi kõigist probleemidest teada, olgu need kui tahes väikese
     <string name="osm_generator">Generaator</string>
     <string name="osm_beach">Rand</string>
     <string name="osm_naval_base">Mereväebaas</string>
-    <string name="osm_works">Tööstusettevõte</string>
+    <string name="osm_works">Tehas</string>
     <string name="osm_water_works">Veepuhastusjaam</string>
     <string name="osm_telescope">Teleskoop</string>
     <string name="osm_pier">Kai</string>
@@ -906,7 +906,7 @@ Palun anna edaspidigi kõigist probleemidest teada, olgu need kui tahes väikese
     <string name="osm_winery">Veinitalu</string>
     <string name="osm_tiler">Plaatija</string>
     <string name="osm_chimney_sweeper">Korstnapühkija</string>
-    <string name="osm_stand_builder">Stendiehitaja</string>
+    <string name="osm_stand_builder">Messistendide ehitaja</string>
     <string name="osm_saddler">Sadulsepp</string>
     <string name="osm_plumber">Torulukksepp</string>
     <string name="osm_plasterer">Krohvija</string>
@@ -916,7 +916,7 @@ Palun anna edaspidigi kõigist probleemidest teada, olgu need kui tahes väikese
     <string name="osm_distillery">Piiritusetehas</string>
     <string name="osm_carpet_layer">Vaibapaigaldaja</string>
     <string name="osm_beekeeper">Mesinik</string>
-    <string name="osm_public">Avalik rajatis</string>
+    <string name="osm_public">Avalik hoone</string>
     <string name="osm_dormitory">Ühiselamu</string>
     <string name="osm_apartments">Korterelamu</string>
     <string name="osm_internet_cafe">Internetikohvik</string>
@@ -949,7 +949,7 @@ Palun anna edaspidigi kõigist probleemidest teada, olgu need kui tahes väikese
     <string name="osm_basketball">Korvpall</string>
     <string name="osm_bandy">Jääpall</string>
     <string name="osm_australian_football">Austraalia jalgpall</string>
-    <string name="osm_9pin">Kägel</string>
+    <string name="osm_9pin">Keegel</string>
     <string name="osm_vacant">Tühi äripind</string>
     <string name="osm_lottery">Loteriipood</string>
     <string name="osm_trophy">Auhindade pood</string>

@@ -417,7 +417,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Current text means public amenities, such as toilets or benches; the feature is a public building.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_educational_institution",

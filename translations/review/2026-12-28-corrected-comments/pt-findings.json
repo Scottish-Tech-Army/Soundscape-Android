@@ -467,7 +467,7 @@
     "severity": "low",
     "category": "terminology",
     "reason": "«Instalação pública» is unnatural for a building, and can suggest public toilets; osm_public_building already says «Edifício público» for the same thing.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_it",

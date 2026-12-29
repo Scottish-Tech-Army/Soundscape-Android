@@ -959,7 +959,7 @@
     <string name="osm_distillery">Αποστακτήριο</string>
     <string name="osm_carpet_layer">Τοποθετητής χαλιών</string>
     <string name="osm_beekeeper">Μελισσοκόμος</string>
-    <string name="osm_public">Δημόσια εγκατάσταση</string>
+    <string name="osm_public">Δημόσιο κτίριο</string>
     <string name="osm_dormitory">Φοιτητική εστία</string>
     <string name="osm_apartments">Διαμερίσματα</string>
     <string name="osm_internet_cafe">Ίντερνετ καφέ</string>
@@ -1131,7 +1131,7 @@
     <string name="osm_generator">Γεννήτρια</string>
     <string name="osm_beach">Παραλία</string>
     <string name="osm_naval_base">Ναυτική βάση</string>
-    <string name="osm_works">Βιομηχανικές εγκαταστάσεις</string>
+    <string name="osm_works">Εργοστάσιο</string>
     <string name="osm_water_works">Εγκαταστάσεις ύδρευσης</string>
     <string name="osm_telescope">Τηλεσκόπιο</string>
     <string name="osm_pier">Αποβάθρα</string>
@@ -1289,7 +1289,7 @@
     <string name="osm_stile">Σκάλα σε φράχτη</string>
     <string name="osm_car_sharing">Κοινή χρήση αυτοκινήτου</string>
     <string name="osm_customer_service">Εξυπηρέτηση πελατών</string>
-    <string name="osm_watering_place">Σημείο ποτίσματος</string>
+    <string name="osm_watering_place">Ποτίστρα ζώων</string>
     <string name="osm_platform">Πλατφόρμα σταθμού</string>
     <string name="osm_horse_stile">Χαμηλό εμπόδιο που περνούν τα άλογα</string>
     <string name="osm_bureau_de_change">Γραφείο συναλλάγματος</string>

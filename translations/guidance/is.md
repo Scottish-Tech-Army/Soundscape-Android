@@ -271,3 +271,8 @@ Left for a speaker: `osm_digester` «Rotþró» is a septic tank; is there a usu
 - `osm_debris` «Rusl» → «Laust grjót og brak». «Rusl» is litter; this is rubble or loose material that obstructs the way.
 - `osm_hampshire_gate` «Hampshire-hlið» → «Vírhlið».
 - `osm_swing_gate` «Hlið sem sveiflast» → «Slá sem opnast til hliðar».
+
+**2026-12-29 — map names whose English was vague or wrong, no speaker involved.** Eight English names changed, and the comment of `osm_water_tap`: it is any public tap, so its name must not promise that the water is safe. All `unconfirmed`.
+- `osm_works` «Iðnaðarverksmiðja» → «Verksmiðja»
+- `osm_stand_builder` «Básasmiður» → «Sýningarbásasmiður»
+- `osm_public` «Opinbert rými» → «Almenningsbygging»

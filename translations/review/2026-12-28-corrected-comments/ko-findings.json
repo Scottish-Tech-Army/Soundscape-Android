@@ -247,7 +247,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Same name as osm_water_point, a place to fill large containers; this is a tap.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_block",

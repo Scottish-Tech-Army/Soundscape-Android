@@ -535,3 +535,9 @@ Not changed: the app's own place words stay in the nominative after «do» and �
 **2026-12-29 — obstacles, "via" phrases, distances and crossings, no speaker involved.** Medium findings of the review in `translations/review/2026-12-28-corrected-comments/`. In English, `osm_hampshire_gate` is now "Wire Fence Gate" and `osm_swing_gate` "Swing Barrier". All `unconfirmed`.
 - `osm_hampshire_gate` «Bramka typu Hampshire» → «Bramka z drutu».
 - `osm_swing_gate` «Bramka skrzydłowa» → «Szlaban obrotowy».
+
+**2026-12-29 — map names whose English was vague or wrong, no speaker involved.** Eight English names changed, and the comment of `osm_water_tap`: it is any public tap, so its name must not promise that the water is safe. All `unconfirmed`.
+- `osm_water_tap` «Kran z wodą pitną» → «Kran z wodą»
+- `osm_works` «Zakłady przemysłowe» → «Fabryka»
+- `osm_stand_builder` «Firma budująca stoiska» → «Firma budująca stoiska targowe»
+- `osm_public` «Obiekt publiczny» → «Budynek publiczny»

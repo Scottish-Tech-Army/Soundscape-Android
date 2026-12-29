@@ -297,7 +297,7 @@
     <string name="osm_winery">Vinarija</string>
     <string name="osm_tiler">Keramičar</string>
     <string name="osm_chimney_sweeper">Dimnjačar</string>
-    <string name="osm_stand_builder">Izrada štandova</string>
+    <string name="osm_stand_builder">Izrada sajamskih štandova</string>
     <string name="osm_saddler">Sedlar</string>
     <string name="osm_plumber">Vodoinstalater</string>
     <string name="osm_plasterer">Žbukač</string>
@@ -307,7 +307,7 @@
     <string name="osm_distillery">Destilerija</string>
     <string name="osm_carpet_layer">Polagač tepiha</string>
     <string name="osm_beekeeper">Pčelar</string>
-    <string name="osm_public">Javni objekt</string>
+    <string name="osm_public">Javna zgrada</string>
     <string name="osm_dormitory">Studentski dom</string>
     <string name="osm_apartments">Stambena zgrada</string>
     <string name="osm_internet_cafe">Internet kafić</string>
@@ -450,7 +450,7 @@
     <string name="osm_estate_agent">Agencija za nekretnine</string>
     <string name="osm_spring">Izvor</string>
     <string name="osm_golf_course">Golf teren</string>
-    <string name="osm_ses_station">Postaja hitne službe</string>
+    <string name="osm_ses_station">Postaja civilne zaštite</string>
     <string name="osm_lifeguard_place">Postaja spasilaca</string>
     <string name="osm_stonemason">Klesar</string>
     <string name="osm_scaffolder">Montažer skela</string>

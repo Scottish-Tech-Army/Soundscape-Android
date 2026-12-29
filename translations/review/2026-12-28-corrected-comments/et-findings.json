@@ -277,7 +277,7 @@
     "severity": "medium",
     "category": "terminology",
     "reason": "The game of ninepins is «keegel», not «kägel».",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_diving",

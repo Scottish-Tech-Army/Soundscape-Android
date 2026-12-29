@@ -447,7 +447,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "CROSS-LANGUAGE: the English says paddle tennis, but the comment says most of these are padel courts, as in osm_pitch_padel.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_craft",

@@ -437,7 +437,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«सार्वजनिक सुविधा» can be heard as public toilets; this is a building open to the public, the same thing as osm_public_building.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_vacant",

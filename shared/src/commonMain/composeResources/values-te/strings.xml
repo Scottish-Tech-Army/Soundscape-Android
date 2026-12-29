@@ -401,7 +401,7 @@
     <string name="osm_toboggan">టోబోగన్</string>
     <string name="osm_skiing">స్కీయింగ్</string>
     <string name="osm_rc_car">రిమోట్ కంట్రోల్ కార్ల ట్రాక్</string>
-    <string name="osm_paddle_tennis">పాడిల్ టెన్నిస్</string>
+    <string name="osm_paddle_tennis">పాడెల్ టెన్నిస్</string>
     <string name="osm_hockey">హాకీ</string>
     <string name="osm_fencing">కత్తిసాము</string>
     <string name="osm_bowls">లాన్ బౌల్స్</string>
@@ -486,7 +486,7 @@
     <string name="osm_distillery">మద్యం తయారీ కేంద్రం</string>
     <string name="osm_carpet_layer">కార్పెట్ వేసేవారు</string>
     <string name="osm_beekeeper">తేనెటీగల పెంపకందారు</string>
-    <string name="osm_public">ప్రజా సదుపాయం</string>
+    <string name="osm_public">ప్రజా భవనం</string>
     <string name="osm_dormitory">వసతి గృహం</string>
     <string name="osm_apartments">అపార్టుమెంట్లు</string>
     <string name="osm_internet_cafe">ఇంటర్నెట్ కేఫ్</string>

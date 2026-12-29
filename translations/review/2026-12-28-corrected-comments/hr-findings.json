@@ -497,7 +497,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Hitna služba\" is heard as the ambulance service or casualty department, and is close to osm_ambulance_station.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_insulation",

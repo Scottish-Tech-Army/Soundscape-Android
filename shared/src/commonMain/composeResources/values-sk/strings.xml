@@ -58,7 +58,7 @@
     <string name="osm_estate_agent">Realitná kancelária</string>
     <string name="osm_spring">Prameň</string>
     <string name="osm_golf_course">Golfové ihrisko</string>
-    <string name="osm_ses_station">Stanica záchrannej služby</string>
+    <string name="osm_ses_station">Stanica civilnej ochrany</string>
     <string name="osm_lifeguard_place">Stanovište plavčíka</string>
     <string name="osm_stonemason">Kamenárstvo</string>
     <string name="osm_scaffolder">Lešenárske práce</string>
@@ -87,7 +87,7 @@
     <string name="osm_generator">Generátor</string>
     <string name="osm_beach">Pláž</string>
     <string name="osm_naval_base">Námorná základňa</string>
-    <string name="osm_works">Priemyselný závod</string>
+    <string name="osm_works">Továreň</string>
     <string name="osm_water_works">Vodárenský závod</string>
     <string name="osm_telescope">Ďalekohľad</string>
     <string name="osm_pier">Mólo</string>
@@ -652,7 +652,7 @@
     <string name="osm_distillery">Liehovar</string>
     <string name="osm_carpet_layer">Pokladač kobercov</string>
     <string name="osm_beekeeper">Včelár</string>
-    <string name="osm_public">Verejné zariadenie</string>
+    <string name="osm_public">Verejná budova</string>
     <string name="osm_dormitory">Internát</string>
     <string name="osm_apartments">Bytový dom</string>
     <string name="osm_internet_cafe">Internetová kaviareň</string>
