@@ -183,3 +183,11 @@ Words made consistent: service road «서비스 도로», details «세부 정�
 - `directions_name_is_currently` (and 1 like it): «%1$s은(는) 현재 %2$s에 있습니다.» → «%1$s까지의 거리는 현재 %2$s입니다.». Heard as: the library is currently at (the mark of) 40 metres.
 - `directions_at_junction_inline`: «%1$s에서» → «%1$s 지점». Heard as: at, or from, junction 5... and the sentence is cut off.
 - `osm_path`: «소로» → «보행로». Heard as: a narrow lane, in a written-style word that is hard to recognise by ear.
+
+**2026-12-29 — medium-confidence findings of the blind callout review, no speaker involved.** Checked a second time, then changed. All `unconfirmed`.
+- `street_description_intersection`: «%1$s 교차로 근처» → «교차로 근처: %1$s». Heard as: on Main Street, near the Station Road junction.
+- `street_description_relative_after`: «%1$s, %2$s 바로 다음» → «%1$s, %2$s을(를) 막 지난 지점». Heard as: the lane leading to New pathway comes next.
+- `directions_towards_settlement`: «%1$s 방향으로 %2$s 거리» → «%1$s까지 %2$s 거리». Heard as: something unnamed lies 1.6 km off in the direction of Cumbernauld.
+- `confect_name_to_via` (and 4 like it): «%3$s을(를) 지나 %2$s(으)로 이어지는 %1$s» → «%3$s을(를) 거쳐 %2$s(으)로 이어지는 %1$s». Heard as: a path that passes by some steps.
+- `street_description_since` (and 1 like it): «%1$s, %3$s부터 %2$s 지남» → «%1$s, %3$s에서 %2$s 지남». Heard as: passed 630 metres, starting from the park (understood, but ungrammatical).
+- `stationary_on_way`: «%1$s에서 움직이지 않음» → «%1$s에 멈춰 있음». Heard as: something on Main Street does not move, as if stuck.

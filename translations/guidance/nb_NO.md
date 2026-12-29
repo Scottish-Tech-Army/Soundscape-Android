@@ -181,3 +181,10 @@ Left for a speaker: setting a beacon is «angi» in Microsoft's text and the bea
 For a speaker: is «Bilvei» right for an unnamed road in the country?
 
 **2026-12-29 — articles before roads are chosen in code (C18), no speaker involved.** An unnamed way takes its article: «På en bilvei som forbinder…».
+
+**2026-12-29 — medium-confidence findings of the blind callout review, no speaker involved.** Checked a second time, then changed. All `unconfirmed`.
+- `confect_name_to_via` (and 2 like it): «%1$s til %2$s via %3$s» → «%1$s via %3$s til %2$s». Heard as: a path to Douglas House, whose main entrance is through a tunnel.
+- `relative_degrees_direction`: «one: ved %1$s grad | other: ved %1$s grader» → «one: retning %1$s grad | other: retning %1$s grader». Heard as: '20 metres, at 30 degrees', worded like a temperature.
+- `directions_facing_n` (and 15 like it): «Du står mot nord» → «Du står vendt mot nord». Heard as: standing towards the north along the street; not clearly the way you are facing.
+- `confect_name_next_to` (and 1 like it): «%1$s ved siden av %2$s» → «%1$s langs %2$s». Heard as: a path at the side of Allander Water, as if beside an object.
+- `action_no_route_active`: «Ingen rute spilles av» → «Ingen rute er i gang». Heard as: no route is being played back, like a recording.

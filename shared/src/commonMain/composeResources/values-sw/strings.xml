@@ -585,7 +585,7 @@
     <string name="osm_department_store">Duka Kubwa la Idara</string>
     <string name="osm_studio">Studio</string>
     <string name="osm_public_building">Jengo la Umma</string>
-    <string name="osm_clock">Saa</string>
+    <string name="osm_clock">Saa ya Umma</string>
     <string name="directions_transit_stop_near_poi">%1$s karibu na %2$s</string>
     <string name="directions_transit_stop_street_locality">%1$s, %2$s</string>
     <string name="directions_transit_stop_street_locality_bound">%1$s, %2$s %3$s</string>
@@ -603,14 +603,14 @@
     <string name="directions_ahead_road_heading_sw">Mbele %1$s, unatembea kuelekea kusini magharibi</string>
     <string name="directions_ahead_road_heading_w">Mbele %1$s, unatembea kuelekea magharibi</string>
     <string name="directions_ahead_road_heading_nw">Mbele %1$s, unatembea kuelekea kaskazini magharibi</string>
-    <string name="directions_near_road_and_settlement">Karibu na %1$s na si mbali na %2$s</string>
+    <string name="directions_near_road_and_settlement">Karibu na %1$s, si mbali na %2$s</string>
     <string name="directions_junction_with_ref">Njia panda %1$s</string>
     <string name="directions_junction_with_ref_and_name">Njia panda %1$s, %2$s</string>
     <string name="directions_on_road">Kwenye %1$s</string>
-    <string name="directions_on_road_and_settlement">Kwenye %1$s na si mbali na %2$s</string>
+    <string name="directions_on_road_and_settlement">Kwenye %1$s, si mbali na %2$s</string>
     <string name="directions_on_road_at_junction">Kwenye %1$s katika %2$s</string>
     <string name="directions_at_junction_inline">katika %1$s</string>
-    <string name="directions_on_road_and_settlement_since">Kwenye %1$s na si mbali na %2$s, %3$s kutoka %4$s</string>
+    <string name="directions_on_road_and_settlement_since">Kwenye %1$s, si mbali na %2$s, %3$s kutoka %4$s</string>
     <string name="directions_towards_settlement">kuelekea %1$s, umbali wa %2$s</string>
     <string name="directions_away_from_settlement">ukitoka %1$s, %2$s nyuma yako</string>
     <string name="directions_near_settlement_inline">karibu na %1$s</string>
@@ -1007,11 +1007,11 @@
     <string name="sleep_wake_up_now">Amka Sasa</string>
     <string name="sleep_wake_on_leave">Amka Ukiondoka</string>
     <string name="intersection_approaching_intersection">Unakaribia makutano</string>
-    <string name="directions_at_poi">Kwenye %1$s</string>
+    <string name="directions_at_poi">Uko %1$s</string>
     <string name="directions_my_location">Mahali Nilipo</string>
     <string name="directions_near_name">Karibu na %1$s</string>
     <string name="directions_transit_stop_near_settlement">%1$s, %2$s</string>
-    <string name="confect_name_pavement">Njia ya Miguu</string>
+    <string name="confect_name_pavement">Njia ya Miguu Kando ya Barabara</string>
     <string name="confect_name_dead_end">mwisho wa barabara</string>
     <string name="offline_maps_title">Ramani za Nje ya Mtandao</string>
     <string name="offline_map_details_title">Maelezo ya Ramani ya Nje ya Mtandao</string>
@@ -1220,7 +1220,7 @@ Tafadhali endelea kuripoti tatizo lolote, hata liwe dogo kiasi gani, kupitia “
     <string name="osm_bus_stop">Kituo cha Basi</string>
     <string name="osm_fountain">Chemchemi ya Mapambo</string>
     <string name="osm_place_of_worship">Mahali pa Ibada</string>
-    <string name="osm_car_wash">Kuosha Magari</string>
+    <string name="osm_car_wash">Sehemu ya Kuosha Magari</string>
     <string name="osm_vending_machine">Mashine ya Kuuza Bidhaa</string>
     <string name="osm_playground">Uwanja wa Michezo ya Watoto</string>
     <string name="osm_swimming_pool">Bwawa la Kuogelea</string>
@@ -1295,7 +1295,7 @@ Tafadhali endelea kuripoti tatizo lolote, hata liwe dogo kiasi gani, kupitia “
     <string name="osm_car_rental">Kukodisha Magari</string>
     <string name="osm_pedestrianised_area">Eneo la Waenda kwa Miguu</string>
     <string name="osm_escalator">Ngazi ya Kusonga</string>
-    <string name="osm_shelter">Banda la Kujikinga</string>
+    <string name="osm_shelter">Banda la Kujikinga na Mvua</string>
     <string name="osm_water_point">Kituo cha Maji</string>
     <string name="osm_subway_entrance">Mlango wa Treni ya Chini ya Ardhi</string>
     <string name="osm_cave_entrance">Mlango wa Pango</string>
@@ -1382,8 +1382,8 @@ Tafadhali endelea kuripoti tatizo lolote, hata liwe dogo kiasi gani, kupitia “
     <string name="voice_cmd_markers_list">Alama zinazopatikana ni,</string>
     <string name="relative_clock_direction">katika saa %1$s</string>
     <plurals name="relative_degrees_direction">
-        <item quantity="one">katika digrii %1$s</item>
-        <item quantity="other">katika digrii %1$s</item>
+        <item quantity="one">mwelekeo wa digrii %1$s</item>
+        <item quantity="other">mwelekeo wa digrii %1$s</item>
     </plurals>
     <string name="relative_left_right_direction_ahead">Mbele</string>
     <string name="relative_left_right_direction_ahead_left">Mbele kushoto</string>
@@ -1574,10 +1574,10 @@ Tafadhali endelea kuripoti tatizo lolote, hata liwe dogo kiasi gani, kupitia “
     <string name="confect_name_to">%1$s hadi %2$s</string>
     <string name="confect_name_joins">%1$s, kiungo kati ya %2$s na %3$s</string>
     <string name="confect_name_via">%1$s kupitia %2$s</string>
-    <string name="confect_name_pavement_next_to">Njia ya miguu karibu na %1$s</string>
+    <string name="confect_name_pavement_next_to">Njia ya miguu kando ya %1$s</string>
     <string name="callouts_audio_beacon_distance">Beacon kwa sasa iko umbali wa %1$s</string>
     <string name="directions_street_settlement">%1$s, %2$s</string>
-    <string name="confect_name_next_to">%1$s karibu na %2$s</string>
+    <string name="confect_name_next_to">%1$s kando ya %2$s</string>
     <string name="street_description_relative_near">Kwenye %1$s karibu na %2$s</string>
     <string name="directions_road_with_ref_and_name">%1$s (%2$s)</string>
     <string name="oboe_copyright">[Maktaba ya Oboe ©The Android Open Source Project](https://github.com/google/oboe) inatumika kucheza sauti kwa ucheleweshaji mdogo, na inapatikana kwa matumizi chini ya [leseni ya Apache 2.0](https://github.com/google/oboe/blob/main/LICENSE).</string>
@@ -1690,8 +1690,8 @@ Tafadhali endelea kuripoti tatizo lolote, hata liwe dogo kiasi gani, kupitia “
     <string name="menu_beacon_info">Maelezo ya Beacon</string>
     <string name="markers_action_add_to_markers">Ongeza kwenye Alama</string>
     <string name="callouts_no_beacon_active">Hakuna beacon inayotumika</string>
-    <string name="directions_name_is_currently_street_address">%1$s kwa sasa iko %2$s. Anwani ya barabara ni %3$s.</string>
-    <string name="directions_name_is_currently">%1$s kwa sasa iko %2$s.</string>
+    <string name="directions_name_is_currently_street_address">%1$s kwa sasa iko umbali wa %2$s. Anwani yake ni %3$s.</string>
+    <string name="directions_name_is_currently">%1$s kwa sasa iko umbali wa %2$s.</string>
     <string name="search_synonyms_pharmacy">duka la dawa, famasia, duka la madawa</string>
     <string name="search_synonyms_cafe">mgahawa, kahawa, kafe</string>
     <string name="search_synonyms_restaurant">mkahawa, mgahawa, hoteli ya chakula</string>
@@ -1742,8 +1742,8 @@ Tafadhali endelea kuripoti tatizo lolote, hata liwe dogo kiasi gani, kupitia “
     <string name="open_in_app_dialog_title">Chagua programu ya kufungua nayo</string>
     <string name="open_in_app_remember">Tumia programu hii kila wakati</string>
     <string name="open_in_app_change">Chagua programu nyingine</string>
-    <string name="confect_name_to_dead_end">%1$s hadi mwisho wa barabara</string>
-    <string name="confect_name_to_dead_end_via">%1$s hadi mwisho wa barabara kupitia %2$s</string>
+    <string name="confect_name_to_dead_end">%1$s bila njia ya kutokea</string>
+    <string name="confect_name_to_dead_end_via">%1$s kupitia %2$s, bila njia ya kutokea</string>
     <string name="confect_name_to_locked_gate">%1$s hadi lango lililofungwa kwa kufuli</string>
     <string name="confect_name_to_locked_gate_via">%1$s kupitia %2$s hadi lango lililofungwa kwa kufuli</string>
     <string name="confect_name_locked_gate">Lango lililofungwa kwa kufuli</string>

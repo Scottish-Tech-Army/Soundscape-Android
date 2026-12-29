@@ -228,3 +228,12 @@ Left for a speaker:
 - `directions_away_from_settlement`: «už nugaros – %1$s, nutolta %2$s» → «toldami nuo: %1$s, atstumas %2$s». Heard as: You are travelling north-east, the M80 is behind you; Cumbernauld, 1.3 km.
 
 Held at first as Robertas's wording, then changed: see "Status of this file".
+
+**2026-12-29 — medium-confidence findings of the blind callout review, no speaker involved.** Checked a second time, then changed. All `unconfirmed`.
+- `confect_name_no_access_gate` (and 2 like it): «Vartai be praėjimo» → «Vartai, praėjimas draudžiamas». Heard as: A path, at the end a gate without a passage; unclear whether shut, blocked or private.
+- `osm_shelter`: «Pastogė» → «Stoginė». Heard as: Eaves, an attic, or a roof over one's head.
+- `confect_name_via` (and 3 like it): «%1$s, per: %2$s» → «%1$s, pakeliui: %2$s». Heard as: A path, leads to Main Street, over: steps (wrong case).
+- `directions_entering_tunnel_named` (and 1 like it): «Įeinate: %1$s» → «Įeinate į tunelį: %1$s». Heard as: You are driving in ... Clyde Tunnel; the name hangs loose.
+- `directions_name_is_currently` (and 1 like it): «%1$s – dabar %2$s.» → «%1$s, atstumas dabar %2$s.». Heard as: Milngavie Library - now 40 metres (nothing says away).
+- `directions_name_goes_left` (and 1 like it): «%1$s, veda į kairę» → «%1$s, eina į kairę». Heard as: A path, leads to Main Street, leads to the left: two destinations, or a stutter.
+- `directions_close_to_settlement_inline` (and 1 like it): «greta: %1$s» → «netoli: %1$s». Heard as: Near Main Street, right beside Milngavie.

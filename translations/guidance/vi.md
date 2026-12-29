@@ -180,3 +180,13 @@ Left for a speaker:
 - `confect_name_to_dead_end` (and 1 like it): «%1$s đến đường cụt» → «%1$s, đường cụt». Heard as: A path that leads to some other street, which is a dead end.
 - `confect_name_to_locked_gate_via`: «%1$s đến cổng bị khóa qua %2$s» → «%1$s qua %2$s đến cổng bị khóa». Heard as: Path to a gate that is locked by way of steps.
 - `directions_on_road_and_settlement` (and 1 like it): «Trên %1$s và gần %2$s» → «Trên %1$s, gần %2$s». Heard as: On the road joining the car park and Station Road and (a third thing) near Orchardhill.
+
+**2026-12-29 — medium-confidence findings of the blind callout review, no speaker involved.** Checked a second time, then changed. All `unconfirmed`.
+- `confect_name_to_via`: «%1$s đến %2$s qua %3$s» → «%1$s qua %3$s đến %2$s». Heard as: Path to Douglas House, whose main entrance is through a tunnel.
+- `directions_name_continues_ahead`: «%1$s, tiếp tục phía trước» → «%1$s, ở phía trước». Heard as: Main Street: keep going ahead (an order).
+- `directions_traveling_n` (and 15 like it): «Di chuyển hướng Bắc» → «Đang di chuyển theo hướng Bắc». Heard as: Move north-east on the M80 (possibly an order).
+- `directions_facing_n` (and 15 like it): «Hướng về phía Bắc» → «Đang quay mặt về hướng Bắc». Heard as: Facing or heading towards the north on Main Street.
+- `directions_away_from_settlement`: «đang rời xa %1$s, %2$s ở phía sau bạn» → «rời xa %1$s, cách bạn %2$s ở phía sau». Heard as: On the M80, which is moving away from Cumbernauld; 1.3 km behind you.
+- `osm_shelter`: «Mái che trú» → «Mái che mưa nắng». Heard as: A roof for sheltering… (from what?).
+- `osm_car_wash`: «Rửa xe» → «Điểm rửa xe». Heard as: Wash the car (an action).
+- `voice_cmd_routes_list` (and 1 like it): «Các lộ trình khả dụng là,» → «Các lộ trình hiện có là,». Heard as: The usable routes are….

@@ -268,3 +268,11 @@ Words made consistent: «основно меню», «мултимедийни �
 - `confect_name_next_to` (and 1 like it): «%1$s до %2$s» → «%1$s покрай %2$s». Heard as: A path that goes as far as Allander Water.
 - `confect_name_to_dead_end` (and 1 like it): «%1$s към задънена улица» → «%1$s без изход». Heard as: A road or path that leads to some other street, which is a dead end.
 - `osm_tram_stop` (and 1 like it): «Спирка на трамвай» → «Трамвайна спирка». Heard as: A stop of a tram.
+
+**2026-12-29 — medium-confidence findings of the blind callout review, no speaker involved.** Checked a second time, then changed. All `unconfirmed`.
+- `street_description_since` (and 1 like it): «На %1$s, %2$s от %3$s» → «На %1$s, %2$s след %3$s». Heard as: On the M80, 630 metres from Cumbernauld Community Park, with no hint whether it is ahead or behind.
+- `confect_name_to_via` (and 2 like it): «%1$s към %2$s през %3$s» → «%1$s към %2$s, през %3$s». Heard as: A path to Douglas House, whose main entrance is through a tunnel; or a gate with "no access via the steps".
+- `intersection_approaching_intersection`: «Приближаване на кръстовище» → «Приближаване към кръстовище». Heard as: The approaching of a junction, as if the junction were coming nearer.
+- `directions_junction_with_ref` (and 1 like it): «Възел %1$s» → «Пътен възел %1$s». Heard as: Knot 17, or hub 17.
+- `osm_shelter`: «Заслон» → «Навес». Heard as: A mountain refuge.
+- `action_no_route_active`: «В момента не се изпълнява маршрут» → «В момента няма активен маршрут». Heard as: No route is being executed at the moment.

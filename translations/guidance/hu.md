@@ -316,3 +316,14 @@ Left for a speaker: `contact_support_recording_title` «utazás rögzítése» i
 
 Left for a speaker, or for code:
 - "Via" is now «útközben Lépcső» ("on the way: steps"). It replaces «érintésével», which was heard as "touching". Natural?
+
+**2026-12-29 — medium-confidence findings of the blind callout review, no speaker involved.** Checked a second time, then changed. All `unconfirmed`.
+- `directions_entering_tunnel_vehicle` (and 2 like it): «Belépés egy alagútba» → «Behaladás egy alagútba». Heard as: stepping into a tunnel; for the named form, "Enter here: Clyde Tunnel", a sign or a login prompt.
+- `street_description_since` (and 1 like it): «A(z) %1$s{úton}, a(z) %3$s után %2$s» → «A(z) %1$s{úton}, %2$s távolságra a(z) %3$s után». Heard as: after the park, 630 metres: a loose length that could be something still to come.
+- `directions_away_from_settlement`: «eltávolodva ettől: %1$s, %2$s Ön mögött» → «%1$s felől, %2$s távolságra Ön mögött». Heard as: moving away from this: Cumbernauld, 1.3 km behind you.
+- `directions_junction_with_ref` (and 1 like it): «Csomópont: %1$s» → «%1$s. számú csomópont». Heard as: a form field read out: "here: Junction: 5"; near two separate junctions.
+- `street_description_intersection`: «A(z) %1$s kereszteződése közelében» → «Kereszteződés a közelben: %1$s». Heard as: near Main Street's Station Road junction, or a list that breaks off.
+- `confect_name_to` (and 1 like it): «%1$s a(z) %2$s{-ig}» → «%2$s{-ig} vezető %1$s». Heard as: directly "the Path as far as New pathway" after.
+- `confect_name_to_locked_gate` (and 3 like it): «%1$s bezárt kapuhoz» → «%1$s, bezárt kapuhoz vezet». Heard as: path to-a-closed-gate, with the verb missing; passage "touching the stairs" is what is forbidden.
+- `callouts_audio_beacon_distance`: «Az irányjelző hang jelenleg %1$s távolságra van» → «Az irányjelző hang helye jelenleg %1$s távolságra van». Heard as: the sound itself is 1.2 km away.
+- `osm_clock`: «Óra» → «Köztéri óra». Heard as: "hour", "o'clock" or "lesson", like a time with the number missing.

@@ -172,3 +172,13 @@ Words made consistent: to call out «memberitahukan» (not «mengumumkan»), hom
 - `osm_entrance_with_destination` (and 1 like it): «%1$s, %2$s» → «%2$s %1$s». Heard as: path to Douglas House, whose main entrance is through a tunnel.
 - `osm_shelter`: «Tempat Berlindung» → «Tempat Berteduh». Heard as: a refuge from danger.
 - `directions_name_is_currently_street_address`: «%1$s saat ini berjarak %2$s. Alamat jalannya adalah %3$s.» → «%1$s saat ini berjarak %2$s. Alamatnya %3$s.». Heard as: its "street address", or the address of the way there.
+
+**2026-12-29 — medium-confidence findings of the blind callout review, no speaker involved.** Checked a second time, then changed. All `unconfirmed`.
+- `directions_name_goes_left` (and 4 like it): «%1$s, ke kiri» → «%1$s, mengarah ke kiri». Heard as: Gavin's Mill Road, go right.
+- `directions_junction_with_ref` (and 1 like it): «Persimpangan %1$s» → «Persimpangan Nomor %1$s». Heard as: at a five-way junction.
+- `directions_ahead_road` (and 8 like it): «%1$s di depan» → «Di depan ada %1$s». Heard as: path to the recycling bin that is ahead.
+- `directions_on_road_and_settlement` (and 1 like it): «Di %1$s dan tidak jauh dari %2$s» → «Di %1$s, tidak jauh dari %2$s». Heard as: a road joining a car park, Station Road and something not far from Orchardhill.
+- `confect_name_no_access_gate` (and 2 like it): «Gerbang dilarang masuk» → «Gerbang terlarang untuk umum». Heard as: path to a gate; entry by the steps is forbidden.
+- `directions_along_facing_n` (and 7 like it): «Menghadap ke utara di sepanjang %1$s» → «Menghadap ke utara di %1$s». Heard as: facing north throughout the length of Main Street.
+- `osm_clock`: «Jam» → «Jam Kota». Heard as: "hour": the start of a time announcement.
+- `osm_lawyer` (and 2 like it): «Pengacara» → «Kantor Pengacara». Heard as: a lawyer (a person) 20 metres away.

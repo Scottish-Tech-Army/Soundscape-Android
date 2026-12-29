@@ -541,3 +541,9 @@ Left for a speaker, or for code:
 - `street_description_since` and `street_description_until`: «a 40 metros hasta Station Road» was heard as ungrammatical. Proposed: «{es:En %1$s}, %2$s después {es:de %3$s}» and «{es:En %1$s}, a %2$s de llegar {es:a %3$s}». Right?
 - «a las 5 en punto» was heard first as a time of day. Would plain «a las 5» be clearer?
 - Not a wording fault: road numbers get no article («por M80»). It needs a rule in `GrammarMarkers.kt`.
+
+**2026-12-29 — medium-confidence findings of the blind callout review, no speaker involved.** Checked a second time, then changed. All `unconfirmed`.
+- `directions_generic_tram` (and 1 like it): «vía del tranvía» → «la línea del tranvía». Heard as: on the tram track, as if standing on the rails.
+- `callouts_no_beacon_active` (and 3 like it): «No hay ninguna señal activa» → «No hay ninguna señal de audio activa». Heard as: there is no active signal: no phone or GPS reception.
+- `directions_near_road_and_settlement`: «Cerca {es:de %1$s} y próximo {es:a %2$s}» → «Cerca {es:de %1$s} y {es:de %2$s}». Heard as: near Main Street and (a male person) close to Milngavie.
+- `intersection_approaching_intersection`: «Acercándose al cruce» → «Acercándote al cruce». Heard as: approaching the junction, in the formal or third-person form.

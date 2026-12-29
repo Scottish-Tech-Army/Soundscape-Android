@@ -230,3 +230,11 @@ Left for a speaker:
 The app's own words need the oblique before a postposition («ਦਰਵਾਜ਼ਾ ਤੱਕ» → «ਦਰਵਾਜ਼ੇ ਤੱਕ»). That was left for code: see the next entry.
 
 **2026-12-29 — the oblique of the app's own words is chosen in code (C18), no speaker involved.** 61 templates now write a name and its postposition as «{pa:%1$s|'ਤੇ}». «ਪੈਦਲ ਰਸਤਾ 'ਤੇ» → «ਪੈਦਲ ਰਸਤੇ 'ਤੇ», «ਦਰਵਾਜ਼ਾ ਤੱਕ» → «ਦਰਵਾਜ਼ੇ ਤੱਕ», «ਪੈਦਲ ਰਸਤਾ, X ਤੱਕ 'ਤੇ» → «ਪੈਦਲ ਰਸਤੇ 'ਤੇ, X ਤੱਕ». AI choices, `unconfirmed`.
+
+**2026-12-29 — medium-confidence findings of the blind callout review, no speaker involved.** Checked a second time, then changed. All `unconfirmed`.
+- `street_description_intersection`: «%1$s ਦੇ ਚੌਂਕ ਦੇ ਨੇੜੇ» → «ਇਸ ਚੌਂਕ ਦੇ ਨੇੜੇ: %1$s». Heard as: On Main Street, near the Station Road junction.
+- `street_description_since` (and 1 like it): «{pa:%1$s|'ਤੇ}, {pa:%3$s|ਤੋਂ} %2$s» → «{pa:%1$s|'ਤੇ}, {pa:%3$s|ਤੋਂ} %2$s ਅੱਗੇ». Heard as: 630 metres from the park, on either side of it.
+- `osm_lawyer`: «ਵਕੀਲ» → «ਵਕੀਲ ਦਾ ਦਫ਼ਤਰ». Heard as: A lawyer, a person, standing 20 metres away.
+- `directions_ahead_road` (and 8 like it): «%1$s ਅੱਗੇ» → «ਅੱਗੇ: %1$s». Heard as: A footpath; go on by the steps, walking south.
+- `directions_name_is_currently` (and 1 like it): «{pa:%1$s|ਦੀ} ਮੌਜੂਦਾ ਦੂਰੀ %2$s ਹੈ।» → «%1$s ਇਸ ਵੇਲੇ ਇੰਨੀ ਦੂਰ ਹੈ: %2$s।». Heard as: The library's present distance is north-west; and 'the lane's address is 12 Main Street'.
+- `osm_restroom`: «ਪਖਾਨਾ» → «ਟਾਇਲਟ». Heard as: A latrine; the word also means excrement.

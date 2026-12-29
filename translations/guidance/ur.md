@@ -198,3 +198,12 @@ Left for a speaker:
 - `confect_name_joins`: «%1$s، %2$s اور %3$s کے درمیان» → «%2$s اور %3$s کے درمیان %1$s». Heard as: Path, on in between New pathway and the towpath: two postpositions in a row.
 - `directions_along_traveling_n` (and 15 like it): «%1$s پر شمال کی طرف سفر» → «%1$s پر شمال کی طرف سفر کرتے ہوئے». Heard as: On the M80, a north-east journey Cumbernauld near: two phrases collide with no pause.
 - `directions_transit_stop_street_locality_bound` (and 9 like it): «%1$s، %2$s %3$s» → «%1$s، %2$s، %3$s». Heard as: Bus stop: Moor Road, Milngavie, towards the north: the stop, or Milngavie, lies to the north.
+
+**2026-12-29 — medium-confidence findings of the blind callout review, no speaker involved.** Checked a second time, then changed. All `unconfirmed`.
+- `directions_ahead_road_heading_n` (and 23 like it): «%1$s آگے، شمال کی جانب گامزن» → «%1$s آگے، شمال کی طرف چلتے ہوئے». Heard as: Main Street ahead, marching towards the north: the street seems to be marching.
+- `confect_name_to` (and 1 like it): «%1$s %2$s تک» → «%2$s تک %1$s». Heard as: Path up to New pathway of just after; "path up to the bin ahead" can also be "path on as far as the bin".
+- `directions_name_is_currently` (and 1 like it): «%1$s کا موجودہ فاصلہ %2$s ہے۔» → «%1$s، اس وقت فاصلہ %2$s۔». Heard as: The library's present distance is 1.2 kilometres, north-west; and "the alley's address is 12 Main Street".
+- `osm_lawyer`: «وکیل» → «وکیل کا دفتر». Heard as: A lawyer, the person, is 20 metres away.
+- `stationary_on_way`: «%1$s پر ساکن» → «آپ %1$s پر ہیں، حرکت میں نہیں». Heard as: Stationary on Main Street, or "resident of Main Street".
+- `action_at_route_start`: «آپ پہلے ہی پہلے ویپوائنٹ پر ہیں» → «آپ روٹ کے پہلے ویپوائنٹ پر ہی ہیں». Heard as: You first first waypoint are at: a stumble.
+- `action_no_such_callout_detail`: «%1$s نام کی کوئی کالآؤٹ تفصیل سطح نہیں ہے۔ خاموش، ضروری، سادہ یا تفصیلی منتخب کریں۔» → «کالآؤٹ تفصیل کی %1$s نام کی کوئی سطح نہیں ہے۔ خاموش، ضروری، سادہ یا تفصیلی منتخب کریں۔». Heard as: There is no "callout detail level" called Loud: three bare nouns in a row.

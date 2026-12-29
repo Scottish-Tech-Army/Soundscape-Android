@@ -546,10 +546,10 @@
     <string name="settings_show_map">Näytä kartta näytöllä</string>
     <string name="settings_debug_heading">Virheenkorjausasetukset</string>
     <string name="settings_search_results_language">Hakutulosten kieli</string>
-    <string name="confect_name_to_via">%1$s kohteeseen %2$s kulkien kohteen %3$s kautta</string>
+    <string name="confect_name_to_via">%1$s kohteeseen %2$s, %3$s reitillä</string>
     <string name="confect_name_to">%1$s kohteeseen %2$s</string>
     <string name="confect_name_joins">%1$s kohteiden %2$s ja %3$s välillä</string>
-    <string name="confect_name_via">%1$s kulkien kohteen %2$s kautta</string>
+    <string name="confect_name_via">%1$s, %2$s reitillä</string>
     <string name="confect_name_pavement_next_to">Jalkakäytävä tien %1$s vieressä</string>
     <string name="confect_name_pavement">Jalkakäytävä</string>
     <string name="confect_name_dead_end">umpikuja</string>
@@ -1134,7 +1134,7 @@ Ilmoita meille jatkossakin kaikista ongelmista, olivatpa ne kuinka pieniä tahan
     <string name="osm_works">Tehdas</string>
     <string name="osm_water_works">Vesilaitos</string>
     <string name="osm_telescope">Teleskooppi</string>
-    <string name="osm_pier">Laituri</string>
+    <string name="osm_pier">Venelaituri</string>
     <string name="osm_observatory">Observatorio</string>
     <string name="osm_reservoir">Vesivarasto</string>
     <string name="osm_monument">Monumentti</string>
@@ -1340,9 +1340,9 @@ Ilmoita meille jatkossakin kaikista ongelmista, olivatpa ne kuinka pieniä tahan
     <string name="location_item_not_selected">Ei valittu</string>
     <string name="location_item_move_up">Siirrä luettelossa ylöspäin</string>
     <string name="location_item_move_down">Siirrä luettelossa alaspäin</string>
-    <string name="street_description_between">{Kadulla %1$s}, välillä %2$s ja %3$s</string>
-    <string name="street_description_until">{Kadulla %1$s}, %2$s ennen kohdetta %3$s</string>
-    <string name="street_description_since">{Kadulla %1$s}, %2$s kuljettu kohteesta %3$s</string>
+    <string name="street_description_between">{Tiellä %1$s}, välillä %2$s ja %3$s</string>
+    <string name="street_description_until">{Tiellä %1$s}, %2$s ennen kohdetta %3$s</string>
+    <string name="street_description_since">{Tiellä %1$s}, %2$s kuljettu kohteesta %3$s</string>
     <string name="osm_city">Kaupunki</string>
     <string name="osm_town">Pikkukaupunki</string>
     <string name="osm_neighbourhood">Kaupunginosa</string>
@@ -1389,8 +1389,8 @@ Ilmoita meille jatkossakin kaikista ongelmista, olivatpa ne kuinka pieniä tahan
     <string name="tour_continue_hint">sulkeaksesi ponnahdusikkunan ja jatkaaksesi tutoriaalia</string>
     <string name="location_detail_action_beacon_from_markers">Käynnistä äänimajakka tälle merkitsimelle</string>
     <string name="location_detail_full_screen_for_edit_hint">Näytä kartta koko näytöllä ja muokkaa merkitsimen sijaintia</string>
-    <string name="street_description_relative_before">{Kadulla %1$s} juuri ennen kohdetta %2$s</string>
-    <string name="street_description_relative_after">{Kadulla %1$s} juuri kohteen %2$s jälkeen</string>
+    <string name="street_description_relative_before">{Tiellä %1$s} juuri ennen kohdetta %2$s</string>
+    <string name="street_description_relative_after">{Tiellä %1$s} juuri kohteen %2$s jälkeen</string>
     <string name="street_description_intersection">Lähellä risteystä %1$s</string>
     <string name="general_error_add_marker_duplicate">Tässä sijainnissa on jo merkitsin reitillä. Et voi lisätä sitä uudelleen.</string>
     <string name="settings_explanation">Sovelluksen asetukset on ryhmitelty alle. Napauta ryhmää laajentaaksesi sen ja nähdäksesi käytettävissä olevat vaihtoehdot.</string>
@@ -1578,7 +1578,7 @@ Ilmoita meille jatkossakin kaikista ongelmista, olivatpa ne kuinka pieniä tahan
     <string name="callouts_audio_beacon_distance">Etäisyys majakkaan on tällä hetkellä %1$s</string>
     <string name="directions_street_settlement">%1$s, %2$s</string>
     <string name="confect_name_next_to">%1$s kohteen %2$s vieressä</string>
-    <string name="street_description_relative_near">{Kadulla %1$s} lähellä kohdetta %2$s</string>
+    <string name="street_description_relative_near">{Tiellä %1$s} lähellä kohdetta %2$s</string>
     <string name="directions_road_with_ref_and_name">%1$s (%2$s)</string>
     <string name="oboe_copyright">Ääni toistetaan pienellä viiveellä [Oboe-kirjastolla ©The Android Open Source Project](https://github.com/google/oboe), joka on saatavilla käytettäväksi [Apache 2.0 -lisenssin](https://github.com/google/oboe/blob/main/LICENSE) nojalla.</string>
     <string name="directions_entering_tunnel">Menet tunneliin</string>
@@ -1745,10 +1745,10 @@ Ilmoita meille jatkossakin kaikista ongelmista, olivatpa ne kuinka pieniä tahan
     <string name="confect_name_to_dead_end">%1$s, umpikuja</string>
     <string name="confect_name_to_dead_end_via">%1$s, umpikuja, %2$s reitillä</string>
     <string name="confect_name_to_locked_gate">%1$s lukitulle portille</string>
-    <string name="confect_name_to_locked_gate_via">%1$s lukitulle portille kulkien kohteen %2$s kautta</string>
+    <string name="confect_name_to_locked_gate_via">%1$s lukitulle portille, %2$s reitillä</string>
     <string name="confect_name_locked_gate">Lukittu portti</string>
     <string name="confect_name_to_no_access_gate">%1$s portille, jonka läpi pääsy on kielletty</string>
-    <string name="confect_name_to_no_access_gate_via">%1$s portille kulkien kohteen %2$s kautta, pääsy portista kielletty</string>
+    <string name="confect_name_to_no_access_gate_via">%1$s portille, %2$s reitillä, pääsy portista kielletty</string>
     <string name="confect_name_no_access_gate">Portti, jonka läpi pääsy on kielletty</string>
     <string name="relative_clock_hour_1">yhdessä</string>
     <string name="relative_clock_hour_2">kahdessa</string>

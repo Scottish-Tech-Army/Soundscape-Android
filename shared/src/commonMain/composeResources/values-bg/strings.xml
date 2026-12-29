@@ -174,7 +174,7 @@
     <string name="sleep_sleep_acc_hint">приспиване на Soundscape</string>
     <string name="sleep_wake_up_now">Събуждане сега</string>
     <string name="sleep_wake_on_leave">Събуждане при напускане</string>
-    <string name="intersection_approaching_intersection">Приближаване на кръстовище</string>
+    <string name="intersection_approaching_intersection">Приближаване към кръстовище</string>
     <string name="directions_at_poi">При %1$s</string>
     <string name="directions_my_location">Моето местоположение</string>
     <string name="directions_near_name">Близо до %1$s</string>
@@ -197,13 +197,13 @@
     <string name="directions_ahead_road_heading_w">Отпред %1$s, вървите на запад</string>
     <string name="directions_ahead_road_heading_nw">Отпред %1$s, вървите на северозапад</string>
     <string name="directions_near_road_and_settlement">Близо до %1$s и в близост до %2$s</string>
-    <string name="directions_junction_with_ref">Възел %1$s</string>
-    <string name="directions_junction_with_ref_and_name">Възел %1$s, %2$s</string>
+    <string name="directions_junction_with_ref">Пътен възел %1$s</string>
+    <string name="directions_junction_with_ref_and_name">Пътен възел %1$s, %2$s</string>
     <string name="directions_on_road">На %1$s</string>
     <string name="directions_on_road_and_settlement">На %1$s и в близост до %2$s</string>
     <string name="directions_on_road_at_junction">На %1$s при %2$s</string>
     <string name="directions_at_junction_inline">при %1$s</string>
-    <string name="directions_on_road_and_settlement_since">На %1$s и в близост до %2$s, %3$s от %4$s</string>
+    <string name="directions_on_road_and_settlement_since">На %1$s и в близост до %2$s, %3$s след %4$s</string>
     <string name="directions_towards_settlement">към %1$s, на %2$s разстояние</string>
     <string name="directions_away_from_settlement">и се отдалечавате от %1$s, вече на %2$s зад Вас</string>
     <string name="directions_near_settlement_inline">близо до %1$s</string>
@@ -336,7 +336,7 @@
     <string name="location_item_move_down">Преместване надолу в списъка</string>
     <string name="street_description_between">На %1$s между %2$s и %3$s</string>
     <string name="street_description_until">На %1$s, %2$s до %3$s</string>
-    <string name="street_description_since">На %1$s, %2$s от %3$s</string>
+    <string name="street_description_since">На %1$s, %2$s след %3$s</string>
     <string name="street_description_relative_before">На %1$s точно преди %2$s</string>
     <string name="street_description_relative_after">На %1$s точно след %2$s</string>
     <string name="street_description_intersection">Близо до кръстовището на %1$s</string>
@@ -1139,7 +1139,7 @@
     <string name="osm_car_rental">Коли под наем</string>
     <string name="osm_pedestrianised_area">Пешеходна зона</string>
     <string name="osm_escalator">Ескалатор</string>
-    <string name="osm_shelter">Заслон</string>
+    <string name="osm_shelter">Навес</string>
     <string name="osm_water_point">Чешма</string>
     <string name="osm_subway_entrance">Вход на метростанция</string>
     <string name="osm_cave_entrance">Вход на пещера</string>
@@ -1523,7 +1523,7 @@
     <string name="settings_debug_heading">Опции за отстраняване на грешки</string>
     <string name="settings_search_results_language">Език на търсенето</string>
     <string name="settings_search_results_language_description">Можете да оставите онлайн търсенето да използва местния език на резултата или да го принудите да връща резултати на английски, френски или немски.</string>
-    <string name="confect_name_to_via">%1$s към %2$s през %3$s</string>
+    <string name="confect_name_to_via">%1$s към %2$s, през %3$s</string>
     <string name="confect_name_to">%1$s към %2$s</string>
     <string name="confect_name_joins">%1$s между %2$s и %3$s</string>
     <string name="confect_name_via">%1$s през %2$s</string>
@@ -1604,7 +1604,7 @@
     <string name="action_no_markers_saved">Няма запазени маркери</string>
     <string name="action_no_location">Soundscape още не знае къде сте</string>
     <string name="action_no_map_data">Soundscape още зарежда картата за Вашия район</string>
-    <string name="action_no_route_active">В момента не се изпълнява маршрут</string>
+    <string name="action_no_route_active">В момента няма активен маршрут</string>
     <string name="siri_type_callout">Аудио съобщение</string>
     <string name="siri_type_route_command">Команда за маршрут</string>
     <string name="siri_type_list">Списък</string>
@@ -1745,10 +1745,10 @@
     <string name="confect_name_to_dead_end">%1$s без изход</string>
     <string name="confect_name_to_dead_end_via">%1$s без изход, през %2$s</string>
     <string name="confect_name_to_locked_gate">%1$s към заключена порта</string>
-    <string name="confect_name_to_locked_gate_via">%1$s към заключена порта през %2$s</string>
+    <string name="confect_name_to_locked_gate_via">%1$s към заключена порта, през %2$s</string>
     <string name="confect_name_locked_gate">Заключена порта</string>
     <string name="confect_name_to_no_access_gate">%1$s към порта със забранен достъп</string>
-    <string name="confect_name_to_no_access_gate_via">%1$s към порта със забранен достъп през %2$s</string>
+    <string name="confect_name_to_no_access_gate_via">%1$s към порта със забранен достъп, през %2$s</string>
     <string name="confect_name_no_access_gate">Порта със забранен достъп</string>
     <string name="relative_clock_hour_1">1</string>
     <string name="relative_clock_hour_2">2</string>

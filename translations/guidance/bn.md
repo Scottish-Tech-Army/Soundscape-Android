@@ -213,3 +213,13 @@ Left for a speaker:
 - `directions_entering_tunnel` (and 3 like it): «একটি সুড়ঙ্গে ঢোকা হচ্ছে» → «একটি সুড়ঙ্গে ঢুকছেন». Heard as: 'A tunnel is being entered', by whom is not said.
 - `directions_on_road_and_settlement` (and 1 like it): «%1$s-এ এবং %2$s-এর নিকটে» → «%1$s ধরে, %2$s-এর কাছে». Heard as: 'On the road e and near Orchardhill': a loose syllable and a stumble; «ট্রামলাইন-এ» puts you on the tram tracks.
 - `directions_at_junction_inline` (and 2 like it): «%1$s-এ» → «%1$s-এর কাছ দিয়ে». Heard as: 'A journey north-east along the M80 to (or at) junction 5'; 'a journey to (or near) Cumbernauld'.
+
+**2026-12-29 — medium-confidence findings of the blind callout review, no speaker involved.** Checked a second time, then changed. All `unconfirmed`.
+- `directions_on_road_at_junction`: «%1$s-এ, %2$s-তে» → «%1$s-এ, %2$s-এর কাছে». Heard as: 'On the M8, at junction 17': fine with a bare number, wrong with a name.
+- `directions_junction_with_ref` (and 1 like it): «জংশন %1$s» → «%1$s নম্বর ইন্টারচেঞ্জ». Heard as: 'Near junction 5', suggesting a railway junction.
+- `street_description_intersection`: «%1$s-এর মোড়ের কাছে» → «মোড়ের কাছে: %1$s». Heard as: 'Main Street, near the junction with Station Road': as if you are on Main Street.
+- `street_description_since`: «%1$s-এ, %3$s থেকে %2$s» → «%1$s-এ, %3$s পেরিয়ে %2$s». Heard as: 'On the M80, 630 metres from Cumbernauld Community Park': before or after it is not said.
+- `confect_name_via`: «%2$s হয়ে %1$s» → «%2$s দিয়ে যাওয়া %1$s». Heard as: 'Via stairs path': stairs that have turned into a path, or a path reached by stairs.
+- `directions_approaching_name` (and 1 like it): «%1$s এগিয়ে আসছে» → «%1$s-এর কাছাকাছি পৌঁছাচ্ছেন». Heard as: 'Thornliebank is coming forward, towards you'.
+- `confect_name_joins`: «%2$s এবং %3$s সংযুক্তকারী %1$s» → «%2$s এবং %3$s সংযোগকারী %1$s». Heard as: 'A road connecting a parking lot and Station Road', in odd Bengali.
+- `osm_recycling_bin`: «পুনর্ব্যবহার বিন» → «রিসাইক্লিং বিন». Heard as: 'A reuse bin'.

@@ -192,7 +192,7 @@
     <string name="osm_billiards">البلياردو</string>
     <string name="osm_toys">متجر ألعاب</string>
     <string name="osm_pyrotechnics">متجر ألعاب نارية</string>
-    <string name="osm_laundry">مغسلة</string>
+    <string name="osm_laundry">مغسلة ملابس</string>
     <string name="osm_funeral_directors">دار جنازات</string>
     <string name="osm_dry_cleaning">تنظيف جاف</string>
     <string name="osm_copyshop">محل نسخ وتصوير</string>
@@ -824,7 +824,7 @@
     <string name="osm_department_store">متجر متعدد الأقسام</string>
     <string name="osm_studio">استوديو</string>
     <string name="osm_public_building">مبنى عام</string>
-    <string name="osm_clock">ساعة</string>
+    <string name="osm_clock">ساعة عامة</string>
     <string name="osm_casino">كازينو</string>
     <string name="osm_ferry_terminal">محطة عبّارات</string>
     <string name="osm_ferry_terminal_named">محطة عبّارات %1$s</string>
@@ -903,7 +903,7 @@
     <string name="osm_station">محطة</string>
     <string name="osm_toll_booth">كشك رسوم المرور</string>
     <string name="osm_lift">مصعد</string>
-    <string name="osm_unmanaged_crossing">ممر مشاة غير منظم</string>
+    <string name="osm_unmanaged_crossing">معبر مشاة غير منظم</string>
     <string name="osm_pharmacy">صيدلية</string>
     <string name="osm_kneipp_water_cure">علاج كنايب المائي</string>
     <string name="osm_food_court">ساحة مطاعم</string>
@@ -1030,8 +1030,8 @@
     <string name="street_description_between">على %1$s بين %2$s و%3$s</string>
     <string name="street_description_until">على %1$s، %2$s حتى %3$s</string>
     <string name="street_description_since">على %1$s، %2$s بعد %3$s</string>
-    <string name="street_description_relative_before">على %1$s قبل %2$s مباشرة</string>
-    <string name="street_description_relative_after">على %1$s بعد %2$s مباشرة</string>
+    <string name="street_description_relative_before">على %1$s، مباشرةً قبل %2$s</string>
+    <string name="street_description_relative_after">على %1$s، مباشرةً بعد %2$s</string>
     <string name="street_description_intersection">بالقرب من تقاطع %1$s</string>
     <string name="new_version_info_text">معلومات الإصدار الجديد</string>
     <string name="new_version_info_completed">إغلاق مربع حوار الإصدار الجديد</string>
@@ -1148,7 +1148,7 @@
     <string name="osm_bus_stop_named">محطة حافلات: %1$s</string>
     <string name="osm_recycling_bin">حاوية إعادة تدوير</string>
     <string name="osm_water_fountain">نافورة مياه للشرب</string>
-    <string name="osm_sports_field">ميدان رياضي</string>
+    <string name="osm_sports_field">ملعب رياضي</string>
     <string name="osm_pitch_soccer">ملعب كرة القدم</string>
     <string name="osm_pitch_american_football">ملعب كرة القدم الأمريكية</string>
     <string name="osm_pitch_baseball">ملعب البيسبول</string>
@@ -1199,7 +1199,7 @@
     <string name="osm_entrance_with_destination">%2$s إلى %1$s</string>
     <string name="osm_tag_ferry_terminal">محطة عبّارات</string>
     <string name="osm_tag_ferry_terminal_named">محطة عبّارات %1$s</string>
-    <string name="osm_crossing">ممر مشاة</string>
+    <string name="osm_crossing">معبر مشاة</string>
     <string name="osm_construction">أعمال إنشاء</string>
     <string name="osm_dangerous_area">منطقة خطرة</string>
     <string name="osm_townhall">مبنى البلدية</string>
@@ -1250,7 +1250,7 @@
     <string name="osm_bus_stop">محطة حافلات</string>
     <string name="osm_fountain">نافورة</string>
     <string name="osm_place_of_worship">دار عبادة</string>
-    <string name="osm_car_wash">غسيل سيارات</string>
+    <string name="osm_car_wash">مغسلة سيارات</string>
     <string name="osm_vending_machine">آلة بيع</string>
     <string name="osm_playground">ملعب أطفال</string>
     <string name="osm_swimming_pool">حمام سباحة</string>
@@ -1321,7 +1321,7 @@
     <string name="directions_cardinal_south_west_bound">باتجاه الجنوب الغربي</string>
     <string name="directions_cardinal_west_bound">باتجاه الغرب</string>
     <string name="directions_cardinal_north_west_bound">باتجاه الشمال الغربي</string>
-    <string name="stationary_on_way">غير متحرك على %1$s</string>
+    <string name="stationary_on_way">أنت متوقف على %1$s</string>
     <plurals name="distance_format_meters">
         <item quantity="zero">%1$s متر</item>
         <item quantity="one">%1$s متر</item>
@@ -1754,7 +1754,7 @@
     <string name="menu_beacon_info">معلومات المنارة</string>
     <string name="markers_action_add_to_markers">إضافة إلى العلامات</string>
     <string name="callouts_no_beacon_active">لا توجد منارة نشطة</string>
-    <string name="directions_name_is_currently_street_address">%1$s حاليًا على بعد %2$s. عنوان الشارع هو %3$s.</string>
+    <string name="directions_name_is_currently_street_address">%1$s حاليًا على بعد %2$s. العنوان هو %3$s.</string>
     <string name="directions_name_is_currently">%1$s حاليًا على بعد %2$s.</string>
     <string name="search_synonyms_pharmacy">صيدلية، صيدليات</string>
     <string name="search_synonyms_cafe">مقهى، كافيه، كوفي شوب</string>
@@ -1806,8 +1806,8 @@
     <string name="open_in_app_dialog_title">اختر التطبيق الذي تريد الفتح به</string>
     <string name="open_in_app_remember">استخدام هذا التطبيق دائمًا</string>
     <string name="open_in_app_change">اختيار تطبيق آخر</string>
-    <string name="confect_name_to_dead_end">%1$s إلى طريق مسدود</string>
-    <string name="confect_name_to_dead_end_via">%1$s إلى طريق مسدود عبر %2$s</string>
+    <string name="confect_name_to_dead_end">%1$s بنهاية مسدودة</string>
+    <string name="confect_name_to_dead_end_via">%1$s عبر %2$s، بنهاية مسدودة</string>
     <string name="confect_name_to_locked_gate">%1$s إلى بوابة مقفلة</string>
     <string name="confect_name_to_locked_gate_via">%1$s إلى بوابة مقفلة عبر %2$s</string>
     <string name="confect_name_locked_gate">بوابة مقفلة</string>

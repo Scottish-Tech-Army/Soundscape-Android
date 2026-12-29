@@ -337,3 +337,12 @@ Also changed: `callouts_streets_and_junctions_description` (now covers vehicles)
 - `action_no_route_active`: «Жоден маршрут не запущено» → «Жодного маршруту не запущено». Heard as: Understood as no route started, but plainly ungrammatical.
 - `callouts_verbosity_set`: «Деталізація оголошень: %1$s» → «Рівень деталізації оголошень: %1$s». Heard as: Level of detail of announcements: a masculine 'Basic' with nothing to agree with.
 - `directions_transit_stop_street_locality_bound` (and 2 like it): «%1$s, %2$s %3$s» → «%1$s, %2$s, %3$s». Heard as: The direction runs on from the stop or town name, and on into the landmark: "to the west near Roseberry Crescent".
+
+**2026-12-29 — medium-confidence findings of the blind callout review, no speaker involved.** Checked a second time, then changed. All `unconfirmed`.
+- `directions_cardinal_north_bound` (and 7 like it): «На північ» → «рух на північ». Heard as: To the north: where the stop lies, or where I should go.
+- `directions_towards_settlement`: «напрямок: %1$s, за %2$s» → «попереду %1$s, за %2$s». Heard as: You are travelling north-east on the M80 direction: Cumbernauld, 1.6 km away, a label dropped into a sentence.
+- `confect_name_joins`: «%1$s, що приєднується до %2$s і %3$s» → «%1$s між %2$s і %3$s». Heard as: A path that joins on to A and B.
+- `directions_on_road_and_settlement_since` (and 1 like it): «На %1$s і поблизу %2$s, %3$s від %4$s» → «На %1$s, поблизу %2$s, %3$s після %4$s». Heard as: Near West End, 250 metres away from West End, as if contradicting itself.
+- `directions_name_is_currently` (and 1 like it): «%1$s зараз: %2$s.» → «%1$s, відстань зараз: %2$s.». Heard as: Milngavie Library now: ..., as if news about the library itself.
+- `osm_sports_field`: «Спортивне поле» → «Спортивний майданчик». Heard as: A literal "sports field", not the usual name for such a place.
+- `action_item_not_found`: «Це вже не збережено в Soundscape» → «Цього вже немає серед збереженого в Soundscape». Heard as: This is already not saved, or: this time it failed to save.

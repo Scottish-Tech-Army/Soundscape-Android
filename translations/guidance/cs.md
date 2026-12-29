@@ -185,3 +185,11 @@ Not changed: «do» with the app's own place words («do Poštovní schránka»)
 - `osm_pumping_station` «Čerpací stanice vody» → «Přečerpávací stanice»
 - `osm_castle` «Hrad» → «Hrad nebo zámek»
 - `osm_rescue_station` «Záchranná stanice» → «Stanice záchranářů»
+
+**2026-12-29 — medium-confidence findings of the blind callout review, no speaker involved.** Checked a second time, then changed. All `unconfirmed`.
+- `confect_name_via` (and 4 like it): «%1$s přes %2$s» → «%1$s, cestou %2$s». Heard as: a path over the top of a tunnel, or across some stairs; the main entrance is beyond the tunnel.
+- `street_description_since` (and 1 like it): «Na %1$s, %2$s od %3$s» → «Na %1$s, %2$s za %3$s». Heard as: 630 metres from the park, with no hint that it has been passed.
+- `directions_towards_settlement` (and 1 like it): «směrem k %1$s, %2$s daleko» → «směr %1$s, vzdálenost %2$s». Heard as: towards Cumbernauld, 1.6 km far away / fleeing from Cumbernauld.
+- `relative_degrees_direction`: «one: na %1$s stupních | few: na %1$s stupních | many: na %1$s stupních | other: na %1$s stupních» → «one: ve směru %1$s stupně | few: ve směru %1$s stupňů | many: ve směru %1$s stupně | other: ve směru %1$s stupňů». Heard as: on 140 degrees, like an oven setting or a temperature.
+- `callouts_verbosity_set` (and 1 like it): «Podrobnost hlášení: %1$s» → «Podrobnost hlášení: režim %1$s». Heard as: "level of detail: simplified", with a masculine ending that matches nothing.
+- `directions_heading_n` (and 15 like it): «Chůze na sever» → «Jdete na sever». Heard as: "a walk to the north", like the name of an activity.

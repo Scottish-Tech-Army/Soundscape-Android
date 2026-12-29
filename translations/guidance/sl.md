@@ -212,3 +212,14 @@ Left for a speaker:
 **2026-12-29 — blind review of the spoken callouts, no speaker involved.** A reader who saw only the translation wrote down what the callouts mean, and that was compared with the English. The high-confidence faults were changed. All `unconfirmed`.
 - `directions_name_continues_ahead`: «%1$s, nadaljuje naravnost» → «%1$s, nadaljuje se naravnost». Heard as: Main Street, he/she/it continues (something) straight on.
 - `directions_junction_with_ref` (and 3 like it): «Priključek %1$s» → «priključka %1$s». Heard as: at 'Junction 5' (a nominative dropped into the sentence).
+
+**2026-12-29 — medium-confidence findings of the blind callout review, no speaker involved.** Checked a second time, then changed. All `unconfirmed`.
+- `confect_name_to_dead_end` (and 1 like it): «%1$s do slepe ulice» → «%1$s brez izhoda». Heard as: A road that takes you to some other street, which is a dead end.
+- `directions_name_goes_left` (and 3 like it): «%1$s, poteka levo» → «%1$s, gre levo». Heard as: Stewart Street runs along on the left.
+- `directions_towards_settlement`: «proti %1$s, oddaljeno %2$s» → «proti %1$s, še %2$s». Heard as: towards Cumbernauld, something is 1.6 km away.
+- `directions_approaching_name`: «Bližanje %1$s» → «Približujete se postaji %1$s». Heard as: 'The approaching of Thornliebank': unclear who approaches what.
+- `osm_clock`: «Ura» → «Javna ura». Heard as: Hour, time or clock: could be the start of a time announcement.
+- `osm_ticket`: «Blagajna za vstopnice» → «Prodaja vstopnic in vozovnic». Heard as: Box office for admission tickets, as at a theatre.
+- `osm_shelter`: «Zavetje» → «Zavetje pred dežjem». Heard as: Refuge, a haven (mostly abstract).
+- `relative_degrees_direction`: «one: pri %1$s stopinjah | two: pri %1$s stopinjah | few: pri %1$s stopinjah | other: pri %1$s stopinjah» → «one: pod kotom %1$s stopinj | two: pod kotom %1$s stopinj | few: pod kotom %1$s stopinj | other: pod kotom %1$s stopinj». Heard as: 15 metres, at 140 degrees, like an oven temperature.
+- `action_route_started`: «Zaganjam %1$s» → «Začenjam pot %1$s». Heard as: Launching 'To the library' (as with a program or engine).

@@ -225,3 +225,16 @@ Left for a speaker:
 - `callouts_audio_beacon_distance`: «Siginar sauti tana nisan %1$s a yanzu» → «Siginar sauti tana a nisan %1$s a yanzu». Heard as: The sound signal is 1.2 km distance now (a word missing).
 
 For a speaker: waypoint «matsayi» was heard as "rank" («matsayi na farko», "in first place"). It is used throughout the app, so change it everywhere or not at all.
+
+**2026-12-29 — medium-confidence findings of the blind callout review, no speaker involved.** Checked a second time, then changed. All `unconfirmed`.
+- `relative_clock_direction`: «a ƙarfe %1$s» → «a alkiblar ƙarfe %1$s». Heard as: At five o'clock, the time of day.
+- `directions_along_facing_n` (and 7 like it): «Ana fuskantar arewa ta %1$s» → «Ana fuskantar arewa a kan %1$s». Heard as: Facing the north of Main Street, or facing north via Main Street.
+- `directions_away_from_settlement`: «nesa da %1$s, %2$s a bayanka» → «ana barin %1$s, %2$s a bayanku». Heard as: Travelling north-east by the M80 far from Cumbernauld, 1.3 km behind you (to a man).
+- `confect_name_to_dead_end`: «%1$s zuwa titin da babu fita» → «%1$s marar fita». Heard as: A road that leads to some other street, which has no way out.
+- `street_description_since` (and 1 like it): «A kan %1$s, %2$s tun daga %3$s» → «A kan %1$s, %2$s bayan an wuce %3$s». Heard as: 630 metres all the way from / ever since the park.
+- `directions_towards_settlement`: «zuwa %1$s, mai nisan %2$s» → «a alkiblar %1$s, mai nisan %2$s». Heard as: Travelling north-east by the M80 to Cumbernauld, as if that were the destination.
+- `directions_ahead_road`: «Gaba %1$s» → «A gaba, %1$s». Heard as: Front Haymarket.
+- `action_no_route_active`: «Babu tafarkin da ake gudanarwa» → «Babu tafarkin da ake bi yanzu». Heard as: No route is being administered.
+- `action_item_not_found`: «Ba a ajiye wannan a Soundscape kuma» → «Yanzu wannan ba ya cikin abubuwan da aka ajiye a Soundscape». Heard as: This is not saved in Soundscape also / again.
+- `osm_restroom`: «Bandaki» → «Banɗaki». Heard as: A toilet (misspelt).
+- `confect_name_next_to` (and 1 like it): «%1$s kusa da %2$s» → «%1$s a gefen %2$s». Heard as: A path near the river; a pavement near Main Street.

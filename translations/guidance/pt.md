@@ -217,3 +217,13 @@ Left for a speaker:
 - `street_description_relative_after` (and 5 like it): «{pt:Em %1$s}, pouco depois {pt:de %2$s}» → «{pt:Na %1$s}, pouco depois {pt:de %2$s}». Heard as: Understood, but with the article missing: "In Rupert Street", "In M80".
 
 The two `first_launch_callouts_example_*` texts changed with «continua à esquerda», so that onboarding matches what is spoken.
+
+**2026-12-29 — medium-confidence findings of the blind callout review, no speaker involved.** Checked a second time, then changed. All `unconfirmed`.
+- `directions_on_road_and_settlement_since`: «{pt:Na %1$s} e perto {pt:de %2$s}, %3$s {pt:desde %4$s}» → «{pt:Na %1$s} e perto {pt:de %2$s}, %3$s depois {pt:de %4$s}». Heard as: On the M80, 630 metres measured from, or travelled since, the park; the listener has to guess.
+- `directions_ahead_road` (and 8 like it): «Em frente %1$s» → «À frente, %1$s». Heard as: 'Opposite Main Street', or 'straight on!', then somebody walking north.
+- `confect_name_via` (and 3 like it): «%1$s via %2$s» → «%1$s {pt:por %2$s}». Heard as: 'Path to Main Street via Escadas', as if Steps were the name of a place on the way.
+- `directions_transit_stop_street_locality_bound` (and 10 like it): «%1$s, %2$s %3$s» → «%1$s, %2$s, %3$s». Heard as: 'Haymarket towards west near Roseberry Crescent': unclear whether the stop or the destination is near it.
+- `directions_entering_tunnel_named` (and 1 like it): «A entrar {pt:em %1$s}» → «A entrar {pt:no %1$s}». Heard as: Understood, but the article is missing: "entering in Clyde Tunnel".
+- `street_description_intersection`: «Perto do cruzamento de %1$s» → «Perto do cruzamento {pt:de %1$s}». Heard as: Near the junction of Main Street, Station Road; the list sounds unfinished.
+- `action_no_location`: «O Soundscape ainda não sabe onde está» → «O Soundscape ainda não sabe a sua localização». Heard as: 'Soundscape doesn't yet know where it is'.
+- `callouts_no_beacon_active` (and 2 like it): «Nenhum sinal ativo» → «Nenhum Sinal de Áudio ativo». Heard as: 'No active signal', like no phone or GPS signal; 'a stationary signal'.

@@ -180,3 +180,13 @@ Also changed: `osm_tax` «مكتب استشارات ضريبية» (an adviser, 
 
 Left for a speaker, or for code:
 - `osm_shelter` «مظلة» was heard as "umbrella". A better word for a small shelter?
+
+**2026-12-29 — medium-confidence findings of the blind callout review, no speaker involved.** Checked a second time, then changed. All `unconfirmed`.
+- `confect_name_to_dead_end` (and 1 like it): «%1$s إلى طريق مسدود» → «%1$s بنهاية مسدودة». Heard as: A road leading to another road that is blocked; with a road name, being sent to a closed road.
+- `street_description_relative_after` (and 1 like it): «على %1$s بعد %2$s مباشرة» → «على %1$s، مباشرةً بعد %2$s». Heard as: After a path that goes directly to New pathway.
+- `stationary_on_way`: «غير متحرك على %1$s» → «أنت متوقف على %1$s». Heard as: Something immobile on Main Street.
+- `directions_name_is_currently_street_address`: «%1$s حاليًا على بعد %2$s. عنوان الشارع هو %3$s.» → «%1$s حاليًا على بعد %2$s. العنوان هو %3$s.». Heard as: The street's address is 12 Main Street.
+- `osm_clock`: «ساعة» → «ساعة عامة». Heard as: An hour.
+- `osm_sports_field`: «ميدان رياضي» → «ملعب رياضي». Heard as: A sports square.
+- `osm_crossing` (and 1 like it): «ممر مشاة» → «معبر مشاة». Heard as: A pedestrian crossing, or a pedestrian passage.
+- `osm_car_wash` (and 1 like it): «غسيل سيارات» → «مغسلة سيارات». Heard as: Washing cars, the activity; and «مغسلة» as a laundry or a car wash.

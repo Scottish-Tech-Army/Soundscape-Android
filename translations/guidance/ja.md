@@ -204,3 +204,13 @@ Words made consistent: main menu «トップメニュー» (its label), phone «
 - `osm_shrine` «祠» → «神社»
 - `osm_register_office` «登録事務所» → «戸籍役場»
 - `osm_lock_gate` «閘門» → «水門»
+
+**2026-12-29 — medium-confidence findings of the blind callout review, no speaker involved.** Checked a second time, then changed. All `unconfirmed`.
+- `directions_ahead_road_heading_n` (and 7 like it): «前方に%1$s、北方向へ» → «前方に%1$s、北へ進んでいます». Heard as: Gavin's Mill Road ahead, towards the west (could be heard as: go west).
+- `directions_heading_n` (and 15 like it): «北方向へ» → «北へ進んでいます». Heard as: Along Main Street towards the north; sounds like the instruction "take Main Street north".
+- `directions_name_is_currently` (and 1 like it): «%1$s は現在 %2$s です。» → «%1$s は現在地から %2$s です。». Heard as: Milngavie Library is currently 40 metres (as if the library itself measures 40 metres). The address is 12 Main Street.
+- `directions_away_from_settlement`: «%1$s から離れて、%2$s 後方» → «%1$s は%2$s 後方». Heard as: Moving north-east on the M80, separating from Cumbernauld, 1.3 km behind (what is behind is left hanging).
+- `street_description_intersection`: «%1$s の交差点付近» → «交差点付近: %1$s». Heard as: Main Street. Near the intersection of Station Road (the two names are only listed, not joined).
+- `directions_on_road_and_settlement_since`: «%1$s にいます、%2$s の近く、%4$s から %3$s» → «%1$s に乗車中、%2$s の近く、%4$s から %3$s». Heard as: You are at the tram / you are in the tram, near West End, 250 metres from West End.
+- `stationary_on_way`: «%1$s 上で移動していません» → «%1$s で停止中». Heard as: Not moving on top of Main Street.
+- `confect_name_via` (and 1 like it): «%1$s（%2$s 経由）» → «%2$s を通る%1$s». Heard as: If you go right, a small path, by way of stairs (to where is not said).

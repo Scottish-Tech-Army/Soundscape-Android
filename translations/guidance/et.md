@@ -220,3 +220,11 @@ Left for a speaker: `osm_chemist` is «Apteek», the same as the pharmacy; is th
 - `relative_clock_direction` (and 12 like it): «kell %1$s» → «kella %1$s suunas». Heard as: at five o'clock, possibly a time of day (for a post box, a collection time).
 
 `street_description_*` and `directions_*` with an unnamed way: the way now takes the ending («Rajal, mis ühendab…»), not a label in front («Tänaval Rada…»). The case after «pärast», «enne», «vahel» and «lähedal» is still the nominative.
+
+**2026-12-29 — medium-confidence findings of the blind callout review, no speaker involved.** Checked a second time, then changed. All `unconfirmed`.
+- `directions_on_road_and_settlement` (and 1 like it): «{Teel %1$s} ja %2$s lähedal» → «{Teel %1$s}, %2$s lähedal». Heard as: a road joining the car park, Station Road and Orchardhill.
+- `street_description_since`: «{Tänaval %1$s}, %2$s alates %3$s» → «{Tänaval %1$s}, %2$s tagasi oli %3$s». Heard as: 630 metres starting from Cumbernauld Community Park.
+- `directions_crossing_waterway` (and 3 like it): «Läheb %1$s pealt üle» → «Liigud %1$s pealt üle». Heard as: it (the path, the bridge or someone) goes over Allander Water.
+- `street_description_intersection`: «Ristmiku %1$s lähedal» → «Ristmiku lähedal: %1$s». Heard as: of the junction Main Street, near Station Road.
+- `intersection_approaching_intersection` (and 2 like it): «Lähenemine ristmikule» → «Lähened ristmikule». Heard as: "Entry into a tunnel", like a sign or a heading.
+- `osm_clock`: «Kell» → «Avalik kell». Heard as: clock, bell, or the start of a time announcement.

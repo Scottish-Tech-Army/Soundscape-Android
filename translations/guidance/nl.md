@@ -245,3 +245,13 @@ Left for a speaker, or for code:
 - `osm_path` and `osm_road` after «Op»: «Op Pad» and «Op Weg» were heard as the idioms "out and about" and "on my way". Needs code («een pad») or another word.
 
 **2026-12-29 — articles before roads are chosen in code (C18), no speaker involved.** An unnamed way takes its article: «Op een weg tussen…», «Op een pad…».
+
+**2026-12-29 — medium-confidence findings of the blind callout review, no speaker involved.** Checked a second time, then changed. All `unconfirmed`.
+- `directions_along_heading_n` (and 15 like it): «U loopt naar het noorden {nl:langs %1$s}» → «U loopt naar het noorden {nl:op %1$s}». Heard as: you are walking past Main Street / looking past Main Street.
+- `callouts_audio_beacon_distance`: «Het baken is momenteel %1$s verwijderd» → «Het baken is momenteel %1$s bij u vandaan». Heard as: the beacon has been removed / is removed 1.2 km.
+- `directions_away_from_settlement`: «weg van %1$s, %2$s achter u» → «met %1$s %2$s achter u». Heard as: 'the M80 road of Cumbernauld', then 1.3 km behind you.
+- `osm_shelter`: «Schuilplaats» → «Schuilhuisje». Heard as: a hiding place or refuge from danger.
+- `osm_information_map`: «Kaartbord» → «Informatiebord met plattegrond». Heard as: a cardboard or card board of some kind.
+- `action_no_route_active`: «Er wordt geen route afgespeeld» → «Er is geen route actief». Heard as: no route is being played back, like a recording.
+
+Riding is still «langs» (open, above); walking is now «op», so decide the riding strings to match.

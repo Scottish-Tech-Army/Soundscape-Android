@@ -210,3 +210,12 @@ Left for a speaker, or for code:
 - `osm_track` is still «Stig», which can be heard as "climb!" or as a name. A better word for a farm or forest track? Dave tried «Traktorväg» and undid it.
 
 **2026-12-29 — articles before roads are chosen in code (C18), no speaker involved.** An unnamed way takes its article: «På en väg som går mellan…». This closes the «På Väg» point above.
+
+**2026-12-29 — medium-confidence findings of the blind callout review, no speaker involved.** Checked a second time, then changed. All `unconfirmed`.
+- `directions_along_traveling_n` (and 7 like it): «Reser norrut {sv:utmed %1$s}» → «Reser norrut {sv:på %1$s}». Heard as: travelling north-east alongside the M80, perhaps on another road beside it.
+- `street_description_since` (and 1 like it): «{sv:På %1$s}, %2$s från %3$s» → «{sv:På %1$s}, %2$s efter %3$s». Heard as: 630 metres from the park, with no hint whether it is ahead or already passed.
+- `osm_shelter`: «Vindskydd» → «Väderskydd». Heard as: a hikers' lean-to in the forest, or a windbreak.
+- `street_description_intersection`: «Nära korsningen vid %1$s» → «Nära korsningen %1$s». Heard as: near the junction that is located at Main Street, Station Road.
+- `confect_name_next_to`: «%1$s intill %2$s» → «%1$s längs %2$s». Heard as: a trail beside the water at some point.
+- `confect_name_no_access_gate` (and 2 like it): «Grind med tillträde förbjudet» → «Grind, tillträde förbjudet». Heard as: a gate 'with access forbidden': understood, but stilted.
+- `action_no_route_active`: «Ingen rutt spelas upp» → «Ingen rutt är aktiv». Heard as: no route is being played back, like a recording.

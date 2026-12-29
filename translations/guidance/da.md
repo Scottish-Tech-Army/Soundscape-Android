@@ -215,3 +215,11 @@ Left for a speaker: `sleep_wake_up_now` «Aktivér nu» (Microsoft's, "activate 
 Dave approved changing the 16 «facing» strings, which are Microsoft's wording (Adam Ward) and were restored on 2026-09-25, knowing whose they were: «Vender nord» was heard as turning round.
 
 **2026-12-29 — articles before roads are chosen in code (C18), no speaker involved.** An unnamed way takes its article: «På en vej, der forbinder…», «På et spor…», so `osm_road` stays «Vej».
+
+**2026-12-29 — medium-confidence findings of the blind callout review, no speaker involved.** Checked a second time, then changed. All `unconfirmed`.
+- `street_description_intersection`: «Nær krydset ved %1$s» → «Nær krydset %1$s». Heard as: near the junction at Main Street, Station Road: a junction somewhere at an address, or an unfinished list.
+- `directions_name_is_currently` (and 1 like it): «%1$s er i øjeblikket i en afstand af %2$s.» → «Afstanden til %1$s er lige nu %2$s.». Heard as: the library is at the moment located at a distance of 1.2 km, as if it might move.
+- `directions_name_continues_ahead`: «%1$s, fortsætter fremad» → «%1$s, fortsætter ligeud». Heard as: Main Street continues forwards.
+- `stationary_on_way`: «Ikke i bevægelse {da:på %1$s}» → «Du står stille {da:på %1$s}». Heard as: not in motion on Main Street.
+- `action_no_route_active`: «Der afspilles ingen rute» → «Der er ingen rute i gang». Heard as: no route is being played back, like a recording.
+- `relative_left_right_direction_behind` (and 2 like it): «bagved» → «bag dig». Heard as: a post box, 10 metres, behind it.

@@ -216,7 +216,7 @@
     <string name="menu_rate">Évaluer</string>
     <string name="ui_back_button_title">Retour</string>
     <string name="behavior_experiences_route_nav_title">Détails de l’itinéraire</string>
-    <string name="behavior_scavenger_hunt_callout_next_flag">Balise sonore définie sur %1$s, à %2$s, %3$s de %4$s</string>
+    <string name="behavior_scavenger_hunt_callout_next_flag">Balise sonore placée sur %1$s, à %2$s, %3$s de %4$s</string>
     <string name="help_configuration_section_title">Configuration de Soundscape</string>
     <string name="help_getting_started_section_title">Premiers pas</string>
     <string name="help_more_help_section_title">Plus d’aide</string>
@@ -766,7 +766,7 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="osm_billiards">Billard</string>
     <string name="osm_toys">Magasin de jouets</string>
     <string name="osm_pyrotechnics">Magasin de feux d'artifice</string>
-    <string name="osm_laundry">Laverie</string>
+    <string name="osm_laundry">Buanderie</string>
     <string name="osm_funeral_directors">Salon funéraire</string>
     <string name="osm_dry_cleaning">Nettoyage à sec</string>
     <string name="osm_copyshop">Magasin de reprographie</string>
@@ -1402,14 +1402,14 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="settings_section_search_network">Mode de recherche</string>
     <string name="settings_section_search_network_description">Choisissez si la recherche utilise uniquement des données hors ligne</string>
     <string name="beacon_settings_style_description">Choisissez le style de balise sonore que vous voulez utiliser</string>
-    <string name="callouts_audio_beacon_description">Mises à jour sur la distance à la balise sonore lorsqu’elle est définie</string>
+    <string name="callouts_audio_beacon_description">Mises à jour sur la distance à la balise sonore lorsqu’elle est placée</string>
     <string name="settings_search_results_language_description">Vous pouvez laisser la recherche en ligne utiliser la langue locale du résultat, ou la forcer à renvoyer l’anglais, le français ou l’allemand.</string>
     <string name="preview_go_hint">avancer dans cette direction vers l’intersection suivante</string>
     <string name="error_message_route_not_found">Échec de la recherche de l’itinéraire dans la base de données.</string>
     <string name="error_message_deleting_route">Échec de la suppression de l’itinéraire.</string>
     <string name="error_message_saving_route">Échec de l’enregistrement de l’itinéraire.</string>
     <string name="service_still_running">Le service de localisation de Soundscape est toujours en cours d’exécution.</string>
-    <string name="behavior_scavenger_hunt_callout_next_flag_short_route">Balise sonore définie sur %1$s, à %2$s</string>
+    <string name="behavior_scavenger_hunt_callout_next_flag_short_route">Balise sonore placée sur %1$s, à %2$s</string>
     <string name="route_beacon_progress">Balise sonore sur %1$s</string>
     <string name="menu_route">Contrôle de l’itinéraire</string>
     <string name="menu_route_next_waypoint">Étape suivante</string>
@@ -1568,7 +1568,7 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="directions_at_junction_inline">{fr:à %1$s}</string>
     <string name="directions_on_road_and_settlement_since">{fr:Sur %1$s} et près {fr:de %2$s}, %3$s {fr:depuis %4$s}</string>
     <string name="directions_towards_settlement">{fr:vers %1$s}, à %2$s</string>
-    <string name="directions_away_from_settlement">en s’éloignant {fr:de %1$s}, à %2$s derrière vous</string>
+    <string name="directions_away_from_settlement">en vous éloignant {fr:de %1$s}, à %2$s derrière vous</string>
     <string name="directions_near_settlement_inline">près {fr:de %1$s}</string>
     <string name="directions_close_to_settlement_inline">près {fr:de %1$s}</string>
     <string name="directions_generic_train">la voie ferrée</string>
@@ -1612,7 +1612,7 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="help_text_assistant_notes_ios">Les commandes apparaissent aussi dans l’app Raccourcis et dans l’app Réglages d’iOS, sous *Siri*. Vous pouvez y voir la liste complète et ajouter vos propres formulations pour chaque commande.</string>
     <string name="action_route_started">Démarrage de %1$s</string>
     <string name="action_route_stopped">Itinéraire arrêté</string>
-    <string name="action_beacon_started">Balise sonore définie sur %1$s</string>
+    <string name="action_beacon_started">Balise sonore placée sur %1$s</string>
     <string name="action_beacon_stopped">Balise sonore arrêtée</string>
     <string name="action_no_such_route">Je ne trouve aucun itinéraire nommé %1$s</string>
     <string name="action_no_such_marker">Je ne trouve aucun marqueur nommé %1$s</string>
@@ -1763,9 +1763,9 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="confect_name_to_locked_gate">%1$s jusqu’à une barrière fermée à clé</string>
     <string name="confect_name_to_locked_gate_via">%1$s jusqu’à une barrière fermée à clé via %2$s</string>
     <string name="confect_name_locked_gate">Barrière fermée à clé</string>
-    <string name="confect_name_to_no_access_gate">%1$s jusqu’à une barrière à accès interdit</string>
+    <string name="confect_name_to_no_access_gate">%1$s jusqu’à une barrière, accès interdit</string>
     <string name="confect_name_to_no_access_gate_via">%1$s jusqu’à une barrière à accès interdit via %2$s</string>
-    <string name="confect_name_no_access_gate">Barrière à accès interdit</string>
+    <string name="confect_name_no_access_gate">Barrière, accès interdit</string>
     <string name="relative_clock_hour_1">1 heure</string>
     <string name="relative_clock_hour_2">2 heures</string>
     <string name="relative_clock_hour_3">3 heures</string>

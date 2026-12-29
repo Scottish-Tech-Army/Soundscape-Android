@@ -1440,17 +1440,17 @@
     <string name="callout_settings_position_description">به‌صورت پیش‌فرض، اعلان‌های مربوط به نقاط شاخص شامل فاصله یا جهت نمی‌شوند. این تنظیم آنها را اضافه می‌کند.</string>
     <string name="relative_clock_direction">در جهت ساعت %1$s</string>
     <plurals name="relative_degrees_direction">
-        <item quantity="one">در %1$s درجه</item>
-        <item quantity="other">در %1$s درجه</item>
+        <item quantity="one">در زاویهٔ %1$s درجه</item>
+        <item quantity="other">در زاویهٔ %1$s درجه</item>
     </plurals>
     <string name="relative_left_right_direction_ahead">جلو</string>
-    <string name="relative_left_right_direction_ahead_left">جلو-چپ</string>
-    <string name="relative_left_right_direction_ahead_right">جلو-راست</string>
+    <string name="relative_left_right_direction_ahead_left">جلو، سمت چپ</string>
+    <string name="relative_left_right_direction_ahead_right">جلو، سمت راست</string>
     <string name="relative_left_right_direction_left">چپ</string>
     <string name="relative_left_right_direction_right">راست</string>
-    <string name="relative_left_right_direction_behind_left">پشت-چپ</string>
-    <string name="relative_left_right_direction_behind_right">پشت-راست</string>
-    <string name="relative_left_right_direction_behind">پشت</string>
+    <string name="relative_left_right_direction_behind_left">پشت سر، سمت چپ</string>
+    <string name="relative_left_right_direction_behind_right">پشت سر، سمت راست</string>
+    <string name="relative_left_right_direction_behind">پشت سر</string>
     <string name="settings_collapse_section">جمع‌کردن بخش</string>
     <string name="settings_expand_section">باز کردن بخش</string>
     <string name="settings_collapsed">جمع‌شده</string>
@@ -1551,7 +1551,7 @@
     <string name="directions_on_road_and_settlement">در %1$s و نزدیک %2$s</string>
     <string name="directions_on_road_at_junction">در %1$s، در %2$s</string>
     <string name="directions_at_junction_inline">در %1$s</string>
-    <string name="directions_on_road_and_settlement_since">در %1$s و نزدیک %2$s، %3$s از %4$s</string>
+    <string name="directions_on_road_and_settlement_since">در %1$s و نزدیک %2$s، %3$s از %4$s گذشته</string>
     <string name="directions_towards_settlement">به سمت %1$s، به فاصله %2$s</string>
     <string name="directions_away_from_settlement">در حال دور شدن از %1$s، %2$s پشت سر شما</string>
     <string name="directions_near_settlement_inline">نزدیک %1$s</string>
@@ -1576,7 +1576,7 @@
     <string name="first_launch_permissions_location_denied">روی «Always» تنظیم نشده است. برای باز کردن تنظیمات ضربه بزنید، سپس «Location» را انتخاب کنید، «Always» را برگزینید و «Precise Location» را روشن کنید.</string>
     <string name="talkback_double_tap_template">دو بار ضربه بزنید تا %1$s</string>
     <string name="menu_manage_locale">زبان و منطقه</string>
-    <string name="callouts_audio_beacon_distance">جهت‌نما در حال حاضر %1$s فاصله دارد</string>
+    <string name="callouts_audio_beacon_distance">فاصلهٔ شما تا محل جهت‌نمای صوتی اکنون %1$s است</string>
     <string name="directions_street_settlement">%1$s، %2$s</string>
     <string name="confect_name_next_to">%1$s کنار %2$s</string>
     <string name="street_description_relative_near">در %1$s نزدیک %2$s</string>
@@ -1595,13 +1595,13 @@
     <string name="help_text_assistant_how_ios">همه‌ی فرمان‌ها یک شکل دارند: *«Soundscape»*، سپس یک گروه و سپس انتخاب شما. مثلاً *«Soundscape surroundings around me»*.\n\nمی‌توانید بعد از نام گروه هم مکث کنید تا Siri بپرسد کدام انتخاب را می‌خواهید. پس هر گروه مثل یک منوی گفتاری کار می‌کند. فقط هفت گروه برای به خاطر سپردن وجود دارد.</string>
     <string name="help_text_assistant_commands_ios">*«Soundscape surroundings»* — سپس *موقعیت مکانی من*، *اطراف من*، *مقابل من*، *نشانه‌های نزدیک*، *اعلام جهت‌نما* یا *اطلاعات جهت‌نما*.\n\n*«Soundscape route»* — سپس *نقطه‌ی بین‌راهی بعدی*، *نقطه‌ی بین‌راهی قبلی*، *بستن صدای جهت‌نما* یا *توقف*.\n\n*«Soundscape start route»* — سپس نام یکی از مسیرهای شما.\n\n*«Soundscape beacon»* — سپس نام یکی از نشانه‌های شما.\n\n*«Soundscape stop beacon»*.\n\n*«Soundscape detail»* — سپس *بی‌صدا*، *ضروری*، *ساده‌شده* یا *مفصل*. *بی‌صدا* اعلان‌های خودکار را خاموش می‌کند.\n\n*«Soundscape list»* — سپس *مسیرها*، *نشانه‌ها* یا *فرمان‌ها*. *فرمان‌ها* این فهرست را برای شما می‌خواند.</string>
     <string name="help_text_assistant_notes_ios">این فرمان‌ها در برنامه‌ی Shortcuts و همچنین در برنامه‌ی تنظیمات iOS زیر *Siri* هم دیده می‌شوند. آنجا می‌توانید کل فهرست را ببینید و برای هر فرمان عبارت دلخواه خود را اضافه کنید.</string>
-    <string name="action_route_started">شروع %1$s</string>
+    <string name="action_route_started">مسیر %1$s شروع شد</string>
     <string name="action_route_stopped">مسیر متوقف شد</string>
     <string name="action_beacon_started">جهت‌نمای صوتی روی %1$s تنظیم شد</string>
     <string name="action_beacon_stopped">جهت‌نما متوقف شد</string>
     <string name="action_no_such_route">مسیری با نام %1$s پیدا نمی‌کنم</string>
     <string name="action_no_such_marker">نشانه‌ای با نام %1$s پیدا نمی‌کنم</string>
-    <string name="action_item_not_found">آن دیگر در ساند‌اسکیپ ذخیره نشده است</string>
+    <string name="action_item_not_found">این مورد از ساند‌اسکیپ حذف شده است</string>
     <string name="action_no_markers_saved">هیچ نشانه‌ای ذخیره نشده است</string>
     <string name="action_no_location">ساند‌اسکیپ هنوز موقعیت شما را نمی‌داند</string>
     <string name="action_no_map_data">ساند‌اسکیپ هنوز در حال بارگذاری نقشه‌ی منطقه‌ی شماست</string>
@@ -1676,7 +1676,7 @@
     <string name="siri_short_detail">جزئیات</string>
     <string name="siri_param_level">سطح</string>
     <string name="siri_desc_callout_detail">تعیین می‌کند ساند‌اسکیپ هنگام راه رفتن چقدر بگوید.</string>
-    <string name="intersection_approaching_intersection_distance">تقاطع در %1$s</string>
+    <string name="intersection_approaching_intersection_distance">%1$s تا تقاطع</string>
     <string name="microsoft_copyright">[برنامه اصلی Soundscape ©Microsoft Corporation](https://github.com/microsoft/soundscape) صداهای جهت‌نمای صوتی و بسیاری از ترجمه‌ها را فراهم کرده است و تحت [مجوز MIT](https://github.com/microsoft/soundscape/blob/main/LICENSE.txt) برای استفاده در دسترس قرار گرفته است.</string>
     <string name="soundscape_community_copyright">داوطلبان [Soundscape Community ©Soundscape Community contributors](https://github.com/soundscape-community/soundscape) چندین ترجمه را بهبود داده‌اند که تحت [مجوز MIT](https://github.com/soundscape-community/soundscape/blob/main/LICENSE.txt) برای استفاده در دسترس قرار گرفته‌اند.</string>
     <string name="help_gps_accuracy_page_title">دقت GPS</string>

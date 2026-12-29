@@ -200,3 +200,11 @@ Left for a speaker:
 
 Left for a speaker, or for code:
 - `directions_name_goes_left`, `_right` and `_continues_ahead` are Benjamin Lin's wording. «左转», «右转» and «直行» were heard as orders to turn or go on. Would «%1$s，在左侧» be better?
+
+**2026-12-29 — medium-confidence findings of the blind callout review, no speaker involved.** Checked a second time, then changed. All `unconfirmed`.
+- `directions_on_road_and_settlement` (and 2 like it): «在%1$s，接近%2$s» → «在%1$s上，在%2$s附近». Heard as: approaching Milngavie.
+- `directions_on_road` (and 1 like it): «在%1$s» → «在%1$s上». Heard as: at Main Street, sounds unfinished.
+- `confect_name_via`: «经由%2$s的%1$s» → «要经过%2$s的%1$s». Heard as: the path by way of steps... to where?.
+- `osm_shelter`: «遮蔽处» → «避雨亭». Heard as: a place to hide or take cover.
+- `action_route_started`: «正在启动%1$s» → «正在开始路线%1$s». Heard as: launching something called "To the library".
+- `action_no_route_active`: «没有正在播放的路线» → «没有正在进行的路线». Heard as: no route is being played, like music.

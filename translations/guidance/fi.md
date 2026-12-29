@@ -221,3 +221,8 @@ Not changed: the comma in «Herää kun poistut» (see 2026-12-07).
 - `confect_name_joins`: «%1$s, joka yhdistää tiet %2$s ja %3$s» → «%1$s kohteiden %2$s ja %3$s välillä». Heard as: on the road "Road", which connects the roads "Parking area" and Station Road.
 
 **2026-12-29 — unnamed ways after "On…" (FI-G2, in code).** «Tiellä Tie kohteiden…» said "on the road Road", and the rule could inflect the destination («Polku kohteeseen Kauppatie») instead of the way. The way itself now takes the ending: «Tiellä kohteiden…», «Polulla kohteeseen Kauppatie». Unknown names keep the label. No speaker has checked it.
+
+**2026-12-29 — medium-confidence findings of the blind callout review, no speaker involved.** Checked a second time, then changed. All `unconfirmed`.
+- `confect_name_via` (and 3 like it): «%1$s kulkien kohteen %2$s kautta» → «%1$s, %2$s reitillä». Heard as: a path, "while going via the place called Stairs", turns right.
+- `street_description_since` (and 5 like it): «{Kadulla %1$s}, %2$s kuljettu kohteesta %3$s» → «{Tiellä %1$s}, %2$s kuljettu kohteesta %3$s». Heard as: on the street M80 (a motorway).
+- `osm_pier`: «Laituri» → «Venelaituri». Heard as: a railway platform.

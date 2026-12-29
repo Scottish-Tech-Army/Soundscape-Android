@@ -308,3 +308,13 @@ Left for a speaker:
 - `intersection_approaching_intersection_distance` (and 1 like it): «Gatnamót í %1$s fjarlægð» → «Gatnamót framundan, %1$s». Heard as: A junction 10 metres away, with a plain grammar mistake.
 - `relative_left_right_direction_ahead_left` (and 3 like it): «Framan til vinstri» → «Fyrir framan til vinstri». Heard as: In the rear part of the place, on the right.
 - `osm_train_station` (and 1 like it): «Lestastöð» → «Lestarstöð». Heard as: Train station, slightly mispronounced.
+
+**2026-12-29 — medium-confidence findings of the blind callout review, no speaker involved.** Checked a second time, then changed. All `unconfirmed`.
+- `directions_name_is_currently` (and 1 like it): «%1$s er núna %2$s.» → «%1$s: fjarlægðin er núna %2$s.». Heard as: Milngavie Library is now 40 metres (in size).
+- `directions_near_name`: «Nærri %1$s» → «Í grennd við %1$s». Heard as: Near, junction 5 (wrong case).
+- `directions_name_goes_left` (and 2 like it): «%1$s til vinstri» → «%1$s, til vinstri». Heard as: A path to Main Street to the left; the direction sticks to the destination.
+- `street_description_relative_before`: «Á %1$s rétt fyrir %2$s» → «Á %1$s, rétt áður en komið er að %2$s». Heard as: Just before, in time; or cut off.
+- `relative_degrees_direction`: «one: á %1$s gráðum | other: á %1$s gráðum» → «one: stefna %1$s gráða | other: stefna %1$s gráður». Heard as: At 140 degrees, like an oven.
+- `osm_lawyer`: «Lögmaður» → «Lögmannsstofa». Heard as: A lawyer (a person) 20 metres north.
+- `osm_park`: «Grænt svæði» → «Almenningsgarður». Heard as: Some green area.
+- `action_no_route_active`: «Engin leið er í spilun» → «Engin leið er í gangi». Heard as: No route is being played back, like a video.

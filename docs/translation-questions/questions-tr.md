@@ -33,7 +33,7 @@ Sorularda geçen birkaç kavram:
 
 - **Anons** *(callout)*: yanından geçtiğiniz bir şey hakkında kısa bir sesli mesaj;
   örneğin "Kafe", "Bağdat Caddesi'nin yanındaki kaldırım" ya da "Bağdat Caddesi
-  boyunca kuzeye yöneliniyor". O şeyin bulunduğu yönden, üç boyutlu sesle duyulur.
+  boyunca kuzeye ilerliyorsunuz". O şeyin bulunduğu yönden, üç boyutlu sesle duyulur.
 - **Sesli İşaret** *(audio beacon)*: bir varış yeri seçtiğinizde, kulaklıkta o
   yönden gelen düzenli, tekrarlanan bir ses çalar. Döndüğünüzde ses de "kayar";
   böylece varış yerine kulağınızla gidebilirsiniz.

@@ -209,3 +209,13 @@ Left for a speaker:
 - `confect_name_via` (and 4 like it): «%2$s ద్వారా %1$s» → «దారిలో %2$s ఉన్న %1$s». Heard as: 'Through steps, a path': for a path without a destination the steps hang loose, or attach to the user ('walking by way of steps').
 - `intersection_approaching_intersection_distance` (and 4 like it): «కూడలి %1$s దూరంలో» → «కూడలికి ఇంకా %1$s». Heard as: 'Junction at 10 metres distance', with the wrong form of 'metres'.
 - `relative_clock_direction` (and 12 like it): «%1$s గంటల దిశలో» → «%1$s దిశలో». Heard as: 'In the direction of 1 o'clocks', a plural with one.
+
+**2026-12-29 — medium-confidence findings of the blind callout review, no speaker involved.** Checked a second time, then changed. All `unconfirmed`.
+- `street_description_intersection`: «%1$s కూడలికి సమీపంలో» → «కూడలి సమీపంలో: %1$s». Heard as: 'On Main Street, near the Station Road junction'.
+- `directions_name_is_currently` (and 1 like it): «%1$s ప్రస్తుతం %2$s.» → «%1$s ప్రస్తుత దూరం %2$s.». Heard as: 'Milngavie Library is currently 40 metres'.
+- `street_description_relative_before` (and 1 like it): «%1$sలో %2$sకు ముందు» → «%1$sలో, %2$s రావడానికి కొంచెం ముందు». Heard as: 'On Rupert Street, before St John's Bridge' / 'after the path to New pathway', at any distance.
+- `directions_on_road_and_settlement` (and 3 like it): «%1$s పై మరియు %2$sకి దగ్గరలో» → «%1$sలో, %2$s దగ్గరలో». Heard as: 'On top of the tram line and close to West End'; the 'and' sounds translated.
+- `directions_on_road` (and 2 like it): «%1$s పై» → «%1$sలో». Heard as: 'On top of / above Main Street'; 'you are motionless on top of Main Street'.
+- `street_description_since`: «%1$sలో, %3$s నుండి %2$s» → «%1$sలో, %3$s దాటి %2$s». Heard as: 'On the M80, 630 metres from Cumbernauld Community Park', on either side of it.
+- `directions_away_from_settlement`: «%1$s నుండి దూరంగా, %2$s మీ వెనుక» → «%1$s నుండి దూరంగా, అది మీ వెనుక %2$s». Heard as: 'away from Cumbernauld, 1.3 kee-mee mee behind'.
+- `confect_name_joins`: «%2$s మరియు %3$sలను కలిపే %1$s» → «%2$s నుండి %3$s వరకు వెళ్ళే %1$s». Heard as: Understood here, but the ending breaks on other names («పార్కింగ్ స్థలంలను»).
