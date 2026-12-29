@@ -144,17 +144,17 @@ orða setningarnar öðruvísi svo að nafnið standi eitt og sér.
 **Spurningin:** hversu slæmt er þetta að heyra? Væri betra að nota merki, til
 dæmis „Gata: Laugavegur“?
 
-### Q6 — „til blindgötu“ *(Dead end: confirm the genitive)*
+### Q6 — „Stígur, blindgata“ *(Dead end, changed 2026-12-29)*
 
 **Hvenær það heyrist:** á gangi, þegar gengið er fram hjá afleggjara. Appið segir
 hvert hann liggur.
 
 **Á ensku:** „Path to dead end“.
 
-**Hvernig það hljómar núna:** áður „Stígur til blindgata“, nú „Stígur til
-**blindgötu**“.
+**Hvernig það hljómar núna:** „Stígur, **blindgata**“. Til 29. desember 2026 var það
+„Stígur til blindgötu“, en það hljómaði eins og stígurinn lægi að annarri götu.
 
-**Spurningin:** er það rétt, eða er til betra orðalag?
+**Spurningin:** hljómar þetta eðlilega, eða er til betra orðalag?
 
 ### Q7 — Fjögur stig nákvæmni *(The four detail levels, renamed 2026-09-30: OK by ear?)*
 

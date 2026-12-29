@@ -57,6 +57,13 @@ Marker is «குறிப்பான்» everywhere (nouns); «மார்�
 ### TA-G2 — The user is the subject of heading callouts (`agreed` defect, `unconfirmed` wording, fixed 2026-11-19)
 
 `directions_heading_*` and `directions_along_heading_*` said «…நோக்கிச் செல்கிறது» ("it is going"). They are about the user, so they now end in formal «செல்கிறீர்கள்». `directions_name_goes_*` («%1$s, இடதுபுறம் செல்கிறது») is about the road and keeps the neuter. `directions_along_facing_*` said «%1$s வழியாக» ("via"), wrong for someone standing still; now «%1$s இல்», as in `stationary_on_way`. See Q8.
+**2026-12-29:** «… நோக்கி முகம்» was heard as a bare "face towards"; now «… நோக்கி நிற்கிறீர்கள்» (AI choice).
+
+### TA-G3 — Endings join Tamil words in code (`fixed` in code, 2026-12-29)
+
+«சாலை இல்» should be «சாலையில்», but «Main Street இல்» is right. Templates write «{ta:%1$s இல்}»,
+«{ta:%1$s-க்கு}», «{ta:%1$s-ஐ}» or «{ta:%1$s இலிருந்து}», and `GrammarCases.kt` joins the ending when the name
+ends in a Tamil word (C18). **New spoken templates must use the marker.**
 
 ### TA-T3 — Labels vs "Double tap to" hints (`agreed`)
 
@@ -74,8 +81,8 @@ Nothing yet.
 4. The four detail levels (விரிவு / எளிமை / அத்தியாவசியம் / மௌனம்), renamed 2026-09-30 (C22) partly because «அமைதி» and «மௌனம்» were too close: clear by ear now? (TA-T1)
 5. «%2$s நோக்கிச் செல்லும் %1$s» for "path to Moor Road"? (TA-G1)
 6. Is «நீங்கள்» right?
-7. **"Ahead" + road name** (`directions_ahead_road`, C24): «%1$s முன்னால்» since 2026-09-30, name first like «%1$s அருகில்» (AI choice; was «முன்னால் %1$s»). Natural by ear, or heard as "in front of the road"?
-8. **Heading and facing callouts** (TA-G2): «%1$s வழியாக வடக்கு நோக்கிச் செல்கிறீர்கள்» and «%1$s இல் வடக்கு நோக்கி முகம்», both AI changes 2026-11-19. Natural by ear? Is «… நோக்கி முகம்» itself natural?
+7. **"Ahead" + road name** (`directions_ahead_road`, C24): «முன்னால் %1$s» again since 2026-12-29, as «%1$s முன்னால்» was heard as "in front of the road". Natural by ear?
+8. **Heading and facing callouts** (TA-G2): «%1$s வழியாக வடக்கு நோக்கிச் செல்கிறீர்கள்» and «%1$s இல் வடக்கு நோக்கி நிற்கிறீர்கள்» (2026-12-29), both AI choices. Natural by ear?
 9. **App** «செயலி» (swept 2026-11-19 over «பயன்பாடு» / «ஆப்ஸ்»): the word people use?
 10. **Transport place names**, AI changes 2026-11-19: Subway Station «சுரங்க ரயில் நிலையம்» (was the Tunnel word), Platform «நடைமேடை», Shelter «நிழற்குடை» (does it cover hiking shelters?), Pier «படகுத்துறை».
 11. **No fix found:** Parking and Parking Space are both «வாகன நிறுத்துமிடம்»; Racquet «ராக்கெட்» sounds like "rocket"; beacon style Drop «சொட்டு» is a drop of liquid, the sound is an object dropped on a hard floor.
@@ -209,3 +216,12 @@ Left for a speaker:
 - `osm_dormitory` «பொது உறைவிடம்» → «மாணவர் விடுதி»
 - `osm_variety_store` «பல்பொருள் அங்காடி» → «மலிவு விலைப் பொருட்கள் கடை»
 - `osm_model` «மாதிரி பொருட்கள் கடை» → «மினியேச்சர் மாடல் கடை»
+
+**2026-12-29 — blind review of the spoken callouts, no speaker involved.** A reader who saw only the translation wrote down what the callouts mean, and that was compared with the English. The high-confidence faults were changed. All `unconfirmed`.
+- `relative_left_right_direction_behind_left` (and 3 like it): «பின் இடது» → «பின்னால் இடதுபுறம்». Heard as: 15 metres, then right (a turn instruction); for ahead: before, right.
+- `directions_ahead_road` (and 8 like it): «%1$s முன்னால்» → «முன்னால் %1$s». Heard as: in front of Main Street, you are going north.
+- `street_description_since` (and 1 like it): «%1$s இல், %3$s முதல் %2$s» → «%1$s இல், %3$s கடந்து %2$s». Heard as: on the M80, starting from the park, 630 metres (a stretch that begins there).
+- `directions_name_is_currently` (and 1 like it): «%1$s தற்போது %2$s.» → «%1$s தற்போதைய தூரம்: %2$s.». Heard as: Milngavie Library is now 40 metres.
+- `directions_facing_n` (and 15 like it): «வடக்கு நோக்கி முகம்» → «வடக்கு நோக்கி நிற்கிறீர்கள்». Heard as: face towards the north (whose face is not said).
+- `confect_name_via` (and 3 like it): «%2$s வழியாக %1$s» → «%2$s வழியாகச் செல்லும் %1$s». Heard as: by stairs, a path goes to the right; a path that ends, by stairs, in a dead end.
+- `confect_name_joins` (and 3 like it): «%2$s மற்றும் %3$s ஐ இணைக்கும் %1$s» → «%2$s, %3$s இரண்டையும் இணைக்கும் %1$s». Heard as: connects X and Y (ending detached); a little after the path (broken ending).

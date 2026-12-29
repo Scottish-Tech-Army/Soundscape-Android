@@ -191,3 +191,10 @@ Left for a speaker:
 
 Left for a speaker:
 - `osm_ridge` «پہاڑی کگار»: The current word suggests a brink, but the suggestion says "long mountain peak"; only a speaker can give the usual word for a ridge.
+
+**2026-12-29 — blind review of the spoken callouts, no speaker involved.** A reader who saw only the translation wrote down what the callouts mean, and that was compared with the English. The high-confidence faults were changed. All `unconfirmed`.
+- `menu_no_routes` (and 2 like it): «کوئی روٹ محفوظ نہیں» → «کوئی محفوظ کردہ روٹ نہیں ہے». Heard as: No route is safe; no marker is safe; that is no longer safe in Soundscape.
+- `directions_name_goes_left` (and 2 like it): «%1$s، بائیں جاتی ہے» → «%1$s، بائیں طرف». Heard as: A path (masculine) with a feminine verb: a grammar mistake at nearly every unnamed path.
+- `confect_name_joins`: «%1$s، %2$s اور %3$s کے درمیان» → «%2$s اور %3$s کے درمیان %1$s». Heard as: Path, on in between New pathway and the towpath: two postpositions in a row.
+- `directions_along_traveling_n` (and 15 like it): «%1$s پر شمال کی طرف سفر» → «%1$s پر شمال کی طرف سفر کرتے ہوئے». Heard as: On the M80, a north-east journey Cumbernauld near: two phrases collide with no pause.
+- `directions_transit_stop_street_locality_bound` (and 9 like it): «%1$s، %2$s %3$s» → «%1$s، %2$s، %3$s». Heard as: Bus stop: Moor Road, Milngavie, towards the north: the stop, or Milngavie, lies to the north.

@@ -449,6 +449,92 @@ class GrammarMarkersTest {
         assertEquals("Tänaval E20", et("{Tänaval E20}"))
     }
 
+    @Test
+    fun estonianDescribedWayTakesTheEndingItself() {
+        assertEquals("Rajal, mis ühendab Tee ja Parkla", et("{Tänaval Rada, mis ühendab Tee ja Parkla}"))
+        assertEquals("Rajal kuni Lennox Park", et("{Teel Rada kuni Lennox Park}"))
+        assertEquals("Teel, mis lõpeb tupikuga, teepeal Trepp", et("{Teel Tee, mis lõpeb tupikuga, teepeal Trepp}"))
+        assertEquals("Kõnniteel Main Street kõrval", et("{Tänaval Kõnnitee Main Street kõrval}"))
+        assertEquals("Rajal peronini", et("{Teel Rada peronini}"))
+        assertEquals("Pärnu maanteel lukustatud väravani", et("{Teel Pärnu mnt lukustatud väravani}"))
+        assertEquals("Teel M80, teepeal Trepp", et("{Teel M80, teepeal Trepp}"))
+        // A comma can be part of a name
+        assertEquals("Teel Glasgow, Barrhead and Kilmarnock Line", et("{Teel Glasgow, Barrhead and Kilmarnock Line}"))
+        // A name that only starts like a way type
+        assertEquals("Tee Metsa tänaval", et("{Teel Tee Metsa tänav}"))
+    }
+
+    @Test
+    fun estonianTerminativeJoinsOrdinaryWordsOnly() {
+        assertEquals("Rada peronini", et("Rada {kuni Peron}"))
+        assertEquals("Tee mänguväljakuni, teepeal Trepp", et("Tee {kuni Mänguväljak}, teepeal Trepp"))
+        assertEquals("Rada kuni Lennox Park", et("Rada {kuni Lennox Park}"))
+    }
+
+    // --- Slovenian and Serbian -------------------------------------------------------------
+
+    @Test
+    fun slovenianWaysTakeTheCaseTheTemplateNames() {
+        val f = ::resolveGrammarMarkers
+        assertEquals("Na pešpoti, ki povezuje cesto in Main Street",
+            f("Na {sl-loc:Pešpot, ki povezuje cesto in Main Street}"))
+        assertEquals("Na cesti do Moor Road tik za pešpotjo", f("Na {sl-loc:Cesta do Moor Road} tik za {sl-ins:Pešpot}"))
+        assertEquals("Pešpot do poštnega nabiralnika", f("Pešpot do {sl-gen:Poštni nabiralnik}"))
+        assertEquals("Vožnja proti severu po hitri cesti", f("Vožnja proti severu po {sl-loc:Hitra cesta}"))
+        assertEquals("Pešpot do športnega centra", f("Pešpot do {sl-gen:Športni center}"))
+    }
+
+    @Test
+    fun serbianWaysTakeTheCaseTheTemplateNames() {
+        val f = ::resolveGrammarMarkers
+        assertEquals("На стази што спаја паркинг и Station Road", f("На {sr-loc:Стаза што спаја паркинг и Station Road}"))
+        assertEquals("На путу непосредно после стазе", f("На {sr-loc:Пут} непосредно после {sr-gen:Стаза}"))
+        assertEquals("Стаза до поштанског сандучета", f("Стаза до {sr-gen:Поштанско сандуче}"))
+        assertEquals("На трамвајској прузи", f("На {sr-loc:трамвајска пруга}"))
+        assertEquals("Путовање ка северу дуж железничке пруге", f("Путовање ка северу дуж {sr-gen:железничка пруга}"))
+    }
+
+    @Test
+    fun slavicNamesAreLeftAlone() {
+        val f = ::resolveGrammarMarkers
+        assertEquals("Na Main Street", f("Na {sl-loc:Main Street}"))
+        assertEquals("Na M80", f("Na {sl-loc:M80}"))
+        assertEquals("Pešpot do Park Tivoli", f("Pešpot do {sl-gen:Park Tivoli}"))
+        assertEquals("Na Cesta v Mestni log", f("Na {sl-loc:Cesta v Mestni log}"))
+        assertEquals("На Пут Михајла Пупина", f("На {sr-loc:Пут Михајла Пупина}"))
+        // Not the start of a longer word
+        assertEquals("Na Cestar", f("Na {sl-loc:Cestar}"))
+    }
+
+    // --- Tamil -----------------------------------------------------------------------------
+
+    @Test
+    fun tamilEndingsJoinTamilWords() {
+        val f = ::resolveGrammarMarkers
+        assertEquals("சாலையில்", f("{ta:சாலை இல்}"))
+        assertEquals("அண்ணா சாலையில், X அருகில்", f("{ta:அண்ணா சாலை இல்}, X அருகில்"))
+        assertEquals("காந்தி தெருவில்", f("{ta:காந்தி தெரு இல்}"))
+        assertEquals("படிக்கட்டுகளில்", f("{ta:படிக்கட்டுகள் இல்}"))
+        assertEquals("பாலத்தில்", f("{ta:பாலம் இல்}"))
+        assertEquals("டிராமில்", f("{ta:டிராம் இல்}"))
+        assertEquals("மவுண்ட் ரோட்டில்", f("{ta:மவுண்ட் ரோடு இல்}"))
+        assertEquals("அடையாறு".dropLast(2) + "ற்றுக்கு", f("{ta:அடையாறு-க்கு}"))
+        assertEquals("சந்தில்", f("{ta:சந்து இல்}"))
+        assertEquals("பூங்காவில்", f("{ta:பூங்கா இல்}"))
+        assertEquals("பாதைக்கு மேலே", f("{ta:பாதை-க்கு} மேலே"))
+        assertEquals("திருவள்ளூருக்கு", f("{ta:திருவள்ளூர்-க்கு}"))
+        assertEquals("ரயில் நிலையத்தை நெருங்குகிறீர்கள்", f("{ta:ரயில் நிலையம்-ஐ} நெருங்குகிறீர்கள்"))
+        assertEquals("சென்னையிலிருந்து விலகி", f("{ta:சென்னை இலிருந்து} விலகி"))
+    }
+
+    @Test
+    fun tamilEndingsStayApartFromOtherNames() {
+        val f = ::resolveGrammarMarkers
+        assertEquals("Main Street இல்", f("{ta:Main Street இல்}"))
+        assertEquals("M80-க்கு", f("{ta:M80-க்கு}"))
+        assertEquals("சந்திப்பு 5 இல்", f("{ta:சந்திப்பு 5 இல்}"))
+    }
+
     // --- French (names from the Paris extract) ----------------------------------------------
 
     private fun fr(text: String) = resolveGrammarMarkers(text)

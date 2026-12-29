@@ -39,6 +39,16 @@ present-tense hints («утишате») composes correctly. Traveling/Heading a
 **Fixed 2026-09-24:** `confect_name_dead_end` is now «ћорсокака», uploaded to Weblate and verified live.
 
 Rule C9, and Serbian is on its list. One string.
+**2026-12-29:** that settled the ending only. «до ћорсокака» was heard as leading to some other street,
+so the template is now «%1$s, без излаза» (AI choice, `unconfirmed`).
+
+### SR-G3 — The app's own words are declined in code (`fixed` in code, 2026-12-29)
+
+«На Пут» and «На трамвај» were heard as moving onto the road or the tram. Templates name the case,
+«На {sr-loc:%1$s}» and «дуж {sr-gen:%1$s}», and `GrammarCases.kt` declines the app's own words
+(«На стази до паркинга»). `directions_generic_tram` and `_train` are now the nominative «трамвајска
+пруга» and «железничка пруга», which the markers decline. Map names stay as they are. **New spoken
+templates with a place or way after a preposition must use the marker** (C18).
 
 ### SR-T1 — The Sleep button and the Sleeping status are the same word (`agreed` defect, `unconfirmed` wording)
 
@@ -189,3 +199,8 @@ Left for a speaker:
 - `osm_seafood` «Продавница морских плодова» → «Рибарница»
 - `osm_water_works` «Водопривредно постројење» → «Постројење за припрему пијаће воде»
 - `osm_manor` «Властелинско имање» → «Властелинска кућа»
+
+**2026-12-29 — blind review of the spoken callouts, no speaker involved.** A reader who saw only the translation wrote down what the callouts mean, and that was compared with the English. The high-confidence faults were changed. All `unconfirmed`.
+- `directions_facing_n` (and 15 like it): «Окренути ка северу» → «Окренути сте ка северу». Heard as: Turn towards the north (an instruction), or a fragment "turned towards the north".
+- `confect_name_to_dead_end` (and 1 like it): «%1$s до ћорсокака» → «%1$s, без излаза». Heard as: Haymarket as far as some cul-de-sac; a path that leads to another street which is a dead end.
+- `intersection_approaching_intersection` (and 1 like it): «Прилазите раскрсници» → «Приближавате се раскрсници». Heard as: Either "you are approaching the intersection" or the instruction "approach the intersection"; on a train, "you are walking up to Thornliebank".

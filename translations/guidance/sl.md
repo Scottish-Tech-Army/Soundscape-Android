@@ -43,6 +43,12 @@ Questions: `docs/translation-questions/questions-sl.md` (Q1…Q8).
 
 Rule C9, and Slovenian is on its list. One string.
 
+### SL-G2 — The app's own words are declined in code (`fixed` in code, 2026-12-29)
+
+«Na Pešpot» was heard as "onto the footpath". Templates name the case, «Na {sl-loc:%1$s}», and
+`GrammarCases.kt` declines the app's own words («Na pešpoti do perona»). Map names stay as they are.
+**New spoken templates with a place or way after a preposition must use the marker** (C18).
+
 ### SL-T1 — Callout «zvočno obvestilo» collides with notifications (`unconfirmed`)
 
 The same issue as fr/pl/bg/id. Croatian and Serbian use «najava»
@@ -202,3 +208,7 @@ Left for a speaker:
 - `osm_telecommunication` «Trgovina s telekomunikacijsko opremo» → «Telekomunikacijsko podjetje»
 - `osm_doityourself` «Trgovina za domača dela» → «Trgovina za domače mojstre»
 - `osm_unmanaged_crossing` «Neurejen prehod za pešce» → «Prehod za pešce brez semaforja»
+
+**2026-12-29 — blind review of the spoken callouts, no speaker involved.** A reader who saw only the translation wrote down what the callouts mean, and that was compared with the English. The high-confidence faults were changed. All `unconfirmed`.
+- `directions_name_continues_ahead`: «%1$s, nadaljuje naravnost» → «%1$s, nadaljuje se naravnost». Heard as: Main Street, he/she/it continues (something) straight on.
+- `directions_junction_with_ref` (and 3 like it): «Priključek %1$s» → «priključka %1$s». Heard as: at 'Junction 5' (a nominative dropped into the sentence).

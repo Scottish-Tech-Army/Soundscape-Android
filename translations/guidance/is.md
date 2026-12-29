@@ -72,6 +72,9 @@ The fix is one string, and the grammar is not a matter of opinion. The
 reviewers should still see it (Q6), in case they prefer a different
 construction altogether.
 
+**2026-12-29:** «til blindgötu» was heard as leading to some other street, so the template is now
+«%1$s, blindgata» (AI choice, `unconfirmed`), in the nominative.
+
 ### IS-G2 — Street and place names arrive in the nominative (`unconfirmed`, inventory only)
 
 This is the same issue as PL-G1's open side, but much wider in Icelandic,
@@ -162,7 +165,7 @@ These are the questions in `docs/translation-questions/questions-is.md`, in the 
 3. **Snooze name.** (IS-T1)
 4. **Gender:** how to rephrase «tilbúin/n», «Velkomin/n». (IS-G3)
 5. **Street names in the nominative** («Á Laugavegur»): how bad is it? (IS-G2)
-6. **«til blindgötu»:** confirm what now ships (applied 2026-09-24). (IS-G1)
+6. **«Stígur, blindgata»**, since 2026-12-29 (was «til blindgötu»): natural? (IS-G1)
 7. **The four detail levels** (Ítarlegt / Einfaldað / Nauðsynlegt / Þögult), renamed 2026-09-30 (C22), now all
    adjectives: distinct by ear? Better names for the middle two?
 8. **«Tvíbankaðu» or «Ýttu tvisvar»?** (IS-T2)
@@ -294,3 +297,14 @@ Left for a speaker: `osm_digester` «Rotþró» is a septic tank; is there a usu
 
 Left for a speaker:
 - `osm_river` «Á»: «Á» is the correct everyday word but is a single sound that may be misheard alone, while «fljót» means a large river; only a speaker can weigh this.
+
+**2026-12-29 — blind review of the spoken callouts, no speaker involved.** A reader who saw only the translation wrote down what the callouts mean, and that was compared with the English. The high-confidence faults were changed. All `unconfirmed`.
+- `directions_crossing_waterway` (and 3 like it): «Farið yfir %1$s» → «Þú ferð yfir %1$s». Heard as: Go across the railway (an instruction).
+- `directions_along_facing_n` (and 7 like it): «Þú snýrð í norður eftir %1$s» → «Þú ert á %1$s og snýrð í norður». Heard as: You turn north along Main Street.
+- `directions_along_traveling_n` (and 7 like it): «Ferðast í norður eftir %1$s» → «Á leið í norður eftir %1$s». Heard as: To travel north along the M80 (nobody named; could be an instruction).
+- `confect_name_to_dead_end` (and 1 like it): «%1$s til blindgötu» → «%1$s, blindgata». Heard as: Haymarket to a cul-de-sac: a way leading to some other street that is a dead end.
+- `directions_cardinal_north_bound` (and 9 like it): «Norður» → «í norðurátt». Heard as: A stop called Avenel Road South-east.
+- `stationary_on_way`: «Kyrrstaða á %1$s» → «Þú ert kyrr á %1$s». Heard as: A standstill on Main Street, like stopped traffic.
+- `intersection_approaching_intersection_distance` (and 1 like it): «Gatnamót í %1$s fjarlægð» → «Gatnamót framundan, %1$s». Heard as: A junction 10 metres away, with a plain grammar mistake.
+- `relative_left_right_direction_ahead_left` (and 3 like it): «Framan til vinstri» → «Fyrir framan til vinstri». Heard as: In the rear part of the place, on the right.
+- `osm_train_station` (and 1 like it): «Lestastöð» → «Lestarstöð». Heard as: Train station, slightly mispronounced.

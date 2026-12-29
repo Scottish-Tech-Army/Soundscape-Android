@@ -12,7 +12,7 @@ Read with [`_common.md`](_common.md).
 ## Status of this file
 
 **No native speaker has reviewed Telugu.** It has been AI-only since
-2026-08-21. Structurally sound: `confect_name_to` «%2$sకు వెళ్ళే %1$s» is
+2026-08-21. Structurally sound: `confect_name_to` «%2$s వరకు వెళ్ళే %1$s» is
 correct under C10, and the double-tap template now composes (fixed 2026-09-29, TE-B1).
 It leans heavily on loanwords. Questions: `docs/translation-questions/questions-te.md`
 (Q1…Q9).
@@ -54,7 +54,7 @@ Nothing yet.
 4. Dead end: «డెడ్ ఎండ్» or a Telugu word?
 5. Sleep/Snooze «నిద్ర» / «స్నూజ్»: natural?
 6. **The four detail levels** (వివరణాత్మకం / సరళీకృతం / ముఖ్యం / నిశ్శబ్దం), renamed 2026-09-30 (C22) and retranslated literally: distinct by ear? Better names for the middle two?
-7. **"Ahead" + road name** (`directions_ahead_road`, C24): «%1$s ముందు» since 2026-09-30, name first like «%1$s సమీపంలో» (AI choice; was «ముందు %1$s»). Natural by ear, or heard as "in front of the road"?
+7. **"Ahead" + road name** (`directions_ahead_road`, C24): «మీ ముందు %1$s» since 2026-12-29, as «%1$s ముందు» was heard as "in front of the road". Natural by ear?
 8. Neighbourhood `osm_neighbourhood` «పొరుగు ప్రాంతం» reads as "the neighbouring area", not a part of a town. «కాలనీ», «బస్తీ», «పేట»?
 9. Anything else.
 
@@ -202,3 +202,10 @@ Left for a speaker:
 - `osm_services` «సేవా ప్రాంతం» → «హైవే విశ్రాంతి కేంద్రం»
 - `osm_danger_area` «ప్రమాద ప్రాంతం» → «సైనిక ప్రమాదకర ప్రాంతం»
 - `osm_sport` «క్రీడా మైదానం» → «క్రీడా ప్రాంగణం»
+
+**2026-12-29 — blind review of the spoken callouts, no speaker involved.** A reader who saw only the translation wrote down what the callouts mean, and that was compared with the English. The high-confidence faults were changed. All `unconfirmed`.
+- `directions_ahead_road` (and 8 like it): «%1$s ముందు» → «మీ ముందు %1$s». Heard as: 'In front of (or before) Main Street, you are walking north': the user is placed in front of the road, or the phrase sounds cut off.
+- `confect_name_to` (and 1 like it): «%2$sకు వెళ్ళే %1$s» → «%2$s వరకు వెళ్ళే %1$s». Heard as: 'Path to the main entrance', with a wrong ending on 'entrance'; «బిన్కు», «బాక్స్కు» and «ప్లాట్‌ఫారమ్కు» run into hard clusters.
+- `confect_name_via` (and 4 like it): «%2$s ద్వారా %1$s» → «దారిలో %2$s ఉన్న %1$s». Heard as: 'Through steps, a path': for a path without a destination the steps hang loose, or attach to the user ('walking by way of steps').
+- `intersection_approaching_intersection_distance` (and 4 like it): «కూడలి %1$s దూరంలో» → «కూడలికి ఇంకా %1$s». Heard as: 'Junction at 10 metres distance', with the wrong form of 'metres'.
+- `relative_clock_direction` (and 12 like it): «%1$s గంటల దిశలో» → «%1$s దిశలో». Heard as: 'In the direction of 1 o'clocks', a plural with one.
