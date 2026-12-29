@@ -22,13 +22,40 @@ fun resolveGrammarMarkers(text: String): String = resolveGrammarMarkersWithTowns
  * different articles from streets: «na Ponte Vasco da Gama», but «em Ponte de Lima».
  */
 fun resolveGrammarMarkersWithTowns(text: String, towns: List<TownName>): String {
-    if ('(' !in text && '{' !in text) return text
+    if ('(' !in text && '{' !in text) return restoreNames(text)
     val hungarian = resolveHungarianArticles(resolveHungarianTerminative(resolveHungarianRoadCase(text)))
     val articles = resolveGreekArticles(resolveGermanicArticles(resolveRomanceArticles(hungarian, towns)))
     val finnic = resolveEstonianTerminative(resolveEstonianRoadCase(resolveFinnishRoadCase(articles)))
     val cases = resolvePostpositions(resolveTamilCases(resolveSlavicCases(resolveEnglishArticles(finnic))))
-    return resolveTurkishSuffixes(resolveKoreanParticles(cases))
+    return restoreNames(resolveTurkishSuffixes(resolveKoreanParticles(cases)))
 }
+
+// Stand-ins, from the private use area, for the characters that the markers are written with
+private const val NAME_OPEN = '\uE000'
+private const val NAME_CLOSE = '\uE001'
+private const val NAME_BAR = '\uE002'
+
+/**
+ * Hides the characters that markers are written with in a [name] that is about to fill a
+ * placeholder. A restaurant called «Craobh {Kroov}» or a shop called «BMW | Kymco» would otherwise
+ * stop the marker around it from being found, and it would be read aloud. [resolveGrammarMarkers]
+ * puts them back.
+ */
+fun protectName(name: String): String =
+    name.replace('{', NAME_OPEN).replace('}', NAME_CLOSE).replace('|', NAME_BAR)
+
+/** [protectName] for everything that is filled into a string */
+internal fun protectNames(args: Array<out Any?>): Array<Any> = Array(args.size) {
+    when (val arg = args[it]) {
+        null -> ""
+        is String -> protectName(arg)
+        is TownName -> arg.copy(name = protectName(arg.name))
+        else -> arg
+    }
+}
+
+private fun restoreNames(text: String): String =
+    text.replace(NAME_OPEN, '{').replace(NAME_CLOSE, '}').replace(NAME_BAR, '|')
 
 // ---------------------------------------------------------------------------------------------
 // Hungarian: «a(z)» becomes «az» before a vowel sound and «a» otherwise.
@@ -42,7 +69,7 @@ private const val HUNGARIAN_VOWELS = "aáeéiíoóöőuúüű"
 private const val HUNGARIAN_VOWEL_LETTER_NAMES = "AÁEÉIÍOÓÖŐUÚÜŰFLMNRSXY"
 
 // Punctuation that can sit between the article and the word it belongs to.
-private const val OPENING_PUNCTUATION = "\"'„“”‚‘’«»([{"
+private const val OPENING_PUNCTUATION = "\"'„“”‚‘’«»([{$NAME_OPEN"
 
 internal fun resolveHungarianArticles(text: String): String =
     hungarianArticle.replace(text) { match ->
@@ -235,7 +262,7 @@ internal fun resolveKoreanParticles(text: String): String =
         }
     }
 
-private const val CLOSING_PUNCTUATION = "\"'”’»)]}」』〉》"
+private const val CLOSING_PUNCTUATION = "\"'”’»)]}」』〉》$NAME_CLOSE"
 
 private fun finalSoundBefore(text: String, end: Int): FinalSound? {
     var i = end - 1
@@ -682,7 +709,7 @@ internal fun resolveRomanceArticles(text: String, towns: List<TownName> = emptyL
         val (language, preposition, name) = match.destructured
         // A town's first word isn't a street or place type, unless it's one of townWords
         val town = towns.firstOrNull { it.name == name }
-        val typed = (town == null) || (townWords[language]?.takesArticle(town) == true)
+        val typed = if (town == null) !isEnglishStreetName(name) else (townWords[language]?.takesArticle(town) == true)
         when (language) {
             "fr" -> frenchPhrase(preposition, name, typed)
             "es" -> spanishPhrase(preposition, name, typed)
@@ -691,6 +718,20 @@ internal fun resolveRomanceArticles(text: String, towns: List<TownName> = emptyL
             else -> portuguesePhrase(preposition, name, typed, isTown = town != null)
         }
     }
+}
+
+// Words that open a British street name and are also a type of street or place in these languages.
+// «Station Road» isn't a station, so it takes no article: «sur Station Road».
+private val englishStreetOpeners = setOf("station", "hospital", "hotel", "centre", "terminal", "bar", "club",
+    "place", "avenue", "promenade", "esplanade", "boulevard", "villa", "plaza", "largo")
+
+// «Avenue du Square» and «Centre Commercial Saint-Max Avenue» aren't English
+private val notInEnglishStreets = setOf("de", "du", "des", "la", "le", "les", "da", "do", "das", "dos", "del",
+    "commercial", "comercial")
+
+private fun isEnglishStreetName(name: String): Boolean {
+    val words = name.lowercase().split(' ')
+    return words[0] in englishStreetOpeners && hasEnglishStreetWord(name) && words.none { it in notInEnglishStreets }
 }
 
 private enum class Gender { M, F }

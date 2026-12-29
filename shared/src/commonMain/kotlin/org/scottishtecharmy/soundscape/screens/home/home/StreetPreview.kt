@@ -7,6 +7,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.testTag
 import org.jetbrains.compose.resources.stringResource
+import org.scottishtecharmy.soundscape.i18n.protectName
 import org.scottishtecharmy.soundscape.i18n.resolveGrammarMarkers
 import org.scottishtecharmy.soundscape.components.NavigationButton
 import org.scottishtecharmy.soundscape.geoengine.StreetPreviewEnabled
@@ -40,7 +41,7 @@ fun StreetPreview(
             val intersectionText = joinRoadNames(roads, lastEntry)
 
             if (intersectionText.isNotEmpty()) {
-                Text(text = resolveGrammarMarkers(stringResource(Res.string.directions_at_poi, intersectionText)))
+                Text(text = resolveGrammarMarkers(stringResource(Res.string.directions_at_poi, protectName(intersectionText))))
             }
             NavigationButton(
                 onClick = { streetPreviewFunctions.go() },

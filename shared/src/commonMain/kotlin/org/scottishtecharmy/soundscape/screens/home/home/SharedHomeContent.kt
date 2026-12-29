@@ -76,6 +76,7 @@ import org.scottishtecharmy.soundscape.geoengine.formatDistanceAndDirection
 import org.scottishtecharmy.soundscape.geoengine.utils.rulers.createCheapRuler
 import org.scottishtecharmy.soundscape.i18n.ComposeLocalizedStrings
 import org.scottishtecharmy.soundscape.geojsonparser.geojson.LngLatAlt
+import org.scottishtecharmy.soundscape.i18n.protectName
 import org.scottishtecharmy.soundscape.i18n.resolveGrammarMarkers
 import org.scottishtecharmy.soundscape.navigation.SharedRoutes
 import org.scottishtecharmy.soundscape.resources.Res
@@ -385,14 +386,14 @@ fun SharedHomeContent(
                                     if (currentRoute.markers.size > 1) {
                                         stringResource(
                                             Res.string.route_waypoint_progress,
-                                            currentRoute.route.name,
+                                            protectName(currentRoute.route.name),
                                             routePlayerState.currentWaypoint + 1,
                                             currentRoute.markers.size,
                                         )
                                     } else {
                                         stringResource(
                                             Res.string.route_beacon_progress,
-                                            currentRoute.route.name,
+                                            protectName(currentRoute.route.name),
                                         )
                                     }
                                 )

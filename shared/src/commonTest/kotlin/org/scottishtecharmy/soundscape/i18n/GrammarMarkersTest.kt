@@ -642,6 +642,56 @@ class GrammarMarkersTest {
         }
     }
 
+    @Test
+    fun englishBusinessesThatLookLikeRoadNumbersTakeNoArticle() {
+        val f = ::resolveGrammarMarkers
+        for (name in listOf("G1 dental", "DJ55", "AB2T", "NQ64", "A2Z", "O2")) {
+            assertEquals("near $name", f("near {en:$name}"))
+        }
+        for (name in listOf("A90 towards Forfar", "A9 northbound", "M8 to dead end", "B769 via Moor Road", "NCN7", "E17")) {
+            assertEquals("On the $name", f("On {en:$name}"))
+        }
+    }
+
+    @Test
+    fun englishStreetsNamedAfterRiversTakeNoArticle() {
+        val f = ::resolveGrammarMarkers
+        for (name in listOf("River Street", "River Place", "River Leven Drive")) {
+            assertEquals("Passing over $name", f("Passing over {en-over:$name}"))
+        }
+        assertEquals("Passing over the River Street Burn", f("Passing over {en-over:River Street Burn}"))
+    }
+
+    @Test
+    fun britishStreetsAreNotTakenForStationsAndHospitals() {
+        val f = ::resolveGrammarMarkers
+        assertEquals("sur Station Road", f("{fr:sur Station Road}"))
+        assertEquals("sur Station Road, sans issue", f("{fr:sur Station Road, sans issue}"))
+        assertEquals("sur Place Street", f("{fr:sur Place Street}"))
+        assertEquals("por Hospital Road", f("{es:por Hospital Road}"))
+        assertEquals("a Hospital Road", f("{ca:a Hospital Road}"))
+        assertEquals("em Hospital Road", f("{pt:em Hospital Road}"))
+        assertEquals("sur la place de la Station", f("{fr:sur Place de la Station}"))
+        assertEquals("sur la rue Wall Street", f("{fr:sur Rue Wall Street}"))
+        assertEquals("sur l’avenue du Square", f("{fr:sur Avenue du Square}"))
+        assertEquals("vers le Centre Commercial Saint-Max Avenue", f("{fr:vers Centre Commercial Saint-Max Avenue}"))
+    }
+
+    @Test
+    fun namesCanContainTheCharactersThatMarkersUse() {
+        fun f(template: String, name: Any): String {
+            val names = protectNames(arrayOf(name))
+            return resolveGrammarMarkersWithTowns(template.replace("@", names[0].toString()), names.filterIsInstance<TownName>())
+        }
+        assertEquals("near Craobh {Kroov}", f("near {en:@}", "Craobh {Kroov}"))
+        assertEquals("BMW | Kymco जवळ", f("{mr:@|जवळ}", "BMW | Kymco"))
+        assertEquals("BMW | Kymco ਦੇ ਨੇੜੇ", f("{pa:@|ਦੇ ਨੇੜੇ}", "BMW | Kymco"))
+        assertEquals("de Ponte {Nova}", f("{pt:de @}", TownName("Ponte {Nova}", isDistrict = false)))
+        assertEquals("{산}을", f("@을(를)", "{산}"))
+        // Text without a marker gets its characters back too
+        assertEquals("At A {b|c}", f("At @", "A {b|c}"))
+    }
+
     // --- French (names from the Paris extract) ----------------------------------------------
 
     private fun fr(text: String) = resolveGrammarMarkers(text)
