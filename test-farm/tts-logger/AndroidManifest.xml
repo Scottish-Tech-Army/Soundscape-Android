@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A text-to-speech engine that writes down what each app says. Not part of
+     Soundscape: see README.md. minSdk 30 because it writes plain files to
+     Download without a permission, which older versions don't allow. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="org.scottishtecharmy.ttslogger"
+    android:versionCode="1"
+    android:versionName="1.0">
+
+    <uses-sdk android:minSdkVersion="30" android:targetSdkVersion="35" />
+
+    <!-- To turn a caller's uid into its name, and to find the engine that speaks. -->
+    <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES" />
+
+    <application android:label="TTS logger" android:hasCode="true">
+        <service
+            android:name=".LoggingTtsService"
+            android:label="TTS logger"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.TTS_SERVICE" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </service>
+        <!-- Android's settings ask this before accepting an engine. -->
+        <activity
+            android:name=".CheckVoiceData"
+            android:exported="true"
+            android:theme="@android:style/Theme.NoDisplay">
+            <intent-filter>
+                <action android:name="android.speech.tts.engine.CHECK_TTS_DATA" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>
