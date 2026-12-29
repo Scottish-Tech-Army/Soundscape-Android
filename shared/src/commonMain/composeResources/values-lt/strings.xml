@@ -262,9 +262,9 @@
     <string name="directions_generic_train">geležinkelis</string>
     <string name="directions_generic_tram">tramvajaus linija</string>
     <string name="directions_crossing_waterway">Apačioje – %1$s</string>
-    <string name="directions_crossing_railway_generic">Važiuojate virš geležinkelio</string>
+    <string name="directions_crossing_railway_generic">Apačioje – geležinkelis</string>
     <string name="directions_going_under_railway">Viršuje – %1$s</string>
-    <string name="directions_going_under_railway_generic">Važiuojate po geležinkeliu</string>
+    <string name="directions_going_under_railway_generic">Viršuje – geležinkelis</string>
     <string name="directions_entering_tunnel">Įeinate į tunelį</string>
     <string name="directions_entering_tunnel_named">Įeinate: %1$s</string>
     <string name="directions_entering_tunnel_vehicle">Įvažiuojate į tunelį</string>
@@ -1171,7 +1171,7 @@ Ir toliau praneškite apie visas, net ir smulkias, problemas per pagrindinio men
     <string name="osm_skiing">Slidinėjimas</string>
     <string name="osm_rc_car">Valdomų automodelių trasa</string>
     <string name="osm_paddle_tennis">Padelio tenisas</string>
-    <string name="osm_hockey">Riedulys</string>
+    <string name="osm_hockey">Ledo ritulys arba žolės riedulys</string>
     <string name="osm_fencing">Fechtavimas</string>
     <string name="osm_bowls">Vejos rutuliai</string>
     <string name="osm_badminton">Badmintonas</string>
@@ -1519,7 +1519,7 @@ Ir toliau praneškite apie visas, net ir smulkias, problemas per pagrindinio men
     <string name="osm_gasometer">Dujų saugykla</string>
     <string name="osm_water_park">Vandens parkas</string>
     <string name="osm_bandstand">Estrada</string>
-    <string name="osm_wreck">Nuolaužos</string>
+    <string name="osm_wreck">Laivo nuolaužos</string>
     <string name="osm_pillory">Gėdos stulpas</string>
     <string name="osm_monastery">Vienuolynas</string>
     <string name="osm_locomotive">Lokomotyvas</string>
