@@ -645,7 +645,7 @@
     <string name="osm_access_point">Σημείο αναφοράς έκτακτης ανάγκης</string>
     <string name="osm_life_ring">Σωσίβιο</string>
     <string name="osm_generic_info">Γενική πληροφορία</string>
-    <string name="osm_turntable">Περιστρεφόμενη πλατφόρμα</string>
+    <string name="osm_turntable">Περιστροφική πλατφόρμα τρένων</string>
     <string name="osm_survey_point">Γεωδαιτικό σημείο</string>
     <string name="osm_snow_net">Δίχτυ χιονιού</string>
     <string name="osm_silo">Σιλό</string>
@@ -663,7 +663,7 @@
     <string name="osm_water_tank">Δεξαμενή νερού</string>
     <string name="osm_sty">Χοιροστάσιο</string>
     <string name="osm_navigationaid">Βοήθημα αεροναυτιλίας</string>
-    <string name="osm_terminal">Τερματικός σταθμός</string>
+    <string name="osm_terminal">Τερματικός σταθμός αεροδρομίου</string>
     <string name="osm_water_tap">Βρύση νερού</string>
     <string name="osm_water_well">Πηγάδι</string>
     <string name="osm_petroleum_well">Γεώτρηση πετρελαίου</string>
@@ -681,7 +681,7 @@
     <string name="osm_traffic_cones">Κώνοι κυκλοφορίας</string>
     <string name="osm_firepit">Υπαίθρια εστία</string>
     <string name="osm_stone">Λίθος</string>
-    <string name="osm_surveillance">Σύστημα επιτήρησης</string>
+    <string name="osm_surveillance">Κάμερα παρακολούθησης</string>
     <string name="osm_monitoring_station">Σταθμός παρακολούθησης</string>
     <string name="osm_wayside_shrine">Εικονοστάσι</string>
     <string name="osm_wayside_cross">Σταυρός δίπλα στο δρόμο</string>
@@ -723,7 +723,7 @@
     <string name="osm_sun_protection">Κατάστημα τεντών</string>
     <string name="osm_sculptor">Εργαστήριο γλύπτη</string>
     <string name="osm_metal_construction">Εργαστήριο μεταλλικών κατασκευών</string>
-    <string name="osm_handicraft">Κατάστημα χειροτεχνίας</string>
+    <string name="osm_handicraft">Εργαστήριο χειροτεχνίας</string>
     <string name="osm_cowshed">Στάβλος αγελάδων</string>
     <string name="osm_cabin">Καλύβα</string>
     <string name="osm_barn">Αχυρώνας</string>
@@ -746,12 +746,12 @@
     <string name="osm_running">Πίστα τρεξίματος</string>
     <string name="osm_glaziery">Κατάστημα υαλουργού</string>
     <string name="osm_garages">Γκαράζ</string>
-    <string name="osm_retail">Κατάστημα λιανικής</string>
+    <string name="osm_retail">Κτίριο καταστημάτων</string>
     <string name="osm_hotel">Ξενοδοχείο</string>
     <string name="osm_camp_site">Χώρος κατασκήνωσης</string>
     <string name="osm_rugby_league">Γήπεδο ράγκμπι</string>
     <string name="osm_roller_skating">Πίστα ρόλερ</string>
-    <string name="osm_multi">Πολυχρηστική εγκατάσταση</string>
+    <string name="osm_multi">Χώρος πολλαπλών αθλημάτων</string>
     <string name="osm_ice_hockey">Χόκεϊ επί πάγου</string>
     <string name="osm_hapkido">Χαπκίντο</string>
     <string name="osm_croquet">Κρόκετ</string>
@@ -766,8 +766,8 @@
     <string name="osm_funeral_directors">Γραφείο τελετών</string>
     <string name="osm_dry_cleaning">Καθαριστήριο</string>
     <string name="osm_copyshop">Φωτοτυπείο</string>
-    <string name="osm_chalet">Σαλέ</string>
-    <string name="osm_apartment">Διαμέρισμα</string>
+    <string name="osm_chalet">Εξοχικό σπίτι</string>
+    <string name="osm_apartment">Διαμέρισμα διακοπών</string>
     <string name="osm_water_ski">Θαλάσσιο σκι</string>
     <string name="osm_water_polo">Υδατοσφαίριση</string>
     <string name="osm_table_soccer">Ποδοσφαιράκι</string>
@@ -942,7 +942,7 @@
     <string name="osm_it">Υπηρεσίες πληροφορικής</string>
     <string name="osm_foundation">Φιλανθρωπικό ίδρυμα</string>
     <string name="osm_employment_agency">Γραφείο ευρέσεως εργασίας</string>
-    <string name="osm_educational_institution">Εκπαιδευτικό ίδρυμα</string>
+    <string name="osm_educational_institution">Γραφείο εκπαιδευτικού οργανισμού</string>
     <string name="osm_adoption_agency">Υπηρεσία υιοθεσιών</string>
     <string name="osm_miniature_golf">Μίνι γκολφ</string>
     <string name="osm_building">Κτίριο</string>
@@ -954,7 +954,7 @@
     <string name="osm_plumber">Υδραυλικός</string>
     <string name="osm_plasterer">Σοβατζής</string>
     <string name="osm_painter">Ελαιοχρωματιστής</string>
-    <string name="osm_jeweller">Κοσμηματοπωλείο</string>
+    <string name="osm_jeweller">Εργαστήριο κοσμημάτων</string>
     <string name="osm_floorer">Ειδικός δαπέδων</string>
     <string name="osm_distillery">Αποστακτήριο</string>
     <string name="osm_carpet_layer">Τοποθετητής χαλιών</string>
@@ -988,15 +988,15 @@
     <string name="osm_gaelic_games">Γαελικά παιχνίδια</string>
     <string name="osm_diving">Καταδύσεις από βατήρα</string>
     <string name="osm_darts">Βελάκια</string>
-    <string name="osm_climbing_adventure">Πάρκο αναρρίχησης</string>
+    <string name="osm_climbing_adventure">Πάρκο περιπέτειας</string>
     <string name="osm_basketball">Μπάσκετ</string>
     <string name="osm_bandy">Μπάντι</string>
     <string name="osm_australian_football">Αυστραλιανό ποδόσφαιρο</string>
     <string name="osm_9pin">Μπόουλινγκ εννέα κορυνών</string>
-    <string name="osm_vacant">Κενό ακίνητο</string>
+    <string name="osm_vacant">Κενό κατάστημα</string>
     <string name="osm_lottery">Πρακτορείο λαχείων</string>
     <string name="osm_trophy">Κατάστημα βραβείων</string>
-    <string name="osm_music">Μουσικό κατάστημα</string>
+    <string name="osm_music">Δισκοπωλείο</string>
     <string name="osm_games">Κατάστημα επιτραπέζιων παιχνιδιών</string>
     <string name="osm_tyres">Κατάστημα ελαστικών</string>
     <string name="osm_sports">Κατάστημα αθλητικών ειδών</string>
@@ -1078,7 +1078,7 @@
     <string name="osm_video_games">Κατάστημα βιντεοπαιχνιδιών</string>
     <string name="osm_model">Κατάστημα μοντελισμού</string>
     <string name="osm_frame">Κατάστημα κορνιζών</string>
-    <string name="osm_art">Κατάστημα τέχνης</string>
+    <string name="osm_art">Κατάστημα έργων τέχνης</string>
     <string name="osm_car_parts">Κατάστημα ανταλλακτικών αυτοκινήτων</string>
     <string name="osm_radiotechnics">Κατάστημα ραδιοεξοπλισμού</string>
     <string name="osm_bed">Κατάστημα κρεβατιών</string>
@@ -1098,7 +1098,7 @@
     <string name="osm_tax_advisor">Σύμβουλος φορολογίας</string>
     <string name="osm_private_investigator">Ιδιωτικός ντετέκτιβ</string>
     <string name="osm_government">Δημόσια υπηρεσία</string>
-    <string name="osm_forestry">Δασοπονία</string>
+    <string name="osm_forestry">Δασαρχείο</string>
     <string name="osm_estate_agent">Μεσιτικό γραφείο</string>
     <string name="osm_spring">Πηγή</string>
     <string name="osm_golf_course">Γήπεδο γκολφ</string>
@@ -1119,7 +1119,7 @@
     <string name="osm_swingerclub">Κλαμπ ανταλλαγής συντρόφων</string>
     <string name="osm_doctors">Ιατρείο</string>
     <string name="osm_driving_school">Σχολή οδηγών</string>
-    <string name="osm_free_flying">Ελεύθερη πτήση</string>
+    <string name="osm_free_flying">Χώρος παραπέντε</string>
     <string name="osm_religion">Θρησκευτική οργάνωση</string>
     <string name="osm_kiosk">Περίπτερο</string>
     <string name="osm_residential">Κατοικημένη περιοχή</string>
@@ -1319,7 +1319,7 @@
     <string name="osm_road_works">Εργασίες στο δρόμο</string>
     <string name="osm_lock_gate">Πύλη υδροφράκτη</string>
     <string name="osm_sinkhole">Καταβόθρα (κατάπτωση εδάφους)</string>
-    <string name="osm_range">Πεδίο βολής</string>
+    <string name="osm_range">Στρατιωτικό πεδίο βολής</string>
     <string name="osm_ambulance_station">Σταθμός ασθενοφόρων</string>
     <string name="osm_spikes">Ταινία ακίδων (εμπόδιο ελαστικών)</string>
     <string name="osm_generic_hazard">Γενικός κίνδυνος</string>

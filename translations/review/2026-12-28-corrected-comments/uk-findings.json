@@ -47,7 +47,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Павільйон» is an enclosed building or stall, while this is an open roof on posts; the suggestion stays distinct from osm_shelter «Навіс».",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_pitch_four_square",
@@ -137,7 +137,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Bare «Термінал» is the everyday word for a payment kiosk; nothing says it is an airport building.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_surveillance",
@@ -147,7 +147,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "The feature is a single CCTV camera, not a \"surveillance system\".",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_waste_disposal",
@@ -187,7 +187,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "This is a workshop where things are made by hand, not a shop selling them.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_cowshed",
@@ -207,7 +207,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Квартира» sounds like someone's private home; a flat let to holidaymakers is «апартаменти».",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_model_aerodrome",
@@ -267,7 +267,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Says \"park of adventure rock climbing\"; a park with rope walks between trees is «мотузковий парк».",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_confectionery",
@@ -287,7 +287,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Says a school or college itself, which the comment rules out; this is an organisation's office.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_jeweller",
@@ -297,7 +297,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "This is a workshop that makes and repairs jewellery; the current name is identical to the shop osm_jewelry.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_9pin",
@@ -387,7 +387,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Adds art materials, but this shop sells works of art; materials are osm_craft.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_model",

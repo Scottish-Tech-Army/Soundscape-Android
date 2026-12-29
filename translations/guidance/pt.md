@@ -155,3 +155,24 @@ Left for a speaker: `beacon_styles_drop` «Queda» (Microsoft's, "a fall"): «Go
 - `osm_college` «Faculdade» → «Escola pós-secundária». «Faculdade» is a faculty of a university, and the comment says that this is not a university.
 - `osm_department_store` «Grande armazém» → «Grandes armazéns». The singular «grande armazém» is heard as a large warehouse; a department store is always the plural «grandes armazéns».
 - `osm_horse_stile` «Passagem para Cavalos» → «Barreira baixa para passagem de cavalos». «Passagem para cavalos» sounds like a road crossing, as in «passagem para peões», which the comment rules out; it is a low barrier to step over.
+
+**2026-12-29 — 20 more map names whose English was vague, no speaker involved.** The English now says what each feature is. `osm_free_flying` has the name of `osm_pitch_free_flying`, the same places. All `unconfirmed`.
+- `osm_surveillance` «Vigilância» → «Câmara de vigilância»
+- `osm_handicraft` «Loja de artesanato» → «Oficina de artesanato»
+- `osm_range` «Campo de tiro» → «Campo de tiro militar»
+- `osm_apartment` «Apartamento» → «Apartamento de férias»
+- `osm_chalet` «Chalé» → «Casa de férias»
+- `osm_multi` «Multiusos» → «Polidesportivo»
+- `osm_turntable` «Plataforma giratória» → «Plataforma giratória ferroviária»
+- `osm_forestry` «Gestão florestal» → «Serviços florestais»
+- `osm_climbing_adventure` «Parque de escalada» → «Parque de arborismo»
+- `osm_educational_institution` «Instituição de ensino» → «Escritório de instituição de ensino»
+- `osm_free_flying` «Voo livre» → «Local de parapente»
+- `osm_vacant` «Imóvel devoluto» → «Loja vazia»
+- `osm_terminal` «Terminal» → «Terminal do aeroporto»
+- `osm_games` «Loja de jogos» → «Loja de jogos de tabuleiro»
+- `osm_jeweller` «Joalharia» → «Oficina de joalharia»
+- `osm_retail` «Loja de retalho» → «Edifício de lojas»
+- `osm_music` «Loja de música» → «Loja de discos»
+- `osm_beacon` «Baliza» → «Baliza de navegação»
+- `osm_art` «Loja de arte» → «Loja de obras de arte»

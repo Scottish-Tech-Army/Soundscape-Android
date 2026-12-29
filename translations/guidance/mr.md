@@ -141,3 +141,22 @@ Left for a speaker:
 - `osm_climbing_adventure` «साहसी गिर्यारोहण» → «ॲडव्हेंचर पार्क». Says 'adventurous mountaineering'; it is an adventure park with rope walks between trees or poles.
 - `osm_forestry` «वनक्षेत्र» → «वन कार्यालय». वनक्षेत्र is the forest area itself, which the comment rules out; this is a forestry office.
 - `osm_beacon` «बीकन» → «जहाजांसाठी दिशादर्शक दिवा». The app uses बीकन for its own audio beacon, and the comment says this ship's light must not share that name.
+
+**2026-12-29 — 20 more map names whose English was vague, no speaker involved.** The English now says what each feature is. `osm_free_flying` has the name of `osm_pitch_free_flying`, the same places. All `unconfirmed`.
+- `osm_surveillance` «निगराणी» → «सीसीटीव्ही कॅमेरा»
+- `osm_handicraft` «हस्तकला दुकान» → «हस्तकला कार्यशाळा»
+- `osm_range` «नेमबाजी क्षेत्र» → «लष्करी गोळीबार क्षेत्र»
+- `osm_apartment` «सदनिका» → «हॉलिडे अपार्टमेंट»
+- `osm_chalet` «डोंगरी निवासस्थान» → «हॉलिडे कॉटेज»
+- `osm_covered_pavilion` «छत असलेला मंडप» → «खांबांवरील छत»
+- `osm_multi` «बहुउद्देशीय» → «बहुउद्देशीय क्रीडांगण»
+- `osm_turntable` «फिरता प्लॅटफॉर्म» → «इंजिन फिरवण्याची चकती»
+- `osm_educational_institution` «शैक्षणिक संस्था» → «शैक्षणिक संस्थेचे कार्यालय»
+- `osm_free_flying` «मुक्त उड्डाण» → «पॅराग्लायडिंग स्थळ»
+- `osm_vacant` «रिकामी मालमत्ता» → «रिकामे दुकान»
+- `osm_terminal` «टर्मिनल» → «विमानतळ टर्मिनल»
+- `osm_games` «गेम्सचे दुकान» → «बोर्ड गेमचे दुकान»
+- `osm_jeweller` «दागिन्यांचे दुकान» → «दागिने घडवण्याचे दुकान»
+- `osm_retail` «किरकोळ दुकान» → «दुकानांची इमारत»
+- `osm_music` «संगीत दुकान» → «संगीत सीडी दुकान»
+- `osm_art` «कला दुकान» → «कलाकृतींचे दुकान»

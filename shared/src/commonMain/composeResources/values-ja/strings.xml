@@ -339,7 +339,7 @@
     <string name="osm_merging_lane">合流車線</string>
     <string name="osm_office_building">オフィスビル</string>
     <string name="osm_school_building">校舎</string>
-    <string name="osm_covered_pavilion">屋根付きパビリオン</string>
+    <string name="osm_covered_pavilion">屋根付きスペース</string>
     <string name="osm_convenience_store">コンビニエンスストア</string>
     <string name="osm_building_entrance">建造物入口</string>
     <string name="osm_assembly_point">集合場所</string>
@@ -641,7 +641,7 @@
     <string name="osm_access_point">緊急通報ポイント</string>
     <string name="osm_life_ring">救命輪</string>
     <string name="osm_generic_info">一般情報</string>
-    <string name="osm_turntable">旋回台</string>
+    <string name="osm_turntable">転車台</string>
     <string name="osm_survey_point">測量点</string>
     <string name="osm_snow_net">雪よけネット</string>
     <string name="osm_silo">サイロ</string>
@@ -659,7 +659,7 @@
     <string name="osm_water_tank">貯水槽</string>
     <string name="osm_sty">豚小屋</string>
     <string name="osm_navigationaid">航空標識</string>
-    <string name="osm_terminal">ターミナル</string>
+    <string name="osm_terminal">空港ターミナル</string>
     <string name="osm_water_tap">水栓</string>
     <string name="osm_water_well">井戸</string>
     <string name="osm_petroleum_well">油井</string>
@@ -677,7 +677,7 @@
     <string name="osm_traffic_cones">カラーコーン</string>
     <string name="osm_firepit">焚き火場</string>
     <string name="osm_stone">立石</string>
-    <string name="osm_surveillance">監視</string>
+    <string name="osm_surveillance">監視カメラ</string>
     <string name="osm_monitoring_station">観測所</string>
     <string name="osm_wayside_shrine">道端の祠</string>
     <string name="osm_wayside_cross">道端の十字架</string>
@@ -719,7 +719,7 @@
     <string name="osm_sun_protection">日よけ用品店</string>
     <string name="osm_sculptor">彫刻工房</string>
     <string name="osm_metal_construction">金属加工工房</string>
-    <string name="osm_handicraft">手工芸店</string>
+    <string name="osm_handicraft">手工芸工房</string>
     <string name="osm_cowshed">牛舎</string>
     <string name="osm_cabin">キャビン</string>
     <string name="osm_barn">納屋</string>
@@ -742,12 +742,12 @@
     <string name="osm_running">ランニングコース</string>
     <string name="osm_glaziery">ガラス店</string>
     <string name="osm_garages">車庫</string>
-    <string name="osm_retail">小売店</string>
+    <string name="osm_retail">店舗ビル</string>
     <string name="osm_hotel">ホテル</string>
     <string name="osm_camp_site">キャンプ場</string>
     <string name="osm_rugby_league">ラグビー場</string>
     <string name="osm_roller_skating">ローラースケート場</string>
-    <string name="osm_multi">多目的施設</string>
+    <string name="osm_multi">多目的スポーツ施設</string>
     <string name="osm_ice_hockey">アイスホッケー場</string>
     <string name="osm_hapkido">ハプキドー道場</string>
     <string name="osm_croquet">クロッケー場</string>
@@ -762,7 +762,7 @@
     <string name="osm_funeral_directors">葬儀場</string>
     <string name="osm_dry_cleaning">クリーニング店</string>
     <string name="osm_copyshop">コピーショップ</string>
-    <string name="osm_chalet">シャレー</string>
+    <string name="osm_chalet">貸別荘</string>
     <string name="osm_apartment">民泊</string>
     <string name="osm_water_ski">ウォータースキー</string>
     <string name="osm_water_polo">水球場</string>
@@ -938,7 +938,7 @@
     <string name="osm_it">ITサービス</string>
     <string name="osm_foundation">慈善財団</string>
     <string name="osm_employment_agency">人材紹介会社</string>
-    <string name="osm_educational_institution">教育機関</string>
+    <string name="osm_educational_institution">教育機関事務所</string>
     <string name="osm_adoption_agency">養子縁組仲介機関</string>
     <string name="osm_miniature_golf">ミニゴルフ場</string>
     <string name="osm_building">建物</string>
@@ -950,7 +950,7 @@
     <string name="osm_plumber">配管工</string>
     <string name="osm_plasterer">左官</string>
     <string name="osm_painter">塗装業者</string>
-    <string name="osm_jeweller">宝飾店</string>
+    <string name="osm_jeweller">宝飾工房</string>
     <string name="osm_floorer">床施工業者</string>
     <string name="osm_distillery">蒸留所</string>
     <string name="osm_carpet_layer">カーペット施工業者</string>
@@ -989,7 +989,7 @@
     <string name="osm_bandy">バンディ競技場</string>
     <string name="osm_australian_football">オーストラリアンフットボール場</string>
     <string name="osm_9pin">9ピンボウリング場</string>
-    <string name="osm_vacant">空き物件</string>
+    <string name="osm_vacant">空き店舗</string>
     <string name="osm_lottery">宝くじ売り場</string>
     <string name="osm_trophy">トロフィー店</string>
     <string name="osm_music">CD・レコード店</string>
@@ -1074,7 +1074,7 @@
     <string name="osm_video_games">ゲームショップ</string>
     <string name="osm_model">模型店</string>
     <string name="osm_frame">額縁店</string>
-    <string name="osm_art">アートショップ</string>
+    <string name="osm_art">美術品店</string>
     <string name="osm_car_parts">自動車部品店</string>
     <string name="osm_radiotechnics">無線機器店</string>
     <string name="osm_bed">寝具店</string>
@@ -1094,7 +1094,7 @@
     <string name="osm_tax_advisor">税理士</string>
     <string name="osm_private_investigator">私立探偵</string>
     <string name="osm_government">官公署</string>
-    <string name="osm_forestry">林業</string>
+    <string name="osm_forestry">林業事務所</string>
     <string name="osm_estate_agent">不動産仲介業者</string>
     <string name="osm_spring">湧き水</string>
     <string name="osm_golf_course">ゴルフコース</string>
@@ -1115,7 +1115,7 @@
     <string name="osm_swingerclub">スウィンガークラブ</string>
     <string name="osm_doctors">診療所</string>
     <string name="osm_driving_school">自動車教習所</string>
-    <string name="osm_free_flying">無動力飛行</string>
+    <string name="osm_free_flying">パラグライダー場</string>
     <string name="osm_religion">宗教団体</string>
     <string name="osm_kiosk">売店</string>
     <string name="osm_residential">住宅地</string>
@@ -1315,7 +1315,7 @@
     <string name="osm_road_works">道路工事</string>
     <string name="osm_lock_gate">閘門</string>
     <string name="osm_sinkhole">陥没穴</string>
-    <string name="osm_range">射撃場</string>
+    <string name="osm_range">軍用射撃場</string>
     <string name="osm_ambulance_station">救急車基地</string>
     <string name="osm_spikes">車両侵入防止スパイク</string>
     <string name="osm_generic_hazard">危険箇所</string>

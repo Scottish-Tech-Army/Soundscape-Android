@@ -337,7 +337,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "The loanword alone means a record player, which the comment rules out.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_signal",
@@ -367,7 +367,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Only the abstract word \"surveillance\"; the feature is a camera.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_fireplace",
@@ -427,7 +427,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Only says \"multiple use\", with no hint that it is a sports ground or hall.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_apartment",
@@ -437,7 +437,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "In Telugu అపార్ట్‌మెంట్ is a whole block of flats, almost the same name as osm_apartments; this is one holiday flat.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_paddle_tennis",
@@ -507,7 +507,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "విద్యా సంస్థ means a school or college itself; the comment says it is the office.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_obstacle_course",
@@ -527,7 +527,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "ఖాళీ ఆస్తి is an unnatural \"empty asset\" and doesn't say that it is a shop; iD has ఖాళీ దుకాణం.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_energy",
@@ -587,7 +587,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Free flying\" is not understood and ఫ్రీ is heard as \"free of charge\"; osm_pitch_free_flying already has the clear name for the same thing.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_roundhouse",
@@ -777,7 +777,7 @@
     "severity": "low",
     "category": "tone",
     "reason": "The loanword is unknown to most Telugu listeners; it is a holiday cottage for rent.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_sailing",

@@ -3,7 +3,7 @@
     <string name="osm_water_tank">خزان مياه</string>
     <string name="osm_sty">حظيرة خنازير</string>
     <string name="osm_navigationaid">جهاز ملاحة جوية</string>
-    <string name="osm_terminal">مبنى الركاب</string>
+    <string name="osm_terminal">مبنى ركاب المطار</string>
     <string name="osm_water_tap">صنبور مياه</string>
     <string name="osm_water_well">بئر مياه</string>
     <string name="osm_petroleum_well">بئر نفط</string>
@@ -21,7 +21,7 @@
     <string name="osm_traffic_cones">مخاريط مرورية</string>
     <string name="osm_firepit">حفرة نار</string>
     <string name="osm_stone">حجر</string>
-    <string name="osm_surveillance">مراقبة</string>
+    <string name="osm_surveillance">كاميرا مراقبة</string>
     <string name="osm_monitoring_station">محطة رصد</string>
     <string name="osm_wayside_shrine">مزار على الطريق</string>
     <string name="osm_wayside_cross">صليب على الطريق</string>
@@ -63,7 +63,7 @@
     <string name="osm_sun_protection">ورشة مظلات وستائر</string>
     <string name="osm_sculptor">استوديو نحت</string>
     <string name="osm_metal_construction">ورشة إنشاءات معدنية</string>
-    <string name="osm_handicraft">متجر حرف يدوية</string>
+    <string name="osm_handicraft">ورشة حرف يدوية</string>
     <string name="osm_cowshed">حظيرة أبقار</string>
     <string name="osm_cabin">كوخ خشبي</string>
     <string name="osm_barn">مخزن مزرعة</string>
@@ -86,7 +86,7 @@
     <string name="osm_running">مضمار جري</string>
     <string name="osm_glaziery">متجر زجاج</string>
     <string name="osm_garages">مرائب سيارات</string>
-    <string name="osm_retail">متجر تجزئة</string>
+    <string name="osm_retail">مبنى متاجر</string>
     <string name="osm_hotel">فندق</string>
     <string name="osm_camp_site">موقع تخييم</string>
     <string name="osm_rugby_league">رجبي الدوري</string>
@@ -96,7 +96,7 @@
     <string name="osm_it">خدمات تقنية المعلومات</string>
     <string name="osm_foundation">مؤسسة خيرية</string>
     <string name="osm_employment_agency">مكتب توظيف</string>
-    <string name="osm_educational_institution">مؤسسة تعليمية</string>
+    <string name="osm_educational_institution">مكتب مؤسسة تعليمية</string>
     <string name="osm_adoption_agency">وكالة تبني</string>
     <string name="osm_miniature_golf">ملعب الغولف المصغر</string>
     <string name="osm_building">مبنى</string>
@@ -108,7 +108,7 @@
     <string name="osm_plumber">سباك</string>
     <string name="osm_plasterer">جصّاص</string>
     <string name="osm_painter">دهّان</string>
-    <string name="osm_jeweller">محل مجوهرات</string>
+    <string name="osm_jeweller">ورشة مجوهرات</string>
     <string name="osm_floorer">عامل أرضيات</string>
     <string name="osm_distillery">معمل تقطير</string>
     <string name="osm_carpet_layer">عامل تركيب السجاد</string>
@@ -142,16 +142,16 @@
     <string name="osm_gaelic_games">الألعاب الغيلية</string>
     <string name="osm_diving">منصة غطس</string>
     <string name="osm_darts">مكان لعبة السهام</string>
-    <string name="osm_climbing_adventure">مغامرات التسلق</string>
+    <string name="osm_climbing_adventure">متنزه مغامرات بالحبال</string>
     <string name="osm_basketball">ملعب كرة السلة</string>
     <string name="osm_bandy">ميدان الباندي</string>
     <string name="osm_australian_football">ملعب كرة القدم الأسترالية</string>
     <string name="osm_9pin">البولينغ بتسع قوارير</string>
-    <string name="osm_vacant">عقار شاغر</string>
+    <string name="osm_vacant">محل شاغر</string>
     <string name="osm_lottery">محل يانصيب</string>
     <string name="osm_trophy">محل جوائز</string>
-    <string name="osm_music">محل موسيقى</string>
-    <string name="osm_games">محل ألعاب</string>
+    <string name="osm_music">محل أسطوانات موسيقية</string>
+    <string name="osm_games">محل ألعاب الطاولة</string>
     <string name="osm_tyres">محل إطارات</string>
     <string name="osm_sports">محل رياضة</string>
     <string name="osm_outdoor">محل مستلزمات الأنشطة الخارجية</string>
@@ -181,7 +181,7 @@
     <string name="osm_hackerspace">مساحة هاكرز</string>
     <string name="osm_lifeguard_base">قاعدة الإنقاذ</string>
     <string name="osm_roller_skating">تزلج بعجلات</string>
-    <string name="osm_multi">متعدد الاستخدامات</string>
+    <string name="osm_multi">ملعب متعدد الاستخدامات</string>
     <string name="osm_ice_hockey">هوكي الجليد</string>
     <string name="osm_hapkido">هابكيدو</string>
     <string name="osm_croquet">الكروكيه</string>
@@ -197,7 +197,7 @@
     <string name="osm_dry_cleaning">تنظيف جاف</string>
     <string name="osm_copyshop">محل نسخ وتصوير</string>
     <string name="osm_chalet">شاليه</string>
-    <string name="osm_apartment">شقة</string>
+    <string name="osm_apartment">شقة سياحية</string>
     <string name="osm_water_ski">تزلج على الماء</string>
     <string name="osm_water_polo">كرة الماء</string>
     <string name="osm_table_soccer">كرة القدم على الطاولة</string>
@@ -262,7 +262,7 @@
     <string name="osm_video_games">محل ألعاب فيديو</string>
     <string name="osm_model">محل نماذج مصغرة</string>
     <string name="osm_frame">محل تأطير</string>
-    <string name="osm_art">محل فنون</string>
+    <string name="osm_art">محل أعمال فنية</string>
     <string name="osm_car_parts">محل قطع غيار سيارات</string>
     <string name="osm_radiotechnics">محل معدات لاسلكية</string>
     <string name="osm_bed">محل أسرّة</string>
@@ -333,7 +333,7 @@
     <string name="osm_swingerclub">نادي تبادل الأزواج</string>
     <string name="osm_doctors">عيادة أطباء</string>
     <string name="osm_driving_school">مدرسة تعليم القيادة</string>
-    <string name="osm_free_flying">طيران حر</string>
+    <string name="osm_free_flying">موقع الطيران الشراعي</string>
     <string name="osm_religion">منظمة دينية</string>
     <string name="osm_kiosk">كشك</string>
     <string name="osm_residential">منطقة سكنية</string>
@@ -994,7 +994,7 @@
     <string name="osm_road_works">أعمال طرق</string>
     <string name="osm_lock_gate">بوابة هويس</string>
     <string name="osm_sinkhole">حفرة انهيار أرضي</string>
-    <string name="osm_range">ميدان رماية</string>
+    <string name="osm_range">ميدان رماية عسكري</string>
     <string name="osm_ambulance_station">محطة إسعاف</string>
     <string name="osm_spikes">مسامير حادة</string>
     <string name="osm_generic_hazard">خطر عام</string>
@@ -1137,7 +1137,7 @@
     <string name="trademark_disclaimer">جميع أسماء المنتجات والشركات والشعارات الخاصة بأطراف ثالثة هي علامات تجارية أو علامات تجارية مسجلة وتظل ملكًا لأصحابها.</string>
     <string name="osm_office_building">مبنى مكاتب</string>
     <string name="osm_school_building">مبنى مدرسة</string>
-    <string name="osm_covered_pavilion">جناح مغطى</string>
+    <string name="osm_covered_pavilion">مظلة كبيرة</string>
     <string name="osm_convenience_store">متجر صغير</string>
     <string name="osm_building_entrance">مدخل المبنى</string>
     <string name="osm_restroom">دورة مياه</string>
@@ -1270,7 +1270,7 @@
     <string name="osm_access_point">نقطة وصول للطوارئ</string>
     <string name="osm_life_ring">طوق نجاة</string>
     <string name="osm_generic_info">معلومات عامة</string>
-    <string name="osm_turntable">منصة دوارة</string>
+    <string name="osm_turntable">منصة تدوير القاطرات</string>
     <string name="osm_survey_point">نقطة مساحية</string>
     <string name="osm_snow_net">شبكة ثلج</string>
     <string name="osm_silo">صومعة</string>

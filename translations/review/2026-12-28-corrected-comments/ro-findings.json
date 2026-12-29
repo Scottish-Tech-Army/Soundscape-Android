@@ -167,7 +167,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Pavilion» suggests an enclosed building; this is a roof on posts, such as a canopy over a market or forecourt.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_recycling_bin",
@@ -297,7 +297,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Supraveghere» names the activity; the feature is a surveillance camera.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_fireplace",
@@ -327,7 +327,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "The comment describes a workshop where things are made by hand, not a shop.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_9pin",
@@ -377,7 +377,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Instituție de învățământ» is a school or university, but the comment says it is an organisation's office, not a school.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_jeweller",
@@ -387,7 +387,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Bijuterie» is a piece of jewellery or a jewellery shop; this is a workshop that makes and repairs jewellery.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_apartments",
@@ -407,7 +407,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Spațiu liber» is heard as open or free space; this is an empty, closed shop.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_climbing_adventure",
@@ -417,7 +417,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Aventură de escaladă» is a word-for-word copy that names no place; the everyday name is «parc de aventură».",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_energy",
@@ -487,7 +487,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Silvicultură» names the field of work; this is a forestry office.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_airfield",

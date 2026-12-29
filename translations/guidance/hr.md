@@ -174,3 +174,23 @@ Not changed: «preko» in the `_via` strings has the wrong case with the app's o
 - `osm_apartment` «Stan» → «Apartman». "Stan" is a private home; the corrected comment describes a holiday let, which is exactly what "apartman" means in Croatian.
 - `osm_swing_gate` «Vrata na otvaranje» → «Zakretna rampa». "Vrata na otvaranje" means a door that opens, but this is a bar across the road that turns sideways.
 - `osm_horse_stile` «Prijelaz za konje» → «Niska prepreka na stazi za konje». "Prijelaz za konje" is a road crossing for horses, which the comment rules out; it is a low barrier to step over.
+
+**2026-12-29 — 20 more map names whose English was vague, no speaker involved.** The English now says what each feature is. `osm_free_flying` has the name of `osm_pitch_free_flying`, the same places. All `unconfirmed`.
+- `osm_surveillance` «Videonadzor» → «Nadzorna kamera»
+- `osm_handicraft` «Trgovina ručnim radovima» → «Radionica rukotvorina»
+- `osm_range` «Streljana» → «Vojno strelište»
+- `osm_chalet` «Planinska kućica» → «Kuća za odmor»
+- `osm_covered_pavilion` «Natkriveni paviljon» → «Natkriveni prostor»
+- `osm_multi` «Višenamjensko» → «Višenamjenski sportski prostor»
+- `osm_turntable` «Okretna platforma» → «Željeznička okretnica»
+- `osm_forestry` «Šumarstvo» → «Šumarija»
+- `osm_climbing_adventure` «Pustolovno penjanje» → «Adrenalinski park»
+- `osm_educational_institution` «Obrazovna ustanova» → «Ured obrazovne ustanove»
+- `osm_free_flying` «Slobodno letenje» → «Mjesto za paragliding»
+- `osm_vacant` «Prazan prostor» → «Prazan poslovni prostor»
+- `osm_terminal` «Terminal» → «Terminal zračne luke»
+- `osm_games` «Trgovina igrama» → «Trgovina društvenim igrama»
+- `osm_jeweller` «Zlatarnica» → «Zlatarska radionica»
+- `osm_retail` «Prodavaonica» → «Zgrada s trgovinama»
+- `osm_music` «Trgovina glazbom» → «Prodavaonica ploča i CD-ova»
+- `osm_beacon` «Signalna oznaka» → «Pomorska signalna oznaka»

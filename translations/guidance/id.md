@@ -123,3 +123,24 @@ Words made consistent: to call out «memberitahukan» (not «mengumumkan»), hom
 
 **2026-12-29 — serious faults from the review against the corrected English comments, no speaker involved.** All `unconfirmed`.
 - `osm_sally_port` «Pintu Keluar Benteng» → «Gerbang Keamanan». The current text says "fortress exit", but this is a secure, controlled entrance, often to a prison.
+
+**2026-12-29 — 20 more map names whose English was vague, no speaker involved.** The English now says what each feature is. `osm_free_flying` has the name of `osm_pitch_free_flying`, the same places. All `unconfirmed`.
+- `osm_surveillance` «Pengawasan» → «Kamera CCTV»
+- `osm_handicraft` «Toko Kerajinan Tangan» → «Bengkel Kerajinan Tangan»
+- `osm_range` «Lapangan Tembak» → «Lapangan Tembak Militer»
+- `osm_apartment` «Apartemen» → «Apartemen Liburan»
+- `osm_chalet` «Chalet» → «Vila»
+- `osm_covered_pavilion` «Paviliun Beratap» → «Kanopi»
+- `osm_multi` «Multiguna» → «Arena Olahraga Serbaguna»
+- `osm_turntable` «Meja Putar» → «Meja Putar Lokomotif»
+- `osm_forestry` «Kehutanan» → «Kantor Kehutanan»
+- `osm_climbing_adventure` «Taman Petualangan Panjat» → «Taman Petualangan Tali»
+- `osm_educational_institution` «Institusi Pendidikan» → «Kantor Lembaga Pendidikan»
+- `osm_free_flying` «Terbang Bebas» → «Lokasi Paralayang»
+- `osm_vacant` «Properti Kosong» → «Toko Kosong»
+- `osm_terminal` «Terminal» → «Terminal Bandara»
+- `osm_games` «Toko Permainan» → «Toko Permainan Papan»
+- `osm_jeweller` «Toko Perhiasan» → «Bengkel Perhiasan»
+- `osm_retail` «Toko Ritel» → «Gedung Pertokoan»
+- `osm_music` «Toko Musik» → «Toko Kaset dan CD»
+- `osm_art` «Toko Seni» → «Toko Karya Seni»

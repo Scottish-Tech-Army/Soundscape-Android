@@ -379,7 +379,7 @@ Prosimo, da nam še naprej sporočate vse težave, ne glede na to, kako majhne s
     <string name="trademark_disclaimer">Vsa imena izdelkov, podjetij in logotipi tretjih oseb so blagovne znamke ali registrirane blagovne znamke in ostajajo v lasti svojih lastnikov.</string>
     <string name="osm_office_building">Poslovna stavba</string>
     <string name="osm_school_building">Šolska stavba</string>
-    <string name="osm_covered_pavilion">Pokrit paviljon</string>
+    <string name="osm_covered_pavilion">Nadstrešek</string>
     <string name="osm_convenience_store">Trgovina z mešanim blagom</string>
     <string name="osm_building_entrance">Vhod v stavbo</string>
     <string name="osm_restroom">Javno stranišče</string>
@@ -512,7 +512,7 @@ Prosimo, da nam še naprej sporočate vse težave, ne glede na to, kako majhne s
     <string name="osm_access_point">Reševalna točka</string>
     <string name="osm_life_ring">Reševalni obroč</string>
     <string name="osm_generic_info">Splošne informacije</string>
-    <string name="osm_turntable">Obračalna plošča</string>
+    <string name="osm_turntable">Železniška obračalna plošča</string>
     <string name="osm_survey_point">Geodetska točka</string>
     <string name="osm_snow_net">Mreža proti snegu</string>
     <string name="osm_silo">Silos</string>
@@ -530,7 +530,7 @@ Prosimo, da nam še naprej sporočate vse težave, ne glede na to, kako majhne s
     <string name="osm_water_tank">Vodni rezervoar</string>
     <string name="osm_sty">Svinjak</string>
     <string name="osm_navigationaid">Navigacijska naprava za letala</string>
-    <string name="osm_terminal">Terminal</string>
+    <string name="osm_terminal">Letališki terminal</string>
     <string name="osm_water_tap">Pipa za vodo</string>
     <string name="osm_water_well">Vodnjak</string>
     <string name="osm_petroleum_well">Naftna vrtina</string>
@@ -548,7 +548,7 @@ Prosimo, da nam še naprej sporočate vse težave, ne glede na to, kako majhne s
     <string name="osm_traffic_cones">Prometni stožci</string>
     <string name="osm_firepit">Kurišče</string>
     <string name="osm_stone">Kamen</string>
-    <string name="osm_surveillance">Videonadzor</string>
+    <string name="osm_surveillance">Nadzorna kamera</string>
     <string name="osm_monitoring_station">Merilna postaja</string>
     <string name="osm_wayside_shrine">Obcestna kapelica</string>
     <string name="osm_wayside_cross">Obcestni križ</string>
@@ -590,7 +590,7 @@ Prosimo, da nam še naprej sporočate vse težave, ne glede na to, kako majhne s
     <string name="osm_sun_protection">Izdelava senčil</string>
     <string name="osm_sculptor">Kiparski atelje</string>
     <string name="osm_metal_construction">Kovinarska delavnica</string>
-    <string name="osm_handicraft">Trgovina z ročnimi izdelki</string>
+    <string name="osm_handicraft">Rokodelska delavnica</string>
     <string name="osm_cowshed">Hlev za govedo</string>
     <string name="osm_cabin">Počitniška hišica</string>
     <string name="osm_barn">Skedenj</string>
@@ -613,12 +613,12 @@ Prosimo, da nam še naprej sporočate vse težave, ne glede na to, kako majhne s
     <string name="osm_running">Tekaška steza</string>
     <string name="osm_glaziery">Steklarstvo</string>
     <string name="osm_garages">Garaže</string>
-    <string name="osm_retail">Trgovina na drobno</string>
+    <string name="osm_retail">Trgovska stavba</string>
     <string name="osm_hotel">Hotel</string>
     <string name="osm_camp_site">Kamp</string>
     <string name="osm_rugby_league">Ragbi liga</string>
     <string name="osm_roller_skating">Kotalkanje</string>
-    <string name="osm_multi">Večnamensko</string>
+    <string name="osm_multi">Večnamenski športni prostor</string>
     <string name="osm_ice_hockey">Hokej na ledu</string>
     <string name="osm_hapkido">Hapkido</string>
     <string name="osm_croquet">Kroket</string>
@@ -633,7 +633,7 @@ Prosimo, da nam še naprej sporočate vse težave, ne glede na to, kako majhne s
     <string name="osm_funeral_directors">Pogrebno podjetje</string>
     <string name="osm_dry_cleaning">Kemična čistilnica</string>
     <string name="osm_copyshop">Kopirnica</string>
-    <string name="osm_chalet">Brunarica</string>
+    <string name="osm_chalet">Počitniška hiša</string>
     <string name="osm_apartment">Apartma</string>
     <string name="osm_water_ski">Vodno smučanje</string>
     <string name="osm_water_polo">Vaterpolo</string>
@@ -809,7 +809,7 @@ Prosimo, da nam še naprej sporočate vse težave, ne glede na to, kako majhne s
     <string name="osm_it">IT storitve</string>
     <string name="osm_foundation">Dobrodelna fundacija</string>
     <string name="osm_employment_agency">Zaposlitvena agencija</string>
-    <string name="osm_educational_institution">Izobraževalna ustanova</string>
+    <string name="osm_educational_institution">Pisarna izobraževalne organizacije</string>
     <string name="osm_adoption_agency">Posvojitvena agencija</string>
     <string name="osm_miniature_golf">Mini golf</string>
     <string name="osm_building">Stavba</string>
@@ -855,16 +855,16 @@ Prosimo, da nam še naprej sporočate vse težave, ne glede na to, kako majhne s
     <string name="osm_gaelic_games">Galske igre</string>
     <string name="osm_diving">Skoki v vodo</string>
     <string name="osm_darts">Pikado</string>
-    <string name="osm_climbing_adventure">Pustolovsko plezanje</string>
+    <string name="osm_climbing_adventure">Pustolovski park</string>
     <string name="osm_basketball">Košarka</string>
     <string name="osm_bandy">Bandy</string>
     <string name="osm_australian_football">Avstralski nogomet</string>
     <string name="osm_9pin">Kegljanje (9 kegljev)</string>
-    <string name="osm_vacant">Prazna nepremičnina</string>
+    <string name="osm_vacant">Prazna trgovina</string>
     <string name="osm_lottery">Loterijska prodajalna</string>
     <string name="osm_trophy">Trgovina s pokali</string>
-    <string name="osm_music">Glasbena trgovina</string>
-    <string name="osm_games">Trgovina z igrami</string>
+    <string name="osm_music">Trgovina s ploščami</string>
+    <string name="osm_games">Trgovina z družabnimi igrami</string>
     <string name="osm_tyres">Trgovina s pnevmatikami</string>
     <string name="osm_sports">Športna trgovina</string>
     <string name="osm_outdoor">Trgovina z opremo za aktivnosti na prostem</string>
@@ -945,7 +945,7 @@ Prosimo, da nam še naprej sporočate vse težave, ne glede na to, kako majhne s
     <string name="osm_video_games">Trgovina z video igrami</string>
     <string name="osm_model">Trgovina z maketami</string>
     <string name="osm_frame">Trgovina z okvirji</string>
-    <string name="osm_art">Umetniška trgovina</string>
+    <string name="osm_art">Trgovina z umetninami</string>
     <string name="osm_car_parts">Trgovina z avtodeli</string>
     <string name="osm_radiotechnics">Trgovina z radijsko opremo</string>
     <string name="osm_bed">Trgovina s posteljami</string>
@@ -965,7 +965,7 @@ Prosimo, da nam še naprej sporočate vse težave, ne glede na to, kako majhne s
     <string name="osm_tax_advisor">Davčni svetovalec</string>
     <string name="osm_private_investigator">Zasebni detektiv</string>
     <string name="osm_government">Vladna ustanova</string>
-    <string name="osm_forestry">Gozdarstvo</string>
+    <string name="osm_forestry">Gozdarska pisarna</string>
     <string name="osm_estate_agent">Nepremičninski agent</string>
     <string name="osm_spring">Izvir</string>
     <string name="osm_golf_course">Igrišče za golf</string>
@@ -986,7 +986,7 @@ Prosimo, da nam še naprej sporočate vse težave, ne glede na to, kako majhne s
     <string name="osm_swingerclub">Swinger klub</string>
     <string name="osm_doctors">Zdravstvena ordinacija</string>
     <string name="osm_driving_school">Avtošola</string>
-    <string name="osm_free_flying">Prosto letenje</string>
+    <string name="osm_free_flying">Vzletišče za jadralna padala</string>
     <string name="osm_religion">Verska organizacija</string>
     <string name="osm_kiosk">Kiosk</string>
     <string name="osm_residential">Stanovanjsko območje</string>
@@ -1195,7 +1195,7 @@ Prosimo, da nam še naprej sporočate vse težave, ne glede na to, kako majhne s
     <string name="osm_road_works">Cestna dela</string>
     <string name="osm_lock_gate">Zapornica</string>
     <string name="osm_sinkhole">Vrtača</string>
-    <string name="osm_range">Strelišče</string>
+    <string name="osm_range">Vojaško strelišče</string>
     <string name="osm_ambulance_station">Postaja reševalnih vozil</string>
     <string name="osm_spikes">Zaporne konice</string>
     <string name="osm_generic_hazard">Splošna nevarnost</string>

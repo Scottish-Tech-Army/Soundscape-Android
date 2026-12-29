@@ -136,3 +136,24 @@ Also changed: `osm_running` «پیست دویدن» («مسیر» is the Routes 
 - `osm_block` «بلوک» → «بلوک بتنی». Heard alone, the word means a block of flats, which the comment rules out; 'concrete block' names the obstacle.
 - `osm_kitchen` «فروشگاه لوازم آشپزخانه» → «فروشگاه کابینت آشپزخانه». Means a shop for kitchen utensils; this one plans and sells fitted kitchens.
 - `osm_horse_stile` «گذرگاه مخصوص اسب» → «مانع کوتاه با امکان عبور اسب». Says 'crossing for horses', which the comment rules out; it is a low barrier that must be stepped over.
+
+**2026-12-29 — 20 more map names whose English was vague, no speaker involved.** The English now says what each feature is. `osm_free_flying` has the name of `osm_pitch_free_flying`, the same places. All `unconfirmed`.
+- `osm_surveillance` «سیستم نظارتی» → «دوربین مداربسته»
+- `osm_handicraft` «فروشگاه صنایع دستی» → «کارگاه صنایع دستی»
+- `osm_range` «میدان تیراندازی» → «میدان تیر نظامی»
+- `osm_apartment` «آپارتمان» → «آپارتمان گردشگری»
+- `osm_chalet` «کلبهٔ کوهستانی» → «ویلای اجاره‌ای»
+- `osm_covered_pavilion` «آلاچیق سرپوشیده» → «سایبان»
+- `osm_multi` «مجموعهٔ چندمنظوره» → «مجموعهٔ ورزشی چندمنظوره»
+- `osm_turntable` «صفحه گردان» → «صفحهٔ گردان لوکوموتیو»
+- `osm_forestry` «جنگلداری» → «ادارهٔ جنگلداری»
+- `osm_climbing_adventure` «مجموعهٔ صعود ماجراجویانه» → «پارک ماجراجویی»
+- `osm_educational_institution` «مؤسسه آموزشی» → «دفتر مؤسسهٔ آموزشی»
+- `osm_free_flying` «پرواز آزاد» → «محل پاراگلایدر»
+- `osm_vacant` «ملک خالی» → «مغازهٔ خالی»
+- `osm_terminal` «پایانه» → «پایانهٔ فرودگاه»
+- `osm_games` «فروشگاه بازی» → «فروشگاه بازی‌های رومیزی»
+- `osm_jeweller` «جواهرفروشی» → «جواهرسازی»
+- `osm_retail` «فروشگاه خرده‌فروشی» → «ساختمان فروشگاهی»
+- `osm_music` «فروشگاه موسیقی» → «فروشگاه آلبوم موسیقی»
+- `osm_beacon` «چراغ نشانگر» → «چراغ راهنمای کشتی‌ها»

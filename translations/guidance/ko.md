@@ -130,3 +130,20 @@ Words made consistent: service road «서비스 도로», details «세부 정�
 - `osm_games` «게임 판매점» → «보드게임 판매점». «게임 판매점» is heard as a video game shop, which is a separate feature; this one sells board and card games.
 - `osm_art` «미술용품점» → «미술품 판매점». «미술용품점» sells art supplies; this shop sells works of art.
 - `osm_swing_gate` «여닫이문» → «여닫이 차단봉». «여닫이문» is an ordinary hinged door; this is a bar or pole across a road that swings sideways for vehicles.
+
+**2026-12-29 — 20 more map names whose English was vague, no speaker involved.** The English now says what each feature is. `osm_free_flying` has the name of `osm_pitch_free_flying`, the same places. All `unconfirmed`.
+- `osm_handicraft` «수공예품점» → «수공예 공방»
+- `osm_range` «사격장» → «군 사격장»
+- `osm_apartment` «아파트 세대» → «숙박용 아파트»
+- `osm_chalet` «샬레» → «독채 펜션»
+- `osm_covered_pavilion` «지붕이 있는 정자» → «지붕 구조물»
+- `osm_multi` «다목적 시설» → «다목적 체육 시설»
+- `osm_turntable` «회전대» → «기관차 회전대»
+- `osm_forestry` «임업» → «산림 관리 사무소»
+- `osm_climbing_adventure` «클라이밍 어드벤처» → «로프 체험 시설»
+- `osm_educational_institution` «교육기관» → «교육기관 사무소»
+- `osm_free_flying` «활공장» → «패러글라이딩장»
+- `osm_vacant` «공실 건물» → «빈 점포»
+- `osm_terminal` «터미널» → «공항 터미널»
+- `osm_jeweller` «보석상» → «귀금속 세공소»
+- `osm_retail` «소매점» → «상가 건물»

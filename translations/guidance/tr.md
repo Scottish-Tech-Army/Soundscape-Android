@@ -194,3 +194,24 @@ Not changed: «5. Kavşak» is still a question on the sheet, but the blind read
 - `osm_social_facility` «Sosyal Tesis» → «Sosyal Hizmet Merkezi». In Turkish a 'sosyal tesis' is a leisure facility or restaurant run by a council or institution, not a provider of social services.
 - `osm_vacant` «Boş Alan» → «Boş Dükkan». It means 'empty area' or 'open space', not a shop that is empty and closed.
 - `osm_reservoir` «Rezervuar» → «Baraj Gölü». In everyday Turkish 'rezervuar' is a toilet cistern.
+
+**2026-12-29 — 20 more map names whose English was vague, no speaker involved.** The English now says what each feature is. `osm_free_flying` has the name of `osm_pitch_free_flying`, the same places. All `unconfirmed`.
+- `osm_surveillance` «Gözetleme» → «Güvenlik Kamerası»
+- `osm_handicraft` «El Sanatları Dükkanı» → «El Sanatları Atölyesi»
+- `osm_range` «Atış Poligonu» → «Askeri Atış Poligonu»
+- `osm_apartment` «Daire» → «Tatil Dairesi»
+- `osm_chalet` «Dağ Evi» → «Tatil Evi»
+- `osm_covered_pavilion` «Üstü Kapalı Çardak» → «Sundurma»
+- `osm_multi` «Çok Amaçlı Alan» → «Çok Amaçlı Spor Alanı»
+- `osm_turntable` «Döner Platform» → «Lokomotif Döner Platformu»
+- `osm_forestry` «Ormancılık» → «Ormancılık Ofisi»
+- `osm_climbing_adventure` «Macera Tırmanışı» → «Macera Parkı»
+- `osm_educational_institution` «Eğitim Kurumu» → «Eğitim Kurumu Ofisi»
+- `osm_free_flying` «Serbest Uçuş Alanı» → «Yamaç Paraşütü Alanı»
+- `osm_terminal` «Terminal» → «Havalimanı Terminali»
+- `osm_games` «Oyun Dükkanı» → «Kutu Oyunu Dükkanı»
+- `osm_jeweller` «Kuyumcu» → «Kuyumcu Atölyesi»
+- `osm_retail` «Perakende Dükkanı» → «Mağaza Binası»
+- `osm_music` «Müzik Dükkanı» → «Plak ve CD Dükkanı»
+- `osm_beacon` «İşaret Feneri» → «Deniz İşaret Feneri»
+- `osm_art` «Sanat Dükkanı» → «Sanat Eserleri Dükkanı»

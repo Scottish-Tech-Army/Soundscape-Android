@@ -185,3 +185,19 @@ Not changed: «do» with the app's own place words («do Poštová schránka»),
 - `osm_swing_gate` «Otváracia bránka» → «Otočná závora». 'Otváracia bránka' is a small gate for people; this is a bar that turns sideways to let vehicles through.
 - `osm_hampshire_gate` «Hampshirská bránka» → «Drôtená bránka». 'Hampshirská bránka' means nothing to a Slovak listener; this is an unhookable piece of wire fence.
 - `osm_kent_carriage_gap` «Kentská medzera» → «Stĺpiky proti autám». 'Kentská medzera' ('Kentish gap') means nothing to a Slovak listener; it is a row of posts that stops cars.
+
+**2026-12-29 — 20 more map names whose English was vague, no speaker involved.** The English now says what each feature is. `osm_free_flying` has the name of `osm_pitch_free_flying`, the same places. All `unconfirmed`.
+- `osm_surveillance` «Monitorovacie zariadenie» → «Bezpečnostná kamera»
+- `osm_handicraft` «Obchod s remeselníckymi výrobkami» → «Remeselná dielňa»
+- `osm_range` «Strelnica» → «Vojenská strelnica»
+- `osm_apartment` «Byt» → «Apartmán»
+- `osm_covered_pavilion` «Krytý altánok» → «Zastrešená plocha»
+- `osm_turntable` «Točňa» → «Železničná točňa»
+- `osm_forestry` «Lesníctvo» → «Lesná správa»
+- `osm_climbing_adventure` «Lezecký park» → «Lanový park»
+- `osm_educational_institution` «Vzdelávacia inštitúcia» → «Kancelária vzdelávacej organizácie»
+- `osm_free_flying` «Bezmotorové lietanie» → «Miesto na paragliding»
+- `osm_vacant` «Neobsadené priestory» → «Prázdny obchod»
+- `osm_games` «Obchod s hrami» → «Obchod so spoločenskými hrami»
+- `osm_jeweller` «Klenotníctvo» → «Zlatnícka dielňa»
+- `osm_retail` «Maloobchodná predajňa» → «Budova s obchodmi»

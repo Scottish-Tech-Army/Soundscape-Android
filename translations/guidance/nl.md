@@ -177,3 +177,22 @@ Also changed: `relative_left_right_direction_ahead_left`, `relative_left_right_d
 - `osm_signal` «Signaal» → «Spoorwegsein»
 - `osm_energy` «Energiebedrijf» → «Winkel voor energieapparatuur»
 - `osm_beach_resort` «Strandresort» → «Strandbad»
+
+**2026-12-29 — 20 more map names whose English was vague, no speaker involved.** The English now says what each feature is. `osm_free_flying` has the name of `osm_pitch_free_flying`, the same places. All `unconfirmed`.
+- `osm_surveillance` «Bewaking» → «Bewakingscamera»
+- `osm_handicraft` «Ambachtelijke winkel» → «Ambachtelijke werkplaats»
+- `osm_range` «Schietterrein» → «Militair schietterrein»
+- `osm_apartment` «Appartement» → «Vakantieappartement»
+- `osm_chalet` «Chalet» → «Vakantiehuisje»
+- `osm_covered_pavilion` «Overdekt paviljoen» → «Overkapping»
+- `osm_turntable` «Draaischijf» → «Locomotiefdraaischijf»
+- `osm_forestry` «Bosbeheer» → «Bosbeheerkantoor»
+- `osm_educational_institution` «Onderwijsinstelling» → «Kantoor van onderwijsorganisatie»
+- `osm_free_flying` «Vrij vliegen» → «Paraglidinglocatie»
+- `osm_vacant` «Leegstaand pand» → «Leegstaande winkel»
+- `osm_terminal` «Terminal» → «Luchthaventerminal»
+- `osm_games` «Spellenwinkel» → «Bordspellenwinkel»
+- `osm_jeweller` «Juwelier» → «Goudsmederij»
+- `osm_retail` «Winkel» → «Winkelgebouw»
+- `osm_music` «Muziekwinkel» → «Platenwinkel»
+- `osm_art` «Kunstwinkel» → «Kunsthandel»

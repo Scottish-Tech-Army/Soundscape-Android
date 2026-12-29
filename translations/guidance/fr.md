@@ -480,3 +480,24 @@ Left for a person: `terms_of_use_message` lacks the English emphasis (asterisks)
 - `osm_signal` «Signal» → «Signal ferroviaire»
 - `osm_energy` «Fournisseur d'énergie» → «Magasin d'équipements énergétiques»
 - `osm_beach_resort` «Station balnéaire» → «Plage aménagée»
+
+**2026-12-29 — 20 more map names whose English was vague, no speaker involved.** The English now says what each feature is. `osm_free_flying` has the name of `osm_pitch_free_flying`, the same places. All `unconfirmed`.
+- `osm_surveillance` «Surveillance» → «Caméra de surveillance»
+- `osm_handicraft` «Boutique d'artisanat» → «Atelier d'artisanat»
+- `osm_range` «Champ de tir» → «Champ de tir militaire»
+- `osm_apartment` «Appartement» → «Appartement de vacances»
+- `osm_chalet` «Chalet» → «Maison de vacances»
+- `osm_covered_pavilion` «Pavillon couvert» → «Auvent»
+- `osm_multi` «Installation polyvalente» → «Installation multisports»
+- `osm_turntable` «Plaque tournante» → «Plaque tournante ferroviaire»
+- `osm_forestry` «Exploitation forestière» → «Bureau forestier»
+- `osm_educational_institution` «Établissement d'enseignement» → «Bureau d'un organisme d'enseignement»
+- `osm_free_flying` «Vol libre» → «Site de parapente»
+- `osm_vacant` «Local inoccupé» → «Local commercial vacant»
+- `osm_terminal` «Terminal» → «Terminal d'aéroport»
+- `osm_games` «Magasin de jeux» → «Magasin de jeux de société»
+- `osm_jeweller` «Bijouterie» → «Atelier de bijouterie»
+- `osm_retail` «Commerce de détail» → «Bâtiment de commerces»
+- `osm_music` «Magasin de musique» → «Disquaire»
+- `osm_beacon` «Balise» → «Balise maritime»
+- `osm_art` «Boutique d'art» → «Marchand d'art»

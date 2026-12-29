@@ -107,7 +107,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Paviliun\" is usually an annexe or a separate hospital or house building, not an open roof on posts.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_transit",
@@ -127,7 +127,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Meja Putar\" alone is heard as a revolving table or a record turntable; it needs the locomotive.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_signal",
@@ -147,7 +147,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Terminal\" alone normally means a bus terminal in Indonesia; this is an airport terminal building.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_surveillance",
@@ -157,7 +157,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Pengawasan\" is the abstract \"supervision\"; the feature is a surveillance camera.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_fireplace",
@@ -177,7 +177,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Multiguna\" alone is a bare adjective with nothing to say it is a sports venue.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_window_blind",
@@ -247,7 +247,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Kehutanan\" alone is the field of forestry; the feature is an office.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_sailmaker",
@@ -267,7 +267,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Terbang Bebas\" (\"flying freely\") doesn't tell a listener that this is a paragliding site; osm_pitch_free_flying already uses the suggested name for the same sport.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_food",
@@ -297,7 +297,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "This is a military firing range but has the same name as the sport shooting range osm_pitch_shooting.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_training_area",
@@ -367,7 +367,7 @@
     "severity": "low",
     "category": "terminology",
     "reason": "\"Chalet\" is copied from the English; the everyday word for a rented holiday cottage is \"vila\".",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_works",

@@ -67,7 +67,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Says a shop and shares its name with osm_craft; the feature is a workshop where things are made by hand.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_table_soccer",
@@ -227,7 +227,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Pavilhão» suggests a large hall or exhibition building, not a roof on posts with open sides.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_access_point",
@@ -267,7 +267,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Terminal» alone is normally heard as a bus terminal in Brazil; this is an airport building.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_shed",
@@ -287,7 +287,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Vigilância» alone suggests security guards or an abstract activity; the feature is a camera.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_gallows",
@@ -307,7 +307,7 @@
     "severity": "low",
     "category": "tone",
     "reason": "«Loja de varejo» is a copy of the English and names one shop; the feature is a building containing shops.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_multi",
@@ -317,7 +317,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Uso múltiplo» heard alone doesn't say that this is a place for sport.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_apartment",
@@ -327,7 +327,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Differs from osm_apartments «Apartamentos» only by a final s, and doesn't say that it is a holiday rental.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_sailing",
@@ -357,7 +357,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "CROSS-LANGUAGE: heard as a school or college itself, which the comment rules out; the feature is the organisation's office.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_range",
@@ -367,7 +367,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Same name as osm_shooting, a sports shooting range; this one is military.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_climbing_adventure",
@@ -377,7 +377,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Suggests climbing walls; rope walks between trees or poles are called «arvorismo» in Brazil.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_music",
@@ -387,7 +387,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "In Brazil «loja de música» commonly means an instrument shop, which is another string; this one sells records and CDs.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_games",
@@ -397,7 +397,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Loja de jogos» is commonly understood as a video game shop, which is another string; this one sells board and card games.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_second_hand",
@@ -427,7 +427,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Adds art materials, which this shop does not sell; it sells works of art.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_bed",
@@ -477,7 +477,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Heard alone, «baliza» usually suggests parallel parking or a goal in Brazil; this one guides ships.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_wreck",

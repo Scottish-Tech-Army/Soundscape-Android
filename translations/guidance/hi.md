@@ -166,3 +166,24 @@ Not changed: `directions_ahead_road…` is still a question on the sheet, but th
 - `osm_pier` «घाट» → «जेटी». «घाट» is a flight of steps down to a river, not a walkway on supports out over the water.
 - `osm_stile` «स्टाइल» → «बाड़ पार करने की सीढ़ी». «स्टाइल» is heard as the word style and says nothing about steps over a fence.
 - `osm_horse_stile` «हॉर्स स्टाइल» → «घोड़ों के लिए नीचा अवरोध». Heard as horse style; it is a low barrier that horses and walkers step over.
+
+**2026-12-29 — 20 more map names whose English was vague, no speaker involved.** The English now says what each feature is. `osm_free_flying` has the name of `osm_pitch_free_flying`, the same places. All `unconfirmed`.
+- `osm_surveillance` «निगरानी» → «सीसीटीवी कैमरा»
+- `osm_handicraft` «हस्तशिल्प की दुकान» → «हस्तशिल्प कार्यशाला»
+- `osm_range` «फायरिंग रेंज» → «सैन्य फायरिंग रेंज»
+- `osm_apartment` «अपार्टमेंट» → «हॉलिडे अपार्टमेंट»
+- `osm_chalet` «शैले» → «हॉलिडे कॉटेज»
+- `osm_covered_pavilion` «ढका हुआ मंडप» → «खंभों वाली छत»
+- `osm_multi` «बहुउपयोगी» → «बहु-खेल परिसर»
+- `osm_turntable` «टर्नटेबल» → «रेलवे टर्नटेबल»
+- `osm_forestry` «वानिकी» → «वानिकी कार्यालय»
+- `osm_climbing_adventure` «रोमांचक चढ़ाई» → «एडवेंचर पार्क»
+- `osm_educational_institution` «शैक्षणिक संस्थान» → «शैक्षणिक संस्था का कार्यालय»
+- `osm_vacant` «रिक्त संपत्ति» → «खाली दुकान»
+- `osm_terminal` «टर्मिनल» → «हवाई अड्डा टर्मिनल»
+- `osm_games` «गेम्स की दुकान» → «बोर्ड गेम की दुकान»
+- `osm_jeweller` «आभूषण की दुकान» → «गहने बनाने की दुकान»
+- `osm_retail` «खुदरा दुकान» → «दुकानों की इमारत»
+- `osm_music` «संगीत की दुकान» → «म्यूज़िक सीडी की दुकान»
+- `osm_beacon` «नेविगेशन संकेत चिह्न» → «जहाज़ों के लिए संकेत दीप»
+- `osm_art` «कला की दुकान» → «कलाकृतियों की दुकान»

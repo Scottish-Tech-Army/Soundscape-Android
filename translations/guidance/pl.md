@@ -511,3 +511,23 @@ Not changed: the app's own place words stay in the nominative after «do» and �
 - `osm_signal` «Sygnalizacja» → «Semafor kolejowy»
 - `osm_energy` «Firma energetyczna» → «Sklep z urządzeniami energetycznymi»
 - `osm_beach_resort` «Kurort plażowy» → «Plaża z zapleczem»
+
+**2026-12-29 — 20 more map names whose English was vague, no speaker involved.** The English now says what each feature is. `osm_free_flying` has the name of `osm_pitch_free_flying`, the same places. All `unconfirmed`.
+- `osm_surveillance` «Monitoring» → «Kamera monitoringu»
+- `osm_handicraft` «Sklep z rękodziełem» → «Pracownia rękodzieła»
+- `osm_range` «Strzelnica» → «Strzelnica wojskowa»
+- `osm_apartment` «Mieszkanie» → «Apartament wakacyjny»
+- `osm_chalet` «Domek górski» → «Domek letniskowy»
+- `osm_covered_pavilion` «Zadaszony pawilon» → «Zadaszenie»
+- `osm_multi` «Obiekt wielofunkcyjny» → «Wielofunkcyjny obiekt sportowy»
+- `osm_turntable` «Platforma obrotowa» → «Obrotnica kolejowa»
+- `osm_forestry` «Leśnictwo» → «Nadleśnictwo»
+- `osm_climbing_adventure` «Park wspinaczkowy» → «Park linowy»
+- `osm_educational_institution` «Placówka edukacyjna» → «Biuro organizacji edukacyjnej»
+- `osm_free_flying` «Loty swobodne» → «Miejsce do paralotniarstwa»
+- `osm_terminal` «Terminal» → «Terminal lotniska»
+- `osm_games` «Sklep z grami» → «Sklep z grami planszowymi»
+- `osm_jeweller` «Sklep jubilerski» → «Pracownia jubilerska»
+- `osm_retail` «Sklep detaliczny» → «Budynek handlowy»
+- `osm_music` «Sklep muzyczny» → «Sklep z płytami»
+- `osm_art` «Sklep artystyczny» → «Sklep z dziełami sztuki»

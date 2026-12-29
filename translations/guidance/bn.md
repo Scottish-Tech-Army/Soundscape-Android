@@ -133,3 +133,24 @@ Left for a speaker:
 - `osm_kissing_gate` «কিসিং গেট» → «একজন করে যাওয়ার গেট». Transliterates "kissing", which the comment says it has nothing to do with, and does not tell the listener what the gate is.
 - `osm_horse_stile` «ঘোড়া পারাপারের স্থান» → «ঘোড়া ডিঙানোর নিচু বাধা». Says "place where horses cross", which the comment rules out; it is a low barrier to step over.
 - `osm_pillory` «কাষ্ঠদণ্ড» → «প্রকাশ্য শাস্তির খুঁটি». «কাষ্ঠদণ্ড» is just a wooden rod and does not suggest a punishment device; the replacement needs a speaker to confirm it.
+
+**2026-12-29 — 20 more map names whose English was vague, no speaker involved.** The English now says what each feature is. `osm_free_flying` has the name of `osm_pitch_free_flying`, the same places. All `unconfirmed`.
+- `osm_surveillance` «নজরদারি» → «সিসিটিভি ক্যামেরা»
+- `osm_handicraft` «হস্তশিল্পের দোকান» → «হস্তশিল্পের কারখানা»
+- `osm_range` «শুটিং রেঞ্জ» → «সামরিক ফায়ারিং রেঞ্জ»
+- `osm_apartment` «অ্যাপার্টমেন্ট» → «ছুটি কাটানোর ফ্ল্যাট»
+- `osm_chalet` «শ্যালে» → «ছুটি কাটানোর কটেজ»
+- `osm_covered_pavilion` «আচ্ছাদিত প্যাভিলিয়ন» → «ছাদঢাকা খোলা জায়গা»
+- `osm_multi` «বহুমুখী ব্যবহার» → «বহুমুখী ক্রীড়াস্থল»
+- `osm_turntable` «টার্নটেবিল» → «রেল টার্নটেবিল»
+- `osm_forestry` «বন বিভাগ» → «বন বিভাগের কার্যালয়»
+- `osm_climbing_adventure` «রোমাঞ্চকর আরোহণ» → «দড়িপথের অ্যাডভেঞ্চার পার্ক»
+- `osm_educational_institution` «শিক্ষা প্রতিষ্ঠান» → «শিক্ষা সংস্থার কার্যালয়»
+- `osm_free_flying` «মুক্ত উড্ডয়ন» → «প্যারাগ্লাইডিং স্থান»
+- `osm_vacant` «খালি সম্পত্তি» → «খালি দোকানঘর»
+- `osm_terminal` «টার্মিনাল» → «বিমানবন্দর টার্মিনাল»
+- `osm_games` «গেমসের দোকান» → «বোর্ড গেমের দোকান»
+- `osm_jeweller` «গয়নার দোকান» → «গয়না তৈরির দোকান»
+- `osm_retail` «খুচরা দোকান» → «দোকানের ভবন»
+- `osm_music` «সঙ্গীত সামগ্রীর দোকান» → «গানের সিডির দোকান»
+- `osm_beacon` «সংকেত স্তম্ভ» → «জাহাজের সংকেত স্তম্ভ»

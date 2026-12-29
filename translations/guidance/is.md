@@ -247,3 +247,20 @@ Left for a speaker: `osm_digester` «Rotþró» is a septic tank; is there a usu
 - `osm_terminal` «Samgöngustöð» → «Flugstöð». «Samgöngustöð» is a general transport hub; an airport terminal is «flugstöð».
 - `osm_bird_hide` «Fuglakofi» → «Fuglaskoðunarskýli». «Fuglakofi» is a hut for birds, not a hut from which people watch them.
 - `osm_roundhouse` «Hringhús» → «Eimreiðaskemma». «Hringhús» is just a round house, which the comment rules out; this is a building where locomotives are kept and repaired.
+
+**2026-12-29 — 20 more map names whose English was vague, no speaker involved.** The English now says what each feature is. `osm_free_flying` has the name of `osm_pitch_free_flying`, the same places. All `unconfirmed`.
+- `osm_surveillance` «Eftirlit» → «Eftirlitsmyndavél»
+- `osm_handicraft` «Handverksbúð» → «Handverksverkstæði»
+- `osm_range` «Skotæfingasvæði» → «Skotæfingasvæði hersins»
+- `osm_apartment` «Íbúð» → «Orlofsíbúð»
+- `osm_chalet` «Fjallabústaður» → «Orlofshús»
+- `osm_multi` «Fjölnota» → «Fjölnota íþróttasvæði»
+- `osm_turntable` «Snúningspallur» → «Snúningspallur fyrir lestir»
+- `osm_forestry` «Skógrækt» → «Skrifstofa skógræktar»
+- `osm_educational_institution` «Menntastofnun» → «Skrifstofa menntastofnunar»
+- `osm_free_flying` «Frjálst flug» → «Svifvængjasvæði»
+- `osm_vacant` «Autt húsnæði» → «Tóm verslun»
+- `osm_games` «Leikjabúð» → «Spilabúð»
+- `osm_jeweller` «Skartgripaverslun» → «Gullsmiður»
+- `osm_retail` «Smásöluverslun» → «Verslunarhús»
+- `osm_music` «Tónlistarbúð» → «Plötubúð»

@@ -197,7 +197,7 @@
     <string name="osm_traffic_cones">交通锥</string>
     <string name="osm_firepit">篝火坑</string>
     <string name="osm_stone">立石</string>
-    <string name="osm_surveillance">监控</string>
+    <string name="osm_surveillance">监控摄像头</string>
     <string name="osm_monitoring_station">监测站</string>
     <string name="osm_wayside_shrine">路边神龛</string>
     <string name="osm_wayside_cross">路边十字架</string>
@@ -239,7 +239,7 @@
     <string name="osm_sun_protection">遮阳篷店</string>
     <string name="osm_sculptor">雕塑工作室</string>
     <string name="osm_metal_construction">金属加工厂</string>
-    <string name="osm_handicraft">手工艺品店</string>
+    <string name="osm_handicraft">手工艺工坊</string>
     <string name="osm_cowshed">牛棚</string>
     <string name="osm_cabin">小木屋</string>
     <string name="osm_barn">谷仓</string>
@@ -262,7 +262,7 @@
     <string name="osm_running">跑步道</string>
     <string name="osm_glaziery">玻璃店</string>
     <string name="osm_garages">车库</string>
-    <string name="osm_retail">零售店</string>
+    <string name="osm_retail">商铺楼</string>
     <string name="osm_hotel">酒店</string>
     <string name="osm_camp_site">露营地</string>
     <string name="osm_rugby_league">联盟式橄榄球场</string>
@@ -283,7 +283,7 @@
     <string name="osm_dry_cleaning">干洗店</string>
     <string name="osm_copyshop">复印店</string>
     <string name="osm_chalet">度假小屋</string>
-    <string name="osm_apartment">公寓</string>
+    <string name="osm_apartment">度假公寓</string>
     <string name="osm_water_ski">滑水场</string>
     <string name="osm_water_polo">水球场</string>
     <string name="osm_table_soccer">桌上足球</string>
@@ -458,7 +458,7 @@
     <string name="osm_it">IT服务</string>
     <string name="osm_foundation">基金会</string>
     <string name="osm_employment_agency">职业介绍所</string>
-    <string name="osm_educational_institution">教育机构</string>
+    <string name="osm_educational_institution">教育机构办公室</string>
     <string name="osm_adoption_agency">收养机构</string>
     <string name="osm_miniature_golf">迷你高尔夫球场</string>
     <string name="osm_building">建筑</string>
@@ -470,7 +470,7 @@
     <string name="osm_plumber">水管工</string>
     <string name="osm_plasterer">抹灰工</string>
     <string name="osm_painter">油漆工</string>
-    <string name="osm_jeweller">珠宝店</string>
+    <string name="osm_jeweller">珠宝工坊</string>
     <string name="osm_floorer">地板工</string>
     <string name="osm_distillery">蒸馏酒厂</string>
     <string name="osm_carpet_layer">地毯铺设工</string>
@@ -509,7 +509,7 @@
     <string name="osm_bandy">班迪球场</string>
     <string name="osm_australian_football">澳式橄榄球场</string>
     <string name="osm_9pin">九瓶保龄球馆</string>
-    <string name="osm_vacant">空置场所</string>
+    <string name="osm_vacant">空置店铺</string>
     <string name="osm_lottery">彩票店</string>
     <string name="osm_trophy">奖杯店</string>
     <string name="osm_music">唱片店</string>
@@ -614,7 +614,7 @@
     <string name="osm_tax_advisor">税务顾问</string>
     <string name="osm_private_investigator">私家侦探</string>
     <string name="osm_government">政府机关</string>
-    <string name="osm_forestry">林业</string>
+    <string name="osm_forestry">林业办公室</string>
     <string name="osm_estate_agent">房产中介</string>
     <string name="osm_spring">泉水</string>
     <string name="osm_golf_course">高尔夫球场</string>
@@ -635,7 +635,7 @@
     <string name="osm_swingerclub">换妻俱乐部</string>
     <string name="osm_doctors">诊所</string>
     <string name="osm_driving_school">驾校</string>
-    <string name="osm_free_flying">自由飞行区</string>
+    <string name="osm_free_flying">滑翔伞场地</string>
     <string name="osm_religion">宗教团体</string>
     <string name="osm_kiosk">售货亭</string>
     <string name="osm_residential">住宅区</string>
@@ -843,7 +843,7 @@
     <string name="osm_road_works">道路施工</string>
     <string name="osm_lock_gate">船闸门</string>
     <string name="osm_sinkhole">天坑</string>
-    <string name="osm_range">射击场</string>
+    <string name="osm_range">军事靶场</string>
     <string name="osm_ambulance_station">急救站</string>
     <string name="osm_spikes">路面钉刺</string>
     <string name="osm_generic_hazard">一般危险区</string>
@@ -1113,7 +1113,7 @@
     <string name="about_soundscape">Soundscape 使用创新的音频技术，帮助人们更深入地感知周围环境，从而更加自信、独立地出行。</string>
     <string name="osm_office_building">办公楼</string>
     <string name="osm_school_building">校舍</string>
-    <string name="osm_covered_pavilion">有顶凉亭</string>
+    <string name="osm_covered_pavilion">顶棚</string>
     <string name="osm_convenience_store">便利店</string>
     <string name="osm_building_entrance">建筑入口</string>
     <string name="osm_restroom">洗手间</string>

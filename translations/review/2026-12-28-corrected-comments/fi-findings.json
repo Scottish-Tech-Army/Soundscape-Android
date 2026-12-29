@@ -137,7 +137,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "A roof on posts, such as a petrol station canopy, is a \"katos\", not a pavilion.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_transit",
@@ -167,7 +167,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Valvonta\" alone is only the abstract idea of supervision; the feature is a surveillance camera.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_monitoring_station",
@@ -197,7 +197,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "This is a workshop where things are made, not a shop, and the current name is shared with osm_craft.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_multi",
@@ -207,7 +207,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Monikäyttöinen\" is a bare adjective (\"multi-purpose\") that names no place when heard alone.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_chalet",
@@ -217,7 +217,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Huvila\" is a villa; a holiday cottage that people rent is a \"lomamökki\".",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_apartment",
@@ -227,7 +227,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Asunto\" is any home; this is a flat rented to holidaymakers.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_repair",
@@ -247,7 +247,7 @@
     "severity": "medium",
     "category": "terminology",
     "reason": "This is a workshop that makes and repairs jewellery, but it has the same name as the jewellery shop osm_jewelry.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_public",
@@ -267,7 +267,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Tyhjä tila\" sounds like empty space; this is an empty, closed shop.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_games",
@@ -277,7 +277,7 @@
     "severity": "medium",
     "category": "terminology",
     "reason": "\"Pelikauppa\" and \"Peliliike\" (osm_video_games) mean the same, so board games and video games can't be told apart.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_video_games",
@@ -297,7 +297,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Musiikkikauppa\" is easily taken for an instrument shop; a shop that sells records and CDs is a \"levykauppa\".",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_energy",
@@ -337,7 +337,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Metsätalous\" is forestry as an industry; this is an office.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_insulation",
@@ -427,7 +427,7 @@
     "severity": "low",
     "category": "meaning",
     "reason": "\"Vähittäiskauppa\" is mainly the retail trade; this is a building that contains shops.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_shoemaker",

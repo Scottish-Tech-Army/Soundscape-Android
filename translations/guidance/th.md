@@ -144,3 +144,18 @@ Words made consistent: marking a place is «ปักหมุด» (not «ท�
 - `osm_wreck` «ซากยานพาหนะ» → «ซากเรือ». Current text means a wrecked vehicle; the feature is a shipwreck.
 - `osm_sally_port` «ประตูทางออกลับ» → «ประตูนิรภัยสองชั้น». Current text means a secret exit door; this is a secure controlled entrance with two sets of doors.
 - `osm_health_food` «ร้านอาหารเพื่อสุขภาพ» → «ร้านขายสินค้าเพื่อสุขภาพ». Current text is heard as a restaurant serving healthy food; it is a shop for health food and supplements.
+
+**2026-12-29 — 20 more map names whose English was vague, no speaker involved.** The English now says what each feature is. `osm_free_flying` has the name of `osm_pitch_free_flying`, the same places. All `unconfirmed`.
+- `osm_handicraft` «ร้านหัตถกรรม» → «โรงงานหัตถกรรม»
+- `osm_range` «สนามยิงปืน» → «สนามยิงปืนทหาร»
+- `osm_apartment` «อพาร์ตเมนต์» → «ห้องพักตากอากาศ»
+- `osm_covered_pavilion` «ศาลา» → «หลังคาคลุม»
+- `osm_multi` «อเนกประสงค์» → «สนามกีฬาอเนกประสงค์»
+- `osm_turntable` «แท่นหมุน» → «วงเวียนกลับรถจักร»
+- `osm_educational_institution` «สถาบันการศึกษา» → «สำนักงานองค์กรการศึกษา»
+- `osm_free_flying` «พื้นที่กีฬาการบินอิสระ» → «จุดร่มร่อน»
+- `osm_terminal` «อาคารผู้โดยสาร» → «อาคารผู้โดยสารสนามบิน»
+- `osm_jeweller` «ร้านเครื่องประดับ» → «ร้านทำเครื่องประดับ»
+- `osm_retail` «ร้านค้าปลีก» → «อาคารร้านค้า»
+- `osm_beacon` «สัญญาณนำทาง» → «สัญญาณนำทางเรือ»
+- `osm_art` «ร้านศิลปะ» → «ร้านขายงานศิลปะ»

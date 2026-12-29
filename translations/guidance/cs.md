@@ -141,3 +141,23 @@ Not changed: «do» with the app's own place words («do Poštovní schránka»)
 
 **2026-12-29 — serious faults from the review against the corrected English comments, no speaker involved.** All `unconfirmed`.
 - `osm_swing_gate` «Otevírací branka» → «Otočná závora». "Otevírací branka" is a small gate that opens, for people; this is a pole that turns sideways to let vehicles through.
+
+**2026-12-29 — 20 more map names whose English was vague, no speaker involved.** The English now says what each feature is. `osm_free_flying` has the name of `osm_pitch_free_flying`, the same places. All `unconfirmed`.
+- `osm_surveillance` «Sledovací systém» → «Bezpečnostní kamera»
+- `osm_handicraft` «Obchod s ručními pracemi» → «Rukodělná dílna»
+- `osm_range` «Střelnice» → «Vojenská střelnice»
+- `osm_apartment` «Byt» → «Apartmán»
+- `osm_covered_pavilion` «Krytý altán» → «Zastřešení»
+- `osm_multi` «Víceúčelové zařízení» → «Víceúčelové sportoviště»
+- `osm_turntable` «Točna» → «Železniční točna»
+- `osm_forestry` «Lesnictví» → «Lesní správa»
+- `osm_climbing_adventure` «Lezecký park» → «Lanový park»
+- `osm_educational_institution` «Vzdělávací instituce» → «Kancelář vzdělávací organizace»
+- `osm_free_flying` «Bezmotorové létání» → «Místo pro paragliding»
+- `osm_vacant` «Volné prostory» → «Prázdný obchod»
+- `osm_terminal` «Terminál» → «Letištní terminál»
+- `osm_games` «Obchod s hrami» → «Obchod s deskovými hrami»
+- `osm_jeweller` «Klenotnictví» → «Zlatnická dílna»
+- `osm_retail` «Maloobchod» → «Budova s obchody»
+- `osm_music` «Hudebniny» → «Obchod s deskami a CD»
+- `osm_beacon` «Signální maják» → «Námořní signální maják»

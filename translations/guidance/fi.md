@@ -171,3 +171,22 @@ Not changed: the comma in «Herää kun poistut» (see 2026-12-07).
 - `stationary_on_way` «Ei liikettä {tiellä %1$s}» → «Olet paikallasi {tiellä %1$s}». "Ei liikettä" says there is no movement or traffic on the road, not that the user is standing still.
 - `osm_hockey` «Maahockey» → «Hockey». "Maahockey" is field hockey only, but the data doesn't say whether it is field or ice hockey.
 - `osm_educational_institution` «Oppilaitos» → «Koulutusorganisaatio». "Oppilaitos" is a school or college itself, which the comment rules out; this is an educational organisation's office.
+
+**2026-12-29 — 20 more map names whose English was vague, no speaker involved.** The English now says what each feature is. `osm_free_flying` has the name of `osm_pitch_free_flying`, the same places. All `unconfirmed`.
+- `osm_surveillance` «Valvonta» → «Valvontakamera»
+- `osm_handicraft` «Käsityökauppa» → «Käsityöpaja»
+- `osm_range` «Ampumarata» → «Armeijan ampuma-alue»
+- `osm_apartment` «Asunto» → «Loma-asunto»
+- `osm_chalet` «Huvila» → «Lomamökki»
+- `osm_covered_pavilion` «Katettu paviljonki» → «Katos»
+- `osm_multi` «Monikäyttöinen» → «Monen lajin liikuntapaikka»
+- `osm_turntable` «Kääntöpöytä» → «Veturin kääntöpöytä»
+- `osm_forestry` «Metsätalous» → «Metsätaloustoimisto»
+- `osm_educational_institution` «Koulutusorganisaatio» → «Koulutusorganisaation toimisto»
+- `osm_free_flying` «Vapaalento» → «Varjoliitopaikka»
+- `osm_vacant` «Tyhjä tila» → «Tyhjä liiketila»
+- `osm_terminal` «Terminaali» → «Lentoterminaali»
+- `osm_games` «Pelikauppa» → «Lautapelikauppa»
+- `osm_jeweller` «Koruliike» → «Kultaseppä»
+- `osm_retail` «Vähittäiskauppa» → «Myymälärakennus»
+- `osm_music` «Musiikkikauppa» → «Levykauppa»

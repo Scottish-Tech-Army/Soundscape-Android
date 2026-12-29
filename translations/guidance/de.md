@@ -160,3 +160,22 @@ Also changed: `menu_manage_locale` «Sprache und Region», `voice_engine` «Text
 
 **2026-12-29 — serious faults from the review against the corrected English comments, no speaker involved.** All `unconfirmed`.
 - `osm_apartment` «Wohnung» → «Ferienwohnung». «Wohnung» is an ordinary home; this is a flat that holidaymakers rent.
+
+**2026-12-29 — 20 more map names whose English was vague, no speaker involved.** The English now says what each feature is. `osm_free_flying` has the name of `osm_pitch_free_flying`, the same places. All `unconfirmed`.
+- `osm_surveillance` «Überwachung» → «Überwachungskamera»
+- `osm_handicraft` «Kunsthandwerksladen» → «Kunsthandwerkstatt»
+- `osm_range` «Schießplatz» → «Militärischer Schießplatz»
+- `osm_chalet` «Chalet» → «Ferienhaus»
+- `osm_covered_pavilion` «Überdachter Pavillon» → «Überdachung»
+- `osm_multi` «Mehrzweckanlage» → «Mehrzwecksportanlage»
+- `osm_turntable` «Drehscheibe» → «Eisenbahndrehscheibe»
+- `osm_forestry` «Forstwirtschaft» → «Forstamt»
+- `osm_climbing_adventure` «Kletteranlage» → «Hochseilgarten»
+- `osm_educational_institution` «Bildungseinrichtung» → «Büro einer Bildungseinrichtung»
+- `osm_free_flying` «Gleitschirmfluggelände» → «Gleitschirmstartplatz»
+- `osm_vacant` «Leerstehendes Objekt» → «Leerstehendes Geschäft»
+- `osm_terminal` «Terminal» → «Flughafenterminal»
+- `osm_games` «Spieleladen» → «Brettspielladen»
+- `osm_jeweller` «Juwelier» → «Goldschmiede»
+- `osm_retail` «Einzelhandelsgeschäft» → «Ladengebäude»
+- `osm_music` «Musikgeschäft» → «Plattenladen»

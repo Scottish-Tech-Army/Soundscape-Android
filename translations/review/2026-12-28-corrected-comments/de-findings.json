@@ -87,7 +87,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Kletteranlage» is a climbing wall and is easily confused with osm_climbing; this is a rope-walk adventure park.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_clinic",
@@ -107,7 +107,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Forstwirtschaft» is the forestry industry; this is a forestry office.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_training_area",
@@ -207,7 +207,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Chalet» in German is an Alpine-style wooden house; the tag is any rented holiday cottage.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_college",
@@ -227,7 +227,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Überwachung» is the activity of surveillance; the feature is a camera.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_wayside_shrine",
@@ -247,7 +247,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "The tag is any roof on posts, such as a petrol station canopy; «Pavillon» suggests a garden or exhibition pavilion.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_navigationaid",

@@ -145,3 +145,22 @@ Left for a speaker:
 - `osm_beacon` «ਸਿਗਨਲ ਬੱਤੀ» → «ਸਮੁੰਦਰੀ ਸੰਕੇਤ ਬੱਤੀ». ਸਿਗਨਲ ਬੱਤੀ is heard as a traffic light, while this is a light or signal that guides ships.
 - `osm_register_office` «ਰਜਿਸਟਰੀ ਦਫ਼ਤਰ» → «ਜਨਮ ਅਤੇ ਵਿਆਹ ਰਜਿਸਟ੍ਰੇਸ਼ਨ ਦਫ਼ਤਰ». ਰਜਿਸਟਰੀ in Punjabi is the registration of a land or property deed, not of births, deaths and marriages.
 - `osm_sally_port` «ਗੁਪਤ ਦਰਵਾਜ਼ਾ» → «ਸੁਰੱਖਿਆ ਵਾਲਾ ਦੋਹਰਾ ਗੇਟ». Means a secret door, while the feature is a secure, controlled entrance with two sets of doors.
+
+**2026-12-29 — 20 more map names whose English was vague, no speaker involved.** The English now says what each feature is. `osm_free_flying` has the name of `osm_pitch_free_flying`, the same places. All `unconfirmed`.
+- `osm_handicraft` «ਦਸਤਕਾਰੀ ਦੀ ਦੁਕਾਨ» → «ਦਸਤਕਾਰੀ ਵਰਕਸ਼ਾਪ»
+- `osm_range` «ਫ਼ਾਇਰਿੰਗ ਰੇਂਜ» → «ਫ਼ੌਜੀ ਫ਼ਾਇਰਿੰਗ ਰੇਂਜ»
+- `osm_apartment` «ਅਪਾਰਟਮੈਂਟ» → «ਛੁੱਟੀਆਂ ਲਈ ਅਪਾਰਟਮੈਂਟ»
+- `osm_chalet` «ਸ਼ੈਲੇ» → «ਛੁੱਟੀਆਂ ਵਾਲਾ ਕਾਟੇਜ»
+- `osm_covered_pavilion` «ਛੱਤ ਵਾਲਾ ਮੰਡਪ» → «ਥੰਮ੍ਹਾਂ ਵਾਲੀ ਛੱਤ»
+- `osm_multi` «ਬਹੁ-ਵਰਤੋਂ» → «ਕਈ ਖੇਡਾਂ ਵਾਲੀ ਥਾਂ»
+- `osm_turntable` «ਟਰਨਟੇਬਲ» → «ਰੇਲ ਇੰਜਣ ਘੁਮਾਉਣ ਵਾਲਾ ਚੱਕਰ»
+- `osm_forestry` «ਜੰਗਲਾਤ» → «ਜੰਗਲਾਤ ਦਫ਼ਤਰ»
+- `osm_climbing_adventure` «ਰੋਮਾਂਚਕ ਚੜ੍ਹਾਈ» → «ਰੱਸੀਆਂ ਵਾਲਾ ਐਡਵੈਂਚਰ ਪਾਰਕ»
+- `osm_educational_institution` «ਵਿੱਦਿਅਕ ਅਦਾਰਾ» → «ਵਿੱਦਿਅਕ ਸੰਸਥਾ ਦਾ ਦਫ਼ਤਰ»
+- `osm_free_flying` «ਮੁਕਤ ਉਡਾਣ» → «ਪੈਰਾਗਲਾਈਡਿੰਗ ਦੀ ਥਾਂ»
+- `osm_vacant` «ਖਾਲੀ ਜਾਇਦਾਦ» → «ਖਾਲੀ ਦੁਕਾਨ»
+- `osm_terminal` «ਟਰਮੀਨਲ» → «ਹਵਾਈ ਅੱਡੇ ਦਾ ਟਰਮੀਨਲ»
+- `osm_games` «ਗੇਮਾਂ ਦੀ ਦੁਕਾਨ» → «ਬੋਰਡ ਗੇਮਾਂ ਦੀ ਦੁਕਾਨ»
+- `osm_retail` «ਪ੍ਰਚੂਨ ਦੁਕਾਨ» → «ਦੁਕਾਨਾਂ ਵਾਲੀ ਇਮਾਰਤ»
+- `osm_music` «ਸੰਗੀਤ ਦੀ ਦੁਕਾਨ» → «ਸੰਗੀਤ ਸੀਡੀ ਦੀ ਦੁਕਾਨ»
+- `osm_art` «ਕਲਾ ਦੀ ਦੁਕਾਨ» → «ਕਲਾਕ੍ਰਿਤੀਆਂ ਦੀ ਦੁਕਾਨ»

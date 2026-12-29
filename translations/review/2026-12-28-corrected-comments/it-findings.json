@@ -217,7 +217,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Names the activity, not the camera, so it is unclear when heard alone.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_bollard",
@@ -237,7 +237,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "This is a workshop where things are made by hand, not a shop selling handmade products.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_retail",
@@ -247,7 +247,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Names a single retail shop, but the feature is a building that contains shops.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_multi",
@@ -257,7 +257,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "An adjective with no noun; heard alone it doesn't say that this is a sports ground or hall.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_chalet",
@@ -267,7 +267,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "In Italian a chalet is an Alpine wooden house; the feature is any self-catering holiday cottage.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_apartment",
@@ -277,7 +277,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Doesn't say it is a holiday let, and differs from osm_apartments (a block of flats) only by its last vowel.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_gambling",
@@ -297,7 +297,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Same name as the sport shooting ranges; a listener needs to know that this one is military.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_danger_area",
@@ -567,7 +567,7 @@
     "severity": "low",
     "category": "meaning",
     "reason": "Names the activity of forest management rather than the office.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_kent_carriage_gap",

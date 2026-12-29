@@ -217,7 +217,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Says a transport terminal of any kind; the feature is an airport terminal building.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_surveillance",
@@ -227,7 +227,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Names the abstract activity (observation), not the surveillance camera.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_fireplace",
@@ -247,7 +247,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Says a shop; the feature is a workshop where things are made by hand.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_retail",
@@ -257,7 +257,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Names a retail business, not a building that contains shops.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_croquet",
@@ -297,7 +297,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Sounds like a school, which the comment rules out; this is an organisation's office.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_painter",
@@ -317,7 +317,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Same name as the jewellery shop (osm_jewelry), but this is a workshop that makes and repairs jewellery.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_vacant",
@@ -327,7 +327,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Says any empty property; the feature is a closed, empty shop.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_trophy",
@@ -347,7 +347,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Zeneműbolt is a sheet music shop; this one sells records and CDs.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_energy",
@@ -377,7 +377,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Can be taken for an art supplies shop; this one sells works of art.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_insulation",
@@ -447,7 +447,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Same name as the sport shooting range (osm_pitch_shooting); a listener needs to know it is military.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_sinkhole",

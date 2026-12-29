@@ -138,3 +138,23 @@ Left for a speaker:
 
 **2026-12-29 — serious faults from the review against the corrected English comments, no speaker involved.** All `unconfirmed`.
 - `stationary_on_way` «Нема кретања на %1$s» → «Стојите на %1$s». Says there is no movement on the street, which sounds like stopped traffic; it is the user who is standing still.
+
+**2026-12-29 — 20 more map names whose English was vague, no speaker involved.** The English now says what each feature is. `osm_free_flying` has the name of `osm_pitch_free_flying`, the same places. All `unconfirmed`.
+- `osm_surveillance` «Видео надзор» → «Надзорна камера»
+- `osm_handicraft` «Продавница ручних радова» → «Радионица ручних радова»
+- `osm_range` «Стрелиште» → «Војно стрелиште»
+- `osm_apartment` «Стан» → «Апартман»
+- `osm_chalet` «Планинска кућица» → «Кућа за одмор»
+- `osm_covered_pavilion` «Наткривени павиљон» → «Наткривени простор»
+- `osm_multi` «Вишенаменско» → «Вишенаменски спортски објекат»
+- `osm_turntable` «Окретница» → «Железничка окретница»
+- `osm_forestry` «Шумарство» → «Шумска управа»
+- `osm_climbing_adventure` «Авантуристички парк за пењање» → «Авантуристички парк»
+- `osm_educational_institution` «Образовна установа» → «Канцеларија образовне установе»
+- `osm_free_flying` «Слободно летење» → «Место за параглајдинг»
+- `osm_vacant` «Празан простор» → «Празан локал»
+- `osm_terminal` «Терминал» → «Аеродромски терминал»
+- `osm_games` «Продавница игара» → «Продавница друштвених игара»
+- `osm_jeweller` «Златарска радња» → «Златарска радионица»
+- `osm_retail` «Малопродајна радња» → «Зграда са продавницама»
+- `osm_music` «Продавница музике» → «Продавница плоча»

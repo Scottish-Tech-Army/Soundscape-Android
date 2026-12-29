@@ -159,3 +159,23 @@ Left for a speaker: `relative_left_right_direction_ahead` and its left and right
 - `osm_music` «Negozio di musica e strumenti» → «Negozio di dischi». Says it sells instruments, which the comment gives to osm_musical_instrument; this shop sells records and CDs.
 - `osm_college` «Istituto universitario» → «Istituto di formazione post-diploma». Istituto universitario says it is a university, which the comment rules out.
 - `osm_horse_stile` «Passaggio per cavalli» → «Barriera scavalcabile dai cavalli». Heard as a crossing or way through for horses, and hides that there is a low barrier to step over.
+
+**2026-12-29 — 20 more map names whose English was vague, no speaker involved.** The English now says what each feature is. `osm_free_flying` has the name of `osm_pitch_free_flying`, the same places. All `unconfirmed`.
+- `osm_surveillance` «Sorveglianza» → «Telecamera di sorveglianza»
+- `osm_handicraft` «Negozio di prodotti artigianali» → «Laboratorio artigianale»
+- `osm_range` «Poligono di tiro» → «Poligono di tiro militare»
+- `osm_apartment` «Appartamento» → «Appartamento per vacanze»
+- `osm_chalet` «Chalet» → «Casa vacanze»
+- `osm_covered_pavilion` «Struttura coperta» → «Tettoia»
+- `osm_multi` «Polifunzionale» → «Impianto polisportivo»
+- `osm_turntable` «Piattaforma girevole» → «Piattaforma girevole ferroviaria»
+- `osm_forestry` «Gestione forestale» → «Ufficio forestale»
+- `osm_educational_institution` «Istituto educativo» → «Ufficio di ente educativo»
+- `osm_free_flying` «Volo libero» → «Area di parapendio»
+- `osm_vacant` «Locale sfitto» → «Negozio sfitto»
+- `osm_terminal` «Terminal» → «Terminal aeroportuale»
+- `osm_games` «Negozio di giochi» → «Negozio di giochi da tavolo»
+- `osm_jeweller` «Gioielleria» → «Laboratorio orafo»
+- `osm_retail` «Negozio al dettaglio» → «Edificio con negozi»
+- `osm_beacon` «Segnale luminoso» → «Segnale luminoso marittimo»
+- `osm_art` «Negozio d'arte» → «Negozio di opere d'arte»

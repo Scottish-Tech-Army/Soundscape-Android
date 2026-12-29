@@ -157,7 +157,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«மூடிய» says closed or enclosed, but this is a roof on posts with open sides.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_convenience_store",
@@ -237,7 +237,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Rotating floor' gives no hint that it is railway track for turning locomotives.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_signal",
@@ -267,7 +267,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "A bare 'terminal' could be bus, rail or ferry; this is an airport terminal building.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_pylon",
@@ -287,7 +287,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Names the activity of watching; the feature is a surveillance camera.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_block",
@@ -337,7 +337,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Only the abstract 'multi-use', which means nothing when heard alone; it is a place for several sports.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_chalet",
@@ -347,7 +347,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Says 'mountain house'; it is a rented holiday cottage, anywhere.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_apartment",
@@ -357,7 +357,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Heard as a block of flats, differing from osm_apartments only by the plural; it is a single flat rented to holidaymakers.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_10pin",
@@ -447,7 +447,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«காலி இடம்» is an empty plot or space; this is an empty, closed shop.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_energy",
@@ -507,7 +507,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Word-for-word 'freedom flying' isn't understandable; osm_pitch_free_flying already uses the suggested name for the same sport.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_beacon",
@@ -517,7 +517,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Signal light' is likely to be heard as a traffic light; this one guides ships.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_kissing_gate",

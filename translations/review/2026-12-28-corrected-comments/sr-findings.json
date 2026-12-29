@@ -187,7 +187,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Окретница» alone is the place where buses and trams turn round at the end of a line.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_transformer_tower",
@@ -227,7 +227,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "CROSS-LANGUAGE: the English says shop, but it is a workshop where things are made by hand.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_multi",
@@ -237,7 +237,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "CROSS-LANGUAGE: a bare adjective («multi-use») doesn't say what the place is when heard alone.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_chalet",
@@ -247,7 +247,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Планинска кућица» means a small mountain house; this is any rented holiday cottage.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_apartment",
@@ -257,7 +257,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Стан» is somebody's home; a flat rented to holidaymakers is «апартман».",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_payment_centre",
@@ -287,7 +287,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Празан простор» sounds like an empty open space; it is an empty, closed shop.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_energy",
@@ -327,7 +327,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "CROSS-LANGUAGE: names the field of forestry, not the office.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_insulation",
@@ -377,7 +377,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Same name as the sports shooting range (osm_pitch_shooting); a listener needs to know that this one is military.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_manor",

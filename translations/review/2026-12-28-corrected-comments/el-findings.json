@@ -197,7 +197,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Alone it is heard as the last station of a train or bus line; this is an airport terminal.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_beverages",
@@ -217,7 +217,7 @@
     "severity": "medium",
     "category": "terminology",
     "reason": "Same name as osm_craft, and this is a workshop where things are made, not a shop.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_craft",
@@ -247,7 +247,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Σαλέ» is an alpine or ski lodge; this is any holiday cottage for rent.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_apartments",
@@ -317,7 +317,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Μουσικό κατάστημα» is easily heard as an instrument shop; this one sells records and CDs.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_energy",
@@ -357,7 +357,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Δασοπονία» is forestry as a science or activity; this is a forestry office.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_insulation",
@@ -547,7 +547,7 @@
     "severity": "low",
     "category": "meaning",
     "reason": "\"Climbing park\" sounds like rock climbing; an adventure park with rope walks is a «πάρκο περιπέτειας».",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_crematorium",

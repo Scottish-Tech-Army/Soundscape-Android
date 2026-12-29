@@ -157,7 +157,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Says the activity 'monitoring', but the feature is a surveillance camera.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_turntable",
@@ -167,7 +167,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Platform for rotating' doesn't say what it is; it turns locomotives round.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_navigationaid",
@@ -237,7 +237,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Mixed use' heard alone doesn't say that it is a place for sports.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_raceway",
@@ -267,7 +267,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Michezo' is also sports, so this sounds like a sports shop; it sells board and card games.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_architect",
@@ -317,7 +317,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Says 'uninhabited building', but it is an empty, closed shop.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_lifeguard_base",

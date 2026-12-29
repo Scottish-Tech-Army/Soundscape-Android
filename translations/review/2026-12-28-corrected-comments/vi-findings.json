@@ -237,7 +237,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Giám sát» is only the act of supervising; the feature is a surveillance camera.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_access_point",
@@ -317,7 +317,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Says a shop selling handicrafts; it is a workshop where they are made.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_apartment",
@@ -327,7 +327,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Căn hộ» is any private flat; this one is rented to holidaymakers.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_watchmaker",
@@ -347,7 +347,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Same name as the jewellery shop, but this is a workshop that makes and repairs jewellery.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_window_blind",
@@ -367,7 +367,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Đa năng» alone means 'multi-purpose' and doesn't say what the place is.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_ice_stock",
@@ -417,7 +417,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Names the forestry industry, not the office.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_insulation",

@@ -137,7 +137,7 @@
     "severity": "low",
     "category": "tone",
     "reason": "\"Overvågning\" names the activity; the feature is a camera.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_tomb",
@@ -167,7 +167,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "The current text is a shop selling crafts, but this is a workshop where things are made by hand.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_baby_hatch",
@@ -187,7 +187,7 @@
     "severity": "low",
     "category": "tone",
     "reason": "\"Detailhandel\" is the retail trade, not a building that contains shops.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_chalet",
@@ -197,7 +197,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Chalet\" is heard as a Swiss-style alpine house, but this is any rented holiday cottage.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_apartment",
@@ -207,7 +207,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Lejlighed\" is any flat, nearly the same by ear as \"Lejligheder\" for a block of flats; this is a holiday flat.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_public_bath",
@@ -257,7 +257,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Musikforretning\" usually means an instrument shop in Danish, but this one sells records and CDs.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_vacant",
@@ -267,7 +267,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Tom ejendom\" is an empty property of any kind, including a house; this is an empty, closed shop.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_insulation",
@@ -287,7 +287,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Fri flyvning\" is a word-for-word copy that doesn't tell a listener this is a paragliding site; osm_pitch_free_flying already uses the suggested name.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_public",
@@ -317,7 +317,7 @@
     "severity": "medium",
     "category": "terminology",
     "reason": "Has the same name as a sports shooting range, but this is a military firing range.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_training_area",

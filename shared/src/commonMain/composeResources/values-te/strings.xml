@@ -190,7 +190,7 @@
     <string name="osm_water_tank">నీటి ట్యాంక్</string>
     <string name="osm_sty">పంది దొడ్డి</string>
     <string name="osm_navigationaid">విమాన నావిగేషన్ పరికరం</string>
-    <string name="osm_terminal">టెర్మినల్</string>
+    <string name="osm_terminal">విమానాశ్రయ టెర్మినల్</string>
     <string name="osm_water_tap">నీటి కొళాయి</string>
     <string name="osm_water_well">నీటి బావి</string>
     <string name="osm_petroleum_well">పెట్రోలియం బావి</string>
@@ -208,7 +208,7 @@
     <string name="osm_traffic_cones">ట్రాఫిక్ కోన్‌లు</string>
     <string name="osm_firepit">అగ్ని గుంట</string>
     <string name="osm_stone">రాయి</string>
-    <string name="osm_surveillance">నిఘా</string>
+    <string name="osm_surveillance">నిఘా కెమెరా</string>
     <string name="osm_monitoring_station">పర్యవేక్షణ కేంద్రం</string>
     <string name="osm_wayside_shrine">దారి పక్క మందిరం</string>
     <string name="osm_wayside_cross">దారి పక్క శిలువ</string>
@@ -250,7 +250,7 @@
     <string name="osm_sun_protection">సన్‌షేడ్‌ల దుకాణం</string>
     <string name="osm_sculptor">శిల్పి స్టూడియో</string>
     <string name="osm_metal_construction">లోహ నిర్మాణ పనులు</string>
-    <string name="osm_handicraft">హస్తకళల దుకాణం</string>
+    <string name="osm_handicraft">హస్తకళల కార్యశాల</string>
     <string name="osm_cowshed">పశువుల కొట్టం</string>
     <string name="osm_cabin">కేబిన్</string>
     <string name="osm_barn">కొట్టం</string>
@@ -273,12 +273,12 @@
     <string name="osm_running">పరుగు ట్రాక్</string>
     <string name="osm_glaziery">గాజు పని దుకాణం</string>
     <string name="osm_garages">కార్ల షెడ్లు</string>
-    <string name="osm_retail">రిటైల్ దుకాణం</string>
+    <string name="osm_retail">దుకాణాల భవనం</string>
     <string name="osm_hotel">హోటల్</string>
     <string name="osm_camp_site">క్యాంప్‌సైట్</string>
     <string name="osm_rugby_league">రగ్బీ లీగ్</string>
     <string name="osm_roller_skating">రోలర్ స్కేటింగ్</string>
-    <string name="osm_multi">బహుళ వినియోగం</string>
+    <string name="osm_multi">బహుళ క్రీడల ప్రాంగణం</string>
     <string name="osm_ice_hockey">ఐస్ హాకీ</string>
     <string name="osm_hapkido">హాప్కిడో</string>
     <string name="osm_croquet">క్రోకెట్</string>
@@ -293,8 +293,8 @@
     <string name="osm_funeral_directors">అంత్యక్రియల సేవలు</string>
     <string name="osm_dry_cleaning">డ్రై క్లీనింగ్</string>
     <string name="osm_copyshop">కాపీ దుకాణం</string>
-    <string name="osm_chalet">చాలెట్</string>
-    <string name="osm_apartment">అపార్ట్‌మెంట్</string>
+    <string name="osm_chalet">అద్దె కాటేజీ</string>
+    <string name="osm_apartment">పర్యాటక అద్దె ఫ్లాట్</string>
     <string name="osm_water_ski">వాటర్ స్కీయింగ్</string>
     <string name="osm_water_polo">వాటర్ పోలో</string>
     <string name="osm_table_soccer">టేబుల్ సాకర్</string>
@@ -469,7 +469,7 @@
     <string name="osm_it">IT సేవలు</string>
     <string name="osm_foundation">ధర్మసంస్థ</string>
     <string name="osm_employment_agency">ఉద్యోగ నియామక సంస్థ</string>
-    <string name="osm_educational_institution">విద్యా సంస్థ</string>
+    <string name="osm_educational_institution">విద్యా సంస్థ కార్యాలయం</string>
     <string name="osm_adoption_agency">దత్తత సంస్థ</string>
     <string name="osm_miniature_golf">మినీ గోల్ఫ్</string>
     <string name="osm_building">భవనం</string>
@@ -481,7 +481,7 @@
     <string name="osm_plumber">ప్లంబర్</string>
     <string name="osm_plasterer">ప్లాస్టర్ చేసేవారు</string>
     <string name="osm_painter">పెయింటర్</string>
-    <string name="osm_jeweller">నగల దుకాణం</string>
+    <string name="osm_jeweller">నగల తయారీ కేంద్రం</string>
     <string name="osm_floorer">ఫ్లోరింగ్ చేసేవారు</string>
     <string name="osm_distillery">మద్యం తయారీ కేంద్రం</string>
     <string name="osm_carpet_layer">కార్పెట్ వేసేవారు</string>
@@ -515,16 +515,16 @@
     <string name="osm_gaelic_games">గేలిక్ క్రీడలు</string>
     <string name="osm_diving">డైవింగ్ బోర్డ్</string>
     <string name="osm_darts">డార్ట్స్</string>
-    <string name="osm_climbing_adventure">సాహస క్లైంబింగ్</string>
+    <string name="osm_climbing_adventure">రోప్ అడ్వెంచర్ పార్క్</string>
     <string name="osm_basketball">బాస్కెట్‌బాల్</string>
     <string name="osm_bandy">బ్యాండీ</string>
     <string name="osm_australian_football">ఆస్ట్రేలియన్ ఫుట్‌బాల్</string>
     <string name="osm_9pin">9-పిన్ బౌలింగ్</string>
-    <string name="osm_vacant">ఖాళీ ఆస్తి</string>
+    <string name="osm_vacant">ఖాళీ దుకాణం</string>
     <string name="osm_lottery">లాటరీ దుకాణం</string>
     <string name="osm_trophy">ట్రోఫీల దుకాణం</string>
-    <string name="osm_music">సంగీత దుకాణం</string>
-    <string name="osm_games">ఆటల దుకాణం</string>
+    <string name="osm_music">మ్యూజిక్ సీడీల దుకాణం</string>
+    <string name="osm_games">బోర్డ్ గేమ్‌ల దుకాణం</string>
     <string name="osm_tyres">టైర్ల దుకాణం</string>
     <string name="osm_sports">క్రీడా వస్తువుల దుకాణం</string>
     <string name="osm_outdoor">అవుట్‌డోర్ వస్తువుల దుకాణం</string>
@@ -605,7 +605,7 @@
     <string name="osm_video_games">వీడియో గేమ్ దుకాణం</string>
     <string name="osm_model">మోడల్ దుకాణం</string>
     <string name="osm_frame">ఫ్రేమ్ దుకాణం</string>
-    <string name="osm_art">కళా దుకాణం</string>
+    <string name="osm_art">కళాఖండాల దుకాణం</string>
     <string name="osm_car_parts">కారు విడిభాగాల దుకాణం</string>
     <string name="osm_radiotechnics">రేడియో పరికరాల దుకాణం</string>
     <string name="osm_bed">మంచాల దుకాణం</string>
@@ -646,7 +646,7 @@
     <string name="osm_swingerclub">స్వింగర్ క్లబ్</string>
     <string name="osm_doctors">వైద్యుల క్లినిక్</string>
     <string name="osm_driving_school">డ్రైవింగ్ పాఠశాల</string>
-    <string name="osm_free_flying">ఫ్రీ ఫ్లయింగ్ ప్రాంతం</string>
+    <string name="osm_free_flying">పారాగ్లైడింగ్ స్థలం</string>
     <string name="osm_religion">మత సంస్థ</string>
     <string name="osm_kiosk">కియోస్క్</string>
     <string name="osm_residential">నివాస ప్రాంతం</string>
@@ -861,7 +861,7 @@
     <string name="trademark_disclaimer">అన్ని థర్డ్-పార్టీ ఉత్పత్తులు, కంపెనీ పేర్లు మరియు లోగోలు ట్రేడ్‌మార్క్‌లు లేదా రిజిస్టర్డ్ ట్రేడ్‌మార్క్‌లు మరియు వాటి సంబంధిత హక్కుదారుల ఆస్తిగా కొనసాగుతాయి.</string>
     <string name="osm_office_building">కార్యాలయ భవనం</string>
     <string name="osm_school_building">పాఠశాల భవనం</string>
-    <string name="osm_covered_pavilion">కప్పబడిన మండపం</string>
+    <string name="osm_covered_pavilion">స్తంభాలపై పైకప్పు</string>
     <string name="osm_convenience_store">నిత్యావసర దుకాణం</string>
     <string name="osm_building_entrance">భవన ప్రవేశ ద్వారం</string>
     <string name="osm_restroom">మరుగుదొడ్డి</string>
@@ -994,7 +994,7 @@
     <string name="osm_access_point">అత్యవసర స్థాన సూచిక</string>
     <string name="osm_life_ring">ప్రాణరక్షక వలయం</string>
     <string name="osm_generic_info">సాధారణ సమాచారం</string>
-    <string name="osm_turntable">టర్న్‌టేబుల్</string>
+    <string name="osm_turntable">రైలు ఇంజిన్ టర్న్‌టేబుల్</string>
     <string name="osm_survey_point">సర్వే పాయింట్</string>
     <string name="osm_snow_net">మంచు వల</string>
     <string name="osm_silo">సైలో</string>
@@ -1337,7 +1337,7 @@
     <string name="osm_road_works">రోడ్డు పనులు</string>
     <string name="osm_lock_gate">కాలువ గేటు</string>
     <string name="osm_sinkhole">భూమి కుంగుబాటు</string>
-    <string name="osm_range">కాల్పుల మైదానం</string>
+    <string name="osm_range">సైనిక కాల్పుల మైదానం</string>
     <string name="osm_ambulance_station">అంబులెన్స్ స్టేషన్</string>
     <string name="osm_spikes">ముళ్ల అవరోధాలు</string>
     <string name="osm_generic_hazard">సాధారణ ప్రమాదం</string>

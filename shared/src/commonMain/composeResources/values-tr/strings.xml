@@ -559,7 +559,7 @@ Ne kadar küçük olursa olsun karşılaştığınız sorunları lütfen ana men
     <string name="about_soundscape">Soundscape, insanların çevrelerini daha derinlemesine kavramalarına yardımcı olmak için yenilikçi ses tabanlı teknolojiyi kullanır; böylece daha özgüvenli ve bağımsız biçimde dolaşabilirler.</string>
     <string name="osm_office_building">Ofis Binası</string>
     <string name="osm_school_building">Okul Binası</string>
-    <string name="osm_covered_pavilion">Üstü Kapalı Çardak</string>
+    <string name="osm_covered_pavilion">Sundurma</string>
     <string name="osm_convenience_store">Bakkal</string>
     <string name="osm_building_entrance">Bina Girişi</string>
     <string name="osm_restroom">Tuvalet</string>
@@ -684,7 +684,7 @@ Ne kadar küçük olursa olsun karşılaştığınız sorunları lütfen ana men
     <string name="osm_access_point">Acil Durum Konum Tabelası</string>
     <string name="osm_life_ring">Can Simidi</string>
     <string name="osm_generic_info">Genel Bilgi</string>
-    <string name="osm_turntable">Döner Platform</string>
+    <string name="osm_turntable">Lokomotif Döner Platformu</string>
     <string name="osm_survey_point">Ölçüm Noktası</string>
     <string name="osm_snow_net">Kar Ağı</string>
     <string name="osm_silo">Silo</string>
@@ -702,7 +702,7 @@ Ne kadar küçük olursa olsun karşılaştığınız sorunları lütfen ana men
     <string name="osm_water_tank">Su Deposu</string>
     <string name="osm_sty">Domuz Ahırı</string>
     <string name="osm_navigationaid">Uçak Seyrüsefer Yardımcısı</string>
-    <string name="osm_terminal">Terminal</string>
+    <string name="osm_terminal">Havalimanı Terminali</string>
     <string name="osm_water_tap">Su Musluğu</string>
     <string name="osm_water_well">Su Kuyusu</string>
     <string name="osm_petroleum_well">Petrol Kuyusu</string>
@@ -720,7 +720,7 @@ Ne kadar küçük olursa olsun karşılaştığınız sorunları lütfen ana men
     <string name="osm_traffic_cones">Trafik Konisi</string>
     <string name="osm_firepit">Ateş Çukuru</string>
     <string name="osm_stone">Taş</string>
-    <string name="osm_surveillance">Gözetleme</string>
+    <string name="osm_surveillance">Güvenlik Kamerası</string>
     <string name="osm_monitoring_station">İzleme İstasyonu</string>
     <string name="osm_wayside_shrine">Yol Kenarı Sunağı</string>
     <string name="osm_wayside_cross">Yol Kenarı Haçı</string>
@@ -762,7 +762,7 @@ Ne kadar küçük olursa olsun karşılaştığınız sorunları lütfen ana men
     <string name="osm_sun_protection">Tenteci</string>
     <string name="osm_sculptor">Heykel Atölyesi</string>
     <string name="osm_metal_construction">Metal Yapı Atölyesi</string>
-    <string name="osm_handicraft">El Sanatları Dükkanı</string>
+    <string name="osm_handicraft">El Sanatları Atölyesi</string>
     <string name="osm_cowshed">İnek Ahırı</string>
     <string name="osm_cabin">Kır Kulübesi</string>
     <string name="osm_barn">Çiftlik Ambarı</string>
@@ -785,12 +785,12 @@ Ne kadar küçük olursa olsun karşılaştığınız sorunları lütfen ana men
     <string name="osm_running">Koşu Pisti</string>
     <string name="osm_glaziery">Camcı</string>
     <string name="osm_garages">Garaj</string>
-    <string name="osm_retail">Perakende Dükkanı</string>
+    <string name="osm_retail">Mağaza Binası</string>
     <string name="osm_hotel">Otel</string>
     <string name="osm_camp_site">Kamp Alanı</string>
     <string name="osm_rugby_league">Ragbi Sahası</string>
     <string name="osm_roller_skating">Paten Pisti</string>
-    <string name="osm_multi">Çok Amaçlı Alan</string>
+    <string name="osm_multi">Çok Amaçlı Spor Alanı</string>
     <string name="osm_ice_hockey">Buz Hokeyi</string>
     <string name="osm_hapkido">Hapkido</string>
     <string name="osm_croquet">Kroket Sahası</string>
@@ -805,8 +805,8 @@ Ne kadar küçük olursa olsun karşılaştığınız sorunları lütfen ana men
     <string name="osm_funeral_directors">Cenaze Hizmetleri</string>
     <string name="osm_dry_cleaning">Kuru Temizleyici</string>
     <string name="osm_copyshop">Fotokopi Dükkanı</string>
-    <string name="osm_chalet">Dağ Evi</string>
-    <string name="osm_apartment">Daire</string>
+    <string name="osm_chalet">Tatil Evi</string>
+    <string name="osm_apartment">Tatil Dairesi</string>
     <string name="osm_water_ski">Su Kayağı</string>
     <string name="osm_water_polo">Su Topu</string>
     <string name="osm_table_soccer">Langırt</string>
@@ -981,7 +981,7 @@ Ne kadar küçük olursa olsun karşılaştığınız sorunları lütfen ana men
     <string name="osm_it">BT Hizmetleri</string>
     <string name="osm_foundation">Vakıf</string>
     <string name="osm_employment_agency">İş Bulma Ajansı</string>
-    <string name="osm_educational_institution">Eğitim Kurumu</string>
+    <string name="osm_educational_institution">Eğitim Kurumu Ofisi</string>
     <string name="osm_adoption_agency">Evlat Edinme Ajansı</string>
     <string name="osm_miniature_golf">Minyatür Golf</string>
     <string name="osm_building">Bina</string>
@@ -993,7 +993,7 @@ Ne kadar küçük olursa olsun karşılaştığınız sorunları lütfen ana men
     <string name="osm_plumber">Tesisatçı</string>
     <string name="osm_plasterer">Sıvacı</string>
     <string name="osm_painter">Boyacı</string>
-    <string name="osm_jeweller">Kuyumcu</string>
+    <string name="osm_jeweller">Kuyumcu Atölyesi</string>
     <string name="osm_floorer">Zemin Döşemecisi</string>
     <string name="osm_distillery">Damıtımevi</string>
     <string name="osm_carpet_layer">Halı Döşeyicisi</string>
@@ -1027,7 +1027,7 @@ Ne kadar küçük olursa olsun karşılaştığınız sorunları lütfen ana men
     <string name="osm_gaelic_games">Gael Oyunları</string>
     <string name="osm_diving">Suya Atlama</string>
     <string name="osm_darts">Dart</string>
-    <string name="osm_climbing_adventure">Macera Tırmanışı</string>
+    <string name="osm_climbing_adventure">Macera Parkı</string>
     <string name="osm_basketball">Basketbol</string>
     <string name="osm_bandy">Bandy</string>
     <string name="osm_australian_football">Avustralya Futbolu</string>
@@ -1035,8 +1035,8 @@ Ne kadar küçük olursa olsun karşılaştığınız sorunları lütfen ana men
     <string name="osm_vacant">Boş Dükkan</string>
     <string name="osm_lottery">Piyango Bayi</string>
     <string name="osm_trophy">Kupa Dükkanı</string>
-    <string name="osm_music">Müzik Dükkanı</string>
-    <string name="osm_games">Oyun Dükkanı</string>
+    <string name="osm_music">Plak ve CD Dükkanı</string>
+    <string name="osm_games">Kutu Oyunu Dükkanı</string>
     <string name="osm_tyres">Lastik Dükkanı</string>
     <string name="osm_sports">Spor Malzemeleri Mağazası</string>
     <string name="osm_outdoor">Outdoor Mağazası</string>
@@ -1117,7 +1117,7 @@ Ne kadar küçük olursa olsun karşılaştığınız sorunları lütfen ana men
     <string name="osm_video_games">Video Oyunları Mağazası</string>
     <string name="osm_model">Model Dükkanı</string>
     <string name="osm_frame">Çerçeveci</string>
-    <string name="osm_art">Sanat Dükkanı</string>
+    <string name="osm_art">Sanat Eserleri Dükkanı</string>
     <string name="osm_car_parts">Araç Parçaları Mağazası</string>
     <string name="osm_radiotechnics">Radyo Ekipmanları Mağazası</string>
     <string name="osm_bed">Yatak Mağazası</string>
@@ -1137,7 +1137,7 @@ Ne kadar küçük olursa olsun karşılaştığınız sorunları lütfen ana men
     <string name="osm_tax_advisor">Vergi Danışmanı</string>
     <string name="osm_private_investigator">Özel Dedektif</string>
     <string name="osm_government">Devlet Dairesi</string>
-    <string name="osm_forestry">Ormancılık</string>
+    <string name="osm_forestry">Ormancılık Ofisi</string>
     <string name="osm_estate_agent">Emlakçı</string>
     <string name="osm_spring">Pınar</string>
     <string name="osm_golf_course">Golf Sahası</string>
@@ -1158,7 +1158,7 @@ Ne kadar küçük olursa olsun karşılaştığınız sorunları lütfen ana men
     <string name="osm_swingerclub">Swinger Kulübü</string>
     <string name="osm_doctors">Doktor Muayenehanesi</string>
     <string name="osm_driving_school">Sürücü Kursu</string>
-    <string name="osm_free_flying">Serbest Uçuş Alanı</string>
+    <string name="osm_free_flying">Yamaç Paraşütü Alanı</string>
     <string name="osm_religion">Dini Kuruluş</string>
     <string name="osm_kiosk">Büfe</string>
     <string name="osm_residential">Konut Alanı</string>
@@ -1235,7 +1235,7 @@ Ne kadar küçük olursa olsun karşılaştığınız sorunları lütfen ana men
     <string name="osm_peak">Zirve</string>
     <string name="osm_storage_tank">Depolama Tankı</string>
     <string name="osm_lighthouse">Deniz Feneri</string>
-    <string name="osm_beacon">İşaret Feneri</string>
+    <string name="osm_beacon">Deniz İşaret Feneri</string>
     <string name="osm_port">Liman</string>
     <string name="osm_archaeological_site">Arkeolojik Alan</string>
     <string name="osm_train_station">Tren İstasyonu</string>
@@ -1366,7 +1366,7 @@ Ne kadar küçük olursa olsun karşılaştığınız sorunları lütfen ana men
     <string name="osm_road_works">Yol Çalışması</string>
     <string name="osm_lock_gate">Kanal Kapısı</string>
     <string name="osm_sinkhole">Obruk</string>
-    <string name="osm_range">Atış Poligonu</string>
+    <string name="osm_range">Askeri Atış Poligonu</string>
     <string name="osm_ambulance_station">Ambulans İstasyonu</string>
     <string name="osm_spikes">Lastik Patlatıcı</string>
     <string name="osm_generic_hazard">Tehlike Alanı</string>

@@ -146,3 +146,22 @@ Left for a speaker:
 - `osm_stile` «Prestopnica» → «Prelaz čez ograjo». "Prestopnica" is a female offender, so it isn't understood as a stile.
 - `osm_horse_stile` «Prehod za konje» → «Prestopna ovira za konje». "Prehod za konje" sounds like a horse crossing on a road, which the comment rules out; this is a low barrier to step over.
 - `osm_kent_carriage_gap` «Kentska vrzel za vozičke» → «Stebrički s prehodom za kočije». "Vozički" are prams, trolleys or wheelchairs; these posts let horse-drawn carriages through.
+
+**2026-12-29 — 20 more map names whose English was vague, no speaker involved.** The English now says what each feature is. `osm_free_flying` has the name of `osm_pitch_free_flying`, the same places. All `unconfirmed`.
+- `osm_surveillance` «Videonadzor» → «Nadzorna kamera»
+- `osm_handicraft` «Trgovina z ročnimi izdelki» → «Rokodelska delavnica»
+- `osm_range` «Strelišče» → «Vojaško strelišče»
+- `osm_chalet` «Brunarica» → «Počitniška hiša»
+- `osm_covered_pavilion` «Pokrit paviljon» → «Nadstrešek»
+- `osm_multi` «Večnamensko» → «Večnamenski športni prostor»
+- `osm_turntable` «Obračalna plošča» → «Železniška obračalna plošča»
+- `osm_forestry` «Gozdarstvo» → «Gozdarska pisarna»
+- `osm_climbing_adventure` «Pustolovsko plezanje» → «Pustolovski park»
+- `osm_educational_institution` «Izobraževalna ustanova» → «Pisarna izobraževalne organizacije»
+- `osm_free_flying` «Prosto letenje» → «Vzletišče za jadralna padala»
+- `osm_vacant` «Prazna nepremičnina» → «Prazna trgovina»
+- `osm_terminal` «Terminal» → «Letališki terminal»
+- `osm_games` «Trgovina z igrami» → «Trgovina z družabnimi igrami»
+- `osm_retail` «Trgovina na drobno» → «Trgovska stavba»
+- `osm_music` «Glasbena trgovina» → «Trgovina s ploščami»
+- `osm_art` «Umetniška trgovina» → «Trgovina z umetninami»

@@ -130,3 +130,22 @@ Left for a speaker: `directions_ahead_road` and the eight `directions_ahead_road
 - `osm_horse_stile` «ممر عبور الخيول» → «حاجز منخفض تعبره الخيول». Sounds like a horse crossing on a road, which the comment rules out, and doesn't warn of the low barrier.
 - `osm_shelter` «مأوى» → «مظلة». «مأوى» is a home for homeless people or animals, which the comment rules out; «مظلة» is the everyday word for a bus or rain shelter.
 - `osm_highway_ramp` «منحدر طريق سريع» → «وصلة طريق سريع». «منحدر» is a slope, which the comment rules out; this is a slip road (string not currently used).
+
+**2026-12-29 — 20 more map names whose English was vague, no speaker involved.** The English now says what each feature is. `osm_free_flying` has the name of `osm_pitch_free_flying`, the same places. All `unconfirmed`.
+- `osm_surveillance` «مراقبة» → «كاميرا مراقبة»
+- `osm_handicraft` «متجر حرف يدوية» → «ورشة حرف يدوية»
+- `osm_range` «ميدان رماية» → «ميدان رماية عسكري»
+- `osm_apartment` «شقة» → «شقة سياحية»
+- `osm_covered_pavilion` «جناح مغطى» → «مظلة كبيرة»
+- `osm_multi` «متعدد الاستخدامات» → «ملعب متعدد الاستخدامات»
+- `osm_turntable` «منصة دوارة» → «منصة تدوير القاطرات»
+- `osm_climbing_adventure` «مغامرات التسلق» → «متنزه مغامرات بالحبال»
+- `osm_educational_institution` «مؤسسة تعليمية» → «مكتب مؤسسة تعليمية»
+- `osm_free_flying` «طيران حر» → «موقع الطيران الشراعي»
+- `osm_vacant` «عقار شاغر» → «محل شاغر»
+- `osm_terminal` «مبنى الركاب» → «مبنى ركاب المطار»
+- `osm_games` «محل ألعاب» → «محل ألعاب الطاولة»
+- `osm_jeweller` «محل مجوهرات» → «ورشة مجوهرات»
+- `osm_retail` «متجر تجزئة» → «مبنى متاجر»
+- `osm_music` «محل موسيقى» → «محل أسطوانات موسيقية»
+- `osm_art` «محل فنون» → «محل أعمال فنية»

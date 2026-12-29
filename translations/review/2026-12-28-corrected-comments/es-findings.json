@@ -127,7 +127,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Terminal» alone is widely heard as a bus terminal, especially in Latin America.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_surveillance",
@@ -137,7 +137,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Vigilancia» alone sounds like a security guard or service, not a camera.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_fireplace",
@@ -177,7 +177,7 @@
     "severity": "medium",
     "category": "terminology",
     "reason": "This is a workshop, and the current name is identical to osm_craft.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_craft",
@@ -207,7 +207,7 @@
     "severity": "low",
     "category": "meaning",
     "reason": "CROSS-LANGUAGE: the English says a shop, but the tag is a building that contains shops.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_chalet",
@@ -217,7 +217,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "In Spain «chalet» is an ordinary detached private house, not a holiday rental.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_apartment",
@@ -227,7 +227,7 @@
     "severity": "medium",
     "category": "terminology",
     "reason": "«Apartamento» doesn't say it is a holiday let and differs from osm_apartments «Apartamentos» by only one sound.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_coffee",
@@ -477,6 +477,6 @@
     "severity": "medium",
     "category": "terminology",
     "reason": "Identical to the sport shooting range osm_pitch_shooting; this one is military.",
-    "status": "open"
+    "status": "changed"
   }
 ]

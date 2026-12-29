@@ -197,7 +197,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Vigilância» names the activity, or a guard service; the feature is a camera.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_waste_disposal",
@@ -217,7 +217,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "The feature is a workshop where things are made, not a shop, and it shares its name with osm_craft.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_cabin",
@@ -237,7 +237,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "It says a single retail shop; the feature is a building that contains shops.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_multi",
@@ -247,7 +247,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Multiusos» alone says nothing about sport; «polidesportivo» is the usual word for a ground or hall for several sports.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_bunker",
@@ -277,7 +277,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Parque de escalada» sounds like rock climbing; rope walks between trees are «arborismo».",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_energy",
@@ -357,7 +357,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Heard alone, «baliza» is most often a football goal; it needs a word that ties it to ships.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_wreck",
@@ -527,7 +527,7 @@
     "severity": "low",
     "category": "meaning",
     "reason": "«Gestão florestal» names an activity, not the office that the comment describes.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_food",

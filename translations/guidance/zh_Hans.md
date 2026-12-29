@@ -144,3 +144,16 @@ Left for a speaker:
 - `osm_climbing_adventure` «攀岩探险» → «高空绳索乐园». The current text means rock-climbing adventure; this is an adventure park with rope walks and wires.
 - `osm_games` «游戏店» → «桌游店». The current text is normally understood as video games; this shop sells board and card games.
 - `osm_art` «美术用品店» → «艺术品店». The current text is a shop for art supplies; this shop sells works of art.
+
+**2026-12-29 — 20 more map names whose English was vague, no speaker involved.** The English now says what each feature is. `osm_free_flying` has the name of `osm_pitch_free_flying`, the same places. All `unconfirmed`.
+- `osm_surveillance` «监控» → «监控摄像头»
+- `osm_handicraft` «手工艺品店» → «手工艺工坊»
+- `osm_range` «射击场» → «军事靶场»
+- `osm_apartment` «公寓» → «度假公寓»
+- `osm_covered_pavilion` «有顶凉亭» → «顶棚»
+- `osm_forestry` «林业» → «林业办公室»
+- `osm_educational_institution` «教育机构» → «教育机构办公室»
+- `osm_free_flying` «自由飞行区» → «滑翔伞场地»
+- `osm_vacant` «空置场所» → «空置店铺»
+- `osm_jeweller` «珠宝店» → «珠宝工坊»
+- `osm_retail` «零售店» → «商铺楼»

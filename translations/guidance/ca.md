@@ -133,3 +133,20 @@ Left for a speaker:
 - `osm_forestry` «Explotació forestal» → «Oficina forestal». Means a forest worked for timber, but the comment says it is an office and not the forest itself.
 - `osm_sailmaker` «Veler» → «Taller de veles de vaixell». «Veler» is the everyday word for a sailing boat, so a listener hears a boat instead of a sail workshop.
 - `osm_horse_stile` «Pas per a cavalls» → «Tanca baixa amb pas per a cavalls». "Crossing for horses" is heard as a road crossing, which the comment rules out, and hides that there is a low barrier to step over.
+
+**2026-12-29 — 20 more map names whose English was vague, no speaker involved.** The English now says what each feature is. `osm_free_flying` has the name of `osm_pitch_free_flying`, the same places. All `unconfirmed`.
+- `osm_surveillance` «Vigilància» → «Càmera de vigilància»
+- `osm_handicraft` «Botiga d'artesania» → «Taller d'artesania»
+- `osm_range` «Camp de tir» → «Camp de tir militar»
+- `osm_apartment` «Apartament» → «Apartament turístic»
+- `osm_chalet` «Xalet» → «Casa de vacances»
+- `osm_turntable` «Plataforma giratòria» → «Plataforma giratòria ferroviària»
+- `osm_climbing_adventure` «Aventura d'escalada» → «Parc d'aventura»
+- `osm_educational_institution` «Institució educativa» → «Oficina d'institució educativa»
+- `osm_free_flying` «Vol lliure» → «Zona de parapent»
+- `osm_terminal` «Terminal» → «Terminal d'aeroport»
+- `osm_games` «Botiga de jocs» → «Botiga de jocs de taula»
+- `osm_jeweller` «Joieria» → «Taller de joieria»
+- `osm_retail` «Botiga de venda al detall» → «Edifici de botigues»
+- `osm_music` «Botiga de música» → «Botiga de discos»
+- `osm_beacon` «Balisa» → «Balisa marítima»

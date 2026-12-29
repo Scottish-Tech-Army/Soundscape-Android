@@ -521,7 +521,7 @@
     <string name="trademark_disclaimer">அனைத்து மூன்றாம் தரப்பு தயாரிப்பு, நிறுவனப் பெயர்கள் மற்றும் லோகோக்கள் வர்த்தக முத்திரைகள் அல்லது பதிவு செய்யப்பட்ட வர்த்தக முத்திரைகள் ஆகும், மேலும் அவை அந்தந்த உரிமையாளர்களின் சொத்தாகவே உள்ளன.</string>
     <string name="osm_office_building">அலுவலக கட்டிடம்</string>
     <string name="osm_school_building">பள்ளிக் கட்டிடம்</string>
-    <string name="osm_covered_pavilion">மூடிய பந்தல்</string>
+    <string name="osm_covered_pavilion">கூரைப் பந்தல்</string>
     <string name="osm_convenience_store">வசதிக் கடை</string>
     <string name="osm_building_entrance">கட்டிட நுழைவாயில்</string>
     <string name="osm_restroom">கழிப்பறை</string>
@@ -654,7 +654,7 @@
     <string name="osm_access_point">அவசரகால இட அடையாளப் பலகை</string>
     <string name="osm_life_ring">உயிர்க் காப்பு வளையம்</string>
     <string name="osm_generic_info">பொதுத் தகவல்</string>
-    <string name="osm_turntable">சுழல் தளம்</string>
+    <string name="osm_turntable">ரயில் சுழல் மேடை</string>
     <string name="osm_survey_point">நில அளவை புள்ளி</string>
     <string name="osm_snow_net">பனி வலை</string>
     <string name="osm_silo">தானியக் கிடங்கு</string>
@@ -672,7 +672,7 @@
     <string name="osm_water_tank">நீர்த் தொட்டி</string>
     <string name="osm_sty">பன்றித் தொழுவம்</string>
     <string name="osm_navigationaid">விமான வழிகாட்டிக் கருவி</string>
-    <string name="osm_terminal">முனையம்</string>
+    <string name="osm_terminal">விமான நிலைய முனையம்</string>
     <string name="osm_water_tap">நீர் குழாய்</string>
     <string name="osm_water_well">நீர்க் கிணறு</string>
     <string name="osm_petroleum_well">எண்ணெய்க் கிணறு</string>
@@ -690,7 +690,7 @@
     <string name="osm_traffic_cones">போக்குவரத்து கூம்புகள்</string>
     <string name="osm_firepit">நெருப்புக் குழி</string>
     <string name="osm_stone">கல்</string>
-    <string name="osm_surveillance">கண்காணிப்பு</string>
+    <string name="osm_surveillance">கண்காணிப்பு கேமரா</string>
     <string name="osm_monitoring_station">கண்காணிப்பு நிலையம்</string>
     <string name="osm_wayside_shrine">வழிப்பக்க ஆலயம்</string>
     <string name="osm_wayside_cross">வழிப்பக்க சிலுவை</string>
@@ -732,7 +732,7 @@
     <string name="osm_sun_protection">வெயில் மறைப்புக் கடை</string>
     <string name="osm_sculptor">சிற்பி பணிமனை</string>
     <string name="osm_metal_construction">உலோக வேலைப்பாட்டு பணிமனை</string>
-    <string name="osm_handicraft">கைவினைப் பொருட்கள் கடை</string>
+    <string name="osm_handicraft">கைவினைப் பட்டறை</string>
     <string name="osm_cowshed">மாட்டுத் தொழுவம்</string>
     <string name="osm_cabin">குடில்</string>
     <string name="osm_barn">களஞ்சியக் கொட்டகை</string>
@@ -755,12 +755,12 @@
     <string name="osm_running">ஓட்டப் பாதை</string>
     <string name="osm_glaziery">கண்ணாடிக் கடை</string>
     <string name="osm_garages">வாகன நிறுத்தக் கொட்டகைகள்</string>
-    <string name="osm_retail">சில்லறை விற்பனை கடை</string>
+    <string name="osm_retail">கடைகள் உள்ள கட்டிடம்</string>
     <string name="osm_hotel">ஹோட்டல்</string>
     <string name="osm_camp_site">முகாமிடம்</string>
     <string name="osm_rugby_league">ரக்பி லீக்</string>
     <string name="osm_roller_skating">ரோலர் ஸ்கேட்டிங்</string>
-    <string name="osm_multi">பல்பயன்பாடு</string>
+    <string name="osm_multi">பல்நோக்கு விளையாட்டு இடம்</string>
     <string name="osm_ice_hockey">பனி ஹாக்கி</string>
     <string name="osm_hapkido">ஹாப்கிடோ</string>
     <string name="osm_croquet">குரோக்கே</string>
@@ -775,8 +775,8 @@
     <string name="osm_funeral_directors">இறுதிச் சடங்கு இல்லம்</string>
     <string name="osm_dry_cleaning">உலர் சலவை</string>
     <string name="osm_copyshop">நகல் எடுக்கும் கடை</string>
-    <string name="osm_chalet">மலைவீடு</string>
-    <string name="osm_apartment">அடுக்குமாடிக் குடியிருப்பு</string>
+    <string name="osm_chalet">விடுமுறை இல்லம்</string>
+    <string name="osm_apartment">விடுமுறை அடுக்குமாடி வீடு</string>
     <string name="osm_water_ski">நீர் ஸ்கீயிங்</string>
     <string name="osm_water_polo">நீர்ப் போலோ</string>
     <string name="osm_table_soccer">மேசைக் கால்பந்து</string>
@@ -951,7 +951,7 @@
     <string name="osm_it">தகவல் தொழில்நுட்ப சேவை</string>
     <string name="osm_foundation">தொண்டு அறக்கட்டளை</string>
     <string name="osm_employment_agency">வேலைவாய்ப்பு முகவர் நிலையம்</string>
-    <string name="osm_educational_institution">கல்வி நிறுவனம்</string>
+    <string name="osm_educational_institution">கல்வி நிறுவன அலுவலகம்</string>
     <string name="osm_adoption_agency">தத்தெடுப்பு முகவர் நிலையம்</string>
     <string name="osm_miniature_golf">சிறு கோல்ஃப்</string>
     <string name="osm_building">கட்டிடம்</string>
@@ -963,7 +963,7 @@
     <string name="osm_plumber">குழாய் பழுது பார்ப்பவர்</string>
     <string name="osm_plasterer">சுவர் பூச்சு வேலையாளர்</string>
     <string name="osm_painter">வண்ணம் பூசுபவர்</string>
-    <string name="osm_jeweller">நகைக் கடை</string>
+    <string name="osm_jeweller">நகைப் பட்டறை</string>
     <string name="osm_floorer">தரை அமைப்பவர்</string>
     <string name="osm_distillery">மது வடிப்பாலை</string>
     <string name="osm_carpet_layer">கம்பளம் பதிப்பவர்</string>
@@ -1002,7 +1002,7 @@
     <string name="osm_bandy">பாண்டி (பனி ஹாக்கி)</string>
     <string name="osm_australian_football">ஆஸ்திரேலிய கால்பந்து</string>
     <string name="osm_9pin">9-பின் பௌலிங்</string>
-    <string name="osm_vacant">காலி இடம்</string>
+    <string name="osm_vacant">காலிக் கடை</string>
     <string name="osm_lottery">லாட்டரி கடை</string>
     <string name="osm_trophy">கோப்பை கடை</string>
     <string name="osm_music">இசைத்தட்டுக் கடை</string>
@@ -1107,7 +1107,7 @@
     <string name="osm_tax_advisor">வரி ஆலோசகர்</string>
     <string name="osm_private_investigator">தனியார் துப்பறிவாளர்</string>
     <string name="osm_government">அரசு அலுவலகம்</string>
-    <string name="osm_forestry">வனத்துறை</string>
+    <string name="osm_forestry">வனத்துறை அலுவலகம்</string>
     <string name="osm_estate_agent">சொத்து முகவர்</string>
     <string name="osm_spring">ஊற்று</string>
     <string name="osm_golf_course">கோல்ஃப் மைதானம்</string>
@@ -1128,7 +1128,7 @@
     <string name="osm_swingerclub">ஸ்விங்கர் கழகம்</string>
     <string name="osm_doctors">மருத்துவர் நிலையம்</string>
     <string name="osm_driving_school">வாகன ஓட்டுநர் பயிற்சிப் பள்ளி</string>
-    <string name="osm_free_flying">சுதந்திர பறத்தல்</string>
+    <string name="osm_free_flying">பாராகிளைடிங் தளம்</string>
     <string name="osm_religion">மத அமைப்பு</string>
     <string name="osm_kiosk">கியோஸ்க்</string>
     <string name="osm_residential">குடியிருப்புப் பகுதி</string>
@@ -1206,7 +1206,7 @@
     <string name="osm_peak">சிகரம்</string>
     <string name="osm_storage_tank">சேமிப்புத் தொட்டி</string>
     <string name="osm_lighthouse">கலங்கரை விளக்கம்</string>
-    <string name="osm_beacon">சமிக்ஞை விளக்கு</string>
+    <string name="osm_beacon">கப்பல் வழிகாட்டி விளக்கு</string>
     <string name="osm_port">துறைமுகம்</string>
     <string name="osm_archaeological_site">தொல்லியல் தளம்</string>
     <string name="osm_train_station">ரயில் நிலையம்</string>
@@ -1337,7 +1337,7 @@
     <string name="osm_road_works">சாலை பணிகள்</string>
     <string name="osm_lock_gate">கால்வாய் வாயில்</string>
     <string name="osm_sinkhole">நிலம் அமிழ்வு</string>
-    <string name="osm_range">சுடுகளப் பயிற்சி மைதானம்</string>
+    <string name="osm_range">ராணுவ சுடுதளம்</string>
     <string name="osm_ambulance_station">ஆம்புலன்ஸ் நிலையம்</string>
     <string name="osm_spikes">முள் தடுப்பு</string>
     <string name="osm_generic_hazard">பொதுவான ஆபத்து</string>

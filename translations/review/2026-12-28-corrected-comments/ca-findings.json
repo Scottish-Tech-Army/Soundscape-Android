@@ -117,7 +117,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Names the activity (or a guard service), not the camera.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_static_caravan",
@@ -187,7 +187,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "It is a workshop where things are made, not a shop, and it shares its name with osm_craft.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_craft",
@@ -217,7 +217,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Names a single retail shop, but this is a building that contains shops.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_chalet",
@@ -227,7 +227,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Xalet» is heard as a private detached house or villa, not a holiday cottage for rent.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_coffee",
@@ -277,7 +277,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Aventura d'escalada» is a word-for-word copy that doesn't tell the listener it is a ropes and treetop adventure park.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_music",
@@ -287,7 +287,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Botiga de música» is commonly understood as an instrument shop; this one sells records and CDs.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_energy",
@@ -397,7 +397,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Balisa» is also the word for Soundscape's audio beacon («balisa sonora»), which the comment says to avoid; this one guides ships.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_studio",
@@ -467,7 +467,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Has the same name as the sport shooting range (osm_pitch_shooting), but this one is military.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_contact_line",

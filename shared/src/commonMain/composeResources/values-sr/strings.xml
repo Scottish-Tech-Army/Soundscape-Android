@@ -11,7 +11,7 @@
     <string name="osm_water_tank">Резервоар за воду</string>
     <string name="osm_sty">Свињац</string>
     <string name="osm_navigationaid">Ваздухопловно навигационо средство</string>
-    <string name="osm_terminal">Терминал</string>
+    <string name="osm_terminal">Аеродромски терминал</string>
     <string name="osm_water_tap">Славина за воду</string>
     <string name="osm_water_well">Бунар</string>
     <string name="osm_petroleum_well">Нафтна бушотина</string>
@@ -29,7 +29,7 @@
     <string name="osm_traffic_cones">Саобраћајни чуњеви</string>
     <string name="osm_firepit">Ложиште на отвореном</string>
     <string name="osm_stone">Камен</string>
-    <string name="osm_surveillance">Видео надзор</string>
+    <string name="osm_surveillance">Надзорна камера</string>
     <string name="osm_monitoring_station">Мерна станица</string>
     <string name="osm_wayside_shrine">Капелица крај пута</string>
     <string name="osm_wayside_cross">Крст крај пута</string>
@@ -71,7 +71,7 @@
     <string name="osm_sun_protection">Радња за тенде и ролетне</string>
     <string name="osm_sculptor">Вајарски атеље</string>
     <string name="osm_metal_construction">Радионица за металне конструкције</string>
-    <string name="osm_handicraft">Продавница ручних радова</string>
+    <string name="osm_handicraft">Радионица ручних радова</string>
     <string name="osm_cowshed">Штала за краве</string>
     <string name="osm_cabin">Брвнара</string>
     <string name="osm_barn">Амбар</string>
@@ -94,12 +94,12 @@
     <string name="osm_running">Стаза за трчање</string>
     <string name="osm_glaziery">Стакларска радња</string>
     <string name="osm_garages">Гараже</string>
-    <string name="osm_retail">Малопродајна радња</string>
+    <string name="osm_retail">Зграда са продавницама</string>
     <string name="osm_hotel">Хотел</string>
     <string name="osm_camp_site">Камп</string>
     <string name="osm_rugby_league">Рагби лига</string>
     <string name="osm_roller_skating">Клизање на ролерима</string>
-    <string name="osm_multi">Вишенаменско</string>
+    <string name="osm_multi">Вишенаменски спортски објекат</string>
     <string name="osm_ice_hockey">Хокеј на леду</string>
     <string name="osm_hapkido">Хапкидо</string>
     <string name="osm_croquet">Крокет</string>
@@ -114,8 +114,8 @@
     <string name="osm_funeral_directors">Погребно предузеће</string>
     <string name="osm_dry_cleaning">Хемијско чишћење</string>
     <string name="osm_copyshop">Копирница</string>
-    <string name="osm_chalet">Планинска кућица</string>
-    <string name="osm_apartment">Стан</string>
+    <string name="osm_chalet">Кућа за одмор</string>
+    <string name="osm_apartment">Апартман</string>
     <string name="osm_water_ski">Скијање на води</string>
     <string name="osm_water_polo">Ватерполо</string>
     <string name="osm_table_soccer">Стони фудбал</string>
@@ -290,7 +290,7 @@
     <string name="osm_it">ИТ услуге</string>
     <string name="osm_foundation">Добротворна фондација</string>
     <string name="osm_employment_agency">Агенција за запошљавање</string>
-    <string name="osm_educational_institution">Образовна установа</string>
+    <string name="osm_educational_institution">Канцеларија образовне установе</string>
     <string name="osm_adoption_agency">Агенција за усвајање</string>
     <string name="osm_miniature_golf">Мини голф</string>
     <string name="osm_building">Зграда</string>
@@ -302,7 +302,7 @@
     <string name="osm_plumber">Водоинсталатер</string>
     <string name="osm_plasterer">Гипсар</string>
     <string name="osm_painter">Молер</string>
-    <string name="osm_jeweller">Златарска радња</string>
+    <string name="osm_jeweller">Златарска радионица</string>
     <string name="osm_floorer">Полагач подова</string>
     <string name="osm_distillery">Дестилерија</string>
     <string name="osm_carpet_layer">Полагач тепиха</string>
@@ -336,16 +336,16 @@
     <string name="osm_gaelic_games">Галски спортови</string>
     <string name="osm_diving">Скокови у воду</string>
     <string name="osm_darts">Пикадо</string>
-    <string name="osm_climbing_adventure">Авантуристички парк за пењање</string>
+    <string name="osm_climbing_adventure">Авантуристички парк</string>
     <string name="osm_basketball">Кошарка</string>
     <string name="osm_bandy">Бенди</string>
     <string name="osm_australian_football">Аустралијски фудбал</string>
     <string name="osm_9pin">Куглање са девет чунева</string>
-    <string name="osm_vacant">Празан простор</string>
+    <string name="osm_vacant">Празан локал</string>
     <string name="osm_lottery">Продавница лутрије</string>
     <string name="osm_trophy">Продавница трофеја</string>
-    <string name="osm_music">Продавница музике</string>
-    <string name="osm_games">Продавница игара</string>
+    <string name="osm_music">Продавница плоча</string>
+    <string name="osm_games">Продавница друштвених игара</string>
     <string name="osm_tyres">Продавница гума</string>
     <string name="osm_sports">Продавница спортске опреме</string>
     <string name="osm_outdoor">Продавница опреме за боравак у природи</string>
@@ -886,7 +886,7 @@
     <string name="osm_tax_advisor">Порески саветник</string>
     <string name="osm_private_investigator">Приватни детектив</string>
     <string name="osm_government">Државна установа</string>
-    <string name="osm_forestry">Шумарство</string>
+    <string name="osm_forestry">Шумска управа</string>
     <string name="osm_estate_agent">Агенција за некретнине</string>
     <string name="osm_spring">Извор</string>
     <string name="osm_golf_course">Голф терен</string>
@@ -907,7 +907,7 @@
     <string name="osm_swingerclub">Свингер клуб</string>
     <string name="osm_doctors">Лекарска ординација</string>
     <string name="osm_driving_school">Аутошкола</string>
-    <string name="osm_free_flying">Слободно летење</string>
+    <string name="osm_free_flying">Место за параглајдинг</string>
     <string name="osm_religion">Верска организација</string>
     <string name="osm_kiosk">Киоск</string>
     <string name="osm_residential">Стамбено подручје</string>
@@ -1116,7 +1116,7 @@
     <string name="osm_road_works">Радови на путу</string>
     <string name="osm_lock_gate">Врата преводнице</string>
     <string name="osm_sinkhole">Вртача</string>
-    <string name="osm_range">Стрелиште</string>
+    <string name="osm_range">Војно стрелиште</string>
     <string name="osm_ambulance_station">Станица хитне помоћи</string>
     <string name="osm_spikes">Шиљци</string>
     <string name="osm_generic_hazard">Општа опасност</string>
@@ -1451,7 +1451,7 @@
     <string name="trademark_disclaimer">Сви називи производа, компанија и логотипи трећих страна су заштитни знакови или регистровани заштитни знакови и остају у власништву својих носилаца права.</string>
     <string name="osm_office_building">Пословна зграда</string>
     <string name="osm_school_building">Школска зграда</string>
-    <string name="osm_covered_pavilion">Наткривени павиљон</string>
+    <string name="osm_covered_pavilion">Наткривени простор</string>
     <string name="osm_convenience_store">Мини маркет</string>
     <string name="osm_building_entrance">Улаз у зграду</string>
     <string name="osm_restroom">Тоалет</string>
@@ -1584,7 +1584,7 @@
     <string name="osm_access_point">Ознака локације за хитне службе</string>
     <string name="osm_life_ring">Појас за спасавање</string>
     <string name="osm_generic_info">Опште информације</string>
-    <string name="osm_turntable">Окретница</string>
+    <string name="osm_turntable">Железничка окретница</string>
     <string name="osm_survey_point">Геодетска тачка</string>
     <string name="osm_snow_net">Заштитна мрежа од снега</string>
     <string name="osm_silo">Силос</string>

@@ -147,7 +147,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "CROSS-LANGUAGE: the name, like the English, says a school itself, which the comment rules out; this is an organisation's office.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_energy",
@@ -187,7 +187,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Same name as the sport shooting range osm_pitch_shooting; the military one is a danger to know about.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_training_area",
@@ -267,7 +267,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Magasin de musique is easily heard as an instrument shop, which is osm_musical_instrument; this one sells records and CDs.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_football",
@@ -287,7 +287,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Surveillance alone doesn't say that the object is a camera.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_access_point",
@@ -377,7 +377,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Sounds identical to osm_apartments and doesn't say that it is a holiday let.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_static_caravan",
@@ -427,6 +427,6 @@
     "severity": "low",
     "category": "terminology",
     "reason": "Foresterie names the discipline; this is an office.",
-    "status": "open"
+    "status": "changed"
   }
 ]

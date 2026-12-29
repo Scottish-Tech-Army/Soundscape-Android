@@ -212,3 +212,22 @@ Words made consistent: «основно меню», «мултимедийни �
 - `osm_multi` «Многофункционален» → «Съоръжение за различни спортове». A bare masculine adjective ('multifunctional') with no noun, not understandable when heard alone.
 - `osm_kissing_gate` «Порта тип „целувка“» → «Пешеходна порта». Literal 'gate of the kiss type', which means nothing in Bulgarian; the comment says it has nothing to do with kissing.
 - `osm_kent_carriage_gap` «Кентски процеп за карета» → «Проход за каруци». Word-for-word 'Kentish slit for a carriage' is not understandable; it is a gap between posts that lets carriages through.
+
+**2026-12-29 — 20 more map names whose English was vague, no speaker involved.** The English now says what each feature is. `osm_free_flying` has the name of `osm_pitch_free_flying`, the same places. All `unconfirmed`.
+- `osm_surveillance` «Видеонаблюдение» → «Камера за видеонаблюдение»
+- `osm_handicraft` «Магазин за занаятчийски изделия» → «Занаятчийска работилница»
+- `osm_range` «Стрелбище» → «Военно стрелбище»
+- `osm_apartment` «Апартамент» → «Ваканционен апартамент»
+- `osm_chalet` «Шале» → «Ваканционна къща»
+- `osm_covered_pavilion` «Покрит павилион» → «Навес»
+- `osm_turntable` «Въртяща се платформа» → «Железопътна въртяща платформа»
+- `osm_climbing_adventure` «Приключенско катерене» → «Въжен парк»
+- `osm_educational_institution` «Образователна организация» → «Офис на образователна организация»
+- `osm_free_flying` «Свободен полет» → «Зона за парапланеризъм»
+- `osm_vacant` «Незает имот» → «Празен магазин»
+- `osm_terminal` «Терминал» → «Летищен терминал»
+- `osm_games` «Магазин за игри» → «Магазин за настолни игри»
+- `osm_jeweller` «Бижутерия» → «Бижутерско ателие»
+- `osm_retail` «Магазин на дребно» → «Сграда с магазини»
+- `osm_music` «Магазин за музика» → «Магазин за музикални записи»
+- `osm_art` «Магазин за изкуство» → «Магазин за произведения на изкуството»

@@ -207,7 +207,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«প্যাভিলিয়ন» is mainly a cricket pavilion in Bengali, which the comment rules out; this is an open-sided roof on posts.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_shelter",
@@ -267,7 +267,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Alone it is heard as a record player, which the comment rules out.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_mast",
@@ -317,7 +317,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«টার্মিনাল» alone is commonly a bus terminal in Bengali; this is an airport building.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_pylon",
@@ -337,7 +337,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Names the activity of surveillance, not the camera.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_wayside_shrine",
@@ -447,7 +447,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Multi-purpose use\" on its own does not say that it is a place for sport.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_chalet",
@@ -457,7 +457,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«শ্যালে» is not understood in Bengali; it is a holiday cottage to rent.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_apartment",
@@ -467,7 +467,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Same name as osm_apartments (a block of flats); this is a single holiday flat.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_shoemaker",
@@ -507,7 +507,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«শিক্ষা প্রতিষ্ঠান» is a school or college, which the comment rules out; it is an organisation's office.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_energy",
@@ -527,7 +527,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Thrilling ascent\" does not name a place; it is an adventure park with rope walks.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_vacant",
@@ -537,7 +537,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Vacant property\" could be empty land or a house; it is an empty, closed shop.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_games",
@@ -547,7 +547,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«গেমস» is heard as video games, which are a different feature (osm_video_games).",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_bunker_silo",
@@ -617,7 +617,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Free flight\" word for word does not name a place or the sport; osm_pitch_free_flying already uses this name for the same thing.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_roundhouse",
@@ -737,7 +737,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Same name as the sport shooting range (osm_pitch_shooting); this one is military.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_sump_buster",

@@ -87,7 +87,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "This is a workshop where things are made, and \"Craft Shop\" is already osm_craft, which sells materials.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_surveillance",
@@ -97,7 +97,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "The feature is a camera; \"Surveillance System\" doesn't tell the listener that.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_apartment",
@@ -107,7 +107,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Flat\" alone sounds like someone's home, not a flat rented to holidaymakers.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_chalet",
@@ -117,7 +117,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "CROSS-LANGUAGE: the tag covers any self-catering holiday cottage, while a chalet is a wooden or Alpine-style building.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_retail",
@@ -127,7 +127,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "CROSS-LANGUAGE: this is a building that contains shops, not one shop.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_public",
@@ -147,7 +147,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "CROSS-LANGUAGE: a pavilion in the UK is usually a sports pavilion, which the comment rules out; this is a roof on posts.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_navigationaid",
@@ -177,7 +177,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "CROSS-LANGUAGE: \"Beacon\" alone is the app's own word for its audio beacon, which the comment says to avoid.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_training_area",
@@ -207,7 +207,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "CROSS-LANGUAGE: \"Forestry\" sounds like woodland; the comment says it is the office, not the forest.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_educational_institution",
@@ -217,7 +217,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "CROSS-LANGUAGE: \"Educational Institution\" sounds like a school or college, which the comment rules out.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_ses_station",
@@ -247,7 +247,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "CROSS-LANGUAGE: an art shop in the UK usually sells paints and brushes, but this one sells works of art.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_music",
@@ -257,7 +257,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "CROSS-LANGUAGE: a music shop in the UK often means instruments, which have their own string; this one sells records and CDs.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_games",
@@ -267,7 +267,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "CROSS-LANGUAGE: \"Games Shop\" is usually heard as video games, which are osm_video_games.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_car_sharing",
@@ -307,7 +307,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "CROSS-LANGUAGE: \"Climbing Adventure\" doesn't name a place; the UK term for this kind of park is a high ropes course.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_9pin",
@@ -337,7 +337,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "CROSS-LANGUAGE: few listeners know \"free flight\" as a name for paragliding and hang gliding.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_fencing",
@@ -377,7 +377,7 @@
     "severity": "low",
     "category": "terminology",
     "reason": "This is a workshop that makes and repairs jewellery, but it has the same name as the shop, osm_jewelry.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_shoemaker",
@@ -397,7 +397,7 @@
     "severity": "low",
     "category": "terminology",
     "reason": "CROSS-LANGUAGE: this is an empty shop, while \"property\" could be a house.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_works",

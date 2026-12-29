@@ -17,11 +17,11 @@ Each `<code>-findings.json` is a list of
 | Severity | Open | Changed |
 |---|---|---|
 | high | 0 | 586 |
-| medium | 1221 | 247 |
-| low | 315 | 6 |
+| medium | 880 | 588 |
+| low | 284 | 37 |
 
 What was changed, and why, is in each `translations/guidance/<code>.md` under
-2026-12-29. `source` is the English at review time: 19 names were changed afterwards.
+2026-12-29. `source` is the English at review time: 39 names were changed afterwards.
 
 Before applying an open finding:
 
