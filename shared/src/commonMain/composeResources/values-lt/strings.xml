@@ -1586,7 +1586,7 @@ Ir toliau praneškite apie visas, net ir smulkias, problemas per pagrindinio men
     <string name="osm_water_point">Vandens kolonėlė</string>
     <string name="osm_subway_entrance">Įėjimas į metro</string>
     <string name="osm_cave_entrance">Įėjimas į urvą</string>
-    <string name="osm_swing_gate">Varstomi vartai</string>
+    <string name="osm_swing_gate">Pasukamas užkardas</string>
     <string name="osm_stile">Perlipa</string>
     <string name="osm_car_sharing">Dalijimosi automobiliais vieta</string>
     <string name="osm_customer_service">Klientų aptarnavimas</string>
