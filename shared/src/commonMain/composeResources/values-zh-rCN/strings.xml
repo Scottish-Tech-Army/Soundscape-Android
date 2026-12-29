@@ -179,7 +179,7 @@
     <string name="osm_water_tank">储水罐</string>
     <string name="osm_sty">猪圈</string>
     <string name="osm_navigationaid">航空助航标志</string>
-    <string name="osm_terminal">客运站</string>
+    <string name="osm_terminal">航站楼</string>
     <string name="osm_water_tap">水龙头</string>
     <string name="osm_water_well">水井</string>
     <string name="osm_petroleum_well">油井</string>
@@ -504,7 +504,7 @@
     <string name="osm_gaelic_games">盖尔运动场</string>
     <string name="osm_diving">跳水池</string>
     <string name="osm_darts">飞镖场</string>
-    <string name="osm_climbing_adventure">攀岩探险</string>
+    <string name="osm_climbing_adventure">高空绳索乐园</string>
     <string name="osm_basketball">篮球场</string>
     <string name="osm_bandy">班迪球场</string>
     <string name="osm_australian_football">澳式橄榄球场</string>
@@ -513,7 +513,7 @@
     <string name="osm_lottery">彩票店</string>
     <string name="osm_trophy">奖杯店</string>
     <string name="osm_music">唱片店</string>
-    <string name="osm_games">游戏店</string>
+    <string name="osm_games">桌游店</string>
     <string name="osm_tyres">轮胎店</string>
     <string name="osm_sports">体育用品店</string>
     <string name="osm_outdoor">户外用品店</string>
@@ -594,7 +594,7 @@
     <string name="osm_video_games">电子游戏店</string>
     <string name="osm_model">模型店</string>
     <string name="osm_frame">画框店</string>
-    <string name="osm_art">美术用品店</string>
+    <string name="osm_art">艺术品店</string>
     <string name="osm_car_parts">汽车配件店</string>
     <string name="osm_radiotechnics">无线电器材店</string>
     <string name="osm_bed">床具店</string>

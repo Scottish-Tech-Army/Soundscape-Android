@@ -805,7 +805,7 @@
     <string name="osm_garden">정원</string>
     <string name="osm_park">공원</string>
     <string name="osm_picnic_table">피크닉 테이블</string>
-    <string name="osm_information">안내소</string>
+    <string name="osm_information">안내 시설</string>
     <string name="osm_fire_extinguisher">소화기</string>
     <string name="osm_defibrillator">자동심장충격기</string>
     <string name="osm_guide">여행 가이드 사무소</string>
@@ -854,7 +854,7 @@
     <string name="osm_traffic_cones">교통 콘</string>
     <string name="osm_firepit">모닥불 자리</string>
     <string name="osm_stone">돌</string>
-    <string name="osm_surveillance">감시 구역</string>
+    <string name="osm_surveillance">감시 카메라</string>
     <string name="osm_monitoring_station">관측소</string>
     <string name="osm_wayside_shrine">노변 사당</string>
     <string name="osm_wayside_cross">노변 십자가</string>
@@ -1097,7 +1097,7 @@
     <string name="osm_car_repair">자동차 정비소</string>
     <string name="osm_hifi">오디오 기기점</string>
     <string name="osm_lamps">조명 매장</string>
-    <string name="osm_kitchen">주방용품점</string>
+    <string name="osm_kitchen">주방 가구점</string>
     <string name="osm_interior_decoration">인테리어 소품점</string>
     <string name="osm_houseware">생활용품점</string>
     <string name="osm_erotic">성인용품점</string>
@@ -1169,8 +1169,8 @@
     <string name="osm_vacant">공실 건물</string>
     <string name="osm_lottery">복권 판매점</string>
     <string name="osm_trophy">트로피 판매점</string>
-    <string name="osm_music">음악용품점</string>
-    <string name="osm_games">게임 판매점</string>
+    <string name="osm_music">음반 가게</string>
+    <string name="osm_games">보드게임 판매점</string>
     <string name="osm_tyres">타이어 판매점</string>
     <string name="osm_sports">스포츠용품점</string>
     <string name="osm_outdoor">아웃도어용품점</string>
@@ -1251,7 +1251,7 @@
     <string name="osm_video_games">비디오 게임 상점</string>
     <string name="osm_model">모형 상점</string>
     <string name="osm_frame">액자점</string>
-    <string name="osm_art">미술용품점</string>
+    <string name="osm_art">미술품 판매점</string>
     <string name="osm_car_parts">자동차 부품점</string>
     <string name="osm_radiotechnics">무선기기 상점</string>
     <string name="osm_bed">침대 상점</string>
@@ -1463,7 +1463,7 @@
     <string name="osm_water_point">급수대</string>
     <string name="osm_subway_entrance">지하철역 입구</string>
     <string name="osm_cave_entrance">동굴 입구</string>
-    <string name="osm_swing_gate">여닫이문</string>
+    <string name="osm_swing_gate">여닫이 차단봉</string>
     <string name="osm_stile">울타리 계단</string>
     <string name="osm_car_sharing">카셰어링</string>
     <string name="osm_customer_service">고객 서비스</string>

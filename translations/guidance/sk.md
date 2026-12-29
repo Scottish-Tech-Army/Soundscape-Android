@@ -175,3 +175,13 @@ Not changed: «do» with the app's own place words («do Poštová schránka»),
 - `osm_signal` «Signalizačné zariadenie» → «Železničné návestidlo»
 - `osm_energy` «Energetická spoločnosť» → «Obchod s energetickými zariadeniami»
 - `osm_beach_resort` «Plážový rezort» → «Pláž s vybavením»
+
+**2026-12-29 — serious faults from the review against the corrected English comments, no speaker involved.** All `unconfirmed`.
+- `osm_busway` «Autobusový pruh» → «Cesta pre autobusy». 'Autobusový pruh' is a bus lane on an ordinary road, which the comment rules out.
+- `osm_terminal` «Dopravný terminál» → «Letiskový terminál». 'Dopravný terminál' in Slovak is a bus and rail interchange, not an airport terminal.
+- `osm_amusement_arcade` «Herňa s hracími automatmi» → «Herňa s videohrami». 'Hracie automaty' are slot machines, so this names a gambling hall, which the comment rules out.
+- `osm_social_facility` «Sociálne zariadenie» → «Zariadenie sociálnych služieb». 'Sociálne zariadenie' is a common Slovak expression for toilets, so a listener would expect a WC.
+- `osm_music` «Hudobniny» → «Obchod s CD a platňami». 'Hudobniny' are sheet music and instruments; this shop sells records and CDs, and instruments have their own name.
+- `osm_swing_gate` «Otváracia bránka» → «Otočná závora». 'Otváracia bránka' is a small gate for people; this is a bar that turns sideways to let vehicles through.
+- `osm_hampshire_gate` «Hampshirská bránka» → «Drôtená bránka». 'Hampshirská bránka' means nothing to a Slovak listener; this is an unhookable piece of wire fence.
+- `osm_kent_carriage_gap` «Kentská medzera» → «Stĺpiky proti autám». 'Kentská medzera' ('Kentish gap') means nothing to a Slovak listener; it is a row of posts that stops cars.

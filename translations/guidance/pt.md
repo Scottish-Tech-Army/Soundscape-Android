@@ -147,3 +147,11 @@ Left for a speaker: `beacon_styles_drop` «Queda» (Microsoft's, "a fall"): «Go
 - `osm_signal` «Sinal» → «Sinal ferroviário»
 - `osm_energy` «Empresa de energia» → «Loja de equipamentos de energia»
 - `osm_beach_resort` «Estância balnear» → «Praia concessionada»
+
+**2026-12-29 — serious faults from the review against the corrected English comments, no speaker involved.** All `unconfirmed`.
+- `osm_covered_pavilion` «Pavilhão coberto» → «Telheiro». «Pavilhão» is a sports or exhibition hall, so this sounds like an indoor hall; the feature is an open-sided roof on posts, which is a «telheiro».
+- `osm_busway` «Corredor para Autocarros» → «Estrada exclusiva para autocarros». «Corredor» for buses is the usual Portuguese term for a bus lane on an ordinary road, which the comment rules out.
+- `osm_dormitory` «Dormitório» → «Residência de estudantes». «Dormitório» is a room with many beds, which the comment rules out; the feature is a residential building, usually for students.
+- `osm_college` «Faculdade» → «Escola pós-secundária». «Faculdade» is a faculty of a university, and the comment says that this is not a university.
+- `osm_department_store` «Grande armazém» → «Grandes armazéns». The singular «grande armazém» is heard as a large warehouse; a department store is always the plural «grandes armazéns».
+- `osm_horse_stile` «Passagem para Cavalos» → «Barreira baixa para passagem de cavalos». «Passagem para cavalos» sounds like a road crossing, as in «passagem para peões», which the comment rules out; it is a low barrier to step over.

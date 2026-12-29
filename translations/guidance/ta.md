@@ -146,3 +146,9 @@ Left for a speaker:
 - `osm_signal` «சமிக்ஞை» → «ரயில் சமிக்ஞை»
 - `osm_energy` «எரிசக்தி நிறுவனம்» → «எரிசக்தி உபகரணக் கடை»
 - `osm_beach_resort` «கடற்கரை ஓய்வு விடுதி» → «வசதிகளுள்ள கடற்கரை»
+
+**2026-12-29 — serious faults from the review against the corrected English comments, no speaker involved.** All `unconfirmed`.
+- `osm_music` «இசைக் கருவி கடை» → «இசைத்தட்டுக் கடை». Says musical instrument shop, the same as osm_musical_instrument; this shop sells records and CDs.
+- `osm_horse_stile` «குதிரை கடவை» → «குதிரை தாண்டும் தடுப்பு». Says 'horse crossing', which the comment rules out; it is a low barrier that horses step over.
+- `osm_climbing_adventure` «சாகச மலையேற்றம்» → «கயிறு சாகசப் பூங்கா». Says 'adventure mountaineering'; it is a park with rope walks and wires between trees.
+- `osm_garage` «வாகன கராஜ்» → «வாகன நிறுத்தக் கொட்டகை». The loanword «கராஜ்» is commonly heard as a repair workshop, which the comment rules out; the suggestion is the singular of osm_garages.

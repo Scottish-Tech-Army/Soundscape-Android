@@ -655,7 +655,7 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="osm_silo">Silo</string>
     <string name="osm_mast">Mât</string>
     <string name="osm_bird_hide">Cache d'observation d'oiseaux</string>
-    <string name="osm_transformer_tower">Pylône transformateur</string>
+    <string name="osm_transformer_tower">Tour de transformateur</string>
     <string name="osm_generic_object">Objet générique</string>
     <string name="osm_signal">Signal ferroviaire</string>
     <string name="osm_rock">Rocher</string>
@@ -686,7 +686,7 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="osm_firepit">Foyer extérieur</string>
     <string name="osm_stone">Pierre remarquable</string>
     <string name="osm_surveillance">Surveillance</string>
-    <string name="osm_monitoring_station">Station de surveillance</string>
+    <string name="osm_monitoring_station">Station de mesure</string>
     <string name="osm_wayside_shrine">Oratoire</string>
     <string name="osm_wayside_cross">Croix de chemin</string>
     <string name="osm_tomb">Tombeau</string>
@@ -964,7 +964,7 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="osm_carpet_layer">Poseur de tapis</string>
     <string name="osm_beekeeper">Apiculteur</string>
     <string name="osm_public">Équipement public</string>
-    <string name="osm_dormitory">Dortoir</string>
+    <string name="osm_dormitory">Résidence étudiante</string>
     <string name="osm_apartments">Appartements</string>
     <string name="osm_internet_cafe">Cybercafé</string>
     <string name="osm_shoe_shop">Magasin de chaussures</string>
@@ -1259,7 +1259,7 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="osm_castle">Château</string>
     <string name="osm_aircraft">Aéronef</string>
     <string name="osm_digester">Digesteur d’eaux usées</string>
-    <string name="osm_sally_port">Porte de sortie sécurisée</string>
+    <string name="osm_sally_port">Entrée sécurisée</string>
     <string name="osm_aerodrome">Aérodrome</string>
     <string name="osm_shopping_mall">Centre commercial</string>
     <string name="osm_cinema">Cinéma</string>
@@ -1295,7 +1295,7 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="osm_customer_service">Service à la clientèle</string>
     <string name="osm_watering_place">Abreuvoir</string>
     <string name="osm_platform">Quai</string>
-    <string name="osm_horse_stile">Passage pour chevaux</string>
+    <string name="osm_horse_stile">Barrière basse pour chevaux</string>
     <string name="osm_bureau_de_change">Bureau de change</string>
     <string name="osm_stairs">Escaliers</string>
     <string name="osm_bicycle_rental">Location de vélos</string>
@@ -1357,7 +1357,7 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="osm_railway">Voie ferrée</string>
     <string name="osm_wood">Bois</string>
     <string name="osm_pavillion">Pavillon sportif</string>
-    <string name="osm_sport">Équipement sportif</string>
+    <string name="osm_sport">Installation sportive</string>
     <string name="osm_health_food">Magasin d'aliments naturels</string>
     <string name="osm_events_venue">Lieu d'événements</string>
     <string name="menu_help">Aide</string>

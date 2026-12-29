@@ -112,7 +112,7 @@
     <string name="osm_it">آئی ٹی خدمات</string>
     <string name="osm_foundation">فلاحی ادارہ</string>
     <string name="osm_employment_agency">روزگار ایجنسی</string>
-    <string name="osm_educational_institution">تعلیمی ادارہ</string>
+    <string name="osm_educational_institution">تعلیمی تنظیم کا دفتر</string>
     <string name="osm_adoption_agency">گود لینے کی ایجنسی</string>
     <string name="osm_miniature_golf">منی گولف</string>
     <string name="osm_building">عمارت</string>
@@ -252,7 +252,7 @@
     <string name="osm_hut">جھونپڑی</string>
     <string name="osm_static_caravan">رہائشی کیریوان</string>
     <string name="osm_bollard">رکاوٹ کھمبا</string>
-    <string name="osm_block">بلاک</string>
+    <string name="osm_block">رکاوٹی بلاک</string>
     <string name="osm_waste_disposal">فضلہ ٹھکانے لگانے کی جگہ</string>
     <string name="osm_photo_booth">فوٹو بوتھ</string>
     <string name="osm_bbq">باربی کیو</string>
@@ -338,7 +338,7 @@
     <string name="osm_sailing">بادبانی کشتی رانی</string>
     <string name="osm_safety_training">حفاظتی تربیت</string>
     <string name="osm_rowing">کشتی رانی</string>
-    <string name="osm_model_aerodrome">ماڈل ہوائی اڈہ</string>
+    <string name="osm_model_aerodrome">ماڈل ہوائی جہازوں کا میدان</string>
     <string name="osm_korfball">کورف بال</string>
     <string name="osm_ice_stock">آئس اسٹاک</string>
     <string name="osm_gymnastics">جمناسٹکس</string>
@@ -488,7 +488,7 @@
     <string name="trademark_disclaimer">تمام تھرڈ پارٹی مصنوعات اور کمپنیوں کے نام اور لوگوز ٹریڈ مارکس یا رجسٹرڈ ٹریڈ مارکس ہیں اور اپنے متعلقہ مالکان کی ملکیت ہیں۔</string>
     <string name="osm_office_building">دفتری عمارت</string>
     <string name="osm_school_building">اسکول کی عمارت</string>
-    <string name="osm_covered_pavilion">چھت دار پویلین</string>
+    <string name="osm_covered_pavilion">ستونوں والی چھت</string>
     <string name="osm_convenience_store">کریانہ اسٹور</string>
     <string name="osm_building_entrance">عمارت کا داخلی راستہ</string>
     <string name="osm_restroom">بیت الخلاء</string>
@@ -986,7 +986,7 @@
     <string name="osm_gasometer">گیس ٹینک</string>
     <string name="osm_water_park">واٹر پارک</string>
     <string name="osm_bandstand">بینڈ اسٹینڈ</string>
-    <string name="osm_wreck">جہاز کا ملبہ</string>
+    <string name="osm_wreck">بحری جہاز کا ملبہ</string>
     <string name="osm_pillory">سزا کا کاٹھ</string>
     <string name="osm_monastery">خانقاہ</string>
     <string name="osm_locomotive">ریل انجن</string>
@@ -1049,7 +1049,7 @@
     <string name="osm_car_rental">کار کرایہ سروس</string>
     <string name="osm_pedestrianised_area">پیدل چلنے والوں کا علاقہ</string>
     <string name="osm_escalator">ایسکلیٹر</string>
-    <string name="osm_shelter">پناہ گاہ</string>
+    <string name="osm_shelter">سائبان</string>
     <string name="osm_water_point">پانی بھرنے کا مقام</string>
     <string name="osm_subway_entrance">سب وے کا داخلی راستہ</string>
     <string name="osm_cave_entrance">غار کا داخلی راستہ</string>

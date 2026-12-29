@@ -997,7 +997,7 @@
     <string name="osm_gaelic_games">கேலிக் விளையாட்டு</string>
     <string name="osm_diving">நீரில் குதிக்கும் இடம்</string>
     <string name="osm_darts">டார்ட்ஸ்</string>
-    <string name="osm_climbing_adventure">சாகச மலையேற்றம்</string>
+    <string name="osm_climbing_adventure">கயிறு சாகசப் பூங்கா</string>
     <string name="osm_basketball">கூடைப்பந்து</string>
     <string name="osm_bandy">பாண்டி (பனி ஹாக்கி)</string>
     <string name="osm_australian_football">ஆஸ்திரேலிய கால்பந்து</string>
@@ -1005,7 +1005,7 @@
     <string name="osm_vacant">காலி இடம்</string>
     <string name="osm_lottery">லாட்டரி கடை</string>
     <string name="osm_trophy">கோப்பை கடை</string>
-    <string name="osm_music">இசைக் கருவி கடை</string>
+    <string name="osm_music">இசைத்தட்டுக் கடை</string>
     <string name="osm_games">பலகை விளையாட்டுகள் கடை</string>
     <string name="osm_tyres">டயர் கடை</string>
     <string name="osm_sports">விளையாட்டு உபகரண கடை</string>
@@ -1040,7 +1040,7 @@
     <string name="osm_parquet_layer">பார்க்கே தரை பதிப்பவர்</string>
     <string name="osm_gardener">தோட்டக்காரர்</string>
     <string name="osm_stable">குதிரை லாயம்</string>
-    <string name="osm_garage">வாகன கராஜ்</string>
+    <string name="osm_garage">வாகன நிறுத்தக் கொட்டகை</string>
     <string name="osm_transportation">போக்குவரத்து வசதி</string>
     <string name="osm_house">வீடு</string>
     <string name="osm_helipad">ஹெலிகாப்டர் தளம்</string>
@@ -1305,7 +1305,7 @@
     <string name="osm_customer_service">வாடிக்கையாளர் சேவை</string>
     <string name="osm_watering_place">கால்நடைகளுக்கான நீர் இடம்</string>
     <string name="osm_platform">நடைமேடை</string>
-    <string name="osm_horse_stile">குதிரை கடவை</string>
+    <string name="osm_horse_stile">குதிரை தாண்டும் தடுப்பு</string>
     <string name="osm_bureau_de_change">நாணய மாற்று அலுவலகம்</string>
     <string name="osm_stairs">படிக்கட்டுகள்</string>
     <string name="osm_bicycle_rental">சைக்கிள் வாடகை</string>

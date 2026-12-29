@@ -126,3 +126,17 @@ Left for a speaker:
 - `osm_signal` «Sigina» → «Siginar Jirgin Ƙasa»
 - `osm_energy` «Kamfanin Makamashi» → «Shagon Kayan Makamashi»
 - `osm_beach_resort` «Otal a Bakin Teku» → «Bakin Tekun Wanka»
+
+**2026-12-29 — serious faults from the review against the corrected English comments, no speaker involved.** All `unconfirmed`.
+- `stationary_on_way` «Ba a motsi a kan %1$s» → «Kuna tsaye a kan %1$s». Impersonal 'there is no movement on X' sounds like stopped traffic; the comment says it is the user who is standing still.
+- `osm_kiln` «Tanda» → «Tandar Gasa Tubali». 'Tanda' alone is a cooking oven, which the comment rules out.
+- `osm_traffic_cones` «Kwanon Tsaro na Hanya» → «Mazugan Tsaron Hanya». 'Kwano' is a bowl or sheet metal, not a cone.
+- `osm_pastry` «Kantin Gurasa» → «Kantin Kek». 'Gurasa' is bread, which the comment assigns to the bakery; this shop sells cakes and pastries.
+- `osm_garage` «Garaji» → «Garejin Ajiye Mota». Bare 'garaji' in Hausa is usually a repair workshop or motor park, and the comment rules out a repair workshop.
+- `osm_apartment` «Ɗakin Zama» → «Gidan Haya na Masu Hutu». 'Ɗakin zama' is a living room, not a holiday flat.
+- `osm_forestry` «Gandun Daji» → «Ofishin Gandun Daji». Names the forest reserve itself, which the comment rules out; it is a forestry office.
+- `osm_floorer` «Mai Shimfiɗa Bene» → «Mai Yin Daɓe». 'Bene' is an upper storey or multi-storey building, not a floor surface ('daɓe').
+- `osm_climbing_adventure` «Hawan Dutse Mai Kasada» → «Wurin Wasan Hawan Igiya». Says 'risky rock climbing'; it is an adventure park with rope walks between trees or poles.
+- `osm_music` «Shagon Kayan Kiɗa» → «Shagon Faifan Waƙa». Same as the musical instrument shop; the comment says this one sells recorded music.
+- `osm_outdoor` «Shagon Kayan Waje» → «Shagon Kayan Yawon Daji». 'Kayan waje' is commonly understood as foreign or imported goods, not outdoor equipment.
+- `osm_kent_carriage_gap` «Ramin Ƙetarewa na Kent» → «Sandunan Hana Motoci na Kent». 'Rami' is a hole or pit, so it warns of a hole in the path; it is a row of posts that stops cars.

@@ -1086,7 +1086,7 @@
     <string name="osm_video_games">Магазин видеоигр</string>
     <string name="osm_model">Магазин моделей</string>
     <string name="osm_frame">Рамочная мастерская</string>
-    <string name="osm_art">Художественный магазин</string>
+    <string name="osm_art">Магазин произведений искусства</string>
     <string name="osm_car_parts">Магазин автозапчастей</string>
     <string name="osm_radiotechnics">Магазин радиотехники</string>
     <string name="osm_bed">Магазин кроватей</string>
@@ -1256,7 +1256,7 @@
     <string name="osm_swimming_area">Место для купания</string>
     <string name="osm_slipway">Спуск для лодок</string>
     <string name="osm_nature_reserve">Заповедник</string>
-    <string name="osm_marina">Марина</string>
+    <string name="osm_marina">Яхтенная стоянка</string>
     <string name="osm_ice_rink">Каток</string>
     <string name="osm_manor">Усадьба</string>
     <string name="osm_city_gate">Городские ворота</string>

@@ -153,3 +153,9 @@ Left for a speaker: `osm_chemist` is «Apotek», the same as the pharmacy. The l
 - `osm_signal` «Signal» → «Järnvägssignal»
 - `osm_energy` «Energibolag» → «Butik för energiutrustning»
 - `osm_beach_resort` «Strandresort» → «Badstrand med service»
+
+**2026-12-29 — serious faults from the review against the corrected English comments, no speaker involved.** All `unconfirmed`.
+- `osm_barn` «Ladugård» → «Lada». 'Ladugård' is a building for cattle; a barn for crops, hay or machinery is 'lada'.
+- `osm_monitoring_station` «Övervakningsstation» → «Mätstation». 'Övervakningsstation' suggests surveillance; this station measures air, weather or water level.
+- `osm_water_utility` «Vattenverk» → «Vattenbolag». 'Vattenverk' is a water treatment plant and already the name of osm_water_works; this is the water company's office.
+- `stationary_on_way` «Ingen rörelse på %1$s» → «Du står stilla på %1$s». 'Ingen rörelse på' says there is no movement or activity on the road; it is the user who is standing still.

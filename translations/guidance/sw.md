@@ -124,3 +124,10 @@ Left for a speaker: `menu_media_controls` «Vidhibiti vya Sauti» reads as volum
 - `osm_signal` «Ishara» → «Ishara ya Reli»
 - `osm_energy` «Kampuni ya Nishati» → «Duka la Vifaa vya Nishati»
 - `osm_beach_resort` «Mapumziko ya Ufukweni» → «Ufuo wenye Huduma»
+
+**2026-12-29 — serious faults from the review against the corrected English comments, no speaker involved.** All `unconfirmed`.
+- `osm_climbing_adventure` «Matukio ya Kupanda Miamba» → «Bustani ya Michezo ya Kamba». Says 'rock climbing events', but it is an adventure park with rope walks between trees or poles.
+- `osm_forestry` «Misitu» → «Ofisi ya Misitu». Says 'forests', but the comment says it is a forestry office and not the forest itself.
+- `osm_horse_stile` «Njia ya Kuvukia Farasi» → «Kizuizi cha Kuvukia Farasi». Sounds like a horse crossing, which the comment rules out; it is a low barrier that horses step over.
+- `osm_sally_port` «Mlango wa Siri wa Ngome» → «Lango la Ulinzi lenye Milango Miwili». Says 'secret door of a fort', but it is a guarded, controlled entrance to a prison or fortress.
+- `osm_kent_carriage_gap` «Pengo la Kent» → «Nguzo za Kupitisha Magari ya Farasi». 'Gap of Kent' means nothing to a listener; it is a row of posts that lets horse-drawn carriages through.

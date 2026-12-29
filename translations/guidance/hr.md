@@ -167,3 +167,10 @@ Not changed: «preko» in the `_via` strings has the wrong case with the app's o
 - `osm_signal` «Signal» → «Željeznički signal»
 - `osm_energy` «Energetska tvrtka» → «Trgovina energetskom opremom»
 - `osm_beach_resort` «Plažno ljetovalište» → «Uređena plaža»
+
+**2026-12-29 — serious faults from the review against the corrected English comments, no speaker involved.** All `unconfirmed`.
+- `osm_kiln` «Peć za pečenje» → «Peć za opeku i vapno». "Peć za pečenje" is an oven for baking or roasting food, which the comment rules out.
+- `osm_waste_disposal` «Odlagalište otpada» → «Kontejneri za otpad». "Odlagalište otpada" is a landfill, not the bins where people bring household rubbish.
+- `osm_apartment` «Stan» → «Apartman». "Stan" is a private home; the corrected comment describes a holiday let, which is exactly what "apartman" means in Croatian.
+- `osm_swing_gate` «Vrata na otvaranje» → «Zakretna rampa». "Vrata na otvaranje" means a door that opens, but this is a bar across the road that turns sideways.
+- `osm_horse_stile` «Prijelaz za konje» → «Niska prepreka na stazi za konje». "Prijelaz za konje" is a road crossing for horses, which the comment rules out; it is a low barrier to step over.

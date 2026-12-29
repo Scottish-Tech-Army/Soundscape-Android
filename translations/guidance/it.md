@@ -151,3 +151,11 @@ Left for a speaker: `relative_left_right_direction_ahead` and its left and right
 - `osm_signal` «Segnale» → «Segnale ferroviario»
 - `osm_energy` «Fornitore di energia» → «Negozio di impianti per l'energia»
 - `osm_beach_resort` «Località balneare» → «Stabilimento balneare»
+
+**2026-12-29 — serious faults from the review against the corrected English comments, no speaker involved.** All `unconfirmed`.
+- `osm_public_bath` «Bagno pubblico» → «Terme pubbliche». Bagno pubblico is the everyday phrase for a public toilet, not a bathhouse.
+- `osm_folly` «Folly» → «Edificio ornamentale». The English word means nothing to an Italian listener and sounds like folli (mad people).
+- `osm_dormitory` «Dormitorio» → «Residenza per studenti». Dormitorio is a room with many beds or a night shelter for the homeless, not a student residence.
+- `osm_music` «Negozio di musica e strumenti» → «Negozio di dischi». Says it sells instruments, which the comment gives to osm_musical_instrument; this shop sells records and CDs.
+- `osm_college` «Istituto universitario» → «Istituto di formazione post-diploma». Istituto universitario says it is a university, which the comment rules out.
+- `osm_horse_stile` «Passaggio per cavalli» → «Barriera scavalcabile dai cavalli». Heard as a crossing or way through for horses, and hides that there is a low barrier to step over.

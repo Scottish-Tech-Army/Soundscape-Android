@@ -138,3 +138,6 @@ Not changed: «do» with the app's own place words («do Poštovní schránka»)
 - `osm_signal` «Signalizační zařízení» → «Železniční návěstidlo»
 - `osm_energy` «Energetická společnost» → «Obchod s energetickou technikou»
 - `osm_beach_resort` «Plážový resort» → «Pláž s vybavením»
+
+**2026-12-29 — serious faults from the review against the corrected English comments, no speaker involved.** All `unconfirmed`.
+- `osm_swing_gate` «Otevírací branka» → «Otočná závora». "Otevírací branka" is a small gate that opens, for people; this is a pole that turns sideways to let vehicles through.

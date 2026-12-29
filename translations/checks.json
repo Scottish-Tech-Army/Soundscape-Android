@@ -287,6 +287,11 @@
         "osm_ses_station": "Waiting for a speaker, see the guidance file"
       }
     },
+    "hi": {
+      "shared": {
+        "osm_free_flying": "The same places as osm_pitch_free_flying: launch sites for paragliders"
+      }
+    },
     "hu": {
       "shared": {
         "osm_church": "«Templom» is the everyday word for a church of any faith"

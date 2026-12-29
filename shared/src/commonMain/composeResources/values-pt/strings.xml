@@ -347,7 +347,7 @@
     <string name="osm_merging_lane">Faixa de entrada</string>
     <string name="osm_office_building">Edifício de escritórios</string>
     <string name="osm_school_building">Edifício escolar</string>
-    <string name="osm_covered_pavilion">Pavilhão coberto</string>
+    <string name="osm_covered_pavilion">Telheiro</string>
     <string name="osm_convenience_store">Loja de conveniência</string>
     <string name="osm_building_entrance">Entrada de edifício</string>
     <string name="osm_assembly_point">Ponto de reunião</string>
@@ -964,7 +964,7 @@ Continue a comunicar quaisquer problemas, por pequenos que sejam, através de «
     <string name="osm_carpet_layer">Instalador de alcatifas</string>
     <string name="osm_beekeeper">Apicultor</string>
     <string name="osm_public">Instalação pública</string>
-    <string name="osm_dormitory">Dormitório</string>
+    <string name="osm_dormitory">Residência de estudantes</string>
     <string name="osm_apartments">Apartamentos</string>
     <string name="osm_internet_cafe">Cibercafé</string>
     <string name="osm_shoe_shop">Loja de calçado</string>
@@ -1189,7 +1189,7 @@ Continue a comunicar quaisquer problemas, por pequenos que sejam, através de «
     <string name="osm_chapel">Capela</string>
     <string name="osm_cathedral">Catedral</string>
     <string name="osm_train_terminal">Terminal ferroviário</string>
-    <string name="osm_college">Faculdade</string>
+    <string name="osm_college">Escola pós-secundária</string>
     <string name="osm_arts_centre">Centro de artes</string>
     <string name="osm_ranger_station">Posto de guarda-parques</string>
     <string name="osm_hospital">Hospital</string>
@@ -1235,7 +1235,7 @@ Continue a comunicar quaisquer problemas, por pequenos que sejam, através de «
     <string name="osm_national_park">Parque nacional</string>
     <string name="osm_heliport">Heliporto</string>
     <string name="osm_public_park">Parque público</string>
-    <string name="osm_department_store">Grande armazém</string>
+    <string name="osm_department_store">Grandes armazéns</string>
     <string name="osm_studio">Estúdio</string>
     <string name="osm_public_building">Edifício público</string>
     <string name="osm_clock">Relógio</string>
@@ -1295,7 +1295,7 @@ Continue a comunicar quaisquer problemas, por pequenos que sejam, através de «
     <string name="osm_customer_service">Atendimento ao Cliente</string>
     <string name="osm_watering_place">Abrevadouro</string>
     <string name="osm_platform">Plataforma</string>
-    <string name="osm_horse_stile">Passagem para Cavalos</string>
+    <string name="osm_horse_stile">Barreira baixa para passagem de cavalos</string>
     <string name="osm_bureau_de_change">Casa de câmbio</string>
     <string name="osm_stairs">Escadas</string>
     <string name="osm_bicycle_rental">Aluguer de bicicletas</string>
@@ -1549,7 +1549,7 @@ Continue a comunicar quaisquer problemas, por pequenos que sejam, através de «
     <string name="osm_trunk">Estrada principal</string>
     <string name="osm_path">Caminho</string>
     <string name="osm_raceway">Circuito de corridas</string>
-    <string name="osm_busway">Corredor para Autocarros</string>
+    <string name="osm_busway">Estrada exclusiva para autocarros</string>
     <string name="osm_bus_guideway">Corredor Guiado para Autocarros</string>
     <string name="osm_ferry">Rota de ferry</string>
     <string name="osm_transit">Linha de elétrico ou metro</string>

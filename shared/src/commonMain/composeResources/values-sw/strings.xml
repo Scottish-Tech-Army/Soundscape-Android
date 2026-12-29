@@ -336,7 +336,7 @@
     <string name="osm_gaelic_games">Michezo ya Kigaeli</string>
     <string name="osm_diving">Mahali pa Kurukia Majini</string>
     <string name="osm_darts">Mchezo wa Mishale</string>
-    <string name="osm_climbing_adventure">Matukio ya Kupanda Miamba</string>
+    <string name="osm_climbing_adventure">Bustani ya Michezo ya Kamba</string>
     <string name="osm_basketball">Mpira wa Kikapu</string>
     <string name="osm_bandy">Mchezo wa Bandy</string>
     <string name="osm_australian_football">Mpira wa Miguu wa Australia</string>
@@ -446,7 +446,7 @@
     <string name="osm_tax_advisor">Mshauri wa Kodi</string>
     <string name="osm_private_investigator">Mpelelezi Binafsi</string>
     <string name="osm_government">Ofisi ya Serikali</string>
-    <string name="osm_forestry">Misitu</string>
+    <string name="osm_forestry">Ofisi ya Misitu</string>
     <string name="osm_estate_agent">Wakala wa Mali</string>
     <string name="osm_spring">Chemchemi</string>
     <string name="osm_golf_course">Uwanja wa Gofu</string>
@@ -1269,7 +1269,7 @@ Tafadhali endelea kuripoti tatizo lolote, hata liwe dogo kiasi gani, kupitia “
     <string name="osm_castle">Kasri</string>
     <string name="osm_aircraft">Ndege</string>
     <string name="osm_digester">Tangi la Uchakataji Maji Taka</string>
-    <string name="osm_sally_port">Mlango wa Siri wa Ngome</string>
+    <string name="osm_sally_port">Lango la Ulinzi lenye Milango Miwili</string>
     <string name="osm_aerodrome">Uwanja Mdogo wa Ndege</string>
     <string name="osm_shopping_mall">Jumba la Manunuzi</string>
     <string name="osm_cinema">Sinema</string>
@@ -1305,7 +1305,7 @@ Tafadhali endelea kuripoti tatizo lolote, hata liwe dogo kiasi gani, kupitia “
     <string name="osm_customer_service">Huduma kwa Wateja</string>
     <string name="osm_watering_place">Mahali pa Kunyweshea Wanyama</string>
     <string name="osm_platform">Jukwaa</string>
-    <string name="osm_horse_stile">Njia ya Kuvukia Farasi</string>
+    <string name="osm_horse_stile">Kizuizi cha Kuvukia Farasi</string>
     <string name="osm_bureau_de_change">Ofisi ya Kubadilisha Fedha</string>
     <string name="osm_stairs">Ngazi</string>
     <string name="osm_bicycle_rental">Kukodisha Baiskeli</string>
@@ -1321,7 +1321,7 @@ Tafadhali endelea kuripoti tatizo lolote, hata liwe dogo kiasi gani, kupitia “
     <string name="osm_spending_area">Eneo la Kupumzikia</string>
     <string name="osm_bicycle_repair_station">Kituo cha Kutengeneza Baiskeli</string>
     <string name="osm_motorcycle_barrier">Kizuizi cha Pikipiki</string>
-    <string name="osm_kent_carriage_gap">Pengo la Kent</string>
+    <string name="osm_kent_carriage_gap">Nguzo za Kupitisha Magari ya Farasi</string>
     <string name="osm_shared_space">Eneo la Pamoja</string>
     <string name="osm_cliff">Genge</string>
     <string name="osm_training_area">Eneo la Mafunzo ya Kijeshi</string>

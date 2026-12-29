@@ -226,7 +226,7 @@
     <string name="osm_guide">Giidibüroo</string>
     <string name="osm_water">Veekogu</string>
     <string name="osm_fire_hose">Tuletõrjevoolik</string>
-    <string name="osm_fire_flapper">Tulelöök</string>
+    <string name="osm_fire_flapper">Tulekustutusluud</string>
     <string name="osm_information_point">Infopunkt</string>
     <string name="osm_wetland">Märgala</string>
     <string name="osm_mud">Muda</string>
@@ -412,7 +412,7 @@
     <string name="osm_advertising_agency">Reklaamiagentuur</string>
     <string name="osm_summer_camp">Suvelaager</string>
     <string name="osm_dance">Tantsustuudio</string>
-    <string name="osm_amusement_arcade">Mänguautomaadisaal</string>
+    <string name="osm_amusement_arcade">Videomängusaal</string>
     <string name="osm_adult_gaming_centre">Mängusaal</string>
     <string name="osm_window_construction">Akende tootja</string>
     <string name="osm_upholsterer">Tapetseerimistöökoda</string>
@@ -950,7 +950,7 @@ Palun anna edaspidigi kõigist probleemidest teada, olgu need kui tahes väikese
     <string name="osm_bandy">Jääpall</string>
     <string name="osm_australian_football">Austraalia jalgpall</string>
     <string name="osm_9pin">Kägel</string>
-    <string name="osm_vacant">Tühi kinnistu</string>
+    <string name="osm_vacant">Tühi äripind</string>
     <string name="osm_lottery">Loteriipood</string>
     <string name="osm_trophy">Auhindade pood</string>
     <string name="osm_music">Muusikapood</string>

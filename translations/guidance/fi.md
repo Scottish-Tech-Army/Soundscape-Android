@@ -166,3 +166,8 @@ Not changed: the comma in «Herää kun poistut» (see 2026-12-07).
 - `osm_signal` «Opastin» → «Rautatieopastin»
 - `osm_energy` «Energiayhtiö» → «Energialaitekauppa»
 - `osm_beach_resort` «Rantalomakeskus» → «Uimaranta palveluineen»
+
+**2026-12-29 — serious faults from the review against the corrected English comments, no speaker involved.** All `unconfirmed`.
+- `stationary_on_way` «Ei liikettä {tiellä %1$s}» → «Olet paikallasi {tiellä %1$s}». "Ei liikettä" says there is no movement or traffic on the road, not that the user is standing still.
+- `osm_hockey` «Maahockey» → «Hockey». "Maahockey" is field hockey only, but the data doesn't say whether it is field or ice hockey.
+- `osm_educational_institution` «Oppilaitos» → «Koulutusorganisaatio». "Oppilaitos" is a school or college itself, which the comment rules out; this is an educational organisation's office.

@@ -723,7 +723,7 @@ Continue relatando quaisquer problemas, por menores que sejam, por meio de “Co
     <string name="osm_ammunition">Depósito de munições</string>
     <string name="osm_wildlife_hide">Abrigo para observação da vida selvagem</string>
     <string name="osm_watchmaker">Relojoaria</string>
-    <string name="osm_tinsmith">Oficina de funileiro</string>
+    <string name="osm_tinsmith">Oficina de artigos de lata</string>
     <string name="osm_sun_protection">Loja de toldos</string>
     <string name="osm_sculptor">Ateliê de escultura</string>
     <string name="osm_metal_construction">Serralheria</string>
@@ -774,7 +774,7 @@ Continue relatando quaisquer problemas, por menores que sejam, por meio de “Co
     <string name="osm_apartment">Apartamento</string>
     <string name="osm_water_ski">Esqui Aquático</string>
     <string name="osm_water_polo">Polo Aquático</string>
-    <string name="osm_table_soccer">Futebol de Mesa</string>
+    <string name="osm_table_soccer">Pebolim</string>
     <string name="osm_table_tennis">Tênis de Mesa</string>
     <string name="osm_skateboard">Skate</string>
     <string name="osm_sailing">Vela</string>
@@ -872,10 +872,10 @@ Continue relatando quaisquer problemas, por menores que sejam, por meio de “Co
     <string name="osm_confectionery">Loja de doces</string>
     <string name="osm_bunker">Bunker</string>
     <string name="osm_sleeping_pods">Cápsulas para dormir</string>
-    <string name="osm_motel">Motel</string>
+    <string name="osm_motel">Hotel de estrada</string>
     <string name="osm_guest_house">Pousada</string>
     <string name="osm_wrestling">Luta livre</string>
-    <string name="osm_toboggan">Tobogã</string>
+    <string name="osm_toboggan">Pista de trenó</string>
     <string name="osm_skiing">Esqui</string>
     <string name="osm_rc_car">Pista de carros de controle remoto</string>
     <string name="osm_paddle_tennis">Pádel</string>
@@ -1046,7 +1046,7 @@ Continue relatando quaisquer problemas, por menores que sejam, por meio de “Co
     <string name="osm_sauna">Sauna</string>
     <string name="osm_gym">Academia</string>
     <string name="osm_crematorium">Crematório</string>
-    <string name="osm_gambling">Local de Jogos</string>
+    <string name="osm_gambling">Local de Jogos de Azar</string>
     <string name="osm_music_school">Escola de Música</string>
     <string name="osm_bar">Bar</string>
     <string name="osm_farm">Fazenda</string>
@@ -1110,7 +1110,7 @@ Continue relatando quaisquer problemas, por menores que sejam, por meio de “Co
     <string name="osm_lifeguard_place">Posto de Guarda-vidas</string>
     <string name="osm_stonemason">Marmoraria</string>
     <string name="osm_scaffolder">Montador de Andaimes</string>
-    <string name="osm_sailmaker">Confeccionador de Velas</string>
+    <string name="osm_sailmaker">Fabricante de Velas Náuticas</string>
     <string name="osm_photographic_laboratory">Laboratório Fotográfico</string>
     <string name="osm_photographer">Fotógrafo</string>
     <string name="osm_insulation">Empresa de isolamento térmico</string>
@@ -1189,7 +1189,7 @@ Continue relatando quaisquer problemas, por menores que sejam, por meio de “Co
     <string name="osm_chapel">Capela</string>
     <string name="osm_cathedral">Catedral</string>
     <string name="osm_train_terminal">Terminal Ferroviário</string>
-    <string name="osm_college">Faculdade</string>
+    <string name="osm_college">Escola Técnica</string>
     <string name="osm_arts_centre">Centro de Artes</string>
     <string name="osm_ranger_station">Base de Guarda-Parques</string>
     <string name="osm_hospital">Hospital</string>
@@ -1351,7 +1351,7 @@ Continue relatando quaisquer problemas, por menores que sejam, por meio de “Co
     <string name="osm_town">Vila</string>
     <string name="osm_neighbourhood">Bairro</string>
     <string name="osm_village">Povoado</string>
-    <string name="osm_hamlet">Aldeia</string>
+    <string name="osm_hamlet">Lugarejo</string>
     <string name="osm_recreation_ground">Campo de recreação</string>
     <string name="osm_river">Rio</string>
     <string name="osm_railway">Ferrovia</string>

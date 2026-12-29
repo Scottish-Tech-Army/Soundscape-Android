@@ -124,3 +124,12 @@ Left for a speaker:
 - `osm_signal` «সিগন্যাল» → «রেল সিগন্যাল»
 - `osm_energy` «জ্বালানি সংস্থা» → «বিদ্যুৎ উৎপাদন সরঞ্জামের দোকান»
 - `osm_beach_resort` «সৈকত রিসোর্ট» → «সুবিধাযুক্ত স্নানের সৈকত»
+
+**2026-12-29 — serious faults from the review against the corrected English comments, no speaker involved.** All `unconfirmed`.
+- `menu_manage_locale` «লোকেল» → «ভাষা ও অঞ্চল». Transliterates the computing term "locale", which the comment rules out and most users would not understand.
+- `osm_nursing_home` «নার্সিং হোম» → «বয়স্ক পরিচর্যা কেন্দ্র». In Bengali «নার্সিং হোম» is a private hospital, not residential care for elderly or disabled people.
+- `osm_art` «শিল্পসামগ্রীর দোকান» → «শিল্পকর্মের দোকান». «শিল্পসামগ্রী» sounds like art supplies or even industrial goods; the shop sells works of art.
+- `osm_artwork_installation` «শিল্প স্থাপনা» → «ইনস্টলেশন শিল্পকর্ম». «শিল্প স্থাপনা» is heard as an industrial facility, since «শিল্প» also means industry.
+- `osm_kissing_gate` «কিসিং গেট» → «একজন করে যাওয়ার গেট». Transliterates "kissing", which the comment says it has nothing to do with, and does not tell the listener what the gate is.
+- `osm_horse_stile` «ঘোড়া পারাপারের স্থান» → «ঘোড়া ডিঙানোর নিচু বাধা». Says "place where horses cross", which the comment rules out; it is a low barrier to step over.
+- `osm_pillory` «কাষ্ঠদণ্ড» → «প্রকাশ্য শাস্তির খুঁটি». «কাষ্ঠদণ্ড» is just a wooden rod and does not suggest a punishment device; the replacement needs a speaker to confirm it.

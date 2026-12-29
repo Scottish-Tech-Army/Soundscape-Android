@@ -126,3 +126,10 @@ Left for a speaker:
 - `osm_signal` «Senyal» → «Senyal ferroviari»
 - `osm_energy` «Companyia energètica» → «Botiga d'equips energètics»
 - `osm_beach_resort` «Complex turístic de platja» → «Platja amb serveis»
+
+**2026-12-29 — serious faults from the review against the corrected English comments, no speaker involved.** All `unconfirmed`.
+- `osm_covered_pavilion` «Pavelló cobert» → «Porxo». «Pavelló» is the everyday word for a sports hall, which the comment rules out; this is an open roof on posts.
+- `osm_highway_ramp` «Rampa d'accés» → «Ramal d'autopista». «Rampa d'accés» is what a wheelchair access ramp is called, which the comment rules out (rarely if ever heard).
+- `osm_forestry` «Explotació forestal» → «Oficina forestal». Means a forest worked for timber, but the comment says it is an office and not the forest itself.
+- `osm_sailmaker` «Veler» → «Taller de veles de vaixell». «Veler» is the everyday word for a sailing boat, so a listener hears a boat instead of a sail workshop.
+- `osm_horse_stile` «Pas per a cavalls» → «Tanca baixa amb pas per a cavalls». "Crossing for horses" is heard as a road crossing, which the comment rules out, and hides that there is a low barrier to step over.

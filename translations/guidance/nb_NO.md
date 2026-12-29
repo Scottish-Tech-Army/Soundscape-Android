@@ -130,3 +130,7 @@ Left for a speaker: setting a beacon is «angi» in Microsoft's text and the bea
 - `osm_signal` «Signal» → «Jernbanesignal»
 - `osm_energy` «Energiselskap» → «Energiutstyrsbutikk»
 - `osm_beach_resort` «Strandresort» → «Badestrand med fasiliteter»
+
+**2026-12-29 — serious faults from the review against the corrected English comments, no speaker involved.** All `unconfirmed`.
+- `osm_sump_buster` «Høydehinder» → «Bilsperre i veien». Height obstacle suggests a limit on headroom; this is a block in the road surface that damages ordinary cars.
+- `osm_folly` «Folly» → «Prydbygning». The English word is left untranslated and means nothing to a Norwegian listener; this is a building made only for decoration.

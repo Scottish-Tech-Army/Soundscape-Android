@@ -187,3 +187,10 @@ Not changed: «5. Kavşak» is still a question on the sheet, but the blind read
 - `osm_signal` «Sinyal» → «Demiryolu Sinyali»
 - `osm_energy` «Enerji Şirketi» → «Enerji Ekipmanları Mağazası»
 - `osm_beach_resort` «Sahil Tatil Köyü» → «Plaj Tesisi»
+
+**2026-12-29 — serious faults from the review against the corrected English comments, no speaker involved.** All `unconfirmed`.
+- `osm_kent_carriage_gap` «Kent Araba Geçidi» → «At Arabası Geçidi». 'Kent' means city and 'araba' means car in Turkish, so it is heard as 'city car passage', the opposite of a gap that stops cars.
+- `osm_horse_stile` «At Geçidi» → «Alçak At Bariyeri». It says 'horse crossing', which the comment rules out; it is a low barrier to step over.
+- `osm_social_facility` «Sosyal Tesis» → «Sosyal Hizmet Merkezi». In Turkish a 'sosyal tesis' is a leisure facility or restaurant run by a council or institution, not a provider of social services.
+- `osm_vacant` «Boş Alan» → «Boş Dükkan». It means 'empty area' or 'open space', not a shop that is empty and closed.
+- `osm_reservoir` «Rezervuar» → «Baraj Gölü». In everyday Turkish 'rezervuar' is a toilet cistern.

@@ -88,7 +88,7 @@
     <string name="osm_car_repair">कार दुरुस्ती</string>
     <string name="osm_hifi">ऑडिओ उपकरणांचे दुकान</string>
     <string name="osm_lamps">दिव्यांचे दुकान</string>
-    <string name="osm_kitchen">स्वयंपाकघर साहित्य दुकान</string>
+    <string name="osm_kitchen">मॉड्युलर किचन शोरूम</string>
     <string name="osm_interior_decoration">गृहसजावट दुकान</string>
     <string name="osm_houseware">घरगुती वस्तूंचे दुकान</string>
     <string name="osm_erotic">प्रौढ वस्तूंचे दुकान</string>
@@ -152,7 +152,7 @@
     <string name="osm_gaelic_games">गेलिक खेळ</string>
     <string name="osm_diving">डायव्हिंग बोर्ड</string>
     <string name="osm_darts">डार्ट्स</string>
-    <string name="osm_climbing_adventure">साहसी गिर्यारोहण</string>
+    <string name="osm_climbing_adventure">ॲडव्हेंचर पार्क</string>
     <string name="osm_basketball">बास्केटबॉल</string>
     <string name="osm_bandy">बँडी</string>
     <string name="osm_australian_football">ऑस्ट्रेलियन फुटबॉल</string>
@@ -195,7 +195,7 @@
     <string name="osm_parquet_layer">पारकेट फ्लोअरिंग कारागीर</string>
     <string name="osm_gardener">माळी</string>
     <string name="osm_stable">तबेला</string>
-    <string name="osm_garage">गॅरेज</string>
+    <string name="osm_garage">गाडी ठेवण्याचे गॅरेज</string>
     <string name="osm_transportation">वाहतूक सुविधा</string>
     <string name="osm_house">घर</string>
     <string name="osm_helipad">हेलिपॅड</string>
@@ -262,7 +262,7 @@
     <string name="osm_tax_advisor">कर सल्लागार</string>
     <string name="osm_private_investigator">खाजगी गुप्तहेर</string>
     <string name="osm_government">सरकारी कार्यालय</string>
-    <string name="osm_forestry">वनक्षेत्र</string>
+    <string name="osm_forestry">वन कार्यालय</string>
     <string name="osm_estate_agent">रिअल इस्टेट एजंट</string>
     <string name="osm_spring">झरा</string>
     <string name="osm_golf_course">गोल्फ कोर्स</string>
@@ -341,7 +341,7 @@
     <string name="osm_survey_point">सर्वेक्षण बिंदू</string>
     <string name="osm_snow_net">बर्फ जाळी</string>
     <string name="osm_silo">धान्य कोठार</string>
-    <string name="osm_mast">अँटेना टॉवर</string>
+    <string name="osm_mast">उंच खांब</string>
     <string name="osm_bird_hide">पक्षी निरीक्षण कक्ष</string>
     <string name="osm_transformer_tower">रोहित्र मनोरा</string>
     <string name="osm_generic_object">सर्वसाधारण वस्तू</string>
@@ -437,7 +437,7 @@
     <string name="osm_biergarten">बिअर गार्डन</string>
     <string name="osm_running">धावण्याचा ट्रॅक</string>
     <string name="osm_glaziery">काच दुकान</string>
-    <string name="osm_garages">गॅरेजची रांग</string>
+    <string name="osm_garages">गाड्या ठेवण्याच्या गॅरेजची रांग</string>
     <string name="osm_retail">किरकोळ दुकान</string>
     <string name="osm_hotel">हॉटेल</string>
     <string name="osm_camp_site">शिबिर स्थळ</string>
@@ -585,7 +585,7 @@
     <string name="osm_peak">शिखर</string>
     <string name="osm_storage_tank">साठवण टाकी</string>
     <string name="osm_lighthouse">दीपगृह</string>
-    <string name="osm_beacon">बीकन</string>
+    <string name="osm_beacon">जहाजांसाठी दिशादर्शक दिवा</string>
     <string name="osm_port">बंदर</string>
     <string name="osm_archaeological_site">पुरातत्व स्थळ</string>
     <string name="osm_train_station">रेल्वे स्थानक</string>
@@ -1319,7 +1319,7 @@
     <string name="directions_cardinal_south_west_bound">नैऋत्येकडे</string>
     <string name="directions_cardinal_west_bound">पश्चिमेकडे</string>
     <string name="directions_cardinal_north_west_bound">वायव्येकडे</string>
-    <string name="stationary_on_way">%1$s वर हालचाल नाही</string>
+    <string name="stationary_on_way">तुम्ही %1$s वर थांबलेले आहात</string>
     <plurals name="distance_format_meters">
         <item quantity="one">%1$s मीटर</item>
         <item quantity="other">%1$s मीटर</item>

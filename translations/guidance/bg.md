@@ -205,3 +205,10 @@ Words made consistent: «основно меню», «мултимедийни �
 - `osm_signal` «Сигнал» → «Железопътен сигнал»
 - `osm_energy` «Енергийна компания» → «Магазин за енергийно оборудване»
 - `osm_beach_resort` «Плажен курорт» → «Уреден плаж»
+
+**2026-12-29 — serious faults from the review against the corrected English comments, no speaker involved.** All `unconfirmed`.
+- `osm_cabin` «Хижа» → «Дървена къщичка». 'Хижа' is a mountain lodge where hikers stay; this is a small wooden house.
+- `osm_educational_institution` «Учебно заведение» → «Образователна организация». 'Учебно заведение' means a school or college, which the comment rules out; this is an organisation's office.
+- `osm_multi` «Многофункционален» → «Съоръжение за различни спортове». A bare masculine adjective ('multifunctional') with no noun, not understandable when heard alone.
+- `osm_kissing_gate` «Порта тип „целувка“» → «Пешеходна порта». Literal 'gate of the kiss type', which means nothing in Bulgarian; the comment says it has nothing to do with kissing.
+- `osm_kent_carriage_gap` «Кентски процеп за карета» → «Проход за каруци». Word-for-word 'Kentish slit for a carriage' is not understandable; it is a gap between posts that lets carriages through.

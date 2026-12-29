@@ -131,3 +131,13 @@ Left for a speaker:
 - `osm_signal` «सिग्नल» → «रेल्वे सिग्नल»
 - `osm_energy` «ऊर्जा कंपनी» → «ऊर्जा उपकरणांचे दुकान»
 - `osm_beach_resort` «बीच रिसॉर्ट» → «सुविधा असलेला समुद्रकिनारा»
+
+**2026-12-29 — serious faults from the review against the corrected English comments, no speaker involved.** All `unconfirmed`.
+- `stationary_on_way` «%1$s वर हालचाल नाही» → «तुम्ही %1$s वर थांबलेले आहात». Says 'there is no movement on Main Street', which sounds like the traffic; it is the user who is standing still.
+- `osm_mast` «अँटेना टॉवर» → «उंच खांब». Says 'antenna tower', but the comment says a thin mast or pole that may carry lights or other equipment, not only aerials.
+- `osm_kitchen` «स्वयंपाकघर साहित्य दुकान» → «मॉड्युलर किचन शोरूम». Says 'kitchen supplies shop', heard as pots and utensils; it plans and sells fitted kitchens.
+- `osm_garage` «गॅरेज» → «गाडी ठेवण्याचे गॅरेज». गॅरेज alone in Marathi usually means a car repair workshop, which the comment rules out.
+- `osm_garages` «गॅरेजची रांग» → «गाड्या ठेवण्याच्या गॅरेजची रांग». गॅरेज alone in Marathi usually means a repair workshop, so this sounds like a row of workshops.
+- `osm_climbing_adventure` «साहसी गिर्यारोहण» → «ॲडव्हेंचर पार्क». Says 'adventurous mountaineering'; it is an adventure park with rope walks between trees or poles.
+- `osm_forestry` «वनक्षेत्र» → «वन कार्यालय». वनक्षेत्र is the forest area itself, which the comment rules out; this is a forestry office.
+- `osm_beacon` «बीकन» → «जहाजांसाठी दिशादर्शक दिवा». The app uses बीकन for its own audio beacon, and the comment says this ship's light must not share that name.

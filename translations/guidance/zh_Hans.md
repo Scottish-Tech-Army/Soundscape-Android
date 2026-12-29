@@ -138,3 +138,9 @@ Left for a speaker:
 - `osm_signal` «信号灯» → «铁路信号机»
 - `osm_energy` «能源公司» → «能源设备店»
 - `osm_beach_resort` «海滨度假村» → «海滨浴场»
+
+**2026-12-29 — serious faults from the review against the corrected English comments, no speaker involved.** All `unconfirmed`.
+- `osm_terminal` «客运站» → «航站楼». The current text means a coach or passenger transport station; this is an airport terminal building.
+- `osm_climbing_adventure` «攀岩探险» → «高空绳索乐园». The current text means rock-climbing adventure; this is an adventure park with rope walks and wires.
+- `osm_games` «游戏店» → «桌游店». The current text is normally understood as video games; this shop sells board and card games.
+- `osm_art` «美术用品店» → «艺术品店». The current text is a shop for art supplies; this shop sells works of art.

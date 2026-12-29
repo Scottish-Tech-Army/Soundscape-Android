@@ -910,7 +910,7 @@ Fortsett gjerne å rapportere eventuelle problemer, uansett hvor små de er, via
     <string name="osm_indoor_play">Lekeland</string>
     <string name="osm_escape_game">Escape room</string>
     <string name="osm_resort">Feriested</string>
-    <string name="osm_folly">Folly</string>
+    <string name="osm_folly">Prydbygning</string>
     <string name="osm_agrarian">Landbruksbutikk</string>
     <string name="osm_hairdresser_supply">Frisørgrossist</string>
     <string name="osm_doors">Dørbutikk</string>
@@ -1313,7 +1313,7 @@ Fortsett gjerne å rapportere eventuelle problemer, uansett hvor små de er, via
     <string name="osm_ridge">Åsrygg</string>
     <string name="osm_nuclear_explosion_site">Sted for kjernefysisk eksplosjon</string>
     <string name="osm_dyke">Voll</string>
-    <string name="osm_sump_buster">Høydehinder</string>
+    <string name="osm_sump_buster">Bilsperre i veien</string>
     <string name="osm_rope">Tau</string>
     <string name="osm_debris">Rusk</string>
     <string name="osm_road_works">Veiarbeid</string>

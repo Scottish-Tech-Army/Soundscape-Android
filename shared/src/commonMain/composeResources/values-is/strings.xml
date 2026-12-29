@@ -650,7 +650,7 @@ Vinsamlegast haltu áfram að láta okkur vita af öllum vandamálum, sama hvers
     <string name="osm_snow_net">Snjónet</string>
     <string name="osm_silo">Síló</string>
     <string name="osm_mast">Mastur</string>
-    <string name="osm_bird_hide">Fuglakofi</string>
+    <string name="osm_bird_hide">Fuglaskoðunarskýli</string>
     <string name="osm_transformer_tower">Rafmagnsturn</string>
     <string name="osm_generic_object">Almennur hlutur</string>
     <string name="osm_signal">Járnbrautarmerki</string>
@@ -663,7 +663,7 @@ Vinsamlegast haltu áfram að láta okkur vita af öllum vandamálum, sama hvers
     <string name="osm_water_tank">Vatnstankur</string>
     <string name="osm_sty">Grísastía</string>
     <string name="osm_navigationaid">Flugleiðsögubúnaður</string>
-    <string name="osm_terminal">Samgöngustöð</string>
+    <string name="osm_terminal">Flugstöð</string>
     <string name="osm_water_tap">Vatnskrani</string>
     <string name="osm_water_well">Vatnsbrunnur</string>
     <string name="osm_petroleum_well">Olíuborhola</string>
@@ -1127,7 +1127,7 @@ Vinsamlegast haltu áfram að láta okkur vita af öllum vandamálum, sama hvers
     <string name="osm_waterfall">Foss</string>
     <string name="osm_boatyard">Bátasmíðastöð</string>
     <string name="osm_theme_park">Skemmtigarður</string>
-    <string name="osm_roundhouse">Hringhús</string>
+    <string name="osm_roundhouse">Eimreiðaskemma</string>
     <string name="osm_generator">Rafall</string>
     <string name="osm_beach">Strönd</string>
     <string name="osm_naval_base">Flotastöð</string>

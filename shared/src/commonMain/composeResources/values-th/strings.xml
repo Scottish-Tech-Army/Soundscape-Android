@@ -54,7 +54,7 @@
     <string name="osm_tax_advisor">ที่ปรึกษาภาษี</string>
     <string name="osm_private_investigator">นักสืบเอกชน</string>
     <string name="osm_government">หน่วยงานราชการ</string>
-    <string name="osm_forestry">พื้นที่ป่าไม้</string>
+    <string name="osm_forestry">สำนักงานป่าไม้</string>
     <string name="osm_estate_agent">นายหน้าอสังหาริมทรัพย์</string>
     <string name="osm_spring">น้ำพุธรรมชาติ</string>
     <string name="osm_golf_course">สนามกอล์ฟ</string>
@@ -179,7 +179,7 @@
     <string name="osm_gasometer">ถังเก็บก๊าซ</string>
     <string name="osm_water_park">สวนน้ำ</string>
     <string name="osm_bandstand">เวทีดนตรีกลางแจ้ง</string>
-    <string name="osm_wreck">ซากยานพาหนะ</string>
+    <string name="osm_wreck">ซากเรือ</string>
     <string name="osm_pillory">ไม้ประจาน</string>
     <string name="osm_monastery">อาราม</string>
     <string name="osm_locomotive">หัวรถจักร</string>
@@ -392,7 +392,7 @@
     <string name="osm_gallows">ตะแลงแกง</string>
     <string name="osm_speed_camera">กล้องจับความเร็ว</string>
     <string name="osm_siren">ไซเรน</string>
-    <string name="osm_pylon">เสาไพลอน</string>
+    <string name="osm_pylon">เสาไฟฟ้าแรงสูง</string>
     <string name="osm_mineshaft">ปล่องเหมือง</string>
     <string name="osm_flagpole">เสาธง</string>
     <string name="osm_optical_telegraph">หอโทรเลขทางแสง</string>
@@ -402,7 +402,7 @@
     <string name="osm_traffic_cones">กรวยจราจร</string>
     <string name="osm_firepit">หลุมไฟ</string>
     <string name="osm_stone">หิน</string>
-    <string name="osm_surveillance">จุดเฝ้าระวัง</string>
+    <string name="osm_surveillance">กล้องวงจรปิด</string>
     <string name="osm_monitoring_station">สถานีตรวจวัด</string>
     <string name="osm_wayside_shrine">ศาลเจ้าริมทาง</string>
     <string name="osm_wayside_cross">ไม้กางเขนริมทาง</string>
@@ -546,7 +546,7 @@
     <string name="osm_summer_camp">ค่ายฤดูร้อน</string>
     <string name="osm_dance">สตูดิโอเต้นรำ</string>
     <string name="osm_amusement_arcade">ร้านเกมตู้</string>
-    <string name="osm_adult_gaming_centre">ศูนย์เกมสำหรับผู้ใหญ่</string>
+    <string name="osm_adult_gaming_centre">ร้านตู้เกมพนัน</string>
     <string name="osm_window_construction">ร้านผลิตหน้าต่าง</string>
     <string name="osm_upholsterer">ร้านหุ้มเบาะ</string>
     <string name="osm_shoemaker">ร้านซ่อมรองเท้า</string>
@@ -1062,7 +1062,7 @@
     <string name="osm_toboggan">ลานเลื่อนหิมะ</string>
     <string name="osm_skiing">สกี</string>
     <string name="osm_rc_car">สนามรถบังคับวิทยุ</string>
-    <string name="osm_paddle_tennis">พาเดิลเทนนิส</string>
+    <string name="osm_paddle_tennis">สนามพาเดล</string>
     <string name="osm_hockey">ฮอกกี้</string>
     <string name="osm_fencing">ฟันดาบ</string>
     <string name="osm_bowls">โบลส์สนามหญ้า</string>
@@ -1176,16 +1176,16 @@
     <string name="osm_gaelic_games">กีฬาเกลิก</string>
     <string name="osm_diving">กระโดดน้ำ</string>
     <string name="osm_darts">ปาเป้า</string>
-    <string name="osm_climbing_adventure">กิจกรรมปีนผา</string>
+    <string name="osm_climbing_adventure">สวนผจญภัยไต่เชือก</string>
     <string name="osm_basketball">บาสเกตบอล</string>
     <string name="osm_bandy">แบนดี้</string>
     <string name="osm_australian_football">ฟุตบอลออสเตรเลีย</string>
     <string name="osm_9pin">โบว์ลิ่ง 9 พิน</string>
-    <string name="osm_vacant">พื้นที่ว่าง</string>
+    <string name="osm_vacant">ร้านค้าว่าง</string>
     <string name="osm_lottery">ร้านลอตเตอรี่</string>
     <string name="osm_trophy">ร้านถ้วยรางวัล</string>
     <string name="osm_music">ร้านขายแผ่นเพลง</string>
-    <string name="osm_games">ร้านเกม</string>
+    <string name="osm_games">ร้านขายบอร์ดเกม</string>
     <string name="osm_tyres">ร้านยางรถยนต์</string>
     <string name="osm_sports">ร้านอุปกรณ์กีฬา</string>
     <string name="osm_outdoor">ร้านอุปกรณ์กลางแจ้ง</string>
@@ -1211,7 +1211,7 @@
     <string name="osm_realtor">ตัวแทนอสังหาริมทรัพย์</string>
     <string name="osm_company">บริษัท</string>
     <string name="osm_accountant">นักบัญชี</string>
-    <string name="osm_bunker_silo">ไซโลเก็บพืชผล</string>
+    <string name="osm_bunker_silo">บ่อหมักหญ้าอาหารสัตว์</string>
     <string name="osm_hackerspace">แฮกเกอร์สเปซ</string>
     <string name="osm_lifeguard_base">ฐานหน่วยกู้ภัยทางน้ำ</string>
     <string name="osm_roofer">ช่างมุงหลังคา</string>
@@ -1254,7 +1254,7 @@
     <string name="osm_castle">ปราสาท</string>
     <string name="osm_aircraft">เครื่องบิน</string>
     <string name="osm_digester">ถังย่อยสลายกากตะกอน</string>
-    <string name="osm_sally_port">ประตูทางออกลับ</string>
+    <string name="osm_sally_port">ประตูนิรภัยสองชั้น</string>
     <string name="osm_aerodrome">สนามบิน</string>
     <string name="osm_shopping_mall">ศูนย์การค้า</string>
     <string name="osm_cinema">โรงภาพยนตร์</string>
@@ -1342,7 +1342,7 @@
     <string name="osm_wood">ป่าไม้</string>
     <string name="osm_pavillion">ศาลา</string>
     <string name="osm_sport">สถานที่กีฬา</string>
-    <string name="osm_health_food">ร้านอาหารเพื่อสุขภาพ</string>
+    <string name="osm_health_food">ร้านขายสินค้าเพื่อสุขภาพ</string>
     <string name="osm_events_venue">สถานที่จัดงาน</string>
     <string name="tour_welcome">ยินดีต้อนรับสู่บทเรียนแนะนำการใช้งาน บทเรียนนี้จะแนะนำคุณเกี่ยวกับฟีเจอร์หลักของแอป คุณสามารถหยุดบทเรียนได้ทุกเมื่อโดยแตะที่ ยกเลิกบทเรียนแนะนำการใช้งาน ในเมนูหลัก มาเริ่มกันที่ สถานที่ใกล้เคียง ซึ่งช่วยให้คุณค้นหาสถานที่น่าสนใจได้ ปุ่มสถานที่ใกล้เคียงอยู่บนหน้าจอหลัก ใต้แถบค้นหา แตะปุ่มนี้เพื่อลองใช้งานได้เลย</string>
     <string name="tour_select_place">สถานที่ใกล้เคียงจะจัดกลุ่มสถานที่น่าสนใจตามประเภท ลองเลื่อนดูรายการสถานที่แล้วเลือกหนึ่งแห่ง</string>

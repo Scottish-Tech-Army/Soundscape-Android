@@ -119,3 +119,11 @@ Left for a speaker:
 - `osm_signal` «سگنل» → «ریلوے سگنل»
 - `osm_energy` «توانائی کمپنی» → «سولر اور توانائی کے سامان کی دکان»
 - `osm_beach_resort` «ساحلی ریزورٹ» → «سہولیات والا ساحل»
+
+**2026-12-29 — serious faults from the review against the corrected English comments, no speaker involved.** All `unconfirmed`.
+- `osm_covered_pavilion` «چھت دار پویلین» → «ستونوں والی چھت». پویلین is a sports pavilion (cricket) in Urdu, which the comment rules out; this is an open-sided roof on posts.
+- `osm_block` «بلاک» → «رکاوٹی بلاک». بلاک alone is a city or housing block in Urdu, which the comment rules out; it is a block placed to stop vehicles.
+- `osm_model_aerodrome` «ماڈل ہوائی اڈہ» → «ماڈل ہوائی جہازوں کا میدان». ماڈل ہوائی اڈہ is heard as an exemplary ("model") airport; it is a field for flying model aircraft.
+- `osm_educational_institution` «تعلیمی ادارہ» → «تعلیمی تنظیم کا دفتر». تعلیمی ادارہ is the everyday term for a school or college, which the comment rules out; it is an organisation's office.
+- `osm_wreck` «جہاز کا ملبہ» → «بحری جہاز کا ملبہ». جہاز کا ملبہ is commonly heard as the wreckage of an aeroplane; this is a shipwreck.
+- `osm_shelter` «پناہ گاہ» → «سائبان». پناہ گاہ is a refuge or homeless shelter, which the comment rules out; it is a roof against the weather.

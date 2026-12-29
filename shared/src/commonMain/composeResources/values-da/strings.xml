@@ -402,7 +402,7 @@
     <string name="osm_pitch_boules">Petanquebane</string>
     <string name="osm_pitch_athletics">Atletikbane</string>
     <string name="osm_pitch_running">Løbebane</string>
-    <string name="osm_pitch_cycling">Cykelbane</string>
+    <string name="osm_pitch_cycling">Cykelløbsbane</string>
     <string name="osm_pitch_motocross">Motocrossbane</string>
     <string name="osm_pitch_karting">Gokartbane</string>
     <string name="osm_pitch_bmx">BMX-bane</string>
@@ -649,7 +649,7 @@ Bliv endelig ved med at rapportere eventuelle problemer, uanset hvor små de er,
     <string name="osm_silo">Silo</string>
     <string name="osm_mast">Mast</string>
     <string name="osm_bird_hide">Fugleskjul</string>
-    <string name="osm_transformer_tower">Transformatormast</string>
+    <string name="osm_transformer_tower">Transformatortårn</string>
     <string name="osm_generic_object">Objekt</string>
     <string name="osm_signal">Jernbanesignal</string>
     <string name="osm_rock">Sten</string>

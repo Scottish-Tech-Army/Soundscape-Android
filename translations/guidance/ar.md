@@ -120,3 +120,13 @@ Left for a speaker: `directions_ahead_road` and the eight `directions_ahead_road
 - `osm_signal` «إشارة» → «إشارة سكة حديد»
 - `osm_energy` «شركة طاقة» → «متجر معدات الطاقة»
 - `osm_beach_resort` «منتجع شاطئي» → «شاطئ مجهز بالخدمات»
+
+**2026-12-29 — serious faults from the review against the corrected English comments, no speaker involved.** All `unconfirmed`.
+- `osm_cattle_grid` «شبكة عبور الماشية» → «شبكة أرضية لمنع الماشية». Says a grid for livestock to cross, the opposite of a grid that cattle can't cross.
+- `osm_barn` «حظيرة مزرعة» → «مخزن مزرعة». «حظيرة» is a pen for livestock; this building stores crops, hay or machinery.
+- `osm_public_bath` «حمام عام» → «حمام عام للاستحمام». «حمام عام» is the everyday phrase for a public toilet, so a listener would expect a toilet.
+- `osm_bunker_silo` «صومعة تخزين» → «مخزن أعلاف». «صومعة» is a tower silo, which the comment rules out; this is an open, walled store for silage.
+- `osm_sally_port` «بوابة سرية» → «مدخل محصّن». Says a secret gate; it is a secure, controlled entrance.
+- `osm_horse_stile` «ممر عبور الخيول» → «حاجز منخفض تعبره الخيول». Sounds like a horse crossing on a road, which the comment rules out, and doesn't warn of the low barrier.
+- `osm_shelter` «مأوى» → «مظلة». «مأوى» is a home for homeless people or animals, which the comment rules out; «مظلة» is the everyday word for a bus or rain shelter.
+- `osm_highway_ramp` «منحدر طريق سريع» → «وصلة طريق سريع». «منحدر» is a slope, which the comment rules out; this is a slip road (string not currently used).

@@ -558,7 +558,7 @@ Prosimo, da nam še naprej sporočate vse težave, ne glede na to, kako majhne s
     <string name="osm_static_caravan">Stacionarna prikolica</string>
     <string name="osm_bollard">Stebriček</string>
     <string name="osm_block">Betonski blok</string>
-    <string name="osm_waste_disposal">Odlagališče odpadkov</string>
+    <string name="osm_waste_disposal">Zabojniki za odpadke</string>
     <string name="osm_photo_booth">Fotomat</string>
     <string name="osm_bbq">Žar</string>
     <string name="osm_shop">Trgovina</string>
@@ -634,7 +634,7 @@ Prosimo, da nam še naprej sporočate vse težave, ne glede na to, kako majhne s
     <string name="osm_dry_cleaning">Kemična čistilnica</string>
     <string name="osm_copyshop">Kopirnica</string>
     <string name="osm_chalet">Brunarica</string>
-    <string name="osm_apartment">Stanovanje</string>
+    <string name="osm_apartment">Apartma</string>
     <string name="osm_water_ski">Vodno smučanje</string>
     <string name="osm_water_polo">Vaterpolo</string>
     <string name="osm_table_soccer">Namizni nogomet</string>
@@ -959,7 +959,7 @@ Prosimo, da nam še naprej sporočate vse težave, ne glede na to, kako majhne s
     <string name="osm_general">Mešana trgovina</string>
     <string name="osm_seafood">Ribarnica</string>
     <string name="osm_organic">Trgovina z ekološkimi izdelki</string>
-    <string name="osm_greengrocer">Zelenjadnica</string>
+    <string name="osm_greengrocer">Sadje in zelenjava</string>
     <string name="osm_chocolate">Trgovina s čokolado</string>
     <string name="osm_brewing_supplies">Trgovina s pivovarsko opremo</string>
     <string name="osm_tax_advisor">Davčni svetovalec</string>
@@ -1158,12 +1158,12 @@ Prosimo, da nam še naprej sporočate vse težave, ne glede na to, kako majhne s
     <string name="osm_subway_entrance">Vhod v podzemno železnico</string>
     <string name="osm_cave_entrance">Vhod v jamo</string>
     <string name="osm_swing_gate">Krilna vrata</string>
-    <string name="osm_stile">Prestopnica</string>
+    <string name="osm_stile">Prelaz čez ograjo</string>
     <string name="osm_car_sharing">Souporaba avtomobilov</string>
     <string name="osm_customer_service">Služba za stranke</string>
     <string name="osm_watering_place">Napajališče</string>
     <string name="osm_platform">Peron</string>
-    <string name="osm_horse_stile">Prehod za konje</string>
+    <string name="osm_horse_stile">Prestopna ovira za konje</string>
     <string name="osm_bureau_de_change">Menjalnica</string>
     <string name="osm_stairs">Stopnice</string>
     <string name="osm_bicycle_rental">Izposoja koles</string>
@@ -1179,7 +1179,7 @@ Prosimo, da nam še naprej sporočate vse težave, ne glede na to, kako majhne s
     <string name="osm_spending_area">Območje za postanek</string>
     <string name="osm_bicycle_repair_station">Postaja za popravilo koles</string>
     <string name="osm_motorcycle_barrier">Ovira za motorna kolesa</string>
-    <string name="osm_kent_carriage_gap">Kentska vrzel za vozičke</string>
+    <string name="osm_kent_carriage_gap">Stebrički s prehodom za kočije</string>
     <string name="osm_shared_space">Skupni prostor</string>
     <string name="osm_cliff">Skalna stena</string>
     <string name="osm_training_area">Vojaško vadbišče</string>
