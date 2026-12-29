@@ -1557,7 +1557,8 @@ class OfflineMapManagerTest {
             val manager = importManager(glasgowManifest("20261220-1000", 1, 0))
             manager.refreshAndWait()
 
-            assertEquals(2, manager.downloadedExtracts.value.size)
+            // refresh() lists the files after it publishes the manifest
+            waitUntil { manager.downloadedExtracts.value.size == 2 }
         }
 
     // An import with a manifest for a different build
