@@ -73,16 +73,23 @@ def positional(text):
     return re.sub(r"%([sd])", lambda m: f"%{next(count)}$s", text).replace("\\'", "'").strip()
 
 
+# Commits in a translator's name that hold AI wording. Lithuanian (lt) was drafted whole by AI; the
+# person whose name is on it read it, and may not have checked every string.
+AI_DRAFTS = ("a289d0abb",)
+
+
 def written_by_people(qualifier):
     """{(name, text): author} for every line that a named translator added"""
     log = subprocess.run(
-        ["git", "log", "--reverse", "-p", "-U0", "--format=@@author %an", "--", f"*{folder(qualifier).name}/strings.xml"],
+        ["git", "log", "--reverse", "-p", "-U0", "--format=@@author %h %an", "--", f"*{folder(qualifier).name}/strings.xml"],
         cwd=ROOT, capture_output=True, text=True, check=True).stdout
     author, found = "", {}
     for line in log.splitlines():
         if line.startswith("@@author "):
-            author = line[9:]
-        elif line.startswith("+") and author not in NOT_A_TRANSLATOR:
+            commit, author = line[9:].split(" ", 1)
+            if commit.startswith(AI_DRAFTS):
+                author = ""
+        elif line.startswith("+") and author and author not in NOT_A_TRANSLATOR:
             match = re.match(r'\+\s*<string name="(\w+)"[^>]*>(.*)</string>', line)
             if match:
                 found.setdefault((match[1], positional(match[2])), author)
