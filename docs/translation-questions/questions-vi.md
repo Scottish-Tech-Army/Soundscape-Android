@@ -31,7 +31,7 @@ không chỉ đường từng bước như ứng dụng dẫn đường ("rẽ t
 Vài khái niệm xuất hiện trong các câu hỏi:
 
 - **Thông báo** *(callout)*: một câu nói ngắn về thứ bạn đang đi ngang qua, ví dụ
-  "Quán cà phê", "Vỉa hè cạnh Phố Huế" hoặc "Đi bộ hướng Bắc trên Phố Huế". Âm thanh
+  "Quán cà phê", "Vỉa hè cạnh Phố Huế" hoặc "Đang đi về hướng Bắc trên Phố Huế". Âm thanh
   ba chiều, phát ra từ hướng của thứ được nhắc tới.
 - **Đèn hiệu âm thanh** *(audio beacon)*: khi bạn chọn điểm đến, tai nghe phát một âm
   thanh đều đặn, lặp lại từ hướng điểm đến. Khi bạn xoay người, âm thanh cũng "dịch
@@ -54,19 +54,19 @@ hết. Nếu điều gì đã ổn, ghi "OK" cũng rất có ích.
 
 ---
 
-### Q1 — "rẽ trái" *(goes left reads as "turn left")*
+### Q1 — "ở bên trái" *(goes left)*
 
 **Khi nào nghe thấy:** khi tới một giao lộ, ứng dụng cho biết mỗi con đường đi về
 hướng nào.
 
 **Tiếng Anh:** "Phố Huế, goes left".
 
-**Hiện giờ:** "Phố Huế, **rẽ trái**".
+**Hiện giờ:** "Phố Huế, **ở bên trái**" (đến ngày 29 tháng 12 năm 2026: "Phố Huế, rẽ trái").
 
-**Điều chúng tôi băn khoăn:** câu này nghe như một *lệnh* rẽ, nhưng ứng dụng chỉ *mô
-tả*.
+**Điều chúng tôi băn khoăn:** câu cũ nghe như một *lệnh* rẽ, nhưng ứng dụng chỉ *mô
+tả*. Chưa có người bản ngữ nào kiểm tra câu mới.
 
-**Câu hỏi:** câu "Phố Huế, **đi về bên trái**" có tốt hơn không? Hay có cách nói nào
+**Câu hỏi:** câu mới nghe có rõ ràng và tự nhiên không? Hay có cách nói nào
 khác?
 
 ### Q2 — "Đèn hiệu âm thanh" *(Beacon: «đèn» = lamp)*

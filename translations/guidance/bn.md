@@ -29,7 +29,7 @@ choices. Questions: `docs/translation-questions/questions-bn.md` (Q1…Q10).
 | Intersection | মোড় | `unconfirmed` | |
 | Sleep / Snooze | ঘুম / স্নুজ | `unconfirmed` | «ঘুম» is a noun on a button. See Q4 |
 | Detailed / Simplified / Essential / Silent | বিস্তারিত / সরলীকৃত / প্রয়োজনীয় / নীরব | `unconfirmed` | English renamed 2026-09-30 (C22), names retranslated to match. Was বিস্তারিত / ভারসাম্যপূর্ণ / শান্ত / নীরব |
-| dead end | শেষ প্রান্ত | `unconfirmed` | "Far end", which may not mean a dead-end street. «কানাগলি» is the usual word. See BN-T2 |
+| dead end | কানাগলি | `unconfirmed` | Since 2026-12-29 (AI choice); was «শেষ প্রান্ত», "far end". See BN-T2 |
 
 ## Rules
 
@@ -42,6 +42,8 @@ the other: about 33 or 66 strings, including verb forms (C3).
 
 This lands in `confect_name_to` as «শেষ প্রান্ত পর্যন্ত পথ», which reads as
 "path up to the far end". «কানাগলি» (a blind alley) is the usual term. Ask.
+**2026-12-29:** a blind reader heard nothing about there being no way through, so the template is
+now «%1$s, কানাগলি» (AI choice).
 
 ### BN-C1 — Siri phrases stay in English (`agreed`)
 
@@ -61,7 +63,7 @@ Nothing yet.
 2. Beacon «অডিও বীকন»: understood?
 3. Waypoint: «ওয়েপয়েন্ট» or a Bengali word?
 4. Sleep/Snooze: «ঘুম» / «স্নুজ»: natural as button and status labels?
-5. Dead end: «শেষ প্রান্ত» or «কানাগলি»? (BN-T2)
+5. Dead end: «কানাগলি» since 2026-12-29. Right for a footpath or a wide road too? (BN-T2)
 6. Is «আপনি» right?
 7. **The four detail levels** (বিস্তারিত / সরলীকৃত / প্রয়োজনীয় / নীরব), renamed 2026-09-30 (C22) and retranslated literally: distinct by ear? Better names for the middle two?
 8. **"Ahead" + road name** (`directions_ahead_road`, C24): «%1$s সামনে» since 2026-09-30, name first like «%1$s-এর কাছে» (AI choice; was «সামনে %1$s»). Natural by ear?
@@ -202,3 +204,12 @@ Left for a speaker:
 - `osm_digester` «পয়ঃডাইজেস্টার» → «বায়োগ্যাস ট্যাংক»
 - `osm_water_point` «পানির কল» → «জল ভরার স্থান»
 - `osm_watermill` «জলকল» → «জলচালিত মিল»
+
+**2026-12-29 — blind review of the spoken callouts, no speaker involved.** A reader who saw only the translation wrote down what the callouts mean, and that was compared with the English. The high-confidence faults were changed. All `unconfirmed`.
+- `confect_name_to_dead_end` (and 1 like it): «শেষ প্রান্ত পর্যন্ত %1$s» → «%1$s, কানাগলি». Heard as: 'Road as far as the far end': the end of what is not said, and nothing says there is no way through.
+- `directions_name_is_currently` (and 1 like it): «%1$s এখন %2$s।» → «%1$s-এর বর্তমান দূরত্ব %2$s।». Heard as: 'Milngavie Library is now 1.2 kilometres', as if that were its size.
+- `directions_away_from_settlement`: «%1$s থেকে দূরে, %2$s আপনার পেছনে» → «%1$s থেকে দূরে, সেটি আপনার %2$s পেছনে». Heard as: 'A journey far from Cumbernauld, 1.3 kilometres behind you': both far away and close, and it is not clear what is behind.
+- `directions_traveling_n` (and 15 like it): «উত্তর দিকে যাত্রা» → «উত্তর দিকে যাচ্ছেন». Heard as: 'A journey, or setting off, north along the M80': a title or a departure notice, not what you are doing now.
+- `directions_entering_tunnel` (and 3 like it): «একটি সুড়ঙ্গে ঢোকা হচ্ছে» → «একটি সুড়ঙ্গে ঢুকছেন». Heard as: 'A tunnel is being entered', by whom is not said.
+- `directions_on_road_and_settlement` (and 1 like it): «%1$s-এ এবং %2$s-এর নিকটে» → «%1$s ধরে, %2$s-এর কাছে». Heard as: 'On the road e and near Orchardhill': a loose syllable and a stumble; «ট্রামলাইন-এ» puts you on the tram tracks.
+- `directions_at_junction_inline` (and 2 like it): «%1$s-এ» → «%1$s-এর কাছ দিয়ে». Heard as: 'A journey north-east along the M80 to (or at) junction 5'; 'a journey to (or near) Cumbernauld'.

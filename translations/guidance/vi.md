@@ -28,7 +28,7 @@ the wrong sense (VI-T1). Questions: `docs/translation-questions/questions-vi.md`
 | Sleep / Snooze | Ngủ / Tạm nghỉ | `unconfirmed` | |
 | Detailed / Simplified / Essential / Silent | Chi tiết / Đơn giản / Thiết yếu / Im lặng | `unconfirmed` | English renamed 2026-09-30 (C22), names retranslated to match. Was Chi tiết / Cân bằng / Yên tĩnh / Im lặng |
 | dead end | đường cụt | `unconfirmed` | |
-| Traveling / Heading | Di chuyển / Đi bộ | `agreed` | Correct vehicle/walking split |
+| Traveling / Heading | Di chuyển / Đang đi | `unconfirmed` | Still two different verbs. Heading was «Đi bộ» (`agreed`) until 2026-12-29: a blind reader heard «Đi bộ hướng Bắc» as "walk north" (C11). Dave approved the change; no speaker has heard it |
 
 ## Rules
 
@@ -54,8 +54,8 @@ Nothing yet.
 
 ## Open questions
 
-1. Intersection descriptions: «%1$s, rẽ trái» sounds like "turn left". Is
-   «%1$s, đi về bên trái» better? (VI-G1)
+1. Intersection descriptions: «%1$s, ở bên trái» since 2026-12-29 (was «rẽ trái», "turn left").
+   Clear and natural? (VI-G1)
 2. Beacon «Đèn hiệu âm thanh»: odd for a sound? (VI-T1)
 3. Waypoint «Điểm dừng»: natural? (The waypoint uses of «điểm mốc», which is also the Landmarks word, were unified to «điểm dừng» on 2026-09-29.)
 4. Callout «thông báo»: confused with phone notifications?
@@ -170,3 +170,13 @@ Words made consistent: `menu_manage_callouts` is now «Quản lý thông báo â
 Left for a speaker:
 - `osm_ice_stock` «Ném đá trên băng»: «Ném đá» does sound like pelting with stones, but the suggested «bi đá trên băng» is the Vietnamese name of curling, a different sport with its own string, so a speaker should choose.
 - `osm_platform` «Sân ga»: «Sân ga» is railway only, but the suggestion is an unusual phrase that loses the platform itself; a speaker should say whether one word can cover bus platforms too.
+
+**2026-12-29 — blind review of the spoken callouts, no speaker involved.** A reader who saw only the translation wrote down what the callouts mean, and that was compared with the English. The high-confidence faults were changed. All `unconfirmed`.
+- `directions_name_goes_left` (and 1 like it): «%1$s, rẽ trái» → «%1$s, ở bên trái». Heard as: Path to Lennox Park: turn left (an order).
+- `stationary_on_way`: «Không di chuyển trên %1$s» → «Đang đứng yên trên %1$s». Heard as: Don't travel on Main Street, or: moving, but not on Main Street.
+- `directions_ahead_road_heading_n` (and 7 like it): «Phía trước là %1$s, đi bộ hướng Bắc» → «Phía trước là %1$s, bạn đang đi về hướng Bắc». Heard as: Ahead is Gavin's Mill Road; walk west (an order).
+- `directions_heading_n` (and 15 like it): «Đi bộ hướng Bắc» → «Đang đi về hướng Bắc». Heard as: Walk north on Main Street (an order), and on foot even when on a bus.
+- `directions_crossing_waterway` (and 3 like it): «Đi phía trên %1$s» → «Đang đi qua phía trên %1$s». Heard as: Go along on top of the railway (an order).
+- `confect_name_to_dead_end` (and 1 like it): «%1$s đến đường cụt» → «%1$s, đường cụt». Heard as: A path that leads to some other street, which is a dead end.
+- `confect_name_to_locked_gate_via`: «%1$s đến cổng bị khóa qua %2$s» → «%1$s qua %2$s đến cổng bị khóa». Heard as: Path to a gate that is locked by way of steps.
+- `directions_on_road_and_settlement` (and 1 like it): «Trên %1$s và gần %2$s» → «Trên %1$s, gần %2$s». Heard as: On the road joining the car park and Station Road and (a third thing) near Orchardhill.

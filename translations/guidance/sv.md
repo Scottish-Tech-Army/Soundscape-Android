@@ -69,7 +69,7 @@ Nothing yet.
 Numbered as on the questionnaire.
 
 1. Sleep/Snooze are back to Microsoft's «Inaktivera» / «Inaktiverad» / «Snoozar». OK?
-2. «Stig till återvändsgata»: natural, or with «en»?
+2. «Gångväg» for an unnamed path and «Gångväg, återvändsgata» for a dead end (both since 2026-12-29): natural?
 3. Siri phrases «Soundscape omgivning / rutt / ljudfyr / stoppa ljudfyr…»: natural?
 4. **The four detail levels** (Detaljerad / Förenklad / Grundläggande / Tyst), renamed 2026-09-30 (C22) and retranslated literally: distinct by ear? Better names for the middle two?
 5. New place names «Spelhall för penningspel», «Spelombud», «Överfallsdamm», «Koja», «Semesterstuga» (2026-12-07 review, AI coinages to split names shared by two place types): natural?
@@ -122,7 +122,7 @@ Held for a person: `terms_of_use_medical_safety_disclaimer` (legal text).
 
 **2026-12-07 — full review (1697 units), no speaker involved.** 30 fixes in `12d4099b5`: credit link text translated; iOS voices help now quotes Apple's «Förbättrad», «Uppläsning och tal», «Talat innehåll»; the three full-screen map buttons are labels, not «Dubbeltryck för att» infinitives (their English note says so); miles → «engelsk mil / engelska mil» (a Swedish «mil» is 10 km); «precis innan» → «precis före»; «Laddar…» → «Läser in…»; place names that shared a word split (rock/stone, hut/cabin/chalet, arcade/gambling, betting/games/video-game shop, dressmaker/tailor, works/plant, weir/dam); bracketed glosses dropped from kissing gate and Kent carriage gap. New coinages asked in Q5.
 
-**2026-12-28 — `osm_track` is «Stig», the same word as Path (Dave's decision), no speaker involved.** The app speaks it for unnamed farm and forest tracks (`highway=track`), alone or in phrases like "Track to Moor Road". The word before the review was misleading or unclear, and «Traktorväg» was tried the same day and undone: Dave prefers Path to a forest, field or tractor road. The shared word is deliberate.
+**2026-12-28 — `osm_track` is «Stig», the same word as Path (Dave's decision), no speaker involved.** The app speaks it for unnamed farm and forest tracks (`highway=track`), alone or in phrases like "Track to Moor Road". The word before the review was misleading or unclear, and «Traktorväg» was tried the same day and undone: Dave prefers Path to a forest, field or tractor road. The shared word is deliberate. **Superseded 2026-12-29:** Dave split them, see the end of this file.
 
 **2026-12-28 — full review, no speaker involved.** All 1759 units read by `/translation-review`; 31 flagged, 29 applied. All word choices are AI, `unconfirmed`. Microsoft's wording was judged by the four checks in C14. Most serious:
 - `settings_direction_mode_clockface` «Klockslag» is a time of day → «Urtavla».
@@ -199,3 +199,12 @@ Left for a speaker: `osm_chemist` is «Apotek», the same as the pharmacy. The l
 - `osm_folly` «Folly» → «Prydnadsbyggnad»
 - `osm_transportation` «Transportanläggning» → «Byggnad för kollektivtrafik»
 - `osm_farm` «Gård» → «Bondgård»
+
+**2026-12-29 — blind review of the spoken callouts, no speaker involved.** A reader who saw only the translation wrote down what the callouts mean, and that was compared with the English. The high-confidence faults were changed. All `unconfirmed`.
+- `confect_name_to_dead_end` (and 1 like it): «%1$s till återvändsgata» → «%1$s, återvändsgata». Heard as: a road that leads to some other street, which is a dead end.
+- `relative_degrees_direction`: «one: vid %1$s grad | other: vid %1$s grader» → «one: i riktning %1$s grad | other: i riktning %1$s grader». Heard as: 'at 140 degrees', as said of a temperature or an oven.
+- `osm_path` «Stig» → «Gångväg». Heard as: "climb!", or a man's name. Dave decided on 2026-12-29 to split it from `osm_track`, which stays «Stig».
+
+Left for a speaker, or for code:
+- «På Väg» for an unnamed road was heard as "on the way". It needs code («på en väg») or another word.
+- `osm_track` is still «Stig», which can be heard as "climb!" or as a name. A better word for a farm or forest track? Dave tried «Traktorväg» and undid it.
