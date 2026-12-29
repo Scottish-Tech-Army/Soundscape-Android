@@ -15,7 +15,7 @@ Read with [`_common.md`](_common.md).
 2026-02-08. Things that already work:
 - The hints are «a»-infinitives that compose with «Atinge de două ori pentru
   %1$s».
-- `confect_name_to` «%1$s spre %2$s» + «fundătură» is grammatical.
+- `confect_name_to` «%1$s până la %2$s» needs no ending on the name.
 - «continuă la stânga» is descriptive (C11).
 - There is no `ro.lproj`, so the Siri phrases stay in English (PL-C1).
 
@@ -162,3 +162,13 @@ Left for a speaker:
 - `confect_name_to_dead_end_via` «%1$s spre fundătură, cu %2$s» → «%1$s spre fundătură, pe drum: %2$s»
 - `confect_name_to_locked_gate_via` «%1$s spre poartă încuiată, cu %2$s» → «%1$s spre poartă încuiată, pe drum: %2$s»
 - `confect_name_to_no_access_gate_via` «%1$s spre poartă cu acces interzis, cu %2$s» → «%1$s spre poartă cu acces interzis, pe drum: %2$s»
+
+**2026-12-29 — "to" says that the path arrives (C10, Dave's point), no speaker involved.** «spre» can mean only "towards"; «până la» is "as far as". All `unconfirmed`. `directions_towards_settlement` does mean "towards" and is unchanged.
+- `confect_name_to_via` «%1$s spre %2$s, pe drum: %3$s» → «%1$s până la %2$s, pe drum: %3$s»
+- `confect_name_to` «%1$s spre %2$s» → «%1$s până la %2$s»
+- `confect_name_to_dead_end` «%1$s spre fundătură» → «%1$s până la o fundătură»
+- `confect_name_to_dead_end_via` «%1$s spre fundătură, pe drum: %2$s» → «%1$s până la o fundătură, pe drum: %2$s»
+- `confect_name_to_locked_gate` «%1$s spre poartă încuiată» → «%1$s până la o poartă încuiată»
+- `confect_name_to_locked_gate_via` «%1$s spre poartă încuiată, pe drum: %2$s» → «%1$s până la o poartă încuiată, pe drum: %2$s»
+- `confect_name_to_no_access_gate` «%1$s spre poartă cu acces interzis» → «%1$s până la o poartă cu acces interzis»
+- `confect_name_to_no_access_gate_via` «%1$s spre poartă cu acces interzis, pe drum: %2$s» → «%1$s până la o poartă cu acces interzis, pe drum: %2$s»

@@ -276,3 +276,7 @@ Left for a speaker: `contact_support_recording_title` «utazás rögzítése» i
 - `osm_cattle_grid` «Terelőrács» → «Marharács». Terelőrács (a diverting grid) doesn't say what it is; the listener needs to know it is a cattle grid underfoot.
 - `osm_cycle_barrier` «Kerékpáros korlát» → «Kerékpáros akadály». Korlát is a railing or handrail; the feature is an obstacle that restricts bicycles.
 - `osm_motorcycle_barrier` «Motorkerékpár-korlát» → «Motorkerékpár-akadály». Korlát is a railing or handrail; the feature is an obstacle that keeps motorcycles out.
+
+**2026-12-29 — "to" says that the path arrives (C10, Dave's point), no speaker involved.** «felé» means "towards"; «-ig» is "as far as", with the ending from the {-ig} marker. All `unconfirmed`. `directions_towards_settlement` does mean "towards" and is unchanged.
+- `confect_name_to` «%1$s a(z) %2$s felé» → «%1$s a(z) %2$s{-ig}»
+- `confect_name_to_via` «%1$s a(z) %2$s felé, %3$s érintésével» → «%1$s a(z) %2$s{-ig}, %3$s érintésével»

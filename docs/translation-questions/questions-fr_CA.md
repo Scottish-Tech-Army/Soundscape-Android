@@ -107,7 +107,7 @@ L'application dit où mène ce chemin.
 
 **En anglais :** « Path to Moor Road », « Path to dead end ».
 
-**Ce que dit l'application :** « Sentier vers Moor Road », « Sentier sans
+**Ce que dit l'application :** « Sentier menant à Moor Road », « Sentier sans
 issue ».
 
 **Ce qui nous fait hésiter :** c'est la formulation retenue en France
