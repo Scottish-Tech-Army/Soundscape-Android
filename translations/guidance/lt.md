@@ -196,18 +196,18 @@ Also changed: `osm_pylon` «Elektros linijos atrama», `osm_block` «Betono blok
 - `osm_hockey` «Riedulys» → «Ledo ritulys arba žolės riedulys». Field hockey only; the data doesn't say which kind.
 - `osm_wreck` «Nuolaužos» → «Laivo nuolaužos». Heard as debris, not a shipwreck.
 
-**2026-12-29 — 20 more English map names changed, translations waiting for Dave.** Their English was vague. A named translator wrote the Lithuanian from it, so nothing was changed. These no longer match and show as stale: don't retranslate them without asking. The suggestions are AI, `unconfirmed`.
-- `osm_surveillance` «Vaizdo stebėjimas»: suggested «Vaizdo stebėjimo kamera»
-- `osm_handicraft` «Rankdarbių parduotuvė»: suggested «Amatų dirbtuvė»
-- `osm_range` «Šaudymo poligonas»: suggested «Karinis šaudymo poligonas»
-- `osm_apartment` «Butas»: suggested «Atostogų apartamentai»
-- `osm_covered_pavilion` «Dengta pavėsinė»: suggested «Stoginė»
-- `osm_turntable` «Sukamoji platforma»: suggested «Lokomotyvų sukamoji platforma»
-- `osm_educational_institution` «Švietimo įstaiga»: suggested «Švietimo įstaigos biuras»
-- `osm_free_flying` «Laisvasis skraidymas»: suggested «Skraidymo parasparniais vieta»
-- `osm_vacant` «Tuščios patalpos»: suggested «Tuščia parduotuvė»
-- `osm_terminal` «Terminalas»: suggested «Oro uosto terminalas»
-- `osm_games` «Žaidimų parduotuvė»: suggested «Stalo žaidimų parduotuvė»
-- `osm_retail` «Mažmeninė parduotuvė»: suggested «Pastatas su parduotuvėmis»
-- `osm_music` «Muzikos parduotuvė»: suggested «Muzikos įrašų parduotuvė»
-- `osm_art` «Meno parduotuvė»: suggested «Meno kūrinių parduotuvė»
+**2026-12-29 — 20 more map names whose English was vague (Dave's decision), no speaker involved.** The English now says what each feature is. A named translator had written these 14 from the old English; the other six were still right. `osm_free_flying` has the name of `osm_pitch_free_flying`, the same places. The new wording is AI, `unconfirmed`.
+- `osm_surveillance` «Vaizdo stebėjimas» → «Vaizdo stebėjimo kamera»
+- `osm_handicraft` «Rankdarbių parduotuvė» → «Amatų dirbtuvė»
+- `osm_range` «Šaudymo poligonas» → «Karinis šaudymo poligonas»
+- `osm_apartment` «Butas» → «Atostogų apartamentai»
+- `osm_covered_pavilion` «Dengta pavėsinė» → «Stoginė»
+- `osm_turntable` «Sukamoji platforma» → «Lokomotyvų sukamoji platforma»
+- `osm_educational_institution` «Švietimo įstaiga» → «Švietimo įstaigos biuras»
+- `osm_free_flying` «Laisvasis skraidymas» → «Skraidymo parasparniais vieta»
+- `osm_vacant` «Tuščios patalpos» → «Tuščia parduotuvė»
+- `osm_terminal` «Terminalas» → «Oro uosto terminalas»
+- `osm_games` «Žaidimų parduotuvė» → «Stalo žaidimų parduotuvė»
+- `osm_retail` «Mažmeninė parduotuvė» → «Pastatas su parduotuvėmis»
+- `osm_music` «Muzikos parduotuvė» → «Muzikos įrašų parduotuvė»
+- `osm_art` «Meno parduotuvė» → «Meno kūrinių parduotuvė»
