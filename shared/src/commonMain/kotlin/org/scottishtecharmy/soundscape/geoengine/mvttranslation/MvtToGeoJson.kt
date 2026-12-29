@@ -1246,7 +1246,11 @@ fun vectorTileToGeoJson(
 
     // Add all of the polygon features
     for (featureList in mapPolygonFeatures) {
+        // A shop mapped as its building is in both layers. The POI is the one kept, so it has to
+        // say that it's a building - see GridState.buildingContaining.
+        val building = mapBuildingFeatures[featureList.key]?.properties?.get("building")
         for (feature in featureList.value) {
+            if (building != null) (feature as MvtFeature).setProperty("building", building)
             collection.addFeature(feature)
             addToStreetNumberMap(feature as MvtFeature, streetNumberMap)
         }

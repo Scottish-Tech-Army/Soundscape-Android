@@ -1546,6 +1546,19 @@ open class GridState(
         }
     }
 
+    /**
+     * The building that [location] is in, or null. Only the buildings with a name or a use of
+     * their own are in the map data, such as shops, stations and libraries. A roof on posts isn't
+     * one, as people walk below it.
+     */
+    fun buildingContaining(location: LngLatAlt): MvtFeature? =
+        getFeatureTree(TreeId.POIS).getContainingPolygons(location).features
+            .filterIsInstance<MvtFeature>()
+            .firstOrNull {
+                val building = it.properties?.get("building")
+                (building != null) && (building !in setOf("roof", "canopy", "carport"))
+            }
+
     fun getFeatureTree(id: TreeId): FeatureTree {
         checkContext()
 
