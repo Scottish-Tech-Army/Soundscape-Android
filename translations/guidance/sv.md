@@ -208,3 +208,5 @@ Left for a speaker: `osm_chemist` is «Apotek», the same as the pharmacy. The l
 Left for a speaker, or for code:
 - «På Väg» for an unnamed road was heard as "on the way". It needs code («på en väg») or another word.
 - `osm_track` is still «Stig», which can be heard as "climb!" or as a name. A better word for a farm or forest track? Dave tried «Traktorväg» and undid it.
+
+**2026-12-29 — articles before roads are chosen in code (C18), no speaker involved.** An unnamed way takes its article: «På en väg som går mellan…». This closes the «På Väg» point above.

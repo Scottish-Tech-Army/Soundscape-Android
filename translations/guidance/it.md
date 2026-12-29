@@ -215,3 +215,5 @@ Left for a speaker: `relative_left_right_direction_ahead` and its left and right
 - `confect_name_to`: «%1$s {it:a %2$s}» → «%1$s fino {it:a %2$s}». Heard as: a trail in or at Lennox Park.
 - `confect_name_to_via` (and 2 like it): «%1$s che porta {it:a %2$s} tramite %3$s» → «%1$s fino {it:a %2$s}, passando per %3$s». Heard as: a trail by means of Steps; in the dead-end form, a trail you cannot leave by the steps.
 - `relative_left_right_direction_left` (and 1 like it): «sinistra» → «a sinistra». Heard as: the bare word "left" or "right": a label or a command to turn.
+
+**2026-12-29 — articles before roads are chosen in code (C18), no speaker involved.** A road number takes its article: «lungo la M80», «sull’A1». For a speaker: is «sull’A1» or «sulla A1» more natural?

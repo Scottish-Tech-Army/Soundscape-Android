@@ -179,3 +179,5 @@ Left for a speaker: setting a beacon is «angi» in Microsoft's text and the bea
 - `confect_name_to_dead_end` (and 1 like it): «%1$s til blindvei» → «%1$s, blindvei». Heard as: a road that leads to some other road, which is a dead end.
 
 For a speaker: is «Bilvei» right for an unnamed road in the country?
+
+**2026-12-29 — articles before roads are chosen in code (C18), no speaker involved.** An unnamed way takes its article: «På en bilvei som forbinder…».

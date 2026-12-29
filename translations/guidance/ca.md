@@ -183,3 +183,5 @@ Left for a speaker:
 
 **2026-12-29 — blind review of the spoken callouts, no speaker involved.** A reader who saw only the translation wrote down what the callouts mean, and that was compared with the English. The high-confidence faults were changed. All `unconfirmed`.
 - `confect_name_joins`: «%1$s que uneix %2$s i %3$s» → «%1$s entre %2$s i %3$s». Heard as: At 'Path' that joins New pathway and the towpath: as if Path were a proper name.
+
+**2026-12-29 — articles before roads are chosen in code (C18), no speaker involved.** Prepositions before a name are now written «{ca:a %1$s}», «{ca:de %1$s}», «{ca:per %1$s}»: «al carrer Major», «per l'M80», «d'Olot», «Camí a l'andana». For a speaker: are «l'M80» and «l'N-340» right, or «la»?

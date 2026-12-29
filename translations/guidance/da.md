@@ -213,3 +213,5 @@ Left for a speaker: `sleep_wake_up_now` «Aktivér nu» (Microsoft's, "activate 
 - `confect_name_next_to` (and 1 like it): «%1$s ved siden af %2$s» → «%1$s langs %2$s». Heard as: a path at the side of Allander Water, as one object beside another.
 
 Dave approved changing the 16 «facing» strings, which are Microsoft's wording (Adam Ward) and were restored on 2026-09-25, knowing whose they were: «Vender nord» was heard as turning round.
+
+**2026-12-29 — articles before roads are chosen in code (C18), no speaker involved.** An unnamed way takes its article: «På en vej, der forbinder…», «På et spor…», so `osm_road` stays «Vej».

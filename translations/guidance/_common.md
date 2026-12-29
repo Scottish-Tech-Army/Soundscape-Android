@@ -192,7 +192,10 @@ screens.
 | hu | «a(z)», «A(z)» | first sound of the next word: vowel → «az»; letter names (az M7, az SZTE) and numbers (az 1, az 5, a 12) by how they're said |
 | fi | «{Tiellä %1$s}», «{Kadulla %1$s}» | the name's street-word ending takes the adessive (-tie → -tiellä, -katu → -kadulla, -mäki → -mäellä), a leading Vanha / Itäinen / Toinen… declines too; a name without a known ending keeps the label («Tiellä Almas väg») |
 | et | «{Teel %1$s}», «{Tänaval %1$s}» | the name's street word takes the adessive (maantee → maanteel, põik → põigul, mnt → maanteel); a single-word name is a «tänav» street, so «Metsa» → «Metsa tänaval»; anything else keeps the label |
-| fr, fr_CA, es, it, pt, pt_BR | «{fr:de %1$s}», «{es:por %1$s}», «{it:a %1$s}», «{pt:na %1$s}»: a preposition and a map name, tagged with the language | the article is added and fused from the name: fr «le long de la rue de Rivoli», «au boulevard Haussmann», «du Bon Marché»; es «por la avenida de Mayo», «del Corte Inglés» (only «el» contracts); it «alla Scala», «sul Corso» (no article before via/piazza); pt «no Largo do Carmo», «na Rua Augusta», «ao Mercado». A name with no known type keeps the template's wording |
+| fr, fr_CA, es, it, pt, pt_BR | «{fr:de %1$s}», «{es:por %1$s}», «{it:a %1$s}», «{pt:na %1$s}»: a preposition and a map name, tagged with the language | the article is added and fused from the name: fr «le long de la rue de Rivoli», «au boulevard Haussmann», «du Bon Marché»; es «por la avenida de Mayo», «del Corte Inglés» (only «el» contracts); it «alla Scala», «sul Corso» (no article before via/piazza); pt «no Largo do Carmo», «na Rua Augusta», «ao Mercado». A name with no known type keeps the template's wording. A road number is feminine: «le long de la M80», «sur l’A7», «por la A-7», «sulla SS1», «na BR-101» (but «no IC19») |
+| ca | «{ca:a %1$s}», «{ca:de %1$s}», «{ca:per %1$s}», «{ca:entre %1$s}», «{ca:i %1$s}» | as for the other Romance languages: «al carrer Major», «pel passeig de Gràcia», «l'avinguda Diagonal», «d'Olot», «al Prat»; road numbers by letter name («l'M80», «la C-32») |
+| sv, da, nb, nl | «{sv:På %1$s}», «{da:På %1$s}», «{nb:langs %1$s}», «{nl:Op %1$s}» | a way without a name takes its article («På en väg som går mellan…», «Op een pad»), because «På väg» and «Op weg» mean "on the way"; it is recognised by the app's own type name followed by one of the `confect_name_*` linking words, so a street name is left alone |
+| el | «{el:Στην %1$s}», «{el:της %1$s}» | the road word's gender and case: «Στον δρόμο που…», «Στο μονοπάτι προς…», «κατά μήκος του μονοπατιού»; any other name keeps the feminine |
 | hu | «%3$s{-ig}» | terminative written onto the name: a/e lengthen (utcáig, teréig, Astoriáig), else «ig» (térig); numbers and abbreviations take «-ig» (M7-ig) |
 | hu | «%1$s{úton}» | the name's own street word takes the "on" case (Andrássy út → úton, Váci utca → utcán, Deák tér → téren, Hősök tere → terén); a route number takes its suffix by vowel harmony (M7-es, 8-as, M5-ös, M0-s); any other name without one gets « úton» |
 | ko | 을(를), 이(가), 은(는), 과(와) and the reversed forms, (으)로, (이) | final consonant of the preceding syllable; ㄹ takes 로; numbers in Sino-Korean, Latin by letter name or spelling |
@@ -201,7 +204,8 @@ screens.
 So **keep** these markers in translations and never replace them with one
 fixed form: a bare «와» or «a» is wrong for some names. A marker that isn't
 in the table is read aloud as written. Add it to the code (with a test)
-before translations start using it. Anything shared rather than shown or
+before translations start using it. If you rename a way type or a linking word in sv, da, nb, nl
+or el, `GrammarMarkerStringsTest` fails until the word lists in the code match. Anything shared rather than shown or
 spoken (the share-location message) is left as written.
 
 ## C10 — `confect_name_to` means "a path that leads to", not "from … to"
