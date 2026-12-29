@@ -276,3 +276,6 @@ Left for a speaker: `osm_digester` «Rotþró» is a septic tank; is there a usu
 - `osm_works` «Iðnaðarverksmiðja» → «Verksmiðja»
 - `osm_stand_builder` «Básasmiður» → «Sýningarbásasmiður»
 - `osm_public` «Opinbert rými» → «Almenningsbygging»
+
+**2026-12-29 — two more vague English map names, no speaker involved.** `osm_nuclear_explosion_site` is now "Nuclear Test Site" (a weapon was tested there, it is not an accident) and `osm_apartments` "Apartment Building" (one building, not flats to rent). All `unconfirmed`.
+- `osm_apartments` «Íbúðir» → «Fjölbýlishús»

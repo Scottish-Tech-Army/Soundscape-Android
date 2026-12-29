@@ -961,7 +961,7 @@
     <string name="osm_beekeeper">Μελισσοκόμος</string>
     <string name="osm_public">Δημόσιο κτίριο</string>
     <string name="osm_dormitory">Φοιτητική εστία</string>
-    <string name="osm_apartments">Διαμερίσματα</string>
+    <string name="osm_apartments">Πολυκατοικία</string>
     <string name="osm_internet_cafe">Ίντερνετ καφέ</string>
     <string name="osm_shoe_shop">Κατάστημα υποδημάτων</string>
     <string name="osm_generic_shop">Κατάστημα</string>
@@ -1311,7 +1311,7 @@
     <string name="osm_jersey_barrier">Διαχωριστικό τύπου Jersey</string>
     <string name="osm_construction_site">Εργοτάξιο</string>
     <string name="osm_ridge">Ράχη</string>
-    <string name="osm_nuclear_explosion_site">Τοποθεσία πυρηνικής έκρηξης</string>
+    <string name="osm_nuclear_explosion_site">Τοποθεσία πυρηνικών δοκιμών</string>
     <string name="osm_dyke">Ανάχωμα</string>
     <string name="osm_sump_buster">Εμπόδιο για οχήματα χαμηλού ύψους</string>
     <string name="osm_rope">Σχοινί</string>

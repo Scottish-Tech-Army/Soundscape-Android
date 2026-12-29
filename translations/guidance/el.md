@@ -184,3 +184,7 @@ Left for a speaker: `osm_dock` «Δεξαμενή» is also a tank («Προβλ
 - `osm_watering_place` «Σημείο ποτίσματος» → «Ποτίστρα ζώων»
 - `osm_works` «Βιομηχανικές εγκαταστάσεις» → «Εργοστάσιο»
 - `osm_public` «Δημόσια εγκατάσταση» → «Δημόσιο κτίριο»
+
+**2026-12-29 — two more vague English map names, no speaker involved.** `osm_nuclear_explosion_site` is now "Nuclear Test Site" (a weapon was tested there, it is not an accident) and `osm_apartments` "Apartment Building" (one building, not flats to rent). All `unconfirmed`.
+- `osm_nuclear_explosion_site` «Τοποθεσία πυρηνικής έκρηξης» → «Τοποθεσία πυρηνικών δοκιμών»
+- `osm_apartments` «Διαμερίσματα» → «Πολυκατοικία»

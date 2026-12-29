@@ -1358,7 +1358,7 @@ Ne kadar küçük olursa olsun karşılaştığınız sorunları lütfen ana men
     <string name="osm_jersey_barrier">Beton Bariyer</string>
     <string name="osm_construction_site">İnşaat Alanı</string>
     <string name="osm_ridge">Sırt</string>
-    <string name="osm_nuclear_explosion_site">Nükleer Patlama Alanı</string>
+    <string name="osm_nuclear_explosion_site">Nükleer Deneme Alanı</string>
     <string name="osm_dyke">Set</string>
     <string name="osm_sump_buster">Araç Engeli</string>
     <string name="osm_rope">Halat Bariyeri</string>

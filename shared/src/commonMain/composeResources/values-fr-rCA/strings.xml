@@ -965,7 +965,7 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="osm_beekeeper">Apiculteur</string>
     <string name="osm_public">Bâtiment public</string>
     <string name="osm_dormitory">Résidence étudiante</string>
-    <string name="osm_apartments">Appartements</string>
+    <string name="osm_apartments">Immeuble d'appartements</string>
     <string name="osm_internet_cafe">Cybercafé</string>
     <string name="osm_shoe_shop">Magasin de chaussures</string>
     <string name="osm_generic_shop">Magasin</string>

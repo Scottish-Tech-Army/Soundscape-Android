@@ -97,7 +97,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Klinik» is commonly heard as a hospital; this is a medical centre with no overnight stays.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_forestry",
@@ -187,7 +187,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Burg» is only a fortified castle; the tag also covers palaces, which are «Schloss».",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_observatory",
@@ -237,7 +237,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Wegkapelle» is a small chapel building; a wayside shrine is usually a Bildstock.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_covered_pavilion",

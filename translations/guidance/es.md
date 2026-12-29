@@ -511,3 +511,7 @@ Left for a speaker: `street_description_until` «a 50 metros hasta …»; would 
 - `osm_stand_builder` «Constructor de stands» → «Constructor de stands para ferias»
 - `osm_ses_station` «Estación de servicios de emergencia» → «Puesto de protección civil»
 - `osm_public` «Instalación pública» → «Edificio público»
+
+**2026-12-29 — two more vague English map names, no speaker involved.** `osm_nuclear_explosion_site` is now "Nuclear Test Site" (a weapon was tested there, it is not an accident) and `osm_apartments` "Apartment Building" (one building, not flats to rent). All `unconfirmed`.
+- `osm_nuclear_explosion_site` «Sitio de explosión nuclear» → «Sitio de pruebas nucleares»
+- `osm_apartments` «Apartamentos» → «Edificio de apartamentos»

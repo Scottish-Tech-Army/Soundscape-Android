@@ -206,3 +206,7 @@ Also changed: `relative_left_right_direction_ahead_left`, `relative_left_right_d
 - `osm_works` «Fabriekscomplex» → «Fabriek»
 - `osm_stand_builder` «Standbouwer» → «Beursstandbouwer»
 - `osm_public` «Openbare voorziening» → «Openbaar gebouw»
+
+**2026-12-29 — two more vague English map names, no speaker involved.** `osm_nuclear_explosion_site` is now "Nuclear Test Site" (a weapon was tested there, it is not an accident) and `osm_apartments` "Apartment Building" (one building, not flats to rent). All `unconfirmed`.
+- `osm_nuclear_explosion_site` «Locatie van een kernexplosie» → «Locatie van een kernproef»
+- `osm_apartments` «Appartementen» → «Appartementengebouw»

@@ -961,7 +961,7 @@ Fortsett gjerne å rapportere eventuelle problemer, uansett hvor små de er, via
     <string name="osm_beekeeper">Birøkter</string>
     <string name="osm_public">Offentlig bygning</string>
     <string name="osm_dormitory">Internat</string>
-    <string name="osm_apartments">Leiligheter</string>
+    <string name="osm_apartments">Boligblokk</string>
     <string name="osm_internet_cafe">Internettkafé</string>
     <string name="osm_shoe_shop">Skobutikk</string>
     <string name="osm_generic_shop">Butikk</string>
@@ -1311,7 +1311,7 @@ Fortsett gjerne å rapportere eventuelle problemer, uansett hvor små de er, via
     <string name="osm_jersey_barrier">Betongbarriere</string>
     <string name="osm_construction_site">Byggeplass</string>
     <string name="osm_ridge">Åsrygg</string>
-    <string name="osm_nuclear_explosion_site">Sted for kjernefysisk eksplosjon</string>
+    <string name="osm_nuclear_explosion_site">Sted for atomprøvesprengning</string>
     <string name="osm_dyke">Voll</string>
     <string name="osm_sump_buster">Bilsperre i veien</string>
     <string name="osm_rope">Tau</string>

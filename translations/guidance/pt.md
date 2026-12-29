@@ -190,3 +190,6 @@ Left for a speaker: `beacon_styles_drop` «Queda» (Microsoft's, "a fall"): «Go
 - `osm_stand_builder` «Empresa de montagem de stands» → «Empresa de montagem de stands para feiras»
 - `osm_ses_station` «Estação de serviços de emergência» → «Posto da proteção civil»
 - `osm_public` «Instalação pública» → «Edifício público»
+
+**2026-12-29 — two more vague English map names, no speaker involved.** `osm_nuclear_explosion_site` is now "Nuclear Test Site" (a weapon was tested there, it is not an accident) and `osm_apartments` "Apartment Building" (one building, not flats to rent). All `unconfirmed`.
+- `osm_apartments` «Apartamentos» → «Prédio de apartamentos»

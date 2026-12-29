@@ -397,7 +397,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Apartamente» is nearly the same by ear as osm_apartment «Apartament», a holiday flat; this is a block of flats.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_vacant",

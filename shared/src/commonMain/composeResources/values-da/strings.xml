@@ -959,7 +959,7 @@ Bliv endelig ved med at rapportere eventuelle problemer, uanset hvor små de er,
     <string name="osm_beekeeper">Biavler</string>
     <string name="osm_public">Offentlig bygning</string>
     <string name="osm_dormitory">Kollegium</string>
-    <string name="osm_apartments">Lejligheder</string>
+    <string name="osm_apartments">Etageejendom</string>
     <string name="osm_internet_cafe">Internetcafé</string>
     <string name="osm_shoe_shop">Skobutik</string>
     <string name="osm_generic_shop">Butik</string>
@@ -1309,7 +1309,7 @@ Bliv endelig ved med at rapportere eventuelle problemer, uanset hvor små de er,
     <string name="osm_jersey_barrier">Betonafspærring</string>
     <string name="osm_construction_site">Byggeplads</string>
     <string name="osm_ridge">Højderyg</string>
-    <string name="osm_nuclear_explosion_site">Sted for nuklear eksplosion</string>
+    <string name="osm_nuclear_explosion_site">Sted for atomprøvesprængning</string>
     <string name="osm_dyke">Dige</string>
     <string name="osm_sump_buster">Bilspærre</string>
     <string name="osm_rope">Tov</string>

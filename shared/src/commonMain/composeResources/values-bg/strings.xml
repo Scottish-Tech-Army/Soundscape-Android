@@ -1173,7 +1173,7 @@
     <string name="osm_jersey_barrier">Пътна разделителна преграда</string>
     <string name="osm_construction_site">Строителна площадка</string>
     <string name="osm_ridge">Хребет</string>
-    <string name="osm_nuclear_explosion_site">Място на ядрен взрив</string>
+    <string name="osm_nuclear_explosion_site">Ядрен полигон</string>
     <string name="osm_dyke">Дига</string>
     <string name="osm_sump_buster">Ограничител за ниски автомобили</string>
     <string name="osm_rope">Въже</string>

@@ -1120,7 +1120,7 @@ Palun anna edaspidigi kõigist probleemidest teada, olgu need kui tahes väikese
     <string name="osm_jersey_barrier">Betoonpiire</string>
     <string name="osm_construction_site">Ehitusplats</string>
     <string name="osm_ridge">Hari</string>
-    <string name="osm_nuclear_explosion_site">Tuumaplahvatuse koht</string>
+    <string name="osm_nuclear_explosion_site">Tuumakatsetuse koht</string>
     <string name="osm_dyke">Vall</string>
     <string name="osm_sump_buster">Läbisõidutakistus</string>
     <string name="osm_rope">Köis</string>

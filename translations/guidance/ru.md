@@ -197,3 +197,6 @@ Held for a speaker, because the wording is Yurt Page's: `directions_traveling_*`
 - `osm_water_tap` «Кран с питьевой водой» → «Водопроводный кран»
 - `osm_works` «Промышленное предприятие» → «Завод»
 - `osm_public` «Общественный объект» → «Общественное здание»
+
+**2026-12-29 — two more vague English map names, no speaker involved.** `osm_nuclear_explosion_site` is now "Nuclear Test Site" (a weapon was tested there, it is not an accident) and `osm_apartments` "Apartment Building" (one building, not flats to rent). All `unconfirmed`.
+- `osm_nuclear_explosion_site` «Место ядерного взрыва» → «Место ядерного испытания»

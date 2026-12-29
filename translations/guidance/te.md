@@ -179,3 +179,7 @@ Left for a speaker:
 **2026-12-29 — map names whose English was vague or wrong, no speaker involved.** Eight English names changed, and the comment of `osm_water_tap`: it is any public tap, so its name must not promise that the water is safe. All `unconfirmed`.
 - `osm_paddle_tennis` «పాడిల్ టెన్నిస్» → «పాడెల్ టెన్నిస్»
 - `osm_public` «ప్రజా సదుపాయం» → «ప్రజా భవనం»
+
+**2026-12-29 — two more vague English map names, no speaker involved.** `osm_nuclear_explosion_site` is now "Nuclear Test Site" (a weapon was tested there, it is not an accident) and `osm_apartments` "Apartment Building" (one building, not flats to rent). All `unconfirmed`.
+- `osm_nuclear_explosion_site` «అణు విస్ఫోటన స్థలం» → «అణు పరీక్షా స్థలం»
+- `osm_apartments` «అపార్టుమెంట్లు» → «అపార్టుమెంట్ భవనం»

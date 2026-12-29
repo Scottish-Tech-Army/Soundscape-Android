@@ -188,3 +188,7 @@ Left for a speaker: `sleep_wake_up_now` «Aktivér nu» (Microsoft's, "activate 
 - `osm_works` «Industrianlæg» → «Fabrik»
 - `osm_stand_builder` «Standbygger» → «Messestandbygger»
 - `osm_public` «Offentligt anlæg» → «Offentlig bygning»
+
+**2026-12-29 — two more vague English map names, no speaker involved.** `osm_nuclear_explosion_site` is now "Nuclear Test Site" (a weapon was tested there, it is not an accident) and `osm_apartments` "Apartment Building" (one building, not flats to rent). All `unconfirmed`.
+- `osm_nuclear_explosion_site` «Sted for nuklear eksplosion» → «Sted for atomprøvesprængning»
+- `osm_apartments` «Lejligheder» → «Etageejendom»

@@ -286,3 +286,6 @@ Left for a speaker: `contact_support_recording_title` «utazás rögzítése» i
 - `osm_works` «Ipari üzem» → «Gyár»
 - `osm_stand_builder` «Standépítő» → «Kiállítási standépítő»
 - `osm_public` «Közintézmény» → «Középület»
+
+**2026-12-29 — two more vague English map names, no speaker involved.** `osm_nuclear_explosion_site` is now "Nuclear Test Site" (a weapon was tested there, it is not an accident) and `osm_apartments` "Apartment Building" (one building, not flats to rent). All `unconfirmed`.
+- `osm_nuclear_explosion_site` «Nukleáris robbantás helyszíne» → «Nukleáris kísérlet helyszíne»

@@ -997,7 +997,7 @@ Te rugăm să continui să ne raportezi orice problemă, oricât de mică, prin 
     <string name="osm_beekeeper">Apicultor</string>
     <string name="osm_public">Clădire publică</string>
     <string name="osm_dormitory">Cămin</string>
-    <string name="osm_apartments">Apartamente</string>
+    <string name="osm_apartments">Bloc de apartamente</string>
     <string name="osm_internet_cafe">Internet cafe</string>
     <string name="osm_shoe_shop">Magazin de încălțăminte</string>
     <string name="osm_generic_shop">Magazin</string>
@@ -1355,7 +1355,7 @@ Te rugăm să continui să ne raportezi orice problemă, oricât de mică, prin 
     <string name="osm_jersey_barrier">Barieră Jersey</string>
     <string name="osm_construction_site">Șantier de construcții</string>
     <string name="osm_ridge">Creastă</string>
-    <string name="osm_nuclear_explosion_site">Loc de explozie nucleară</string>
+    <string name="osm_nuclear_explosion_site">Loc de teste nucleare</string>
     <string name="osm_dyke">Dig</string>
     <string name="osm_sump_buster">Obstacol pentru vehicule joase</string>
     <string name="osm_rope">Frânghie</string>

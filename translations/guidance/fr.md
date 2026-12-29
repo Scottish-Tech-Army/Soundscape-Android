@@ -512,3 +512,20 @@ Left for a person: `terms_of_use_message` lacks the English emphasis (asterisks)
 - `osm_stand_builder` «Constructeur de stands» → «Constructeur de stands d'exposition»
 - `osm_ses_station` «Poste des services d'urgence» → «Poste de protection civile»
 - `osm_public` «Équipement public» → «Bâtiment public»
+
+**2026-12-29 — changed strings reviewed since the last upstream merge, no speaker involved.** Names that meant something other than their comment, or could be heard as something else. In English, `osm_nuclear_explosion_site` is now "Nuclear Test Site" and `osm_apartments` "Apartment Building". All `unconfirmed`.
+- `osm_clinic` «Clinique» → «Centre médical»
+- `osm_brewery` «Brasserie» → «Brasserie artisanale»
+- `osm_monitoring_station` «Station de surveillance» → «Station de mesure»
+- `osm_reservoir` «Réservoir» → «Retenue d'eau»
+- `osm_horse_stile` «Passage pour chevaux» → «Barrière basse pour chevaux»
+- `osm_pitch_cycling` «Piste cycliste» → «Piste de course cycliste»
+- `osm_painter` «Peintre» → «Peintre en bâtiment»
+- `osm_builder` «Constructeur» → «Entreprise de construction»
+- `osm_apartments` «Appartements» → «Immeuble d'habitation»
+- `osm_kent_carriage_gap` «Passage pour attelages de type Kent» → «Passage pour attelages»
+- `osm_kneipp_water_cure` «Cure Kneipp» → «Bassin Kneipp»
+- `osm_aircraft` «Aéronef» → «Avion historique»
+- `osm_nuclear_explosion_site` «Site d'explosion nucléaire» → «Site d'essai nucléaire»
+- `osm_station` «Station» → «Gare»
+- In `GrammarMarkers.kt`, "boîte", "poubelle" and "aire" now take their article: «Chemin menant à la boîte aux lettres».

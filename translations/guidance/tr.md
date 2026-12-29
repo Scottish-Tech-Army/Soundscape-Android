@@ -241,3 +241,6 @@ Not changed: «5. Kavşak» is still a question on the sheet, but the blind read
 - `osm_works` «Sanayi Tesisi» → «Fabrika»
 - `osm_ses_station` «Acil Yardım İstasyonu» → «Afet ve Acil Durum İstasyonu»
 - `osm_public` «Kamu Tesisi» → «Kamu Binası»
+
+**2026-12-29 — two more vague English map names, no speaker involved.** `osm_nuclear_explosion_site` is now "Nuclear Test Site" (a weapon was tested there, it is not an accident) and `osm_apartments` "Apartment Building" (one building, not flats to rent). All `unconfirmed`.
+- `osm_nuclear_explosion_site` «Nükleer Patlama Alanı» → «Nükleer Deneme Alanı»

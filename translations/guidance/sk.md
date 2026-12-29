@@ -210,3 +210,6 @@ Not changed: «do» with the app's own place words («do Poštová schránka»),
 - `osm_works` «Priemyselný závod» → «Továreň»
 - `osm_ses_station` «Stanica záchrannej služby» → «Stanica civilnej ochrany»
 - `osm_public` «Verejné zariadenie» → «Verejná budova»
+
+**2026-12-29 — two more vague English map names, no speaker involved.** `osm_nuclear_explosion_site` is now "Nuclear Test Site" (a weapon was tested there, it is not an accident) and `osm_apartments` "Apartment Building" (one building, not flats to rent). All `unconfirmed`.
+- `osm_nuclear_explosion_site` «Miesto jadrového výbuchu» → «Miesto jadrového testu»

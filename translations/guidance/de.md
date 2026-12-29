@@ -200,3 +200,18 @@ Also changed: `menu_manage_locale` «Sprache und Region», `voice_engine` «Text
 - `osm_works` «Industriebetrieb» → «Fabrik»
 - `osm_ses_station` «Rettungsdienststation» → «Katastrophenschutzstation»
 - `osm_public` «Öffentliche Einrichtung» → «Öffentliches Gebäude»
+
+**2026-12-29 — changed strings reviewed since the last upstream merge, no speaker involved.** Names that meant something other than their comment, or could be heard as something else. In English, `osm_nuclear_explosion_site` is now "Nuclear Test Site" and `osm_apartments` "Apartment Building". All `unconfirmed`.
+- `osm_clinic` «Klinik» → «Ärztezentrum»
+- `osm_veterinary` «Tierklinik» → «Tierarztpraxis»
+- `osm_sun_protection` «Sonnenschutzgeschäft» → «Fachbetrieb für Markisen und Jalousien»
+- `osm_milestone` «Meilenstein» → «Kilometerstein»
+- `osm_waste_disposal` «Müllentsorgung» → «Müllcontainer»
+- `osm_wayside_shrine` «Wegkapelle» → «Bildstock»
+- `osm_castle` «Burg» → «Burg oder Schloss»
+- `osm_painter` «Maler» → «Malerbetrieb»
+- `osm_convenience_store` «Convenience-Shop» → «Minimarkt»
+- `osm_transportation` «Verkehrsanlage» → «Gebäude für den öffentlichen Verkehr»
+- `osm_bus_guideway` «Geführte Busspur» → «Spurbusstrecke»
+- `osm_apartments` «Wohnungen» → «Mehrfamilienhaus»
+- `osm_nuclear_explosion_site` «Ort einer Nuklearexplosion» → «Atomtestgelände»

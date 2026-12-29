@@ -668,7 +668,7 @@
     <string name="osm_jersey_barrier">Betonterelő korlát</string>
     <string name="osm_construction_site">Építési terület</string>
     <string name="osm_ridge">Hegygerinc</string>
-    <string name="osm_nuclear_explosion_site">Nukleáris robbantás helyszíne</string>
+    <string name="osm_nuclear_explosion_site">Nukleáris kísérlet helyszíne</string>
     <string name="osm_dyke">Töltés</string>
     <string name="osm_sump_buster">Alacsony járműveket megállító akadály</string>
     <string name="osm_rope">Kötél</string>

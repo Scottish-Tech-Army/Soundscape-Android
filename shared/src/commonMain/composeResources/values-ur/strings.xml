@@ -131,7 +131,7 @@
     <string name="osm_beekeeper">شہد کی مکھیاں پالنے والا</string>
     <string name="osm_public">عوامی عمارت</string>
     <string name="osm_dormitory">اقامت گاہ</string>
-    <string name="osm_apartments">اپارٹمنٹس</string>
+    <string name="osm_apartments">اپارٹمنٹ کی عمارت</string>
     <string name="osm_internet_cafe">انٹرنیٹ کیفے</string>
     <string name="osm_shoe_shop">جوتوں کی دکان</string>
     <string name="osm_generic_shop">دکان</string>
@@ -1083,7 +1083,7 @@
     <string name="osm_jersey_barrier">کنکریٹ کا بیریئر</string>
     <string name="osm_construction_site">تعمیراتی سائٹ</string>
     <string name="osm_ridge">پہاڑی کگار</string>
-    <string name="osm_nuclear_explosion_site">جوہری دھماکے کی جگہ</string>
+    <string name="osm_nuclear_explosion_site">جوہری تجربے کی جگہ</string>
     <string name="osm_dyke">پشتہ</string>
     <string name="osm_sump_buster">سمپ بسٹر رکاوٹ</string>
     <string name="osm_rope">رسی</string>
