@@ -869,6 +869,8 @@ private fun legacyIntersectionSearch(
  * @param gridState The current gridState
  * @param speakDistance Whether to say how far away the intersection is - the
  * PreferenceKeys.DISTANCE_TO_INTERSECTION setting
+ * @param minimumAheadTier Without an intersection, the least important road or path that is
+ * announced as being ahead
  *
  * @return A TrackedCallout for the intersection if one was found, otherwise null.
  */
@@ -878,6 +880,7 @@ fun addIntersectionCalloutFromDescription(
     calloutHistory: CalloutHistory? = null,
     gridState: GridState,
     speakDistance: Boolean = true,
+    minimumAheadTier: RoadTier = RoadTier.OTHER,
 ): TrackedCallout? {
 
     // Report nearby road
@@ -907,6 +910,9 @@ fun addIntersectionCalloutFromDescription(
                         null
                 }
             }
+            if ((direction != null) && (minimumAheadTier != RoadTier.OTHER) &&
+                (pathTier(nearestRoad, direction, gridState, localized) < minimumAheadTier)
+            ) return null
             if (direction != null) {
                 val roadName = nearestRoad.getName(direction, gridState, localized)
                 // A template, not "ahead" + " " + name, so each language can put the name where

@@ -1517,6 +1517,16 @@ open class GridState(
     }
 
     /**
+     * Whether [location] is in the area of a car park that people walk across. That leaves out
+     * the ones underground, which the user is walking over, and the bays along a street.
+     */
+    fun isInCarPark(location: LngLatAlt): Boolean =
+        getFeatureTree(TreeId.POIS).getContainingPolygons(location).features.any {
+            (it is MvtFeature) && (it.featureValue == "parking") &&
+                (it.properties?.get("parking") !in parkingNotWalkedAcross)
+        }
+
+    /**
      * Rebuilds TreeId.SELECTED_SUPER_CATEGORIES for a changed setting, from the POIs the grid
      * already holds. Cheap next to a new grid: no tiles are read or decoded, no ways or
      * intersections rebuilt - it is the last step of classifyPois and an rtree over the result.
@@ -1672,6 +1682,11 @@ private fun getHighwayJunctionsFromTileFeatureCollection(tileFeatureCollection: 
 // metro station stood in on every line within reach would give its name to the surface
 // railways that pass over it without calling.
 private val railwayStationValues = setOf("station", "train_station")
+
+// The values of the parking tag for car parks that nobody walks across: those below the ground, and
+// the bays along a street, where the user is walking along the street.
+private val parkingNotWalkedAcross =
+    setOf("underground", "street_side", "lane", "on_kerb", "half_on_kerb", "shoulder")
 
 /**
  * Whether [feature] is a station in its own right, rather than a building belonging to one.

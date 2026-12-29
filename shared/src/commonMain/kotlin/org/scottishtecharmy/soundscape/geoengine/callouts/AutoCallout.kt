@@ -1362,11 +1362,18 @@ class AutoCallout(
             userGeometry.ruler.distance(userGeometry.location, location) > intersectionAnnounceBandMetres
         }
 
+        // Every row of spaces in a car park meets the next at a junction, so walking across one
+        // was a run of "Service Road goes left, Service Road goes right". As in the original app
+        // "At Car Park" is all that's said, until there's a way out: a street, or a path to one. A
+        // user on a street with a name is only beside the car park.
+        val inCarPark = (userGeometry.mapMatchedWay?.name == null) &&
+            gridState.isInCarPark(userGeometry.location)
+        val minimumTier = verbosity().minimumIntersectionTier
         val roadsDescription = getRoadsDescriptionFromFov(
             gridState,
             userGeometry,
             localized,
-            verbosity().minimumIntersectionTier,
+            if (inCarPark) maxOf(minimumTier, RoadTier.MINOR) else minimumTier,
             intersectionCalloutHistory
         )
 
@@ -1401,7 +1408,8 @@ class AutoCallout(
             localized,
             intersectionCalloutHistory,
             gridState,
-            speakDistance = intersectionDistanceEnabled()
+            speakDistance = intersectionDistanceEnabled(),
+            minimumAheadTier = if (inCarPark) RoadTier.MINOR else RoadTier.OTHER
         )
         val junction = roadsDescription.intersection
         if ((callout != null) && (junction != null)) {

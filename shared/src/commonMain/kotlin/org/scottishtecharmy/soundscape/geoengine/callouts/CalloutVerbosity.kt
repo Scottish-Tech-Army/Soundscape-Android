@@ -73,6 +73,16 @@ private fun pathTier(
     intersection: Intersection,
     gridState: GridState?,
     strings: LocalizedStrings?
+): RoadTier = pathTier(
+    member, member.intersections[WayEnd.START.id] === intersection, gridState, strings
+)
+
+/** [pathTier] for a user already on [member], going [forwards] along it or back */
+internal fun pathTier(
+    member: Way,
+    forwards: Boolean,
+    gridState: GridState?,
+    strings: LocalizedStrings?
 ): RoadTier {
     val tier = RoadTier.of(member)
     if ((tier != RoadTier.OTHER) || (member.featureType != "highway")) return tier
@@ -82,7 +92,7 @@ private fun pathTier(
 
     if (member.name == null && gridState != null)
         confectNamesForRoad(member, gridState, strings)
-    val away = if (member.intersections[WayEnd.START.id] === intersection) "forward" else "backward"
+    val away = if (forwards) "forward" else "backward"
     val kind = member.properties?.get("$DESTINATION_KIND:$away")
     return if (kind in streetLikeDestinations) RoadTier.MINOR else RoadTier.OTHER
 }
