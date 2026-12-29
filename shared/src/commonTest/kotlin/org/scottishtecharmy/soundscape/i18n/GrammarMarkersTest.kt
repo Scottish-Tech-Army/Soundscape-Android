@@ -552,6 +552,93 @@ class GrammarMarkersTest {
         assertEquals("சந்திப்பு 5 இல்", f("{ta:சந்திப்பு 5 இல்}"))
     }
 
+    // --- Marathi and Punjabi ---------------------------------------------------------------
+
+    @Test
+    fun marathiPostpositionsJoinTheObliqueOfKnownWords() {
+        val f = ::resolveGrammarMarkers
+        assertEquals("वाटेवर", f("{mr:वाट|वर}"))
+        assertEquals("रस्त्यावर, बोगद्याजवळ", f("{mr:रस्ता|वर}, {mr:बोगदा|जवळ}"))
+        assertEquals("पायऱ्यांमार्गे वाट", f("{mr:पायऱ्या|मार्गे} वाट"))
+        assertEquals("महात्मा गांधी मार्गावरून उत्तरेकडे", f("{mr:महात्मा गांधी मार्ग|वरून} उत्तरेकडे"))
+        assertEquals("मुलांच्या खेळाच्या मैदानापर्यंत वाट", f("{mr:मुलांचे खेळाचे मैदान|पर्यंत} वाट"))
+        // A description that ends with the way
+        assertEquals("Station Road च्या शेजारील पदपथावर", f("{mr:Station Road च्या शेजारील पदपथ|वर}"))
+    }
+
+    @Test
+    fun punjabiMasculineWordsTakeTheOblique() {
+        val f = ::resolveGrammarMarkers
+        assertEquals("ਪੈਦਲ ਰਸਤੇ 'ਤੇ", f("{pa:ਪੈਦਲ ਰਸਤਾ|'ਤੇ}"))
+        assertEquals("ਕੱਚੇ ਰਸਤੇ ਤੋਂ ਠੀਕ ਬਾਅਦ", f("{pa:ਕੱਚਾ ਰਸਤਾ|ਤੋਂ ਠੀਕ ਬਾਅਦ}"))
+        assertEquals("Douglas House, ਮੁੱਖ ਦਰਵਾਜ਼ੇ ਤੱਕ", f("{pa:Douglas House, ਮੁੱਖ ਦਰਵਾਜ਼ਾ|ਤੱਕ}"))
+        assertEquals("ਬੱਚਿਆਂ ਦੇ ਖੇਡ ਮੈਦਾਨ ਤੱਕ", f("{pa:ਬੱਚਿਆਂ ਦਾ ਖੇਡ ਮੈਦਾਨ|ਤੱਕ}"))
+        // Feminine, and unchanged
+        assertEquals("ਸੜਕ 'ਤੇ", f("{pa:ਸੜਕ|'ਤੇ}"))
+        assertEquals("ਸੇਵਾ ਦੇ ਨੇੜੇ", f("{pa:ਸੇਵਾ|ਦੇ ਨੇੜੇ}"))
+    }
+
+    @Test
+    fun postpositionsGoOnTheWayThatStartsADescription() {
+        val f = ::resolveGrammarMarkers
+        assertEquals("वाटेवर, डेड एंडपर्यंत", f("{mr:वाट, डेड एंडपर्यंत|वर}"))
+        assertEquals("वाटेवरून, डेड एंडपर्यंत, उत्तरेकडे", f("{mr:वाट, डेड एंडपर्यंत|वरून} उत्तरेकडे"))
+        assertEquals("ਪੈਦਲ ਰਸਤੇ 'ਤੇ, New pathway ਤੱਕ, ਉੱਤਰ ਵੱਲ", f("{pa:ਪੈਦਲ ਰਸਤਾ, New pathway ਤੱਕ|'ਤੇ} ਉੱਤਰ ਵੱਲ"))
+        assertEquals("ਪੈਦਲ ਰਸਤੇ 'ਤੇ, X ਤੱਕ, Y ਦੇ ਨੇੜੇ", f("{pa:ਪੈਦਲ ਰਸਤਾ, X ਤੱਕ|'ਤੇ}, {pa:Y|ਦੇ ਨੇੜੇ}"))
+    }
+
+    @Test
+    fun postpositionsStayApartFromMapNames() {
+        val f = ::resolveGrammarMarkers
+        assertEquals("Main Street वर", f("{mr:Main Street|वर}"))
+        assertEquals("M80 'ਤੇ", f("{pa:M80|'ਤੇ}"))
+        // Not a description, so its commas stay where they are
+        assertEquals("Glasgow, Barrhead and Kilmarnock Line वर", f("{mr:Glasgow, Barrhead and Kilmarnock Line|वर}"))
+    }
+
+    // --- UK English ------------------------------------------------------------------------
+
+    @Test
+    fun englishNamesThatNeedAnArticleGetOne() {
+        val f = ::resolveGrammarMarkers
+        assertEquals("Travelling north along the M80", f("Travelling north along {en:M80}"))
+        assertEquals("On the A81 (Glasgow Road)", f("On {en:A81 (Glasgow Road)}"))
+        assertEquals("On the A1(M)", f("On {en:A1(M)}"))
+        assertEquals("On the Glasgow, Barrhead and Kilmarnock Line, close to",
+            f("On {en:Glasgow, Barrhead and Kilmarnock Line}, close to"))
+        assertEquals("On the Forth and Clyde Canal Towpath to dead end",
+            f("On {en:Forth and Clyde Canal Towpath to dead end}"))
+        assertEquals("Entering the Clyde Tunnel", f("Entering {en:Clyde Tunnel}"))
+        assertEquals("Passing over the River Kelvin", f("Passing over {en-over:River Kelvin}"))
+        assertEquals("Passing under the North Clyde Line", f("Passing under {en-over:North Clyde Line}"))
+        // Roads are crossed too
+        assertEquals("Passing over Pollok Avenue", f("Passing over {en-over:Pollok Avenue}"))
+        assertEquals("Passing under the B769 (Haggs Road)", f("Passing under {en-over:B769 (Haggs Road)}"))
+        assertEquals("Passing over the Allander Water", f("Passing over {en-over:Allander Water}"))
+    }
+
+    @Test
+    fun englishWaysWithoutANameGetAnArticle() {
+        val f = ::resolveGrammarMarkers
+        assertEquals("On a path", f("On {en:Path}"))
+        assertEquals("On the path to Lennox Park", f("On {en:Path to Lennox Park}"))
+        assertEquals("On the cycle path that joins a road and Moor Road", f("On {en:Cycle Path that joins a road and Moor Road}"))
+        assertEquals("Path via steps", f("Path via {en:Steps}"))
+        assertEquals("Path to Moor Road via a tunnel", f("Path to {en:Moor Road} via {en:Tunnel}"))
+        assertEquals("On the road that joins a car park and Station Road",
+            f("On {en:Road that joins ${f("{en:Car Park}")} and Station Road}"))
+        assertEquals("On the steps to Moor Road", f("On {en:Steps to Moor Road}"))
+    }
+
+    @Test
+    fun englishStreetNamesTakeNoArticle() {
+        val f = ::resolveGrammarMarkers
+        for (name in listOf("Main Street", "The Mound", "the train", "River Road", "Path Street", "Road One",
+            "Linehouse Lane", "Railway Road", "Tunnel Street", "Kings Way", "St John's Bridge")) {
+            assertEquals("On $name", f("On {en:$name}"))
+        }
+    }
+
     // --- French (names from the Paris extract) ----------------------------------------------
 
     private fun fr(text: String) = resolveGrammarMarkers(text)

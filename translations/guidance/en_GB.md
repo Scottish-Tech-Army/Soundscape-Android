@@ -203,4 +203,6 @@ Left for a person: `osm_water_tap` «Drinking Water Tap» promises that the wate
 
 The US English had the same faults and changed with it. The nine strings were acknowledged as not stale in the other languages, because the meaning is the same.
 
-Left for code: road numbers need an article in UK English only («along the M80», but US «along I-80»), and so do railway lines, rivers and tunnels.
+Road numbers need an article in UK English only («along the M80», but US «along I-80»), and so do railway lines, rivers and tunnels. That was left for code: see the next entry.
+
+**2026-12-29 — articles are chosen in code (C18), asked for by Dave.** «Travelling north along the M80», «On the Busby Railway», «Passing over the River Kelvin», «On a path», «On the path to Lennox Park». Only in UK English, because US English says "along I-80". Street names never take one, and "Way", "Bridge" and "River" don't trigger it because they are often part of a street name. «Ahead %1$s» stays telegraphic.

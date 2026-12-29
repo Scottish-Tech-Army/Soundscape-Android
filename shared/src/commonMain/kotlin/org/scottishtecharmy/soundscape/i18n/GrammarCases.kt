@@ -276,3 +276,114 @@ private fun tamilStem(word: String): String? {
 private fun isShortSyllable(text: String): Boolean =
     (text.length == 1 && (text[0] in TAMIL_CONSONANTS || text[0] in "அஇஉஎஒ")) ||
         (text.length == 2 && text[0] in TAMIL_CONSONANTS && text[1] in TAMIL_SHORT_SIGNS)
+
+// ---------------------------------------------------------------------------------------------
+// Marathi and Punjabi: «{mr:%1$s|वर}», «{pa:%1$s|'ਤੇ}» put a word into the oblique before a postposition.
+// ---------------------------------------------------------------------------------------------
+
+// The text after the bar is the postposition, with anything that belongs to it («च्या शेजारील»).
+// It changes the app's own words: «रस्ता» → «रस्त्यावर», «ਰਸਤਾ» → «ਰਸਤੇ 'ਤੇ». Only the last word of a
+// name is looked up, so «गांधी मार्ग» works too, and any other name stays as it is: «Main Street वर».
+//
+// Some descriptions start with the way («वाट, डेड एंडपर्यंत»). The postposition belongs to the way, not
+// to the end of the description, so it goes there: «वाटेवर, डेड एंडपर्यंत».
+private val postpositionMarker = Regex("\\{(mr|pa):([^{}|]+)\\|([^{}]+)\\}")
+
+private class PostpositionRules(
+    /** The names of ways, which can start a description. GrammarMarkerStringsTest checks them. */
+    val ways: Set<String>,
+    /** The oblique of the last word of a name, or null if it isn't one we know */
+    val oblique: (String) -> String?,
+    /** Puts the words that agree with it into the oblique */
+    val agree: (String) -> String,
+    /** Whether a postposition is written onto a word that [oblique] knows */
+    val joined: Boolean,
+)
+
+private val marathiOblique: Map<String, String> = buildMap {
+    // Unchanged: loanwords, and words in -ी and -ू
+    listOf("ट्रॅक", "क्रॉसिंग", "जेट्टी", "लाईन", "स्टेशन", "टर्मिनल", "पेटी", "कचरापेटी", "कॅफे", "गेट", "लिफ्ट",
+        "दृश्यबिंदू", "बिंदू", "चर्च", "दफनभूमी", "स्टोअर", "सुपरमार्केट", "रेस्टॉरंट", "पब", "एटीएम", "फार्मसी",
+        "हॉटेल", "लॉन्ड्री", "वॉश", "मार्कर", "टाकी", "चौकी", "पार्क", "प्लॅटफॉर्म", "बँक", "रोड").forEach { put(it, it) }
+    // Masculine and neuter words in a consonant
+    listOf("मार्ग", "महामार्ग", "फलाट", "पदपथ", "प्रवेशद्वार", "स्थानक", "वाहनतळ", "मैदान", "उद्यान", "पूल", "बाक",
+        "टेबल", "प्रार्थनास्थळ", "स्थळ", "भवन", "कलादालन", "विद्यापीठ", "क्रीडांगण", "तलाव", "केंद्र", "ग्रंथालय", "रुग्णालय",
+        "पंप", "स्मारक", "फलक", "घड्याळ", "कार्यालय", "महाविद्यालय", "न्यायालय", "प्राणिसंग्रहालय", "संग्रहालय", "वकील",
+        "स्वच्छतागृह", "स्नानगृह", "सभागृह", "नाट्यगृह", "चित्रपटगृह", "वसतिगृह", "दुकान", "मंदिर", "चौक", "विमानतळ",
+        "ठिकाण", "क्षेत्र").forEach { put(it, it + "ा") }
+    put("पूल", "पुला")
+    // Feminine words in a consonant
+    listOf("वाट", "पायवाट", "बाग").forEach { put(it, it + "े") }
+    put("इमारत", "इमारती")
+    // Words in a vowel
+    put("शाळा", "शाळे")
+    put("पायऱ्या", "पायऱ्यां")
+    put("निवारा", "निवाऱ्या")
+    listOf("रस्ता", "बोगदा", "थांबा", "दवाखाना", "पुतळा", "किल्ला", "कारखाना", "दरवाजा", "कारंजे", "ठाणे")
+        .forEach { put(it, it.dropLast(1) + "्या") }
+}
+
+// Words that agree with the noun: «मुलांचे मैदान» → «मुलांच्या मैदाना-», «असलेले», «रोखणारा»
+private val marathiAgreeing = Regex("(?:(च)[ाेी]|(ले)ल[ाे]|(णा)र[ाे])(?= )")
+
+private val punjabiAgreeing = Regex("(?<= |^)(ਦ|ਵਾਲ|ਕੱਚ|ਉੱਚ|ਛੋਟ|ਵੱਖਰ|ਦੋਹਰ)ਾ(?= )")
+
+// Masculine nouns in -ਾ, the only ones that change
+private val punjabiOblique = setOf("ਅਦਾਰਾ", "ਅੱਡਾ", "ਆਸਰਾ", "ਕਸਬਾ", "ਕਾਰਖਾਨਾ", "ਕਿਲ੍ਹਾ", "ਕੈਮਰਾ", "ਕੋਠਾ", "ਕੰਢਾ",
+    "ਖੋਖਾ", "ਖੰਭਾ", "ਚਸ਼ਮਾ", "ਝਰਨਾ", "ਡਾਕਖਾਨਾ", "ਡੱਬਾ", "ਤਖ਼ਤਾ", "ਤਬੇਲਾ", "ਦਰਵਾਜ਼ਾ", "ਨਕਸ਼ਾ", "ਪਖਾਨਾ", "ਫੁਹਾਰਾ",
+    "ਭੱਠਾ", "ਮਕਬਰਾ", "ਮਲਬਾ", "ਮੁਹੱਲਾ", "ਰਸਤਾ", "ਲਾਂਘਾ", "ਵਾੜਾ")
+
+private val marathiPostpositions = PostpositionRules(
+    ways = setOf("रस्ता", "वाट", "ट्रॅक", "पायऱ्या", "द्रुतगती मार्ग", "मुख्य महामार्ग", "सायकल मार्ग", "पादचारी रस्ता",
+        "बस रस्ता", "मार्गदर्शित बस मार्ग", "शर्यतीचा मार्ग", "पादचारी क्रॉसिंग", "फलाट", "जेट्टी", "पदपथ"),
+    oblique = { marathiOblique[it] },
+    agree = { text ->
+        marathiAgreeing.replace(text) { match ->
+            val (genitive, participle, agent) = match.destructured
+            when {
+                genitive.isNotEmpty() -> "च्या"
+                participle.isNotEmpty() -> "लेल्या"
+                else -> agent + "ऱ्या"
+            }
+        }
+    },
+    joined = true,
+)
+
+private val punjabiPostpositions = PostpositionRules(
+    ways = setOf("ਸੜਕ", "ਪੈਦਲ ਰਸਤਾ", "ਕੱਚਾ ਰਸਤਾ", "ਪੌੜੀਆਂ", "ਮੋਟਰਵੇ", "ਮੁੱਖ ਸੜਕ", "ਸਾਈਕਲ ਰਸਤਾ", "ਪੈਦਲ ਗਲੀ",
+        "ਬੱਸ ਮਾਰਗ", "ਬੱਸ ਗਾਈਡਵੇ", "ਰੇਸ ਟਰੈਕ", "ਪੈਦਲ ਲਾਂਘਾ", "ਪਲੇਟਫ਼ਾਰਮ", "ਜੈੱਟੀ", "ਫੁੱਟਪਾਥ"),
+    oblique = { word ->
+        when {
+            word in punjabiOblique -> word.dropLast(1) + "ੇ"
+            word.isNotEmpty() && word.last() in '\u0A00'..'\u0A7F' -> word
+            else -> null
+        }
+    },
+    agree = { text -> punjabiAgreeing.replace(text) { it.groupValues[1] + "ੇ" } },
+    joined = false,
+)
+
+internal fun resolvePostpositions(text: String): String {
+    if ('{' !in text) return text
+    return postpositionMarker.replace(text) { match ->
+        val (language, name, postposition) = match.destructured
+        val rules = if (language == "mr") marathiPostpositions else punjabiPostpositions
+
+        val way = name.substringBefore(", ")
+        if (way.length < name.length && way in rules.ways) {
+            val next = text.getOrNull(match.range.last + 1)
+            // The rest of the description now ends the phrase, so it needs a comma after it
+            val comma = if (next == ' ') "," else ""
+            rules.attach(way, postposition) + name.substring(way.length) + comma
+        } else {
+            rules.attach(name, postposition)
+        }
+    }
+}
+
+private fun PostpositionRules.attach(name: String, postposition: String): String {
+    val lastWord = name.substringAfterLast(' ')
+    val declined = oblique(lastWord) ?: return "$name $postposition"
+    return agree(name.dropLast(lastWord.length) + declined) + (if (joined) "" else " ") + postposition
+}
