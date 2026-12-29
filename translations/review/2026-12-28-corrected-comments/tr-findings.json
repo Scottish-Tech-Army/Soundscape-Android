@@ -187,7 +187,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Acil yardım' is heard as first aid or ambulance care, not a state rescue and emergency service.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_surveillance",

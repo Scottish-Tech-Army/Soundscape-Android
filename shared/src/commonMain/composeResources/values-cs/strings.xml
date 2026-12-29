@@ -12,7 +12,7 @@
     <string name="osm_sty">Vepřín</string>
     <string name="osm_navigationaid">Letecké navigační zařízení</string>
     <string name="osm_terminal">Letištní terminál</string>
-    <string name="osm_water_tap">Vodní kohoutek</string>
+    <string name="osm_water_tap">Vodovodní kohoutek</string>
     <string name="osm_water_well">Studna</string>
     <string name="osm_petroleum_well">Ropný vrt</string>
     <string name="osm_cross">Kříž</string>
@@ -297,7 +297,7 @@
     <string name="osm_winery">Vinařství</string>
     <string name="osm_tiler">Obkladač</string>
     <string name="osm_chimney_sweeper">Kominík</string>
-    <string name="osm_stand_builder">Výrobce stánků</string>
+    <string name="osm_stand_builder">Stavba veletržních stánků</string>
     <string name="osm_saddler">Sedlář</string>
     <string name="osm_plumber">Instalatér</string>
     <string name="osm_plasterer">Omítkář</string>
@@ -307,7 +307,7 @@
     <string name="osm_distillery">Palírna</string>
     <string name="osm_carpet_layer">Pokladač koberců</string>
     <string name="osm_beekeeper">Včelař</string>
-    <string name="osm_public">Veřejné zařízení</string>
+    <string name="osm_public">Veřejná budova</string>
     <string name="osm_dormitory">Ubytovna</string>
     <string name="osm_apartments">Bytový dům</string>
     <string name="osm_internet_cafe">Internetová kavárna</string>
@@ -479,7 +479,7 @@
     <string name="osm_generator">Generátor</string>
     <string name="osm_beach">Pláž</string>
     <string name="osm_naval_base">Námořní základna</string>
-    <string name="osm_works">Průmyslový závod</string>
+    <string name="osm_works">Továrna</string>
     <string name="osm_water_works">Vodárna</string>
     <string name="osm_telescope">Dalekohled</string>
     <string name="osm_pier">Molo</string>

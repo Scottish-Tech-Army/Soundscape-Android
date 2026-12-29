@@ -156,3 +156,9 @@ Left for a speaker:
 - `osm_hampshire_gate` «Porta Hampshire» → «Porta de filferro».
 - `osm_swing_gate` «Porta batent» → «Barrera giratòria».
 - `stationary_on_way` «Sense moviment a %1$s» → «Sense moure't a %1$s». Sounds like there is no activity or traffic on the road; it should say that the user isn't moving.
+
+**2026-12-29 — map names whose English was vague or wrong, no speaker involved.** Eight English names changed, and the comment of `osm_water_tap`: it is any public tap, so its name must not promise that the water is safe. All `unconfirmed`.
+- `osm_works` «Instal·lació industrial» → «Fàbrica»
+- `osm_stand_builder` «Constructor d'estands» → «Constructor d'estands per a fires»
+- `osm_ses_station` «Estació de serveis d'emergència» → «Base de protecció civil»
+- `osm_public` «Equipament públic» → «Edifici públic»

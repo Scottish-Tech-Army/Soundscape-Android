@@ -182,3 +182,8 @@ Left for a speaker:
 - `confect_name_to_no_access_gate_via` «%1$s do vrat s prepovedjo prehoda prek %2$s» → «%1$s do vrat s prepovedjo prehoda, vmes %2$s». "Prek" needs a genitive that the unchanged word can't take ("prek most").
 - `osm_debris` «Drobir» → «Razsut material». "Drobir" heard alone is small change (coins); this is loose rubble blocking the way.
 - `osm_hampshire_gate` «Hampshirska vrata» → «Žična vrata».
+
+**2026-12-29 — map names whose English was vague or wrong, no speaker involved.** Eight English names changed, and the comment of `osm_water_tap`: it is any public tap, so its name must not promise that the water is safe. All `unconfirmed`.
+- `osm_works` «Industrijski obrat» → «Tovarna»
+- `osm_ses_station` «Postaja reševalne službe» → «Postaja civilne zaščite»
+- `osm_public` «Javni objekt» → «Javna stavba»

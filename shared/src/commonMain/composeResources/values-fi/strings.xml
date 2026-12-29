@@ -959,7 +959,7 @@ Ilmoita meille jatkossakin kaikista ongelmista, olivatpa ne kuinka pieniä tahan
     <string name="osm_distillery">Tislaamo</string>
     <string name="osm_carpet_layer">Mattoasentaja</string>
     <string name="osm_beekeeper">Mehiläistarhaaja</string>
-    <string name="osm_public">Julkinen tila</string>
+    <string name="osm_public">Julkinen rakennus</string>
     <string name="osm_dormitory">Asuntola</string>
     <string name="osm_apartments">Kerrostalo</string>
     <string name="osm_internet_cafe">Internet-kahvila</string>

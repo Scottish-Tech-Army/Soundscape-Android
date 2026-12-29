@@ -1799,7 +1799,7 @@ Please continue to report any problems, however small, through “Contact suppor
     <string name="osm_navigationaid">Aircraft Navigation Aid</string>
     <!-- OpenStreetMap aeroway=terminal. An airport terminal building. -->
     <string name="osm_terminal">Airport Terminal</string>
-    <!-- OpenStreetMap man_made=water_tap. A tap providing potable water supply. -->
+    <!-- OpenStreetMap man_made=water_tap. A tap that anyone can use. The water may not be safe to drink, so the name must not say that it is. A tap or fountain for drinking is osm_water_fountain. -->
     <string name="osm_water_tap">Water Tap</string>
     <!-- OpenStreetMap man_made=water_well. A well providing groundwater access. -->
     <string name="osm_water_well">Water Well</string>
@@ -2220,7 +2220,7 @@ Please continue to report any problems, however small, through “Contact suppor
     <!-- OpenStreetMap sport=rc_car. A track for racing radio-controlled model cars. The track, not the car. -->
     <string name="osm_rc_car">Remote-Control Car Track</string>
     <!-- OpenStreetMap sport=paddle_tennis. A padel court. Most courts with this tag are for padel, not for North American paddle tennis. -->
-    <string name="osm_paddle_tennis">Paddle Tennis</string>
+    <string name="osm_paddle_tennis">Padel</string>
     <!-- OpenStreetMap sport=hockey. A hockey ground or rink. The data doesn't say whether it is field or ice hockey. -->
     <string name="osm_hockey">Hockey</string>
     <!-- OpenStreetMap sport=fencing. A place for the sport of fencing, with swords. Nothing to do with garden fences. -->
@@ -2370,7 +2370,7 @@ Please continue to report any problems, however small, through “Contact suppor
     <!-- OpenStreetMap craft=chimney_sweeper. Service provider for chimney cleaning and maintenance. -->
     <string name="osm_chimney_sweeper">Chimney Sweeper</string>
     <!-- OpenStreetMap craft=stand_builder. A company that builds stands for trade fairs. -->
-    <string name="osm_stand_builder">Stand Builder</string>
+    <string name="osm_stand_builder">Exhibition Stand Builder</string>
     <!-- OpenStreetMap craft=saddler. A workshop that makes and repairs saddles and leather goods. -->
     <string name="osm_saddler">Saddler</string>
     <!-- OpenStreetMap craft=plumber. Service provider for plumbing installation and repair. -->
@@ -2389,8 +2389,8 @@ Please continue to report any problems, however small, through “Contact suppor
     <string name="osm_carpet_layer">Carpet Layer</string>
     <!-- OpenStreetMap craft=beekeeper. Person or business keeping bees and producing honey. -->
     <string name="osm_beekeeper">Beekeeper</string>
-    <!-- OpenStreetMap building=public. A building open to the public, such as a town hall, police station or court. -->
-    <string name="osm_public">Public Facility</string>
+    <!-- OpenStreetMap building=public. A building open to the public, such as a town hall, police station or court. Should be the same words as osm_public_building. -->
+    <string name="osm_public">Public Building</string>
     <!-- OpenStreetMap building=dormitory. A building where students live, or shared accommodation for workers. Not a single bedroom with many beds. -->
     <string name="osm_dormitory">Dormitory</string>
     <!-- OpenStreetMap building=apartments. A block of flats. -->
@@ -2456,7 +2456,7 @@ Please continue to report any problems, however small, through “Contact suppor
     <!-- OpenStreetMap sport=australian_football. Field for Australian rules football matches. -->
     <string name="osm_australian_football">Australian Football</string>
     <!-- OpenStreetMap sport=9pin. Alley or facility for nine-pin bowling. -->
-    <string name="osm_9pin">9-Pin</string>
+    <string name="osm_9pin">Ninepin Bowling</string>
     <!-- OpenStreetMap shop=vacant. A shop that is empty and closed. -->
     <string name="osm_vacant">Vacant Shop</string>
     <!-- OpenStreetMap shop=lottery. Retail outlet selling lottery tickets and services. -->
@@ -2675,8 +2675,8 @@ Please continue to report any problems, however small, through “Contact suppor
     <string name="osm_spring">Spring</string>
     <!-- OpenStreetMap leisure=golf_course. Facility with holes for playing golf. -->
     <string name="osm_golf_course">Golf Course</string>
-    <!-- OpenStreetMap emergency=ses_station. State Emergency Service facility for rescue and emergency response. -->
-    <string name="osm_ses_station">Emergency Service Station</string>
+    <!-- OpenStreetMap emergency=ses_station. A base of the State Emergency Service, the Australian volunteers who help in floods, storms and rescues. Not an ambulance station and not a petrol station. -->
+    <string name="osm_ses_station">State Emergency Service Station</string>
     <!-- No current OpenStreetMap tag has this value, so users rarely if ever hear it. Location where lifeguards are posted. -->
     <string name="osm_lifeguard_place">Lifeguard Post</string>
     <!-- OpenStreetMap craft=stonemason. Craftsperson working with stone construction and carving. -->
@@ -2734,7 +2734,7 @@ Please continue to report any problems, however small, through “Contact suppor
     <!-- OpenStreetMap military=naval_base. Military facility for naval operations and ships. -->
     <string name="osm_naval_base">Naval Base</string>
     <!-- OpenStreetMap man_made=works. A factory. -->
-    <string name="osm_works">Industrial Works</string>
+    <string name="osm_works">Factory</string>
     <!-- OpenStreetMap man_made=water_works. A plant that treats water to make it safe to drink. -->
     <string name="osm_water_works">Water Works</string>
     <!-- OpenStreetMap man_made=telescope. Public telescope installation or instrument. -->
@@ -2887,8 +2887,8 @@ Please continue to report any problems, however small, through “Contact suppor
     <string name="osm_tourism_museum">Museum</string>
     <!-- OpenStreetMap amenity=register_office. Office for civil registration like births, deaths, marriages. -->
     <string name="osm_register_office">Registry Office</string>
-    <!-- OpenStreetMap landuse=cemetery. Burial ground or cemetery. -->
-    <string name="osm_grave_yard">Graveyard</string>
+    <!-- OpenStreetMap landuse=cemetery. A place where people are buried. Also heard for amenity=grave_yard, a burial ground beside a church. -->
+    <string name="osm_grave_yard">Cemetery</string>
     <!-- OpenStreetMap amenity=marketplace. Open area where markets or stalls operate. -->
     <string name="osm_marketplace">Marketplace</string>
     <!-- OpenStreetMap amenity=fire_station. Facility housing fire engines and firefighters. -->
@@ -3060,7 +3060,7 @@ Please continue to report any problems, however small, through “Contact suppor
     <!-- No current OpenStreetMap tag has this value, so users rarely if ever hear it. Desk or office providing help and information to customers. -->
     <string name="osm_customer_service">Customer Service</string>
     <!-- OpenStreetMap amenity=watering_place. A place where horses, cattle or other animals can drink. -->
-    <string name="osm_watering_place">Watering Place</string>
+    <string name="osm_watering_place">Animal Watering Place</string>
     <!-- OpenStreetMap public_transport=platform. A platform where passengers wait for trains, trams or buses. -->
     <string name="osm_platform">Platform</string>
     <!-- OpenStreetMap barrier=horse_stile. A low barrier that horses and walkers can step over but motorbikes can't. Not a road crossing. -->

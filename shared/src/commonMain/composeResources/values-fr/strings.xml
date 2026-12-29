@@ -668,7 +668,7 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="osm_sty">Porcherie</string>
     <string name="osm_navigationaid">Aide à la navigation aérienne</string>
     <string name="osm_terminal">Terminal d'aéroport</string>
-    <string name="osm_water_tap">Robinet d'eau potable</string>
+    <string name="osm_water_tap">Robinet d'eau</string>
     <string name="osm_water_well">Puits</string>
     <string name="osm_petroleum_well">Puits de pétrole</string>
     <string name="osm_cross">Croix</string>
@@ -953,7 +953,7 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="osm_winery">Domaine viticole</string>
     <string name="osm_tiler">Carreleur</string>
     <string name="osm_chimney_sweeper">Ramoneur</string>
-    <string name="osm_stand_builder">Constructeur de stands</string>
+    <string name="osm_stand_builder">Constructeur de stands d'exposition</string>
     <string name="osm_saddler">Sellier</string>
     <string name="osm_plumber">Plombier</string>
     <string name="osm_plasterer">Plâtrier</string>
@@ -963,7 +963,7 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="osm_distillery">Distillerie</string>
     <string name="osm_carpet_layer">Poseur de moquette</string>
     <string name="osm_beekeeper">Apiculteur</string>
-    <string name="osm_public">Équipement public</string>
+    <string name="osm_public">Bâtiment public</string>
     <string name="osm_dormitory">Résidence étudiante</string>
     <string name="osm_apartments">Appartements</string>
     <string name="osm_internet_cafe">Cybercafé</string>
@@ -1106,7 +1106,7 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="osm_estate_agent">Agence immobilière</string>
     <string name="osm_spring">Source</string>
     <string name="osm_golf_course">Parcours de golf</string>
-    <string name="osm_ses_station">Poste des services d'urgence</string>
+    <string name="osm_ses_station">Poste de protection civile</string>
     <string name="osm_lifeguard_place">Poste de sauveteurs</string>
     <string name="osm_stonemason">Tailleur de pierre</string>
     <string name="osm_scaffolder">Monteur d'échafaudages</string>
@@ -1135,7 +1135,7 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="osm_generator">Générateur</string>
     <string name="osm_beach">Plage</string>
     <string name="osm_naval_base">Base navale</string>
-    <string name="osm_works">Site industriel</string>
+    <string name="osm_works">Usine</string>
     <string name="osm_water_works">Station de traitement de l'eau</string>
     <string name="osm_telescope">Télescope</string>
     <string name="osm_pier">Jetée</string>

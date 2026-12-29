@@ -447,7 +447,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "The comment says these courts are mostly for padel, not paddle tennis.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_pet_grooming",

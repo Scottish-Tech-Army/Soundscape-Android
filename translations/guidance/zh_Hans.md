@@ -163,3 +163,6 @@ Left for a speaker:
 - `osm_swing_gate` «摆动门» → «平开式栏杆».
 - `osm_horse_stile` «马匹通道» → «可跨越矮栏».
 - `osm_sally_port` «出击门» → «双重安全门». A literal copy of the English that listeners won't recognise; this is a secure controlled entrance with two sets of doors.
+
+**2026-12-29 — map names whose English was vague or wrong, no speaker involved.** Eight English names changed, and the comment of `osm_water_tap`: it is any public tap, so its name must not promise that the water is safe. All `unconfirmed`.
+- `osm_public` «公共设施» → «公共建筑»

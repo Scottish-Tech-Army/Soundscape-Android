@@ -167,7 +167,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "In Quebec équipement is heard as gear; this is a building open to the public, the same thing as osm_public_building.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_barracks",
@@ -347,7 +347,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "The comment says a factory; Site industriel is vague and close to Zone industrielle (osm_industrial).",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_insulation",

@@ -998,7 +998,7 @@ Ne kadar küçük olursa olsun karşılaştığınız sorunları lütfen ana men
     <string name="osm_distillery">Damıtımevi</string>
     <string name="osm_carpet_layer">Halı Döşeyicisi</string>
     <string name="osm_beekeeper">Arıcı</string>
-    <string name="osm_public">Kamu Tesisi</string>
+    <string name="osm_public">Kamu Binası</string>
     <string name="osm_dormitory">Yurt</string>
     <string name="osm_apartments">Apartman</string>
     <string name="osm_internet_cafe">İnternet Kafe</string>
@@ -1141,7 +1141,7 @@ Ne kadar küçük olursa olsun karşılaştığınız sorunları lütfen ana men
     <string name="osm_estate_agent">Emlakçı</string>
     <string name="osm_spring">Pınar</string>
     <string name="osm_golf_course">Golf Sahası</string>
-    <string name="osm_ses_station">Acil Yardım İstasyonu</string>
+    <string name="osm_ses_station">Afet ve Acil Durum İstasyonu</string>
     <string name="osm_lifeguard_place">Cankurtaran Noktası</string>
     <string name="osm_stonemason">Taş Ustası</string>
     <string name="osm_scaffolder">İskeleci</string>
@@ -1170,7 +1170,7 @@ Ne kadar küçük olursa olsun karşılaştığınız sorunları lütfen ana men
     <string name="osm_generator">Jeneratör</string>
     <string name="osm_beach">Plaj</string>
     <string name="osm_naval_base">Deniz Üssü</string>
-    <string name="osm_works">Sanayi Tesisi</string>
+    <string name="osm_works">Fabrika</string>
     <string name="osm_water_works">Su Arıtma Tesisi</string>
     <string name="osm_telescope">Teleskop</string>
     <string name="osm_pier">İskele</string>

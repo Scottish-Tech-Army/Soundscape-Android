@@ -427,7 +427,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Σημείο ποτίσματος» can be heard as a place for watering plants; animals drink here.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_pavillion",

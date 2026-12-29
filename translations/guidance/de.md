@@ -193,3 +193,10 @@ Also changed: `menu_manage_locale` «Sprache und Region», `voice_engine` «Text
 - `confect_name_to_locked_gate_via` «%1$s mit %2$s zu verschlossenem Tor» → «%1$s via %2$s zu verschlossenem Tor»
 - `confect_name_to_no_access_gate_via` «%1$s mit %2$s zu Tor mit Zutrittsverbot» → «%1$s via %2$s zu Tor mit Zutrittsverbot»
 - `confect_name_to` «%1$s Richtung %2$s» → «%1$s bis %2$s»
+
+**2026-12-29 — map names whose English was vague or wrong, no speaker involved.** Eight English names changed, and the comment of `osm_water_tap`: it is any public tap, so its name must not promise that the water is safe. All `unconfirmed`.
+- `osm_water_tap` «Trinkwasserhahn» → «Wasserhahn»
+- `osm_paddle_tennis` «Paddle-Tennis» → «Padel»
+- `osm_works` «Industriebetrieb» → «Fabrik»
+- `osm_ses_station` «Rettungsdienststation» → «Katastrophenschutzstation»
+- `osm_public` «Öffentliche Einrichtung» → «Öffentliches Gebäude»

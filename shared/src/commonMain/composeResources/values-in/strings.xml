@@ -44,7 +44,7 @@
     <string name="osm_toboggan">Trek Toboggan</string>
     <string name="osm_skiing">Ski</string>
     <string name="osm_rc_car">Sirkuit Mobil Remote Control</string>
-    <string name="osm_paddle_tennis">Tenis Paddle</string>
+    <string name="osm_paddle_tennis">Padel</string>
     <string name="osm_hockey">Hoki</string>
     <string name="osm_fencing">Anggar</string>
     <string name="osm_bowls">Boling Rumput</string>
@@ -129,7 +129,7 @@
     <string name="osm_distillery">Penyulingan</string>
     <string name="osm_carpet_layer">Tukang Pasang Karpet</string>
     <string name="osm_beekeeper">Peternak Lebah</string>
-    <string name="osm_public">Fasilitas Umum</string>
+    <string name="osm_public">Gedung Publik</string>
     <string name="osm_dormitory">Asrama</string>
     <string name="osm_apartments">Gedung Apartemen</string>
     <string name="osm_internet_cafe">Warnet</string>
@@ -715,7 +715,7 @@ Silakan terus laporkan masalah apa pun, sekecil apa pun itu, melalui “Hubungi 
     <string name="osm_generator">Generator</string>
     <string name="osm_beach">Pantai</string>
     <string name="osm_naval_base">Pangkalan Angkatan Laut</string>
-    <string name="osm_works">Pabrik Industri</string>
+    <string name="osm_works">Pabrik</string>
     <string name="osm_water_works">Instalasi Pengolahan Air</string>
     <string name="osm_telescope">Teleskop</string>
     <string name="osm_pier">Dermaga</string>

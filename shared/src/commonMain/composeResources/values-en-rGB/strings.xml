@@ -664,7 +664,7 @@ Please continue to report any problems, however small, through “Contact suppor
     <string name="osm_sty">Pig Sty</string>
     <string name="osm_navigationaid">Aircraft Navigation Aid</string>
     <string name="osm_terminal">Airport Terminal</string>
-    <string name="osm_water_tap">Drinking Water Tap</string>
+    <string name="osm_water_tap">Water Tap</string>
     <string name="osm_water_well">Water Well</string>
     <string name="osm_petroleum_well">Oil Well</string>
     <string name="osm_cross">Cross</string>
@@ -781,7 +781,7 @@ Please continue to report any problems, however small, through “Contact suppor
     <string name="osm_ice_stock">Ice Stock</string>
     <string name="osm_gymnastics">Gymnastics</string>
     <string name="osm_football">Football</string>
-    <string name="osm_field_hockey">Field Hockey</string>
+    <string name="osm_field_hockey">Hockey</string>
     <string name="osm_equestrian">Horse Riding</string>
     <string name="osm_cycling">Cycling</string>
     <string name="osm_curling">Curling</string>
@@ -828,7 +828,7 @@ Please continue to report any problems, however small, through “Contact suppor
     <string name="osm_adult_gaming_centre">Gambling Arcade</string>
     <string name="osm_window_construction">Window Fitter</string>
     <string name="osm_upholsterer">Upholsterer</string>
-    <string name="osm_shoemaker">Shoemaker</string>
+    <string name="osm_shoemaker">Cobbler</string>
     <string name="osm_sawmill">Sawmill</string>
     <string name="osm_pottery">Pottery Studio</string>
     <string name="osm_key_cutter">Key Cutter</string>
@@ -857,7 +857,7 @@ Please continue to report any problems, however small, through “Contact suppor
     <string name="osm_social_facility">Social Care Facility</string>
     <string name="osm_clinic">Clinic</string>
     <string name="osm_charging_station">EV Charging Point</string>
-    <string name="osm_kindergarten">Nursery</string>
+    <string name="osm_kindergarten">Nursery School</string>
     <string name="osm_ice_cream">Ice Cream Parlour</string>
     <string name="osm_fast_food">Fast-food Restaurant</string>
     <string name="osm_commercial">Commercial Building</string>
@@ -865,7 +865,7 @@ Please continue to report any problems, however small, through “Contact suppor
     <string name="osm_scuba_diving">Scuba Diving</string>
     <string name="osm_fishing">Fishing</string>
     <string name="osm_optician">Optician</string>
-    <string name="osm_confectionery">Confectionery Shop</string>
+    <string name="osm_confectionery">Sweet Shop</string>
     <string name="osm_bunker">Bunker</string>
     <string name="osm_sleeping_pods">Sleeping Pods</string>
     <string name="osm_motel">Motel</string>
@@ -874,7 +874,7 @@ Please continue to report any problems, however small, through “Contact suppor
     <string name="osm_toboggan">Toboggan Run</string>
     <string name="osm_skiing">Skiing</string>
     <string name="osm_rc_car">Remote-Control Car Track</string>
-    <string name="osm_paddle_tennis">Paddle Tennis</string>
+    <string name="osm_paddle_tennis">Padel</string>
     <string name="osm_hockey">Hockey</string>
     <string name="osm_fencing">Fencing</string>
     <string name="osm_bowls">Bowls</string>
@@ -882,7 +882,7 @@ Please continue to report any problems, however small, through “Contact suppor
     <string name="osm_archery">Archery</string>
     <string name="osm_american_football">American Football</string>
     <string name="osm_travel_agency">Travel Agency</string>
-    <string name="osm_tobacco">Tobacco Shop</string>
+    <string name="osm_tobacco">Tobacconist</string>
     <string name="osm_e_cigarette">Vape Shop</string>
     <string name="osm_childcare">Day Nursery</string>
     <string name="osm_sports_hall">Sports Hall</string>
@@ -949,7 +949,7 @@ Please continue to report any problems, however small, through “Contact suppor
     <string name="osm_winery">Winery</string>
     <string name="osm_tiler">Tiler</string>
     <string name="osm_chimney_sweeper">Chimney Sweep</string>
-    <string name="osm_stand_builder">Stand Builder</string>
+    <string name="osm_stand_builder">Exhibition Stand Builder</string>
     <string name="osm_saddler">Saddler</string>
     <string name="osm_plumber">Plumber</string>
     <string name="osm_plasterer">Plasterer</string>
@@ -959,7 +959,7 @@ Please continue to report any problems, however small, through “Contact suppor
     <string name="osm_distillery">Distillery</string>
     <string name="osm_carpet_layer">Carpet Fitter</string>
     <string name="osm_beekeeper">Beekeeper</string>
-    <string name="osm_public">Public Facility</string>
+    <string name="osm_public">Public Building</string>
     <string name="osm_dormitory">Hall of Residence</string>
     <string name="osm_apartments">Flats</string>
     <string name="osm_internet_cafe">Internet Café</string>
@@ -992,7 +992,7 @@ Please continue to report any problems, however small, through “Contact suppor
     <string name="osm_basketball">Basketball</string>
     <string name="osm_bandy">Bandy</string>
     <string name="osm_australian_football">Australian Football</string>
-    <string name="osm_9pin">9-Pin</string>
+    <string name="osm_9pin">Ninepin Bowling</string>
     <string name="osm_vacant">Vacant Shop</string>
     <string name="osm_lottery">Lottery Shop</string>
     <string name="osm_trophy">Trophy Shop</string>
@@ -1012,7 +1012,7 @@ Please continue to report any problems, however small, through “Contact suppor
     <string name="osm_doityourself">DIY Shop</string>
     <string name="osm_bathroom_furnishing">Bathroom Shop</string>
     <string name="osm_medical_supply">Medical Supplies Shop</string>
-    <string name="osm_variety_store">Variety Shop</string>
+    <string name="osm_variety_store">Discount Shop</string>
     <string name="osm_second_hand">Second-hand Shop</string>
     <string name="osm_charity">Charity Shop</string>
     <string name="osm_fashion">Fashion Shop</string>
@@ -1064,7 +1064,7 @@ Please continue to report any problems, however small, through “Contact suppor
     <string name="osm_parachuting">Parachuting Site</string>
     <string name="osm_motocross">Motocross Track</string>
     <string name="osm_ice_skating">Ice Rink</string>
-    <string name="osm_horse_racing">Horse Racing Track</string>
+    <string name="osm_horse_racing">Racecourse</string>
     <string name="osm_dog_racing">Dog Racing Track</string>
     <string name="osm_climbing">Climbing Area</string>
     <string name="osm_chess">Chess Club</string>
@@ -1077,7 +1077,7 @@ Please continue to report any problems, however small, through “Contact suppor
     <string name="osm_stationery">Stationery Shop</string>
     <string name="osm_video_games">Video Game Shop</string>
     <string name="osm_model">Model Shop</string>
-    <string name="osm_frame">Frame Shop</string>
+    <string name="osm_frame">Picture Framer</string>
     <string name="osm_art">Art Dealer</string>
     <string name="osm_car_parts">Car Parts Shop</string>
     <string name="osm_radiotechnics">Radio Equipment Shop</string>
@@ -1102,7 +1102,7 @@ Please continue to report any problems, however small, through “Contact suppor
     <string name="osm_estate_agent">Estate Agent</string>
     <string name="osm_spring">Spring</string>
     <string name="osm_golf_course">Golf Course</string>
-    <string name="osm_ses_station">Emergency Service Station</string>
+    <string name="osm_ses_station">State Emergency Service Station</string>
     <string name="osm_lifeguard_place">Lifeguard Post</string>
     <string name="osm_stonemason">Stonemason</string>
     <string name="osm_scaffolder">Scaffolder</string>
@@ -1131,7 +1131,7 @@ Please continue to report any problems, however small, through “Contact suppor
     <string name="osm_generator">Generator</string>
     <string name="osm_beach">Beach</string>
     <string name="osm_naval_base">Naval Base</string>
-    <string name="osm_works">Industrial Works</string>
+    <string name="osm_works">Factory</string>
     <string name="osm_water_works">Waterworks</string>
     <string name="osm_telescope">Telescope</string>
     <string name="osm_pier">Pier</string>
@@ -1205,7 +1205,7 @@ Please continue to report any problems, however small, through “Contact suppor
     <string name="osm_generic_landmark">Landmark</string>
     <string name="osm_tourism_museum">Museum</string>
     <string name="osm_register_office">Register Office</string>
-    <string name="osm_grave_yard">Graveyard</string>
+    <string name="osm_grave_yard">Cemetery</string>
     <string name="osm_marketplace">Marketplace</string>
     <string name="osm_fire_station">Fire Station</string>
     <string name="osm_ruins">Ruins</string>
@@ -1287,14 +1287,14 @@ Please continue to report any problems, however small, through “Contact suppor
     <string name="osm_cave_entrance">Cave Entrance</string>
     <string name="osm_swing_gate">Swing Barrier</string>
     <string name="osm_stile">Stile</string>
-    <string name="osm_car_sharing">Car Sharing</string>
+    <string name="osm_car_sharing">Car Club Bay</string>
     <string name="osm_customer_service">Customer Service</string>
-    <string name="osm_watering_place">Watering Place</string>
+    <string name="osm_watering_place">Animal Watering Place</string>
     <string name="osm_platform">Platform</string>
     <string name="osm_horse_stile">Horse Stile</string>
     <string name="osm_bureau_de_change">Bureau de Change</string>
     <string name="osm_stairs">Stairs</string>
-    <string name="osm_bicycle_rental">Bicycle Hire</string>
+    <string name="osm_bicycle_rental">Cycle Hire</string>
     <string name="osm_hampshire_gate">Wire Fence Gate</string>
     <string name="osm_full_height_turnstile">Full-Height Turnstile</string>
     <string name="osm_boat_sharing">Boat Sharing</string>
@@ -1312,7 +1312,7 @@ Please continue to report any problems, however small, through “Contact suppor
     <string name="osm_construction_site">Construction Site</string>
     <string name="osm_ridge">Ridge</string>
     <string name="osm_nuclear_explosion_site">Nuclear Test Site</string>
-    <string name="osm_dyke">Dyke</string>
+    <string name="osm_dyke">Flood Bank</string>
     <string name="osm_sump_buster">Sump Buster</string>
     <string name="osm_rope">Rope</string>
     <string name="osm_debris">Debris</string>

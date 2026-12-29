@@ -175,3 +175,7 @@ Left for a speaker:
 - `osm_kissing_gate` «కిస్సింగ్ గేట్» → «ఒక్కొక్కరే వెళ్లే గేటు». The transliteration is heard as "kissing", which the comment rules out; it is a gate that lets one person through at a time.
 - `osm_spikes` «ముళ్ల అవరోధాలు» → «రోడ్డుపై ఇనుప ముళ్లు». "Thorn barriers" is heard as a thorn hedge or barbed wire; these are spikes in the road that damage tyres.
 - `osm_swing_gate` «స్వింగ్ గేట్» → «పక్కకు తిరిగే బారియర్».
+
+**2026-12-29 — map names whose English was vague or wrong, no speaker involved.** Eight English names changed, and the comment of `osm_water_tap`: it is any public tap, so its name must not promise that the water is safe. All `unconfirmed`.
+- `osm_paddle_tennis` «పాడిల్ టెన్నిస్» → «పాడెల్ టెన్నిస్»
+- `osm_public` «ప్రజా సదుపాయం» → «ప్రజా భవనం»

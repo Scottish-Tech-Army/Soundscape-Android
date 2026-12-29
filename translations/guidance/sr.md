@@ -170,3 +170,7 @@ Left for a speaker:
 - `confect_name_to_dead_end_via` «%1$s до ћорсокака преко %2$s» → «%1$s до ћорсокака, успут %2$s». «Преко» means over the top of, wrong for a tunnel, and needs a genitive that the filled-in word («Степенице», «Тунел») never has; «успут» (along the way) takes the nominative.
 - `confect_name_to_locked_gate_via` «%1$s до закључане капије преко %2$s» → «%1$s до закључане капије, успут %2$s». «Преко» means over the top of, wrong for a tunnel, and needs a genitive that the filled-in word («Степенице», «Тунел») never has; «успут» (along the way) takes the nominative.
 - `confect_name_to_no_access_gate_via` «%1$s до капије са забраном пролаза преко %2$s» → «%1$s до капије са забраном пролаза, успут %2$s». «Преко» means over the top of, wrong for a tunnel, and needs a genitive that the filled-in word («Степенице», «Тунел») never has; «успут» (along the way) takes the nominative.
+
+**2026-12-29 — map names whose English was vague or wrong, no speaker involved.** Eight English names changed, and the comment of `osm_water_tap`: it is any public tap, so its name must not promise that the water is safe. All `unconfirmed`.
+- `osm_works` «Индустријско постројење» → «Фабрика»
+- `osm_public` «Јавни објекат» → «Јавна зграда»

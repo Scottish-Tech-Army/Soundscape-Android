@@ -183,3 +183,10 @@ Left for a speaker: `beacon_styles_drop` «Queda» (Microsoft's, "a fall"): «Go
 - `osm_cattle_grid` «Grade para gado» → «Grelha no chão para gado». «Grade para gado» sounds like a railing or fence for cattle, not a grid of bars in the ground that is uneven to walk on.
 - `osm_sump_buster` «Barreira para veículos rebaixados» → «Barreira para automóveis ligeiros». It says a barrier for lowered vehicles, but it stops all ordinary cars and lets only buses or lorries through.
 - `osm_stile` «Escada de passagem» → «Passagem na vedação». «Escada de passagem» sounds like an ordinary staircase, with nothing about getting over or through a fence.
+
+**2026-12-29 — map names whose English was vague or wrong, no speaker involved.** Eight English names changed, and the comment of `osm_water_tap`: it is any public tap, so its name must not promise that the water is safe. All `unconfirmed`.
+- `osm_water_tap` «Torneira de água potável» → «Torneira de água»
+- `osm_works` «Instalações industriais» → «Fábrica»
+- `osm_stand_builder` «Empresa de montagem de stands» → «Empresa de montagem de stands para feiras»
+- `osm_ses_station` «Estação de serviços de emergência» → «Posto da proteção civil»
+- `osm_public` «Instalação pública» → «Edifício público»

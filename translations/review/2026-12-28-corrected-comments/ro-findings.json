@@ -337,7 +337,7 @@
     "severity": "medium",
     "category": "terminology",
     "reason": "«birili» is not a Romanian word; «popice» on its own is the nine-pin game.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_amusement_arcade",
@@ -547,7 +547,7 @@
     "severity": "low",
     "category": "terminology",
     "reason": "«Obiectiv public» is unnatural; this is a public building, the same meaning as osm_public_building.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_transformer_tower",

@@ -77,7 +77,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "The comment says these are padel courts, not paddle tennis; use the same name as osm_pitch_padel.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_climbing_adventure",

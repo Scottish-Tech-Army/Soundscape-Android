@@ -457,7 +457,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Means a whole industrial complex and is close to osm_industrial «Área industrial»; the feature is a factory.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_airfield",

@@ -826,7 +826,7 @@ Prosimo, da nam še naprej sporočate vse težave, ne glede na to, kako majhne s
     <string name="osm_distillery">Destilarna</string>
     <string name="osm_carpet_layer">Polagalec preprog</string>
     <string name="osm_beekeeper">Čebelar</string>
-    <string name="osm_public">Javni objekt</string>
+    <string name="osm_public">Javna stavba</string>
     <string name="osm_dormitory">Internat</string>
     <string name="osm_apartments">Stanovanjska stavba</string>
     <string name="osm_internet_cafe">Internetna kavarna</string>
@@ -969,7 +969,7 @@ Prosimo, da nam še naprej sporočate vse težave, ne glede na to, kako majhne s
     <string name="osm_estate_agent">Nepremičninski agent</string>
     <string name="osm_spring">Izvir</string>
     <string name="osm_golf_course">Igrišče za golf</string>
-    <string name="osm_ses_station">Postaja reševalne službe</string>
+    <string name="osm_ses_station">Postaja civilne zaščite</string>
     <string name="osm_lifeguard_place">Mesto reševalca iz vode</string>
     <string name="osm_stonemason">Kamnosek</string>
     <string name="osm_scaffolder">Postavljavec odrov</string>
@@ -998,7 +998,7 @@ Prosimo, da nam še naprej sporočate vse težave, ne glede na to, kako majhne s
     <string name="osm_generator">Generator</string>
     <string name="osm_beach">Plaža</string>
     <string name="osm_naval_base">Vojaška mornariška baza</string>
-    <string name="osm_works">Industrijski obrat</string>
+    <string name="osm_works">Tovarna</string>
     <string name="osm_water_works">Vodarna</string>
     <string name="osm_telescope">Teleskop</string>
     <string name="osm_pier">Pomol</string>

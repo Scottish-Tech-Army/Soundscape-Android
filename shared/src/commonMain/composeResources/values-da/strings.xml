@@ -947,7 +947,7 @@ Bliv endelig ved med at rapportere eventuelle problemer, uanset hvor små de er,
     <string name="osm_winery">Vingård</string>
     <string name="osm_tiler">Fliselægger</string>
     <string name="osm_chimney_sweeper">Skorstensfejer</string>
-    <string name="osm_stand_builder">Standbygger</string>
+    <string name="osm_stand_builder">Messestandbygger</string>
     <string name="osm_saddler">Sadelmager</string>
     <string name="osm_plumber">VVS-installatør</string>
     <string name="osm_plasterer">Stukkatør</string>
@@ -957,7 +957,7 @@ Bliv endelig ved med at rapportere eventuelle problemer, uanset hvor små de er,
     <string name="osm_distillery">Destilleri</string>
     <string name="osm_carpet_layer">Tæppelægger</string>
     <string name="osm_beekeeper">Biavler</string>
-    <string name="osm_public">Offentligt anlæg</string>
+    <string name="osm_public">Offentlig bygning</string>
     <string name="osm_dormitory">Kollegium</string>
     <string name="osm_apartments">Lejligheder</string>
     <string name="osm_internet_cafe">Internetcafé</string>
@@ -1129,7 +1129,7 @@ Bliv endelig ved med at rapportere eventuelle problemer, uanset hvor små de er,
     <string name="osm_generator">Generator</string>
     <string name="osm_beach">Strand</string>
     <string name="osm_naval_base">Flådebase</string>
-    <string name="osm_works">Industrianlæg</string>
+    <string name="osm_works">Fabrik</string>
     <string name="osm_water_works">Vandværk</string>
     <string name="osm_telescope">Teleskop</string>
     <string name="osm_pier">Pier</string>

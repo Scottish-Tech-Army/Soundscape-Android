@@ -207,7 +207,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Opinbert rými» means public space, not a building; the suggestion is shared with osm_civic, which has practically the same meaning.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_plasterer",

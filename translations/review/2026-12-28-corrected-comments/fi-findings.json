@@ -257,7 +257,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Julkinen tila\" is a public space such as a square; this is a building, the same thing as osm_public_building.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_vacant",

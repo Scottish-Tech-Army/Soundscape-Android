@@ -949,7 +949,7 @@ Vinsamlegast haltu áfram að láta okkur vita af öllum vandamálum, sama hvers
     <string name="osm_winery">Víngerð</string>
     <string name="osm_tiler">Flísasmiður</string>
     <string name="osm_chimney_sweeper">Skorsteinshreinsari</string>
-    <string name="osm_stand_builder">Básasmiður</string>
+    <string name="osm_stand_builder">Sýningarbásasmiður</string>
     <string name="osm_saddler">Söðlasmiður</string>
     <string name="osm_plumber">Pípulagningamaður</string>
     <string name="osm_plasterer">Pússari</string>
@@ -959,7 +959,7 @@ Vinsamlegast haltu áfram að láta okkur vita af öllum vandamálum, sama hvers
     <string name="osm_distillery">Eimingarverksmiðja</string>
     <string name="osm_carpet_layer">Teppalagningamaður</string>
     <string name="osm_beekeeper">Býflugnabóndi</string>
-    <string name="osm_public">Opinbert rými</string>
+    <string name="osm_public">Almenningsbygging</string>
     <string name="osm_dormitory">Heimavist</string>
     <string name="osm_apartments">Íbúðir</string>
     <string name="osm_internet_cafe">Netkaffi</string>
@@ -1131,7 +1131,7 @@ Vinsamlegast haltu áfram að láta okkur vita af öllum vandamálum, sama hvers
     <string name="osm_generator">Rafall</string>
     <string name="osm_beach">Strönd</string>
     <string name="osm_naval_base">Flotastöð</string>
-    <string name="osm_works">Iðnaðarverksmiðja</string>
+    <string name="osm_works">Verksmiðja</string>
     <string name="osm_water_works">Vatnsveita</string>
     <string name="osm_telescope">Stjörnukíkir</string>
     <string name="osm_pier">Bryggja</string>

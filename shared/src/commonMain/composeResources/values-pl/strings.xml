@@ -672,7 +672,7 @@ Prosimy o dalsze zgłaszanie wszelkich problemów, nawet najmniejszych, za pomoc
     <string name="osm_sty">Chlew</string>
     <string name="osm_navigationaid">Pomoc nawigacyjna dla samolotów</string>
     <string name="osm_terminal">Terminal lotniska</string>
-    <string name="osm_water_tap">Kran z wodą pitną</string>
+    <string name="osm_water_tap">Kran z wodą</string>
     <string name="osm_water_well">Studnia</string>
     <string name="osm_petroleum_well">Szyb naftowy</string>
     <string name="osm_cross">Krzyż</string>
@@ -957,7 +957,7 @@ Prosimy o dalsze zgłaszanie wszelkich problemów, nawet najmniejszych, za pomoc
     <string name="osm_winery">Wytwórnia win</string>
     <string name="osm_tiler">Glazurnik</string>
     <string name="osm_chimney_sweeper">Kominiarz</string>
-    <string name="osm_stand_builder">Firma budująca stoiska</string>
+    <string name="osm_stand_builder">Firma budująca stoiska targowe</string>
     <string name="osm_saddler">Siodlarz</string>
     <string name="osm_plumber">Hydraulik</string>
     <string name="osm_plasterer">Tynkarz</string>
@@ -967,7 +967,7 @@ Prosimy o dalsze zgłaszanie wszelkich problemów, nawet najmniejszych, za pomoc
     <string name="osm_distillery">Destylarnia</string>
     <string name="osm_carpet_layer">Montażysta wykładzin</string>
     <string name="osm_beekeeper">Pszczelarz</string>
-    <string name="osm_public">Obiekt publiczny</string>
+    <string name="osm_public">Budynek publiczny</string>
     <string name="osm_dormitory">Internat</string>
     <string name="osm_apartments">Budynek mieszkalny</string>
     <string name="osm_internet_cafe">Kafejka internetowa</string>
@@ -1139,7 +1139,7 @@ Prosimy o dalsze zgłaszanie wszelkich problemów, nawet najmniejszych, za pomoc
     <string name="osm_generator">Agregat prądotwórczy</string>
     <string name="osm_beach">Plaża</string>
     <string name="osm_naval_base">Baza marynarki wojennej</string>
-    <string name="osm_works">Zakłady przemysłowe</string>
+    <string name="osm_works">Fabryka</string>
     <string name="osm_water_works">Zakład wodociągowy</string>
     <string name="osm_telescope">Teleskop</string>
     <string name="osm_pier">Molo</string>

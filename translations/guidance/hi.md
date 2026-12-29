@@ -198,3 +198,7 @@ Not changed: `directions_ahead_road…` is still a question on the sheet, but th
 - `osm_kissing_gate` «किसिंग गेट» → «एक-एक व्यक्ति वाला गेट». A transliteration heard as a gate for kissing, which the comment rules out.
 - `osm_spikes` «स्पाइक्स» → «सड़क पर लगी कीलें». The bare loanword suggests spiked shoes or hair and doesn't mention the road.
 - `osm_swing_gate` «स्विंग गेट» → «बगल में घूमने वाला बैरियर».
+
+**2026-12-29 — map names whose English was vague or wrong, no speaker involved.** Eight English names changed, and the comment of `osm_water_tap`: it is any public tap, so its name must not promise that the water is safe. All `unconfirmed`.
+- `osm_stand_builder` «स्टैंड निर्माता» → «प्रदर्शनी स्टैंड निर्माता»
+- `osm_public` «सार्वजनिक सुविधा» → «सार्वजनिक भवन»

@@ -883,7 +883,7 @@
     <string name="osm_toboggan">பனிச்சறுக்கு பாதை</string>
     <string name="osm_skiing">பனிச்சறுக்கு விளையாட்டு</string>
     <string name="osm_rc_car">ரிமோட் கார் பந்தயப் பாதை</string>
-    <string name="osm_paddle_tennis">பேடில் டென்னிஸ்</string>
+    <string name="osm_paddle_tennis">பேடல் டென்னிஸ்</string>
     <string name="osm_hockey">ஹாக்கி</string>
     <string name="osm_fencing">வாள்வீச்சு விளையாட்டு</string>
     <string name="osm_bowls">பவுல்ஸ் விளையாட்டு</string>
@@ -968,7 +968,7 @@
     <string name="osm_distillery">மது வடிப்பாலை</string>
     <string name="osm_carpet_layer">கம்பளம் பதிப்பவர்</string>
     <string name="osm_beekeeper">தேனீ வளர்ப்பவர்</string>
-    <string name="osm_public">பொது வசதி</string>
+    <string name="osm_public">பொது கட்டிடம்</string>
     <string name="osm_dormitory">பொது உறைவிடம்</string>
     <string name="osm_apartments">அடுக்குமாடிக் குடியிருப்புகள்</string>
     <string name="osm_internet_cafe">இணைய கஃபே</string>

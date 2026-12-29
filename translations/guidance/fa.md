@@ -161,3 +161,8 @@ Also changed: `osm_running` «پیست دویدن» («مسیر» is the Routes 
 **2026-12-29 — obstacles, "via" phrases, distances and crossings, no speaker involved.** Medium findings of the review in `translations/review/2026-12-28-corrected-comments/`. In English, `osm_hampshire_gate` is now "Wire Fence Gate" and `osm_swing_gate` "Swing Barrier". All `unconfirmed`.
 - `osm_swing_gate` «درب لولایی» → «راه‌بند چرخان».
 - `menu_manage_locale` «تنظیمات محلی» → «زبان و منطقه». 'Local settings' is the computing term the comment asks to avoid and doesn't tell the user that language is here.
+
+**2026-12-29 — map names whose English was vague or wrong, no speaker involved.** Eight English names changed, and the comment of `osm_water_tap`: it is any public tap, so its name must not promise that the water is safe. All `unconfirmed`.
+- `osm_works` «کارگاه صنعتی» → «کارخانه»
+- `osm_stand_builder` «غرفه‌ساز» → «غرفه‌ساز نمایشگاه»
+- `osm_public` «مکان عمومی» → «ساختمان عمومی»

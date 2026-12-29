@@ -959,7 +959,7 @@ Fortsätt gärna rapportera eventuella problem, hur små de än är, via ”Kont
     <string name="osm_distillery">Destilleri</string>
     <string name="osm_carpet_layer">Mattläggare</string>
     <string name="osm_beekeeper">Biodlare</string>
-    <string name="osm_public">Offentlig anläggning</string>
+    <string name="osm_public">Offentlig byggnad</string>
     <string name="osm_dormitory">Studenthem</string>
     <string name="osm_apartments">Lägenheter</string>
     <string name="osm_internet_cafe">Internetcafé</string>

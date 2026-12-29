@@ -236,3 +236,8 @@ Not changed: «5. Kavşak» is still a question on the sheet, but the blind read
 - `confect_name_to_dead_end_via` «Çıkmaza giden, %2$s içeren %1$s» → «%2$s'{DAn} geçerek çıkmaza giden %1$s»
 - `confect_name_to_locked_gate_via` «Kilitli kapıya giden, %2$s içeren %1$s» → «%2$s'{DAn} geçerek kilitli kapıya giden %1$s»
 - `confect_name_to_no_access_gate_via` «Girişi yasak kapıya giden, %2$s içeren %1$s» → «%2$s'{DAn} geçerek girişi yasak kapıya giden %1$s»
+
+**2026-12-29 — map names whose English was vague or wrong, no speaker involved.** Eight English names changed, and the comment of `osm_water_tap`: it is any public tap, so its name must not promise that the water is safe. All `unconfirmed`.
+- `osm_works` «Sanayi Tesisi» → «Fabrika»
+- `osm_ses_station` «Acil Yardım İstasyonu» → «Afet ve Acil Durum İstasyonu»
+- `osm_public` «Kamu Tesisi» → «Kamu Binası»

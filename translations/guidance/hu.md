@@ -280,3 +280,9 @@ Left for a speaker: `contact_support_recording_title` «utazás rögzítése» i
 **2026-12-29 — "to" says that the path arrives (C10, Dave's point), no speaker involved.** «felé» means "towards"; «-ig» is "as far as", with the ending from the {-ig} marker. All `unconfirmed`. `directions_towards_settlement` does mean "towards" and is unchanged.
 - `confect_name_to` «%1$s a(z) %2$s felé» → «%1$s a(z) %2$s{-ig}»
 - `confect_name_to_via` «%1$s a(z) %2$s felé, %3$s érintésével» → «%1$s a(z) %2$s{-ig}, %3$s érintésével»
+
+**2026-12-29 — map names whose English was vague or wrong, no speaker involved.** Eight English names changed, and the comment of `osm_water_tap`: it is any public tap, so its name must not promise that the water is safe. All `unconfirmed`.
+- `osm_water_tap` «Ivóvízcsap» → «Vízcsap»
+- `osm_works` «Ipari üzem» → «Gyár»
+- `osm_stand_builder` «Standépítő» → «Kiállítási standépítő»
+- `osm_public` «Közintézmény» → «Középület»

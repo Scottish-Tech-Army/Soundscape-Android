@@ -173,3 +173,6 @@ Left for a speaker:
 - `menu_manage_locale` «भाषा» → «भाषा आणि प्रदेश». 'Language' alone hides that the region and distance units are in this group.
 - `osm_kissing_gate` «किसिंग गेट» → «एकेक व्यक्तीसाठी गेट». The transliteration is heard as 'kissing', which the comment rules out, and doesn't tell what the gate does.
 - `directions_name_is_currently` «%1$s सध्या %2$s आहे.» → «%1$s पर्यंतचे सध्याचे अंतर: %2$s.».
+
+**2026-12-29 — map names whose English was vague or wrong, no speaker involved.** Eight English names changed, and the comment of `osm_water_tap`: it is any public tap, so its name must not promise that the water is safe. All `unconfirmed`.
+- `osm_public` «सार्वजनिक सुविधा» → «सार्वजनिक इमारत»

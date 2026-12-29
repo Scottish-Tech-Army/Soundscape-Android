@@ -184,3 +184,6 @@ Left for a speaker: `osm_chemist` is «Apotek», the same as the pharmacy. The l
 - `confect_name_to_no_access_gate_via` «%1$s till grind med tillträde förbjudet via %2$s» → «%1$s via %2$s till grind med tillträde förbjudet». With 'via' last it can be heard as 'access forbidden via steps'; the steps belong to the path, so 'via' should come before the gate.
 - `osm_full_height_turnstile` «Helhöjdsvridspärr» → «Rotationsgrind». 'Helhöjdsvridspärr' is an invented compound that is hard to catch by ear; the usual term is 'rotationsgrind'.
 - `osm_swing_gate` «Svänggrind» → «Svängbom».
+
+**2026-12-29 — map names whose English was vague or wrong, no speaker involved.** Eight English names changed, and the comment of `osm_water_tap`: it is any public tap, so its name must not promise that the water is safe. All `unconfirmed`.
+- `osm_public` «Offentlig anläggning» → «Offentlig byggnad»

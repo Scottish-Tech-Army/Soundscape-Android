@@ -159,3 +159,6 @@ Left for a speaker:
 - `directions_name_is_currently` «%1$s اس وقت %2$s ہے۔» → «%1$s کا موجودہ فاصلہ %2$s ہے۔». "X is currently 700 metres" reads as the place's size or state in Urdu; it needs the word "distance", as the comment suggests.
 - `menu_manage_locale` «لوکیل» → «زبان اور علاقہ». Transliterates the computing term "locale", which the comment rules out and most Urdu speakers don't know.
 - `osm_kissing_gate` «کسنگ گیٹ» → «ایک ایک کر کے گزرنے کا گیٹ». Transliterated, so it is either not understood or heard as something to do with kissing.
+
+**2026-12-29 — map names whose English was vague or wrong, no speaker involved.** Eight English names changed, and the comment of `osm_water_tap`: it is any public tap, so its name must not promise that the water is safe. All `unconfirmed`.
+- `osm_public` «عوامی سہولت» → «عوامی عمارت»

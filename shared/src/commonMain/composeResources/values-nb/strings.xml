@@ -949,7 +949,7 @@ Fortsett gjerne å rapportere eventuelle problemer, uansett hvor små de er, via
     <string name="osm_winery">Vingård</string>
     <string name="osm_tiler">Flislegger</string>
     <string name="osm_chimney_sweeper">Skorsteinsfeier</string>
-    <string name="osm_stand_builder">Standbygger</string>
+    <string name="osm_stand_builder">Messestandbygger</string>
     <string name="osm_saddler">Sadelmaker</string>
     <string name="osm_plumber">Rørlegger</string>
     <string name="osm_plasterer">Pussarbeider</string>
@@ -959,7 +959,7 @@ Fortsett gjerne å rapportere eventuelle problemer, uansett hvor små de er, via
     <string name="osm_distillery">Destilleri</string>
     <string name="osm_carpet_layer">Teppelegger</string>
     <string name="osm_beekeeper">Birøkter</string>
-    <string name="osm_public">Offentlig anlegg</string>
+    <string name="osm_public">Offentlig bygning</string>
     <string name="osm_dormitory">Internat</string>
     <string name="osm_apartments">Leiligheter</string>
     <string name="osm_internet_cafe">Internettkafé</string>

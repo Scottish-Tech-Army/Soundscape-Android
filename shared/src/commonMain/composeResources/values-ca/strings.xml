@@ -1152,7 +1152,7 @@ Continua informant-nos de qualsevol problema, per petit que sigui, mitjançant �
     <string name="osm_winery">Celler</string>
     <string name="osm_tiler">Enrajolador</string>
     <string name="osm_chimney_sweeper">Escura-xemeneies</string>
-    <string name="osm_stand_builder">Constructor d'estands</string>
+    <string name="osm_stand_builder">Constructor d'estands per a fires</string>
     <string name="osm_saddler">Guarnicioner</string>
     <string name="osm_plumber">Lampista</string>
     <string name="osm_plasterer">Guixaire</string>
@@ -1162,7 +1162,7 @@ Continua informant-nos de qualsevol problema, per petit que sigui, mitjançant �
     <string name="osm_distillery">Destil·leria</string>
     <string name="osm_carpet_layer">Instal·lador de moquetes</string>
     <string name="osm_beekeeper">Apicultor</string>
-    <string name="osm_public">Equipament públic</string>
+    <string name="osm_public">Edifici públic</string>
     <string name="osm_dormitory">Residència d'estudiants</string>
     <string name="osm_apartments">Bloc de pisos</string>
     <string name="osm_internet_cafe">Cibercafè</string>
@@ -1305,7 +1305,7 @@ Continua informant-nos de qualsevol problema, per petit que sigui, mitjançant �
     <string name="osm_estate_agent">Agent immobiliari</string>
     <string name="osm_spring">Font natural</string>
     <string name="osm_golf_course">Camp de golf</string>
-    <string name="osm_ses_station">Estació de serveis d'emergència</string>
+    <string name="osm_ses_station">Base de protecció civil</string>
     <string name="osm_lifeguard_place">Lloc de socorrisme</string>
     <string name="osm_stonemason">Picapedrer</string>
     <string name="osm_scaffolder">Muntador de bastides</string>
@@ -1334,7 +1334,7 @@ Continua informant-nos de qualsevol problema, per petit que sigui, mitjançant �
     <string name="osm_generator">Generador</string>
     <string name="osm_beach">Platja</string>
     <string name="osm_naval_base">Base naval</string>
-    <string name="osm_works">Instal·lació industrial</string>
+    <string name="osm_works">Fàbrica</string>
     <string name="osm_water_works">Estació de tractament d'aigua</string>
     <string name="osm_telescope">Telescopi</string>
     <string name="osm_pier">Moll</string>

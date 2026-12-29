@@ -201,3 +201,10 @@ Left for a speaker: `beacon_styles_drop` «Queda» (Microsoft's, "a fall"): «Go
 - `osm_hampshire_gate` «Portão estilo Hampshire» → «Portão de arame».
 - `osm_swing_gate` «Portão de Abrir» → «Cancela Giratória».
 - `osm_horse_stile` «Passagem para Cavalos» → «Passagem com Barreira Baixa para Cavalos».
+
+**2026-12-29 — map names whose English was vague or wrong, no speaker involved.** Eight English names changed, and the comment of `osm_water_tap`: it is any public tap, so its name must not promise that the water is safe. All `unconfirmed`.
+- `osm_water_tap` «Torneira de água potável» → «Torneira de água»
+- `osm_works` «Complexo Industrial» → «Fábrica»
+- `osm_stand_builder` «Montador de estandes» → «Montador de estandes para feiras»
+- `osm_ses_station` «Estação de serviços de emergência» → «Posto da defesa civil»
+- `osm_public` «Instalação pública» → «Edifício Público»

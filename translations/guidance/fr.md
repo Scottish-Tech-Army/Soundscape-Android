@@ -505,3 +505,10 @@ Left for a person: `terms_of_use_message` lacks the English emphasis (asterisks)
 **2026-12-29 — obstacles, "via" phrases, distances and crossings, no speaker involved.** Medium findings of the review in `translations/review/2026-12-28-corrected-comments/`. In English, `osm_hampshire_gate` is now "Wire Fence Gate" and `osm_swing_gate` "Swing Barrier". All `unconfirmed`.
 - `osm_hampshire_gate` «Portillon de type Hampshire» → «Portillon en fil de fer».
 - `osm_swing_gate` «Portail battant» → «Barrière pivotante».
+
+**2026-12-29 — map names whose English was vague or wrong, no speaker involved.** Eight English names changed, and the comment of `osm_water_tap`: it is any public tap, so its name must not promise that the water is safe. All `unconfirmed`.
+- `osm_water_tap` «Robinet d'eau potable» → «Robinet d'eau»
+- `osm_works` «Site industriel» → «Usine»
+- `osm_stand_builder` «Constructeur de stands» → «Constructeur de stands d'exposition»
+- `osm_ses_station` «Poste des services d'urgence» → «Poste de protection civile»
+- `osm_public` «Équipement public» → «Bâtiment public»

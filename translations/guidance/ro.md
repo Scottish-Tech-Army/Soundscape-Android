@@ -172,3 +172,8 @@ Left for a speaker:
 - `confect_name_to_locked_gate_via` «%1$s spre poartă încuiată, pe drum: %2$s» → «%1$s până la o poartă încuiată, pe drum: %2$s»
 - `confect_name_to_no_access_gate` «%1$s spre poartă cu acces interzis» → «%1$s până la o poartă cu acces interzis»
 - `confect_name_to_no_access_gate_via` «%1$s spre poartă cu acces interzis, pe drum: %2$s» → «%1$s până la o poartă cu acces interzis, pe drum: %2$s»
+
+**2026-12-29 — map names whose English was vague or wrong, no speaker involved.** Eight English names changed, and the comment of `osm_water_tap`: it is any public tap, so its name must not promise that the water is safe. All `unconfirmed`.
+- `osm_9pin` «Popice cu 9 birili» → «Popice»
+- `osm_stand_builder` «Constructor de standuri» → «Constructor de standuri expoziționale»
+- `osm_public` «Obiectiv public» → «Clădire publică»

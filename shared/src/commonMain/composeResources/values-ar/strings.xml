@@ -113,7 +113,7 @@
     <string name="osm_distillery">معمل تقطير</string>
     <string name="osm_carpet_layer">عامل تركيب السجاد</string>
     <string name="osm_beekeeper">نحّال</string>
-    <string name="osm_public">مرفق عام</string>
+    <string name="osm_public">مبنى عام</string>
     <string name="osm_dormitory">سكن جماعي</string>
     <string name="osm_apartments">شقق سكنية</string>
     <string name="osm_internet_cafe">مقهى إنترنت</string>
@@ -345,7 +345,7 @@
     <string name="osm_generator">مولد كهربائي</string>
     <string name="osm_beach">شاطئ</string>
     <string name="osm_naval_base">قاعدة بحرية</string>
-    <string name="osm_works">منشأة صناعية</string>
+    <string name="osm_works">مصنع</string>
     <string name="osm_water_works">منشأة معالجة المياه</string>
     <string name="osm_telescope">تلسكوب</string>
     <string name="osm_pier">رصيف بحري</string>

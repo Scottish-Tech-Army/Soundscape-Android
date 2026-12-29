@@ -347,7 +347,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Says 'industrial workshop'; the comment says a factory.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_water_works",

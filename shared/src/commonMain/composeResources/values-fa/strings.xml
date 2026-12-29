@@ -950,7 +950,7 @@
     <string name="osm_winery">شراب‌سازی (کارگاه تولید شراب)</string>
     <string name="osm_tiler">کاشی‌کار</string>
     <string name="osm_chimney_sweeper">پاک‌کننده دودکش</string>
-    <string name="osm_stand_builder">غرفه‌ساز</string>
+    <string name="osm_stand_builder">غرفه‌ساز نمایشگاه</string>
     <string name="osm_saddler">زین‌دوز</string>
     <string name="osm_plumber">لوله‌کش</string>
     <string name="osm_plasterer">گچ‌کار</string>
@@ -960,7 +960,7 @@
     <string name="osm_distillery">کارخانه تقطیر</string>
     <string name="osm_carpet_layer">نصاب فرش</string>
     <string name="osm_beekeeper">زنبوردار</string>
-    <string name="osm_public">مکان عمومی</string>
+    <string name="osm_public">ساختمان عمومی</string>
     <string name="osm_dormitory">خوابگاه</string>
     <string name="osm_apartments">آپارتمان‌ها</string>
     <string name="osm_internet_cafe">کافی‌نت</string>
@@ -1132,7 +1132,7 @@
     <string name="osm_generator">مولد برق</string>
     <string name="osm_beach">ساحل</string>
     <string name="osm_naval_base">پایگاه نیروی دریایی</string>
-    <string name="osm_works">کارگاه صنعتی</string>
+    <string name="osm_works">کارخانه</string>
     <string name="osm_water_works">تأسیسات آب</string>
     <string name="osm_telescope">تلسکوپ</string>
     <string name="osm_pier">اسکله</string>

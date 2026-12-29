@@ -137,7 +137,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "CROSS-LANGUAGE: \"public facility\" can be heard as public toilets; this is a building such as a court or town hall (osm_public_building has the same name and the same meaning).",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_covered_pavilion",
@@ -227,7 +227,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "CROSS-LANGUAGE: \"Emergency Service Station\" can be heard as a service station, meaning a petrol station.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_energy",
@@ -277,7 +277,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "In the UK \"car sharing\" usually means sharing a lift; shared cars for hire are a car club.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_watering_place",
@@ -287,7 +287,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "CROSS-LANGUAGE: a watering place is an old word for a spa or a pub, and nothing says that it is for animals.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_paddle_tennis",
@@ -297,7 +297,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "CROSS-LANGUAGE: the comment says that most of these are padel courts, not paddle tennis.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_climbing_adventure",
@@ -317,7 +317,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "CROSS-LANGUAGE: \"9-Pin\" heard alone doesn't say that it is bowling.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_ice_stock",
@@ -387,7 +387,7 @@
     "severity": "low",
     "category": "terminology",
     "reason": "Most of these are shoe repair shops, and the everyday UK word is cobbler.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_vacant",
@@ -407,7 +407,7 @@
     "severity": "low",
     "category": "terminology",
     "reason": "CROSS-LANGUAGE: \"Industrial Works\" is unnatural; the everyday word is factory.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_floorer",
@@ -427,7 +427,7 @@
     "severity": "low",
     "category": "terminology",
     "reason": "CROSS-LANGUAGE: \"Stand Builder\" doesn't say what kind of stand.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_frame",
@@ -437,7 +437,7 @@
     "severity": "low",
     "category": "terminology",
     "reason": "CROSS-LANGUAGE: \"Frame Shop\" is unnatural in the UK and doesn't say that it frames pictures.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_water_utility",
@@ -457,7 +457,7 @@
     "severity": "low",
     "category": "terminology",
     "reason": "\"Confectionery Shop\" is stiff; the everyday UK name is sweet shop.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_variety_store",
@@ -467,7 +467,7 @@
     "severity": "low",
     "category": "terminology",
     "reason": "\"Variety Shop\" is a word-for-word change from the US \"variety store\" and isn't said in the UK.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_fire_flapper",

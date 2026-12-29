@@ -837,7 +837,7 @@
     <string name="osm_sty">돼지우리</string>
     <string name="osm_navigationaid">항공 유도 시설</string>
     <string name="osm_terminal">공항 터미널</string>
-    <string name="osm_water_tap">급수대</string>
+    <string name="osm_water_tap">수도꼭지</string>
     <string name="osm_water_well">우물</string>
     <string name="osm_petroleum_well">석유 시추공</string>
     <string name="osm_cross">십자가</string>
@@ -1132,7 +1132,7 @@
     <string name="osm_distillery">증류소</string>
     <string name="osm_carpet_layer">카펫 시공업체</string>
     <string name="osm_beekeeper">양봉업자</string>
-    <string name="osm_public">공공시설</string>
+    <string name="osm_public">공공 건물</string>
     <string name="osm_dormitory">기숙사</string>
     <string name="osm_apartments">아파트</string>
     <string name="osm_internet_cafe">인터넷 카페</string>

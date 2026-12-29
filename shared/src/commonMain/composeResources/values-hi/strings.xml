@@ -981,7 +981,7 @@
     <string name="osm_winery">वाइनरी</string>
     <string name="osm_tiler">टाइल मिस्त्री</string>
     <string name="osm_chimney_sweeper">चिमनी सफ़ाईकर्ता</string>
-    <string name="osm_stand_builder">स्टैंड निर्माता</string>
+    <string name="osm_stand_builder">प्रदर्शनी स्टैंड निर्माता</string>
     <string name="osm_saddler">काठी बनाने वाला</string>
     <string name="osm_plumber">प्लम्बर</string>
     <string name="osm_plasterer">पलस्तर करने वाला</string>
@@ -991,7 +991,7 @@
     <string name="osm_distillery">डिस्टिलरी</string>
     <string name="osm_carpet_layer">कालीन बिछाने वाला</string>
     <string name="osm_beekeeper">मधुमक्खी पालक</string>
-    <string name="osm_public">सार्वजनिक सुविधा</string>
+    <string name="osm_public">सार्वजनिक भवन</string>
     <string name="osm_dormitory">छात्रावास</string>
     <string name="osm_apartments">अपार्टमेंट</string>
     <string name="osm_internet_cafe">इंटरनेट कैफ़े</string>

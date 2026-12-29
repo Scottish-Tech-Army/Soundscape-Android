@@ -181,3 +181,7 @@ Left for a speaker:
 **2026-12-29 — "to" says that the path arrives (C10, Dave's point), no speaker involved.** «நோக்கி» means "towards"; «வரை» is "as far as". TA-G1's "from … to" fault came from «முதல்», which isn't used. All `unconfirmed`. `directions_towards_settlement` does mean "towards" and is unchanged.
 - `confect_name_to` «%2$s நோக்கிச் செல்லும் %1$s» → «%2$s வரை செல்லும் %1$s»
 - `confect_name_to_via` «%3$s வழியாக %2$s நோக்கிச் செல்லும் %1$s» → «%3$s வழியாக %2$s வரை செல்லும் %1$s»
+
+**2026-12-29 — map names whose English was vague or wrong, no speaker involved.** Eight English names changed, and the comment of `osm_water_tap`: it is any public tap, so its name must not promise that the water is safe. All `unconfirmed`.
+- `osm_paddle_tennis` «பேடில் டென்னிஸ்» → «பேடல் டென்னிஸ்»
+- `osm_public` «பொது வசதி» → «பொது கட்டிடம்»

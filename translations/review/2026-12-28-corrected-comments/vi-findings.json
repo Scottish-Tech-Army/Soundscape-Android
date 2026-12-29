@@ -407,7 +407,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "The comment says most of these courts are for padel, not paddle tennis.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_forestry",

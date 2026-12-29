@@ -397,7 +397,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Public facility can be heard as public toilets; the feature is a building open to the public, the same as osm_public_building.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_educational_institution",
@@ -417,7 +417,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "ਸਟੈਂਡ alone suggests a bus, taxi or display stand; nothing points to trade fair stalls.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_climbing_adventure",

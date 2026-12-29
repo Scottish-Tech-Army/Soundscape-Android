@@ -179,3 +179,8 @@ Left for a speaker: `osm_dock` «Δεξαμενή» is also a tank («Προβλ
 - `confect_name_to_dead_end_via` «%1$s με %2$s προς αδιέξοδο» → «%1$s προς αδιέξοδο, περνώντας από %2$s»
 - `confect_name_to_locked_gate_via` «%1$s με %2$s προς κλειδωμένη πύλη» → «%1$s προς κλειδωμένη πύλη, περνώντας από %2$s»
 - `confect_name_to_no_access_gate_via` «%1$s με %2$s προς πύλη με απαγόρευση εισόδου» → «%1$s προς πύλη με απαγόρευση εισόδου, περνώντας από %2$s»
+
+**2026-12-29 — map names whose English was vague or wrong, no speaker involved.** Eight English names changed, and the comment of `osm_water_tap`: it is any public tap, so its name must not promise that the water is safe. All `unconfirmed`.
+- `osm_watering_place` «Σημείο ποτίσματος» → «Ποτίστρα ζώων»
+- `osm_works` «Βιομηχανικές εγκαταστάσεις» → «Εργοστάσιο»
+- `osm_public` «Δημόσια εγκατάσταση» → «Δημόσιο κτίριο»

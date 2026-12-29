@@ -197,7 +197,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "CROSS-LANGUAGE: The comment says these are padel courts, but the English and the translation name a different game.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_kitchen",
@@ -377,6 +377,6 @@
     "severity": "low",
     "category": "terminology",
     "reason": "\"Pabrik Industri\" (\"industrial factory\") is redundant; \"Pabrik\" is the everyday word.",
-    "status": "open"
+    "status": "changed"
   }
 ]
