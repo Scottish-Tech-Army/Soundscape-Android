@@ -45,6 +45,9 @@ translators had made them differ. The rule now:
    vehicle directions keep Microsoft's «Voyageant vers le nord» /
    «Se déplaçant vers l'est» rather than French's «Vous vous déplacez» (rule 1).
    Microsoft's capital in «vers le Nord» was an error, though, and FR-D1 fixed it.
+   *(2026-12-29: Dave approved dropping Microsoft's «Vers le nord» for `directions_facing_*` and
+   `directions_along_facing_*`. It is spoken when standing still but was heard as moving, so it is now
+   «Face au nord», as in French.)*
 
 **Rule for future passes:** translate fr first, then derive fr_CA by the
 layer above. Don't translate fr_CA independently, or the two drift apart
@@ -246,3 +249,11 @@ Left for a person: `terms_of_use_message` lacks the English emphasis (asterisks)
 - `osm_sewing` «Mercerie» → «Magasin d'articles de couture»
 - `osm_wine` «Cave à vin» → «Magasin de vins»
 - `osm_football` «Soccer» → «Soccer ou football»
+
+**2026-12-29 — blind review of the spoken callouts, no speaker involved.** A reader who saw only the translation wrote down what the callouts mean, and that was compared with the English. The high-confidence faults were changed. All `unconfirmed`.
+- `directions_transit_stop_with_landmark` (and 10 like it): «%1$s près {fr:de %2$s}» → «%1$s, près {fr:de %2$s}». Heard as: the direction is near Book World (eastbound is lost).
+- `directions_facing_n` (and 11 like it): «Vers le nord» → «Face au nord». Heard as: moving north along Main Street.
+- `relative_left_right_direction_left` (and 1 like it): «Gauche» → «À gauche». Heard as: a bare label "Left" / "Right"; «Droite» can also be "straight".
+- `confect_name_joins`: «%1$s qui rejoint %2$s et %3$s» → «%1$s {fr:entre %2$s} {fr:et %3$s}». Heard as: the road that meets up with "Parking area" and Station Road.
+- `osm_lawyer`: «Avocat» → «Cabinet d'avocats». Heard as: a lawyer (a person), or an avocado.
+- `osm_car_wash`: «Station de lavage automobile» → «Lave-auto». Heard as: a technical or European name for a car wash.

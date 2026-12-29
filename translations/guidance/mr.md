@@ -14,7 +14,7 @@ Read with [`_common.md`](_common.md).
 **No native speaker has reviewed Marathi.** It has been AI-only since
 2026-08-22. One of the cleanest AI corpora so far:
 - Callout is consistently «ध्वनी सूचना» (77, no loanword split).
-- `confect_name_to` «%2$s कडे जाणारा %1$s» is the model C10 answer.
+- `confect_name_to` is «%2$s पर्यंत %1$s» since 2026-12-29: it reaches the place (C10) and agrees with nothing.
 - The VoiceOver template «%1$sसाठी डबल टॅप करा» composes correctly.
 
 Questions: `docs/translation-questions/questions-mr.md` (Q1…Q9).
@@ -31,15 +31,17 @@ Questions: `docs/translation-questions/questions-mr.md` (Q1…Q9).
 | Intersection | चौक | `unconfirmed` | |
 | Sleep / Snooze | झोप मोड / स्नूझ मोड | `unconfirmed` | `sleep_sleep` is «झोप मोड» ("sleep mode") on a *button*. See Q3 |
 | Detailed / Simplified / Essential / Silent | तपशीलवार / सरलीकृत / आवश्यक / निःशब्द | `unconfirmed` | English renamed 2026-09-30 (C22), names retranslated to match. Was तपशीलवार / संतुलित / संक्षिप्त / निःशब्द |
-| dead end | बंद रस्ता | `unconfirmed` | **Can also mean "road closed"**. See MR-T1 |
+| dead end | डेड एंड | `unconfirmed` | Was «बंद रस्ता», heard as "road closed". See MR-T1 |
 
 ## Rules
 
-### MR-T1 — «बंद रस्ता» is ambiguous (`unconfirmed`)
+### MR-T1 — «बंद रस्ता» was heard as "road closed" (`unconfirmed` wording, changed 2026-12-29)
 
 For a blind pedestrian, "this road is closed" and "this road leads nowhere"
 are different warnings. If «बंद रस्ता» reads first as *closed*, a dead-end
 word («बोळ»?, «पुढे रस्ता नाही») is needed. Ask.
+**2026-12-29:** a blind reader did hear "closed", so it is now the loanword «डेड एंड», as in Telugu (AI
+choice). Whether listeners know the word is the open question.
 
 ### MR-C1 — Siri phrases stay in English (`agreed`)
 
@@ -58,11 +60,11 @@ Nothing yet.
 1. Callout «ध्वनी सूचना»: clear, or confused with phone notifications?
 2. Beacon «ऑडिओ बीकन»: understood?
 3. Sleep button «झोप मोड»: natural as something you press?
-4. Dead end: does «बंद रस्ता» sound like "road closed"? (MR-T1)
+4. Dead end: «डेड एंड» since 2026-12-29 (was «बंद रस्ता», heard as "road closed"). Understood? (MR-T1)
 5. Is «तुम्ही» right?
 6. **The four detail levels** (तपशीलवार / सरलीकृत / आवश्यक / निःशब्द), renamed 2026-09-30 (C22) and retranslated literally: distinct by ear? Better names for the middle two?
-7. **"Ahead" + road name** (`directions_ahead_road`, C24): «%1$s पुढे» since 2026-09-30, name first like «%1$s जवळ» (AI choice; was «पुढे %1$s»). Natural by ear, or heard as "in front of the road"?
-8. **Way descriptions**: `confect_name_to` «%2$s कडे जाणारा %1$s» agrees masculine with %1$s, so a feminine way gives «…कडे जाणारा वाट», which C10 forbids. `confect_name_joins` was changed 2026-12-04 to «%1$s, %2$s आणि %3$s यांच्या दरम्यान» for the same reason (AI choice). Natural by ear? A non-agreeing form for `confect_name_to`?
+7. **"Ahead" + road name** (`directions_ahead_road`, C24): «पुढे %1$s» again since 2026-12-29, as «%1$s पुढे» was heard as "beyond the road". Natural by ear?
+8. **Way descriptions**: since 2026-12-29 `confect_name_to` is «%2$s पर्यंत %1$s» and `confect_name_joins` «%2$s आणि %3$s यांच्यामधील %1$s», which agree with no gender (AI choices). Natural by ear?
 9. Anything else.
 
 ## Provenance
@@ -196,3 +198,15 @@ Left for a speaker:
 - `osm_services` «सेवा क्षेत्र» → «महामार्गावरील सुविधा केंद्र»
 - `osm_ridge` «डोंगररांग» → «डोंगराची धार»
 - `osm_sinkhole` «सिंकहोल» → «जमीन खचून पडलेला खड्डा»
+
+**2026-12-29 — blind review of the spoken callouts, no speaker involved.** A reader who saw only the translation wrote down what the callouts mean, and that was compared with the English. The high-confidence faults were changed. All `unconfirmed`.
+- `directions_ahead_road` (and 8 like it): «%1$s पुढे» → «पुढे %1$s». Heard as: Beyond Main Street / past Main Street (or: Main Street is somewhere ahead), you are going north.
+- `confect_name_to_dead_end` (and 1 like it): «%1$s, बंद रस्त्याकडे» → «%1$s, डेड एंडपर्यंत». Heard as: A road towards a closed road, goes to the left.
+- `directions_cardinal_north_bound` (and 9 like it): «उत्तरेकडे» → «उत्तरेकडे जाण्यासाठी». Heard as: Bus stop: Broadmead, over to the south-west.
+- `confect_name_to`: «%2$s कडे जाणारा %1$s» → «%2$s पर्यंत %1$s». Heard as: A path going to Lennox Park goes left, with a plain gender mistake.
+- `directions_name_goes_left` (and 2 like it): «%1$s, डावीकडे जाते» → «%1$s, डावीकडे». Heard as: A road goes to the left, with the wrong gender.
+- `confect_name_joins`: «%1$s, %2$s आणि %3$s यांच्या दरम्यान» → «%2$s आणि %3$s यांच्यामधील %1$s». Heard as: Road, on in between a car park and Station Road, and in the vicinity of Orchardhill.
+- `directions_generic_tram` (and 1 like it): «ट्राम मार्ग» → «ट्राम लाईन». Heard as: Tram line, on, and close to West End.
+- `osm_pier`: «धक्का» → «जेट्टी». Heard as: A shove, a jolt.
+
+Left for code: the app's own words before a postposition («वाट वर», «फलाट कडे») need a case marker like the Slovenian one (C18).

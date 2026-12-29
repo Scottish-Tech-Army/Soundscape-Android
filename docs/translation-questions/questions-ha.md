@@ -43,8 +43,8 @@ Wasu kalmomi da ke cikin tambayoyin:
 *Some terms used in the questions:*
 
 - **Sanarwa** *(callout)*: gajeren saƙon murya game da abin da kuke wucewa,
-  misali "Gidan shayi", "Titin ƙafa kusa da Titin Zaria" ko "Ana nufin arewa ta
-  Titin Zaria". Ana jin ta daga inda abin yake.
+  misali "Gidan shayi", "Titin ƙafa kusa da Titin Zaria" ko "Ana nufar arewa
+  a kan Titin Zaria". Ana jin ta daga inda abin yake.
   *A short spoken message about something you pass, heard from its direction.*
 - **Siginar Sauti** *(audio beacon)*: idan kun zaɓi wurin da za ku je, sauti mai
   maimaituwa yana fitowa a kunne daga inda wurin yake. Idan kun juya, sautin ma
@@ -78,7 +78,7 @@ everything.*
 ### Q1 — Gaba ɗaya *(Overall)*
 
 **Tambaya:** Shin Hausar manhajar ana fahimtarta, ko tana kama da fassarar
-na'ura? Misalan da ke sama ("Ana nufin arewa ta Titin Zaria", "Yanzu kana iya jin
+na'ura? Misalan da ke sama ("Ana nufar arewa a kan Titin Zaria", "Yanzu kana iya jin
 siginar sauti") duk daga manhajar suke.
 *Is the app's Hausa understandable, or does it read like machine translation?
 The examples above are all real app text.*

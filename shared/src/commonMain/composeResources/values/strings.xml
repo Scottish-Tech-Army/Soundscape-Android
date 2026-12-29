@@ -510,8 +510,8 @@
     <string name="directions_on_road_at_junction">On %1$s at %2$s</string>
     <!-- Travelling in a vehicle, appended after a "Traveling north along %s" style phrase when approaching/at a junction, %1$s is the junction description (see directions_junction_with_ref/directions_junction_with_ref_and_name), example: "Traveling north along the M8 at Junction 2, Robroyston" -->
     <string name="directions_at_junction_inline">at %1$s</string>
-    <!-- Travelling by train, close to a settlement and with a distance since the last station tracked, %1$s is the line name, %2$s is a settlement name, %3$s is a distance, %4$s is a station name, example: "On train and close to Partick, 1.6 km since Westerton". "Since" is the distance travelled after passing that place, not a length of time. -->
-    <string name="directions_on_road_and_settlement_since">On %1$s and close to %2$s, %3$s since %4$s</string>
+    <!-- Travelling by train, close to a settlement and with a distance since the last station tracked, %1$s is the line name, %2$s is a settlement name, %3$s is a distance, %4$s is a station name, example: "On the train, close to Partick, 1.6 km past Westerton". "Past" is the distance travelled since leaving that station. -->
+    <string name="directions_on_road_and_settlement_since">On %1$s, close to %2$s, %3$s past %4$s</string>
     <!-- Travelling in a vehicle, appended after a "Traveling north along %s" style phrase when a discrete settlement (hamlet/village/town) is roughly ahead in the direction of travel, %1$s is the settlement name and %2$s is a distance, example: "Traveling north along the A81 towards Strathblane, 5.0 km away" -->
     <string name="directions_towards_settlement">towards %1$s, %2$s away</string>
     <!-- Travelling in a vehicle, appended after a "Traveling north along %s" style phrase when a discrete settlement (hamlet/village/town) is roughly behind the direction of travel, %1$s is the settlement name and %2$s is a distance, example: "Traveling south along the A81 away from Strathblane, 5.0 km behind you" -->
@@ -520,10 +520,10 @@
     <string name="directions_near_settlement_inline">near %1$s</string>
     <!-- Travelling in a vehicle, appended after a "Traveling north along %s" style phrase when close to a city/large conurbation, where a directional "towards"/"away from" wouldn't be meaningful, %1$s is the settlement name, example: "Traveling north along the A81 close to Glasgow" -->
     <string name="directions_close_to_settlement_inline">close to %1$s</string>
-    <!-- Stands in for the name of a railway line that has no name in the map data (a named line would be e.g. "Argyle Line"). It goes wherever a road name would go: "On %1$s", "Traveling north along %1$s", "On %1$s and close to %2$s, %3$s since %4$s", so the English says "On train". Translate it as the name of the line or track, in the form those templates’ prepositions need (e.g. "the railway line"), not as a word for the vehicle. -->
-    <string name="directions_generic_train">train</string>
+    <!-- Stands in for the name of a railway line that has no name in the map data (a named line would be e.g. "Argyle Line"). It goes wherever a road name would go: "On %1$s", "Traveling north along %1$s", "On %1$s, close to %2$s, %3$s past %4$s", so the English says "On the train". Translate it as the name of the line or track, in the form those templates’ prepositions need (e.g. "the railway line"), not as a word for the vehicle. -->
+    <string name="directions_generic_train">the train</string>
     <!-- The same as directions_generic_train, for an unnamed tramway. It goes where a road name would go ("On %1$s", "Traveling north along %1$s"), so translate it as the tram line or track, not the vehicle. -->
-    <string name="directions_generic_tram">tram</string>
+    <string name="directions_generic_tram">the tram</string>
     <!-- Travelling on foot or by car, bus or train, called out on passing above a named feature: a river or canal crossed by a bridge, a railway line crossed by a bridge, or (riding a train) a road the line is carried over. Pairs with "Passing under %1$s" below, so the two should stay symmetrical - the point is to say which side of the feature the traveller is on. Don't use a verb that only fits driving. %1$s is the feature's name, examples: "Passing over Allander Water", "Passing over the West Highland Line", "Passing over Great Western Road" -->
     <string name="directions_crossing_waterway">Passing over %1$s</string>
     <!-- Travelling on foot or by car or bus, called out on passing above a railway that has no name in the map data, example: "Passing over the railway" -->
@@ -1438,10 +1438,10 @@
     <string name="location_item_move_down">Move down in list</string>
     <!-- Callout text when on a street (1) between two points (2 and 3) e.g. On Royal Road between First Street and 2nd Street-->
     <string name="street_description_between">On %1$s between %2$s and %3$s</string>
-    <!-- Callout text when on a street (1) and heading towards a point (3) but a distance (2) away e.g. On Royal Road, 125m until 32nd Street -->
-    <string name="street_description_until">On %1$s, %2$s until %3$s</string>
-    <!-- Callout text when on a street (1) having come from a point (3) and having travelled a distance (2) e.g. On Royal Road, 125m since 32nd Street. "Since" is the distance travelled after passing that place, not a length of time. -->
-    <string name="street_description_since">On %1$s, %2$s since %3$s</string>
+    <!-- Callout text when on a street (1) and heading towards a point (3) but a distance (2) away e.g. On Royal Road, 125m before 32nd Street -->
+    <string name="street_description_until">On %1$s, %2$s before %3$s</string>
+    <!-- Callout text when on a street (1) having come from a point (3) and having travelled a distance (2) e.g. On Royal Road, 125m past 32nd Street. "Past" is the distance travelled since that place. -->
+    <string name="street_description_since">On %1$s, %2$s past %3$s</string>
     <!-- Callout text when on a street (1) and just before a cross street or point of interest (2) -->
     <string name="street_description_relative_before">On %1$s just before %2$s</string>
     <!-- Callout text when on a street (1) and just after a cross street or point of interest (2) -->
@@ -3236,12 +3236,12 @@ Please continue to report any problems, however small, through “Contact suppor
     </plurals>
     <!-- Relative directions using left/right -->
     <string name="relative_left_right_direction_ahead">Ahead</string>
-    <string name="relative_left_right_direction_ahead_left">Ahead left</string>
-    <string name="relative_left_right_direction_ahead_right">Ahead right</string>
+    <string name="relative_left_right_direction_ahead_left">Ahead to the left</string>
+    <string name="relative_left_right_direction_ahead_right">Ahead to the right</string>
     <string name="relative_left_right_direction_left">Left</string>
     <string name="relative_left_right_direction_right">Right</string>
-    <string name="relative_left_right_direction_behind_left">Behind left</string>
-    <string name="relative_left_right_direction_behind_right">Behind right</string>
+    <string name="relative_left_right_direction_behind_left">Behind to the left</string>
+    <string name="relative_left_right_direction_behind_right">Behind to the right</string>
     <string name="relative_left_right_direction_behind">Behind</string>
     <!-- Content description for the loading spinner shown while data is being fetched -->
     <string name="loading_indicator_content_description">Loading</string>

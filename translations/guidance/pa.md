@@ -219,3 +219,12 @@ Left for a speaker:
 - `osm_services` «ਸੇਵਾ ਖੇਤਰ» → «ਹਾਈਵੇ ਸਰਵਿਸ ਏਰੀਆ»
 - `osm_dock` «ਗੋਦੀ» → «ਜਹਾਜ਼ਾਂ ਦੀ ਗੋਦੀ»
 - `osm_health_food` «ਸਿਹਤਮੰਦ ਭੋਜਨ» → «ਸਿਹਤਮੰਦ ਭੋਜਨ ਦੀ ਦੁਕਾਨ»
+
+**2026-12-29 — blind review of the spoken callouts, no speaker involved.** A reader who saw only the translation wrote down what the callouts mean, and that was compared with the English. The high-confidence faults were changed. All `unconfirmed`.
+- `directions_transit_stop_street_locality_bound` (and 9 like it): «%1$s, %2$s %3$s» → «%1$s, %2$s, %3$s». Heard as: Bus stop: Moor Road, Milngavie, on the north side.
+- `directions_away_from_settlement`: «%1$s ਤੋਂ ਦੂਰ, %2$s ਤੁਹਾਡੇ ਪਿੱਛੇ» → «%1$s ਤੋਂ ਦੂਰ, ਜੋ ਤੁਹਾਡੇ ਤੋਂ %2$s ਪਿੱਛੇ ਹੈ». Heard as: A journey far from Cumbernauld; something unnamed is 1.3 km behind you.
+- `confect_name_joins`: «%1$s, %2$s ਅਤੇ %3$s ਵਿਚਕਾਰ» → «%2$s ਅਤੇ %3$s ਵਿਚਕਾਰ %1$s». Heard as: Footpath, on between New pathway and the towpath: position garbled.
+- `directions_name_goes_left` (and 4 like it): «%1$s, ਖੱਬੇ ਪਾਸੇ ਜਾਂਦੀ ਹੈ» → «%1$s, ਖੱਬੇ ਪਾਸੇ ਨੂੰ». Heard as: A footpath goes left, with a feminine verb, as if something else were going.
+- `directions_along_traveling_n` (and 15 like it): «%1$s 'ਤੇ ਉੱਤਰ ਵੱਲ ਸਫ਼ਰ» → «%1$s 'ਤੇ ਉੱਤਰ ਵੱਲ ਸਫ਼ਰ ਕਰਦੇ ਹੋਏ». Heard as: On the M80 a journey towards the north-east towards Cumbernauld.
+
+Left for code: the app's own words need the oblique before a postposition («ਦਰਵਾਜ਼ਾ ਤੱਕ» → «ਦਰਵਾਜ਼ੇ ਤੱਕ»), with a marker like the Slovenian one (C18).

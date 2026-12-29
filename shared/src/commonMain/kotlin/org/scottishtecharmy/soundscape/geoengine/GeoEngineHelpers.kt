@@ -256,13 +256,13 @@ fun formatDistanceAndDirection(
                     val labelKey = getRelativeLeftRightLabel((heading - userHeading).toInt())
                     headingText = ", " + (localized?.get(labelKey) ?: when (labelKey) {
                         StringKey.RelativeLeftRightDirectionAhead -> "Ahead"
-                        StringKey.RelativeLeftRightDirectionAheadRight -> "Ahead right"
+                        StringKey.RelativeLeftRightDirectionAheadRight -> "Ahead to the right"
                         StringKey.RelativeLeftRightDirectionRight -> "Right"
-                        StringKey.RelativeLeftRightDirectionBehindRight -> "Behind right"
+                        StringKey.RelativeLeftRightDirectionBehindRight -> "Behind to the right"
                         StringKey.RelativeLeftRightDirectionBehind -> "Behind"
-                        StringKey.RelativeLeftRightDirectionBehindLeft -> "Behind left"
+                        StringKey.RelativeLeftRightDirectionBehindLeft -> "Behind to the left"
                         StringKey.RelativeLeftRightDirectionLeft -> "Left"
-                        StringKey.RelativeLeftRightDirectionAheadLeft -> "Ahead left"
+                        StringKey.RelativeLeftRightDirectionAheadLeft -> "Ahead to the left"
                         else -> "Unknown"
                     })
                 }
@@ -717,7 +717,7 @@ private fun travellingReverseGeocodeName(
                 text = localized?.get(
                     StringKey.DirectionsOnRoadAndSettlementSince,
                     spokenRoadName, nearestSettlementName, distanceText, sinceStationName
-                ) ?: "On $spokenRoadName and close to $nearestSettlementName, $distanceText since $sinceStationName",
+                ) ?: "On $spokenRoadName, close to $nearestSettlementName, $distanceText past $sinceStationName",
                 // The station this is measured from is the whole key. The settlement is left out
                 // for the same reason a numbered road's street name is (see roadDedup): at line
                 // speed the nearest one changes almost every location update, so keying on it

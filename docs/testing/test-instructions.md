@@ -160,7 +160,7 @@ particular place around you.
 
 On a **train** it's a little different. The app matches you against the railway network rather
 than the road network, so what you hear is the settlements you pass and how far you've come since
-the last station, e.g. "On train and close to Partick, 1.6 km since Westerton". Railway lines are
+the last station, e.g. "On the train, close to Partick, 1.6 km past Westerton". Railway lines are
 just called "train" for now rather than being named - the line names aren't in our map data yet, so
 there's no need to report that. Trains also don't get compass directions, road junctions or
 landmark callouts.

@@ -190,9 +190,9 @@ class Way : MvtFeature() {
             // monorail and funicular have no one word that reads right across the systems tagged
             // with them, and "train" is at least not wrong for those.
             return if (featureValue == "tram") {
-                strings?.getOrNull(StringKey.DirectionsGenericTram) ?: "tram"
+                strings?.getOrNull(StringKey.DirectionsGenericTram) ?: "the tram"
             } else {
-                strings?.getOrNull(StringKey.DirectionsGenericTrain) ?: "train"
+                strings?.getOrNull(StringKey.DirectionsGenericTrain) ?: "the train"
             }
         }
 

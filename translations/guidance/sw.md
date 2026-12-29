@@ -178,3 +178,11 @@ Left for a speaker: `menu_media_controls` «Vidhibiti vya Sauti» reads as volum
 - `osm_aircraft` «Ndege» → «Ndege ya Kihistoria»
 - `osm_cliff` «Genge» → «Genge la Mwamba»
 - `osm_health_food` «Chakula cha Afya» → «Duka la Vyakula vya Afya»
+
+**2026-12-29 — blind review of the spoken callouts, no speaker involved.** A reader who saw only the translation wrote down what the callouts mean, and that was compared with the English. The high-confidence faults were changed. All `unconfirmed`.
+- `directions_away_from_settlement`: «mbali na %1$s, %2$s nyuma yako» → «ukitoka %1$s, %2$s nyuma yako». Heard as: Far from Cumbernauld, 1.3 km behind you.
+- `confect_name_to_no_access_gate_via` (and 1 like it): «%1$s hadi lango lenye marufuku ya kuingia kupitia %2$s» → «%1$s kupitia %2$s hadi lango lenye marufuku ya kuingia». Heard as: A path to a gate where entering by way of the steps is banned.
+- `directions_name_goes_left` (and 2 like it): «%1$s, inaelekea kushoto» → «%1$s, kuelekea kushoto». Heard as: A path to Main Street; "it" (perhaps the street, or the river) heads left.
+- `street_description_relative_before` (and 1 like it): «Kwenye %1$s kabla kidogo ya %2$s» → «Kwenye %1$s, kidogo kabla ya %2$s». Heard as: On Rupert Street "before a little of" St John's Bridge.
+
+For a speaker, before anything else: clock directions «katika saa 3» can be heard as a time of day, or as the opposite side, because Swahili hours are counted from sunrise (question 6).
