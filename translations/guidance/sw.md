@@ -131,3 +131,21 @@ Left for a speaker: `menu_media_controls` «Vidhibiti vya Sauti» reads as volum
 - `osm_horse_stile` «Njia ya Kuvukia Farasi» → «Kizuizi cha Kuvukia Farasi». Sounds like a horse crossing, which the comment rules out; it is a low barrier that horses step over.
 - `osm_sally_port` «Mlango wa Siri wa Ngome» → «Lango la Ulinzi lenye Milango Miwili». Says 'secret door of a fort', but it is a guarded, controlled entrance to a prison or fortress.
 - `osm_kent_carriage_gap` «Pengo la Kent» → «Nguzo za Kupitisha Magari ya Farasi». 'Gap of Kent' means nothing to a listener; it is a row of posts that lets horse-drawn carriages through.
+
+**2026-12-29 — 20 more map names whose English was vague, no speaker involved.** The English now says what each feature is. `osm_free_flying` has the name of `osm_pitch_free_flying`, the same places. All `unconfirmed`.
+- `osm_surveillance` «Ufuatiliaji» → «Kamera ya Usalama»
+- `osm_handicraft` «Duka la Kazi za Mikono» → «Karakana ya Kazi za Mikono»
+- `osm_range` «Uwanja wa Mazoezi ya Kupiga Risasi» → «Uwanja wa Kijeshi wa Kupiga Risasi»
+- `osm_apartment` «Fleti» → «Fleti ya Likizo»
+- `osm_chalet` «Nyumba ya Mbao ya Likizo» → «Nyumba ya Likizo»
+- `osm_multi` «Matumizi Mchanganyiko» → «Uwanja wa Michezo Mbalimbali»
+- `osm_turntable` «Jukwaa la Kuzungusha» → «Jukwaa la Kugeuzia Treni»
+- `osm_educational_institution` «Taasisi ya Elimu» → «Ofisi ya Taasisi ya Elimu»
+- `osm_free_flying` «Kuruka Bila Injini» → «Eneo la Paragliding»
+- `osm_vacant` «Jengo Lisilokaliwa» → «Duka Lisilotumika»
+- `osm_games` «Duka la Michezo» → «Duka la Michezo ya Mezani»
+- `osm_jeweller` «Duka la Vito» → «Karakana ya Vito»
+- `osm_retail` «Duka la Rejareja» → «Jengo la Maduka»
+- `osm_music` «Duka la Muziki» → «Duka la Kanda na CD»
+- `osm_beacon` «Kiashiria cha Urambazaji» → «Kiashiria cha Meli»
+- `osm_art` «Duka la Sanaa» → «Duka la Kazi za Sanaa»

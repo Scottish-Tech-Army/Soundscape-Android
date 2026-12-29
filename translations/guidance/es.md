@@ -480,3 +480,21 @@ Left for a speaker: `street_description_until` «a 50 metros hasta …»; would 
 - `osm_sailmaker` «Fabricante de velas» → «Fabricante de velas para barcos». «Fabricante de velas» is most naturally heard as a candle maker.
 - `osm_studio` «Estudio» → «Estudio de grabación». «Estudio» alone is commonly a small flat, which the comment rules out.
 - `osm_horse_stile` «Paso para caballos» → «Barrera baja con paso para caballos». «Paso para caballos» sounds like a horse crossing, which the comment rules out, and hides a low barrier to step over.
+
+**2026-12-29 — 20 more map names whose English was vague, no speaker involved.** The English now says what each feature is. `osm_free_flying` has the name of `osm_pitch_free_flying`, the same places. All `unconfirmed`.
+- `osm_surveillance` «Vigilancia» → «Cámara de vigilancia»
+- `osm_handicraft` «Tienda de artesanía» → «Taller de artesanía»
+- `osm_range` «Campo de tiro» → «Campo de tiro militar»
+- `osm_apartment` «Apartamento» → «Apartamento turístico»
+- `osm_chalet` «Chalet» → «Casa de vacaciones»
+- `osm_multi` «Instalación polivalente» → «Polideportivo»
+- `osm_turntable` «Plataforma giratoria» → «Plataforma giratoria ferroviaria»
+- `osm_forestry` «Gestión forestal» → «Oficina forestal»
+- `osm_free_flying` «Vuelo libre» → «Zona de parapente»
+- `osm_terminal` «Terminal» → «Terminal de aeropuerto»
+- `osm_games` «Tienda de juegos» → «Tienda de juegos de mesa»
+- `osm_jeweller` «Joyería» → «Taller de joyería»
+- `osm_retail` «Tienda minorista» → «Edificio de tiendas»
+- `osm_music` «Tienda de música» → «Tienda de discos»
+- `osm_beacon` «Baliza» → «Baliza marítima»
+- `osm_art` «Tienda de arte» → «Tienda de obras de arte»

@@ -29,7 +29,7 @@
     <string name="osm_traffic_cones">Mazugan Tsaron Hanya</string>
     <string name="osm_firepit">Wurin Wuta</string>
     <string name="osm_stone">Dutse</string>
-    <string name="osm_surveillance">Sa Ido</string>
+    <string name="osm_surveillance">Kyamarar Tsaro</string>
     <string name="osm_monitoring_station">Tashar Sa Ido</string>
     <string name="osm_wayside_shrine">Ƙaramin Wurin Ibada a Bakin Hanya</string>
     <string name="osm_wayside_cross">Gicciyen Bakin Hanya</string>
@@ -71,7 +71,7 @@
     <string name="osm_sun_protection">Kantin Rumfunan Kare Rana</string>
     <string name="osm_sculptor">Wurin Sassaƙa</string>
     <string name="osm_metal_construction">Wurin Aikin Ƙarfe</string>
-    <string name="osm_handicraft">Kantin Sana'ar Hannu</string>
+    <string name="osm_handicraft">Wurin Sana'ar Hannu</string>
     <string name="osm_cowshed">Ɗakin Shanu</string>
     <string name="osm_cabin">Ƙaramin Gida</string>
     <string name="osm_barn">Rumbun Ajiya</string>
@@ -94,12 +94,12 @@
     <string name="osm_running">Hanyar Gudu</string>
     <string name="osm_glaziery">Kantin Gilashi</string>
     <string name="osm_garages">Wuraren Ajiye Motoci</string>
-    <string name="osm_retail">Kantin Sayar da Kayayyaki</string>
+    <string name="osm_retail">Ginin Shaguna</string>
     <string name="osm_hotel">Otal</string>
     <string name="osm_camp_site">Sansani</string>
     <string name="osm_rugby_league">Filin Wasan Rugby</string>
     <string name="osm_roller_skating">Wurin Skating</string>
-    <string name="osm_multi">Amfani Iri-iri</string>
+    <string name="osm_multi">Wurin Wasanni Iri-iri</string>
     <string name="osm_ice_hockey">Wasan Hockey na Ƙanƙara</string>
     <string name="osm_hapkido">Hapkido</string>
     <string name="osm_croquet">Wasan Croquet</string>
@@ -114,7 +114,7 @@
     <string name="osm_funeral_directors">Gidan Jana'iza</string>
     <string name="osm_dry_cleaning">Wurin Busasshen Wanki</string>
     <string name="osm_copyshop">Kantin Kwafi</string>
-    <string name="osm_chalet">Gidan Katako na Hutu</string>
+    <string name="osm_chalet">Gidan Hutu</string>
     <string name="osm_apartment">Gidan Haya na Masu Hutu</string>
     <string name="osm_water_ski">Wasan Skiing na Ruwa</string>
     <string name="osm_water_polo">Wasan Polo na Ruwa</string>
@@ -469,7 +469,7 @@
     <string name="osm_it">Hidimomin Fasahar Sadarwa</string>
     <string name="osm_foundation">Gidauniyar Agaji</string>
     <string name="osm_employment_agency">Hukumar Neman Aikin Yi</string>
-    <string name="osm_educational_institution">Cibiyar Ilimi</string>
+    <string name="osm_educational_institution">Ofishin Cibiyar Ilimi</string>
     <string name="osm_adoption_agency">Hukumar Riƙon Ɗa</string>
     <string name="osm_miniature_golf">Ƙaramin Wasan Golf</string>
     <string name="osm_building">Gini</string>
@@ -481,7 +481,7 @@
     <string name="osm_plumber">Mai Gyaran Famfo</string>
     <string name="osm_plasterer">Mai Shafa Filasta</string>
     <string name="osm_painter">Mai Fenti</string>
-    <string name="osm_jeweller">Shagon Kayan Ado</string>
+    <string name="osm_jeweller">Wurin Ƙera Kayan Ado</string>
     <string name="osm_floorer">Mai Yin Daɓe</string>
     <string name="osm_distillery">Masana'antar Barasa</string>
     <string name="osm_carpet_layer">Mai Shimfiɗa Kafet</string>
@@ -520,11 +520,11 @@
     <string name="osm_bandy">Wasan Bandy</string>
     <string name="osm_australian_football">Ƙwallon Ƙafa ta Ostiraliya</string>
     <string name="osm_9pin">Wasan Bowling Mai Sandunan Tara</string>
-    <string name="osm_vacant">Gini Wofi</string>
+    <string name="osm_vacant">Shagon da Ba Kowa</string>
     <string name="osm_lottery">Shagon Tikitin Caca</string>
     <string name="osm_trophy">Shagon Kofuna</string>
     <string name="osm_music">Shagon Faifan Waƙa</string>
-    <string name="osm_games">Shagon Wasanni</string>
+    <string name="osm_games">Shagon Wasannin Allo da Kati</string>
     <string name="osm_tyres">Shagon Taya</string>
     <string name="osm_sports">Shagon Kayan Wasanni</string>
     <string name="osm_outdoor">Shagon Kayan Yawon Daji</string>
@@ -800,7 +800,7 @@ Da fatan za a ci gaba da ba da rahoton duk wata matsala, ko da ƙarama ce, ta ha
     <string name="osm_access_point">Alamar Wurin Kiran Agaji</string>
     <string name="osm_life_ring">Zoben Ceto</string>
     <string name="osm_generic_info">Bayani na Gaba Ɗaya</string>
-    <string name="osm_turntable">Faifan Juyawa</string>
+    <string name="osm_turntable">Dandamalin Juya Jirgin Ƙasa</string>
     <string name="osm_survey_point">Wurin Aunawa</string>
     <string name="osm_snow_net">Ragar Kula da Dusar Ƙanƙara</string>
     <string name="osm_silo">Rumbun Hatsi</string>
@@ -841,7 +841,7 @@ Da fatan za a ci gaba da ba da rahoton duk wata matsala, ko da ƙarama ce, ta ha
     <string name="osm_video_games">Shagon Wasannin Bidiyo</string>
     <string name="osm_model">Shagon Ƙananan Kwaikwayo</string>
     <string name="osm_frame">Shagon Firam</string>
-    <string name="osm_art">Shagon Fasaha</string>
+    <string name="osm_art">Shagon Zane-zane</string>
     <string name="osm_car_parts">Shagon Kayan Mota</string>
     <string name="osm_radiotechnics">Shagon Kayan Rediyo</string>
     <string name="osm_bed">Shagon Gadaje</string>
@@ -882,7 +882,7 @@ Da fatan za a ci gaba da ba da rahoton duk wata matsala, ko da ƙarama ce, ta ha
     <string name="osm_swingerclub">Kulob na Musamman ga Manya</string>
     <string name="osm_doctors">Asibitin Likitoci</string>
     <string name="osm_driving_school">Makarantar Koyon Tuƙi</string>
-    <string name="osm_free_flying">Wurin Shawagi a Sama</string>
+    <string name="osm_free_flying">Wurin Paragliding</string>
     <string name="osm_religion">Ƙungiyar Addini</string>
     <string name="osm_kiosk">Kanti Ƙarami</string>
     <string name="osm_residential">Unguwar Zama</string>
@@ -960,7 +960,7 @@ Da fatan za a ci gaba da ba da rahoton duk wata matsala, ko da ƙarama ce, ta ha
     <string name="osm_peak">Kolin Dutse</string>
     <string name="osm_storage_tank">Tankin Ajiya</string>
     <string name="osm_lighthouse">Hasumiyar Fitila</string>
-    <string name="osm_beacon">Alamar Sigina</string>
+    <string name="osm_beacon">Alamar Jiragen Ruwa</string>
     <string name="osm_port">Tashar Jiragen Ruwa</string>
     <string name="osm_archaeological_site">Wurin Binciken Kayan Tarihi</string>
     <string name="osm_train_station">Tashar Jirgin Ƙasa</string>
@@ -1337,7 +1337,7 @@ Da fatan za a ci gaba da ba da rahoton duk wata matsala, ko da ƙarama ce, ta ha
     <string name="osm_road_works">Aikin Gyaran Hanya</string>
     <string name="osm_lock_gate">Ƙofar Kulle-kullen Ruwa</string>
     <string name="osm_sinkhole">Ramin Ƙasa</string>
-    <string name="osm_range">Filin Harbi</string>
+    <string name="osm_range">Filin Harbin Soja</string>
     <string name="osm_ambulance_station">Ofishin Motar Asibiti</string>
     <string name="osm_spikes">Ƙayoyin Ƙarfe</string>
     <string name="osm_generic_hazard">Haɗari Na Gaba Ɗaya</string>

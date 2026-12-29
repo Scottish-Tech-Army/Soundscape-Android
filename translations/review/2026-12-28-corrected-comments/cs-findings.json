@@ -107,7 +107,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Hudebniny\" is a shop for sheet music and instruments; this one sells records and CDs.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_snow_net",
@@ -127,7 +127,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Sledovací systém\" sounds like a tracking system; this is a CCTV camera.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_signal",
@@ -147,7 +147,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Altán\" is a garden gazebo; this is any roof on posts, such as a petrol station canopy.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_transit",
@@ -167,7 +167,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Točna\" alone is commonly a turning place for buses, so the railway needs naming.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_handicraft",
@@ -177,7 +177,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Obchod s ručními pracemi\" is a shop, usually for needlework; this is a workshop where things are made by hand.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_craft",
@@ -197,7 +197,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Byt\" is an ordinary private flat; a flat rented to holidaymakers is \"apartmán\".",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_cheese",
@@ -247,7 +247,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Volné prostory\" sounds like open space or premises to let; this is an empty, closed shop.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_transportation",
@@ -287,7 +287,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Bezmotorové létání\" is normally gliding in sailplanes, not paragliders and hang gliders.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_pumping_station",
@@ -337,7 +337,7 @@
     "severity": "medium",
     "category": "terminology",
     "reason": "Same name as the sport shooting range (osm_pitch_shooting); a listener needs to know this one is military.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_climbing_adventure",
@@ -347,7 +347,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Lezecký park\" suggests a climbing area; a park with rope walks between trees is \"lanový park\".",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_insulation",
@@ -427,7 +427,7 @@
     "severity": "low",
     "category": "meaning",
     "reason": "\"Víceúčelové zařízení\" (multi-purpose facility or device) does not say that it is for sports.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_attraction",

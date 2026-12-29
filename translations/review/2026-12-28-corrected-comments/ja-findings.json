@@ -137,7 +137,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "The loanword for pavilion suggests an exhibition hall; the feature is just a roof on posts.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_raceway",
@@ -187,7 +187,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Means a generic swivelling platform, as on a crane; the railway turntable has its own word.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_snow_net",
@@ -237,7 +237,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "On its own it usually suggests a bus or railway terminal, not an airport building.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_water_tap",
@@ -257,7 +257,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Says only \"surveillance\", an activity, not the camera that is there.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_block",
@@ -287,7 +287,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "An unfamiliar loanword that is easily misheard; the everyday word for a rented holiday cottage is clear.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_football",
@@ -357,7 +357,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Reads as a school or college itself, which the comment rules out; it is the organisation's office.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_energy",
@@ -397,7 +397,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Names the forestry industry, not the office that is there.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_free_flying",
@@ -407,7 +407,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Says \"unpowered flight\", which doesn't name a place; use the same words as osm_pitch_free_flying.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_water_works",
@@ -527,7 +527,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Identical to the sport shooting range (osm_shooting), but this one is a military firing range.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_building_entrance",
@@ -567,7 +567,7 @@
     "severity": "low",
     "category": "terminology",
     "reason": "Says a multi-purpose facility, with nothing to show that it is for sport.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_equestrian",

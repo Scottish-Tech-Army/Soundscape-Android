@@ -343,7 +343,7 @@
     <string name="osm_merging_lane">Liittymiskaista</string>
     <string name="osm_office_building">Toimistorakennus</string>
     <string name="osm_school_building">Koulurakennus</string>
-    <string name="osm_covered_pavilion">Katettu paviljonki</string>
+    <string name="osm_covered_pavilion">Katos</string>
     <string name="osm_convenience_store">Lähikauppa</string>
     <string name="osm_building_entrance">Rakennuksen sisäänkäynti</string>
     <string name="osm_assembly_point">Kokoontumispiste</string>
@@ -645,7 +645,7 @@ Ilmoita meille jatkossakin kaikista ongelmista, olivatpa ne kuinka pieniä tahan
     <string name="osm_access_point">Hätäpaikannuspiste</string>
     <string name="osm_life_ring">Pelastusrengas</string>
     <string name="osm_generic_info">Yleinen tieto</string>
-    <string name="osm_turntable">Kääntöpöytä</string>
+    <string name="osm_turntable">Veturin kääntöpöytä</string>
     <string name="osm_survey_point">Maanmittauspiste</string>
     <string name="osm_snow_net">Lumiverkko</string>
     <string name="osm_silo">Siilo</string>
@@ -663,7 +663,7 @@ Ilmoita meille jatkossakin kaikista ongelmista, olivatpa ne kuinka pieniä tahan
     <string name="osm_water_tank">Vesisäiliö</string>
     <string name="osm_sty">Sikala</string>
     <string name="osm_navigationaid">Lentosuunnistuslaite</string>
-    <string name="osm_terminal">Terminaali</string>
+    <string name="osm_terminal">Lentoterminaali</string>
     <string name="osm_water_tap">Vesihana</string>
     <string name="osm_water_well">Kaivo</string>
     <string name="osm_petroleum_well">Öljykaivo</string>
@@ -681,7 +681,7 @@ Ilmoita meille jatkossakin kaikista ongelmista, olivatpa ne kuinka pieniä tahan
     <string name="osm_traffic_cones">Liikennekartiot</string>
     <string name="osm_firepit">Nuotiopaikka</string>
     <string name="osm_stone">Kivi</string>
-    <string name="osm_surveillance">Valvonta</string>
+    <string name="osm_surveillance">Valvontakamera</string>
     <string name="osm_monitoring_station">Valvontasema</string>
     <string name="osm_wayside_shrine">Tienvarsipyhäkkö</string>
     <string name="osm_wayside_cross">Tienvarsiristi</string>
@@ -723,7 +723,7 @@ Ilmoita meille jatkossakin kaikista ongelmista, olivatpa ne kuinka pieniä tahan
     <string name="osm_sun_protection">Markiisiliike</string>
     <string name="osm_sculptor">Kuvanveistäjän ateljee</string>
     <string name="osm_metal_construction">Metalliverstas</string>
-    <string name="osm_handicraft">Käsityökauppa</string>
+    <string name="osm_handicraft">Käsityöpaja</string>
     <string name="osm_cowshed">Navetta</string>
     <string name="osm_cabin">Mökki</string>
     <string name="osm_barn">Lato</string>
@@ -746,12 +746,12 @@ Ilmoita meille jatkossakin kaikista ongelmista, olivatpa ne kuinka pieniä tahan
     <string name="osm_running">Juoksurata</string>
     <string name="osm_glaziery">Lasiliike</string>
     <string name="osm_garages">Autotallit</string>
-    <string name="osm_retail">Vähittäiskauppa</string>
+    <string name="osm_retail">Myymälärakennus</string>
     <string name="osm_hotel">Hotelli</string>
     <string name="osm_camp_site">Leirintäalue</string>
     <string name="osm_rugby_league">Rugbyn kenttä</string>
     <string name="osm_roller_skating">Rullaluistelu</string>
-    <string name="osm_multi">Monikäyttöinen</string>
+    <string name="osm_multi">Monen lajin liikuntapaikka</string>
     <string name="osm_ice_hockey">Jääkiekko</string>
     <string name="osm_hapkido">Hapkido</string>
     <string name="osm_croquet">Kroketti</string>
@@ -766,8 +766,8 @@ Ilmoita meille jatkossakin kaikista ongelmista, olivatpa ne kuinka pieniä tahan
     <string name="osm_funeral_directors">Hautaustoimisto</string>
     <string name="osm_dry_cleaning">Kuivapesula</string>
     <string name="osm_copyshop">Kopiopalvelu</string>
-    <string name="osm_chalet">Huvila</string>
-    <string name="osm_apartment">Asunto</string>
+    <string name="osm_chalet">Lomamökki</string>
+    <string name="osm_apartment">Loma-asunto</string>
     <string name="osm_water_ski">Vesihiihto</string>
     <string name="osm_water_polo">Vesipallo</string>
     <string name="osm_table_soccer">Pöytäjalkapallo</string>
@@ -942,7 +942,7 @@ Ilmoita meille jatkossakin kaikista ongelmista, olivatpa ne kuinka pieniä tahan
     <string name="osm_it">IT-palvelut</string>
     <string name="osm_foundation">Hyväntekeväisyyssäätiö</string>
     <string name="osm_employment_agency">Rekrytointitoimisto</string>
-    <string name="osm_educational_institution">Koulutusorganisaatio</string>
+    <string name="osm_educational_institution">Koulutusorganisaation toimisto</string>
     <string name="osm_adoption_agency">Adoptiotoimisto</string>
     <string name="osm_miniature_golf">Minigolf</string>
     <string name="osm_building">Rakennus</string>
@@ -954,7 +954,7 @@ Ilmoita meille jatkossakin kaikista ongelmista, olivatpa ne kuinka pieniä tahan
     <string name="osm_plumber">Putkimies</string>
     <string name="osm_plasterer">Rappaaja</string>
     <string name="osm_painter">Maalari</string>
-    <string name="osm_jeweller">Koruliike</string>
+    <string name="osm_jeweller">Kultaseppä</string>
     <string name="osm_floorer">Lattianasentaja</string>
     <string name="osm_distillery">Tislaamo</string>
     <string name="osm_carpet_layer">Mattoasentaja</string>
@@ -993,11 +993,11 @@ Ilmoita meille jatkossakin kaikista ongelmista, olivatpa ne kuinka pieniä tahan
     <string name="osm_bandy">Jääpallo</string>
     <string name="osm_australian_football">Australialainen jalkapallo</string>
     <string name="osm_9pin">9-pin-keilaus</string>
-    <string name="osm_vacant">Tyhjä tila</string>
+    <string name="osm_vacant">Tyhjä liiketila</string>
     <string name="osm_lottery">Lottokauppa</string>
     <string name="osm_trophy">Palkintokauppa</string>
-    <string name="osm_music">Musiikkikauppa</string>
-    <string name="osm_games">Pelikauppa</string>
+    <string name="osm_music">Levykauppa</string>
+    <string name="osm_games">Lautapelikauppa</string>
     <string name="osm_tyres">Rengasliike</string>
     <string name="osm_sports">Urheiluliike</string>
     <string name="osm_outdoor">Ulkoilukauppa</string>
@@ -1098,7 +1098,7 @@ Ilmoita meille jatkossakin kaikista ongelmista, olivatpa ne kuinka pieniä tahan
     <string name="osm_tax_advisor">Veroneuvoja</string>
     <string name="osm_private_investigator">Yksityisetsivä</string>
     <string name="osm_government">Julkinen virasto</string>
-    <string name="osm_forestry">Metsätalous</string>
+    <string name="osm_forestry">Metsätaloustoimisto</string>
     <string name="osm_estate_agent">Kiinteistönvälittäjä</string>
     <string name="osm_spring">Lähde</string>
     <string name="osm_golf_course">Golfkenttä</string>
@@ -1119,7 +1119,7 @@ Ilmoita meille jatkossakin kaikista ongelmista, olivatpa ne kuinka pieniä tahan
     <string name="osm_swingerclub">Swinger-klubi</string>
     <string name="osm_doctors">Lääkärivastaanotto</string>
     <string name="osm_driving_school">Ajokoulu</string>
-    <string name="osm_free_flying">Vapaalento</string>
+    <string name="osm_free_flying">Varjoliitopaikka</string>
     <string name="osm_religion">Uskonnollinen järjestö</string>
     <string name="osm_kiosk">Kioski</string>
     <string name="osm_residential">Asuinalue</string>
@@ -1319,7 +1319,7 @@ Ilmoita meille jatkossakin kaikista ongelmista, olivatpa ne kuinka pieniä tahan
     <string name="osm_road_works">Tietyöt</string>
     <string name="osm_lock_gate">Sulkuportti</string>
     <string name="osm_sinkhole">Maanvajoama</string>
-    <string name="osm_range">Ampumarata</string>
+    <string name="osm_range">Armeijan ampuma-alue</string>
     <string name="osm_ambulance_station">Ambulanssiasema</string>
     <string name="osm_spikes">Piikkimatto</string>
     <string name="osm_generic_hazard">Yleinen vaara</string>

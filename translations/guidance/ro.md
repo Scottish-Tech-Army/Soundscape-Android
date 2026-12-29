@@ -124,3 +124,24 @@ Left for a speaker:
 **2026-12-29 — serious faults from the review against the corrected English comments, no speaker involved.** All `unconfirmed`.
 - `osm_sally_port` «Poartă de ieșire» → «Poartă securizată». «Poartă de ieșire» means exit gate; this is a secure, controlled entrance.
 - `osm_horse_stile` «Trecere pentru cai» → «Pârleaz pentru cai». «Trecere pentru cai» sounds like a road crossing, which the comment rules out; it is a low barrier to step over.
+
+**2026-12-29 — 20 more map names whose English was vague, no speaker involved.** The English now says what each feature is. `osm_free_flying` has the name of `osm_pitch_free_flying`, the same places. All `unconfirmed`.
+- `osm_surveillance` «Supraveghere» → «Cameră de supraveghere»
+- `osm_handicraft` «Magazin de artizanat» → «Atelier de artizanat»
+- `osm_range` «Poligon de tragere» → «Poligon de tragere militar»
+- `osm_apartment` «Apartament» → «Apartament de vacanță»
+- `osm_chalet` «Cabană» → «Casă de vacanță»
+- `osm_covered_pavilion` «Pavilion acoperit» → «Copertină»
+- `osm_multi` «Spațiu multifuncțional» → «Bază sportivă multifuncțională»
+- `osm_turntable` «Placă turnantă» → «Placă turnantă feroviară»
+- `osm_forestry` «Silvicultură» → «Ocol silvic»
+- `osm_climbing_adventure` «Aventură de escaladă» → «Parc de aventură»
+- `osm_educational_institution` «Instituție de învățământ» → «Biroul unei organizații educaționale»
+- `osm_free_flying` «Zbor liber» → «Zonă de parapantă»
+- `osm_vacant` «Spațiu liber» → «Spațiu comercial gol»
+- `osm_terminal` «Terminal» → «Terminal de aeroport»
+- `osm_games` «Magazin de jocuri» → «Magazin de jocuri de societate»
+- `osm_jeweller` «Bijuterie» → «Atelier de bijuterii»
+- `osm_retail` «Magazin cu amănuntul» → «Clădire cu magazine»
+- `osm_music` «Magazin de muzică» → «Magazin de discuri»
+- `osm_art` «Magazin de artă» → «Magazin de opere de artă»

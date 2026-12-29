@@ -167,7 +167,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«정자» is a traditional garden pavilion; this is any open-sided roof, such as a petrol station or market canopy.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_path",
@@ -207,7 +207,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«회전대» is any rotating stand; nothing says it turns locomotives.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_mast",
@@ -237,7 +237,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "On its own «터미널» is normally understood as a bus terminal; this is an airport terminal building.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_water_tap",
@@ -287,7 +287,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Says a shop selling handmade goods; the feature is a workshop where they are made.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_hunting_stand",
@@ -307,7 +307,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«소매점» is a single retail shop; this is a building that contains shops.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_chalet",
@@ -317,7 +317,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«샬레» is best known as a Petri dish and doesn't say that this is a rented holiday cottage.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_apartment",
@@ -327,7 +327,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«아파트 세대» means a household unit in a block of flats; this is a flat that holidaymakers rent.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_model_aerodrome",
@@ -387,7 +387,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Sounds like the school itself, which the comment rules out; it is the organisation's office.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_jeweller",
@@ -397,7 +397,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«보석상» is a jewellery shop, the same as osm_jewelry; this is a workshop that makes and repairs jewellery.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_internet_cafe",
@@ -417,7 +417,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "A transliteration that suggests rock climbing; it is a park with rope walks and wires between trees or poles.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_vacant",
@@ -427,7 +427,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Says a vacant building; the feature is a single empty shop.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_energy",
@@ -467,7 +467,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«임업» is the forestry industry, not a place; the feature is a forestry office.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_airfield",
@@ -577,7 +577,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Same name as the sport shooting ranges osm_shooting and osm_pitch_shooting; this is a military firing range.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_entrance_named_with_destination",

@@ -152,3 +152,21 @@ Left for a speaker:
 - `osm_horse_stile` «குதிரை கடவை» → «குதிரை தாண்டும் தடுப்பு». Says 'horse crossing', which the comment rules out; it is a low barrier that horses step over.
 - `osm_climbing_adventure` «சாகச மலையேற்றம்» → «கயிறு சாகசப் பூங்கா». Says 'adventure mountaineering'; it is a park with rope walks and wires between trees.
 - `osm_garage` «வாகன கராஜ்» → «வாகன நிறுத்தக் கொட்டகை». The loanword «கராஜ்» is commonly heard as a repair workshop, which the comment rules out; the suggestion is the singular of osm_garages.
+
+**2026-12-29 — 20 more map names whose English was vague, no speaker involved.** The English now says what each feature is. `osm_free_flying` has the name of `osm_pitch_free_flying`, the same places. All `unconfirmed`.
+- `osm_surveillance` «கண்காணிப்பு» → «கண்காணிப்பு கேமரா»
+- `osm_handicraft` «கைவினைப் பொருட்கள் கடை» → «கைவினைப் பட்டறை»
+- `osm_range` «சுடுகளப் பயிற்சி மைதானம்» → «ராணுவ சுடுதளம்»
+- `osm_apartment` «அடுக்குமாடிக் குடியிருப்பு» → «விடுமுறை அடுக்குமாடி வீடு»
+- `osm_chalet` «மலைவீடு» → «விடுமுறை இல்லம்»
+- `osm_covered_pavilion` «மூடிய பந்தல்» → «கூரைப் பந்தல்»
+- `osm_multi` «பல்பயன்பாடு» → «பல்நோக்கு விளையாட்டு இடம்»
+- `osm_turntable` «சுழல் தளம்» → «ரயில் சுழல் மேடை»
+- `osm_forestry` «வனத்துறை» → «வனத்துறை அலுவலகம்»
+- `osm_educational_institution` «கல்வி நிறுவனம்» → «கல்வி நிறுவன அலுவலகம்»
+- `osm_free_flying` «சுதந்திர பறத்தல்» → «பாராகிளைடிங் தளம்»
+- `osm_vacant` «காலி இடம்» → «காலிக் கடை»
+- `osm_terminal` «முனையம்» → «விமான நிலைய முனையம்»
+- `osm_jeweller` «நகைக் கடை» → «நகைப் பட்டறை»
+- `osm_retail` «சில்லறை விற்பனை கடை» → «கடைகள் உள்ள கட்டிடம்»
+- `osm_beacon` «சமிக்ஞை விளக்கு» → «கப்பல் வழிகாட்டி விளக்கு»

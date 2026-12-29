@@ -107,7 +107,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Rotating platform\" suggests a passenger platform; it is a rotating piece of track for locomotives.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_mast",
@@ -167,7 +167,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Says only \"supervision\", which doesn't name anything; it is a CCTV camera.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_monitoring_station",
@@ -307,7 +307,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Says a single retail shop; it is a building that contains shops.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_chalet",
@@ -317,7 +317,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Says \"mountain\" holiday house, but the tag is any rented holiday cottage, wherever it is.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_model_aerodrome",
@@ -427,7 +427,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"The adventure of ascent\" doesn't name a place; it is a rope-walk adventure park.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_pitch_climbing",
@@ -467,7 +467,7 @@
     "severity": "low",
     "category": "tone",
     "reason": "Says vacant property of any kind; it is an empty shop.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_energy",
@@ -547,7 +547,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "جنگلبانی is the activity of forestry; the feature is an office.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_insulation",
@@ -567,7 +567,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Free flight area\" is a word-for-word copy that isn't understood; osm_pitch_free_flying already names the same thing clearly.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_airfield",

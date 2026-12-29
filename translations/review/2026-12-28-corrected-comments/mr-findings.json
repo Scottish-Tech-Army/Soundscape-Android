@@ -257,7 +257,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Rotating platform' can be heard as a station platform; it is a turning piece of track for locomotives.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_signal",
@@ -277,7 +277,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "The abstract word 'surveillance' doesn't tell a listener that this is a camera.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_substation",
@@ -317,7 +317,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "It is a building that contains shops, not one retail shop, and किरकोळ alone also means 'minor'.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_camp_site",
@@ -337,7 +337,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Multi-purpose' alone is an adjective and doesn't say that it is a sports ground.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_chalet",
@@ -347,7 +347,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Says 'hill residence'; it is a holiday cottage that people rent, anywhere.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_model_aerodrome",
@@ -437,7 +437,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Free flight' is a word-for-word copy that isn't understood; it is a paragliding launch or landing place, as in osm_pitch_free_flying.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_attraction",
@@ -557,7 +557,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "नेमबाजी is sport shooting, nearly the same name as osm_pitch_shooting; this is a military firing range.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_training_area",
@@ -597,7 +597,7 @@
     "severity": "low",
     "category": "meaning",
     "reason": "It is an empty shop; 'vacant property' sounds like land or a house.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_sport",

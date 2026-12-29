@@ -142,3 +142,22 @@ Left for a speaker: `osm_dock` «Δεξαμενή» is also a tank («Προβλ
 - `stationary_on_way` «Χωρίς κίνηση στην %1$s» → «Στέκεστε στην %1$s». «Χωρίς κίνηση» is the everyday phrase for "no traffic", so it describes the road, not the user standing still.
 - `osm_covered_pavilion` «Σκεπαστό περίπτερο» → «Σκεπαστός χώρος». «Περίπτερο» is heard as a street kiosk that sells things; this is only a roof on posts.
 - `osm_games` «Κατάστημα επιτραπέζιων και βιντεοπαιχνιδιών» → «Κατάστημα επιτραπέζιων παιχνιδιών». Adds video games, which the comment rules out and which have their own name.
+
+**2026-12-29 — 20 more map names whose English was vague, no speaker involved.** The English now says what each feature is. `osm_free_flying` has the name of `osm_pitch_free_flying`, the same places. All `unconfirmed`.
+- `osm_surveillance` «Σύστημα επιτήρησης» → «Κάμερα παρακολούθησης»
+- `osm_handicraft` «Κατάστημα χειροτεχνίας» → «Εργαστήριο χειροτεχνίας»
+- `osm_range` «Πεδίο βολής» → «Στρατιωτικό πεδίο βολής»
+- `osm_apartment` «Διαμέρισμα» → «Διαμέρισμα διακοπών»
+- `osm_chalet` «Σαλέ» → «Εξοχικό σπίτι»
+- `osm_multi` «Πολυχρηστική εγκατάσταση» → «Χώρος πολλαπλών αθλημάτων»
+- `osm_turntable` «Περιστρεφόμενη πλατφόρμα» → «Περιστροφική πλατφόρμα τρένων»
+- `osm_forestry` «Δασοπονία» → «Δασαρχείο»
+- `osm_climbing_adventure` «Πάρκο αναρρίχησης» → «Πάρκο περιπέτειας»
+- `osm_educational_institution` «Εκπαιδευτικό ίδρυμα» → «Γραφείο εκπαιδευτικού οργανισμού»
+- `osm_free_flying` «Ελεύθερη πτήση» → «Χώρος παραπέντε»
+- `osm_vacant` «Κενό ακίνητο» → «Κενό κατάστημα»
+- `osm_terminal` «Τερματικός σταθμός» → «Τερματικός σταθμός αεροδρομίου»
+- `osm_jeweller` «Κοσμηματοπωλείο» → «Εργαστήριο κοσμημάτων»
+- `osm_retail` «Κατάστημα λιανικής» → «Κτίριο καταστημάτων»
+- `osm_music` «Μουσικό κατάστημα» → «Δισκοπωλείο»
+- `osm_art` «Κατάστημα τέχνης» → «Κατάστημα έργων τέχνης»

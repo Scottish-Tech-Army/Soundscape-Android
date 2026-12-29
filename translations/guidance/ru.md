@@ -166,3 +166,22 @@ Held for a speaker, because the wording is Yurt Page's: `directions_traveling_*`
 **2026-12-29 — serious faults from the review against the corrected English comments, no speaker involved.** All `unconfirmed`.
 - `osm_art` «Художественный магазин» → «Магазин произведений искусства». «Художественный магазин» is understood as a shop for artists' materials, not one that sells works of art.
 - `osm_marina` «Марина» → «Яхтенная стоянка». Heard alone, «Марина» is a woman's first name; few listeners would take it as a yacht harbour.
+
+**2026-12-29 — 20 more map names whose English was vague, no speaker involved.** The English now says what each feature is. `osm_free_flying` has the name of `osm_pitch_free_flying`, the same places. All `unconfirmed`.
+- `osm_surveillance` «Система наблюдения» → «Камера видеонаблюдения»
+- `osm_handicraft` «Магазин изделий ручной работы» → «Ремесленная мастерская»
+- `osm_range` «Стрельбище» → «Военное стрельбище»
+- `osm_apartment` «Квартира» → «Апартаменты для отдыха»
+- `osm_chalet` «Шале» → «Коттедж для отдыха»
+- `osm_covered_pavilion` «Крытый павильон» → «Навес на опорах»
+- `osm_multi` «Многофункциональная площадка» → «Многофункциональная спортивная площадка»
+- `osm_turntable` «Поворотная платформа» → «Железнодорожный поворотный круг»
+- `osm_forestry` «Лесное хозяйство» → «Лесничество»
+- `osm_educational_institution` «Учебное заведение» → «Офис образовательной организации»
+- `osm_free_flying` «Безмоторный полёт» → «Площадка для парапланеризма»
+- `osm_vacant` «Пустующее помещение» → «Пустующий магазин»
+- `osm_terminal` «Терминал» → «Терминал аэропорта»
+- `osm_games` «Магазин игр» → «Магазин настольных игр»
+- `osm_jeweller` «Ювелирный магазин» → «Ювелирная мастерская»
+- `osm_retail` «Розничный магазин» → «Торговое здание»
+- `osm_music` «Музыкальный магазин» → «Магазин музыкальных записей»

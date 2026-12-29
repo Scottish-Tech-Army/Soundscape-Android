@@ -159,3 +159,20 @@ Left for a speaker: `sleep_wake_up_now` «Aktivér nu» (Microsoft's, "activate 
 **2026-12-29 — serious faults from the review against the corrected English comments, no speaker involved.** All `unconfirmed`.
 - `osm_pitch_cycling` «Cykelbane» → «Cykelløbsbane». "Cykelbane" is the Danish term for a painted cycle lane on a road, not a track for racing or training.
 - `osm_transformer_tower` «Transformatormast» → «Transformatortårn». "Mast" is a pole or pylon, but this is a small tall building housing a transformer.
+
+**2026-12-29 — 20 more map names whose English was vague, no speaker involved.** The English now says what each feature is. `osm_free_flying` has the name of `osm_pitch_free_flying`, the same places. All `unconfirmed`.
+- `osm_surveillance` «Overvågning» → «Overvågningskamera»
+- `osm_handicraft` «Kunsthåndværksbutik» → «Kunsthåndværksværksted»
+- `osm_range` «Skydebane» → «Militært skydeterræn»
+- `osm_apartment` «Lejlighed» → «Ferielejlighed»
+- `osm_chalet` «Chalet» → «Feriehus»
+- `osm_covered_pavilion` «Overdækket pavillon» → «Overdækning»
+- `osm_turntable` «Drejeskive» → «Jernbanedrejeskive»
+- `osm_forestry` «Skovbrug» → «Skovbrugskontor»
+- `osm_educational_institution` «Uddannelsesinstitution» → «Kontor for uddannelsesorganisation»
+- `osm_free_flying` «Fri flyvning» → «Paraglidingområde»
+- `osm_vacant` «Tom ejendom» → «Tom butik»
+- `osm_terminal` «Terminal» → «Lufthavnsterminal»
+- `osm_games` «Spilbutik» → «Brætspilsbutik»
+- `osm_retail` «Detailhandel» → «Butiksbygning»
+- `osm_music` «Musikforretning» → «Pladebutik»

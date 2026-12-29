@@ -127,3 +127,23 @@ Left for a speaker:
 - `osm_educational_institution` «تعلیمی ادارہ» → «تعلیمی تنظیم کا دفتر». تعلیمی ادارہ is the everyday term for a school or college, which the comment rules out; it is an organisation's office.
 - `osm_wreck` «جہاز کا ملبہ» → «بحری جہاز کا ملبہ». جہاز کا ملبہ is commonly heard as the wreckage of an aeroplane; this is a shipwreck.
 - `osm_shelter` «پناہ گاہ» → «سائبان». پناہ گاہ is a refuge or homeless shelter, which the comment rules out; it is a roof against the weather.
+
+**2026-12-29 — 20 more map names whose English was vague, no speaker involved.** The English now says what each feature is. `osm_free_flying` has the name of `osm_pitch_free_flying`, the same places. All `unconfirmed`.
+- `osm_surveillance` «نگرانی» → «نگرانی کا کیمرہ»
+- `osm_handicraft` «دستکاری کی دکان» → «دستکاری کی ورکشاپ»
+- `osm_range` «فائرنگ رینج» → «فوجی فائرنگ رینج»
+- `osm_apartment` «اپارٹمنٹ» → «تعطیلاتی اپارٹمنٹ»
+- `osm_chalet` «پہاڑی تعطیلاتی گھر» → «تعطیلاتی کاٹیج»
+- `osm_multi` «کثیر المقاصد» → «کثیر المقاصد کھیلوں کا مقام»
+- `osm_turntable` «گھومنے والا پلیٹ فارم» → «انجن گھمانے والی پٹری»
+- `osm_forestry` «جنگلبانی» → «جنگلات کا دفتر»
+- `osm_climbing_adventure` «چڑھائی کی مہم جوئی» → «رسیوں والا ایڈونچر پارک»
+- `osm_free_flying` «آزاد پرواز کا علاقہ» → «پیرا گلائیڈنگ کی جگہ»
+- `osm_vacant` «خالی جائیداد» → «خالی دکان»
+- `osm_terminal` «ٹرمینل» → «ہوائی اڈے کا ٹرمینل»
+- `osm_games` «گیمز کی دکان» → «بورڈ گیمز کی دکان»
+- `osm_jeweller` «زیورات کی دکان» → «زیورات کی ورکشاپ»
+- `osm_retail` «خوردہ دکان» → «دکانوں کی عمارت»
+- `osm_music` «موسیقی کی دکان» → «میوزک سی ڈی کی دکان»
+- `osm_beacon` «اشاراتی مینار» → «بحری اشاراتی مینار»
+- `osm_art` «آرٹ کی دکان» → «فن پاروں کی دکان»

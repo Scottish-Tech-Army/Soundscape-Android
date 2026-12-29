@@ -317,7 +317,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Current text means any rotating platform and does not say it turns locomotives.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_signal",
@@ -337,7 +337,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Current text is only the adjective 'multipurpose' with no noun, so it is meaningless when heard alone.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_apartment",
@@ -347,7 +347,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Same name as osm_apartments (a block of flats); this is a single flat rented by holidaymakers.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_cliff_diving",
@@ -427,7 +427,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "CROSS-LANGUAGE: the English and the current text name a school or college itself, but the comment says it is an educational organisation's office.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_energy",
@@ -447,7 +447,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Current text is a literal 'free flight sport area' that a listener would not connect with paragliding and hang gliding.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_food",
@@ -487,7 +487,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Same name as the sport shooting range (osm_shooting); this one is military and a listener needs to know.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_pavillion",

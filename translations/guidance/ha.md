@@ -140,3 +140,19 @@ Left for a speaker:
 - `osm_music` «Shagon Kayan Kiɗa» → «Shagon Faifan Waƙa». Same as the musical instrument shop; the comment says this one sells recorded music.
 - `osm_outdoor` «Shagon Kayan Waje» → «Shagon Kayan Yawon Daji». 'Kayan waje' is commonly understood as foreign or imported goods, not outdoor equipment.
 - `osm_kent_carriage_gap` «Ramin Ƙetarewa na Kent» → «Sandunan Hana Motoci na Kent». 'Rami' is a hole or pit, so it warns of a hole in the path; it is a row of posts that stops cars.
+
+**2026-12-29 — 20 more map names whose English was vague, no speaker involved.** The English now says what each feature is. `osm_free_flying` has the name of `osm_pitch_free_flying`, the same places. All `unconfirmed`.
+- `osm_surveillance` «Sa Ido» → «Kyamarar Tsaro»
+- `osm_handicraft` «Kantin Sana'ar Hannu» → «Wurin Sana'ar Hannu»
+- `osm_range` «Filin Harbi» → «Filin Harbin Soja»
+- `osm_chalet` «Gidan Katako na Hutu» → «Gidan Hutu»
+- `osm_multi` «Amfani Iri-iri» → «Wurin Wasanni Iri-iri»
+- `osm_turntable` «Faifan Juyawa» → «Dandamalin Juya Jirgin Ƙasa»
+- `osm_educational_institution` «Cibiyar Ilimi» → «Ofishin Cibiyar Ilimi»
+- `osm_free_flying` «Wurin Shawagi a Sama» → «Wurin Paragliding»
+- `osm_vacant` «Gini Wofi» → «Shagon da Ba Kowa»
+- `osm_games` «Shagon Wasanni» → «Shagon Wasannin Allo da Kati»
+- `osm_jeweller` «Shagon Kayan Ado» → «Wurin Ƙera Kayan Ado»
+- `osm_retail` «Kantin Sayar da Kayayyaki» → «Ginin Shaguna»
+- `osm_beacon` «Alamar Sigina» → «Alamar Jiragen Ruwa»
+- `osm_art` «Shagon Fasaha» → «Shagon Zane-zane»

@@ -97,7 +97,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Павильон» suggests an enclosed building or stall; this is a roof on posts, such as a petrol station canopy.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_path",
@@ -137,7 +137,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Терминал» alone is commonly a payment terminal; this is an airport terminal building.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_handicraft",
@@ -147,7 +147,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "The current text says a shop selling handmade goods; it is a workshop where things are made.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_retail",
@@ -157,7 +157,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "This is a building that contains shops, not one retail shop.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_apartment",
@@ -167,7 +167,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Квартира» is heard as an ordinary private flat; this is a holiday let.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_chalet",
@@ -177,7 +177,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Шале» is an Alpine-style house; the feature is any self-catering holiday cottage.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_music",
@@ -187,7 +187,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Музыкальный магазин» usually means a musical instrument shop, which is a separate feature.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_games",
@@ -197,7 +197,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Магазин игр» is easily taken as video games, which are a separate feature.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_tax",
@@ -217,7 +217,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Учебное заведение» means the school or college itself, which the comment rules out.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_jeweller",
@@ -227,7 +227,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "This is a workshop, but it has the same name as the jewellery shop (osm_jewelry).",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_distillery",
@@ -277,7 +277,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Лесное хозяйство» is the forestry industry; «лесничество» is the everyday word for a forestry office.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_stonemason",
@@ -347,7 +347,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "A military firing range has the same name as the sport shooting range (osm_pitch_shooting).",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_toll_booth",
@@ -417,7 +417,7 @@
     "severity": "low",
     "category": "terminology",
     "reason": "The Russian name for a locomotive turntable is «поворотный круг»; «поворотная платформа» is any rotating platform.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_milestone",
@@ -447,7 +447,7 @@
     "severity": "low",
     "category": "meaning",
     "reason": "This is a single CCTV camera, not a surveillance system.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_amusement_arcade",

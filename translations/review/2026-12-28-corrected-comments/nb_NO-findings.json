@@ -127,7 +127,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "This is a roof on posts, such as a petrol station canopy, not a pavilion building.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_turntable",
@@ -137,7 +137,7 @@
     "severity": "medium",
     "category": "terminology",
     "reason": "Dreieskive is mainly a potter's wheel; the railway turntable is svingskive.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_signal",
@@ -157,7 +157,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Names the activity of surveillance, not the camera.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_monitoring_station",
@@ -177,7 +177,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Says a craft shop, but this is a workshop where things are made; it also sounds close to osm_craft.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_apartment",
@@ -187,7 +187,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Says just a flat and is easily confused with Leiligheter (osm_apartments); this is a flat rented to holidaymakers.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_candles",
@@ -207,7 +207,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Names the forestry industry, not the office.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_energy",
@@ -297,7 +297,7 @@
     "severity": "low",
     "category": "meaning",
     "reason": "Names the retail trade, not a building with shops.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_craft",

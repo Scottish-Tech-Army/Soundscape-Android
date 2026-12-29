@@ -27,7 +27,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "An 'altánok' is a garden gazebo, not a canopy over a market, square or petrol station.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_busway",
@@ -67,7 +67,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Točňa' alone usually means the loop where buses or trams turn round, not a railway turntable.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_snow_net",
@@ -137,7 +137,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Monitorovacie zariadenie' doesn't say it is a camera and sounds like the separate 'Monitorovacia stanica'.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_waste_disposal",
@@ -177,7 +177,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "This is a workshop where things are made by hand, not a shop selling craft products.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_craft",
@@ -197,7 +197,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Byt' is an ordinary private home; a holiday flat for rent is an 'apartmán'.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_bobsleigh",
@@ -277,7 +277,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "A park with rope walks between trees is a 'lanový park'; 'lezecký park' suggests a climbing area.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_lottery",
@@ -367,7 +367,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Bezmotorové lietanie' is mainly gliding in sailplanes; the same sport is already 'Miesto na paragliding' in osm_pitch_free_flying.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_food",
@@ -467,6 +467,6 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "It has the same name as a sport shooting range, and a listener needs to know that this one is military.",
-    "status": "open"
+    "status": "changed"
   }
 ]

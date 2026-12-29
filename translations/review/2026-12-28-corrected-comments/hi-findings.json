@@ -187,7 +187,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Names the activity of surveillance, not the camera.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_monitoring_station",
@@ -257,7 +257,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Says thrilling climb, not a park with rope walks and wires.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_entrance_named_with_destination",
@@ -307,7 +307,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "The bare loanword is a record player, which the comment rules out.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_firepit",
@@ -367,7 +367,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "A bare adjective (useful for many things) that doesn't mention sport or a place.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_apartment",
@@ -377,7 +377,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Same name as osm_apartments (a block of flats); this is a single flat rented to holidaymakers.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_ice_stock",
@@ -447,7 +447,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Says vacant property, which sounds like real estate or land; it is a closed, empty shop.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_energy",
@@ -757,7 +757,7 @@
     "severity": "low",
     "category": "terminology",
     "reason": "Names the science of forestry; the comment says it is an office.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_sport",

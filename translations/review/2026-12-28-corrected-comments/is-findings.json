@@ -127,7 +127,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Same name as osm_shooting, a sports shooting range; a listener needs to know that this one is military.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_farm_auxiliary",
@@ -147,7 +147,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Leikjabúð» is usually understood as a video game shop and is hardly different from osm_video_games; board and card games are «spil».",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_video_games",
@@ -187,7 +187,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Eftirlit» alone is only the abstract word supervision; the feature is a surveillance camera.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_assembly_point",
@@ -237,7 +237,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Skógrækt» is also the everyday word for a planted woodland, and the comment says this is an office and not the forest.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_debris",
@@ -357,7 +357,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "CROSS-LANGUAGE: the English says a shop, but the comment describes a workshop that makes and repairs jewellery, which is a «gullsmiður».",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_multi",
@@ -367,7 +367,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "CROSS-LANGUAGE: the English is a bare adjective; heard alone, «Fjölnota» does not say what is there.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_butcher",
@@ -407,7 +407,7 @@
     "severity": "low",
     "category": "terminology",
     "reason": "«Frjálst flug» copies the English and is not understood as a paragliding site; osm_pitch_free_flying already uses the suggestion.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_caterer",

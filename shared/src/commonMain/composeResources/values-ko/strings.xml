@@ -685,7 +685,7 @@
     <string name="trademark_disclaimer">모든 타사 제품명, 회사명 및 로고는 각 소유권자의 상표 또는 등록 상표이며, 해당 소유권자의 자산입니다.</string>
     <string name="osm_office_building">사무용 건물</string>
     <string name="osm_school_building">학교 건물</string>
-    <string name="osm_covered_pavilion">지붕이 있는 정자</string>
+    <string name="osm_covered_pavilion">지붕 구조물</string>
     <string name="osm_convenience_store">편의점</string>
     <string name="osm_building_entrance">건물 출입구</string>
     <string name="osm_restroom">화장실</string>
@@ -818,7 +818,7 @@
     <string name="osm_access_point">구조 위치 표지판</string>
     <string name="osm_life_ring">구명튜브</string>
     <string name="osm_generic_info">일반 정보</string>
-    <string name="osm_turntable">회전대</string>
+    <string name="osm_turntable">기관차 회전대</string>
     <string name="osm_survey_point">측량 기준점</string>
     <string name="osm_snow_net">방설망</string>
     <string name="osm_silo">사일로</string>
@@ -836,7 +836,7 @@
     <string name="osm_water_tank">물탱크</string>
     <string name="osm_sty">돼지우리</string>
     <string name="osm_navigationaid">항공 유도 시설</string>
-    <string name="osm_terminal">터미널</string>
+    <string name="osm_terminal">공항 터미널</string>
     <string name="osm_water_tap">급수대</string>
     <string name="osm_water_well">우물</string>
     <string name="osm_petroleum_well">석유 시추공</string>
@@ -896,7 +896,7 @@
     <string name="osm_sun_protection">차양 시공업체</string>
     <string name="osm_sculptor">조각가 작업실</string>
     <string name="osm_metal_construction">금속 공사업체</string>
-    <string name="osm_handicraft">수공예품점</string>
+    <string name="osm_handicraft">수공예 공방</string>
     <string name="osm_cowshed">외양간</string>
     <string name="osm_cabin">통나무집</string>
     <string name="osm_barn">헛간</string>
@@ -919,12 +919,12 @@
     <string name="osm_running">달리기 트랙</string>
     <string name="osm_glaziery">유리 판매점</string>
     <string name="osm_garages">차고 단지</string>
-    <string name="osm_retail">소매점</string>
+    <string name="osm_retail">상가 건물</string>
     <string name="osm_hotel">호텔</string>
     <string name="osm_camp_site">캠프장</string>
     <string name="osm_rugby_league">럭비 리그 경기장</string>
     <string name="osm_roller_skating">롤러스케이트장</string>
-    <string name="osm_multi">다목적 시설</string>
+    <string name="osm_multi">다목적 체육 시설</string>
     <string name="osm_ice_hockey">아이스하키장</string>
     <string name="osm_hapkido">합기도장</string>
     <string name="osm_croquet">크로케장</string>
@@ -939,8 +939,8 @@
     <string name="osm_funeral_directors">장례식장</string>
     <string name="osm_dry_cleaning">드라이클리닝점</string>
     <string name="osm_copyshop">복사 인쇄소</string>
-    <string name="osm_chalet">샬레</string>
-    <string name="osm_apartment">아파트 세대</string>
+    <string name="osm_chalet">독채 펜션</string>
+    <string name="osm_apartment">숙박용 아파트</string>
     <string name="osm_water_ski">수상스키</string>
     <string name="osm_water_polo">수구장</string>
     <string name="osm_table_soccer">테이블 축구</string>
@@ -1115,7 +1115,7 @@
     <string name="osm_it">IT 서비스업체</string>
     <string name="osm_foundation">자선 재단</string>
     <string name="osm_employment_agency">직업소개소</string>
-    <string name="osm_educational_institution">교육기관</string>
+    <string name="osm_educational_institution">교육기관 사무소</string>
     <string name="osm_adoption_agency">입양기관</string>
     <string name="osm_miniature_golf">미니골프장</string>
     <string name="osm_building">건물</string>
@@ -1127,7 +1127,7 @@
     <string name="osm_plumber">배관공</string>
     <string name="osm_plasterer">미장공</string>
     <string name="osm_painter">페인트공</string>
-    <string name="osm_jeweller">보석상</string>
+    <string name="osm_jeweller">귀금속 세공소</string>
     <string name="osm_floorer">바닥재 시공업체</string>
     <string name="osm_distillery">증류소</string>
     <string name="osm_carpet_layer">카펫 시공업체</string>
@@ -1161,12 +1161,12 @@
     <string name="osm_gaelic_games">게일릭 스포츠 경기장</string>
     <string name="osm_diving">다이빙장</string>
     <string name="osm_darts">다트장</string>
-    <string name="osm_climbing_adventure">클라이밍 어드벤처</string>
+    <string name="osm_climbing_adventure">로프 체험 시설</string>
     <string name="osm_basketball">농구장</string>
     <string name="osm_bandy">밴디장</string>
     <string name="osm_australian_football">호주식 축구장</string>
     <string name="osm_9pin">나인핀 볼링장</string>
-    <string name="osm_vacant">공실 건물</string>
+    <string name="osm_vacant">빈 점포</string>
     <string name="osm_lottery">복권 판매점</string>
     <string name="osm_trophy">트로피 판매점</string>
     <string name="osm_music">음반 가게</string>
@@ -1271,7 +1271,7 @@
     <string name="osm_tax_advisor">세무사</string>
     <string name="osm_private_investigator">사설탐정</string>
     <string name="osm_government">관공서</string>
-    <string name="osm_forestry">임업</string>
+    <string name="osm_forestry">산림 관리 사무소</string>
     <string name="osm_estate_agent">부동산 중개소</string>
     <string name="osm_spring">샘</string>
     <string name="osm_golf_course">골프장</string>
@@ -1292,7 +1292,7 @@
     <string name="osm_swingerclub">스윙어 클럽</string>
     <string name="osm_doctors">의원</string>
     <string name="osm_driving_school">운전 학원</string>
-    <string name="osm_free_flying">활공장</string>
+    <string name="osm_free_flying">패러글라이딩장</string>
     <string name="osm_religion">종교 단체</string>
     <string name="osm_kiosk">매점</string>
     <string name="osm_residential">주거 지역</string>
@@ -1501,7 +1501,7 @@
     <string name="osm_road_works">도로 공사</string>
     <string name="osm_lock_gate">갑문</string>
     <string name="osm_sinkhole">싱크홀</string>
-    <string name="osm_range">사격장</string>
+    <string name="osm_range">군 사격장</string>
     <string name="osm_ambulance_station">구급대</string>
     <string name="osm_spikes">타이어 파손 장치</string>
     <string name="osm_generic_hazard">일반 위험 구역</string>

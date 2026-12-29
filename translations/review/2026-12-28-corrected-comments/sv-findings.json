@@ -147,7 +147,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Övervakning' is the abstract activity; the object is a surveillance camera.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_handicraft",
@@ -157,7 +157,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "This is a workshop where things are made by hand, not a shop, and it shares its name with osm_craft.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_sun_protection",
@@ -177,7 +177,7 @@
     "severity": "medium",
     "category": "terminology",
     "reason": "'Lägenhet' is any flat and differs from osm_apartments 'Lägenheter' only by its ending; this is a holiday let.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_free_flying",
@@ -187,7 +187,7 @@
     "severity": "medium",
     "category": "terminology",
     "reason": "'Friflygning' is little known and also used for model aircraft; osm_pitch_free_flying and osm_paragliding already use 'Skärmflygningsplats'.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_covered_pavilion",
@@ -197,7 +197,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Paviljong' suggests a pavilion building; this is an open canopy on posts, for example over a petrol station forecourt.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_sports_field",
@@ -247,7 +247,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Skjutbana' is also the name of the sport shooting range; a military firing range is 'skjutfält'.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_training_area",
@@ -317,7 +317,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Skogsbruk' is the activity of forestry or managed woodland; this is a forestry office.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_hampshire_gate",
@@ -387,7 +387,7 @@
     "severity": "low",
     "category": "terminology",
     "reason": "'Flerbruksanläggning' is unnatural and doesn't mention sport.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_car_sharing",

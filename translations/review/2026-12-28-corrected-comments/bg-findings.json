@@ -147,7 +147,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Павилион' is a kiosk or stall in Bulgarian (osm_kiosk); a roof on posts is 'навес'.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_handicraft",
@@ -157,7 +157,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Says a shop for craft goods, but this is a workshop where things are made by hand.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_watchmaker",
@@ -177,7 +177,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Бижутерия' is a jewellery shop, the same as osm_jewelry; this is a workshop that makes and repairs jewellery.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_crane",
@@ -257,7 +257,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Шале' suggests an Alpine-style house; this is any self-catering holiday cottage for rent.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_model",
@@ -307,7 +307,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Literal 'adventurous climbing'; a park with rope walks between trees is called 'въжен парк'.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_bunker_silo",
@@ -327,7 +327,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Same name as the sport shooting range (osm_shooting, osm_pitch_shooting); this one is military.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_airfield",
@@ -437,7 +437,7 @@
     "severity": "low",
     "category": "terminology",
     "reason": "'Магазин на дребно' is an unnatural calque, and this is a building that contains shops.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_vacant",
@@ -447,7 +447,7 @@
     "severity": "low",
     "category": "terminology",
     "reason": "'Unoccupied property' could be a flat or land; this is an empty, closed shop.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_trophy",

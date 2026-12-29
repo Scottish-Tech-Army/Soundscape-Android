@@ -120,7 +120,7 @@ kommer ingen ihåg dem.
 
 **När du hör det:** när du går förbi en plats som saknar namn på kartan. Då säger appen vilken sorts plats det är.
 
-**På engelska:** "Gambling Arcade", "Betting Shop", "Weir", "Hut", "Chalet".
+**På engelska:** "Gambling Arcade", "Betting Shop", "Weir", "Hut", "Holiday Cottage".
 
 **Så låter det nu:** «Spelhall för penningspel», «Spelombud», «Överfallsdamm», «Koja», «Semesterstuga». Förut delade flera av dem namn med en annan sorts plats (till exempel «Spelhall», «Damm», «Stuga»), så man kunde inte höra skillnad.
 

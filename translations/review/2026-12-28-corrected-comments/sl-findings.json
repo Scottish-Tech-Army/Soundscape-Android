@@ -127,7 +127,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "This is an open canopy on posts; \"paviljon\" is a pavilion building, and a covered one is a word-for-word copy.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_path",
@@ -217,7 +217,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "This is a workshop where things are made by hand, not a shop, and it has the same name as osm_craft.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_craft",
@@ -247,7 +247,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Brunarica\" is a log cabin; this is any holiday cottage for rent. Change osm_cabin with it so that the two stay distinct.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_retail",
@@ -257,7 +257,7 @@
     "severity": "low",
     "category": "meaning",
     "reason": "\"Trgovina na drobno\" is the retail trade as an activity; this is a building that contains shops.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_multi",
@@ -267,7 +267,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "A bare neuter adjective (\"multi-purpose\") heard alone doesn't say what is there.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_apartment",
@@ -377,7 +377,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Adventurous climbing\" doesn't name the place; a park with rope walks between trees is a \"pustolovski park\".",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_9pin",
@@ -437,7 +437,7 @@
     "severity": "low",
     "category": "meaning",
     "reason": "\"Umetniška trgovina\" is an \"artistic shop\" and can be heard as art supplies; this shop sells works of art.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_greengrocer",
@@ -587,6 +587,6 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "It has the same name as the sports shooting ranges, and a listener needs to know that this one is military.",
-    "status": "open"
+    "status": "changed"
   }
 ]

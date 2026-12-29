@@ -143,3 +143,22 @@ Left for a speaker: `osm_chemist` is «Apteek», the same as the pharmacy; is th
 - `osm_fire_flapper` «Tulelöök» → «Tulekustutusluud». «Tulelöök» ('fire strike') names no tool and is not understandable; this is a broom-like beater for grass fires.
 - `osm_amusement_arcade` «Mänguautomaadisaal» → «Videomängusaal». «Mänguautomaadid» is the usual word for slot machines, so this sounds like the gambling hall the comment rules out.
 - `osm_vacant` «Tühi kinnistu» → «Tühi äripind». «Kinnistu» is a registered plot of land, so this sounds like an empty plot rather than an empty shop.
+
+**2026-12-29 — 20 more map names whose English was vague, no speaker involved.** The English now says what each feature is. `osm_free_flying` has the name of `osm_pitch_free_flying`, the same places. All `unconfirmed`.
+- `osm_surveillance` «Valvesüsteem» → «Valvekaamera»
+- `osm_handicraft` «Käsitööpood» → «Käsitöökoda»
+- `osm_range` «Lasketiir» → «Sõjaväe lasketiir»
+- `osm_apartment` «Korter» → «Külaliskorter»
+- `osm_chalet` «Suvemaja» → «Puhkemaja»
+- `osm_covered_pavilion` «Kaetud paviljon» → «Varikatus»
+- `osm_multi` «Mitmeotstarbeline väljak» → «Mitme spordiala väljak»
+- `osm_turntable` «Pöördlaud» → «Raudtee pöördesild»
+- `osm_forestry` «Metsandus» → «Metskond»
+- `osm_educational_institution` «Haridusasutus» → «Haridusasutuse kontor»
+- `osm_free_flying` «Vabalend» → «Paraplaaniala»
+- `osm_terminal` «Terminal» → «Lennujaama terminal»
+- `osm_games` «Mängupood» → «Lauamängupood»
+- `osm_jeweller` «Juveelipood» → «Kullassepatöökoda»
+- `osm_retail` «Kauplus» → «Kaubandushoone»
+- `osm_music` «Muusikapood» → «Plaadipood»
+- `osm_beacon` «Majakas» → «Tulepaak»

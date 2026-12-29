@@ -298,7 +298,7 @@
     <string name="osm_merging_lane">Полоса слияния</string>
     <string name="osm_office_building">Офисное здание</string>
     <string name="osm_school_building">Школьное здание</string>
-    <string name="osm_covered_pavilion">Крытый павильон</string>
+    <string name="osm_covered_pavilion">Навес на опорах</string>
     <string name="osm_convenience_store">Магазин товаров повседневного спроса</string>
     <string name="osm_building_entrance">Вход в здание</string>
     <string name="osm_assembly_point">Пункт сбора</string>
@@ -653,7 +653,7 @@
     <string name="osm_access_point">Табличка для вызова спасателей</string>
     <string name="osm_life_ring">Спасательный круг</string>
     <string name="osm_generic_info">Общая информация</string>
-    <string name="osm_turntable">Поворотная платформа</string>
+    <string name="osm_turntable">Железнодорожный поворотный круг</string>
     <string name="osm_survey_point">Геодезический пункт</string>
     <string name="osm_snow_net">Снегозащитная сетка</string>
     <string name="osm_silo">Силосная башня</string>
@@ -671,7 +671,7 @@
     <string name="osm_water_tank">Резервуар для воды</string>
     <string name="osm_sty">Свинарник</string>
     <string name="osm_navigationaid">Аэронавигационный знак</string>
-    <string name="osm_terminal">Терминал</string>
+    <string name="osm_terminal">Терминал аэропорта</string>
     <string name="osm_water_tap">Кран с питьевой водой</string>
     <string name="osm_water_well">Колодец</string>
     <string name="osm_petroleum_well">Нефтяная скважина</string>
@@ -689,7 +689,7 @@
     <string name="osm_traffic_cones">Дорожные конусы</string>
     <string name="osm_firepit">Костровище</string>
     <string name="osm_stone">Стоящий камень</string>
-    <string name="osm_surveillance">Система наблюдения</string>
+    <string name="osm_surveillance">Камера видеонаблюдения</string>
     <string name="osm_monitoring_station">Станция мониторинга</string>
     <string name="osm_wayside_shrine">Придорожная часовня</string>
     <string name="osm_wayside_cross">Придорожный крест</string>
@@ -731,7 +731,7 @@
     <string name="osm_sun_protection">Установка маркиз и жалюзи</string>
     <string name="osm_sculptor">Мастерская скульптора</string>
     <string name="osm_metal_construction">Производство металлоконструкций</string>
-    <string name="osm_handicraft">Магазин изделий ручной работы</string>
+    <string name="osm_handicraft">Ремесленная мастерская</string>
     <string name="osm_cowshed">Коровник</string>
     <string name="osm_cabin">Домик</string>
     <string name="osm_barn">Амбар</string>
@@ -754,12 +754,12 @@
     <string name="osm_running">Беговая дорожка</string>
     <string name="osm_glaziery">Стекольная мастерская</string>
     <string name="osm_garages">Гаражи</string>
-    <string name="osm_retail">Розничный магазин</string>
+    <string name="osm_retail">Торговое здание</string>
     <string name="osm_hotel">Отель</string>
     <string name="osm_camp_site">Кемпинг</string>
     <string name="osm_rugby_league">Поле для регби-13</string>
     <string name="osm_roller_skating">Площадка для катания на роликах</string>
-    <string name="osm_multi">Многофункциональная площадка</string>
+    <string name="osm_multi">Многофункциональная спортивная площадка</string>
     <string name="osm_ice_hockey">Каток для хоккея</string>
     <string name="osm_hapkido">Хапкидо</string>
     <string name="osm_croquet">Крокет</string>
@@ -774,8 +774,8 @@
     <string name="osm_funeral_directors">Похоронное бюро</string>
     <string name="osm_dry_cleaning">Химчистка</string>
     <string name="osm_copyshop">Копировальный центр</string>
-    <string name="osm_chalet">Шале</string>
-    <string name="osm_apartment">Квартира</string>
+    <string name="osm_chalet">Коттедж для отдыха</string>
+    <string name="osm_apartment">Апартаменты для отдыха</string>
     <string name="osm_water_ski">Водные лыжи</string>
     <string name="osm_water_polo">Водное поло</string>
     <string name="osm_table_soccer">Настольный футбол</string>
@@ -950,7 +950,7 @@
     <string name="osm_it">IT‑услуги</string>
     <string name="osm_foundation">Благотворительный фонд</string>
     <string name="osm_employment_agency">Агентство по трудоустройству</string>
-    <string name="osm_educational_institution">Учебное заведение</string>
+    <string name="osm_educational_institution">Офис образовательной организации</string>
     <string name="osm_adoption_agency">Агентство по усыновлению</string>
     <string name="osm_miniature_golf">Мини‑гольф</string>
     <string name="osm_building">Здание</string>
@@ -962,7 +962,7 @@
     <string name="osm_plumber">Сантехник</string>
     <string name="osm_plasterer">Штукатур</string>
     <string name="osm_painter">Маляр</string>
-    <string name="osm_jeweller">Ювелирный магазин</string>
+    <string name="osm_jeweller">Ювелирная мастерская</string>
     <string name="osm_floorer">Укладчик напольных покрытий</string>
     <string name="osm_distillery">Винокурня</string>
     <string name="osm_carpet_layer">Укладчик ковровых покрытий</string>
@@ -1001,11 +1001,11 @@
     <string name="osm_bandy">Площадка для бенди</string>
     <string name="osm_australian_football">Поле для австралийского футбола</string>
     <string name="osm_9pin">Кегельбан</string>
-    <string name="osm_vacant">Пустующее помещение</string>
+    <string name="osm_vacant">Пустующий магазин</string>
     <string name="osm_lottery">Лотерейный киоск</string>
     <string name="osm_trophy">Магазин кубков и наград</string>
-    <string name="osm_music">Музыкальный магазин</string>
-    <string name="osm_games">Магазин игр</string>
+    <string name="osm_music">Магазин музыкальных записей</string>
+    <string name="osm_games">Магазин настольных игр</string>
     <string name="osm_tyres">Магазин шин</string>
     <string name="osm_sports">Спортивный магазин</string>
     <string name="osm_outdoor">Магазин товаров для активного отдыха</string>
@@ -1106,7 +1106,7 @@
     <string name="osm_tax_advisor">Налоговый консультант</string>
     <string name="osm_private_investigator">Частный детектив</string>
     <string name="osm_government">Государственное учреждение</string>
-    <string name="osm_forestry">Лесное хозяйство</string>
+    <string name="osm_forestry">Лесничество</string>
     <string name="osm_estate_agent">Агентство недвижимости</string>
     <string name="osm_spring">Родник</string>
     <string name="osm_golf_course">Поле для гольфа</string>
@@ -1127,7 +1127,7 @@
     <string name="osm_swingerclub">Клуб свингеров</string>
     <string name="osm_doctors">Врачебная практика</string>
     <string name="osm_driving_school">Автошкола</string>
-    <string name="osm_free_flying">Безмоторный полёт</string>
+    <string name="osm_free_flying">Площадка для парапланеризма</string>
     <string name="osm_religion">Религиозная организация</string>
     <string name="osm_kiosk">Киоск</string>
     <string name="osm_residential">Жилая зона</string>
@@ -1327,7 +1327,7 @@
     <string name="osm_road_works">Дорожные работы</string>
     <string name="osm_lock_gate">Шлюзовые ворота</string>
     <string name="osm_sinkhole">Провал грунта</string>
-    <string name="osm_range">Стрельбище</string>
+    <string name="osm_range">Военное стрельбище</string>
     <string name="osm_ambulance_station">Станция скорой помощи</string>
     <string name="osm_spikes">Шипы для прокалывания шин</string>
     <string name="osm_generic_hazard">Общая опасность</string>

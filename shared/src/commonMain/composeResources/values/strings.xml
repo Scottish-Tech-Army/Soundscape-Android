@@ -1496,7 +1496,7 @@ Please continue to report any problems, however small, through “Contact suppor
     <!-- OpenStreetMap amenity=school. Used for any generic building that is used as a school. -->
     <string name="osm_school_building">School Building</string>
     <!-- OpenStreetMap building=roof. A roof held up by posts, open on at least two sides, such as a canopy over a square, a market or a petrol station forecourt. Not a sports pavilion and not the roof of a house. -->
-    <string name="osm_covered_pavilion">Covered Pavilion</string>
+    <string name="osm_covered_pavilion">Canopy</string>
     <!-- OpenStreetMap shop=convenience. A small local shop carrying a variety of everyday products, mostly including single-serving food items such as milk, bread, snacks, groceries to over-the-counter medications, household items, stationery, and small auto supplies such as fuses. -->
     <string name="osm_convenience_store">Convenience Store</string>
     <!-- OpenStreetMap entrance=*. An entrance to a building or enclosed area. -->
@@ -1762,7 +1762,7 @@ Please continue to report any problems, however small, through “Contact suppor
     <!-- No current OpenStreetMap tag has this value, so users rarely if ever hear it. A non-specific informational marker. -->
     <string name="osm_generic_info">Generic Info</string>
     <!-- OpenStreetMap railway=turntable. A piece of railway track that rotates to turn locomotives round. Not a record player. -->
-    <string name="osm_turntable">Turntable</string>
+    <string name="osm_turntable">Railway Turntable</string>
     <!-- OpenStreetMap man_made=survey_point. A pillar or marker used by surveyors for measuring positions. -->
     <string name="osm_survey_point">Survey Point</string>
     <!-- OpenStreetMap man_made=snow_net. A fence of netting on a steep slope that prevents avalanches. -->
@@ -1798,7 +1798,7 @@ Please continue to report any problems, however small, through “Contact suppor
     <!-- OpenStreetMap aeroway=navigationaid. A light, sign or beacon that guides aircraft at an airfield. -->
     <string name="osm_navigationaid">Aircraft Navigation Aid</string>
     <!-- OpenStreetMap aeroway=terminal. An airport terminal building. -->
-    <string name="osm_terminal">Terminal</string>
+    <string name="osm_terminal">Airport Terminal</string>
     <!-- OpenStreetMap man_made=water_tap. A tap providing potable water supply. -->
     <string name="osm_water_tap">Water Tap</string>
     <!-- OpenStreetMap man_made=water_well. A well providing groundwater access. -->
@@ -1834,7 +1834,7 @@ Please continue to report any problems, however small, through “Contact suppor
     <!-- OpenStreetMap natural=stone. A single large standing stone or boulder. -->
     <string name="osm_stone">Stone</string>
     <!-- OpenStreetMap man_made=surveillance. A surveillance camera (CCTV). -->
-    <string name="osm_surveillance">Surveillance</string>
+    <string name="osm_surveillance">Surveillance Camera</string>
     <!-- OpenStreetMap man_made=monitoring_station. A station that measures something, such as air quality, weather or water level. -->
     <string name="osm_monitoring_station">Monitoring Station</string>
     <!-- OpenStreetMap historic=wayside_shrine. Small religious shrine beside a path or road. -->
@@ -1918,7 +1918,7 @@ Please continue to report any problems, however small, through “Contact suppor
     <!-- OpenStreetMap craft=metal_construction. A workshop or business that does metalwork, such as gates, railings and steel frames. -->
     <string name="osm_metal_construction">Metal Construction</string>
     <!-- OpenStreetMap craft=handicraft. A workshop where things are made by hand. -->
-    <string name="osm_handicraft">Handicraft Shop</string>
+    <string name="osm_handicraft">Craft Workshop</string>
     <!-- OpenStreetMap building=cowshed. Shelter or barn for keeping cattle. -->
     <string name="osm_cowshed">Cowshed</string>
     <!-- OpenStreetMap building=cabin. A small, simple wooden house, often in the countryside. -->
@@ -1964,7 +1964,7 @@ Please continue to report any problems, however small, through “Contact suppor
     <!-- OpenStreetMap building=garages. A block or row of lock-up garages where people park their own cars. Not a workshop that repairs vehicles (that is car_repair). -->
     <string name="osm_garages">Garages</string>
     <!-- OpenStreetMap building=retail. A building that contains shops. -->
-    <string name="osm_retail">Retail Shop</string>
+    <string name="osm_retail">Retail Building</string>
     <!-- OpenStreetMap tourism=hotel. A hotel. -->
     <string name="osm_hotel">Hotel</string>
     <!-- OpenStreetMap tourism=camp_site. A campsite: a place to stay the night in tents or caravans. Not a summer camp: that is osm_summer_camp. -->
@@ -1974,7 +1974,7 @@ Please continue to report any problems, however small, through “Contact suppor
     <!-- OpenStreetMap sport=roller_skating. Area or rink for roller skating activities. -->
     <string name="osm_roller_skating">Roller Skating</string>
     <!-- OpenStreetMap sport=multi. A sports ground or hall used for several sports. -->
-    <string name="osm_multi">Multi-use</string>
+    <string name="osm_multi">Multi-Sport Venue</string>
     <!-- OpenStreetMap sport=ice_hockey. Rink or facility for ice hockey. -->
     <string name="osm_ice_hockey">Ice Hockey</string>
     <!-- OpenStreetMap sport=hapkido. Martial arts class or facility teaching Hapkido. -->
@@ -2004,9 +2004,9 @@ Please continue to report any problems, however small, through “Contact suppor
     <!-- OpenStreetMap shop=copyshop. Shop offering copying, printing, and document services. -->
     <string name="osm_copyshop">Copy Shop</string>
     <!-- OpenStreetMap tourism=chalet. A holiday cottage that people rent, with its own kitchen and bathroom. -->
-    <string name="osm_chalet">Chalet</string>
+    <string name="osm_chalet">Holiday Cottage</string>
     <!-- OpenStreetMap tourism=apartment. A single flat that holidaymakers rent. A block of flats is osm_apartments. -->
-    <string name="osm_apartment">Apartment</string>
+    <string name="osm_apartment">Holiday Apartment</string>
     <!-- OpenStreetMap sport=water_ski. Facility or area for water skiing activities. -->
     <string name="osm_water_ski">Water Skiing</string>
     <!-- OpenStreetMap sport=water_polo. Pool or facility for water polo matches. -->
@@ -2356,7 +2356,7 @@ Please continue to report any problems, however small, through “Contact suppor
     <!-- OpenStreetMap office=employment_agency. Agency assisting with job placement and recruitment. -->
     <string name="osm_employment_agency">Employment Agency</string>
     <!-- OpenStreetMap office=educational_institution. The office of an educational organisation. Not a school itself. -->
-    <string name="osm_educational_institution">Educational Institution</string>
+    <string name="osm_educational_institution">Educational Organization Office</string>
     <!-- OpenStreetMap office=adoption_agency. Agency arranging and advising on adoptions. -->
     <string name="osm_adoption_agency">Adoption Agency</string>
     <!-- OpenStreetMap leisure=miniature_golf. Mini golf course for leisure and family play. -->
@@ -2380,7 +2380,7 @@ Please continue to report any problems, however small, through “Contact suppor
     <!-- OpenStreetMap craft=painter. A house painter and decorator. Not an artist. -->
     <string name="osm_painter">Painter</string>
     <!-- OpenStreetMap craft=jeweller. A workshop that makes and repairs jewellery. -->
-    <string name="osm_jeweller">Jewellery Shop</string>
+    <string name="osm_jeweller">Jewelry Workshop</string>
     <!-- OpenStreetMap craft=floorer. Business fitting floors and floor coverings. -->
     <string name="osm_floorer">Floorer</string>
     <!-- OpenStreetMap craft=distillery. Facility producing distilled spirits, often with tours and sales. -->
@@ -2448,7 +2448,7 @@ Please continue to report any problems, however small, through “Contact suppor
     <!-- OpenStreetMap sport=darts. Venue or area for playing darts. -->
     <string name="osm_darts">Darts</string>
     <!-- OpenStreetMap sport=climbing_adventure. An adventure park with rope walks and wires between trees or poles. -->
-    <string name="osm_climbing_adventure">Climbing Adventure</string>
+    <string name="osm_climbing_adventure">High Ropes Course</string>
     <!-- OpenStreetMap sport=basketball. Court used for basketball games and practice. -->
     <string name="osm_basketball">Basketball</string>
     <!-- OpenStreetMap sport=bandy. Ice field used for bandy matches. -->
@@ -2458,15 +2458,15 @@ Please continue to report any problems, however small, through “Contact suppor
     <!-- OpenStreetMap sport=9pin. Alley or facility for nine-pin bowling. -->
     <string name="osm_9pin">9-Pin</string>
     <!-- OpenStreetMap shop=vacant. A shop that is empty and closed. -->
-    <string name="osm_vacant">Vacant Property</string>
+    <string name="osm_vacant">Vacant Shop</string>
     <!-- OpenStreetMap shop=lottery. Retail outlet selling lottery tickets and services. -->
     <string name="osm_lottery">Lottery Shop</string>
     <!-- OpenStreetMap shop=trophy. Shop selling trophies, medals, and awards. -->
     <string name="osm_trophy">Trophy Shop</string>
     <!-- OpenStreetMap shop=music. A shop that sells recorded music, such as records and CDs. Instruments are osm_musical_instrument. -->
-    <string name="osm_music">Music Shop</string>
+    <string name="osm_music">Record Shop</string>
     <!-- OpenStreetMap shop=games. A shop that sells board games and card games. Video games are osm_video_games. -->
-    <string name="osm_games">Games Shop</string>
+    <string name="osm_games">Board Game Shop</string>
     <!-- OpenStreetMap shop=tyres. Retail and service shop for tires and wheel services. -->
     <string name="osm_tyres">Tyre Shop</string>
     <!-- OpenStreetMap shop=sports. Retail shop selling sports equipment and apparel. -->
@@ -2628,7 +2628,7 @@ Please continue to report any problems, however small, through “Contact suppor
     <!-- OpenStreetMap shop=frame. A shop that frames pictures. -->
     <string name="osm_frame">Frame Shop</string>
     <!-- OpenStreetMap shop=art. A shop that sells works of art. -->
-    <string name="osm_art">Art Shop</string>
+    <string name="osm_art">Art Dealer</string>
     <!-- OpenStreetMap shop=car_parts. Retailer of automotive spare parts and accessories. -->
     <string name="osm_car_parts">Car Parts Shop</string>
     <!-- OpenStreetMap shop=radiotechnics. Shop specializing in radio and telecommunications equipment. -->
@@ -2668,7 +2668,7 @@ Please continue to report any problems, however small, through “Contact suppor
     <!-- OpenStreetMap office=government. Public administration or government facility. -->
     <string name="osm_government">Government Office</string>
     <!-- OpenStreetMap office=forestry. A forestry office. Not the forest itself. -->
-    <string name="osm_forestry">Forestry</string>
+    <string name="osm_forestry">Forestry Office</string>
     <!-- OpenStreetMap office=estate_agent. An estate agent, who sells and lets homes. Same meaning as osm_realtor and osm_real_estate_agent. -->
     <string name="osm_estate_agent">Estate Agent</string>
     <!-- OpenStreetMap natural=spring. A place where water flows out of the ground. Not the season and not a metal spring. -->
@@ -2710,7 +2710,7 @@ Please continue to report any problems, however small, through “Contact suppor
     <!-- OpenStreetMap amenity=driving_school. Institution providing driver instruction and training. -->
     <string name="osm_driving_school">Driving School</string>
     <!-- OpenStreetMap sport=free_flying. A launch or landing place for paragliders and hang gliders. -->
-    <string name="osm_free_flying">Free Flight</string>
+    <string name="osm_free_flying">Paragliding Site</string>
     <!-- OpenStreetMap office=religion. The office of a church or other religious community. Also heard for shop=religion, a shop that sells religious goods. Not a place of worship: that is osm_place_of_worship. -->
     <string name="osm_religion">Religious Organization</string>
     <!-- OpenStreetMap shop=kiosk. A small stand that sells newspapers, snacks, tobacco or tickets. -->
@@ -2866,7 +2866,7 @@ Please continue to report any problems, however small, through “Contact suppor
     <!-- OpenStreetMap man_made=lighthouse. Tower with a light to aid maritime navigation. -->
     <string name="osm_lighthouse">Lighthouse</string>
     <!-- OpenStreetMap man_made=beacon. A light or signal that guides ships. Not Soundscape's audio beacon: it must not be translated as that. -->
-    <string name="osm_beacon">Beacon</string>
+    <string name="osm_beacon">Shipping Beacon</string>
     <!-- No current OpenStreetMap tag has this value, so users rarely if ever hear it. Harbor area where ships load, unload, or anchor. -->
     <string name="osm_port">Port</string>
     <!-- OpenStreetMap historic=archaeological_site. Area of archaeological interest or ruins. -->
@@ -3128,7 +3128,7 @@ Please continue to report any problems, however small, through “Contact suppor
     <!-- OpenStreetMap natural=sinkhole. A hole in the ground where the surface has collapsed. -->
     <string name="osm_sinkhole">Sinkhole</string>
     <!-- OpenStreetMap military=range. A military firing range. Not a mountain range. -->
-    <string name="osm_range">Firing Range</string>
+    <string name="osm_range">Military Firing Range</string>
     <!-- OpenStreetMap emergency=ambulance_station. A facility where ambulances and emergency medical crews are based. -->
     <string name="osm_ambulance_station">Ambulance Station</string>
     <!-- OpenStreetMap barrier=spikes. Spikes in the road that damage tyres. -->

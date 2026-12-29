@@ -233,7 +233,7 @@
     <string name="osm_access_point">Hädaabi asukohatähis</string>
     <string name="osm_life_ring">Päästerõngas</string>
     <string name="osm_generic_info">Üldine teave</string>
-    <string name="osm_turntable">Pöördlaud</string>
+    <string name="osm_turntable">Raudtee pöördesild</string>
     <string name="osm_survey_point">Geodeetiline punkt</string>
     <string name="osm_snow_net">Lumevõrk</string>
     <string name="osm_silo">Siilo</string>
@@ -251,7 +251,7 @@
     <string name="osm_water_tank">Veemahuti</string>
     <string name="osm_sty">Seasula</string>
     <string name="osm_navigationaid">Lennunavigatsiooniseade</string>
-    <string name="osm_terminal">Terminal</string>
+    <string name="osm_terminal">Lennujaama terminal</string>
     <string name="osm_water_tap">Veekraan</string>
     <string name="osm_water_well">Kaev</string>
     <string name="osm_petroleum_well">Naftapuurauk</string>
@@ -269,7 +269,7 @@
     <string name="osm_traffic_cones">Liikluskoonused</string>
     <string name="osm_firepit">Lõkkease</string>
     <string name="osm_stone">Kivi</string>
-    <string name="osm_surveillance">Valvesüsteem</string>
+    <string name="osm_surveillance">Valvekaamera</string>
     <string name="osm_monitoring_station">Seirejaam</string>
     <string name="osm_wayside_shrine">Teeäärne pühamu</string>
     <string name="osm_wayside_cross">Teeäärne rist</string>
@@ -311,7 +311,7 @@
     <string name="osm_sun_protection">Markiiside ja ruloode valmistaja</string>
     <string name="osm_sculptor">Skulptoristuudio</string>
     <string name="osm_metal_construction">Metallikonstruktsioonide töökoda</string>
-    <string name="osm_handicraft">Käsitööpood</string>
+    <string name="osm_handicraft">Käsitöökoda</string>
     <string name="osm_cowshed">Laut</string>
     <string name="osm_cabin">Hütt</string>
     <string name="osm_barn">Küün</string>
@@ -334,12 +334,12 @@
     <string name="osm_running">Jooksurada</string>
     <string name="osm_glaziery">Klaasipood</string>
     <string name="osm_garages">Garaažid</string>
-    <string name="osm_retail">Kauplus</string>
+    <string name="osm_retail">Kaubandushoone</string>
     <string name="osm_hotel">Hotell</string>
     <string name="osm_camp_site">Laagriplats</string>
     <string name="osm_rugby_league">Ragbiväljak</string>
     <string name="osm_roller_skating">Rulluisurada</string>
-    <string name="osm_multi">Mitmeotstarbeline väljak</string>
+    <string name="osm_multi">Mitme spordiala väljak</string>
     <string name="osm_ice_hockey">Jäähoki</string>
     <string name="osm_hapkido">Hapkido</string>
     <string name="osm_croquet">Kroket</string>
@@ -354,8 +354,8 @@
     <string name="osm_funeral_directors">Matusebüroo</string>
     <string name="osm_dry_cleaning">Keemiline puhastus</string>
     <string name="osm_copyshop">Koopiakeskus</string>
-    <string name="osm_chalet">Suvemaja</string>
-    <string name="osm_apartment">Korter</string>
+    <string name="osm_chalet">Puhkemaja</string>
+    <string name="osm_apartment">Külaliskorter</string>
     <string name="osm_water_ski">Veesuusatamine</string>
     <string name="osm_water_polo">Veepall</string>
     <string name="osm_table_soccer">Lauajalgpall</string>
@@ -593,7 +593,7 @@ Palun anna edaspidigi kõigist probleemidest teada, olgu need kui tahes väikese
     <string name="trademark_disclaimer">Kõik kolmandate osapoolte toodete ja ettevõtete nimed ning logod on kaubamärgid või registreeritud kaubamärgid ja jäävad nende vastavate omanike omandiks.</string>
     <string name="osm_office_building">Kontorihoone</string>
     <string name="osm_school_building">Koolihoone</string>
-    <string name="osm_covered_pavilion">Kaetud paviljon</string>
+    <string name="osm_covered_pavilion">Varikatus</string>
     <string name="osm_convenience_store">Lähipood</string>
     <string name="osm_building_entrance">Hoone sissepääs</string>
     <string name="osm_restroom">Tualett</string>
@@ -723,7 +723,7 @@ Palun anna edaspidigi kõigist probleemidest teada, olgu need kui tahes väikese
     <string name="osm_tax_advisor">Maksunõustaja</string>
     <string name="osm_private_investigator">Eradetektiiv</string>
     <string name="osm_government">Riigiasutus</string>
-    <string name="osm_forestry">Metsandus</string>
+    <string name="osm_forestry">Metskond</string>
     <string name="osm_estate_agent">Kinnisvaramaakler</string>
     <string name="osm_spring">Allikas</string>
     <string name="osm_golf_course">Golfiväljak</string>
@@ -744,7 +744,7 @@ Palun anna edaspidigi kõigist probleemidest teada, olgu need kui tahes väikese
     <string name="osm_swingerclub">Swingerklubi</string>
     <string name="osm_doctors">Perearstikeskus</string>
     <string name="osm_driving_school">Autokool</string>
-    <string name="osm_free_flying">Vabalend</string>
+    <string name="osm_free_flying">Paraplaaniala</string>
     <string name="osm_religion">Usuorganisatsioon</string>
     <string name="osm_kiosk">Kiosk</string>
     <string name="osm_residential">Elamurajoon</string>
@@ -899,7 +899,7 @@ Palun anna edaspidigi kõigist probleemidest teada, olgu need kui tahes väikese
     <string name="osm_it">IT-teenused</string>
     <string name="osm_foundation">Heategevuslik sihtasutus</string>
     <string name="osm_employment_agency">Värbamisagentuur</string>
-    <string name="osm_educational_institution">Haridusasutus</string>
+    <string name="osm_educational_institution">Haridusasutuse kontor</string>
     <string name="osm_adoption_agency">Lapsendamisagentuur</string>
     <string name="osm_miniature_golf">Minigolf</string>
     <string name="osm_building">Hoone</string>
@@ -911,7 +911,7 @@ Palun anna edaspidigi kõigist probleemidest teada, olgu need kui tahes väikese
     <string name="osm_plumber">Torulukksepp</string>
     <string name="osm_plasterer">Krohvija</string>
     <string name="osm_painter">Maaler</string>
-    <string name="osm_jeweller">Juveelipood</string>
+    <string name="osm_jeweller">Kullassepatöökoda</string>
     <string name="osm_floorer">Põrandapaigaldaja</string>
     <string name="osm_distillery">Piiritusetehas</string>
     <string name="osm_carpet_layer">Vaibapaigaldaja</string>
@@ -953,8 +953,8 @@ Palun anna edaspidigi kõigist probleemidest teada, olgu need kui tahes väikese
     <string name="osm_vacant">Tühi äripind</string>
     <string name="osm_lottery">Loteriipood</string>
     <string name="osm_trophy">Auhindade pood</string>
-    <string name="osm_music">Muusikapood</string>
-    <string name="osm_games">Mängupood</string>
+    <string name="osm_music">Plaadipood</string>
+    <string name="osm_games">Lauamängupood</string>
     <string name="osm_tyres">Rehvipood</string>
     <string name="osm_sports">Spordipood</string>
     <string name="osm_outdoor">Matkavarustuse pood</string>
@@ -997,7 +997,7 @@ Palun anna edaspidigi kõigist probleemidest teada, olgu need kui tahes väikese
     <string name="osm_peak">Tipp</string>
     <string name="osm_storage_tank">Hoiumahuti</string>
     <string name="osm_lighthouse">Tuletorn</string>
-    <string name="osm_beacon">Majakas</string>
+    <string name="osm_beacon">Tulepaak</string>
     <string name="osm_port">Sadam</string>
     <string name="osm_archaeological_site">Arheoloogiline paik</string>
     <string name="osm_train_station">Raudteejaam</string>
@@ -1177,7 +1177,7 @@ Palun anna edaspidigi kõigist probleemidest teada, olgu need kui tahes väikese
     <string name="osm_ferry">Praamiliin</string>
     <string name="osm_transit">Trammi- või metrooliin</string>
     <string name="osm_tunnel">Tunnel</string>
-    <string name="osm_range">Lasketiir</string>
+    <string name="osm_range">Sõjaväe lasketiir</string>
     <string name="osm_ambulance_station">Kiirabijaam</string>
     <string name="osm_spikes">Naelutõkked</string>
     <string name="osm_generic_hazard">Üldine oht</string>

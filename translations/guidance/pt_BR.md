@@ -174,3 +174,25 @@ Left for a speaker: `beacon_styles_drop` «Queda» (Microsoft's, "a fall"): «Go
 - `osm_sailmaker` «Confeccionador de Velas» → «Fabricante de Velas Náuticas». «Velas» also means candles, so this is heard as a candle maker.
 - `osm_college` «Faculdade» → «Escola Técnica». «Faculdade» is university-level education in Brazil, which the comment rules out; OpenStreetMap's editor also uses «Escola técnica».
 - `osm_hamlet` «Aldeia» → «Lugarejo». In Brazil «aldeia» is mainly understood as an indigenous village; the everyday word for a tiny settlement is «lugarejo».
+
+**2026-12-29 — 20 more map names whose English was vague, no speaker involved.** The English now says what each feature is. `osm_free_flying` has the name of `osm_pitch_free_flying`, the same places. All `unconfirmed`.
+- `osm_surveillance` «Vigilância» → «Câmera de vigilância»
+- `osm_handicraft` «Loja de artesanato» → «Ateliê de artesanato»
+- `osm_range` «Campo de tiro» → «Campo de tiro militar»
+- `osm_apartment` «Apartamento» → «Apartamento de temporada»
+- `osm_chalet` «Chalé» → «Casa de temporada»
+- `osm_covered_pavilion` «Pavilhão Coberto» → «Área Coberta»
+- `osm_multi` «Uso múltiplo» → «Espaço poliesportivo»
+- `osm_turntable` «Plataforma giratória» → «Plataforma giratória ferroviária»
+- `osm_forestry` «Gestão florestal» → «Escritório florestal»
+- `osm_climbing_adventure` «Parque de escalada» → «Parque de arvorismo»
+- `osm_educational_institution` «Instituição de ensino» → «Escritório de instituição de ensino»
+- `osm_free_flying` «Voo Livre» → «Rampa de Parapente»
+- `osm_vacant` «Imóvel vago» → «Loja vazia»
+- `osm_terminal` «Terminal» → «Terminal de aeroporto»
+- `osm_games` «Loja de jogos» → «Loja de jogos de tabuleiro»
+- `osm_jeweller` «Joalheria» → «Oficina de joias»
+- `osm_retail` «Loja de varejo» → «Prédio de lojas»
+- `osm_music` «Loja de música» → «Loja de discos»
+- `osm_beacon` «Baliza» → «Baliza Náutica»
+- `osm_art` «Loja de arte e materiais artísticos» → «Loja de obras de arte»

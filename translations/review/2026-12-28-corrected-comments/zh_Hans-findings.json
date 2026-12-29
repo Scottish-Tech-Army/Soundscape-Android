@@ -127,7 +127,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "The current text suggests a garden pavilion; this is any roof on posts, such as a canopy over a market or petrol station.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_transit",
@@ -247,7 +247,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "The current text is a shop selling craft goods; this is a workshop where things are made by hand.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_beverages",
@@ -277,7 +277,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "This is a holiday rental flat, but it has the same name as a residential block of flats (osm_apartments).",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_toboggan",
@@ -317,7 +317,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Free flight area\" is not understandable by ear; use the same words as osm_pitch_free_flying, which is the same kind of place.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_upholsterer",
@@ -367,7 +367,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "The current text names the forestry industry; this is a forestry office.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_memorial",
@@ -447,7 +447,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Same name as a sport shooting range; this is a military firing range that a listener needs to tell apart.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_pavillion",
@@ -487,7 +487,7 @@
     "severity": "low",
     "category": "tone",
     "reason": "The current text is a vague, unnatural phrase; this is an empty, closed shop.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_kissing_gate",

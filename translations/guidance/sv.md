@@ -159,3 +159,21 @@ Left for a speaker: `osm_chemist` is «Apotek», the same as the pharmacy. The l
 - `osm_monitoring_station` «Övervakningsstation» → «Mätstation». 'Övervakningsstation' suggests surveillance; this station measures air, weather or water level.
 - `osm_water_utility` «Vattenverk» → «Vattenbolag». 'Vattenverk' is a water treatment plant and already the name of osm_water_works; this is the water company's office.
 - `stationary_on_way` «Ingen rörelse på %1$s» → «Du står stilla på %1$s». 'Ingen rörelse på' says there is no movement or activity on the road; it is the user who is standing still.
+
+**2026-12-29 — 20 more map names whose English was vague, no speaker involved.** The English now says what each feature is. `osm_free_flying` has the name of `osm_pitch_free_flying`, the same places. All `unconfirmed`.
+- `osm_surveillance` «Övervakning» → «Övervakningskamera»
+- `osm_handicraft` «Hantverksbutik» → «Hantverksverkstad»
+- `osm_range` «Skjutbana» → «Militärt skjutfält»
+- `osm_apartment` «Lägenhet» → «Semesterlägenhet»
+- `osm_covered_pavilion` «Övertäckt paviljong» → «Skärmtak»
+- `osm_multi` «Flerbruksanläggning» → «Multisportanläggning»
+- `osm_turntable` «Vändskiva» → «Lokvändskiva»
+- `osm_forestry` «Skogsbruk» → «Skogskontor»
+- `osm_climbing_adventure` «Klätterpark» → «Höghöjdsbana»
+- `osm_educational_institution` «Utbildningsinstitution» → «Kontor för utbildningsorganisation»
+- `osm_free_flying` «Friflygning» → «Skärmflygningsplats»
+- `osm_vacant` «Tom lokal» → «Tom butik»
+- `osm_terminal` «Terminal» → «Flygplatsterminal»
+- `osm_games` «Spelbutik» → «Brädspelsbutik»
+- `osm_retail` «Butik» → «Butiksbyggnad»
+- `osm_music` «Musikaffär» → «Skivaffär»

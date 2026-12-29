@@ -347,7 +347,7 @@
     <string name="osm_merging_lane">Pista de Convergência</string>
     <string name="osm_office_building">Prédio de Escritórios</string>
     <string name="osm_school_building">Prédio Escolar</string>
-    <string name="osm_covered_pavilion">Pavilhão Coberto</string>
+    <string name="osm_covered_pavilion">Área Coberta</string>
     <string name="osm_convenience_store">Loja de Conveniência</string>
     <string name="osm_building_entrance">Entrada de Edifício</string>
     <string name="osm_assembly_point">Ponto de Encontro</string>
@@ -649,7 +649,7 @@ Continue relatando quaisquer problemas, por menores que sejam, por meio de “Co
     <string name="osm_access_point">Ponto de localização de emergência</string>
     <string name="osm_life_ring">Boia salva-vidas</string>
     <string name="osm_generic_info">Informação genérica</string>
-    <string name="osm_turntable">Plataforma giratória</string>
+    <string name="osm_turntable">Plataforma giratória ferroviária</string>
     <string name="osm_survey_point">Marco geodésico</string>
     <string name="osm_snow_net">Rede de contenção de neve</string>
     <string name="osm_silo">Silo</string>
@@ -667,7 +667,7 @@ Continue relatando quaisquer problemas, por menores que sejam, por meio de “Co
     <string name="osm_water_tank">Reservatório de água</string>
     <string name="osm_sty">Chiqueiro</string>
     <string name="osm_navigationaid">Auxílio à navegação aérea</string>
-    <string name="osm_terminal">Terminal</string>
+    <string name="osm_terminal">Terminal de aeroporto</string>
     <string name="osm_water_tap">Torneira de água potável</string>
     <string name="osm_water_well">Poço de água</string>
     <string name="osm_petroleum_well">Poço de petróleo</string>
@@ -685,7 +685,7 @@ Continue relatando quaisquer problemas, por menores que sejam, por meio de “Co
     <string name="osm_traffic_cones">Cones de trânsito</string>
     <string name="osm_firepit">Local para fogueira</string>
     <string name="osm_stone">Pedra</string>
-    <string name="osm_surveillance">Vigilância</string>
+    <string name="osm_surveillance">Câmera de vigilância</string>
     <string name="osm_monitoring_station">Estação de monitoramento</string>
     <string name="osm_wayside_shrine">Oratório</string>
     <string name="osm_wayside_cross">Cruz de beira de estrada</string>
@@ -727,7 +727,7 @@ Continue relatando quaisquer problemas, por menores que sejam, por meio de “Co
     <string name="osm_sun_protection">Loja de toldos</string>
     <string name="osm_sculptor">Ateliê de escultura</string>
     <string name="osm_metal_construction">Serralheria</string>
-    <string name="osm_handicraft">Loja de artesanato</string>
+    <string name="osm_handicraft">Ateliê de artesanato</string>
     <string name="osm_cowshed">Curral</string>
     <string name="osm_cabin">Cabana</string>
     <string name="osm_barn">Celeiro</string>
@@ -750,12 +750,12 @@ Continue relatando quaisquer problemas, por menores que sejam, por meio de “Co
     <string name="osm_running">Pista de Corrida</string>
     <string name="osm_glaziery">Vidraçaria</string>
     <string name="osm_garages">Garagens</string>
-    <string name="osm_retail">Loja de varejo</string>
+    <string name="osm_retail">Prédio de lojas</string>
     <string name="osm_hotel">Hotel</string>
     <string name="osm_camp_site">Área de acampamento</string>
     <string name="osm_rugby_league">Rúgbi de 13</string>
     <string name="osm_roller_skating">Patinação</string>
-    <string name="osm_multi">Uso múltiplo</string>
+    <string name="osm_multi">Espaço poliesportivo</string>
     <string name="osm_ice_hockey">Hóquei no gelo</string>
     <string name="osm_hapkido">Hapkido</string>
     <string name="osm_croquet">Croqué</string>
@@ -770,8 +770,8 @@ Continue relatando quaisquer problemas, por menores que sejam, por meio de “Co
     <string name="osm_funeral_directors">Funerária</string>
     <string name="osm_dry_cleaning">Limpeza a seco</string>
     <string name="osm_copyshop">Copiadora</string>
-    <string name="osm_chalet">Chalé</string>
-    <string name="osm_apartment">Apartamento</string>
+    <string name="osm_chalet">Casa de temporada</string>
+    <string name="osm_apartment">Apartamento de temporada</string>
     <string name="osm_water_ski">Esqui Aquático</string>
     <string name="osm_water_polo">Polo Aquático</string>
     <string name="osm_table_soccer">Pebolim</string>
@@ -946,7 +946,7 @@ Continue relatando quaisquer problemas, por menores que sejam, por meio de “Co
     <string name="osm_it">Serviços de TI</string>
     <string name="osm_foundation">Fundação beneficente</string>
     <string name="osm_employment_agency">Agência de emprego</string>
-    <string name="osm_educational_institution">Instituição de ensino</string>
+    <string name="osm_educational_institution">Escritório de instituição de ensino</string>
     <string name="osm_adoption_agency">Agência de adoção</string>
     <string name="osm_miniature_golf">Minigolfe</string>
     <string name="osm_building">Edifício</string>
@@ -958,7 +958,7 @@ Continue relatando quaisquer problemas, por menores que sejam, por meio de “Co
     <string name="osm_plumber">Encanador</string>
     <string name="osm_plasterer">Gesseiro</string>
     <string name="osm_painter">Pintor</string>
-    <string name="osm_jeweller">Joalheria</string>
+    <string name="osm_jeweller">Oficina de joias</string>
     <string name="osm_floorer">Instalador de pisos</string>
     <string name="osm_distillery">Destilaria</string>
     <string name="osm_carpet_layer">Instalador de carpetes</string>
@@ -992,16 +992,16 @@ Continue relatando quaisquer problemas, por menores que sejam, por meio de “Co
     <string name="osm_gaelic_games">Jogos gaélicos</string>
     <string name="osm_diving">Saltos ornamentais</string>
     <string name="osm_darts">Dardos</string>
-    <string name="osm_climbing_adventure">Parque de escalada</string>
+    <string name="osm_climbing_adventure">Parque de arvorismo</string>
     <string name="osm_basketball">Basquete</string>
     <string name="osm_bandy">Bandy</string>
     <string name="osm_australian_football">Futebol australiano</string>
     <string name="osm_9pin">Boliche de nove pinos</string>
-    <string name="osm_vacant">Imóvel vago</string>
+    <string name="osm_vacant">Loja vazia</string>
     <string name="osm_lottery">Casa lotérica</string>
     <string name="osm_trophy">Loja de troféus</string>
-    <string name="osm_music">Loja de música</string>
-    <string name="osm_games">Loja de jogos</string>
+    <string name="osm_music">Loja de discos</string>
+    <string name="osm_games">Loja de jogos de tabuleiro</string>
     <string name="osm_tyres">Loja de pneus</string>
     <string name="osm_sports">Loja de artigos esportivos</string>
     <string name="osm_outdoor">Loja de artigos para atividades ao ar livre</string>
@@ -1082,7 +1082,7 @@ Continue relatando quaisquer problemas, por menores que sejam, por meio de “Co
     <string name="osm_video_games">Loja de videogames</string>
     <string name="osm_model">Loja de miniaturas e modelos</string>
     <string name="osm_frame">Loja de molduras</string>
-    <string name="osm_art">Loja de arte e materiais artísticos</string>
+    <string name="osm_art">Loja de obras de arte</string>
     <string name="osm_car_parts">Loja de peças automotivas</string>
     <string name="osm_radiotechnics">Loja de equipamentos de rádio e telecomunicações</string>
     <string name="osm_bed">Loja de camas e móveis para quarto</string>
@@ -1102,7 +1102,7 @@ Continue relatando quaisquer problemas, por menores que sejam, por meio de “Co
     <string name="osm_tax_advisor">Consultor tributário</string>
     <string name="osm_private_investigator">Detetive particular</string>
     <string name="osm_government">Órgão governamental</string>
-    <string name="osm_forestry">Gestão florestal</string>
+    <string name="osm_forestry">Escritório florestal</string>
     <string name="osm_estate_agent">Corretor de imóveis</string>
     <string name="osm_spring">Nascente</string>
     <string name="osm_golf_course">Campo de Golfe</string>
@@ -1123,7 +1123,7 @@ Continue relatando quaisquer problemas, por menores que sejam, por meio de “Co
     <string name="osm_swingerclub">Clube de swing</string>
     <string name="osm_doctors">Clínica Médica</string>
     <string name="osm_driving_school">Autoescola</string>
-    <string name="osm_free_flying">Voo Livre</string>
+    <string name="osm_free_flying">Rampa de Parapente</string>
     <string name="osm_religion">Organização religiosa</string>
     <string name="osm_kiosk">Quiosque</string>
     <string name="osm_residential">Área Residencial</string>
@@ -1200,7 +1200,7 @@ Continue relatando quaisquer problemas, por menores que sejam, por meio de “Co
     <string name="osm_peak">Pico</string>
     <string name="osm_storage_tank">Tanque de Armazenamento</string>
     <string name="osm_lighthouse">Farol</string>
-    <string name="osm_beacon">Baliza</string>
+    <string name="osm_beacon">Baliza Náutica</string>
     <string name="osm_port">Porto</string>
     <string name="osm_archaeological_site">Sítio Arqueológico</string>
     <string name="osm_shrine">Santuário</string>
@@ -1323,7 +1323,7 @@ Continue relatando quaisquer problemas, por menores que sejam, por meio de “Co
     <string name="osm_road_works">Obras na Via</string>
     <string name="osm_lock_gate">Comporta da eclusa</string>
     <string name="osm_sinkhole">Afundamento do solo</string>
-    <string name="osm_range">Campo de tiro</string>
+    <string name="osm_range">Campo de tiro militar</string>
     <string name="osm_ambulance_station">Base de ambulância</string>
     <string name="osm_spikes">Faixa perfurante para pneus</string>
     <string name="osm_generic_hazard">Perigo genérico</string>

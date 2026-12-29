@@ -167,7 +167,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "It says 'mountain house', but this is any rented holiday cottage, and it is close to osm_alpine_hut 'Dağ Kulübesi'.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_apartment",
@@ -177,7 +177,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Daire' alone also means circle or office department and doesn't say that it is a holiday let.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_ses_station",
@@ -197,7 +197,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "It names the act of watching or spying, not the CCTV camera.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_signal",
@@ -237,7 +237,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "It says a shop, but the comment describes a workshop, and it shares its name with osm_craft.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_fishing",
@@ -287,7 +287,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "It says 'adventure climbing'; a place with rope walks between trees is a 'macera parkı'.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_model",
@@ -507,7 +507,7 @@
     "severity": "low",
     "category": "terminology",
     "reason": "It names the activity, not the office.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_game_feeding",

@@ -147,7 +147,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Turning disc' suggests a record or plate and says nothing about railway locomotives.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_survey_point",
@@ -237,7 +237,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Watching over' names an activity; the feature is a surveillance camera.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_monitoring_station",
@@ -337,7 +337,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Various uses' says nothing about sport or a place.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_apartment",
@@ -497,7 +497,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Sounds like a school or college; the comment says it is an organisation's office, not a school.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_forestry",
@@ -567,7 +567,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Wasanni' is also sports, so it is confused with the sports shop 'Shagon Kayan Wasanni'.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_outdoor",
@@ -617,7 +617,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Fasaha' alone is now mostly heard as technology, so this sounds like a tech shop.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_arts_centre",
@@ -877,7 +877,7 @@
     "severity": "medium",
     "category": "terminology",
     "reason": "Same name as the sport shooting range; this one is military.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_log",

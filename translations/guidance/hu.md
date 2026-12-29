@@ -253,3 +253,19 @@ Left for a speaker: `contact_support_recording_title` «utazás rögzítése» i
 - `osm_chalet` «Hegyi faház» → «Nyaralóház». Says a wooden house in the mountains; the tag is any rented holiday cottage.
 - `osm_apartment` «Lakás» → «Apartman». Lakás is somebody's home; Apartman is the word for a flat rented to holidaymakers.
 - `osm_horse_stile` «Lóátjáró» → «Átléphető alacsony korlát». Says a crossing for horses, which the comment rules out; it is a low barrier to step over.
+
+**2026-12-29 — 20 more map names whose English was vague, no speaker involved.** The English now says what each feature is. `osm_free_flying` has the name of `osm_pitch_free_flying`, the same places. All `unconfirmed`.
+- `osm_surveillance` «Megfigyelés» → «Térfigyelő kamera»
+- `osm_handicraft` «Kézműves bolt» → «Kézműves műhely»
+- `osm_range` «Lőtér» → «Katonai lőtér»
+- `osm_covered_pavilion` «Fedett pavilon» → «Védőtető»
+- `osm_turntable` «Fordítókorong» → «Vasúti fordítókorong»
+- `osm_educational_institution` «Oktatási intézmény» → «Oktatási szervezet irodája»
+- `osm_free_flying` «Szabadrepülés» → «Siklóernyőzőhely»
+- `osm_vacant` «Üres ingatlan» → «Üres üzlethelyiség»
+- `osm_terminal` «Közlekedési terminál» → «Repülőtéri terminál»
+- `osm_jeweller` «Ékszerbolt» → «Ékszerészműhely»
+- `osm_retail` «Kiskereskedés» → «Üzletház»
+- `osm_music` «Zeneműbolt» → «Lemezbolt»
+- `osm_beacon` «Jelzőfény» → «Hajózási jelzőfény»
+- `osm_art` «Művészeti bolt» → «Műkereskedés»

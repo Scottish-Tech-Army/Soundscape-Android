@@ -112,7 +112,7 @@
     <string name="osm_it">Layanan TI</string>
     <string name="osm_foundation">Yayasan Amal</string>
     <string name="osm_employment_agency">Agen Tenaga Kerja</string>
-    <string name="osm_educational_institution">Institusi Pendidikan</string>
+    <string name="osm_educational_institution">Kantor Lembaga Pendidikan</string>
     <string name="osm_adoption_agency">Agen Adopsi</string>
     <string name="osm_miniature_golf">Mini Golf</string>
     <string name="osm_building">Bangunan</string>
@@ -124,7 +124,7 @@
     <string name="osm_plumber">Tukang Ledeng</string>
     <string name="osm_plasterer">Tukang Plester</string>
     <string name="osm_painter">Tukang Cat</string>
-    <string name="osm_jeweller">Toko Perhiasan</string>
+    <string name="osm_jeweller">Bengkel Perhiasan</string>
     <string name="osm_floorer">Tukang Lantai</string>
     <string name="osm_distillery">Penyulingan</string>
     <string name="osm_carpet_layer">Tukang Pasang Karpet</string>
@@ -158,16 +158,16 @@
     <string name="osm_gaelic_games">Olahraga Gaelik</string>
     <string name="osm_diving">Loncat Indah</string>
     <string name="osm_darts">Dart</string>
-    <string name="osm_climbing_adventure">Taman Petualangan Panjat</string>
+    <string name="osm_climbing_adventure">Taman Petualangan Tali</string>
     <string name="osm_basketball">Bola Basket</string>
     <string name="osm_bandy">Bandy</string>
     <string name="osm_australian_football">Sepak Bola Australia</string>
     <string name="osm_9pin">Boling 9-Pin</string>
-    <string name="osm_vacant">Properti Kosong</string>
+    <string name="osm_vacant">Toko Kosong</string>
     <string name="osm_lottery">Toko Lotre</string>
     <string name="osm_trophy">Toko Trofi</string>
-    <string name="osm_music">Toko Musik</string>
-    <string name="osm_games">Toko Permainan</string>
+    <string name="osm_music">Toko Kaset dan CD</string>
+    <string name="osm_games">Toko Permainan Papan</string>
     <string name="osm_tyres">Toko Ban</string>
     <string name="osm_sports">Toko Olahraga</string>
     <string name="osm_outdoor">Toko Perlengkapan Luar Ruang</string>
@@ -310,7 +310,7 @@ Silakan terus laporkan masalah apa pun, sekecil apa pun itu, melalui “Hubungi 
     <string name="trademark_disclaimer">Semua nama produk, nama perusahaan, dan logo pihak ketiga merupakan merek dagang atau merek dagang terdaftar dan tetap menjadi milik masing-masing pemiliknya.</string>
     <string name="osm_office_building">Gedung Perkantoran</string>
     <string name="osm_school_building">Gedung Sekolah</string>
-    <string name="osm_covered_pavilion">Paviliun Beratap</string>
+    <string name="osm_covered_pavilion">Kanopi</string>
     <string name="osm_convenience_store">Minimarket</string>
     <string name="osm_building_entrance">Pintu Masuk Gedung</string>
     <string name="osm_restroom">Toilet</string>
@@ -443,7 +443,7 @@ Silakan terus laporkan masalah apa pun, sekecil apa pun itu, melalui “Hubungi 
     <string name="osm_access_point">Papan Lokasi Darurat</string>
     <string name="osm_life_ring">Pelampung Penyelamat</string>
     <string name="osm_generic_info">Informasi Umum</string>
-    <string name="osm_turntable">Meja Putar</string>
+    <string name="osm_turntable">Meja Putar Lokomotif</string>
     <string name="osm_survey_point">Titik Survei</string>
     <string name="osm_snow_net">Jaring Salju</string>
     <string name="osm_silo">Silo</string>
@@ -461,7 +461,7 @@ Silakan terus laporkan masalah apa pun, sekecil apa pun itu, melalui “Hubungi 
     <string name="osm_water_tank">Tangki Air</string>
     <string name="osm_sty">Kandang Babi</string>
     <string name="osm_navigationaid">Alat Bantu Navigasi Udara</string>
-    <string name="osm_terminal">Terminal</string>
+    <string name="osm_terminal">Terminal Bandara</string>
     <string name="osm_water_tap">Keran Air</string>
     <string name="osm_water_well">Sumur Air</string>
     <string name="osm_petroleum_well">Sumur Minyak</string>
@@ -479,7 +479,7 @@ Silakan terus laporkan masalah apa pun, sekecil apa pun itu, melalui “Hubungi 
     <string name="osm_traffic_cones">Kerucut Lalu Lintas</string>
     <string name="osm_firepit">Tempat Api Unggun</string>
     <string name="osm_stone">Batu</string>
-    <string name="osm_surveillance">Pengawasan</string>
+    <string name="osm_surveillance">Kamera CCTV</string>
     <string name="osm_monitoring_station">Stasiun Pemantauan</string>
     <string name="osm_wayside_shrine">Kuil Tepi Jalan</string>
     <string name="osm_wayside_cross">Salib Tepi Jalan</string>
@@ -521,7 +521,7 @@ Silakan terus laporkan masalah apa pun, sekecil apa pun itu, melalui “Hubungi 
     <string name="osm_sun_protection">Toko Awning dan Kerai</string>
     <string name="osm_sculptor">Studio Pematung</string>
     <string name="osm_metal_construction">Bengkel Konstruksi Logam</string>
-    <string name="osm_handicraft">Toko Kerajinan Tangan</string>
+    <string name="osm_handicraft">Bengkel Kerajinan Tangan</string>
     <string name="osm_cowshed">Kandang Sapi</string>
     <string name="osm_cabin">Pondok</string>
     <string name="osm_barn">Lumbung</string>
@@ -544,12 +544,12 @@ Silakan terus laporkan masalah apa pun, sekecil apa pun itu, melalui “Hubungi 
     <string name="osm_running">Lintasan Lari</string>
     <string name="osm_glaziery">Toko Kaca</string>
     <string name="osm_garages">Garasi</string>
-    <string name="osm_retail">Toko Ritel</string>
+    <string name="osm_retail">Gedung Pertokoan</string>
     <string name="osm_hotel">Hotel</string>
     <string name="osm_camp_site">Area Perkemahan</string>
     <string name="osm_rugby_league">Rugbi Liga</string>
     <string name="osm_roller_skating">Sepatu Roda</string>
-    <string name="osm_multi">Multiguna</string>
+    <string name="osm_multi">Arena Olahraga Serbaguna</string>
     <string name="osm_ice_hockey">Hoki Es</string>
     <string name="osm_hapkido">Hapkido</string>
     <string name="osm_croquet">Lapangan Kroket</string>
@@ -564,8 +564,8 @@ Silakan terus laporkan masalah apa pun, sekecil apa pun itu, melalui “Hubungi 
     <string name="osm_funeral_directors">Rumah Duka</string>
     <string name="osm_dry_cleaning">Cuci Kering</string>
     <string name="osm_copyshop">Toko Fotokopi</string>
-    <string name="osm_chalet">Chalet</string>
-    <string name="osm_apartment">Apartemen</string>
+    <string name="osm_chalet">Vila</string>
+    <string name="osm_apartment">Apartemen Liburan</string>
     <string name="osm_water_ski">Ski Air</string>
     <string name="osm_water_polo">Polo Air</string>
     <string name="osm_table_soccer">Sepak Bola Meja</string>
@@ -662,7 +662,7 @@ Silakan terus laporkan masalah apa pun, sekecil apa pun itu, melalui “Hubungi 
     <string name="osm_video_games">Toko Video Game</string>
     <string name="osm_model">Toko Model Miniatur</string>
     <string name="osm_frame">Toko Bingkai</string>
-    <string name="osm_art">Toko Seni</string>
+    <string name="osm_art">Toko Karya Seni</string>
     <string name="osm_car_parts">Toko Suku Cadang Mobil</string>
     <string name="osm_radiotechnics">Toko Peralatan Radio</string>
     <string name="osm_bed">Toko Tempat Tidur</string>
@@ -682,7 +682,7 @@ Silakan terus laporkan masalah apa pun, sekecil apa pun itu, melalui “Hubungi 
     <string name="osm_tax_advisor">Konsultan Pajak</string>
     <string name="osm_private_investigator">Detektif Swasta</string>
     <string name="osm_government">Kantor Pemerintah</string>
-    <string name="osm_forestry">Kehutanan</string>
+    <string name="osm_forestry">Kantor Kehutanan</string>
     <string name="osm_estate_agent">Agen Real Estat</string>
     <string name="osm_spring">Mata Air</string>
     <string name="osm_golf_course">Lapangan Golf</string>
@@ -703,7 +703,7 @@ Silakan terus laporkan masalah apa pun, sekecil apa pun itu, melalui “Hubungi 
     <string name="osm_swingerclub">Klub Swinger</string>
     <string name="osm_doctors">Praktik Dokter</string>
     <string name="osm_driving_school">Sekolah Mengemudi</string>
-    <string name="osm_free_flying">Terbang Bebas</string>
+    <string name="osm_free_flying">Lokasi Paralayang</string>
     <string name="osm_religion">Organisasi Keagamaan</string>
     <string name="osm_kiosk">Kios</string>
     <string name="osm_residential">Kawasan Permukiman</string>
@@ -1322,7 +1322,7 @@ Silakan terus laporkan masalah apa pun, sekecil apa pun itu, melalui “Hubungi 
     <string name="osm_road_works">Perbaikan Jalan</string>
     <string name="osm_lock_gate">Pintu Air</string>
     <string name="osm_sinkhole">Lubang Amblesan</string>
-    <string name="osm_range">Lapangan Tembak</string>
+    <string name="osm_range">Lapangan Tembak Militer</string>
     <string name="osm_ambulance_station">Pos Ambulans</string>
     <string name="osm_spikes">Paku Ban</string>
     <string name="osm_generic_hazard">Bahaya Umum</string>

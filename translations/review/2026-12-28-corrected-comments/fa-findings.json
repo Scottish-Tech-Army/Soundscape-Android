@@ -57,7 +57,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "CROSS-LANGUAGE: the English says shop but the comment says a workshop where things are made by hand; the name is also shared with osm_craft.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_coffee",
@@ -177,7 +177,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Says 'covered gazebo'; the feature is any open-sided roof, such as a petrol station or market canopy.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_transit",
@@ -197,7 +197,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Alone, the term also means a record turntable, which the comment rules out; it needs the word locomotive.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_roundhouse",
@@ -227,7 +227,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Alone, the word usually means a bus terminal; this is an airport terminal building.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_surveillance",
@@ -237,7 +237,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Monitoring system' is vague; the feature is a CCTV camera.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_waste_disposal",
@@ -277,7 +277,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Says 'mountain hut', easily confused with osm_alpine_hut; it is a holiday cottage to rent, anywhere.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_repair",
@@ -307,7 +307,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "CROSS-LANGUAGE: the English says shop but the comment says a workshop that makes and repairs jewellery; the current text means a jewellery seller.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_games",
@@ -317,7 +317,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Game shop' is usually heard as video games, which are osm_video_games; this one sells board and card games.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_energy",
@@ -457,7 +457,7 @@
     "severity": "low",
     "category": "terminology",
     "reason": "Literal 'adventurous ascent complex' is not something a speaker would say; it is an adventure park.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_outdoor",

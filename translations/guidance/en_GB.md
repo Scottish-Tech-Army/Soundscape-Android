@@ -147,3 +147,25 @@ Left for a person: `osm_water_tap` «Drinking Water Tap» promises that the wate
 - `osm_training_area` «Training Area» → «Military Training Area»
 - `osm_signal` «Signal» → «Railway Signal»
 - `osm_energy` «Energy Company» → «Energy Equipment Shop»
+
+**2026-12-29 — 20 more map names whose English was vague, no speaker involved.** The English now says what each feature is. `osm_free_flying` has the name of `osm_pitch_free_flying`, the same places. All `unconfirmed`.
+- `osm_surveillance` «Surveillance System» → «CCTV Camera»
+- `osm_handicraft` «Craft Shop» → «Craft Workshop»
+- `osm_range` «Firing Range» → «Military Firing Range»
+- `osm_apartment` «Flat» → «Holiday Flat»
+- `osm_chalet` «Chalet» → «Holiday Cottage»
+- `osm_covered_pavilion` «Covered Pavilion» → «Canopy»
+- `osm_multi` «Multi-use Sports Facility» → «Multi-Sport Venue»
+- `osm_turntable` «Turntable» → «Railway Turntable»
+- `osm_forestry` «Forestry» → «Forestry Office»
+- `osm_climbing_adventure` «Climbing Adventure» → «High Ropes Course»
+- `osm_educational_institution` «Educational Institution» → «Educational Organisation Office»
+- `osm_free_flying` «Free Flight» → «Paragliding Site»
+- `osm_vacant` «Vacant Property» → «Vacant Shop»
+- `osm_terminal` «Terminal» → «Airport Terminal»
+- `osm_games` «Games Shop» → «Board Game Shop»
+- `osm_jeweller` «Jewellery Shop» → «Jewellery Workshop»
+- `osm_retail` «Retail Shop» → «Retail Building»
+- `osm_music` «Music Shop» → «Record Shop»
+- `osm_beacon` «Beacon» → «Shipping Beacon»
+- `osm_art` «Art Shop» → «Art Dealer»

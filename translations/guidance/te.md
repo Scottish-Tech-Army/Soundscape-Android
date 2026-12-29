@@ -134,3 +134,23 @@ Left for a speaker:
 - `osm_saddler` «జీన్ల తయారీదారు» → «గుర్రపు జీనుల తయారీదారు». జీన్ల is heard as "jeans"; the word for a saddle is జీను, plural జీనులు.
 - `osm_subway` «సబ్‌వే స్టేషన్» → «మెట్రో స్టేషన్». «సబ్‌వే» is a pedestrian underpass in India; changed with `osm_subway_entrance`.
 - `osm_subway_named` «%1$s సబ్‌వే స్టేషన్» → «%1$s మెట్రో స్టేషన్». «సబ్‌వే» is a pedestrian underpass in India; changed with `osm_subway_entrance`.
+
+**2026-12-29 — 20 more map names whose English was vague, no speaker involved.** The English now says what each feature is. `osm_free_flying` has the name of `osm_pitch_free_flying`, the same places. All `unconfirmed`.
+- `osm_surveillance` «నిఘా» → «నిఘా కెమెరా»
+- `osm_handicraft` «హస్తకళల దుకాణం» → «హస్తకళల కార్యశాల»
+- `osm_range` «కాల్పుల మైదానం» → «సైనిక కాల్పుల మైదానం»
+- `osm_apartment` «అపార్ట్‌మెంట్» → «పర్యాటక అద్దె ఫ్లాట్»
+- `osm_chalet` «చాలెట్» → «అద్దె కాటేజీ»
+- `osm_covered_pavilion` «కప్పబడిన మండపం» → «స్తంభాలపై పైకప్పు»
+- `osm_multi` «బహుళ వినియోగం» → «బహుళ క్రీడల ప్రాంగణం»
+- `osm_turntable` «టర్న్‌టేబుల్» → «రైలు ఇంజిన్ టర్న్‌టేబుల్»
+- `osm_climbing_adventure` «సాహస క్లైంబింగ్» → «రోప్ అడ్వెంచర్ పార్క్»
+- `osm_educational_institution` «విద్యా సంస్థ» → «విద్యా సంస్థ కార్యాలయం»
+- `osm_free_flying` «ఫ్రీ ఫ్లయింగ్ ప్రాంతం» → «పారాగ్లైడింగ్ స్థలం»
+- `osm_vacant` «ఖాళీ ఆస్తి» → «ఖాళీ దుకాణం»
+- `osm_terminal` «టెర్మినల్» → «విమానాశ్రయ టెర్మినల్»
+- `osm_games` «ఆటల దుకాణం» → «బోర్డ్ గేమ్‌ల దుకాణం»
+- `osm_jeweller` «నగల దుకాణం» → «నగల తయారీ కేంద్రం»
+- `osm_retail` «రిటైల్ దుకాణం» → «దుకాణాల భవనం»
+- `osm_music` «సంగీత దుకాణం» → «మ్యూజిక్ సీడీల దుకాణం»
+- `osm_art` «కళా దుకాణం» → «కళాఖండాల దుకాణం»

@@ -369,7 +369,7 @@
     <string name="osm_merging_lane">لاین ادغام</string>
     <string name="osm_office_building">ساختمان اداری</string>
     <string name="osm_school_building">مدرسه</string>
-    <string name="osm_covered_pavilion">آلاچیق سرپوشیده</string>
+    <string name="osm_covered_pavilion">سایبان</string>
     <string name="osm_convenience_store">بقالی</string>
     <string name="osm_building_entrance">ورودی ساختمان</string>
     <string name="osm_assembly_point">نقطه‌ی تجمع</string>
@@ -646,7 +646,7 @@
     <string name="osm_access_point">تابلوی موقعیت اضطراری</string>
     <string name="osm_life_ring">حلقه نجات</string>
     <string name="osm_generic_info">اطلاعات عمومی</string>
-    <string name="osm_turntable">صفحه گردان</string>
+    <string name="osm_turntable">صفحهٔ گردان لوکوموتیو</string>
     <string name="osm_survey_point">نقطه نقشه‌برداری</string>
     <string name="osm_snow_net">تور مهار برف</string>
     <string name="osm_silo">سیلو</string>
@@ -664,7 +664,7 @@
     <string name="osm_water_tank">مخزن آب</string>
     <string name="osm_sty">محل نگهداری خوک</string>
     <string name="osm_navigationaid">وسیله ناوبری هوایی</string>
-    <string name="osm_terminal">پایانه</string>
+    <string name="osm_terminal">پایانهٔ فرودگاه</string>
     <string name="osm_water_tap">شیر آب</string>
     <string name="osm_water_well">چاه آب</string>
     <string name="osm_petroleum_well">چاه نفت</string>
@@ -682,7 +682,7 @@
     <string name="osm_traffic_cones">مخروط‌های ترافیکی</string>
     <string name="osm_firepit">آتشدان</string>
     <string name="osm_stone">سنگ ایستاده</string>
-    <string name="osm_surveillance">سیستم نظارتی</string>
+    <string name="osm_surveillance">دوربین مداربسته</string>
     <string name="osm_monitoring_station">ایستگاه پایش</string>
     <string name="osm_wayside_shrine">زیارتگاه کنار راه</string>
     <string name="osm_wayside_cross">صلیب کنار راه</string>
@@ -724,7 +724,7 @@
     <string name="osm_sun_protection">نصب سایبان و کرکره</string>
     <string name="osm_sculptor">آتلیه مجسمه‌سازی</string>
     <string name="osm_metal_construction">کارگاه ساخت سازه‌های فلزی</string>
-    <string name="osm_handicraft">فروشگاه صنایع دستی</string>
+    <string name="osm_handicraft">کارگاه صنایع دستی</string>
     <string name="osm_cowshed">طویله</string>
     <string name="osm_cabin">کلبه</string>
     <string name="osm_barn">انبار مزرعه</string>
@@ -747,12 +747,12 @@
     <string name="osm_running">پیست دویدن</string>
     <string name="osm_glaziery">شیشه‌فروشی</string>
     <string name="osm_garages">گاراژهای پارک خودرو</string>
-    <string name="osm_retail">فروشگاه خرده‌فروشی</string>
+    <string name="osm_retail">ساختمان فروشگاهی</string>
     <string name="osm_hotel">هتل</string>
     <string name="osm_camp_site">محل کمپ</string>
     <string name="osm_rugby_league">زمین راگبی لیگ</string>
     <string name="osm_roller_skating">پیست رولر اسکیت</string>
-    <string name="osm_multi">مجموعهٔ چندمنظوره</string>
+    <string name="osm_multi">مجموعهٔ ورزشی چندمنظوره</string>
     <string name="osm_ice_hockey">هاکی روی یخ</string>
     <string name="osm_hapkido">هاپکیدو</string>
     <string name="osm_croquet">کروکه</string>
@@ -767,8 +767,8 @@
     <string name="osm_funeral_directors">دفتر خدمات تشییع جنازه</string>
     <string name="osm_dry_cleaning">خشکشویی</string>
     <string name="osm_copyshop">مرکز تکثیر و چاپ</string>
-    <string name="osm_chalet">کلبهٔ کوهستانی</string>
-    <string name="osm_apartment">آپارتمان</string>
+    <string name="osm_chalet">ویلای اجاره‌ای</string>
+    <string name="osm_apartment">آپارتمان گردشگری</string>
     <string name="osm_water_ski">اسکی روی آب</string>
     <string name="osm_water_polo">واترپلو</string>
     <string name="osm_table_soccer">فوتبال دستی</string>
@@ -943,7 +943,7 @@
     <string name="osm_it">خدمات فناوری اطلاعات</string>
     <string name="osm_foundation">بنیاد خیریه</string>
     <string name="osm_employment_agency">دفتر کاریابی</string>
-    <string name="osm_educational_institution">مؤسسه آموزشی</string>
+    <string name="osm_educational_institution">دفتر مؤسسهٔ آموزشی</string>
     <string name="osm_adoption_agency">آژانس فرزندخواندگی</string>
     <string name="osm_miniature_golf">مینی‌گلف</string>
     <string name="osm_building">ساختمان</string>
@@ -955,7 +955,7 @@
     <string name="osm_plumber">لوله‌کش</string>
     <string name="osm_plasterer">گچ‌کار</string>
     <string name="osm_painter">نقاش ساختمان</string>
-    <string name="osm_jeweller">جواهرفروشی</string>
+    <string name="osm_jeweller">جواهرسازی</string>
     <string name="osm_floorer">نصاب کف</string>
     <string name="osm_distillery">کارخانه تقطیر</string>
     <string name="osm_carpet_layer">نصاب فرش</string>
@@ -989,16 +989,16 @@
     <string name="osm_gaelic_games">بازی‌های گِلیک</string>
     <string name="osm_diving">شیرجه</string>
     <string name="osm_darts">دارت</string>
-    <string name="osm_climbing_adventure">مجموعهٔ صعود ماجراجویانه</string>
+    <string name="osm_climbing_adventure">پارک ماجراجویی</string>
     <string name="osm_basketball">زمین بسکتبال</string>
     <string name="osm_bandy">زمین بَندی (ورزش روی یخ)</string>
     <string name="osm_australian_football">زمین فوتبال استرالیایی</string>
     <string name="osm_9pin">بولینگ نه‌پین</string>
-    <string name="osm_vacant">ملک خالی</string>
+    <string name="osm_vacant">مغازهٔ خالی</string>
     <string name="osm_lottery">فروشگاه بخت‌آزمایی</string>
     <string name="osm_trophy">فروشگاه کاپ و مدال</string>
-    <string name="osm_music">فروشگاه موسیقی</string>
-    <string name="osm_games">فروشگاه بازی</string>
+    <string name="osm_music">فروشگاه آلبوم موسیقی</string>
+    <string name="osm_games">فروشگاه بازی‌های رومیزی</string>
     <string name="osm_tyres">فروشگاه لاستیک</string>
     <string name="osm_sports">فروشگاه لوازم ورزشی</string>
     <string name="osm_outdoor">فروشگاه تجهیزات فضای باز</string>
@@ -1099,7 +1099,7 @@
     <string name="osm_tax_advisor">مشاور مالیاتی</string>
     <string name="osm_private_investigator">کارآگاه خصوصی</string>
     <string name="osm_government">اداره دولتی</string>
-    <string name="osm_forestry">جنگلداری</string>
+    <string name="osm_forestry">ادارهٔ جنگلداری</string>
     <string name="osm_estate_agent">مشاور املاک</string>
     <string name="osm_spring">چشمه</string>
     <string name="osm_golf_course">زمین گلف</string>
@@ -1120,7 +1120,7 @@
     <string name="osm_swingerclub">باشگاه روابط جنسی (ویژهٔ بزرگسالان)</string>
     <string name="osm_doctors">مطب پزشکان</string>
     <string name="osm_driving_school">آموزشگاه رانندگی</string>
-    <string name="osm_free_flying">پرواز آزاد</string>
+    <string name="osm_free_flying">محل پاراگلایدر</string>
     <string name="osm_religion">سازمان مذهبی</string>
     <string name="osm_kiosk">دکه</string>
     <string name="osm_residential">منطقه مسکونی</string>
@@ -1197,7 +1197,7 @@
     <string name="osm_peak">قله</string>
     <string name="osm_storage_tank">مخزن ذخیره</string>
     <string name="osm_lighthouse">فانوس دریایی</string>
-    <string name="osm_beacon">چراغ نشانگر</string>
+    <string name="osm_beacon">چراغ راهنمای کشتی‌ها</string>
     <string name="osm_port">بندر</string>
     <string name="osm_archaeological_site">محوطهٔ باستانی</string>
     <string name="osm_shrine">زیارتگاه</string>
@@ -1320,7 +1320,7 @@
     <string name="osm_road_works">کارهای جاده‌ای</string>
     <string name="osm_lock_gate">دریچهٔ آب‌بند</string>
     <string name="osm_sinkhole">گودال فرونشست</string>
-    <string name="osm_range">میدان تیراندازی</string>
+    <string name="osm_range">میدان تیر نظامی</string>
     <string name="osm_ambulance_station">ایستگاه آمبولانس</string>
     <string name="osm_spikes">نوار میخ‌دار</string>
     <string name="osm_generic_hazard">خطر عمومی</string>

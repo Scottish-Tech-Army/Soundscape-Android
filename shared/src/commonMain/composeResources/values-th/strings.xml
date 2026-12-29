@@ -34,7 +34,7 @@
     <string name="osm_video_games">ร้านวิดีโอเกม</string>
     <string name="osm_model">ร้านโมเดล</string>
     <string name="osm_frame">ร้านทำกรอบรูป</string>
-    <string name="osm_art">ร้านศิลปะ</string>
+    <string name="osm_art">ร้านขายงานศิลปะ</string>
     <string name="osm_car_parts">ร้านอะไหล่รถยนต์</string>
     <string name="osm_radiotechnics">ร้านอุปกรณ์วิทยุ</string>
     <string name="osm_bed">ร้านเตียงนอน</string>
@@ -75,7 +75,7 @@
     <string name="osm_swingerclub">คลับสวิงเกอร์</string>
     <string name="osm_doctors">คลินิกแพทย์</string>
     <string name="osm_driving_school">โรงเรียนสอนขับรถ</string>
-    <string name="osm_free_flying">พื้นที่กีฬาการบินอิสระ</string>
+    <string name="osm_free_flying">จุดร่มร่อน</string>
     <string name="osm_religion">องค์กรศาสนา</string>
     <string name="osm_kiosk">ซุ้มขายของ</string>
     <string name="osm_residential">พื้นที่ที่อยู่อาศัย</string>
@@ -153,7 +153,7 @@
     <string name="osm_peak">ยอดเขา</string>
     <string name="osm_storage_tank">ถังเก็บของเหลวหรือก๊าซ</string>
     <string name="osm_lighthouse">ประภาคาร</string>
-    <string name="osm_beacon">สัญญาณนำทาง</string>
+    <string name="osm_beacon">สัญญาณนำทางเรือ</string>
     <string name="osm_port">ท่าเรือ</string>
     <string name="osm_archaeological_site">แหล่งโบราณคดี</string>
     <string name="osm_train_station">สถานีรถไฟ</string>
@@ -384,7 +384,7 @@
     <string name="osm_water_tank">ถังเก็บน้ำ</string>
     <string name="osm_sty">เล้าหมู</string>
     <string name="osm_navigationaid">เครื่องช่วยเดินอากาศ</string>
-    <string name="osm_terminal">อาคารผู้โดยสาร</string>
+    <string name="osm_terminal">อาคารผู้โดยสารสนามบิน</string>
     <string name="osm_water_tap">ก๊อกน้ำ</string>
     <string name="osm_water_well">บ่อน้ำ</string>
     <string name="osm_petroleum_well">บ่อน้ำมัน</string>
@@ -444,7 +444,7 @@
     <string name="osm_sun_protection">ร้านกันสาดและมู่ลี่</string>
     <string name="osm_sculptor">สตูดิโอช่างแกะสลัก</string>
     <string name="osm_metal_construction">ร้านงานโครงสร้างโลหะ</string>
-    <string name="osm_handicraft">ร้านหัตถกรรม</string>
+    <string name="osm_handicraft">โรงงานหัตถกรรม</string>
     <string name="osm_cowshed">โรงเรือนวัว</string>
     <string name="osm_cabin">กระท่อมไม้</string>
     <string name="osm_barn">ยุ้งฉาง</string>
@@ -467,12 +467,12 @@
     <string name="osm_running">ลู่วิ่ง</string>
     <string name="osm_glaziery">ร้านกระจก</string>
     <string name="osm_garages">โรงจอดรถ</string>
-    <string name="osm_retail">ร้านค้าปลีก</string>
+    <string name="osm_retail">อาคารร้านค้า</string>
     <string name="osm_hotel">โรงแรม</string>
     <string name="osm_camp_site">ลานตั้งแคมป์</string>
     <string name="osm_rugby_league">สนามรักบี้ลีก</string>
     <string name="osm_roller_skating">ลานสเก็ตโรลเลอร์</string>
-    <string name="osm_multi">อเนกประสงค์</string>
+    <string name="osm_multi">สนามกีฬาอเนกประสงค์</string>
     <string name="osm_ice_hockey">ลานฮอกกี้น้ำแข็ง</string>
     <string name="osm_hapkido">ฮับคิโด</string>
     <string name="osm_croquet">สนามครอเกต์</string>
@@ -488,7 +488,7 @@
     <string name="osm_dry_cleaning">ร้านซักแห้ง</string>
     <string name="osm_copyshop">ร้านถ่ายเอกสาร</string>
     <string name="osm_chalet">บ้านพักตากอากาศ</string>
-    <string name="osm_apartment">อพาร์ตเมนต์</string>
+    <string name="osm_apartment">ห้องพักตากอากาศ</string>
     <string name="osm_water_ski">สกีน้ำ</string>
     <string name="osm_water_polo">โปโลน้ำ</string>
     <string name="osm_table_soccer">โต๊ะฟุตบอล</string>
@@ -878,7 +878,7 @@
     <string name="trademark_disclaimer">ผลิตภัณฑ์ ชื่อบริษัท และโลโก้ของบุคคลที่สามทั้งหมดเป็นเครื่องหมายการค้าหรือเครื่องหมายการค้าจดทะเบียน และยังคงเป็นทรัพย์สินของเจ้าของแต่ละราย</string>
     <string name="osm_office_building">อาคารสำนักงาน</string>
     <string name="osm_school_building">อาคารโรงเรียน</string>
-    <string name="osm_covered_pavilion">ศาลา</string>
+    <string name="osm_covered_pavilion">หลังคาคลุม</string>
     <string name="osm_convenience_store">ร้านสะดวกซื้อ</string>
     <string name="osm_building_entrance">ทางเข้าอาคาร</string>
     <string name="osm_restroom">ห้องน้ำ</string>
@@ -1011,7 +1011,7 @@
     <string name="osm_access_point">ป้ายระบุตำแหน่งฉุกเฉิน</string>
     <string name="osm_life_ring">ห่วงชูชีพ</string>
     <string name="osm_generic_info">ข้อมูลทั่วไป</string>
-    <string name="osm_turntable">แท่นหมุน</string>
+    <string name="osm_turntable">วงเวียนกลับรถจักร</string>
     <string name="osm_survey_point">จุดสำรวจ</string>
     <string name="osm_snow_net">ตาข่ายกันหิมะ</string>
     <string name="osm_silo">ไซโล</string>
@@ -1130,7 +1130,7 @@
     <string name="osm_it">บริการไอที</string>
     <string name="osm_foundation">มูลนิธิ</string>
     <string name="osm_employment_agency">บริษัทจัดหางาน</string>
-    <string name="osm_educational_institution">สถาบันการศึกษา</string>
+    <string name="osm_educational_institution">สำนักงานองค์กรการศึกษา</string>
     <string name="osm_adoption_agency">หน่วยงานรับบุตรบุญธรรม</string>
     <string name="osm_miniature_golf">มินิกอล์ฟ</string>
     <string name="osm_building">อาคาร</string>
@@ -1142,7 +1142,7 @@
     <string name="osm_plumber">ช่างประปา</string>
     <string name="osm_plasterer">ช่างฉาบปูน</string>
     <string name="osm_painter">ช่างทาสี</string>
-    <string name="osm_jeweller">ร้านเครื่องประดับ</string>
+    <string name="osm_jeweller">ร้านทำเครื่องประดับ</string>
     <string name="osm_floorer">ช่างปูพื้น</string>
     <string name="osm_distillery">โรงกลั่นสุรา</string>
     <string name="osm_carpet_layer">ช่างปูพรม</string>
@@ -1322,7 +1322,7 @@
     <string name="osm_road_works">งานก่อสร้างถนน</string>
     <string name="osm_lock_gate">ประตูน้ำ</string>
     <string name="osm_sinkhole">หลุมยุบ</string>
-    <string name="osm_range">สนามยิงปืน</string>
+    <string name="osm_range">สนามยิงปืนทหาร</string>
     <string name="osm_ambulance_station">สถานีรถพยาบาล</string>
     <string name="osm_spikes">แผ่นหนามสกัดยาง</string>
     <string name="osm_generic_hazard">อันตรายทั่วไป</string>

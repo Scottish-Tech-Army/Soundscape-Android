@@ -77,7 +77,7 @@
     "severity": "low",
     "category": "meaning",
     "reason": "Word for word; «paviljon» suggests a building, while this is an open roof on posts, a «varikatus».",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_pitch_field_hockey",
@@ -157,7 +157,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Pöördlaud» suggests a rotating table; iD uses «pöördesild» for the railway structure.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_signal",
@@ -187,7 +187,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Valvesüsteem» is a security or burglar alarm system; the feature is a surveillance camera.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_fireplace",
@@ -217,7 +217,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Käsitööpood» is a shop selling handmade goods; this is a workshop where they are made.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_glaziery",
@@ -237,7 +237,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Suvemaja» is a private summer house; a holiday cottage for rent is a «puhkemaja», as in iD.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_apartment",
@@ -247,7 +247,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Korter» is an ordinary home; this is a flat let to holidaymakers, «külaliskorter» in iD.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_ice_stock",
@@ -347,7 +347,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Haridusasutus» is generally understood as a school, which the comment rules out; this is the office of an educational organisation.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_jeweller",
@@ -357,7 +357,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Juveelipood» is a shop, the same thing as osm_jewelry; this is a workshop that makes and repairs jewellery.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_vacant",
@@ -417,7 +417,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Metsandus» is forestry as a field of work, not an office; a local forestry office is a «metskond».",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_insulation",
@@ -457,7 +457,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Majakas» is another everyday word for a lighthouse and is also the core of Soundscape's «helimajakas»; a smaller navigation light is a «tulepaak».",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_chemist",
@@ -537,7 +537,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "The same name as the sports shooting range (osm_pitch_shooting), but this is a military firing range.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_log",

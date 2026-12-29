@@ -154,3 +154,20 @@ Words made consistent: main menu «トップメニュー» (its label), phone «
 - `osm_climbing_adventure` «クライミング施設» → «フィールドアスレチック». Says a climbing facility, but the feature is an adventure park with rope walks and wires.
 - `osm_music` «楽器・音楽ショップ» → «CD・レコード店». Names musical instruments first, but the shop sells recorded music and instruments are a separate feature.
 - `osm_horse_stile` «馬用通路» → «馬用またぎ柵». Says a passage for horses, but it is a low barrier to step over, so a walker is not warned of an obstacle.
+
+**2026-12-29 — 20 more map names whose English was vague, no speaker involved.** The English now says what each feature is. `osm_free_flying` has the name of `osm_pitch_free_flying`, the same places. All `unconfirmed`.
+- `osm_surveillance` «監視» → «監視カメラ»
+- `osm_handicraft` «手工芸店» → «手工芸工房»
+- `osm_range` «射撃場» → «軍用射撃場»
+- `osm_chalet` «シャレー» → «貸別荘»
+- `osm_covered_pavilion` «屋根付きパビリオン» → «屋根付きスペース»
+- `osm_multi` «多目的施設» → «多目的スポーツ施設»
+- `osm_turntable` «旋回台» → «転車台»
+- `osm_forestry` «林業» → «林業事務所»
+- `osm_educational_institution` «教育機関» → «教育機関事務所»
+- `osm_free_flying` «無動力飛行» → «パラグライダー場»
+- `osm_vacant` «空き物件» → «空き店舗»
+- `osm_terminal` «ターミナル» → «空港ターミナル»
+- `osm_jeweller` «宝飾店» → «宝飾工房»
+- `osm_retail` «小売店» → «店舗ビル»
+- `osm_art` «アートショップ» → «美術品店»

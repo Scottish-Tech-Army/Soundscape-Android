@@ -127,3 +127,20 @@ Words made consistent: `menu_manage_callouts` is now «Quản lý thông báo â
 - `osm_kent_carriage_gap` «Khe chắn xe ngựa Kent» → «Hàng cọc chắn ô tô». Says a gap that blocks horse carriages, the opposite: the posts let carriages through and stop cars.
 - `osm_turnstile` «Cửa xoay» → «Cổng xoay». «Cửa xoay» is a revolving door in a building, not a turnstile.
 - `osm_turntable` «Bàn xoay» → «Bàn xoay đầu máy xe lửa». «Bàn xoay» alone is a potter's wheel or rotating table top; nothing says it turns locomotives.
+
+**2026-12-29 — 20 more map names whose English was vague, no speaker involved.** The English now says what each feature is. `osm_free_flying` has the name of `osm_pitch_free_flying`, the same places. All `unconfirmed`.
+- `osm_surveillance` «Giám sát» → «Camera giám sát»
+- `osm_handicraft` «Cửa hàng thủ công mỹ nghệ» → «Xưởng thủ công mỹ nghệ»
+- `osm_range` «Trường bắn» → «Trường bắn quân sự»
+- `osm_apartment` «Căn hộ» → «Căn hộ nghỉ dưỡng»
+- `osm_chalet` «Nhà gỗ nghỉ dưỡng» → «Nhà nghỉ dưỡng»
+- `osm_covered_pavilion` «Nhà mái che» → «Mái che»
+- `osm_multi` «Đa năng» → «Khu thể thao đa năng»
+- `osm_forestry` «Lâm nghiệp» → «Văn phòng lâm nghiệp»
+- `osm_educational_institution` «Cơ sở giáo dục» → «Văn phòng tổ chức giáo dục»
+- `osm_free_flying` «Khu vực bay tự do» → «Khu vực dù lượn»
+- `osm_vacant` «Mặt bằng bỏ trống» → «Cửa hàng bỏ trống»
+- `osm_games` «Cửa hàng trò chơi» → «Cửa hàng board game»
+- `osm_jeweller` «Cửa hàng trang sức» → «Xưởng kim hoàn»
+- `osm_retail` «Cửa hàng bán lẻ» → «Tòa nhà cửa hàng»
+- `osm_art` «Cửa hàng nghệ thuật» → «Cửa hàng tác phẩm nghệ thuật»

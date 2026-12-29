@@ -134,3 +134,20 @@ Left for a speaker: setting a beacon is «angi» in Microsoft's text and the bea
 **2026-12-29 — serious faults from the review against the corrected English comments, no speaker involved.** All `unconfirmed`.
 - `osm_sump_buster` «Høydehinder» → «Bilsperre i veien». Height obstacle suggests a limit on headroom; this is a block in the road surface that damages ordinary cars.
 - `osm_folly` «Folly» → «Prydbygning». The English word is left untranslated and means nothing to a Norwegian listener; this is a building made only for decoration.
+
+**2026-12-29 — 20 more map names whose English was vague, no speaker involved.** The English now says what each feature is. `osm_free_flying` has the name of `osm_pitch_free_flying`, the same places. All `unconfirmed`.
+- `osm_surveillance` «Overvåkning» → «Overvåkningskamera»
+- `osm_handicraft` «Håndverksbutikk» → «Håndverksverksted»
+- `osm_range` «Skytebane» → «Militært skytefelt»
+- `osm_apartment` «Leilighet» → «Ferieleilighet»
+- `osm_covered_pavilion` «Overbygd paviljong» → «Takoverbygg»
+- `osm_multi` «Flerbruksanlegg» → «Flerbruksidrettsanlegg»
+- `osm_turntable` «Dreieskive» → «Svingskive for lokomotiver»
+- `osm_forestry` «Skogbruk» → «Skogbrukskontor»
+- `osm_educational_institution` «Utdanningsinstitusjon» → «Kontor for utdanningsorganisasjon»
+- `osm_free_flying` «Friflyging» → «Paraglidingområde»
+- `osm_vacant` «Ledig lokale» → «Tom butikk»
+- `osm_terminal` «Terminal» → «Flyplassterminal»
+- `osm_games` «Spillbutikk» → «Brettspillbutikk»
+- `osm_retail` «Detaljhandel» → «Butikkbygg»
+- `osm_music` «Musikkbutikk» → «Platebutikk»

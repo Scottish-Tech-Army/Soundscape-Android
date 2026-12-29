@@ -237,7 +237,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "The bare loanword is most likely known as a record player, which the comment rules out.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_mast",
@@ -337,7 +337,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Names a single retail shop, while the feature is a building that contains shops.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_multi",
@@ -347,7 +347,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Multi-use on its own is an incomplete phrase and does not say that this is a sports place.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_chalet",
@@ -357,7 +357,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "The transliterated word chalet is not known in Punjabi and would not be understood by ear.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_apartment",
@@ -367,7 +367,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Identical to osm_apartments (a block of flats); this is a single flat rented to holidaymakers.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_builder",
@@ -407,7 +407,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "ਵਿੱਦਿਅਕ ਅਦਾਰਾ is the usual term for a school or college itself, which the comment rules out; this is an office.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_stand_builder",
@@ -427,7 +427,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Means a thrilling uphill climb and does not suggest a park with rope walks between trees.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_climbing",
@@ -457,7 +457,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Vacant property could be land or a house; the feature is an empty, closed shop.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_games",
@@ -467,7 +467,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "ਗੇਮਾਂ is normally heard as video games, which are osm_video_games; this shop sells board and card games.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_energy",
@@ -567,7 +567,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Heard as woodland or forestry in general; the comment says it is the office, not the forest.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_insulation",
@@ -587,7 +587,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "A word-for-word copy that does not suggest paragliding; osm_pitch_free_flying already uses this clearer name for the same sport.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_food",
