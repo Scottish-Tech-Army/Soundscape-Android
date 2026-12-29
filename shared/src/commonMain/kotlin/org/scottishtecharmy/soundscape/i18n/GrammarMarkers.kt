@@ -728,6 +728,8 @@ private fun italianPhrase(preposition: String, name: String): String {
     }
     val first = name.substringBefore(' ')
     val rest = name.substring(first.length).trimStart()
+    // Not a street word: the app's own osm_entrance_* phrases open with it, and it needs its article
+    if (first.lowercase() == "ingresso") return capitaliseLike(preposition, forms[3]) + first.lowercase() + name.substring(first.length)
     val index = italianArticles.indexOf(first)
     if (index >= 0 && rest.isNotEmpty()) return capitaliseLike(preposition, forms[index]) + " " + rest
     return "$preposition $name"
