@@ -470,6 +470,16 @@ class GrammarMarkersTest {
         assertEquals("Au Centre Pompidou", fr("{fr:À Centre Pompidou}"))
     }
 
+    // The name of a building's entrance is built from the app's own words
+    @Test
+    fun frenchEntrancesTakeTheirArticle() {
+        assertEquals(
+            "Chemin menant à l’entrée principale de Douglas House via Tunnel",
+            fr("Chemin menant {fr:à entrée principale de Douglas House} via Tunnel"),
+        )
+        assertEquals("À proximité de l’entrée", fr("À proximité {fr:de Entrée}"))
+    }
+
     @Test
     fun frenchNamesWithTheirOwnArticleContract() {
         assertEquals("Vous approchez du Bon Marché", fr("Vous approchez {fr:de Le Bon Marché}"))
