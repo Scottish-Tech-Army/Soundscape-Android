@@ -229,3 +229,10 @@ Not changed: «5. Kavşak» is still a question on the sheet, but the blind read
 - `confect_name_to_locked_gate_via` «%2$s üzerinden kilitli kapıya giden %1$s» → «Kilitli kapıya giden, %2$s içeren %1$s». 'Üzerinden' also means 'over the top of', which the comment rules out, so 'Tünel üzerinden' puts the path above the tunnel.
 - `confect_name_to_no_access_gate_via` «%2$s üzerinden girişi yasak kapıya giden %1$s» → «Girişi yasak kapıya giden, %2$s içeren %1$s». 'Üzerinden' also means 'over the top of', which the comment rules out, so 'Tünel üzerinden' puts the path above the tunnel.
 - `osm_kissing_gate` «Turnike Kapı» → «Yaya Çit Kapısı». 'Turnstile gate' names a different barrier and is easily confused with osm_turnstile 'Turnike'.
+
+**2026-12-29 — "to" and "via" made exact (Dave's point, C10), no speaker involved.** «içeren» ("containing") didn't say that it is on the way. The ending comes from the {DAn} marker. All `unconfirmed`.
+- `confect_name_to_via` «%2$s'{A} giden, %3$s içeren %1$s» → «%3$s'{DAn} geçerek %2$s'{A} giden %1$s»
+- `confect_name_via` «%2$s içeren %1$s» → «%2$s'{DAn} geçen %1$s»
+- `confect_name_to_dead_end_via` «Çıkmaza giden, %2$s içeren %1$s» → «%2$s'{DAn} geçerek çıkmaza giden %1$s»
+- `confect_name_to_locked_gate_via` «Kilitli kapıya giden, %2$s içeren %1$s» → «%2$s'{DAn} geçerek kilitli kapıya giden %1$s»
+- `confect_name_to_no_access_gate_via` «Girişi yasak kapıya giden, %2$s içeren %1$s» → «%2$s'{DAn} geçerek girişi yasak kapıya giden %1$s»

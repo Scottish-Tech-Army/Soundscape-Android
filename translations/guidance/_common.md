@@ -228,6 +228,15 @@ edit reaches translators in Weblate only after the component pulls the new
 English source. The hi, ta, ja and tr strings were fixed on 2026-12-28, on Dave's
 decision and without a speaker (HI-G1, TA-G1, JA-G1, TR-G1). zh is unchanged.
 
+**"To" arrives, "via" is on the way (Dave, 2026-12-29).** The app only says "Path to
+X" when following the path leads to X, so a word that means "towards" or "in the
+direction of" says too little. "Via steps" means the steps are still ahead, between the
+user and X, so "with steps" or "containing steps" says too little as well.
+
+> **Case (de, 2026-12-29):** «Pfad mit Tunnel Richtung Moor Road» ("path with a tunnel,
+> towards Moor Road") → «Pfad via Tunnel bis Moor Road». el «με», ro «cu» and tr «içeren»
+> had the same "with" fault.
+
 ## C11 — "goes left" describes a road; it is not a turn instruction
 
 `directions_name_goes_left/right` and `directions_name_continues_ahead` tell

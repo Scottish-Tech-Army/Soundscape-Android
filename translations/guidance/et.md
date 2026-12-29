@@ -175,3 +175,10 @@ Left for a speaker: `osm_chemist` is «Apteek», the same as the pharmacy; is th
 - `confect_name_to_no_access_gate_via` «%1$s läbipääsukeeluga väravani (%2$s kaudu)» → «%1$s läbipääsukeeluga väravani, vahepeal %2$s». Wrong case, not gender: «kaudu» needs the genitive but the word is filled in unchanged; «vahepeal» takes the plain form.
 - `osm_stile` «Ronimisaste» → «Taratrepp». «Ronimisaste» sounds like a climbing grade; iD has «taratrepp», steps over a fence.
 - `osm_log` «Palk» → «Palktõke». «Palk» alone is also the everyday word for wages, and does not say that the path is blocked; compare «Kett-tõke».
+
+**2026-12-29 — "to" and "via" made exact (Dave's point, C10), no speaker involved.** «vahepeal» can also mean "meanwhile"; «teepeal» is "on the way". All `unconfirmed`.
+- `confect_name_to_via` «%1$s kuni %2$s, vahepeal %3$s» → «%1$s kuni %2$s, teepeal %3$s»
+- `confect_name_via` «%1$s, vahepeal %2$s» → «%1$s, teepeal %2$s»
+- `confect_name_to_dead_end_via` «%1$s kuni ummiktee, vahepeal %2$s» → «%1$s kuni ummiktee, teepeal %2$s»
+- `confect_name_to_locked_gate_via` «%1$s lukustatud väravani, vahepeal %2$s» → «%1$s lukustatud väravani, teepeal %2$s»
+- `confect_name_to_no_access_gate_via` «%1$s läbipääsukeeluga väravani, vahepeal %2$s» → «%1$s läbipääsukeeluga väravani, teepeal %2$s»
