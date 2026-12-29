@@ -57,9 +57,10 @@ better than street names. Candidates: «%1$s zur %2$s» / «%1$s Richtung
 %2$s» with «Sackgasse», or a dead-end string that carries its own article
 («einer Sackgasse»).
 
-Now «%1$s Richtung %2$s» and «%1$s, Sackgasse». «Richtung» needs no article.
-The `_via` strings say «mit %N$s» instead of «über», because «Pfad über
-Tunnel» sounds like going over the top of the tunnel.
+Now «%1$s bis %2$s», «%1$s via %3$s bis %2$s» and «%1$s, Sackgasse». «Richtung» and
+«mit» were tried on 2026-12-28 and rejected by Dave on 2026-12-29: "towards" and "with"
+are not what the callout says (C10). Not «über»: «Pfad über Tunnel» sounds like going over
+the top of the tunnel.
 
 ### DE-C1 — Siri phrases are German and live outside Weblate (`agreed`)
 
@@ -75,8 +76,7 @@ Microsoft's files.
 
 1. VoiceOver: «Doppeltippen: Audiobeacon stummschalten» or «Audiobeacon
    stummschalten – doppeltippen»? (DE-B1)
-2. «Fußweg nach Sackgasse»: better as «Fußweg zur Sackgasse» or «Fußweg
-   Richtung Moor Road»? (DE-G1)
+2. «Pfad bis Moor Road», «Pfad via Tunnel bis Moor Road»: natural by ear? (DE-G1)
 3. The four detail levels (Ausführlich / Vereinfacht / Wesentlich / Stumm), renamed 2026-09-30 (C22): clear by ear?
    Better names for the middle two?
 4. Siri phrases «Soundscape Umgebung / Route / Beacon / stoppe Beacon…»: natural?
@@ -185,3 +185,11 @@ Also changed: `menu_manage_locale` «Sprache und Region», `voice_engine` «Text
 - `osm_kent_carriage_gap` «Kent-Durchlass» → «Kutschendurchlass». «Kent-Durchlass» means nothing to a German listener and does not say that it is a gap for carriages.
 - `osm_swing_gate` «Schwenktor» → «Drehschranke».
 - `osm_sally_port` «Ausfallpforte» → «Sicherheitsschleuse». «Ausfallpforte» is an obscure term for medieval fortresses only; the comment describes a controlled entrance with two sets of doors, also at prisons.
+
+**2026-12-29 — "to" and "via" made exact (Dave's point, C10), no speaker involved.** «Richtung» means "towards" and «mit» "with". «bis» says the path arrives and needs no article; «via» puts the steps or tunnel on the way and suits a tunnel, where «über» sounds like going over the top. All `unconfirmed`.
+- `confect_name_to_via` «%1$s mit %3$s Richtung %2$s» → «%1$s via %3$s bis %2$s»
+- `confect_name_via` «%1$s mit %2$s» → «%1$s via %2$s»
+- `confect_name_to_dead_end_via` «%1$s mit %2$s, Sackgasse» → «%1$s via %2$s, Sackgasse»
+- `confect_name_to_locked_gate_via` «%1$s mit %2$s zu verschlossenem Tor» → «%1$s via %2$s zu verschlossenem Tor»
+- `confect_name_to_no_access_gate_via` «%1$s mit %2$s zu Tor mit Zutrittsverbot» → «%1$s via %2$s zu Tor mit Zutrittsverbot»
+- `confect_name_to` «%1$s Richtung %2$s» → «%1$s bis %2$s»

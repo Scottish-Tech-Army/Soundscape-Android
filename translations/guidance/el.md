@@ -172,3 +172,10 @@ Left for a speaker: `osm_dock` «Δεξαμενή» is also a tank («Προβλ
 - `confect_name_to_dead_end_via` «%1$s προς αδιέξοδο μέσω %2$s» → «%1$s με %2$s προς αδιέξοδο». «Μέσω» needs the genitive but the word is filled in unchanged («μέσω Γέφυρα»); «με» fits the unchanged form.
 - `confect_name_to_locked_gate_via` «%1$s προς κλειδωμένη πύλη μέσω %2$s» → «%1$s με %2$s προς κλειδωμένη πύλη». «Μέσω» needs the genitive but the word is filled in unchanged («μέσω Γέφυρα»); «με» fits the unchanged form.
 - `confect_name_to_no_access_gate_via` «%1$s προς πύλη με απαγόρευση εισόδου μέσω %2$s» → «%1$s με %2$s προς πύλη με απαγόρευση εισόδου». «Μέσω» needs the genitive but the word is filled in unchanged («μέσω Γέφυρα»); «με» fits the unchanged form.
+
+**2026-12-29 — "to" and "via" made exact (Dave's point, C10), no speaker involved.** «με» ("with") didn't say that it is on the way. The app's own words are the same in the accusative, so they fit after «από». All `unconfirmed`.
+- `confect_name_to_via` «%1$s με %3$s προς %2$s» → «%1$s προς %2$s, περνώντας από %3$s»
+- `confect_name_via` «%1$s με %2$s» → «%1$s περνώντας από %2$s»
+- `confect_name_to_dead_end_via` «%1$s με %2$s προς αδιέξοδο» → «%1$s προς αδιέξοδο, περνώντας από %2$s»
+- `confect_name_to_locked_gate_via` «%1$s με %2$s προς κλειδωμένη πύλη» → «%1$s προς κλειδωμένη πύλη, περνώντας από %2$s»
+- `confect_name_to_no_access_gate_via` «%1$s με %2$s προς πύλη με απαγόρευση εισόδου» → «%1$s προς πύλη με απαγόρευση εισόδου, περνώντας από %2$s»

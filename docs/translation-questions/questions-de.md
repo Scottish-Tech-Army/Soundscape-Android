@@ -82,18 +82,19 @@ Problem über eine Form gelöst werden, die mit dem Infinitiv funktioniert.
 - „**Audiobeacon stummschalten – doppeltippen**“
 - oder etwas anderes?
 
-### Q2 — „Pfad Richtung Moor Road“ *(Path and dead-end descriptions, changed 2026-12-28)*
+### Q2 — „Pfad bis Moor Road“ *(Path and dead-end descriptions, changed 2026-12-29)*
 
 **Wann man es hört:** beim Gehen, wenn man an einer Abzweigung vorbeikommt.
 Die App sagt, wohin der abzweigende Weg führt.
 
 **Auf Englisch:** „Path to Moor Road“, „Path to Moor Road via Tunnel“, „Path to dead end“.
 
-**Derzeit auf Deutsch:** „Pfad Richtung Moor Road“, „Pfad mit Tunnel Richtung
-Moor Road“, „Pfad, Sackgasse“.
+**Derzeit auf Deutsch:** „Pfad bis Moor Road“, „Pfad via Tunnel bis Moor
+Road“, „Pfad, Sackgasse“.
 
 **Was uns unsicher macht:** Vorher hieß es „Pfad nach Moor Road“ und „Pfad nach
-Sackgasse“, was falsch klang. Die App kann den Artikel des Straßennamens nicht
+Sackgasse“, was falsch klang. „Richtung“ wäre zu ungenau, denn der Weg führt
+wirklich dorthin, und der Tunnel liegt noch vor einem. Die App kann den Artikel des Straßennamens nicht
 kennen. Wir haben das selbst geändert; niemand mit Deutsch als Muttersprache
 hat es bisher geprüft.
 

@@ -155,3 +155,10 @@ Left for a speaker:
 - `confect_name_to_locked_gate_via` «%1$s spre poartă încuiată prin %2$s» → «%1$s spre poartă încuiată, cu %2$s». Same «prin scări» / «prin pod» fault as confect_name_via; change them together.
 - `confect_name_to_no_access_gate_via` «%1$s spre poartă cu acces interzis prin %2$s» → «%1$s spre poartă cu acces interzis, cu %2$s». Same «prin scări» / «prin pod» fault as confect_name_via; change them together.
 - `osm_swing_gate` «Poartă batantă» → «Barieră pivotantă».
+
+**2026-12-29 — "to" and "via" made exact (Dave's point, C10), no speaker involved.** «cu» ("with") didn't say that it is on the way; «pe drum:» does, and leaves the word unchanged. All `unconfirmed`.
+- `confect_name_to_via` «%1$s spre %2$s, cu %3$s» → «%1$s spre %2$s, pe drum: %3$s»
+- `confect_name_via` «%1$s cu %2$s» → «%1$s, pe drum: %2$s»
+- `confect_name_to_dead_end_via` «%1$s spre fundătură, cu %2$s» → «%1$s spre fundătură, pe drum: %2$s»
+- `confect_name_to_locked_gate_via` «%1$s spre poartă încuiată, cu %2$s» → «%1$s spre poartă încuiată, pe drum: %2$s»
+- `confect_name_to_no_access_gate_via` «%1$s spre poartă cu acces interzis, cu %2$s» → «%1$s spre poartă cu acces interzis, pe drum: %2$s»
