@@ -42,6 +42,8 @@ stay nominative, which suits OSM street names (compare IS-G2). But for the
 dead-end case it gives «Polku kohteeseen umpikuja» where a speaker would say
 «Polku umpikujaan». Ask whether it's acceptable, or whether dead end should
 get its own phrasing.
+**2026-12-29:** a blind reader heard a place called "Dead End", so dead ends have their own phrasing,
+«%1$s, umpikuja» (AI choice).
 
 ### FI-C1 — Siri phrases are Finnish and live outside Weblate (`agreed`)
 
@@ -89,12 +91,12 @@ templates must use the wrapped form.**
 
 ## Open questions
 
-1. «Polku kohteeseen umpikuja» or «Polku umpikujaan»? (FI-G1)
+1. «Polku, umpikuja» (since 2026-12-29) or «Polku umpikujaan»? (FI-G1)
 2. Callout «ilmoitus»: confused with phone notifications?
 3. The four detail levels (Yksityiskohtainen / Yksinkertaistettu / Olennainen / Äänetön), renamed 2026-09-30 (C22): clear by ear? Better names for the middle two?
 4. Siri phrases «Soundscape ympäristö / reitti / majakka / pysäytä majakka…»: natural?
 5. Street names are now inflected («Mannerheimintiellä», «Vanhalla Vihdintiellä») instead of «Tiellä X». Right? Any names it gets wrong? (FI-G2)
-6. Clock-face directions «kello %1$s»: heard as a time? «kello kolmessa» / «kello kolmen suunnassa»?
+6. Clock-face directions: «kello kolmessa» since 2026-12-29 (was «kello 3», heard as a time). Right, or «kello kolmen suunnassa»?
 7. `confect_name_*via`: «kulkien %2$s kautta» needed a genitive the name never gets; now «kulkien kohteen %2$s kautta» (same dodge as FI-G1, applied 2026-12-07). Acceptable?
 8. Anything else.
 
@@ -210,3 +212,10 @@ Not changed: the comma in «Herää kun poistut» (see 2026-12-07).
 - `osm_video_games` «Peliliike» → «Videopelikauppa»
 - `osm_transportation` «Liikennepaikka» → «Joukkoliikenteen rakennus»
 - `osm_information_guidepost` «Viitta» → «Opasviitta»
+
+**2026-12-29 — blind review of the spoken callouts, no speaker involved.** A reader who saw only the translation wrote down what the callouts mean, and that was compared with the English. The high-confidence faults were changed. All `unconfirmed`.
+- `confect_name_to_dead_end` (and 1 like it): «%1$s kohteeseen umpikuja» → «%1$s, umpikuja». Heard as: a trip from Haymarket to a destination called "Dead End".
+- `directions_entering_tunnel_named` (and 1 like it): «Siirryt kohteeseen %1$s» → «Menet tunneliin: %1$s». Heard as: you are being moved or switched over to the place Clyde Tunnel.
+- `relative_clock_hour_1` (and 11 like it): «1» → «yhdessä». Heard as: a time of day: "Postbox, 10 metres, six o'clock", for example the collection time.
+- `osm_lawyer`: «Asianajaja» → «Asianajotoimisto». Heard as: a lawyer (the person) is 20 metres away.
+- `confect_name_joins`: «%1$s, joka yhdistää tiet %2$s ja %3$s» → «%1$s kohteiden %2$s ja %3$s välillä». Heard as: on the road "Road", which connects the roads "Parking area" and Station Road.

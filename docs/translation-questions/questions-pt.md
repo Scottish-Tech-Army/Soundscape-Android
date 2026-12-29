@@ -59,18 +59,20 @@ curto também ajuda.
 
 ---
 
-### Q1 — «Caminho para beco sem saída» *(Dead-end way description)*
+### Q1 — «Caminho sem saída» *(Dead-end way description)*
 
 **Quando se ouve:** ao caminhar, quando passa por um desvio. A aplicação diz
 para onde vai esse caminho.
 
 **Em inglês:** «Path to Moor Road», «Path to dead end».
 
-**Como soa agora:** «Caminho para Moor Road», «Caminho para beco sem saída».
+**Como soa agora:** «Caminho para Moor Road», «Caminho sem saída». Até 29 de
+dezembro de 2026 era «Caminho para beco sem saída».
 
-**O que nos deixa em dúvida:** falta um artigo antes de «beco sem saída».
+**O que nos deixa em dúvida:** a frase antiga parecia indicar um caminho que vai dar a
+outra rua sem saída. Nenhum falante nativo verificou ainda a nova.
 
-**A pergunta:** «Caminho para um beco sem saída» é melhor, ou diria outra coisa?
+**A pergunta:** «Caminho sem saída» soa natural, ou diria outra coisa?
 
 ### Q2 — «Está tudo pronto!» *(Gender-free "you're ready", changed 2026-09-30)*
 

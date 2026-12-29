@@ -205,7 +205,7 @@
     <string name="directions_at_junction_inline">при %1$s</string>
     <string name="directions_on_road_and_settlement_since">На %1$s и в близост до %2$s, %3$s от %4$s</string>
     <string name="directions_towards_settlement">към %1$s, на %2$s разстояние</string>
-    <string name="directions_away_from_settlement">далеч от %1$s, на %2$s зад Вас</string>
+    <string name="directions_away_from_settlement">и се отдалечавате от %1$s, вече на %2$s зад Вас</string>
     <string name="directions_near_settlement_inline">близо до %1$s</string>
     <string name="directions_close_to_settlement_inline">в близост до %1$s</string>
     <string name="directions_generic_train">железопътната линия</string>
@@ -285,7 +285,7 @@
     <string name="directions_cardinal_south_west_bound">Посока югозапад</string>
     <string name="directions_cardinal_west_bound">Посока запад</string>
     <string name="directions_cardinal_north_west_bound">Посока северозапад</string>
-    <string name="stationary_on_way">Без движение на %1$s</string>
+    <string name="stationary_on_way">Стоите неподвижно на %1$s</string>
     <plurals name="distance_format_meters">
         <item quantity="one">%1$s метър</item>
         <item quantity="other">%1$s метра</item>
@@ -1153,8 +1153,8 @@
     <string name="osm_bureau_de_change">Обменно бюро</string>
     <string name="osm_stairs">Стълби</string>
     <string name="osm_bicycle_rental">Велосипеди под наем</string>
-    <string name="osm_tram_stop">Спирка на трамвай</string>
-    <string name="osm_tram_stop_named">Спирка на трамвай: %1$s</string>
+    <string name="osm_tram_stop">Трамвайна спирка</string>
+    <string name="osm_tram_stop_named">Трамвайна спирка: %1$s</string>
     <string name="osm_subway">Метростанция</string>
     <string name="osm_subway_named">Метростанция %1$s</string>
     <string name="osm_hampshire_gate">Телена порта</string>
@@ -1527,7 +1527,7 @@
     <string name="confect_name_to">%1$s към %2$s</string>
     <string name="confect_name_joins">%1$s между %2$s и %3$s</string>
     <string name="confect_name_via">%1$s през %2$s</string>
-    <string name="confect_name_pavement_next_to">Тротоар до %1$s</string>
+    <string name="confect_name_pavement_next_to">Тротоар покрай %1$s</string>
     <string name="confect_name_pavement">Тротоар</string>
     <string name="confect_name_dead_end">задънена улица</string>
     <string name="offline_maps_title">Офлайн карти</string>
@@ -1577,7 +1577,7 @@
     <string name="route_waypoint_progress">Маршрут %1$s на пътна точка %2$s от %3$s</string>
     <string name="callouts_audio_beacon_distance">Маякът в момента е на %1$s разстояние</string>
     <string name="directions_street_settlement">%1$s, %2$s</string>
-    <string name="confect_name_next_to">%1$s до %2$s</string>
+    <string name="confect_name_next_to">%1$s покрай %2$s</string>
     <string name="street_description_relative_near">На %1$s близо до %2$s</string>
     <string name="directions_road_with_ref_and_name">%1$s (%2$s)</string>
     <string name="oboe_copyright">[Библиотеката Oboe ©The Android Open Source Project](https://github.com/google/oboe) се използва за възпроизвеждане на звука с ниска латентност и е предоставена за използване съгласно [лиценз Apache 2.0](https://github.com/google/oboe/blob/main/LICENSE).</string>
@@ -1742,8 +1742,8 @@
     <string name="open_in_app_dialog_title">Изберете с кое приложение да се отвори</string>
     <string name="open_in_app_remember">Винаги да се използва това приложение</string>
     <string name="open_in_app_change">Избиране на друго приложение</string>
-    <string name="confect_name_to_dead_end">%1$s към задънена улица</string>
-    <string name="confect_name_to_dead_end_via">%1$s към задънена улица през %2$s</string>
+    <string name="confect_name_to_dead_end">%1$s без изход</string>
+    <string name="confect_name_to_dead_end_via">%1$s без изход, през %2$s</string>
     <string name="confect_name_to_locked_gate">%1$s към заключена порта</string>
     <string name="confect_name_to_locked_gate_via">%1$s към заключена порта през %2$s</string>
     <string name="confect_name_locked_gate">Заключена порта</string>

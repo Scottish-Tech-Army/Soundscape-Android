@@ -33,7 +33,7 @@ nærheden, så man selv kan orientere sig.
 Nogle begreber, der dukker op i spørgsmålene:
 
 - **Lydbesked** *(callout)*: en kort meddelelse om noget, man går forbi, fx
-  "Café", "Fortov ved siden af Nørregade" eller "På vej nord ad Nørregade". Den
+  "Café", "Fortov langs Nørregade" eller "På vej nord ad Nørregade". Den
   høres i 3D-lyd fra den retning, hvor tingen er.
 - **Lydfyr** *(audio beacon)*: når man vælger et mål, spiller en jævn,
   gentagen lyd, der i høretelefonerne kommer fra målets retning. Når man drejer
@@ -61,19 +61,20 @@ oprindelige iOS-app. Sig endelig til, hvis noget af det lyder forkert.*
 
 ---
 
-### Q1 — "Sti til Blind vej" *(Dead-end way description)*
+### Q1 — "Sti, ender blindt" *(Dead-end way description)*
 
 **Hvornår du hører det:** mens man går og passerer en sidevej. Appen siger,
 hvor den sidevej fører hen.
 
 **På engelsk:** "Path to Moor Road", "Path to dead end".
 
-**Sådan lyder det nu:** "Sti til Moor Road", "Sti til Blind vej".
+**Sådan lyder det nu:** "Sti til Moor Road", "Sti, ender blindt". Indtil
+29. december 2026 var det "Sti til blindvej".
 
-**Det er vi usikre på:** "Blind vej" står med stort, som om det var et
-vejnavn, og "til blind vej" lyder måske ikke naturligt.
+**Det er vi usikre på:** "Sti til blindvej" lød, som om stien fører hen til en
+anden vej, der er blind. Ingen med dansk som modersmål har tjekket de nye ord.
 
-**Spørgsmålet:** Er "Sti til blindvej" bedre, eller ville du sige det helt
+**Spørgsmålet:** Lyder "Sti, ender blindt" naturligt, eller ville du sige det
 anderledes?
 
 ### Q2 — De fire detaljeniveauer *(Four detail levels, renamed 2026-09-30)*

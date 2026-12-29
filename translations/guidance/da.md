@@ -51,6 +51,8 @@ the Microsoft ones. Ask whether the renames are improvements or churn.
 `confect_name_to` «%1$s til %2$s» gives «Sti til Blind vej», with a capital
 letter mid-sentence. Danish usually writes «blindvej» as one word. Candidate:
 «blindvej» (lowercase, one word), with or without «en».
+**2026-12-29:** «til blindvej» was heard as leading to some other cul-de-sac, so the template is now
+«%1$s, ender blindt» (AI choice).
 
 ### DA-B1 — Hints are infinitives (`agreed`, fixed 2026-09-29)
 
@@ -72,7 +74,7 @@ Nothing yet.
 
 Numbered as on the questionnaire.
 
-1. «Sti til blindvej»? (DA-G1)
+1. «Sti, ender blindt», since 2026-12-29: natural? (DA-G1)
 2. The four detail levels (Detaljeret / Forenklet / Essentiel / Lydløs), renamed 2026-09-30 (C22): clear by ear?
    Better names for the middle two?
 3. Siri phrases «Soundscape omgivelser / rute / lydfyr / stop lydfyr…»: natural?
@@ -82,7 +84,8 @@ Numbered as on the questionnaire.
 
 *Settled 2026-09-25 (C14 drift pass): beacon sound names restored to
 Microsoft's («Hammer», «Dråbe», «Glitre»), DA-T1; compass phrasing restored to
-Microsoft's «Kører nord».*
+Microsoft's «Kører nord». The «facing» strings left that wording on 2026-12-29 (see the end of this
+file).*
 
 ## Provenance
 
@@ -202,3 +205,11 @@ Left for a speaker: `sleep_wake_up_now` «Aktivér nu» (Microsoft's, "activate 
 - `osm_folly` «Folly» → «Prydbygning»
 - `osm_candles` «Lysbutik» → «Stearinlysbutik»
 - `osm_pillory` «Skamstol» → «Gabestok»
+
+**2026-12-29 — blind review of the spoken callouts, no speaker involved.** A reader who saw only the translation wrote down what the callouts mean, and that was compared with the English. The high-confidence faults were changed. All `unconfirmed`.
+- `confect_name_to_dead_end` (and 1 like it): «%1$s til blindvej» → «%1$s, ender blindt». Heard as: Haymarket to a cul-de-sac: a route from Haymarket to some other road that is a dead end.
+- `directions_along_facing_n` (and 15 like it): «Vender nord ad %1$s» → «Vendt mod nord på %1$s». Heard as: turning, or turning round, to the north along Main Street.
+- `relative_degrees_direction`: «one: ved %1$s grad | other: ved %1$s grader» → «one: i retning %1$s grad | other: i retning %1$s grader». Heard as: a park, 20 metres, at 30 degrees, like a temperature.
+- `confect_name_next_to` (and 1 like it): «%1$s ved siden af %2$s» → «%1$s langs %2$s». Heard as: a path at the side of Allander Water, as one object beside another.
+
+Dave approved changing the 16 «facing» strings, which are Microsoft's wording (Adam Ward) and were restored on 2026-09-25, knowing whose they were: «Vender nord» was heard as turning round.

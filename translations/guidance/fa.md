@@ -182,3 +182,9 @@ Also changed: `osm_running` «پیست دویدن» («مسیر» is the Routes 
 - `osm_attraction` «جاذبه» → «جاذبهٔ گردشگری»
 - `osm_food_court` «سالن غذاخوری» → «فودکورت»
 - `osm_dyke` «سد خاکی (دایک)» → «سیل‌بند»
+
+**2026-12-29 — blind review of the spoken callouts, no speaker involved.** A reader who saw only the translation wrote down what the callouts mean, and that was compared with the English. The high-confidence faults were changed. All `unconfirmed`.
+- `directions_ahead_road` (and 8 like it): «مستقیم %1$s» → «%1$s، پیش روی شما». Heard as: "Straight to Haymarket": an instruction to go straight; before a way type, "a straight path".
+- `stationary_on_way`: «در %1$s حرکت نمی‌کنید» → «در %1$s هستید و حرکت نمی‌کنید». Heard as: "You are not travelling on Main Street": may deny being on that street, or even sound like "do not travel on it".
+- `relative_clock_direction`: «در ساعت %1$s» → «در جهت ساعت %1$s». Heard as: A time of day: "15 metres, at five o'clock".
+- `confect_name_joins`: «%1$s که %2$s و %3$s را به هم متصل می‌کند» → «%1$s بین %2$s و %3$s». Heard as: On the path which connects A and B, but with a clear grammar error.

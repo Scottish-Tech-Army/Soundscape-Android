@@ -179,3 +179,11 @@ Words made consistent: marking a place is «ปักหมุด» (not «ท�
 - `osm_electronics` «ร้านเครื่องใช้ไฟฟ้า» → «ร้านอุปกรณ์อิเล็กทรอนิกส์»
 - `osm_consumer_electronics_store` «ร้านเครื่องใช้ไฟฟ้า» → «ร้านอุปกรณ์อิเล็กทรอนิกส์»
 - `osm_pavillion` «ศาลา» → «อาคารข้างสนามกีฬา»
+
+**2026-12-29 — blind review of the spoken callouts, no speaker involved.** A reader who saw only the translation wrote down what the callouts mean, and that was compared with the English. The high-confidence faults were changed. All `unconfirmed`.
+- `directions_name_goes_left` (and 2 like it): «%1$s, ไปทางซ้าย» → «%1$s, อยู่ทางซ้าย». Heard as: Path to Lennox Park: go left (an order).
+- `directions_ahead_road` (and 8 like it): «ข้างหน้า %1$s» → «ข้างหน้าคือ %1$s». Heard as: I am in front of Haymarket; with a direction added, it is unclear who or what is heading west.
+- `directions_crossing_waterway` (and 3 like it): «ผ่านเหนือ %1$s» → «กำลังผ่านด้านบนของ %1$s». Heard as: Passing to the north of the railway, or passing over it.
+- `directions_facing_n` (and 15 like it): «หันหน้าไปทางทิศเหนือ» → «คุณกำลังหันหน้าไปทางทิศเหนือ». Heard as: Turn and face north (an order).
+- `osm_lawyer`: «ทนายความ» → «สำนักงานทนายความ». Heard as: A lawyer (a person) is 20 metres away.
+- `directions_on_road_and_settlement` (and 2 like it): «บน %1$s และใกล้ %2$s» → «บน %1$s ใกล้ %2$s». Heard as: On the road linking a car park and Station Road and (a third thing) near Orchardhill; in the longer string, near Orchard Park for 0.3 km.
