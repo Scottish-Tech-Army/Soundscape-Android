@@ -7,7 +7,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"X je trenutačno 700 metara\" states a measurement of the place, not how far away it is.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "directions_name_is_currently",
@@ -17,7 +17,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"X je trenutačno 700 metara\" states a measurement of the place, not how far away it is.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "confect_name_to_via",
@@ -27,7 +27,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"preko\" says \"over the top of\" (wrong for a tunnel) and needs a genitive that the filled-in word lacks; hr.md holds this for a speaker.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "confect_name_via",
@@ -37,7 +37,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"preko\" says \"over the top of\" (wrong for a tunnel) and needs a genitive that the filled-in word lacks; hr.md holds this for a speaker.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "confect_name_to_dead_end_via",
@@ -47,7 +47,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"preko\" says \"over the top of\" (wrong for a tunnel) and needs a genitive that the filled-in word lacks; hr.md holds this for a speaker.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "confect_name_to_locked_gate_via",
@@ -57,7 +57,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"preko\" says \"over the top of\" (wrong for a tunnel) and needs a genitive that the filled-in word lacks; hr.md holds this for a speaker.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "confect_name_to_no_access_gate_via",
@@ -67,7 +67,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"preko\" says \"over the top of\" (wrong for a tunnel) and needs a genitive that the filled-in word lacks; hr.md holds this for a speaker.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_covered_pavilion",
@@ -527,7 +527,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Obrambeni prolaz\" (\"defensive passage\") does not convey a secure, controlled entrance to a prison or fortress.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_swing_gate",
@@ -557,7 +557,7 @@
     "severity": "medium",
     "category": "terminology",
     "reason": "\"Hampshire vrata\" means nothing to a Croatian listener; it is a gate made of wire fence.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_training_area",

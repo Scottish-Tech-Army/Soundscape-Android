@@ -1284,7 +1284,7 @@
     <string name="osm_water_point">จุดจ่ายน้ำ</string>
     <string name="osm_subway_entrance">ทางเข้ารถไฟใต้ดิน</string>
     <string name="osm_cave_entrance">ปากถ้ำ</string>
-    <string name="osm_swing_gate">ประตูบานสวิง</string>
+    <string name="osm_swing_gate">ไม้กั้นแบบเปิดด้านข้าง</string>
     <string name="osm_stile">บันไดข้ามรั้ว</string>
     <string name="osm_car_sharing">จุดรถแชร์</string>
     <string name="osm_customer_service">บริการลูกค้า</string>
@@ -1298,7 +1298,7 @@
     <string name="osm_tram_stop_named">ป้ายรถราง: %1$s</string>
     <string name="osm_subway">สถานีรถไฟใต้ดิน</string>
     <string name="osm_subway_named">สถานีรถไฟใต้ดิน %1$s</string>
-    <string name="osm_hampshire_gate">ประตูแบบแฮมป์เชียร์</string>
+    <string name="osm_hampshire_gate">ประตูรั้วลวด</string>
     <string name="osm_full_height_turnstile">ประตูหมุนสูงเต็มบาน</string>
     <string name="osm_boat_sharing">จุดเรือแชร์</string>
     <string name="osm_help_point">จุดขอความช่วยเหลือ</string>

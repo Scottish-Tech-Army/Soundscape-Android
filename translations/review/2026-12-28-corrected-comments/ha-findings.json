@@ -17,7 +17,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'X is 700 metres' has no word for distance, so it can be heard as a size; the comment asks for 'away' or 'distance'.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "directions_name_is_currently",
@@ -27,7 +27,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Same fault as directions_name_is_currently_street_address: no word for distance.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "menu_manage_locale",
@@ -37,7 +37,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Only says 'area'; the settings group also covers language, which is what the user will look for.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_water_fountain",
@@ -117,7 +117,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Says 'cattle fence'; the listener isn't told of a grid of bars in the road surface.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_swing_gate",
@@ -127,7 +127,7 @@
     "severity": "medium",
     "category": "terminology",
     "reason": "Nearly identical to the turnstile 'Ƙofar Juyawa', a different barrier.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_access_point",
@@ -777,7 +777,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Says 'hidden door'; it is a secure, controlled entrance.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_food_court",
@@ -847,7 +847,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "A copy of the English name that tells a Hausa listener nothing; it is a gate made of wire fence.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_kent_carriage_gap",
@@ -887,7 +887,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Katako' is a sawn plank; the obstacle is a tree trunk ('gungume').",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_health_food",

@@ -760,7 +760,7 @@ Da fatan za a ci gaba da ba da rahoton duk wata matsala, ko da ƙarama ce, ta ha
     <string name="osm_assembly_point">Wurin Taruwa</string>
     <string name="osm_cycle_barrier">Shingen Keke</string>
     <string name="osm_turnstile">Ƙofar Juyawa</string>
-    <string name="osm_cattle_grid">Shingen Shanu</string>
+    <string name="osm_cattle_grid">Ragar Ƙarfe ta Hana Shanu</string>
     <string name="osm_gate">Ƙofar Shinge</string>
     <string name="osm_lift_gate">Ƙofar Ɗagawa</string>
     <string name="osm_parking_entrance">Ƙofar Wurin Ajiye Mota</string>
@@ -1269,7 +1269,7 @@ Da fatan za a ci gaba da ba da rahoton duk wata matsala, ko da ƙarama ce, ta ha
     <string name="osm_castle">Fadar Sarauta</string>
     <string name="osm_aircraft">Jirgin Sama</string>
     <string name="osm_digester">Tankin Narkar da Shara</string>
-    <string name="osm_sally_port">Ƙofar Ɓoye</string>
+    <string name="osm_sally_port">Ƙofar Tsaro</string>
     <string name="osm_aerodrome">Ƙaramin Filin Jirgin Sama</string>
     <string name="osm_shopping_mall">Cibiyar Sayayya</string>
     <string name="osm_cinema">Silima</string>
@@ -1299,7 +1299,7 @@ Da fatan za a ci gaba da ba da rahoton duk wata matsala, ko da ƙarama ce, ta ha
     <string name="osm_water_point">Wurin Ruwa</string>
     <string name="osm_subway_entrance">Ƙofar Tashar Jirgin Ƙasa ta Ƙarƙashin Ƙasa</string>
     <string name="osm_cave_entrance">Ƙofar Kogo</string>
-    <string name="osm_swing_gate">Ƙofa Mai Juyawa</string>
+    <string name="osm_swing_gate">Ƙofar Sanda Mai Juyawa</string>
     <string name="osm_stile">Matakin Ƙetare Shinge</string>
     <string name="osm_car_sharing">Rabon Mota</string>
     <string name="osm_customer_service">Sabis na Abokan Ciniki</string>
@@ -1313,7 +1313,7 @@ Da fatan za a ci gaba da ba da rahoton duk wata matsala, ko da ƙarama ce, ta ha
     <string name="osm_tram_stop_named">Tashar Tram: %1$s</string>
     <string name="osm_subway">Tashar Jirgin Ƙasa ta Ƙarƙashin Ƙasa</string>
     <string name="osm_subway_named">Tashar Jirgin Ƙasa ta Ƙarƙashin Ƙasa ta %1$s</string>
-    <string name="osm_hampshire_gate">Ƙofar Hampshire</string>
+    <string name="osm_hampshire_gate">Ƙofar Shingen Waya</string>
     <string name="osm_full_height_turnstile">Doguwar Ƙofar Juyawa</string>
     <string name="osm_boat_sharing">Rabon Jirgin Ruwa</string>
     <string name="osm_help_point">Wurin Neman Taimako</string>
@@ -1325,7 +1325,7 @@ Da fatan za a ci gaba da ba da rahoton duk wata matsala, ko da ƙarama ce, ta ha
     <string name="osm_shared_space">Fili Mai Amfani ga Kowa</string>
     <string name="osm_cliff">Bangon Dutse</string>
     <string name="osm_training_area">Filin Horon Soja</string>
-    <string name="osm_log">Katakon Itace</string>
+    <string name="osm_log">Gungumen Itace</string>
     <string name="osm_jersey_barrier">Shingen Kankare</string>
     <string name="osm_construction_site">Wurin Gini</string>
     <string name="osm_ridge">Tudu</string>
@@ -1528,7 +1528,7 @@ Da fatan za a ci gaba da ba da rahoton duk wata matsala, ko da ƙarama ce, ta ha
     <string name="notification_text">Sabis na wurin Soundscape yana aiki ko da wayar tana kulle.</string>
     <string name="cancel_search_contentDescription">Soke bincike</string>
     <string name="menu_manage_audio">Sauti</string>
-    <string name="menu_manage_locale">Yanki</string>
+    <string name="menu_manage_locale">Harshe da Yanki</string>
     <string name="menu_manage_accessibility">Samun Dama</string>
     <string name="menu_media_controls">Maɓallan Sarrafa Sauti</string>
     <string name="settings_section_media_controls">Yanayin maɓallan sarrafa sauti</string>
@@ -1690,8 +1690,8 @@ Da fatan za a ci gaba da ba da rahoton duk wata matsala, ko da ƙarama ce, ta ha
     <string name="menu_beacon_info">Bayanin Siginar Sauti</string>
     <string name="markers_action_add_to_markers">Ƙara zuwa Alamomi</string>
     <string name="callouts_no_beacon_active">Babu siginar sauti da ke aiki</string>
-    <string name="directions_name_is_currently_street_address">%1$s yana %2$s a yanzu. Adireshin titi shi ne %3$s.</string>
-    <string name="directions_name_is_currently">%1$s yana %2$s a yanzu.</string>
+    <string name="directions_name_is_currently_street_address">%1$s yana a nisan %2$s a yanzu. Adireshin titi shi ne %3$s.</string>
+    <string name="directions_name_is_currently">%1$s yana a nisan %2$s a yanzu.</string>
     <string name="search_synonyms_pharmacy">kantin magani, shagon magani, famasi</string>
     <string name="search_synonyms_cafe">gidan shayi, kafe, gidan kofi</string>
     <string name="search_synonyms_restaurant">gidan abinci, wurin cin abinci</string>

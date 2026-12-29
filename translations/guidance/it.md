@@ -179,3 +179,11 @@ Left for a speaker: `relative_left_right_direction_ahead` and its left and right
 - `osm_retail` «Negozio al dettaglio» → «Edificio con negozi»
 - `osm_beacon` «Segnale luminoso» → «Segnale luminoso marittimo»
 - `osm_art` «Negozio d'arte» → «Negozio di opere d'arte»
+
+**2026-12-29 — obstacles, "via" phrases, distances and crossings, no speaker involved.** Medium findings of the review in `translations/review/2026-12-28-corrected-comments/`. In English, `osm_hampshire_gate` is now "Wire Fence Gate" and `osm_swing_gate` "Swing Barrier". All `unconfirmed`.
+- `osm_hampshire_gate` «Cancello Hampshire» → «Cancello di filo metallico».
+- `osm_bollard` «Dissuasore» → «Paletto». Dissuasore alone is easily taken for a speed bump (dissuasore di velocità); the obstacle is a post.
+- `osm_swing_gate` «Cancello a battente» → «Sbarra girevole».
+- `confect_name_to_locked_gate_via` «%1$s fino a un cancello chiuso a chiave tramite %2$s» → «%1$s fino a un cancello chiuso a chiave, passando per %2$s». Tramite means by means of, so this is heard as a gate locked by means of a bridge or steps.
+- `confect_name_to_no_access_gate_via` «%1$s fino a un cancello con divieto di accesso tramite %2$s» → «%1$s fino a un cancello con divieto di accesso, passando per %2$s». Tramite means by means of and attaches to the gate or the access, not to what the path passes.
+- `osm_stile` «Scalino per recinzione» → «Scaletta sulla recinzione». A step for a fence is hard to understand and doesn't convey steps for climbing over it.

@@ -327,7 +327,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Tangga\" promises steps or a ladder, but this is a low barrier to step over.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_kent_carriage_gap",
@@ -337,7 +337,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Kereta\" alone is heard as a train; the gap is for horse-drawn carriages.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_hampshire_gate",
@@ -347,7 +347,7 @@
     "severity": "low",
     "category": "terminology",
     "reason": "A copy of the English that means nothing to an Indonesian listener; it is a gate made of wire fence.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_dry_cleaning",

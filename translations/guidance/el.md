@@ -161,3 +161,14 @@ Left for a speaker: `osm_dock` «Δεξαμενή» is also a tank («Προβλ
 - `osm_retail` «Κατάστημα λιανικής» → «Κτίριο καταστημάτων»
 - `osm_music` «Μουσικό κατάστημα» → «Δισκοπωλείο»
 - `osm_art` «Κατάστημα τέχνης» → «Κατάστημα έργων τέχνης»
+
+**2026-12-29 — obstacles, "via" phrases, distances and crossings, no speaker involved.** Medium findings of the review in `translations/review/2026-12-28-corrected-comments/`. In English, `osm_hampshire_gate` is now "Wire Fence Gate" and `osm_swing_gate` "Swing Barrier". All `unconfirmed`.
+- `osm_hampshire_gate` «Πύλη τύπου Hampshire» → «Συρμάτινη πύλη».
+- `osm_swing_gate` «Ανοιγόμενη πύλη» → «Περιστρεφόμενη μπάρα».
+- `osm_horse_stile` «Σκάλα σε φράχτη για άλογα» → «Χαμηλό εμπόδιο που περνούν τα άλογα».
+- `osm_cattle_grid` «Πλέγμα για αγελάδες» → «Σχάρα παρεμπόδισης ζώων». "Mesh for cows" sounds like a fence, not a grid of bars in the ground that is uneven to walk on.
+- `confect_name_to_via` «%1$s προς %2$s μέσω %3$s» → «%1$s με %3$s προς %2$s». «Μέσω» needs the genitive but the word is filled in unchanged («μέσω Σκαλιά»); «με» fits the unchanged form.
+- `confect_name_via` «%1$s μέσω %2$s» → «%1$s με %2$s». «Μέσω» needs the genitive but the word is filled in unchanged («μέσω Σκαλιά»); «με» fits the unchanged form.
+- `confect_name_to_dead_end_via` «%1$s προς αδιέξοδο μέσω %2$s» → «%1$s με %2$s προς αδιέξοδο». «Μέσω» needs the genitive but the word is filled in unchanged («μέσω Γέφυρα»); «με» fits the unchanged form.
+- `confect_name_to_locked_gate_via` «%1$s προς κλειδωμένη πύλη μέσω %2$s» → «%1$s με %2$s προς κλειδωμένη πύλη». «Μέσω» needs the genitive but the word is filled in unchanged («μέσω Γέφυρα»); «με» fits the unchanged form.
+- `confect_name_to_no_access_gate_via` «%1$s προς πύλη με απαγόρευση εισόδου μέσω %2$s» → «%1$s με %2$s προς πύλη με απαγόρευση εισόδου». «Μέσω» needs the genitive but the word is filled in unchanged («μέσω Γέφυρα»); «με» fits the unchanged form.

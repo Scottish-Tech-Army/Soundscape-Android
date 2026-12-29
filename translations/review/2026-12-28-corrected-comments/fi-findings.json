@@ -117,7 +117,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"X on tällä hetkellä 700 metriä\" sounds like the size of the place; \"etäisyys\" makes it a distance, as in the other distance callouts.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "directions_name_is_currently_street_address",
@@ -127,7 +127,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"X on tällä hetkellä 700 metriä\" sounds like the size of the place; keep it the same as directions_name_is_currently.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_covered_pavilion",
@@ -367,7 +367,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Maksupiste\" is any place to pay, such as a till; it doesn't say road toll.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_swing_gate",
@@ -377,7 +377,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Heiluriportti\" (\"pendulum gate\") is not a known word; this is a bar that turns sideways to let vehicles through.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_horse_stile",
@@ -387,7 +387,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Hevosportti\" says a gate to go through, but this is a low barrier to step over; no confident short replacement, so the current text is kept.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_training_area",
@@ -517,7 +517,7 @@
     "severity": "low",
     "category": "terminology",
     "reason": "\"Hampshire-portti\" copies the English and means nothing to a Finnish listener; this is a wire fence section used as a gate.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_kent_carriage_gap",

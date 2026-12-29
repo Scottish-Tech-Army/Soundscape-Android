@@ -264,3 +264,10 @@ Left for a speaker: `osm_digester` «Rotþró» is a septic tank; is there a usu
 - `osm_jeweller` «Skartgripaverslun» → «Gullsmiður»
 - `osm_retail` «Smásöluverslun» → «Verslunarhús»
 - `osm_music` «Tónlistarbúð» → «Plötubúð»
+
+**2026-12-29 — obstacles, "via" phrases, distances and crossings, no speaker involved.** Medium findings of the review in `translations/review/2026-12-28-corrected-comments/`. In English, `osm_hampshire_gate` is now "Wire Fence Gate" and `osm_swing_gate` "Swing Barrier". All `unconfirmed`.
+- `osm_kent_carriage_gap` «Kent-vagnagap» → «Stauraröð». «Gap» in Icelandic is a gaping mouth or void, so this word-for-word copy is not understood; the feature is a row of posts.
+- `osm_horse_stile` «Hestastigi» → «Lág hindrun á reiðstíg».
+- `osm_debris` «Rusl» → «Laust grjót og brak». «Rusl» is litter; this is rubble or loose material that obstructs the way.
+- `osm_hampshire_gate` «Hampshire-hlið» → «Vírhlið».
+- `osm_swing_gate` «Hlið sem sveiflast» → «Slá sem opnast til hliðar».

@@ -353,7 +353,7 @@
     <string name="osm_assembly_point">Punto de encuentro</string>
     <string name="osm_cycle_barrier">Barrera para bicicletas</string>
     <string name="osm_turnstile">Torno</string>
-    <string name="osm_cattle_grid">Reja para ganado</string>
+    <string name="osm_cattle_grid">Guardaganado</string>
     <string name="osm_gate">Puerta</string>
     <string name="osm_restroom">Aseo</string>
     <string name="osm_parking_lot">Estacionamiento</string>
@@ -1289,7 +1289,7 @@ Sigue informándonos de cualquier problema, por pequeño que sea, a través de �
     <string name="osm_water_point">Punto de agua</string>
     <string name="osm_subway_entrance">Entrada al metro</string>
     <string name="osm_cave_entrance">Entrada a la cueva</string>
-    <string name="osm_swing_gate">Puerta batiente</string>
+    <string name="osm_swing_gate">Barrera giratoria</string>
     <string name="osm_stile">Paso sobre valla</string>
     <string name="osm_car_sharing">Coches compartidos</string>
     <string name="osm_customer_service">Atención al cliente</string>
@@ -1299,7 +1299,7 @@ Sigue informándonos de cualquier problema, por pequeño que sea, a través de �
     <string name="osm_bureau_de_change">Casa de cambio</string>
     <string name="osm_stairs">Escaleras</string>
     <string name="osm_bicycle_rental">Alquiler de bicicletas</string>
-    <string name="osm_hampshire_gate">Puerta estilo Hampshire</string>
+    <string name="osm_hampshire_gate">Puerta de alambre</string>
     <string name="osm_full_height_turnstile">Torniquete de altura completa</string>
     <string name="osm_boat_sharing">Embarcaciones compartidas</string>
     <string name="osm_help_point">Punto de ayuda</string>

@@ -652,7 +652,7 @@
     <string name="osm_tram_stop_named">Tramvajová zastávka: %1$s</string>
     <string name="osm_subway">Stanice metra</string>
     <string name="osm_subway_named">%1$s, stanice metra</string>
-    <string name="osm_hampshire_gate">Hampshirská branka</string>
+    <string name="osm_hampshire_gate">Drátěná branka</string>
     <string name="osm_full_height_turnstile">Turniket v plné výšce</string>
     <string name="osm_boat_sharing">Sdílení lodí</string>
     <string name="osm_help_point">Bod nouzové pomoci</string>

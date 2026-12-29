@@ -157,7 +157,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Says that the place is 700 metres, with no word for distance, so it can be heard as its size.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "directions_name_is_currently",
@@ -167,7 +167,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Says that the place is 700 metres, with no word for distance, so it can be heard as its size.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_entrance_named_with_destination",
@@ -667,7 +667,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "The transliteration only suggests kissing, which the comment rules out, and does not tell the listener how the gate works.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_kent_carriage_gap",
@@ -677,7 +677,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "A transliterated English name that no Punjabi listener would understand; it is a row of posts on the path.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_sump_buster",
@@ -687,7 +687,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "A transliterated English name that would not be understood; it is a raised block in the road that stops cars.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_health_food",

@@ -7,7 +7,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Je momentálne 700 metrov' never says 'away', so with a distance alone it sounds like a size; the label form matches the app's other distance callouts.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "directions_name_is_currently",
@@ -17,7 +17,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Je momentálne 700 metrov' never says 'away', so with a distance alone it sounds like a size; same fix as the version with an address.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_covered_pavilion",

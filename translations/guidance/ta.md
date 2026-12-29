@@ -170,3 +170,10 @@ Left for a speaker:
 - `osm_jeweller` «நகைக் கடை» → «நகைப் பட்டறை»
 - `osm_retail` «சில்லறை விற்பனை கடை» → «கடைகள் உள்ள கட்டிடம்»
 - `osm_beacon` «சமிக்ஞை விளக்கு» → «கப்பல் வழிகாட்டி விளக்கு»
+
+**2026-12-29 — obstacles, "via" phrases, distances and crossings, no speaker involved.** Medium findings of the review in `translations/review/2026-12-28-corrected-comments/`. In English, `osm_hampshire_gate` is now "Wire Fence Gate" and `osm_swing_gate` "Swing Barrier". All `unconfirmed`.
+- `osm_block` «தடுப்புத் தொகுதி» → «தடுப்புக் கல்». «தொகுதி» is a set, volume or constituency, not a solid block of stone or concrete.
+- `osm_hampshire_gate` «ஹாம்ப்ஷயர் வாயில்» → «கம்பி வேலி வாயில்».
+- `osm_sump_buster` «சம்ப் பஸ்டர்» → «கார் தடுப்பு மேடு». The transliteration isn't understandable; it is a block or ridge in the road that stops cars.
+- `osm_kissing_gate` «கிஸிங் கேட்» → «ஒருவர் மட்டும் செல்லும் வாயில்». The transliterated English means nothing to a Tamil listener, or suggests kissing; it is a gate that lets one person through at a time.
+- `osm_swing_gate` «ஆடும் வாயில்» → «பக்கவாட்டில் திறக்கும் தடுப்பு».

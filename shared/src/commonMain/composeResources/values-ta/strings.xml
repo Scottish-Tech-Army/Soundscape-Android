@@ -699,7 +699,7 @@
     <string name="osm_hut">குடிசை</string>
     <string name="osm_static_caravan">நிலையான கேரவன்</string>
     <string name="osm_bollard">தடுப்புக் கம்பம்</string>
-    <string name="osm_block">தடுப்புத் தொகுதி</string>
+    <string name="osm_block">தடுப்புக் கல்</string>
     <string name="osm_waste_disposal">கழிவு அகற்றல்</string>
     <string name="osm_photo_booth">புகைப்பட அறை</string>
     <string name="osm_bbq">பார்பிக்யூ</string>
@@ -1291,7 +1291,7 @@
     <string name="osm_chemist">சுகாதாரப் பொருட்கள் கடை</string>
     <string name="osm_checkpoint">சோதனைச் சாவடி</string>
     <string name="osm_dog_park">நாய் பூங்கா</string>
-    <string name="osm_kissing_gate">கிஸிங் கேட்</string>
+    <string name="osm_kissing_gate">ஒருவர் மட்டும் செல்லும் வாயில்</string>
     <string name="osm_car_rental">கார் வாடகை</string>
     <string name="osm_pedestrianised_area">நடைபயணிகள் பகுதி</string>
     <string name="osm_escalator">எஸ்கலேட்டர்</string>
@@ -1299,7 +1299,7 @@
     <string name="osm_water_point">குடிநீர் நிலையம்</string>
     <string name="osm_subway_entrance">சுரங்க ரயில் நிலைய நுழைவாயில்</string>
     <string name="osm_cave_entrance">குகை நுழைவாயில்</string>
-    <string name="osm_swing_gate">ஆடும் வாயில்</string>
+    <string name="osm_swing_gate">பக்கவாட்டில் திறக்கும் தடுப்பு</string>
     <string name="osm_stile">வேலி ஏணிப்படி</string>
     <string name="osm_car_sharing">கார் பகிர்வு</string>
     <string name="osm_customer_service">வாடிக்கையாளர் சேவை</string>
@@ -1313,7 +1313,7 @@
     <string name="osm_tram_stop_named">டிராம் நிறுத்தம்: %1$s</string>
     <string name="osm_subway">சுரங்க ரயில் நிலையம்</string>
     <string name="osm_subway_named">%1$s சுரங்க ரயில் நிலையம்</string>
-    <string name="osm_hampshire_gate">ஹாம்ப்ஷயர் வாயில்</string>
+    <string name="osm_hampshire_gate">கம்பி வேலி வாயில்</string>
     <string name="osm_full_height_turnstile">முழு உயர சுழல் வாயில்</string>
     <string name="osm_boat_sharing">படகு பகிர்வு</string>
     <string name="osm_help_point">உதவி மையம்</string>
@@ -1331,7 +1331,7 @@
     <string name="osm_ridge">மலை முகடு</string>
     <string name="osm_nuclear_explosion_site">அணுகுண்டு வெடிப்பு தளம்</string>
     <string name="osm_dyke">கரையணை</string>
-    <string name="osm_sump_buster">சம்ப் பஸ்டர்</string>
+    <string name="osm_sump_buster">கார் தடுப்பு மேடு</string>
     <string name="osm_rope">கயிறு</string>
     <string name="osm_debris">சிதைவுகள்</string>
     <string name="osm_road_works">சாலை பணிகள்</string>

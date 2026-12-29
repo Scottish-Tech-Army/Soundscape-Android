@@ -7,7 +7,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"X is currently 700 metres\" reads as the place's size or state in Urdu; it needs the word \"distance\", as the comment suggests.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "directions_name_is_currently",
@@ -17,7 +17,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"X is currently 700 metres\" reads as the place's size or state in Urdu; it needs the word \"distance\", as the comment suggests.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "menu_manage_locale",
@@ -27,7 +27,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Transliterates the computing term \"locale\", which the comment rules out and most Urdu speakers don't know.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_covered_pavilion",
@@ -67,7 +67,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Cattle grid\" with گرڈ transliterated is not understandable (گرڈ suggests the electricity grid), and it is an uneven surface to walk on.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_water",
@@ -617,7 +617,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Transliterated, so it is either not understood or heard as something to do with kissing.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_shelter",
@@ -647,7 +647,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Sounds like a gate that sways like a swing; it is a bar that turns sideways to let vehicles through.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_horse_stile",
@@ -657,7 +657,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "سیڑھی is a ladder or stairs; it is a low barrier to step over.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_hampshire_gate",
@@ -667,7 +667,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Transliterated name that tells an Urdu listener nothing; it is a gate made of wire fence.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_kent_carriage_gap",
@@ -677,7 +677,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Transliterated name that an Urdu listener can't understand; it is a row of posts across the path.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_log",
@@ -697,7 +697,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "جرسی is a sweater in Urdu, which the comment rules out, and the term isn't known.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_ridge",

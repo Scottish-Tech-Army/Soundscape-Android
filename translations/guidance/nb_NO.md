@@ -151,3 +151,12 @@ Left for a speaker: setting a beacon is «angi» in Microsoft's text and the bea
 - `osm_games` «Spillbutikk» → «Brettspillbutikk»
 - `osm_retail` «Detaljhandel» → «Butikkbygg»
 - `osm_music` «Musikkbutikk» → «Platebutikk»
+
+**2026-12-29 — obstacles, "via" phrases, distances and crossings, no speaker involved.** Medium findings of the review in `translations/review/2026-12-28-corrected-comments/`. In English, `osm_hampshire_gate` is now "Wire Fence Gate" and `osm_swing_gate` "Swing Barrier". All `unconfirmed`.
+- `osm_hampshire_gate` «Hampshire-grind» → «Trådgrind».
+- `osm_kent_carriage_gap` «Kent-vognspalte» → «Stolpesperre for biler». A word-for-word copy that is not understandable; this is a row of posts that stops cars.
+- `osm_swing_gate` «Svingport» → «Svingbom».
+- `osm_horse_stile` «Hestepassasje» → «Lav sperre på ridesti».
+- `directions_name_is_currently_street_address` «%1$s er nå %2$s. Adressen er %3$s.» → «Avstanden til %1$s er nå %2$s. Adressen er %3$s.». When only a distance is given, X er nå 700 meter sounds like the size of the place, not how far away it is.
+- `directions_name_is_currently` «%1$s er nå %2$s.» → «Avstanden til %1$s er nå %2$s.». When only a distance is given, X er nå 700 meter sounds like the size of the place, not how far away it is.
+- `osm_debris` «Rusk» → «Hindringer på bakken». Rusk means specks or bits of litter; this is rubble or material blocking the way.

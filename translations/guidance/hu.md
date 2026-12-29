@@ -269,3 +269,10 @@ Left for a speaker: `contact_support_recording_title` «utazás rögzítése» i
 - `osm_music` «Zeneműbolt» → «Lemezbolt»
 - `osm_beacon` «Jelzőfény» → «Hajózási jelzőfény»
 - `osm_art` «Művészeti bolt» → «Műkereskedés»
+
+**2026-12-29 — obstacles, "via" phrases, distances and crossings, no speaker involved.** Medium findings of the review in `translations/review/2026-12-28-corrected-comments/`. In English, `osm_hampshire_gate` is now "Wire Fence Gate" and `osm_swing_gate` "Swing Barrier". All `unconfirmed`.
+- `osm_hampshire_gate` «Hampshire-kapu» → «Drótkapu».
+- `osm_swing_gate` «Lengőkapu» → «Elforduló sorompó».
+- `osm_cattle_grid` «Terelőrács» → «Marharács». Terelőrács (a diverting grid) doesn't say what it is; the listener needs to know it is a cattle grid underfoot.
+- `osm_cycle_barrier` «Kerékpáros korlát» → «Kerékpáros akadály». Korlát is a railing or handrail; the feature is an obstacle that restricts bicycles.
+- `osm_motorcycle_barrier` «Motorkerékpár-korlát» → «Motorkerékpár-akadály». Korlát is a railing or handrail; the feature is an obstacle that keeps motorcycles out.

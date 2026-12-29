@@ -357,7 +357,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Пункт оплаты» does not mention a road toll and is easily confused with the bill payment office («Пункт приёма платежей»).",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_swing_gate",
@@ -367,7 +367,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Распашные ворота» are gates with hinged leaves; this is a bar that swings sideways.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_horse_stile",
@@ -377,7 +377,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Проход» promises a clear way through, but there is a low barrier to step over.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_hampshire_gate",
@@ -387,7 +387,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Хэмпширские ворота» is a word-for-word copy that means nothing in Russian; it is a piece of wire fence used as a gate.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_sump_buster",
@@ -397,7 +397,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Низко расположенных автомобилей» means cars located low down; the feature stops ordinary cars.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_pitch_four_square",

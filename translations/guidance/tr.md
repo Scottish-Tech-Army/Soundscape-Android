@@ -215,3 +215,17 @@ Not changed: «5. Kavşak» is still a question on the sheet, but the blind read
 - `osm_music` «Müzik Dükkanı» → «Plak ve CD Dükkanı»
 - `osm_beacon` «İşaret Feneri» → «Deniz İşaret Feneri»
 - `osm_art` «Sanat Dükkanı» → «Sanat Eserleri Dükkanı»
+
+**2026-12-29 — obstacles, "via" phrases, distances and crossings, no speaker involved.** Medium findings of the review in `translations/review/2026-12-28-corrected-comments/`. In English, `osm_hampshire_gate` is now "Wire Fence Gate" and `osm_swing_gate` "Swing Barrier". All `unconfirmed`.
+- `osm_hampshire_gate` «Hampshire Kapısı» → «Tel Çit Kapısı».
+- `osm_swing_gate` «Menteşeli Kapı» → «Yana Açılan Bariyer».
+- `osm_sally_port` «Kale Çıkış Kapısı» → «Çift Kapılı Güvenlik Girişi». It says 'castle exit gate', but it is a secure entrance that may also be at a prison.
+- `osm_cattle_grid` «Hayvan Izgarası» → «Hayvan Engelleme Izgarası». 'Izgara' is also a grill, so it can be heard as an animal grill, and it doesn't say that the grid stops animals.
+- `directions_name_is_currently_street_address` «%1$s şu anda %2$s. Sokak adresi: %3$s.» → «%1$s, şu anki uzaklık: %2$s. Sokak adresi: %3$s.». Same fault as directions_name_is_currently: the distance isn't said to be a distance away.
+- `directions_name_is_currently` «%1$s şu anda %2$s.» → «%1$s, şu anki uzaklık: %2$s.». 'X is currently 700 metres' doesn't say that this is how far away it is, as the comment asks.
+- `confect_name_to_via` «%3$s üzerinden %2$s'{A} giden %1$s» → «%2$s'{A} giden, %3$s içeren %1$s». 'Üzerinden' also means 'over the top of', which the comment rules out, so 'Tünel üzerinden' puts the path above the tunnel.
+- `confect_name_via` «%2$s üzerinden %1$s» → «%2$s içeren %1$s». 'Üzerinden' also means 'over the top of', which the comment rules out, so 'Tünel üzerinden' puts the path above the tunnel.
+- `confect_name_to_dead_end_via` «%2$s üzerinden çıkmaza giden %1$s» → «Çıkmaza giden, %2$s içeren %1$s». 'Üzerinden' also means 'over the top of', which the comment rules out, so 'Tünel üzerinden' puts the path above the tunnel.
+- `confect_name_to_locked_gate_via` «%2$s üzerinden kilitli kapıya giden %1$s» → «Kilitli kapıya giden, %2$s içeren %1$s». 'Üzerinden' also means 'over the top of', which the comment rules out, so 'Tünel üzerinden' puts the path above the tunnel.
+- `confect_name_to_no_access_gate_via` «%2$s üzerinden girişi yasak kapıya giden %1$s» → «Girişi yasak kapıya giden, %2$s içeren %1$s». 'Üzerinden' also means 'over the top of', which the comment rules out, so 'Tünel üzerinden' puts the path above the tunnel.
+- `osm_kissing_gate` «Turnike Kapı» → «Yaya Çit Kapısı». 'Turnstile gate' names a different barrier and is easily confused with osm_turnstile 'Turnike'.

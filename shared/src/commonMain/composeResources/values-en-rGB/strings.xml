@@ -1285,7 +1285,7 @@ Please continue to report any problems, however small, through “Contact suppor
     <string name="osm_water_point">Water Point</string>
     <string name="osm_subway_entrance">Underground Entrance</string>
     <string name="osm_cave_entrance">Cave Entrance</string>
-    <string name="osm_swing_gate">Swing Gate</string>
+    <string name="osm_swing_gate">Swing Barrier</string>
     <string name="osm_stile">Stile</string>
     <string name="osm_car_sharing">Car Sharing</string>
     <string name="osm_customer_service">Customer Service</string>
@@ -1295,7 +1295,7 @@ Please continue to report any problems, however small, through “Contact suppor
     <string name="osm_bureau_de_change">Bureau de Change</string>
     <string name="osm_stairs">Stairs</string>
     <string name="osm_bicycle_rental">Bicycle Hire</string>
-    <string name="osm_hampshire_gate">Hampshire Gate</string>
+    <string name="osm_hampshire_gate">Wire Fence Gate</string>
     <string name="osm_full_height_turnstile">Full-Height Turnstile</string>
     <string name="osm_boat_sharing">Boat Sharing</string>
     <string name="osm_help_point">Help Point</string>

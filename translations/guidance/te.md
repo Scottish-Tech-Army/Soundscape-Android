@@ -154,3 +154,24 @@ Left for a speaker:
 - `osm_retail` «రిటైల్ దుకాణం» → «దుకాణాల భవనం»
 - `osm_music` «సంగీత దుకాణం» → «మ్యూజిక్ సీడీల దుకాణం»
 - `osm_art` «కళా దుకాణం» → «కళాఖండాల దుకాణం»
+
+**2026-12-29 — obstacles, "via" phrases, distances and crossings, no speaker involved.** Medium findings of the review in `translations/review/2026-12-28-corrected-comments/`. In English, `osm_hampshire_gate` is now "Wire Fence Gate" and `osm_swing_gate` "Swing Barrier". All `unconfirmed`.
+- `osm_hampshire_gate` «హాంప్‌షైర్ గేట్» → «తీగ కంచె గేటు».
+- `osm_kent_carriage_gap` «కెంట్ క్యారేజ్ గ్యాప్» → «వాహనాలను ఆపే స్తంభాల వరుస». The bare transliteration is not understandable; it is a row of posts that stops cars, an obstacle worth naming clearly.
+- `osm_jersey_barrier` «జెర్సీ బారియర్» → «ట్రాఫిక్ అడ్డు గోడ». జెర్సీ is heard as the garment, which the comment rules out; it is a heavy barrier that separates or blocks traffic.
+- `osm_sally_port` «సాలీ పోర్ట్» → «రెండు తలుపుల భద్రతా ద్వారం». The bare loanword is not understood and పోర్ట్ is heard as a harbour; it is a secure entrance to a prison or fortress.
+- `directions_crossing_waterway` «%1$s పై నుండి వెళుతోంది» → «%1$s పై నుండి వెళుతున్నారు». The verb says "it is going"; the recorded decision is to use the -న్నారు form for what the user is doing.
+- `directions_crossing_railway_generic` «రైల్వే పై నుండి వెళుతోంది» → «రైల్వే పై నుండి వెళుతున్నారు». The verb says "it is going", as if the railway or a train were moving; use the -న్నారు form for what the user is doing.
+- `directions_going_under_railway` «%1$s కింద నుండి వెళుతోంది» → «%1$s కింద నుండి వెళుతున్నారు». The verb says "it is going"; the recorded decision is to use the -న్నారు form for what the user is doing.
+- `directions_going_under_railway_generic` «రైల్వే కింద నుండి వెళుతోంది» → «రైల్వే కింద నుండి వెళుతున్నారు». The verb says "it is going", as if the railway or a train were moving; use the -న్నారు form for what the user is doing.
+- `osm_sump_buster` «సంప్ బస్టర్» → «కార్లను ఆపే రోడ్డు దిమ్మె». The bare transliteration is not understandable; it is a block in the road that stops ordinary cars.
+- `stationary_on_way` «%1$s పై కదలడం లేదు» → «మీరు %1$s పై కదలకుండా ఉన్నారు». No subject, so it can be heard as the traffic not moving; the comment says it is the user who is standing still.
+- `confect_name_to_via` «%3$s మీదుగా %2$sకు వెళ్ళే %1$s» → «%3$s ద్వారా %2$sకు వెళ్ళే %1$s». మీదుగా literally says "over the top of", so with a tunnel it can be heard as going over it; ద్వారా means through or by way of.
+- `confect_name_via` «%2$s మీదుగా %1$s» → «%2$s ద్వారా %1$s». మీదుగా literally says "over the top of", so with a tunnel it can be heard as going over it; ద్వారా means through or by way of.
+- `confect_name_to_dead_end_via` «%2$s మీదుగా డెడ్ ఎండ్‌కు వెళ్ళే %1$s» → «%2$s ద్వారా డెడ్ ఎండ్‌కు వెళ్ళే %1$s». మీదుగా literally says "over the top of", so with a tunnel it can be heard as going over it; ద్వారా means through or by way of.
+- `confect_name_to_locked_gate_via` «%2$s మీదుగా తాళం వేసిన గేటుకు వెళ్ళే %1$s» → «%2$s ద్వారా తాళం వేసిన గేటుకు వెళ్ళే %1$s». మీదుగా literally says "over the top of", so with a tunnel it can be heard as going over it; ద్వారా means through or by way of.
+- `confect_name_to_no_access_gate_via` «%2$s మీదుగా ప్రవేశం నిషేధించిన గేటుకు వెళ్ళే %1$s» → «%2$s ద్వారా ప్రవేశం నిషేధించిన గేటుకు వెళ్ళే %1$s». మీదుగా literally says "over the top of", so with a tunnel it can be heard as going over it; ద్వారా means through or by way of.
+- `menu_manage_locale` «లొకేల్» → «భాష మరియు ప్రాంతం». Transliterates the computing term "locale", which the comment says to avoid and most users won't know.
+- `osm_kissing_gate` «కిస్సింగ్ గేట్» → «ఒక్కొక్కరే వెళ్లే గేటు». The transliteration is heard as "kissing", which the comment rules out; it is a gate that lets one person through at a time.
+- `osm_spikes` «ముళ్ల అవరోధాలు» → «రోడ్డుపై ఇనుప ముళ్లు». "Thorn barriers" is heard as a thorn hedge or barbed wire; these are spikes in the road that damage tyres.
+- `osm_swing_gate` «స్వింగ్ గేట్» → «పక్కకు తిరిగే బారియర్».

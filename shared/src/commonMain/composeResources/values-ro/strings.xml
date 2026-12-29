@@ -463,10 +463,10 @@
     <string name="settings_debug_heading">Opțiuni de depanare</string>
     <string name="settings_search_results_language">Limba de căutare</string>
     <string name="settings_search_results_language_description">Poți lăsa căutarea online să folosească limba locală a rezultatului sau o poți forța să returneze rezultate în engleză, franceză sau germană.</string>
-    <string name="confect_name_to_via">%1$s spre %2$s prin %3$s</string>
+    <string name="confect_name_to_via">%1$s spre %2$s, cu %3$s</string>
     <string name="confect_name_to">%1$s spre %2$s</string>
     <string name="confect_name_joins">%1$s care leagă %2$s și %3$s</string>
-    <string name="confect_name_via">%1$s prin %2$s</string>
+    <string name="confect_name_via">%1$s cu %2$s</string>
     <string name="confect_name_pavement_next_to">Trotuar lângă %1$s</string>
     <string name="confect_name_pavement">Trotuar</string>
     <string name="confect_name_dead_end">fundătură</string>
@@ -1325,7 +1325,7 @@ Te rugăm să continui să ne raportezi orice problemă, oricât de mică, prin 
     <string name="osm_water_point">Punct de apă</string>
     <string name="osm_subway_entrance">Intrare metrou</string>
     <string name="osm_cave_entrance">Intrare în peșteră</string>
-    <string name="osm_swing_gate">Poartă batantă</string>
+    <string name="osm_swing_gate">Barieră pivotantă</string>
     <string name="osm_stile">Scăriță de gard</string>
     <string name="osm_car_sharing">Car sharing</string>
     <string name="osm_customer_service">Serviciu clienți</string>
@@ -1339,7 +1339,7 @@ Te rugăm să continui să ne raportezi orice problemă, oricât de mică, prin 
     <string name="osm_tram_stop_named">Stație de tramvai: %1$s</string>
     <string name="osm_subway">Stație de metrou</string>
     <string name="osm_subway_named">Stația de metrou %1$s</string>
-    <string name="osm_hampshire_gate">Poartă Hampshire</string>
+    <string name="osm_hampshire_gate">Poartă din sârmă</string>
     <string name="osm_full_height_turnstile">Turnichet de înălțime completă</string>
     <string name="osm_boat_sharing">Partajare bărci</string>
     <string name="osm_help_point">Punct de asistență</string>
@@ -1432,7 +1432,7 @@ Te rugăm să continui să ne raportezi orice problemă, oricât de mică, prin 
     <string name="route_reverse_name">%1$s în sens invers</string>
     <string name="route_detail_edit_no_waypoints">Adaugă puncte de traseu înainte de a porni ruta.</string>
     <string name="callouts_no_nearby_markers">Nu există marcaje în apropiere</string>
-    <string name="stationary_on_way">Fără deplasare pe %1$s</string>
+    <string name="stationary_on_way">Te-ai oprit pe %1$s</string>
     <string name="settings_direction_mode_text">Mod direcții</string>
     <string name="settings_direction_mode_description">Schimbă modul în care este descrisă direcția către un loc. Direcția în care te deplasezi este dată întotdeauna ca punct cardinal.</string>
     <string name="settings_direction_mode_compass">Puncte cardinale</string>
@@ -1759,12 +1759,12 @@ Te rugăm să continui să ne raportezi orice problemă, oricât de mică, prin 
     <string name="open_in_app_remember">Folosește întotdeauna această aplicație</string>
     <string name="open_in_app_change">Alege altă aplicație</string>
     <string name="confect_name_to_dead_end">%1$s spre fundătură</string>
-    <string name="confect_name_to_dead_end_via">%1$s spre fundătură prin %2$s</string>
+    <string name="confect_name_to_dead_end_via">%1$s spre fundătură, cu %2$s</string>
     <string name="confect_name_to_locked_gate">%1$s spre poartă încuiată</string>
-    <string name="confect_name_to_locked_gate_via">%1$s spre poartă încuiată prin %2$s</string>
+    <string name="confect_name_to_locked_gate_via">%1$s spre poartă încuiată, cu %2$s</string>
     <string name="confect_name_locked_gate">Poartă încuiată</string>
     <string name="confect_name_to_no_access_gate">%1$s spre poartă cu acces interzis</string>
-    <string name="confect_name_to_no_access_gate_via">%1$s spre poartă cu acces interzis prin %2$s</string>
+    <string name="confect_name_to_no_access_gate_via">%1$s spre poartă cu acces interzis, cu %2$s</string>
     <string name="confect_name_no_access_gate">Poartă cu acces interzis</string>
     <string name="relative_clock_hour_1">1</string>
     <string name="relative_clock_hour_2">două</string>

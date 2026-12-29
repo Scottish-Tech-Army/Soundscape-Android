@@ -397,7 +397,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "A literal copy of the English that listeners won't recognise; this is a secure controlled entrance with two sets of doors.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_swing_gate",
@@ -407,7 +407,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "The current text suggests a swinging door; this is a bar that turns sideways to let vehicles through.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_horse_stile",
@@ -417,7 +417,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "The current text says a passage for horses and hides that there is a low barrier to step over.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_hampshire_gate",
@@ -427,7 +427,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "A literal copy of the English place name that means nothing in Chinese; this is a gate made of wire fence.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_training_area",

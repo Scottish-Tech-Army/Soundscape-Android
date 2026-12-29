@@ -353,7 +353,7 @@
     <string name="osm_assembly_point">Ponto de reunião</string>
     <string name="osm_cycle_barrier">Barreira para Bicicletas</string>
     <string name="osm_turnstile">Torniquete</string>
-    <string name="osm_cattle_grid">Grade para gado</string>
+    <string name="osm_cattle_grid">Grelha no chão para gado</string>
     <string name="osm_gate">Portão</string>
     <string name="osm_restroom">WC público</string>
     <string name="osm_parking_lot">Parque de estacionamento</string>
@@ -1289,8 +1289,8 @@ Continue a comunicar quaisquer problemas, por pequenos que sejam, através de «
     <string name="osm_water_point">Ponto de água</string>
     <string name="osm_subway_entrance">Entrada de metro</string>
     <string name="osm_cave_entrance">Entrada de caverna</string>
-    <string name="osm_swing_gate">Portão de abrir</string>
-    <string name="osm_stile">Escada de passagem</string>
+    <string name="osm_swing_gate">Cancela giratória</string>
+    <string name="osm_stile">Passagem na vedação</string>
     <string name="osm_car_sharing">Partilha de carros</string>
     <string name="osm_customer_service">Atendimento ao Cliente</string>
     <string name="osm_watering_place">Abrevadouro</string>
@@ -1299,7 +1299,7 @@ Continue a comunicar quaisquer problemas, por pequenos que sejam, através de «
     <string name="osm_bureau_de_change">Casa de câmbio</string>
     <string name="osm_stairs">Escadas</string>
     <string name="osm_bicycle_rental">Aluguer de bicicletas</string>
-    <string name="osm_hampshire_gate">Portão estilo Hampshire</string>
+    <string name="osm_hampshire_gate">Portão de arame</string>
     <string name="osm_full_height_turnstile">Torniquete de altura total</string>
     <string name="osm_boat_sharing">Partilha de barcos</string>
     <string name="osm_help_point">Ponto de ajuda</string>
@@ -1317,7 +1317,7 @@ Continue a comunicar quaisquer problemas, por pequenos que sejam, através de «
     <string name="osm_ridge">Cumeada</string>
     <string name="osm_nuclear_explosion_site">Local de teste nuclear</string>
     <string name="osm_dyke">Dique</string>
-    <string name="osm_sump_buster">Barreira para veículos rebaixados</string>
+    <string name="osm_sump_buster">Barreira para automóveis ligeiros</string>
     <string name="osm_rope">Corda</string>
     <string name="osm_debris">Detritos</string>
     <string name="osm_road_works">Obras na Estrada</string>

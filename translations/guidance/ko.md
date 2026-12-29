@@ -147,3 +147,10 @@ Words made consistent: service road «서비스 도로», details «세부 정�
 - `osm_terminal` «터미널» → «공항 터미널»
 - `osm_jeweller` «보석상» → «귀금속 세공소»
 - `osm_retail` «소매점» → «상가 건물»
+
+**2026-12-29 — obstacles, "via" phrases, distances and crossings, no speaker involved.** Medium findings of the review in `translations/review/2026-12-28-corrected-comments/`. In English, `osm_hampshire_gate` is now "Wire Fence Gate" and `osm_swing_gate` "Swing Barrier". All `unconfirmed`.
+- `osm_block` «블록» → «차단 블록». «블록» alone suggests a city block or paving block; this is a large obstacle placed to stop vehicles.
+- `osm_hampshire_gate` «햄프셔 게이트» → «철사 울타리 문».
+- `osm_kent_carriage_gap` «켄트 캐리지 갭» → «마차 통로». «켄트 캐리지 갭» is a transliteration that means nothing in Korean; it is a gap between posts for horse-drawn carriages.
+- `osm_sally_port` «샐리 포트» → «이중 보안 출입문». «샐리 포트» is a transliteration that means nothing in Korean; it is a secure entrance with two sets of doors.
+- `osm_kissing_gate` «키싱 게이트» → «가축 방지 쪽문». «키싱 게이트» is a transliteration that means nothing in Korean; it is a small gate for one person that keeps livestock in.

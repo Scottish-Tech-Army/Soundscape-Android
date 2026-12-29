@@ -167,7 +167,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«যাচ্ছে» says something else is passing over; the traveller is «যাচ্ছেন», like «এগোচ্ছেন» and «থেমে আছেন» in other callouts.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "directions_crossing_railway_generic",
@@ -177,7 +177,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«যাচ্ছে» says something else, such as a train, is passing over the railway; the traveller needs «যাচ্ছেন».",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "directions_going_under_railway",
@@ -187,7 +187,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«যাচ্ছে» says something else is passing under; the traveller needs «যাচ্ছেন».",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "directions_going_under_railway_generic",
@@ -197,7 +197,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«যাচ্ছে» says something else is passing under the railway; the traveller needs «যাচ্ছেন».",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_covered_pavilion",
@@ -247,7 +247,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Livestock obstacle\" does not tell a walker that there is a grid of bars in the ground.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_fire_flapper",
@@ -357,7 +357,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«ব্লক» alone is usually a city or administrative block, which the comment rules out.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_waste_disposal",
@@ -677,7 +677,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "The transliteration sounds like a port named Sally; it is a secure entrance.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_water_point",
@@ -707,7 +707,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "The English place name tells a Bengali listener nothing; it is a piece of wire fence used as a gate.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_kent_carriage_gap",
@@ -717,7 +717,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "The transliteration is not understandable; it is a gap between posts that lets horse-drawn carriages through.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_training_area",
@@ -747,7 +747,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "The transliteration is not understandable; it is a raised block that stops ordinary cars.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_jersey_barrier",
@@ -757,7 +757,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«জার্সি» is heard as a sports shirt, which the comment rules out.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_cycle_barrier",

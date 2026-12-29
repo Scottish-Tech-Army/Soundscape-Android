@@ -145,3 +145,13 @@ Left for a speaker:
 - `osm_retail` «Magazin cu amănuntul» → «Clădire cu magazine»
 - `osm_music` «Magazin de muzică» → «Magazin de discuri»
 - `osm_art` «Magazin de artă» → «Magazin de opere de artă»
+
+**2026-12-29 — obstacles, "via" phrases, distances and crossings, no speaker involved.** Medium findings of the review in `translations/review/2026-12-28-corrected-comments/`. In English, `osm_hampshire_gate` is now "Wire Fence Gate" and `osm_swing_gate` "Swing Barrier". All `unconfirmed`.
+- `osm_hampshire_gate` «Poartă Hampshire» → «Poartă din sârmă».
+- `stationary_on_way` «Fără deplasare pe %1$s» → «Te-ai oprit pe %1$s». «Fără deplasare pe» can be heard as no travel or no traffic on the road; it should say that the user is standing still.
+- `confect_name_to_via` «%1$s spre %2$s prin %3$s» → «%1$s spre %2$s, cu %3$s». «prin scări» and «prin pod» are not idiomatic («prin» means through the inside of); «cu» fits steps, tunnel and bridge unchanged.
+- `confect_name_via` «%1$s prin %2$s» → «%1$s cu %2$s». «prin scări» and «prin pod» are not idiomatic («prin» means through the inside of); «cu» fits steps, tunnel and bridge unchanged.
+- `confect_name_to_dead_end_via` «%1$s spre fundătură prin %2$s» → «%1$s spre fundătură, cu %2$s». Same «prin scări» / «prin pod» fault as confect_name_via; change them together.
+- `confect_name_to_locked_gate_via` «%1$s spre poartă încuiată prin %2$s» → «%1$s spre poartă încuiată, cu %2$s». Same «prin scări» / «prin pod» fault as confect_name_via; change them together.
+- `confect_name_to_no_access_gate_via` «%1$s spre poartă cu acces interzis prin %2$s» → «%1$s spre poartă cu acces interzis, cu %2$s». Same «prin scări» / «prin pod» fault as confect_name_via; change them together.
+- `osm_swing_gate` «Poartă batantă» → «Barieră pivotantă».

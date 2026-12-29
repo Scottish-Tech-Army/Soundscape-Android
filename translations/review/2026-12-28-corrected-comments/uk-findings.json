@@ -7,7 +7,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Проїзд» only fits driving, but this is also spoken on foot; «Ви над» suits walkers and passengers (the undeclined map name is the separate, already known UK-G3 problem).",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "directions_crossing_railway_generic",
@@ -17,7 +17,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Проїзд» only fits driving, but this is also spoken on foot.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "directions_going_under_railway",
@@ -27,7 +27,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Проїзд» only fits driving, but this is also spoken on foot; keep symmetrical with directions_crossing_waterway.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "directions_going_under_railway_generic",
@@ -37,7 +37,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Проїзд» only fits driving, but this is also spoken on foot.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_covered_pavilion",
@@ -457,7 +457,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Гемпширські ворота» is a calque that means nothing in Ukrainian; it is a removable piece of wire fence.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_swing_gate",
@@ -467,7 +467,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Розпашні ворота» are full hinged gates, while this is a single bar that turns sideways.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_training_area",

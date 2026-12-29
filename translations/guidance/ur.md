@@ -147,3 +147,15 @@ Left for a speaker:
 - `osm_music` «موسیقی کی دکان» → «میوزک سی ڈی کی دکان»
 - `osm_beacon` «اشاراتی مینار» → «بحری اشاراتی مینار»
 - `osm_art` «آرٹ کی دکان» → «فن پاروں کی دکان»
+
+**2026-12-29 — obstacles, "via" phrases, distances and crossings, no speaker involved.** Medium findings of the review in `translations/review/2026-12-28-corrected-comments/`. In English, `osm_hampshire_gate` is now "Wire Fence Gate" and `osm_swing_gate` "Swing Barrier". All `unconfirmed`.
+- `osm_hampshire_gate` «ہیمپشائر گیٹ» → «تاروں والا گیٹ».
+- `osm_kent_carriage_gap` «کینٹ کیریج گیپ» → «گاڑیاں روکنے والے کھمبوں کی قطار». Transliterated name that an Urdu listener can't understand; it is a row of posts across the path.
+- `osm_swing_gate` «جھولنے والا گیٹ» → «ایک طرف گھومنے والا بیریئر».
+- `osm_horse_stile` «گھوڑوں کے گزرنے کی سیڑھی» → «گھوڑوں کے پار کرنے کی نیچی رکاوٹ».
+- `osm_jersey_barrier` «جرسی بیریئر» → «کنکریٹ کا بیریئر». جرسی is a sweater in Urdu, which the comment rules out, and the term isn't known.
+- `osm_cattle_grid` «مویشی گرِڈ» → «مویشی روکنے کی جالی». "Cattle grid" with گرڈ transliterated is not understandable (گرڈ suggests the electricity grid), and it is an uneven surface to walk on.
+- `directions_name_is_currently_street_address` «%1$s اس وقت %2$s ہے۔ گلی کا پتہ %3$s ہے۔» → «%1$s کا موجودہ فاصلہ %2$s ہے۔ گلی کا پتہ %3$s ہے۔». "X is currently 700 metres" reads as the place's size or state in Urdu; it needs the word "distance", as the comment suggests.
+- `directions_name_is_currently` «%1$s اس وقت %2$s ہے۔» → «%1$s کا موجودہ فاصلہ %2$s ہے۔». "X is currently 700 metres" reads as the place's size or state in Urdu; it needs the word "distance", as the comment suggests.
+- `menu_manage_locale` «لوکیل» → «زبان اور علاقہ». Transliterates the computing term "locale", which the comment rules out and most Urdu speakers don't know.
+- `osm_kissing_gate` «کسنگ گیٹ» → «ایک ایک کر کے گزرنے کا گیٹ». Transliterated, so it is either not understood or heard as something to do with kissing.

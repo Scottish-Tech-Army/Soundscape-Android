@@ -162,3 +162,16 @@ Left for a speaker: `osm_chemist` is «Apteek», the same as the pharmacy; is th
 - `osm_retail` «Kauplus» → «Kaubandushoone»
 - `osm_music` «Muusikapood» → «Plaadipood»
 - `osm_beacon` «Majakas» → «Tulepaak»
+
+**2026-12-29 — obstacles, "via" phrases, distances and crossings, no speaker involved.** Medium findings of the review in `translations/review/2026-12-28-corrected-comments/`. In English, `osm_hampshire_gate` is now "Wire Fence Gate" and `osm_swing_gate` "Swing Barrier". All `unconfirmed`.
+- `osm_hampshire_gate` «Hampshire'i värav» → «Traatvärav».
+- `osm_swing_gate` «Hingedega värav» → «Pööratav tõkkepuu».
+- `directions_name_is_currently_street_address` «%1$s on praegu %2$s. Aadress on %3$s.» → «%1$s, kaugus praegu %2$s. Aadress on %3$s.». «X on praegu 700 meetrit» says the place is 700 metres, not that it is that far away; a distance label also works with the direction added.
+- `directions_name_is_currently` «%1$s on praegu %2$s.» → «%1$s, kaugus praegu %2$s.». «X on praegu 700 meetrit» says the place is 700 metres, not that it is that far away; keep it the same as the version with an address.
+- `confect_name_to_via` «%1$s kuni %2$s (%3$s kaudu)» → «%1$s kuni %2$s, vahepeal %3$s». Wrong case, not gender: «kaudu» needs the genitive but the word is filled in unchanged («Trepp kaudu», «Sild kaudu»); «vahepeal» takes the plain form.
+- `confect_name_via` «%1$s %2$s kaudu» → «%1$s, vahepeal %2$s». Wrong case, not gender: «kaudu» needs the genitive but the word is filled in unchanged («Rada Sild kaudu»); «vahepeal» takes the plain form.
+- `confect_name_to_dead_end_via` «%1$s kuni ummiktee (%2$s kaudu)» → «%1$s kuni ummiktee, vahepeal %2$s». Wrong case, not gender: «kaudu» needs the genitive but the word is filled in unchanged; «vahepeal» takes the plain form.
+- `confect_name_to_locked_gate_via` «%1$s lukustatud väravani (%2$s kaudu)» → «%1$s lukustatud väravani, vahepeal %2$s». Wrong case, not gender: «kaudu» needs the genitive but the word is filled in unchanged; «vahepeal» takes the plain form.
+- `confect_name_to_no_access_gate_via` «%1$s läbipääsukeeluga väravani (%2$s kaudu)» → «%1$s läbipääsukeeluga väravani, vahepeal %2$s». Wrong case, not gender: «kaudu» needs the genitive but the word is filled in unchanged; «vahepeal» takes the plain form.
+- `osm_stile` «Ronimisaste» → «Taratrepp». «Ronimisaste» sounds like a climbing grade; iD has «taratrepp», steps over a fence.
+- `osm_log` «Palk» → «Palktõke». «Palk» alone is also the everyday word for wages, and does not say that the path is blocked; compare «Kett-tõke».

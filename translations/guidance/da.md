@@ -176,3 +176,10 @@ Left for a speaker: `sleep_wake_up_now` «Aktivér nu» (Microsoft's, "activate 
 - `osm_games` «Spilbutik» → «Brætspilsbutik»
 - `osm_retail` «Detailhandel» → «Butiksbygning»
 - `osm_music` «Musikforretning» → «Pladebutik»
+
+**2026-12-29 — obstacles, "via" phrases, distances and crossings, no speaker involved.** Medium findings of the review in `translations/review/2026-12-28-corrected-comments/`. In English, `osm_hampshire_gate` is now "Wire Fence Gate" and `osm_swing_gate` "Swing Barrier". All `unconfirmed`.
+- `osm_swing_gate` «Svingport» → «Svingbom».
+- `osm_sally_port` «Udfaldsport» → «Sikkerhedssluse». "Udfaldsport" is an obscure fortress term that doesn't convey a secure entrance with two sets of doors.
+- `directions_name_is_currently_street_address` «%1$s er i øjeblikket %2$s. Adressen er %3$s.» → «%1$s er i øjeblikket i en afstand af %2$s. Adressen er %3$s.». "X er i øjeblikket 700 meter" doesn't say it is a distance away and can sound like a size when no direction follows.
+- `directions_name_is_currently` «%1$s er i øjeblikket %2$s.» → «%1$s er i øjeblikket i en afstand af %2$s.». "X er i øjeblikket 700 meter" doesn't say it is a distance away and can sound like a size when no direction follows.
+- `osm_hampshire_gate` «Hampshire-låge» → «Trådlåge».

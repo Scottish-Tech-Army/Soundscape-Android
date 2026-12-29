@@ -149,3 +149,7 @@ Left for a speaker: `menu_media_controls` «Vidhibiti vya Sauti» reads as volum
 - `osm_music` «Duka la Muziki» → «Duka la Kanda na CD»
 - `osm_beacon` «Kiashiria cha Urambazaji» → «Kiashiria cha Meli»
 - `osm_art` «Duka la Sanaa» → «Duka la Kazi za Sanaa»
+
+**2026-12-29 — obstacles, "via" phrases, distances and crossings, no speaker involved.** Medium findings of the review in `translations/review/2026-12-28-corrected-comments/`. In English, `osm_hampshire_gate` is now "Wire Fence Gate" and `osm_swing_gate` "Swing Barrier". All `unconfirmed`.
+- `osm_hampshire_gate` «Lango la Hampshire» → «Lango la Waya».
+- `osm_swing_gate` «Lango Linalofunguka» → «Kizuizi cha Kufunguka Pembeni».

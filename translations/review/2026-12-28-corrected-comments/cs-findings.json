@@ -367,7 +367,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Hampshirská branka\" is copied from the English and tells a Czech listener nothing about a wire gate.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_energy",

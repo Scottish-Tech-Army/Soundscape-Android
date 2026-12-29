@@ -498,3 +498,8 @@ Left for a speaker: `street_description_until` «a 50 metros hasta …»; would 
 - `osm_music` «Tienda de música» → «Tienda de discos»
 - `osm_beacon` «Baliza» → «Baliza marítima»
 - `osm_art` «Tienda de arte» → «Tienda de obras de arte»
+
+**2026-12-29 — obstacles, "via" phrases, distances and crossings, no speaker involved.** Medium findings of the review in `translations/review/2026-12-28-corrected-comments/`. In English, `osm_hampshire_gate` is now "Wire Fence Gate" and `osm_swing_gate` "Swing Barrier". All `unconfirmed`.
+- `osm_hampshire_gate` «Puerta estilo Hampshire» → «Puerta de alambre».
+- `osm_swing_gate` «Puerta batiente» → «Barrera giratoria».
+- `osm_cattle_grid` «Reja para ganado» → «Guardaganado». «Reja para ganado» sounds like an upright fence or grille, not bars underfoot in the road.

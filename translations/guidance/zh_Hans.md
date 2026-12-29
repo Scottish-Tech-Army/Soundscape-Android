@@ -157,3 +157,9 @@ Left for a speaker:
 - `osm_vacant` «空置场所» → «空置店铺»
 - `osm_jeweller` «珠宝店» → «珠宝工坊»
 - `osm_retail` «零售店» → «商铺楼»
+
+**2026-12-29 — obstacles, "via" phrases, distances and crossings, no speaker involved.** Medium findings of the review in `translations/review/2026-12-28-corrected-comments/`. In English, `osm_hampshire_gate` is now "Wire Fence Gate" and `osm_swing_gate` "Swing Barrier". All `unconfirmed`.
+- `osm_hampshire_gate` «汉普郡门» → «铁丝网门».
+- `osm_swing_gate` «摆动门» → «平开式栏杆».
+- `osm_horse_stile` «马匹通道» → «可跨越矮栏».
+- `osm_sally_port` «出击门» → «双重安全门». A literal copy of the English that listeners won't recognise; this is a secure controlled entrance with two sets of doors.

@@ -637,7 +637,7 @@
     <string name="osm_assembly_point">आपातकालीन एकत्र होने का स्थान</string>
     <string name="osm_cycle_barrier">साइकिल अवरोधक</string>
     <string name="osm_turnstile">टर्नस्टाइल</string>
-    <string name="osm_cattle_grid">पशु अवरोधक</string>
+    <string name="osm_cattle_grid">पशु रोधक जाली</string>
     <string name="osm_gate">गेट</string>
     <string name="osm_lift_gate">बूम बैरियर गेट</string>
     <string name="osm_parking_entrance">पार्किंग प्रवेश द्वार</string>
@@ -1291,7 +1291,7 @@
     <string name="osm_castle">किला</string>
     <string name="osm_aircraft">विमान</string>
     <string name="osm_digester">सीवेज डाइजेस्टर</string>
-    <string name="osm_sally_port">सैली पोर्ट</string>
+    <string name="osm_sally_port">दोहरे दरवाज़े वाला सुरक्षा द्वार</string>
     <string name="osm_aerodrome">हवाई पट्टी</string>
     <string name="osm_shopping_mall">शॉपिंग मॉल</string>
     <string name="osm_cinema">सिनेमाघर</string>
@@ -1313,7 +1313,7 @@
     <string name="osm_chemist">प्रसाधन और सफ़ाई सामान की दुकान</string>
     <string name="osm_checkpoint">चेकपॉइंट</string>
     <string name="osm_dog_park">डॉग पार्क</string>
-    <string name="osm_kissing_gate">किसिंग गेट</string>
+    <string name="osm_kissing_gate">एक-एक व्यक्ति वाला गेट</string>
     <string name="osm_car_rental">कार किराया</string>
     <string name="osm_pedestrianised_area">पैदल यात्री क्षेत्र</string>
     <string name="osm_escalator">एस्केलेटर</string>
@@ -1321,7 +1321,7 @@
     <string name="osm_water_point">पानी का स्थान</string>
     <string name="osm_subway_entrance">मेट्रो प्रवेश द्वार</string>
     <string name="osm_cave_entrance">गुफा प्रवेश द्वार</string>
-    <string name="osm_swing_gate">स्विंग गेट</string>
+    <string name="osm_swing_gate">बगल में घूमने वाला बैरियर</string>
     <string name="osm_stile">बाड़ पार करने की सीढ़ी</string>
     <string name="osm_car_sharing">कार शेयरिंग</string>
     <string name="osm_customer_service">ग्राहक सेवा</string>
@@ -1335,7 +1335,7 @@
     <string name="osm_tram_stop_named">ट्राम स्टॉप: %1$s</string>
     <string name="osm_subway">मेट्रो स्टेशन</string>
     <string name="osm_subway_named">%1$s मेट्रो स्टेशन</string>
-    <string name="osm_hampshire_gate">हैम्पशायर गेट</string>
+    <string name="osm_hampshire_gate">तार की बाड़ का गेट</string>
     <string name="osm_full_height_turnstile">पूर्ण ऊँचाई वाला टर्नस्टाइल</string>
     <string name="osm_boat_sharing">बोट शेयरिंग</string>
     <string name="osm_help_point">सहायता केंद्र</string>
@@ -1343,17 +1343,17 @@
     <string name="osm_spending_area">ठहराव क्षेत्र</string>
     <string name="osm_bicycle_repair_station">साइकिल मरम्मत केंद्र</string>
     <string name="osm_motorcycle_barrier">मोटरसाइकिल बैरियर</string>
-    <string name="osm_kent_carriage_gap">केंट कैरिज गैप</string>
+    <string name="osm_kent_carriage_gap">घोड़ागाड़ी के लिए खंभों का अवरोध</string>
     <string name="osm_shared_space">साझा स्थान</string>
     <string name="osm_cliff">खड़ी चट्टान</string>
     <string name="osm_training_area">सैन्य प्रशिक्षण क्षेत्र</string>
     <string name="osm_log">लट्ठा</string>
-    <string name="osm_jersey_barrier">जर्सी बैरियर</string>
+    <string name="osm_jersey_barrier">सड़क का भारी बैरियर</string>
     <string name="osm_construction_site">निर्माण स्थल</string>
     <string name="osm_ridge">कटक</string>
     <string name="osm_nuclear_explosion_site">परमाणु विस्फोट स्थल</string>
     <string name="osm_dyke">तटबंध</string>
-    <string name="osm_sump_buster">सम्प बस्टर</string>
+    <string name="osm_sump_buster">कार रोकने वाला सड़क अवरोध</string>
     <string name="osm_rope">रस्सी</string>
     <string name="osm_debris">मलबा</string>
     <string name="osm_road_works">सड़क निर्माण कार्य</string>
@@ -1361,7 +1361,7 @@
     <string name="osm_sinkhole">सिंकहोल</string>
     <string name="osm_range">सैन्य फायरिंग रेंज</string>
     <string name="osm_ambulance_station">एम्बुलेंस स्टेशन</string>
-    <string name="osm_spikes">स्पाइक्स</string>
+    <string name="osm_spikes">सड़क पर लगी कीलें</string>
     <string name="osm_generic_hazard">सामान्य खतरा</string>
     <string name="osm_contact_line">ओवरहेड बिजली लाइन</string>
     <string name="osm_danger_area">खतरनाक क्षेत्र</string>

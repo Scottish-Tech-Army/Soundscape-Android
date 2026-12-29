@@ -7,7 +7,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"X is currently 700 metres\" sounds like the size of the place; the comment asks for a word such as \"distance\".",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "directions_name_is_currently",
@@ -17,7 +17,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Same as directions_name_is_currently_street_address: it sounds like a size, not how far away the place is.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "directions_crossing_waterway",
@@ -27,7 +27,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Nadvoz\" is a road flyover, so it is wrong over a river or on foot, and it names a structure instead of saying where the user is.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "directions_crossing_railway_generic",
@@ -37,7 +37,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Nadvoz\" is a road flyover, wrong for someone on a footbridge; keep it in step with directions_crossing_waterway.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "directions_going_under_railway",
@@ -47,7 +47,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Podvoz\" is a road underpass, which doesn't suit a train passenger or walker; keep it symmetrical with directions_crossing_waterway.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "directions_going_under_railway_generic",
@@ -57,7 +57,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Podvoz\" names a road underpass instead of saying where the user is; keep it symmetrical with directions_crossing_railway_generic.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "menu_manage_locale",
@@ -77,7 +77,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Prek\" needs a genitive, so the unchanged words give \"prek stopnice\", \"prek most\", and it can also mean \"over the top of\".",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "confect_name_via",
@@ -87,7 +87,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Prek\" needs a genitive, so the unchanged words give \"prek stopnice\", \"prek predor\".",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "confect_name_to_dead_end_via",
@@ -97,7 +97,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Prek\" needs a genitive that the unchanged word can't take (\"prek stopnice\").",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "confect_name_to_locked_gate_via",
@@ -107,7 +107,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Prek\" needs a genitive that the unchanged word can't take (\"prek most\").",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "confect_name_to_no_access_gate_via",
@@ -117,7 +117,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Prek\" needs a genitive that the unchanged word can't take (\"prek most\").",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_covered_pavilion",
@@ -497,7 +497,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Izpadna vrata\" is not understandable, and sounds like a door that falls out; this is a secure, controlled entrance.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_unmanaged_crossing",
@@ -517,7 +517,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Krilna vrata\" is a hinged door with leaves; this is a bar that turns sideways to let vehicles through.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_stile",
@@ -547,7 +547,7 @@
     "severity": "low",
     "category": "meaning",
     "reason": "\"Hampshirska vrata\" is a word-for-word copy that means nothing in Slovenian; it is a piece of wire fence used as a gate.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_kent_carriage_gap",
@@ -577,7 +577,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Drobir\" heard alone is small change (coins); this is loose rubble blocking the way.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_range",

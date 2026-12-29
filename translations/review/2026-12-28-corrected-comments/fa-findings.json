@@ -167,7 +167,7 @@
     "severity": "medium",
     "category": "terminology",
     "reason": "'Local settings' is the computing term the comment asks to avoid and doesn't tell the user that language is here.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_covered_pavilion",
@@ -387,7 +387,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Says 'hinged door'; it is a bar across the road that turns sideways to let vehicles through.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_training_area",

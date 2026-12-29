@@ -165,3 +165,20 @@ Left for a speaker:
 - `osm_retail` «Trgovina na drobno» → «Trgovska stavba»
 - `osm_music` «Glasbena trgovina» → «Trgovina s ploščami»
 - `osm_art` «Umetniška trgovina» → «Trgovina z umetninami»
+
+**2026-12-29 — obstacles, "via" phrases, distances and crossings, no speaker involved.** Medium findings of the review in `translations/review/2026-12-28-corrected-comments/`. In English, `osm_hampshire_gate` is now "Wire Fence Gate" and `osm_swing_gate` "Swing Barrier". All `unconfirmed`.
+- `osm_swing_gate` «Krilna vrata» → «Vrtljiva zapora».
+- `osm_sally_port` «Izpadna vrata» → «Varovan vhod». "Izpadna vrata" is not understandable, and sounds like a door that falls out; this is a secure, controlled entrance.
+- `directions_crossing_waterway` «Nadvoz nad %1$s» → «Zdaj ste nad %1$s». "Nadvoz" is a road flyover, so it is wrong over a river or on foot, and it names a structure instead of saying where the user is.
+- `directions_crossing_railway_generic` «Nadvoz nad železnico» → «Zdaj ste nad železnico». "Nadvoz" is a road flyover, wrong for someone on a footbridge; keep it in step with directions_crossing_waterway.
+- `directions_going_under_railway` «Podvoz pod %1$s» → «Zdaj ste pod %1$s». "Podvoz" is a road underpass, which doesn't suit a train passenger or walker; keep it symmetrical with directions_crossing_waterway.
+- `directions_going_under_railway_generic` «Podvoz pod železnico» → «Zdaj ste pod železnico». "Podvoz" names a road underpass instead of saying where the user is; keep it symmetrical with directions_crossing_railway_generic.
+- `directions_name_is_currently_street_address` «%1$s je trenutno %2$s. Naslov je %3$s.» → «%1$s: trenutna oddaljenost %2$s. Naslov je %3$s.». "X is currently 700 metres" sounds like the size of the place; the comment asks for a word such as "distance".
+- `directions_name_is_currently` «%1$s je trenutno %2$s.» → «%1$s: trenutna oddaljenost %2$s.». Same as directions_name_is_currently_street_address: it sounds like a size, not how far away the place is.
+- `confect_name_to_via` «%1$s do %2$s prek %3$s» → «%1$s do %2$s, vmes %3$s». "Prek" needs a genitive, so the unchanged words give "prek stopnice", "prek most", and it can also mean "over the top of".
+- `confect_name_via` «%1$s prek %2$s» → «%1$s, vmes %2$s». "Prek" needs a genitive, so the unchanged words give "prek stopnice", "prek predor".
+- `confect_name_to_dead_end_via` «%1$s do slepe ulice prek %2$s» → «%1$s do slepe ulice, vmes %2$s». "Prek" needs a genitive that the unchanged word can't take ("prek stopnice").
+- `confect_name_to_locked_gate_via` «%1$s do zaklenjenih vrat prek %2$s» → «%1$s do zaklenjenih vrat, vmes %2$s». "Prek" needs a genitive that the unchanged word can't take ("prek most").
+- `confect_name_to_no_access_gate_via` «%1$s do vrat s prepovedjo prehoda prek %2$s» → «%1$s do vrat s prepovedjo prehoda, vmes %2$s». "Prek" needs a genitive that the unchanged word can't take ("prek most").
+- `osm_debris` «Drobir» → «Razsut material». "Drobir" heard alone is small change (coins); this is loose rubble blocking the way.
+- `osm_hampshire_gate` «Hampshirska vrata» → «Žična vrata».

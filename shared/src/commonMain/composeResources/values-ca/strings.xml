@@ -285,7 +285,7 @@
     <string name="directions_cardinal_south_west_bound">Direcció sud-oest</string>
     <string name="directions_cardinal_west_bound">Direcció oest</string>
     <string name="directions_cardinal_north_west_bound">Direcció nord-oest</string>
-    <string name="stationary_on_way">Sense moviment a %1$s</string>
+    <string name="stationary_on_way">Sense moure't a %1$s</string>
     <plurals name="distance_format_meters">
         <item quantity="one">%1$s metre</item>
         <item quantity="many">%1$s metres</item>
@@ -893,7 +893,7 @@ Continua informant-nos de qualsevol problema, per petit que sigui, mitjançant �
     <string name="osm_hut">Barraca</string>
     <string name="osm_static_caravan">Caravana estàtica</string>
     <string name="osm_bollard">Pilona</string>
-    <string name="osm_block">Bloc</string>
+    <string name="osm_block">Bloc de formigó</string>
     <string name="osm_waste_disposal">Punt d'eliminació de residus</string>
     <string name="osm_photo_booth">Fotomató</string>
     <string name="osm_bbq">Barbacoa</string>
@@ -1493,7 +1493,7 @@ Continua informant-nos de qualsevol problema, per petit que sigui, mitjançant �
     <string name="osm_water_point">Punt d'aigua</string>
     <string name="osm_subway_entrance">Entrada de metro</string>
     <string name="osm_cave_entrance">Entrada de cova</string>
-    <string name="osm_swing_gate">Porta batent</string>
+    <string name="osm_swing_gate">Barrera giratòria</string>
     <string name="osm_stile">Pas de tanca</string>
     <string name="osm_car_sharing">Cotxe compartit</string>
     <string name="osm_customer_service">Atenció al client</string>
@@ -1507,7 +1507,7 @@ Continua informant-nos de qualsevol problema, per petit que sigui, mitjançant �
     <string name="osm_tram_stop_named">Parada de tramvia: %1$s</string>
     <string name="osm_subway">Estació de metro</string>
     <string name="osm_subway_named">Estació de metro %1$s</string>
-    <string name="osm_hampshire_gate">Porta Hampshire</string>
+    <string name="osm_hampshire_gate">Porta de filferro</string>
     <string name="osm_full_height_turnstile">Torniquet d'alçada completa</string>
     <string name="osm_boat_sharing">Embarcació compartida</string>
     <string name="osm_help_point">Punt d'ajuda</string>

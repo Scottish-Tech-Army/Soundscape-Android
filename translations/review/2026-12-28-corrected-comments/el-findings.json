@@ -127,7 +127,7 @@
     "severity": "medium",
     "category": "gender",
     "reason": "«Μέσω» needs the genitive but the word is filled in unchanged («μέσω Σκαλιά»); «με» fits the unchanged form.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "confect_name_via",
@@ -137,7 +137,7 @@
     "severity": "medium",
     "category": "gender",
     "reason": "«Μέσω» needs the genitive but the word is filled in unchanged («μέσω Σκαλιά»); «με» fits the unchanged form.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "confect_name_to_dead_end_via",
@@ -147,7 +147,7 @@
     "severity": "medium",
     "category": "gender",
     "reason": "«Μέσω» needs the genitive but the word is filled in unchanged («μέσω Γέφυρα»); «με» fits the unchanged form.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "confect_name_to_locked_gate_via",
@@ -157,7 +157,7 @@
     "severity": "medium",
     "category": "gender",
     "reason": "«Μέσω» needs the genitive but the word is filled in unchanged («μέσω Γέφυρα»); «με» fits the unchanged form.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "confect_name_to_no_access_gate_via",
@@ -167,7 +167,7 @@
     "severity": "medium",
     "category": "gender",
     "reason": "«Μέσω» needs the genitive but the word is filled in unchanged («μέσω Γέφυρα»); «με» fits the unchanged form.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_transit",
@@ -187,7 +187,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Mesh for cows\" sounds like a fence, not a grid of bars in the ground that is uneven to walk on.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_terminal",
@@ -387,7 +387,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Opening gate\" describes any gate; this is a bar or pole that turns sideways.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_horse_stile",
@@ -397,7 +397,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Ladder in a fence for horses\" is misleading; it is a low barrier that horses and walkers step over.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_hampshire_gate",
@@ -407,7 +407,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Hampshire-type gate\" means nothing to a Greek listener; it is an opening piece of wire fence.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_training_area",

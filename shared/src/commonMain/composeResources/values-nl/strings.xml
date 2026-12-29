@@ -1285,7 +1285,7 @@ Meld eventuele problemen, hoe klein ook, via “Contact opnemen met ondersteunin
     <string name="osm_water_point">Waterpunt</string>
     <string name="osm_subway_entrance">Metro-ingang</string>
     <string name="osm_cave_entrance">Grotopening</string>
-    <string name="osm_swing_gate">Draaipoort</string>
+    <string name="osm_swing_gate">Draaiboom</string>
     <string name="osm_stile">Overstapje</string>
     <string name="osm_car_sharing">Autodelen</string>
     <string name="osm_customer_service">Klantenservice</string>
@@ -1295,7 +1295,7 @@ Meld eventuele problemen, hoe klein ook, via “Contact opnemen met ondersteunin
     <string name="osm_bureau_de_change">Wisselkantoor</string>
     <string name="osm_stairs">Trap</string>
     <string name="osm_bicycle_rental">Fietsverhuur</string>
-    <string name="osm_hampshire_gate">Hampshire-poort</string>
+    <string name="osm_hampshire_gate">Draadpoort</string>
     <string name="osm_full_height_turnstile">Tourniquet op volle hoogte</string>
     <string name="osm_boat_sharing">Bootdelen</string>
     <string name="osm_help_point">Hulppunt</string>

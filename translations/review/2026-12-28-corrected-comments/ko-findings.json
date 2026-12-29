@@ -257,7 +257,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«블록» alone suggests a city block or paving block; this is a large obstacle placed to stop vehicles.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_waste_disposal",
@@ -517,7 +517,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«샐리 포트» is a transliteration that means nothing in Korean; it is a secure entrance with two sets of doors.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_kissing_gate",
@@ -527,7 +527,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«키싱 게이트» is a transliteration that means nothing in Korean; it is a small gate for one person that keeps livestock in.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_hampshire_gate",
@@ -537,7 +537,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«햄프셔 게이트» is a transliteration that means nothing in Korean; it is a piece of wire fence used as a gate.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_kent_carriage_gap",
@@ -547,7 +547,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«켄트 캐리지 갭» is a transliteration that means nothing in Korean; it is a gap between posts for horse-drawn carriages.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_bicycle_repair_station",

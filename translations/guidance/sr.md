@@ -158,3 +158,15 @@ Left for a speaker:
 - `osm_jeweller` «Златарска радња» → «Златарска радионица»
 - `osm_retail` «Малопродајна радња» → «Зграда са продавницама»
 - `osm_music` «Продавница музике» → «Продавница плоча»
+
+**2026-12-29 — obstacles, "via" phrases, distances and crossings, no speaker involved.** Medium findings of the review in `translations/review/2026-12-28-corrected-comments/`. In English, `osm_hampshire_gate` is now "Wire Fence Gate" and `osm_swing_gate` "Swing Barrier". All `unconfirmed`.
+- `osm_hampshire_gate` «Хемпшир капија» → «Жичана капија».
+- `osm_swing_gate` «Капија на шарке» → «Окретна рампа».
+- `osm_sally_port` «Излазна капија тврђаве» → «Сигурносна капија». Says exit gate of a fortress, but it is a secure, controlled entrance, also of a prison.
+- `directions_name_is_currently_street_address` «%1$s је тренутно %2$s. Адреса је %3$s.» → «%1$s: тренутна удаљеност %2$s. Адреса је %3$s.». «је тренутно 700 метара» sounds like the size of the place; same wording as directions_name_is_currently.
+- `directions_name_is_currently` «%1$s је тренутно %2$s.» → «%1$s: тренутна удаљеност %2$s.». «је тренутно 700 метара» sounds like the size of the place; Serbian needs a word for distance.
+- `confect_name_to_via` «%1$s до %2$s преко %3$s» → «%1$s до %2$s, успут %3$s». «Преко» means over the top of, wrong for a tunnel, and needs a genitive that the filled-in word («Степенице», «Тунел») never has; «успут» (along the way) takes the nominative.
+- `confect_name_via` «%1$s преко %2$s» → «%1$s, успут %2$s». «Преко» means over the top of, wrong for a tunnel, and needs a genitive that the filled-in word («Степенице», «Тунел») never has; «успут» (along the way) takes the nominative.
+- `confect_name_to_dead_end_via` «%1$s до ћорсокака преко %2$s» → «%1$s до ћорсокака, успут %2$s». «Преко» means over the top of, wrong for a tunnel, and needs a genitive that the filled-in word («Степенице», «Тунел») never has; «успут» (along the way) takes the nominative.
+- `confect_name_to_locked_gate_via` «%1$s до закључане капије преко %2$s» → «%1$s до закључане капије, успут %2$s». «Преко» means over the top of, wrong for a tunnel, and needs a genitive that the filled-in word («Степенице», «Тунел») never has; «успут» (along the way) takes the nominative.
+- `confect_name_to_no_access_gate_via` «%1$s до капије са забраном пролаза преко %2$s» → «%1$s до капије са забраном пролаза, успут %2$s». «Преко» means over the top of, wrong for a tunnel, and needs a genitive that the filled-in word («Степенице», «Тунел») never has; «успут» (along the way) takes the nominative.

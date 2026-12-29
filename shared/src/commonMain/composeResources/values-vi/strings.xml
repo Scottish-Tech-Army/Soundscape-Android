@@ -561,7 +561,7 @@ Vui lòng tiếp tục báo cáo bất kỳ vấn đề nào bạn gặp phải,
     <string name="osm_assembly_point">Điểm tập trung</string>
     <string name="osm_cycle_barrier">Rào chắn xe đạp</string>
     <string name="osm_turnstile">Cổng xoay</string>
-    <string name="osm_cattle_grid">Lưới chắn gia súc</string>
+    <string name="osm_cattle_grid">Rãnh song sắt chắn gia súc</string>
     <string name="osm_gate">Cổng</string>
     <string name="osm_lift_gate">Thanh chắn nâng</string>
     <string name="osm_parking_entrance">Lối vào bãi đỗ xe</string>
@@ -1284,7 +1284,7 @@ Vui lòng tiếp tục báo cáo bất kỳ vấn đề nào bạn gặp phải,
     <string name="osm_water_point">Điểm lấy nước</string>
     <string name="osm_subway_entrance">Lối vào ga tàu điện ngầm</string>
     <string name="osm_cave_entrance">Lối vào hang động</string>
-    <string name="osm_swing_gate">Cổng bản lề</string>
+    <string name="osm_swing_gate">Thanh chắn xoay ngang</string>
     <string name="osm_stile">Bậc vượt rào</string>
     <string name="osm_car_sharing">Điểm đỗ xe dùng chung</string>
     <string name="osm_customer_service">Dịch vụ khách hàng</string>
@@ -1298,8 +1298,8 @@ Vui lòng tiếp tục báo cáo bất kỳ vấn đề nào bạn gặp phải,
     <string name="osm_tram_stop_named">Trạm tàu điện: %1$s</string>
     <string name="osm_subway">Ga tàu điện ngầm</string>
     <string name="osm_subway_named">Ga tàu điện ngầm %1$s</string>
-    <string name="osm_hampshire_gate">Cổng Hampshire</string>
-    <string name="osm_full_height_turnstile">Cửa xoay toàn thân</string>
+    <string name="osm_hampshire_gate">Cổng rào dây thép</string>
+    <string name="osm_full_height_turnstile">Cổng xoay cao toàn thân</string>
     <string name="osm_boat_sharing">Điểm thuyền dùng chung</string>
     <string name="osm_help_point">Điểm trợ giúp</string>
     <string name="osm_open_space">Không gian mở</string>
@@ -1732,7 +1732,7 @@ Vui lòng tiếp tục báo cáo bất kỳ vấn đề nào bạn gặp phải,
     <string name="confect_name_to_locked_gate_via">%1$s đến cổng bị khóa qua %2$s</string>
     <string name="confect_name_locked_gate">Cổng bị khóa</string>
     <string name="confect_name_to_no_access_gate">%1$s đến cổng cấm vào</string>
-    <string name="confect_name_to_no_access_gate_via">%1$s đến cổng cấm vào qua %2$s</string>
+    <string name="confect_name_to_no_access_gate_via">%1$s qua %2$s đến cổng cấm vào</string>
     <string name="confect_name_no_access_gate">Cổng cấm vào</string>
     <string name="relative_clock_hour_1">1</string>
     <string name="relative_clock_hour_2">2</string>

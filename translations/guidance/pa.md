@@ -164,3 +164,11 @@ Left for a speaker:
 - `osm_retail` «ਪ੍ਰਚੂਨ ਦੁਕਾਨ» → «ਦੁਕਾਨਾਂ ਵਾਲੀ ਇਮਾਰਤ»
 - `osm_music` «ਸੰਗੀਤ ਦੀ ਦੁਕਾਨ» → «ਸੰਗੀਤ ਸੀਡੀ ਦੀ ਦੁਕਾਨ»
 - `osm_art` «ਕਲਾ ਦੀ ਦੁਕਾਨ» → «ਕਲਾਕ੍ਰਿਤੀਆਂ ਦੀ ਦੁਕਾਨ»
+
+**2026-12-29 — obstacles, "via" phrases, distances and crossings, no speaker involved.** Medium findings of the review in `translations/review/2026-12-28-corrected-comments/`. In English, `osm_hampshire_gate` is now "Wire Fence Gate" and `osm_swing_gate` "Swing Barrier". All `unconfirmed`.
+- `osm_kent_carriage_gap` «ਕੈਂਟ ਕੈਰਿਜ ਗੈਪ» → «ਬੱਘੀਆਂ ਲਈ ਖੰਭਿਆਂ ਵਾਲਾ ਲਾਂਘਾ». A transliterated English name that no Punjabi listener would understand; it is a row of posts on the path.
+- `osm_sump_buster` «ਸੰਪ ਬਸਟਰ» → «ਕਾਰਾਂ ਰੋਕਣ ਵਾਲਾ ਉਭਾਰ». A transliterated English name that would not be understood; it is a raised block in the road that stops cars.
+- `directions_name_is_currently_street_address` «%1$s ਇਸ ਵੇਲੇ %2$s ਹੈ। ਗਲੀ ਦਾ ਪਤਾ %3$s ਹੈ।» → «%1$s ਦੀ ਮੌਜੂਦਾ ਦੂਰੀ %2$s ਹੈ। ਗਲੀ ਦਾ ਪਤਾ %3$s ਹੈ।». Says that the place is 700 metres, with no word for distance, so it can be heard as its size.
+- `directions_name_is_currently` «%1$s ਇਸ ਵੇਲੇ %2$s ਹੈ।» → «%1$s ਦੀ ਮੌਜੂਦਾ ਦੂਰੀ %2$s ਹੈ।». Says that the place is 700 metres, with no word for distance, so it can be heard as its size.
+- `osm_kissing_gate` «ਕਿਸਿੰਗ ਗੇਟ» → «ਇੱਕ-ਇੱਕ ਕਰਕੇ ਲੰਘਣ ਵਾਲਾ ਗੇਟ». The transliteration only suggests kissing, which the comment rules out, and does not tell the listener how the gate works.
+- `osm_swing_gate` «ਝੂਲਦਾ ਗੇਟ» → «ਪਾਸੇ ਘੁੰਮਣ ਵਾਲਾ ਬੈਰੀਅਰ».

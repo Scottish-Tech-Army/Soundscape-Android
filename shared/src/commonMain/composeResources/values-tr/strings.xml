@@ -465,10 +465,10 @@
     <string name="settings_debug_heading">Hata ayıklama seçenekleri</string>
     <string name="settings_search_results_language">Arama dili</string>
     <string name="settings_search_results_language_description">Çevrimiçi arama, sonucun yerel dilini kullanabilir ya da sonuçları İngilizce, Fransızca veya Almanca döndürmeye zorlanabilir.</string>
-    <string name="confect_name_to_via">%3$s üzerinden %2$s'{A} giden %1$s</string>
+    <string name="confect_name_to_via">%2$s'{A} giden, %3$s içeren %1$s</string>
     <string name="confect_name_to">%2$s'{A} giden %1$s</string>
     <string name="confect_name_joins">%2$s ile %3$s'{I} birleştiren %1$s</string>
-    <string name="confect_name_via">%2$s üzerinden %1$s</string>
+    <string name="confect_name_via">%2$s içeren %1$s</string>
     <string name="confect_name_pavement_next_to">%1$s'{In} yanındaki kaldırım</string>
     <string name="confect_name_pavement">Kaldırım</string>
     <string name="confect_name_dead_end">çıkmaz sokak</string>
@@ -644,7 +644,7 @@ Ne kadar küçük olursa olsun karşılaştığınız sorunları lütfen ana men
     <string name="osm_assembly_point">Toplanma Noktası</string>
     <string name="osm_cycle_barrier">Bisiklet Engeli</string>
     <string name="osm_turnstile">Turnike</string>
-    <string name="osm_cattle_grid">Hayvan Izgarası</string>
+    <string name="osm_cattle_grid">Hayvan Engelleme Izgarası</string>
     <string name="osm_gate">Kapı</string>
     <string name="osm_lift_gate">Bariyer Kapı</string>
     <string name="osm_parking_entrance">Otopark Girişi</string>
@@ -1298,7 +1298,7 @@ Ne kadar küçük olursa olsun karşılaştığınız sorunları lütfen ana men
     <string name="osm_castle">Kale</string>
     <string name="osm_aircraft">Uçak</string>
     <string name="osm_digester">Çürütme Tankı</string>
-    <string name="osm_sally_port">Kale Çıkış Kapısı</string>
+    <string name="osm_sally_port">Çift Kapılı Güvenlik Girişi</string>
     <string name="osm_aerodrome">Hava Meydanı</string>
     <string name="osm_shopping_mall">Alışveriş Merkezi</string>
     <string name="osm_cinema">Sinema</string>
@@ -1320,7 +1320,7 @@ Ne kadar küçük olursa olsun karşılaştığınız sorunları lütfen ana men
     <string name="osm_chemist">Kişisel Bakım Mağazası</string>
     <string name="osm_checkpoint">Kontrol Noktası</string>
     <string name="osm_dog_park">Köpek Parkı</string>
-    <string name="osm_kissing_gate">Turnike Kapı</string>
+    <string name="osm_kissing_gate">Yaya Çit Kapısı</string>
     <string name="osm_car_rental">Araç Kiralama</string>
     <string name="osm_pedestrianised_area">Yaya Bölgesi</string>
     <string name="osm_escalator">Yürüyen Merdiven</string>
@@ -1328,7 +1328,7 @@ Ne kadar küçük olursa olsun karşılaştığınız sorunları lütfen ana men
     <string name="osm_water_point">Su Noktası</string>
     <string name="osm_subway_entrance">Metro Girişi</string>
     <string name="osm_cave_entrance">Mağara Girişi</string>
-    <string name="osm_swing_gate">Menteşeli Kapı</string>
+    <string name="osm_swing_gate">Yana Açılan Bariyer</string>
     <string name="osm_stile">Geçit Basamağı</string>
     <string name="osm_car_sharing">Araç Paylaşımı</string>
     <string name="osm_customer_service">Müşteri Hizmetleri</string>
@@ -1342,7 +1342,7 @@ Ne kadar küçük olursa olsun karşılaştığınız sorunları lütfen ana men
     <string name="osm_tram_stop_named">Tramvay Durağı: %1$s</string>
     <string name="osm_subway">Metro İstasyonu</string>
     <string name="osm_subway_named">%1$s Metro İstasyonu</string>
-    <string name="osm_hampshire_gate">Hampshire Kapısı</string>
+    <string name="osm_hampshire_gate">Tel Çit Kapısı</string>
     <string name="osm_full_height_turnstile">Tam Boy Turnike</string>
     <string name="osm_boat_sharing">Tekne Paylaşımı</string>
     <string name="osm_help_point">Yardım Noktası</string>
@@ -1690,8 +1690,8 @@ Ne kadar küçük olursa olsun karşılaştığınız sorunları lütfen ana men
     <string name="menu_beacon_info">İşaret Bilgisi</string>
     <string name="markers_action_add_to_markers">Kayıtlı Noktalara Ekle</string>
     <string name="callouts_no_beacon_active">Etkin işaret yok</string>
-    <string name="directions_name_is_currently_street_address">%1$s şu anda %2$s. Sokak adresi: %3$s.</string>
-    <string name="directions_name_is_currently">%1$s şu anda %2$s.</string>
+    <string name="directions_name_is_currently_street_address">%1$s, şu anki uzaklık: %2$s. Sokak adresi: %3$s.</string>
+    <string name="directions_name_is_currently">%1$s, şu anki uzaklık: %2$s.</string>
     <string name="search_synonyms_pharmacy">eczane, eczaneler, nöbetçi eczane</string>
     <string name="search_synonyms_cafe">kafe, kahve, kahveci, kahvehane, çay bahçesi</string>
     <string name="search_synonyms_restaurant">restoran, lokanta, yemek yeri</string>
@@ -1743,12 +1743,12 @@ Ne kadar küçük olursa olsun karşılaştığınız sorunları lütfen ana men
     <string name="open_in_app_remember">Her zaman bu uygulamayı kullan</string>
     <string name="open_in_app_change">Başka bir uygulama seç</string>
     <string name="confect_name_to_dead_end">Çıkmaza giden %1$s</string>
-    <string name="confect_name_to_dead_end_via">%2$s üzerinden çıkmaza giden %1$s</string>
+    <string name="confect_name_to_dead_end_via">Çıkmaza giden, %2$s içeren %1$s</string>
     <string name="confect_name_to_locked_gate">Kilitli kapıya giden %1$s</string>
-    <string name="confect_name_to_locked_gate_via">%2$s üzerinden kilitli kapıya giden %1$s</string>
+    <string name="confect_name_to_locked_gate_via">Kilitli kapıya giden, %2$s içeren %1$s</string>
     <string name="confect_name_locked_gate">Kilitli kapı</string>
     <string name="confect_name_to_no_access_gate">Girişi yasak kapıya giden %1$s</string>
-    <string name="confect_name_to_no_access_gate_via">%2$s üzerinden girişi yasak kapıya giden %1$s</string>
+    <string name="confect_name_to_no_access_gate_via">Girişi yasak kapıya giden, %2$s içeren %1$s</string>
     <string name="confect_name_no_access_gate">Girişi yasak kapı</string>
     <string name="relative_clock_hour_1">1</string>
     <string name="relative_clock_hour_2">2</string>

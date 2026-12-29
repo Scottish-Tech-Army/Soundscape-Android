@@ -154,3 +154,17 @@ Left for a speaker:
 - `osm_retail` «খুচরা দোকান» → «দোকানের ভবন»
 - `osm_music` «সঙ্গীত সামগ্রীর দোকান» → «গানের সিডির দোকান»
 - `osm_beacon` «সংকেত স্তম্ভ» → «জাহাজের সংকেত স্তম্ভ»
+
+**2026-12-29 — obstacles, "via" phrases, distances and crossings, no speaker involved.** Medium findings of the review in `translations/review/2026-12-28-corrected-comments/`. In English, `osm_hampshire_gate` is now "Wire Fence Gate" and `osm_swing_gate` "Swing Barrier". All `unconfirmed`.
+- `osm_block` «ব্লক» → «পথ আটকানোর ব্লক». «ব্লক» alone is usually a city or administrative block, which the comment rules out.
+- `osm_hampshire_gate` «হ্যাম্পশায়ার গেট» → «তারের বেড়ার গেট».
+- `osm_kent_carriage_gap` «কেন্ট ক্যারেজ গ্যাপ» → «ঘোড়ার গাড়ি যাওয়ার ফাঁক». The transliteration is not understandable; it is a gap between posts that lets horse-drawn carriages through.
+- `osm_jersey_barrier` «জার্সি ব্যারিয়ার» → «রাস্তার ভারী ব্যারিয়ার». «জার্সি» is heard as a sports shirt, which the comment rules out.
+- `osm_sally_port` «স্যালি পোর্ট» → «সুরক্ষিত প্রবেশদ্বার». The transliteration sounds like a port named Sally; it is a secure entrance.
+- `directions_crossing_waterway` «%1$s-এর উপর দিয়ে যাচ্ছে» → «%1$s-এর উপর দিয়ে যাচ্ছেন». «যাচ্ছে» says something else is passing over; the traveller is «যাচ্ছেন», like «এগোচ্ছেন» and «থেমে আছেন» in other callouts.
+- `directions_crossing_railway_generic` «রেলপথের উপর দিয়ে যাচ্ছে» → «রেলপথের উপর দিয়ে যাচ্ছেন». «যাচ্ছে» says something else, such as a train, is passing over the railway; the traveller needs «যাচ্ছেন».
+- `directions_going_under_railway` «%1$s-এর নিচ দিয়ে যাচ্ছে» → «%1$s-এর নিচ দিয়ে যাচ্ছেন». «যাচ্ছে» says something else is passing under; the traveller needs «যাচ্ছেন».
+- `directions_going_under_railway_generic` «রেলপথের নিচ দিয়ে যাচ্ছে» → «রেলপথের নিচ দিয়ে যাচ্ছেন». «যাচ্ছে» says something else is passing under the railway; the traveller needs «যাচ্ছেন».
+- `osm_cattle_grid` «গবাদি পশু বাধা» → «গবাদি পশু আটকানোর গ্রিড». "Livestock obstacle" does not tell a walker that there is a grid of bars in the ground.
+- `osm_sump_buster` «সাম্প বাস্টার» → «গাড়ি আটকানোর উঁচু ব্লক». The transliteration is not understandable; it is a raised block that stops ordinary cars.
+- `osm_swing_gate` «সুইং গেট» → «পাশে ঘোরা ব্যারিয়ার».

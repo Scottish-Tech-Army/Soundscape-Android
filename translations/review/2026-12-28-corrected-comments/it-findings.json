@@ -227,7 +227,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Dissuasore alone is easily taken for a speed bump (dissuasore di velocità); the obstacle is a post.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_handicraft",
@@ -397,7 +397,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Cancello a battente is an ordinary hinged gate; this is a bar or pole that turns sideways.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_stile",
@@ -407,7 +407,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "A step for a fence is hard to understand and doesn't convey steps for climbing over it.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_hampshire_gate",
@@ -417,7 +417,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Hampshire means nothing to an Italian listener; it is a gate made of wire fence.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_town",
@@ -437,7 +437,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Tramite means by means of, so this is heard as a gate locked by means of a bridge or steps.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "confect_name_to_no_access_gate_via",
@@ -447,7 +447,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Tramite means by means of and attaches to the gate or the access, not to what the path passes.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "confect_name_to_via",

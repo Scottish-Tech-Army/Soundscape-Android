@@ -150,3 +150,9 @@ Left for a speaker:
 - `osm_retail` «Botiga de venda al detall» → «Edifici de botigues»
 - `osm_music` «Botiga de música» → «Botiga de discos»
 - `osm_beacon` «Balisa» → «Balisa marítima»
+
+**2026-12-29 — obstacles, "via" phrases, distances and crossings, no speaker involved.** Medium findings of the review in `translations/review/2026-12-28-corrected-comments/`. In English, `osm_hampshire_gate` is now "Wire Fence Gate" and `osm_swing_gate` "Swing Barrier". All `unconfirmed`.
+- `osm_block` «Bloc» → «Bloc de formigó». «Bloc» alone is commonly heard as a block of flats, which the comment rules out.
+- `osm_hampshire_gate` «Porta Hampshire» → «Porta de filferro».
+- `osm_swing_gate` «Porta batent» → «Barrera giratòria».
+- `stationary_on_way` «Sense moviment a %1$s» → «Sense moure't a %1$s». Sounds like there is no activity or traffic on the road; it should say that the user isn't moving.

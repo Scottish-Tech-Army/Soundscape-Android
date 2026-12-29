@@ -581,7 +581,7 @@
     <string name="osm_assembly_point">اجتماع کا مقام</string>
     <string name="osm_cycle_barrier">سائیکل رکاوٹ</string>
     <string name="osm_turnstile">ٹرن اسٹائل</string>
-    <string name="osm_cattle_grid">مویشی گرِڈ</string>
+    <string name="osm_cattle_grid">مویشی روکنے کی جالی</string>
     <string name="osm_gate">گیٹ</string>
     <string name="osm_lift_gate">اوپر اٹھنے والا بیریئر</string>
     <string name="osm_parking_entrance">پارکنگ کا داخلی راستہ</string>
@@ -1045,7 +1045,7 @@
     <string name="osm_chemist">ذاتی نگہداشت کے سامان کی دکان</string>
     <string name="osm_checkpoint">چیک پوسٹ</string>
     <string name="osm_dog_park">کتوں کا پارک</string>
-    <string name="osm_kissing_gate">کسنگ گیٹ</string>
+    <string name="osm_kissing_gate">ایک ایک کر کے گزرنے کا گیٹ</string>
     <string name="osm_car_rental">کار کرایہ سروس</string>
     <string name="osm_pedestrianised_area">پیدل چلنے والوں کا علاقہ</string>
     <string name="osm_escalator">ایسکلیٹر</string>
@@ -1053,13 +1053,13 @@
     <string name="osm_water_point">پانی بھرنے کا مقام</string>
     <string name="osm_subway_entrance">سب وے کا داخلی راستہ</string>
     <string name="osm_cave_entrance">غار کا داخلی راستہ</string>
-    <string name="osm_swing_gate">جھولنے والا گیٹ</string>
+    <string name="osm_swing_gate">ایک طرف گھومنے والا بیریئر</string>
     <string name="osm_stile">باڑ پار کرنے کی سیڑھی</string>
     <string name="osm_car_sharing">کار شیئرنگ</string>
     <string name="osm_customer_service">کسٹمر سروس</string>
     <string name="osm_watering_place">مویشیوں کے پانی پینے کی جگہ</string>
     <string name="osm_platform">پلیٹ فارم</string>
-    <string name="osm_horse_stile">گھوڑوں کے گزرنے کی سیڑھی</string>
+    <string name="osm_horse_stile">گھوڑوں کے پار کرنے کی نیچی رکاوٹ</string>
     <string name="osm_bureau_de_change">کرنسی ایکسچینج</string>
     <string name="osm_stairs">سیڑھیاں</string>
     <string name="osm_bicycle_rental">سائیکل کرایہ سروس</string>
@@ -1067,7 +1067,7 @@
     <string name="osm_tram_stop_named">ٹرام اسٹاپ: %1$s</string>
     <string name="osm_subway">سب وے اسٹیشن</string>
     <string name="osm_subway_named">%1$s سب وے اسٹیشن</string>
-    <string name="osm_hampshire_gate">ہیمپشائر گیٹ</string>
+    <string name="osm_hampshire_gate">تاروں والا گیٹ</string>
     <string name="osm_full_height_turnstile">مکمل اونچائی کا ٹرن اسٹائل</string>
     <string name="osm_boat_sharing">کشتی شیئرنگ</string>
     <string name="osm_help_point">امدادی پوائنٹ</string>
@@ -1075,12 +1075,12 @@
     <string name="osm_spending_area">توقف کا علاقہ</string>
     <string name="osm_bicycle_repair_station">سائیکل مرمت اسٹیشن</string>
     <string name="osm_motorcycle_barrier">موٹر سائیکل رکاوٹ</string>
-    <string name="osm_kent_carriage_gap">کینٹ کیریج گیپ</string>
+    <string name="osm_kent_carriage_gap">گاڑیاں روکنے والے کھمبوں کی قطار</string>
     <string name="osm_shared_space">مشترکہ جگہ</string>
     <string name="osm_cliff">کھڑی چٹان</string>
     <string name="osm_training_area">فوجی تربیتی علاقہ</string>
     <string name="osm_log">درخت کا تنا</string>
-    <string name="osm_jersey_barrier">جرسی بیریئر</string>
+    <string name="osm_jersey_barrier">کنکریٹ کا بیریئر</string>
     <string name="osm_construction_site">تعمیراتی سائٹ</string>
     <string name="osm_ridge">پہاڑی کگار</string>
     <string name="osm_nuclear_explosion_site">جوہری دھماکے کی جگہ</string>
@@ -1528,7 +1528,7 @@
     <string name="notification_text">Soundscape کی لوکیشن سروس فون لاک ہونے پر بھی چلتی رہتی ہے۔</string>
     <string name="cancel_search_contentDescription">تلاش منسوخ کریں</string>
     <string name="menu_manage_audio">آڈیو</string>
-    <string name="menu_manage_locale">لوکیل</string>
+    <string name="menu_manage_locale">زبان اور علاقہ</string>
     <string name="menu_manage_accessibility">ایکسیسبیلٹی</string>
     <string name="menu_media_controls">میڈیا کنٹرولز</string>
     <string name="settings_section_media_controls">میڈیا کنٹرولز موڈ</string>
@@ -1690,8 +1690,8 @@
     <string name="menu_beacon_info">بیکن کی معلومات</string>
     <string name="markers_action_add_to_markers">مارکرز میں شامل کریں</string>
     <string name="callouts_no_beacon_active">کوئی بیکن فعال نہیں ہے</string>
-    <string name="directions_name_is_currently_street_address">%1$s اس وقت %2$s ہے۔ گلی کا پتہ %3$s ہے۔</string>
-    <string name="directions_name_is_currently">%1$s اس وقت %2$s ہے۔</string>
+    <string name="directions_name_is_currently_street_address">%1$s کا موجودہ فاصلہ %2$s ہے۔ گلی کا پتہ %3$s ہے۔</string>
+    <string name="directions_name_is_currently">%1$s کا موجودہ فاصلہ %2$s ہے۔</string>
     <string name="search_synonyms_pharmacy">دواخانہ، فارمیسی، میڈیکل اسٹور، کیمسٹ</string>
     <string name="search_synonyms_cafe">کیفے، کافی شاپ، چائے خانہ، ڈھابہ</string>
     <string name="search_synonyms_restaurant">ریسٹورنٹ، ریستوران، ہوٹل، کھانے کی جگہ</string>

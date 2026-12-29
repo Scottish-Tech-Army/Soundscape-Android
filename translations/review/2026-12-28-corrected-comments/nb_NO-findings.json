@@ -227,7 +227,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Port suggests a gate leaf; this is a bar that turns sideways, which is a bom.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_horse_stile",
@@ -237,7 +237,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Sounds like a passage or crossing for horses, not a low barrier to step over; no good everyday word known, so the current text is kept.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_hampshire_gate",
@@ -247,7 +247,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "The English place name tells a Norwegian listener nothing; this is a gate made of wire fence.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_kent_carriage_gap",
@@ -257,7 +257,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "A word-for-word copy that is not understandable; this is a row of posts that stops cars.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_debris",
@@ -267,7 +267,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Rusk means specks or bits of litter; this is rubble or material blocking the way.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_speed_camera",
@@ -337,7 +337,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "When only a distance is given, X er nå 700 meter sounds like the size of the place, not how far away it is.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "directions_name_is_currently_street_address",
@@ -347,6 +347,6 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "When only a distance is given, X er nå 700 meter sounds like the size of the place, not how far away it is.",
-    "status": "open"
+    "status": "changed"
   }
 ]

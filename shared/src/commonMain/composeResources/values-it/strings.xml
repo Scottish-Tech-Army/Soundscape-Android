@@ -693,7 +693,7 @@ Continua a segnalarci eventuali problemi, per quanto piccoli, tramite «Contatta
     <string name="osm_traffic_signals">Semafori</string>
     <string name="osm_hut">Capanna</string>
     <string name="osm_static_caravan">Caravan statico</string>
-    <string name="osm_bollard">Dissuasore</string>
+    <string name="osm_bollard">Paletto</string>
     <string name="osm_block">Blocco di cemento</string>
     <string name="osm_waste_disposal">Smaltimento rifiuti</string>
     <string name="osm_photo_booth">Cabina fotografica</string>
@@ -1289,8 +1289,8 @@ Continua a segnalarci eventuali problemi, per quanto piccoli, tramite «Contatta
     <string name="osm_water_point">Punto acqua</string>
     <string name="osm_subway_entrance">Ingresso della metropolitana</string>
     <string name="osm_cave_entrance">Ingresso della grotta</string>
-    <string name="osm_swing_gate">Cancello a battente</string>
-    <string name="osm_stile">Scalino per recinzione</string>
+    <string name="osm_swing_gate">Sbarra girevole</string>
+    <string name="osm_stile">Scaletta sulla recinzione</string>
     <string name="osm_car_sharing">Car sharing</string>
     <string name="osm_customer_service">Servizio clienti</string>
     <string name="osm_watering_place">Abbeveratoio</string>
@@ -1299,7 +1299,7 @@ Continua a segnalarci eventuali problemi, per quanto piccoli, tramite «Contatta
     <string name="osm_bureau_de_change">Ufficio cambio</string>
     <string name="osm_stairs">Scale</string>
     <string name="osm_bicycle_rental">Noleggio biciclette</string>
-    <string name="osm_hampshire_gate">Cancello Hampshire</string>
+    <string name="osm_hampshire_gate">Cancello di filo metallico</string>
     <string name="osm_full_height_turnstile">Tornello a tutta altezza</string>
     <string name="osm_boat_sharing">Condivisione barche</string>
     <string name="osm_help_point">Punto di assistenza</string>
@@ -1761,10 +1761,10 @@ Continua a segnalarci eventuali problemi, per quanto piccoli, tramite «Contatta
     <string name="confect_name_to_dead_end">%1$s senza uscita</string>
     <string name="confect_name_to_dead_end_via">%1$s senza uscita tramite %2$s</string>
     <string name="confect_name_to_locked_gate">%1$s fino a un cancello chiuso a chiave</string>
-    <string name="confect_name_to_locked_gate_via">%1$s fino a un cancello chiuso a chiave tramite %2$s</string>
+    <string name="confect_name_to_locked_gate_via">%1$s fino a un cancello chiuso a chiave, passando per %2$s</string>
     <string name="confect_name_locked_gate">Cancello chiuso a chiave</string>
     <string name="confect_name_to_no_access_gate">%1$s fino a un cancello con divieto di accesso</string>
-    <string name="confect_name_to_no_access_gate_via">%1$s fino a un cancello con divieto di accesso tramite %2$s</string>
+    <string name="confect_name_to_no_access_gate_via">%1$s fino a un cancello con divieto di accesso, passando per %2$s</string>
     <string name="confect_name_no_access_gate">Cancello con divieto di accesso</string>
     <string name="relative_clock_hour_1">1</string>
     <string name="relative_clock_hour_2">2</string>
