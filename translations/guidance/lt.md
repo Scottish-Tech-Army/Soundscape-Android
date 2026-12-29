@@ -189,3 +189,9 @@ Also changed: `osm_pylon` «Elektros linijos atrama», `osm_block` «Betono blok
 - `osm_signal` «Signalinis įrenginys» → «Geležinkelio signalas»
 - `osm_energy` «Energetikos įmonė» → «Energetikos įrangos parduotuvė»
 - `osm_beach_resort` «Paplūdimio poilsiavietė» → «Įrengtas paplūdimys»
+
+**2026-12-29 — four serious faults from the review against the corrected English comments (Dave's decision), no speaker involved.** A named translator wrote the old wording. The new wording is AI, `unconfirmed`.
+- `directions_crossing_railway_generic` «Važiuojate virš geležinkelio» → «Apačioje – geležinkelis». Said "you are driving", but it is also spoken on foot.
+- `directions_going_under_railway_generic` «Važiuojate po geležinkeliu» → «Viršuje – geležinkelis». Same.
+- `osm_hockey` «Riedulys» → «Ledo ritulys arba žolės riedulys». Field hockey only; the data doesn't say which kind.
+- `osm_wreck` «Nuolaužos» → «Laivo nuolaužos». Heard as debris, not a shipwreck.
