@@ -893,7 +893,7 @@ Ne kadar küçük olursa olsun karşılaştığınız sorunları lütfen ana men
     <string name="osm_community_centre">Toplum Merkezi</string>
     <string name="osm_brothel">Genelev</string>
     <string name="osm_veterinary">Veteriner Kliniği</string>
-    <string name="osm_social_facility">Sosyal Tesis</string>
+    <string name="osm_social_facility">Sosyal Hizmet Merkezi</string>
     <string name="osm_clinic">Klinik</string>
     <string name="osm_charging_station">Şarj İstasyonu</string>
     <string name="osm_kindergarten">Anaokulu</string>
@@ -1032,7 +1032,7 @@ Ne kadar küçük olursa olsun karşılaştığınız sorunları lütfen ana men
     <string name="osm_bandy">Bandy</string>
     <string name="osm_australian_football">Avustralya Futbolu</string>
     <string name="osm_9pin">Dokuz Lobutlu Bovling</string>
-    <string name="osm_vacant">Boş Alan</string>
+    <string name="osm_vacant">Boş Dükkan</string>
     <string name="osm_lottery">Piyango Bayi</string>
     <string name="osm_trophy">Kupa Dükkanı</string>
     <string name="osm_music">Müzik Dükkanı</string>
@@ -1175,7 +1175,7 @@ Ne kadar küçük olursa olsun karşılaştığınız sorunları lütfen ana men
     <string name="osm_telescope">Teleskop</string>
     <string name="osm_pier">İskele</string>
     <string name="osm_observatory">Gözlemevi</string>
-    <string name="osm_reservoir">Rezervuar</string>
+    <string name="osm_reservoir">Baraj Gölü</string>
     <string name="osm_monument">Anıt</string>
     <string name="osm_battlefield">Savaş Alanı</string>
     <string name="osm_planetarium">Planetaryum</string>
@@ -1334,7 +1334,7 @@ Ne kadar küçük olursa olsun karşılaştığınız sorunları lütfen ana men
     <string name="osm_customer_service">Müşteri Hizmetleri</string>
     <string name="osm_watering_place">Hayvan Sulama Yeri</string>
     <string name="osm_platform">Peron</string>
-    <string name="osm_horse_stile">At Geçidi</string>
+    <string name="osm_horse_stile">Alçak At Bariyeri</string>
     <string name="osm_bureau_de_change">Döviz Bürosu</string>
     <string name="osm_stairs">Merdiven</string>
     <string name="osm_bicycle_rental">Bisiklet Kiralama</string>
@@ -1350,7 +1350,7 @@ Ne kadar küçük olursa olsun karşılaştığınız sorunları lütfen ana men
     <string name="osm_spending_area">Dinlenme Alanı</string>
     <string name="osm_bicycle_repair_station">Bisiklet Tamir İstasyonu</string>
     <string name="osm_motorcycle_barrier">Motosiklet Bariyeri</string>
-    <string name="osm_kent_carriage_gap">Kent Araba Geçidi</string>
+    <string name="osm_kent_carriage_gap">At Arabası Geçidi</string>
     <string name="osm_shared_space">Ortak Kullanım Alanı</string>
     <string name="osm_cliff">Uçurum</string>
     <string name="osm_training_area">Askeri Eğitim Alanı</string>

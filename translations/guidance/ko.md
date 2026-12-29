@@ -121,3 +121,12 @@ Words made consistent: service road «서비스 도로», details «세부 정�
 - `osm_signal` «신호기» → «철도 신호기»
 - `osm_energy` «에너지 기업» → «에너지 설비 판매점»
 - `osm_beach_resort` «해변 리조트» → «해수욕장»
+
+**2026-12-29 — serious faults from the review against the corrected English comments, no speaker involved.** All `unconfirmed`.
+- `osm_surveillance` «감시 구역» → «감시 카메라». Says 'surveillance zone'; the feature is a camera.
+- `osm_information` «안내소» → «안내 시설». «안내소» is a staffed information office, but this is of unknown kind and is often only a sign, board or map.
+- `osm_kitchen` «주방용품점» → «주방 가구점». «주방용품점» sells pots and utensils; this shop plans and sells fitted kitchens.
+- `osm_music` «음악용품점» → «음반 가게». «음악용품점» suggests instruments and accessories; this shop sells records and CDs.
+- `osm_games` «게임 판매점» → «보드게임 판매점». «게임 판매점» is heard as a video game shop, which is a separate feature; this one sells board and card games.
+- `osm_art` «미술용품점» → «미술품 판매점». «미술용품점» sells art supplies; this shop sells works of art.
+- `osm_swing_gate` «여닫이문» → «여닫이 차단봉». «여닫이문» is an ordinary hinged door; this is a bar or pole across a road that swings sideways for vehicles.

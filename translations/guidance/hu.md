@@ -246,3 +246,10 @@ Left for a speaker: `contact_support_recording_title` «utazás rögzítése» i
 - `osm_signal` «Jelzőberendezés» → «Vasúti jelző»
 - `osm_energy` «Energiaszolgáltató» → «Energetikai szaküzlet»
 - `osm_beach_resort` «Strandüdülő» → «Strandfürdő»
+
+**2026-12-29 — serious faults from the review against the corrected English comments, no speaker involved.** All `unconfirmed`.
+- `osm_beverages` «Italbolt» → «Italkereskedés». Italbolt is a common Hungarian word for a cheap bar or pub, not a shop selling bottled drinks.
+- `osm_games` «Társasjáték- és videojáték-bolt» → «Társasjátékbolt». Names video games, which the comment rules out (they are osm_video_games).
+- `osm_chalet` «Hegyi faház» → «Nyaralóház». Says a wooden house in the mountains; the tag is any rented holiday cottage.
+- `osm_apartment` «Lakás» → «Apartman». Lakás is somebody's home; Apartman is the word for a flat rented to holidaymakers.
+- `osm_horse_stile` «Lóátjáró» → «Átléphető alacsony korlát». Says a crossing for horses, which the comment rules out; it is a low barrier to step over.

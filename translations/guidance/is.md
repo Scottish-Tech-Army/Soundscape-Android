@@ -242,3 +242,8 @@ Left for a speaker: `osm_digester` «Rotþró» is a septic tank; is there a usu
 - `osm_signal` «Merkjaljós» → «Járnbrautarmerki»
 - `osm_energy` «Orkufyrirtæki» → «Orkubúnaðarverslun»
 - `osm_beach_resort` «Orlofsstaður við strönd» → «Baðströnd»
+
+**2026-12-29 — serious faults from the review against the corrected English comments, no speaker involved.** All `unconfirmed`.
+- `osm_terminal` «Samgöngustöð» → «Flugstöð». «Samgöngustöð» is a general transport hub; an airport terminal is «flugstöð».
+- `osm_bird_hide` «Fuglakofi» → «Fuglaskoðunarskýli». «Fuglakofi» is a hut for birds, not a hut from which people watch them.
+- `osm_roundhouse` «Hringhús» → «Eimreiðaskemma». «Hringhús» is just a round house, which the comment rules out; this is a building where locomotives are kept and repaired.

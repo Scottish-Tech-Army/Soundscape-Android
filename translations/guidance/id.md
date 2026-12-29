@@ -120,3 +120,6 @@ Words made consistent: to call out «memberitahukan» (not «mengumumkan»), hom
 - `osm_signal` «Sinyal» → «Sinyal Kereta Api»
 - `osm_energy` «Perusahaan Energi» → «Toko Peralatan Energi»
 - `osm_beach_resort` «Resor Pantai» → «Pantai dengan Fasilitas»
+
+**2026-12-29 — serious faults from the review against the corrected English comments, no speaker involved.** All `unconfirmed`.
+- `osm_sally_port` «Pintu Keluar Benteng» → «Gerbang Keamanan». The current text says "fortress exit", but this is a secure, controlled entrance, often to a prison.

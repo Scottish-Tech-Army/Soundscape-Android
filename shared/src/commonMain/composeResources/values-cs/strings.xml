@@ -638,7 +638,7 @@
     <string name="osm_water_point">Pitná voda</string>
     <string name="osm_subway_entrance">Vstup do metra</string>
     <string name="osm_cave_entrance">Vstup do jeskyně</string>
-    <string name="osm_swing_gate">Otevírací branka</string>
+    <string name="osm_swing_gate">Otočná závora</string>
     <string name="osm_stile">Přelez</string>
     <string name="osm_car_sharing">Sdílení aut</string>
     <string name="osm_customer_service">Zákaznický servis</string>

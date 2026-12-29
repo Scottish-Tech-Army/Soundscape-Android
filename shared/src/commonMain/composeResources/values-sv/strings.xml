@@ -682,7 +682,7 @@ Fortsätt gärna rapportera eventuella problem, hur små de än är, via ”Kont
     <string name="osm_firepit">Eldplats</string>
     <string name="osm_stone">Sten</string>
     <string name="osm_surveillance">Övervakning</string>
-    <string name="osm_monitoring_station">Övervakningsstation</string>
+    <string name="osm_monitoring_station">Mätstation</string>
     <string name="osm_wayside_shrine">Vägaltare</string>
     <string name="osm_wayside_cross">Vägkors</string>
     <string name="osm_tomb">Gravmonument</string>
@@ -726,7 +726,7 @@ Fortsätt gärna rapportera eventuella problem, hur små de än är, via ”Kont
     <string name="osm_handicraft">Hantverksbutik</string>
     <string name="osm_cowshed">Kostall</string>
     <string name="osm_cabin">Stuga</string>
-    <string name="osm_barn">Ladugård</string>
+    <string name="osm_barn">Lada</string>
     <string name="osm_warehouse">Lager</string>
     <string name="osm_houseboat">Husbåt</string>
     <string name="osm_book_store">Bokhandel</string>
@@ -1019,7 +1019,7 @@ Fortsätt gärna rapportera eventuella problem, hur små de än är, via ”Kont
     <string name="osm_fabric">Tygbutik</string>
     <string name="osm_clothes">Klädbutik</string>
     <string name="osm_butcher">Slaktare</string>
-    <string name="osm_water_utility">Vattenverk</string>
+    <string name="osm_water_utility">Vattenbolag</string>
     <string name="osm_realtor">Fastighetsmäklare</string>
     <string name="osm_company">Företag</string>
     <string name="osm_accountant">Redovisningskonsult</string>
@@ -1428,7 +1428,7 @@ Fortsätt gärna rapportera eventuella problem, hur små de än är, via ”Kont
     <string name="route_reverse_name">%1$s i omvänd ordning</string>
     <string name="route_detail_edit_no_waypoints">Lägg till brytpunkter innan du startar rutten.</string>
     <string name="callouts_no_nearby_markers">Det finns inga platsmarkörer i närheten</string>
-    <string name="stationary_on_way">Ingen rörelse på %1$s</string>
+    <string name="stationary_on_way">Du står stilla på %1$s</string>
     <string name="settings_direction_mode_text">Läge för riktningar</string>
     <string name="settings_direction_mode_description">Ändra hur riktningen till en plats beskrivs. Riktningen du rör dig i anges alltid som väderstreck.</string>
     <string name="settings_direction_mode_compass">Väderstreck</string>

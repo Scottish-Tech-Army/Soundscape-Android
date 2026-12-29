@@ -138,3 +138,8 @@ Left for a speaker: `osm_chemist` is «Apteek», the same as the pharmacy; is th
 - `osm_signal` «Signaal» → «Raudteesignaal»
 - `osm_energy` «Energiaettevõte» → «Energiaseadmete pood»
 - `osm_beach_resort` «Rannakuurort» → «Supelrand»
+
+**2026-12-29 — serious faults from the review against the corrected English comments, no speaker involved.** All `unconfirmed`.
+- `osm_fire_flapper` «Tulelöök» → «Tulekustutusluud». «Tulelöök» ('fire strike') names no tool and is not understandable; this is a broom-like beater for grass fires.
+- `osm_amusement_arcade` «Mänguautomaadisaal» → «Videomängusaal». «Mänguautomaadid» is the usual word for slot machines, so this sounds like the gambling hall the comment rules out.
+- `osm_vacant` «Tühi kinnistu» → «Tühi äripind». «Kinnistu» is a registered plot of land, so this sounds like an empty plot rather than an empty shop.

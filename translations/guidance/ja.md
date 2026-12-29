@@ -146,3 +146,11 @@ Words made consistent: main menu «トップメニュー» (its label), phone «
 - `osm_signal` «信号» → «鉄道信号機»
 - `osm_energy` «エネルギー会社» → «エネルギー機器店»
 - `osm_beach_resort` «ビーチリゾート» → «海水浴場»
+
+**2026-12-29 — serious faults from the review against the corrected English comments, no speaker involved.** All `unconfirmed`.
+- `menu_manage_locale` «ロケール» → «言語と地域». The comment rules out the computing term "locale", which most listeners won't know.
+- `osm_waste_disposal` «廃棄物処理施設» → «ごみ集積所». Says a waste treatment plant, but the feature is a place with large bins for household rubbish.
+- `osm_apartment` «アパート» → «民泊». Means an ordinary residential rental block, but the feature is a single flat let to holidaymakers.
+- `osm_climbing_adventure` «クライミング施設» → «フィールドアスレチック». Says a climbing facility, but the feature is an adventure park with rope walks and wires.
+- `osm_music` «楽器・音楽ショップ» → «CD・レコード店». Names musical instruments first, but the shop sells recorded music and instruments are a separate feature.
+- `osm_horse_stile` «馬用通路» → «馬用またぎ柵». Says a passage for horses, but it is a low barrier to step over, so a walker is not warned of an obstacle.

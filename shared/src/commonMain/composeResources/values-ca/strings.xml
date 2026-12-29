@@ -715,7 +715,7 @@ Continua informant-nos de qualsevol problema, per petit que sigui, mitjançant �
     <string name="trademark_disclaimer">Tots els noms de productes, empreses i logotips de tercers són marques comercials o marques registrades i continuen sent propietat dels seus respectius titulars.</string>
     <string name="osm_office_building">Edifici d'oficines</string>
     <string name="osm_school_building">Edifici escolar</string>
-    <string name="osm_covered_pavilion">Pavelló cobert</string>
+    <string name="osm_covered_pavilion">Porxo</string>
     <string name="osm_convenience_store">Botiga de conveniència</string>
     <string name="osm_building_entrance">Entrada de l'edifici</string>
     <string name="osm_restroom">Lavabo</string>
@@ -800,7 +800,7 @@ Continua informant-nos de qualsevol problema, per petit que sigui, mitjançant �
     <string name="osm_highway">Carretera principal</string>
     <string name="osm_intersection">Cruïlla</string>
     <string name="osm_roundabout">Rotonda</string>
-    <string name="osm_highway_ramp">Rampa d'accés</string>
+    <string name="osm_highway_ramp">Ramal d'autopista</string>
     <string name="osm_merging_lane">Carril d'incorporació</string>
     <string name="osm_office">Oficina</string>
     <string name="osm_school">Escola</string>
@@ -1301,7 +1301,7 @@ Continua informant-nos de qualsevol problema, per petit que sigui, mitjançant �
     <string name="osm_tax_advisor">Assessor fiscal</string>
     <string name="osm_private_investigator">Detectiu privat</string>
     <string name="osm_government">Oficina governamental</string>
-    <string name="osm_forestry">Explotació forestal</string>
+    <string name="osm_forestry">Oficina forestal</string>
     <string name="osm_estate_agent">Agent immobiliari</string>
     <string name="osm_spring">Font natural</string>
     <string name="osm_golf_course">Camp de golf</string>
@@ -1309,7 +1309,7 @@ Continua informant-nos de qualsevol problema, per petit que sigui, mitjançant �
     <string name="osm_lifeguard_place">Lloc de socorrisme</string>
     <string name="osm_stonemason">Picapedrer</string>
     <string name="osm_scaffolder">Muntador de bastides</string>
-    <string name="osm_sailmaker">Veler</string>
+    <string name="osm_sailmaker">Taller de veles de vaixell</string>
     <string name="osm_photographic_laboratory">Laboratori fotogràfic</string>
     <string name="osm_photographer">Fotògraf</string>
     <string name="osm_insulation">Empresa d'aïllaments</string>
@@ -1499,7 +1499,7 @@ Continua informant-nos de qualsevol problema, per petit que sigui, mitjançant �
     <string name="osm_customer_service">Atenció al client</string>
     <string name="osm_watering_place">Abeurador</string>
     <string name="osm_platform">Andana</string>
-    <string name="osm_horse_stile">Pas per a cavalls</string>
+    <string name="osm_horse_stile">Tanca baixa amb pas per a cavalls</string>
     <string name="osm_bureau_de_change">Oficina de canvi</string>
     <string name="osm_stairs">Escales</string>
     <string name="osm_bicycle_rental">Lloguer de bicicletes</string>

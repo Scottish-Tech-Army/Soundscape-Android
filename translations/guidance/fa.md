@@ -130,3 +130,9 @@ Also changed: `osm_running` «پیست دویدن» («مسیر» is the Routes 
 - `osm_signal` «سیگنال» → «سیگنال راه‌آهن»
 - `osm_energy` «شرکت انرژی» → «فروشگاه تجهیزات انرژی»
 - `osm_beach_resort` «استراحتگاه ساحلی» → «پلاژ»
+
+**2026-12-29 — serious faults from the review against the corrected English comments, no speaker involved.** All `unconfirmed`.
+- `osm_pylon` «پایلون» → «دکل برق». The loanword is used for bridge towers and roadside posts, not for a tower carrying power lines; the everyday word is 'power mast'.
+- `osm_block` «بلوک» → «بلوک بتنی». Heard alone, the word means a block of flats, which the comment rules out; 'concrete block' names the obstacle.
+- `osm_kitchen` «فروشگاه لوازم آشپزخانه» → «فروشگاه کابینت آشپزخانه». Means a shop for kitchen utensils; this one plans and sells fitted kitchens.
+- `osm_horse_stile` «گذرگاه مخصوص اسب» → «مانع کوتاه با امکان عبور اسب». Says 'crossing for horses', which the comment rules out; it is a low barrier that must be stepped over.

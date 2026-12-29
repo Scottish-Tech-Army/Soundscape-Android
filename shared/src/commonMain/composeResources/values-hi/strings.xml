@@ -558,7 +558,7 @@
     <string name="osm_restroom">शौचालय</string>
     <string name="osm_parking_lot">पार्किंग स्थल</string>
     <string name="osm_taxi_waiting_area">टैक्सी प्रतीक्षा क्षेत्र</string>
-    <string name="osm_bike_parking">बाइक पार्किंग</string>
+    <string name="osm_bike_parking">साइकिल पार्किंग</string>
     <string name="osm_gas_station">पेट्रोल पंप</string>
     <string name="osm_bus_stop_named">बस स्टॉप: %1$s</string>
     <string name="osm_recycling_bin">रीसाइक्लिंग बिन</string>
@@ -634,7 +634,7 @@
     <string name="osm_office">कार्यालय</string>
     <string name="osm_school">विद्यालय</string>
     <string name="osm_entrance">प्रवेश द्वार</string>
-    <string name="osm_assembly_point">सभा स्थल</string>
+    <string name="osm_assembly_point">आपातकालीन एकत्र होने का स्थान</string>
     <string name="osm_cycle_barrier">साइकिल अवरोधक</string>
     <string name="osm_turnstile">टर्नस्टाइल</string>
     <string name="osm_cattle_grid">पशु अवरोधक</string>
@@ -777,7 +777,7 @@
     <string name="osm_biergarten">बीयर गार्डन</string>
     <string name="osm_running">दौड़ने का ट्रैक</string>
     <string name="osm_glaziery">काँच की दुकान</string>
-    <string name="osm_garages">गैराज</string>
+    <string name="osm_garages">गाड़ियाँ रखने के गैराज</string>
     <string name="osm_retail">खुदरा दुकान</string>
     <string name="osm_hotel">होटल</string>
     <string name="osm_camp_site">शिविर स्थल</string>
@@ -956,7 +956,7 @@
     <string name="osm_car_repair">कार मरम्मत</string>
     <string name="osm_hifi">ऑडियो उपकरण की दुकान</string>
     <string name="osm_lamps">लैंप की दुकान</string>
-    <string name="osm_kitchen">रसोई सामान की दुकान</string>
+    <string name="osm_kitchen">मॉड्यूलर किचन की दुकान</string>
     <string name="osm_interior_decoration">इंटीरियर डेकोरेशन की दुकान</string>
     <string name="osm_houseware">घरेलू सामान की दुकान</string>
     <string name="osm_erotic">वयस्क उत्पादों की दुकान</string>
@@ -1063,7 +1063,7 @@
     <string name="osm_parquet_layer">लकड़ी का फ़र्श लगाने वाला</string>
     <string name="osm_gardener">माली</string>
     <string name="osm_stable">अस्तबल</string>
-    <string name="osm_garage">गैराज</string>
+    <string name="osm_garage">गाड़ी रखने का गैराज</string>
     <string name="osm_transportation">परिवहन सुविधा</string>
     <string name="osm_house">मकान</string>
     <string name="osm_helipad">हेलीपैड</string>
@@ -1151,7 +1151,7 @@
     <string name="osm_swingerclub">स्विंगर क्लब</string>
     <string name="osm_doctors">डॉक्टर</string>
     <string name="osm_driving_school">ड्राइविंग स्कूल</string>
-    <string name="osm_free_flying">फ्री फ्लाइट</string>
+    <string name="osm_free_flying">पैराग्लाइडिंग स्थल</string>
     <string name="osm_religion">धार्मिक संगठन</string>
     <string name="osm_kiosk">कियोस्क</string>
     <string name="osm_residential">आवासीय क्षेत्र</string>
@@ -1166,7 +1166,7 @@
     <string name="osm_works">औद्योगिक कारखाना</string>
     <string name="osm_water_works">जल संयंत्र</string>
     <string name="osm_telescope">दूरबीन</string>
-    <string name="osm_pier">घाट</string>
+    <string name="osm_pier">जेटी</string>
     <string name="osm_observatory">वेधशाला</string>
     <string name="osm_reservoir">जलाशय</string>
     <string name="osm_monument">स्मारक</string>
@@ -1322,12 +1322,12 @@
     <string name="osm_subway_entrance">मेट्रो प्रवेश द्वार</string>
     <string name="osm_cave_entrance">गुफा प्रवेश द्वार</string>
     <string name="osm_swing_gate">स्विंग गेट</string>
-    <string name="osm_stile">स्टाइल</string>
+    <string name="osm_stile">बाड़ पार करने की सीढ़ी</string>
     <string name="osm_car_sharing">कार शेयरिंग</string>
     <string name="osm_customer_service">ग्राहक सेवा</string>
     <string name="osm_watering_place">पशुओं का पानी पीने का स्थान</string>
     <string name="osm_platform">प्लेटफॉर्म</string>
-    <string name="osm_horse_stile">हॉर्स स्टाइल</string>
+    <string name="osm_horse_stile">घोड़ों के लिए नीचा अवरोध</string>
     <string name="osm_bureau_de_change">मुद्रा विनिमय केंद्र</string>
     <string name="osm_stairs">सीढ़ियाँ</string>
     <string name="osm_bicycle_rental">साइकिल किराया</string>

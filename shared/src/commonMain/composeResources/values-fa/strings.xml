@@ -672,7 +672,7 @@
     <string name="osm_gallows">چوبهٔ دار</string>
     <string name="osm_speed_camera">دوربین کنترل سرعت</string>
     <string name="osm_siren">آژیر</string>
-    <string name="osm_pylon">پایلون</string>
+    <string name="osm_pylon">دکل برق</string>
     <string name="osm_mineshaft">شفت معدن</string>
     <string name="osm_flagpole">میلهٔ پرچم</string>
     <string name="osm_optical_telegraph">تلگراف نوری</string>
@@ -691,7 +691,7 @@
     <string name="osm_hut">کلبه</string>
     <string name="osm_static_caravan">کاروان ثابت</string>
     <string name="osm_bollard">ستونک</string>
-    <string name="osm_block">بلوک</string>
+    <string name="osm_block">بلوک بتنی</string>
     <string name="osm_waste_disposal">محل دفع زباله</string>
     <string name="osm_photo_booth">غرفهٔ عکاسی</string>
     <string name="osm_bbq">باربیکیو</string>
@@ -925,7 +925,7 @@
     <string name="osm_car_repair">تعمیرگاه خودرو</string>
     <string name="osm_hifi">فروشگاه تجهیزات صوتی</string>
     <string name="osm_lamps">فروشگاه لوازم روشنایی</string>
-    <string name="osm_kitchen">فروشگاه لوازم آشپزخانه</string>
+    <string name="osm_kitchen">فروشگاه کابینت آشپزخانه</string>
     <string name="osm_interior_decoration">فروشگاه دکوراسیون داخلی</string>
     <string name="osm_houseware">فروشگاه لوازم خانه</string>
     <string name="osm_erotic">فروشگاه محصولات بزرگسالان (اروتیک)</string>
@@ -1292,7 +1292,7 @@
     <string name="osm_customer_service">خدمات مشتریان</string>
     <string name="osm_watering_place">محل آب‌خوری دام</string>
     <string name="osm_platform">سکو</string>
-    <string name="osm_horse_stile">گذرگاه مخصوص اسب</string>
+    <string name="osm_horse_stile">مانع کوتاه با امکان عبور اسب</string>
     <string name="osm_bureau_de_change">صرافی</string>
     <string name="osm_stairs">پله‌ها</string>
     <string name="osm_bicycle_rental">اجاره دوچرخه</string>

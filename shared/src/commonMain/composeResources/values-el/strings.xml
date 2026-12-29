@@ -343,7 +343,7 @@
     <string name="osm_merging_lane">Λωρίδα συγχώνευσης</string>
     <string name="osm_office_building">Κτίριο γραφείων</string>
     <string name="osm_school_building">Σχολικό κτίριο</string>
-    <string name="osm_covered_pavilion">Σκεπαστό περίπτερο</string>
+    <string name="osm_covered_pavilion">Σκεπαστός χώρος</string>
     <string name="osm_convenience_store">Ψιλικατζίδικο</string>
     <string name="osm_building_entrance">Είσοδος κτιρίου</string>
     <string name="osm_assembly_point">Σημείο συγκέντρωσης</string>
@@ -997,7 +997,7 @@
     <string name="osm_lottery">Πρακτορείο λαχείων</string>
     <string name="osm_trophy">Κατάστημα βραβείων</string>
     <string name="osm_music">Μουσικό κατάστημα</string>
-    <string name="osm_games">Κατάστημα επιτραπέζιων και βιντεοπαιχνιδιών</string>
+    <string name="osm_games">Κατάστημα επιτραπέζιων παιχνιδιών</string>
     <string name="osm_tyres">Κατάστημα ελαστικών</string>
     <string name="osm_sports">Κατάστημα αθλητικών ειδών</string>
     <string name="osm_outdoor">Κατάστημα υπαίθριου εξοπλισμού</string>
@@ -1428,7 +1428,7 @@
     <string name="route_reverse_name">%1$s σε αντίστροφη σειρά</string>
     <string name="route_detail_edit_no_waypoints">Προσθέστε σημεία πορείας πριν ξεκινήσετε τη διαδρομή.</string>
     <string name="callouts_no_nearby_markers">Δεν υπάρχουν κοντινοί δείκτες</string>
-    <string name="stationary_on_way">Χωρίς κίνηση στην %1$s</string>
+    <string name="stationary_on_way">Στέκεστε στην %1$s</string>
     <string name="settings_direction_mode_text">Λειτουργία κατευθύνσεων</string>
     <string name="settings_direction_mode_description">Αλλάξτε τον τρόπο περιγραφής της κατεύθυνσης προς ένα μέρος. Η κατεύθυνση στην οποία κινείστε δίνεται πάντα ως σημείο του ορίζοντα.</string>
     <string name="settings_direction_mode_compass">Σημεία του ορίζοντα</string>

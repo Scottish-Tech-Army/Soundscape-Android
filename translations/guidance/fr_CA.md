@@ -180,3 +180,11 @@ Left for a person: `terms_of_use_message` lacks the English emphasis (asterisks)
 - `osm_signal` «Signal» → «Signal ferroviaire»
 - `osm_energy` «Compagnie d'énergie» → «Magasin d'équipement énergétique»
 - `osm_beach_resort` «Station balnéaire» → «Plage aménagée»
+
+**2026-12-29 — serious faults from the review against the corrected English comments, no speaker involved.** All `unconfirmed`.
+- `osm_dormitory` «Dortoir» → «Résidence étudiante». Dortoir is a single room with many beds, which the comment rules out.
+- `osm_sally_port` «Porte de sortie sécurisée» → «Entrée sécurisée». Porte de sortie says exit, but this is a controlled entrance.
+- `osm_horse_stile` «Passage pour chevaux» → «Barrière basse pour chevaux». Passage pour chevaux is heard as a horse crossing, which the comment rules out, and hides that there is a barrier to step over.
+- `osm_monitoring_station` «Station de surveillance» → «Station de mesure». Station de surveillance is heard as a security post; this station measures air, weather or water.
+- `osm_transformer_tower` «Pylône transformateur» → «Tour de transformateur». Pylône is a power-line pylon (osm_pylon); this is a small tall building housing a transformer.
+- `osm_sport` «Équipement sportif» → «Installation sportive». Équipement sportif is heard in Quebec as sports gear, not a sports venue.

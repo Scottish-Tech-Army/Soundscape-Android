@@ -135,3 +135,6 @@ Left for a speaker:
 - `osm_signal` «Сигнал» → «Железнички сигнал»
 - `osm_energy` «Енергетска компанија» → «Продавница соларне и енергетске опреме»
 - `osm_beach_resort` «Плажно одмаралиште» → «Уређена плажа»
+
+**2026-12-29 — serious faults from the review against the corrected English comments, no speaker involved.** All `unconfirmed`.
+- `stationary_on_way` «Нема кретања на %1$s» → «Стојите на %1$s». Says there is no movement on the street, which sounds like stopped traffic; it is the user who is standing still.

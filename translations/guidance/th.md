@@ -130,3 +130,17 @@ Words made consistent: marking a place is «ปักหมุด» (not «ท�
 - `osm_signal` «สัญญาณ» → «สัญญาณรถไฟ»
 - `osm_energy` «บริษัทพลังงาน» → «ร้านอุปกรณ์พลังงาน»
 - `osm_beach_resort` «รีสอร์ตชายหาด» → «ชายหาดที่มีสิ่งอำนวยความสะดวก»
+
+**2026-12-29 — serious faults from the review against the corrected English comments, no speaker involved.** All `unconfirmed`.
+- `osm_pylon` «เสาไพลอน» → «เสาไฟฟ้าแรงสูง». The loanword suggests a tall advertising sign or a bridge pylon; the everyday name for a power-line tower is the high-voltage pole.
+- `osm_surveillance` «จุดเฝ้าระวัง» → «กล้องวงจรปิด». Current text means a watch or monitoring point; the feature is a CCTV camera.
+- `osm_adult_gaming_centre` «ศูนย์เกมสำหรับผู้ใหญ่» → «ร้านตู้เกมพนัน». Current text says 'games centre for adults' and gives no hint of gambling machines.
+- `osm_paddle_tennis` «พาเดิลเทนนิส» → «สนามพาเดล». Current text names North American paddle tennis; the comment says these are padel courts, called สนามพาเดล elsewhere.
+- `osm_climbing_adventure` «กิจกรรมปีนผา» → «สวนผจญภัยไต่เชือก». Current text means rock-climbing activity; the feature is a rope-walk adventure park.
+- `osm_vacant` «พื้นที่ว่าง» → «ร้านค้าว่าง». Current text means empty space or free area; the feature is an empty, closed shop.
+- `osm_games` «ร้านเกม» → «ร้านขายบอร์ดเกม». Current text is the everyday Thai name for a computer gaming cafe; this shop sells board and card games.
+- `osm_bunker_silo` «ไซโลเก็บพืชผล» → «บ่อหมักหญ้าอาหารสัตว์». Current text is heard as a tower silo for crops, which the comment rules out; this is an open-topped silage store.
+- `osm_forestry` «พื้นที่ป่าไม้» → «สำนักงานป่าไม้». Current text means a forest area; the comment says it is a forestry office, not the forest.
+- `osm_wreck` «ซากยานพาหนะ» → «ซากเรือ». Current text means a wrecked vehicle; the feature is a shipwreck.
+- `osm_sally_port` «ประตูทางออกลับ» → «ประตูนิรภัยสองชั้น». Current text means a secret exit door; this is a secure controlled entrance with two sets of doors.
+- `osm_health_food` «ร้านอาหารเพื่อสุขภาพ» → «ร้านขายสินค้าเพื่อสุขภาพ». Current text is heard as a restaurant serving healthy food; it is a shop for health food and supplements.

@@ -66,7 +66,7 @@
     <string name="osm_handicraft">متجر حرف يدوية</string>
     <string name="osm_cowshed">حظيرة أبقار</string>
     <string name="osm_cabin">كوخ خشبي</string>
-    <string name="osm_barn">حظيرة مزرعة</string>
+    <string name="osm_barn">مخزن مزرعة</string>
     <string name="osm_warehouse">مستودع</string>
     <string name="osm_houseboat">منزل عائم</string>
     <string name="osm_book_store">متجر كتب</string>
@@ -177,7 +177,7 @@
     <string name="osm_realtor">وكيل عقارات</string>
     <string name="osm_company">شركة</string>
     <string name="osm_accountant">محاسب</string>
-    <string name="osm_bunker_silo">صومعة تخزين</string>
+    <string name="osm_bunker_silo">مخزن أعلاف</string>
     <string name="osm_hackerspace">مساحة هاكرز</string>
     <string name="osm_lifeguard_base">قاعدة الإنقاذ</string>
     <string name="osm_roller_skating">تزلج بعجلات</string>
@@ -483,7 +483,7 @@
     <string name="osm_childcare">حضانة أطفال</string>
     <string name="osm_sports_hall">صالة رياضية مغلقة</string>
     <string name="osm_prep_school">مركز دروس خصوصية</string>
-    <string name="osm_public_bath">حمام عام</string>
+    <string name="osm_public_bath">حمام عام للاستحمام</string>
     <string name="osm_fashion_accessories">متجر إكسسوارات الموضة</string>
     <string name="osm_mine">منجم</string>
     <string name="osm_pet_grooming">صالون العناية بالحيوانات الأليفة</string>
@@ -888,7 +888,7 @@
     <string name="osm_castle">قلعة</string>
     <string name="osm_aircraft">طائرة</string>
     <string name="osm_digester">خزان تخمير الصرف الصحي</string>
-    <string name="osm_sally_port">بوابة سرية</string>
+    <string name="osm_sally_port">مدخل محصّن</string>
     <string name="osm_aerodrome">مطار صغير</string>
     <string name="osm_shopping_mall">مركز تسوق</string>
     <string name="osm_cinema">سينما</string>
@@ -952,7 +952,7 @@
     <string name="osm_car_rental">تأجير سيارات</string>
     <string name="osm_pedestrianised_area">منطقة مشاة</string>
     <string name="osm_escalator">سلم متحرك</string>
-    <string name="osm_shelter">مأوى</string>
+    <string name="osm_shelter">مظلة</string>
     <string name="osm_water_point">نقطة مياه</string>
     <string name="osm_subway_entrance">مدخل مترو الأنفاق</string>
     <string name="osm_cave_entrance">مدخل كهف</string>
@@ -962,7 +962,7 @@
     <string name="osm_customer_service">خدمة العملاء</string>
     <string name="osm_watering_place">مسقى للحيوانات</string>
     <string name="osm_platform">رصيف المحطة</string>
-    <string name="osm_horse_stile">ممر عبور الخيول</string>
+    <string name="osm_horse_stile">حاجز منخفض تعبره الخيول</string>
     <string name="osm_bureau_de_change">مكتب صرافة</string>
     <string name="osm_stairs">درج</string>
     <string name="osm_bicycle_rental">تأجير الدراجات</string>
@@ -1222,7 +1222,7 @@
     <string name="osm_highway">طريق عام</string>
     <string name="osm_intersection">تقاطع</string>
     <string name="osm_roundabout">دوار</string>
-    <string name="osm_highway_ramp">منحدر طريق سريع</string>
+    <string name="osm_highway_ramp">وصلة طريق سريع</string>
     <string name="osm_merging_lane">مسار اندماج</string>
     <string name="osm_office">مكتب</string>
     <string name="osm_school">مدرسة</string>
@@ -1230,7 +1230,7 @@
     <string name="osm_assembly_point">نقطة تجمع</string>
     <string name="osm_cycle_barrier">حاجز دراجات</string>
     <string name="osm_turnstile">بوابة دوارة</string>
-    <string name="osm_cattle_grid">شبكة عبور الماشية</string>
+    <string name="osm_cattle_grid">شبكة أرضية لمنع الماشية</string>
     <string name="osm_gate">بوابة</string>
     <string name="osm_lift_gate">حاجز رافع</string>
     <string name="osm_parking_entrance">مدخل موقف السيارات</string>

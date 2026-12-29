@@ -578,7 +578,7 @@
     <string name="osm_metal_construction">Металостроителна работилница</string>
     <string name="osm_handicraft">Магазин за занаятчийски изделия</string>
     <string name="osm_cowshed">Краварник</string>
-    <string name="osm_cabin">Хижа</string>
+    <string name="osm_cabin">Дървена къщичка</string>
     <string name="osm_barn">Плевня</string>
     <string name="osm_warehouse">Склад</string>
     <string name="osm_houseboat">Плаваща къща</string>
@@ -604,7 +604,7 @@
     <string name="osm_camp_site">Къмпинг</string>
     <string name="osm_rugby_league">Ръгби лига</string>
     <string name="osm_roller_skating">Пързалка за ролери</string>
-    <string name="osm_multi">Многофункционален</string>
+    <string name="osm_multi">Съоръжение за различни спортове</string>
     <string name="osm_ice_hockey">Хокей на лед</string>
     <string name="osm_hapkido">Хапкидо</string>
     <string name="osm_croquet">Крокет</string>
@@ -795,7 +795,7 @@
     <string name="osm_it">ИТ услуги</string>
     <string name="osm_foundation">Благотворителна фондация</string>
     <string name="osm_employment_agency">Агенция за подбор на персонал</string>
-    <string name="osm_educational_institution">Учебно заведение</string>
+    <string name="osm_educational_institution">Образователна организация</string>
     <string name="osm_adoption_agency">Агенция за осиновяване</string>
     <string name="osm_miniature_golf">Мини голф</string>
     <string name="osm_building">Сграда</string>
@@ -1135,7 +1135,7 @@
     <string name="osm_chemist">Магазин за здравни и хигиенни стоки</string>
     <string name="osm_checkpoint">Контролно-пропускателен пункт</string>
     <string name="osm_dog_park">Парк за кучета</string>
-    <string name="osm_kissing_gate">Порта тип „целувка“</string>
+    <string name="osm_kissing_gate">Пешеходна порта</string>
     <string name="osm_car_rental">Коли под наем</string>
     <string name="osm_pedestrianised_area">Пешеходна зона</string>
     <string name="osm_escalator">Ескалатор</string>
@@ -1165,7 +1165,7 @@
     <string name="osm_spending_area">Зона за престой</string>
     <string name="osm_bicycle_repair_station">Станция за ремонт на велосипеди</string>
     <string name="osm_motorcycle_barrier">Бариера за мотоциклети</string>
-    <string name="osm_kent_carriage_gap">Кентски процеп за карета</string>
+    <string name="osm_kent_carriage_gap">Проход за каруци</string>
     <string name="osm_shared_space">Споделено пространство</string>
     <string name="osm_cliff">Урва</string>
     <string name="osm_training_area">Военен полигон</string>

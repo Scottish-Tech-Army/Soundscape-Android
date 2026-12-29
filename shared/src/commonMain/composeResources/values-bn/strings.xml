@@ -34,7 +34,7 @@
     <string name="osm_video_games">ভিডিও গেমের দোকান</string>
     <string name="osm_model">মডেলের দোকান</string>
     <string name="osm_frame">ফ্রেমের দোকান</string>
-    <string name="osm_art">শিল্পসামগ্রীর দোকান</string>
+    <string name="osm_art">শিল্পকর্মের দোকান</string>
     <string name="osm_car_parts">গাড়ির যন্ত্রাংশের দোকান</string>
     <string name="osm_radiotechnics">রেডিও সরঞ্জামের দোকান</string>
     <string name="osm_bed">বিছানার দোকান</string>
@@ -112,7 +112,7 @@
     <string name="osm_artwork_statue">মূর্তি</string>
     <string name="osm_artwork_mosaic">মোজাইক</string>
     <string name="osm_artwork_graffiti">গ্রাফিতি</string>
-    <string name="osm_artwork_installation">শিল্প স্থাপনা</string>
+    <string name="osm_artwork_installation">ইনস্টলেশন শিল্পকর্ম</string>
     <string name="osm_information_guidepost">পথনির্দেশক ফলক</string>
     <string name="osm_information_board">তথ্য বোর্ড</string>
     <string name="osm_information_map">মানচিত্র বোর্ড</string>
@@ -180,7 +180,7 @@
     <string name="osm_water_park">ওয়াটার পার্ক</string>
     <string name="osm_bandstand">ব্যান্ডস্ট্যান্ড</string>
     <string name="osm_wreck">ভগ্নাবশেষ</string>
-    <string name="osm_pillory">কাষ্ঠদণ্ড</string>
+    <string name="osm_pillory">প্রকাশ্য শাস্তির খুঁটি</string>
     <string name="osm_monastery">মঠ</string>
     <string name="osm_locomotive">রেল ইঞ্জিন</string>
     <string name="osm_fort">দুর্গ</string>
@@ -279,7 +279,7 @@
     <string name="osm_animal_shelter">পশু আশ্রয়কেন্দ্র</string>
     <string name="osm_animal_boarding">পশু বোর্ডিং কেন্দ্র</string>
     <string name="osm_blood_donation">রক্তদান কেন্দ্র</string>
-    <string name="osm_nursing_home">নার্সিং হোম</string>
+    <string name="osm_nursing_home">বয়স্ক পরিচর্যা কেন্দ্র</string>
     <string name="osm_dentist">ডেন্টাল ক্লিনিক</string>
     <string name="osm_baby_hatch">শিশু সমর্পণ বাক্স</string>
     <string name="osm_language_school">ভাষা শিক্ষা কেন্দ্র</string>
@@ -1291,7 +1291,7 @@
     <string name="osm_chemist">টয়লেট্রিজের দোকান</string>
     <string name="osm_checkpoint">চেকপয়েন্ট</string>
     <string name="osm_dog_park">কুকুরের পার্ক</string>
-    <string name="osm_kissing_gate">কিসিং গেট</string>
+    <string name="osm_kissing_gate">একজন করে যাওয়ার গেট</string>
     <string name="osm_car_rental">গাড়ি ভাড়া</string>
     <string name="osm_pedestrianised_area">পথচারী এলাকা</string>
     <string name="osm_escalator">এস্কেলেটর</string>
@@ -1305,7 +1305,7 @@
     <string name="osm_customer_service">গ্রাহক সেবা</string>
     <string name="osm_watering_place">পশুর জলপানের স্থান</string>
     <string name="osm_platform">প্ল্যাটফর্ম</string>
-    <string name="osm_horse_stile">ঘোড়া পারাপারের স্থান</string>
+    <string name="osm_horse_stile">ঘোড়া ডিঙানোর নিচু বাধা</string>
     <string name="osm_bureau_de_change">মুদ্রা বিনিময় কেন্দ্র</string>
     <string name="osm_stairs">সিঁড়ি</string>
     <string name="osm_bicycle_rental">সাইকেল ভাড়া</string>
@@ -1528,7 +1528,7 @@
     <string name="notification_text">ফোন লক থাকা অবস্থাতেও Soundscape লোকেশন সার্ভিস চলতে থাকে।</string>
     <string name="cancel_search_contentDescription">সার্চ বাতিল করুন</string>
     <string name="menu_manage_audio">অডিও</string>
-    <string name="menu_manage_locale">লোকেল</string>
+    <string name="menu_manage_locale">ভাষা ও অঞ্চল</string>
     <string name="menu_manage_accessibility">অ্যাক্সেসিবিলিটি</string>
     <string name="menu_media_controls">মিডিয়া কন্ট্রোল</string>
     <string name="settings_section_media_controls">মিডিয়া কন্ট্রোল মোড</string>

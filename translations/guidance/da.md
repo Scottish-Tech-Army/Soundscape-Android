@@ -155,3 +155,7 @@ Left for a speaker: `sleep_wake_up_now` «Aktivér nu» (Microsoft's, "activate 
 - `osm_signal` «Signal» → «Jernbanesignal»
 - `osm_energy` «Energiselskab» → «Butik med energiudstyr»
 - `osm_beach_resort` «Strandresort» → «Badestrand med faciliteter»
+
+**2026-12-29 — serious faults from the review against the corrected English comments, no speaker involved.** All `unconfirmed`.
+- `osm_pitch_cycling` «Cykelbane» → «Cykelløbsbane». "Cykelbane" is the Danish term for a painted cycle lane on a road, not a track for racing or training.
+- `osm_transformer_tower` «Transformatormast» → «Transformatortårn». "Mast" is a pole or pylon, but this is a small tall building housing a transformer.

@@ -116,3 +116,14 @@ Words made consistent: `menu_manage_callouts` is now «Quản lý thông báo â
 - `osm_signal` «Tín hiệu» → «Tín hiệu đường sắt»
 - `osm_energy` «Công ty năng lượng» → «Cửa hàng thiết bị năng lượng»
 - `osm_beach_resort` «Khu nghỉ dưỡng bãi biển» → «Bãi tắm có dịch vụ»
+
+**2026-12-29 — serious faults from the review against the corrected English comments, no speaker involved.** All `unconfirmed`.
+- `osm_terminal` «Bến» → «Nhà ga sân bay». «Bến» alone is a bus station or boat landing, not an airport terminal.
+- `osm_climbing_adventure` «Leo núi mạo hiểm» → «Khu vui chơi đu dây mạo hiểm». Says 'extreme mountaineering', but it is a rope and wire adventure park.
+- `osm_garage` «Ga-ra ô tô» → «Nhà để ô tô». «Ga-ra ô tô» is the everyday word for a car repair workshop, which the comment rules out.
+- `osm_garages` «Ga-ra ô tô» → «Dãy nhà để ô tô». «Ga-ra ô tô» is the everyday word for a car repair workshop, not a row of lock-up garages.
+- `osm_waste_disposal` «Nơi xử lý rác thải» → «Điểm tập kết rác». Says a place where waste is treated or processed; this is where people bring household rubbish to large bins.
+- `osm_bunker_silo` «Silo chứa» → «Hố ủ thức ăn gia súc». Same name as the tower Silo, which the comment rules out; this is an open-topped store for silage.
+- `osm_kent_carriage_gap` «Khe chắn xe ngựa Kent» → «Hàng cọc chắn ô tô». Says a gap that blocks horse carriages, the opposite: the posts let carriages through and stop cars.
+- `osm_turnstile` «Cửa xoay» → «Cổng xoay». «Cửa xoay» is a revolving door in a building, not a turnstile.
+- `osm_turntable` «Bàn xoay» → «Bàn xoay đầu máy xe lửa». «Bàn xoay» alone is a potter's wheel or rotating table top; nothing says it turns locomotives.

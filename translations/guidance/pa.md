@@ -136,3 +136,12 @@ Left for a speaker:
 - `osm_signal` «ਸਿਗਨਲ» → «ਰੇਲਵੇ ਸਿਗਨਲ»
 - `osm_energy` «ਊਰਜਾ ਕੰਪਨੀ» → «ਊਰਜਾ ਉਪਕਰਣਾਂ ਦੀ ਦੁਕਾਨ»
 - `osm_beach_resort` «ਬੀਚ ਰਿਜ਼ੌਰਟ» → «ਸਹੂਲਤਾਂ ਵਾਲਾ ਸਮੁੰਦਰੀ ਕੰਢਾ»
+
+**2026-12-29 — serious faults from the review against the corrected English comments, no speaker involved.** All `unconfirmed`.
+- `osm_block` «ਬਲਾਕ» → «ਰਾਹ ਰੋਕਣ ਵਾਲਾ ਬਲਾਕ». ਬਲਾਕ alone is normally a city, housing or administrative block, which the comment rules out; this is an obstacle that stops vehicles.
+- `osm_barn` «ਕੋਠਾ» → «ਤੂੜੀ ਵਾਲਾ ਕੋਠਾ». ਕੋਠਾ alone means a house, room or flat roof (or a brothel), not a farm store for hay and crops.
+- `osm_nursing_home` «ਨਰਸਿੰਗ ਹੋਮ» → «ਬਿਰਧ ਆਸ਼ਰਮ». In Indian usage ਨਰਸਿੰਗ ਹੋਮ is a small private hospital, not residential care for elderly people.
+- `osm_kitchen` «ਰਸੋਈ ਦੇ ਸਮਾਨ ਦੀ ਦੁਕਾਨ» → «ਮਾਡਿਊਲਰ ਰਸੋਈ ਦੀ ਦੁਕਾਨ». Means a shop for kitchenware such as pots and utensils; this one plans and sells fitted kitchens.
+- `osm_beacon` «ਸਿਗਨਲ ਬੱਤੀ» → «ਸਮੁੰਦਰੀ ਸੰਕੇਤ ਬੱਤੀ». ਸਿਗਨਲ ਬੱਤੀ is heard as a traffic light, while this is a light or signal that guides ships.
+- `osm_register_office` «ਰਜਿਸਟਰੀ ਦਫ਼ਤਰ» → «ਜਨਮ ਅਤੇ ਵਿਆਹ ਰਜਿਸਟ੍ਰੇਸ਼ਨ ਦਫ਼ਤਰ». ਰਜਿਸਟਰੀ in Punjabi is the registration of a land or property deed, not of births, deaths and marriages.
+- `osm_sally_port` «ਗੁਪਤ ਦਰਵਾਜ਼ਾ» → «ਸੁਰੱਖਿਆ ਵਾਲਾ ਦੋਹਰਾ ਗੇਟ». Means a secret door, while the feature is a secure, controlled entrance with two sets of doors.

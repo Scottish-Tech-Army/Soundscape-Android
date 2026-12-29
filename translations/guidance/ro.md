@@ -120,3 +120,7 @@ Left for a speaker:
 - `osm_signal` «Semnal» → «Semnal feroviar»
 - `osm_energy` «Companie de energie» → «Magazin de echipamente energetice»
 - `osm_beach_resort` «Stațiune turistică de litoral» → «Plajă amenajată»
+
+**2026-12-29 — serious faults from the review against the corrected English comments, no speaker involved.** All `unconfirmed`.
+- `osm_sally_port` «Poartă de ieșire» → «Poartă securizată». «Poartă de ieșire» means exit gate; this is a secure, controlled entrance.
+- `osm_horse_stile` «Trecere pentru cai» → «Pârleaz pentru cai». «Trecere pentru cai» sounds like a road crossing, which the comment rules out; it is a low barrier to step over.

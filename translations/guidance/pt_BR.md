@@ -164,3 +164,13 @@ Left for a speaker: `beacon_styles_drop` «Queda» (Microsoft's, "a fall"): «Go
 - `osm_signal` «Sinal» → «Sinal ferroviário»
 - `osm_energy` «Empresa de Energia» → «Loja de Equipamentos de Energia»
 - `osm_beach_resort` «Resort de Praia» → «Praia com estrutura»
+
+**2026-12-29 — serious faults from the review against the corrected English comments, no speaker involved.** All `unconfirmed`.
+- `osm_tinsmith` «Oficina de funileiro» → «Oficina de artigos de lata». In Brazil a «funileiro» repairs car bodywork, so this is heard as a car body shop rather than a tinware workshop.
+- `osm_table_soccer` «Futebol de Mesa» → «Pebolim». In Brazil «futebol de mesa» is button football, a different game; foosball is «pebolim» (or «totó»).
+- `osm_motel` «Motel» → «Hotel de estrada». In Brazil a «motel» is a short-stay hotel for couples, not roadside lodging for travellers.
+- `osm_toboggan` «Tobogã» → «Pista de trenó». In Brazil a «tobogã» is a playground or water slide, not a slope for sledging.
+- `osm_gambling` «Local de Jogos» → «Local de Jogos de Azar». Says only a place for games and is easily confused with the amusement arcade «Salão de jogos»; nothing says gambling.
+- `osm_sailmaker` «Confeccionador de Velas» → «Fabricante de Velas Náuticas». «Velas» also means candles, so this is heard as a candle maker.
+- `osm_college` «Faculdade» → «Escola Técnica». «Faculdade» is university-level education in Brazil, which the comment rules out; OpenStreetMap's editor also uses «Escola técnica».
+- `osm_hamlet` «Aldeia» → «Lugarejo». In Brazil «aldeia» is mainly understood as an indigenous village; the everyday word for a tiny settlement is «lugarejo».

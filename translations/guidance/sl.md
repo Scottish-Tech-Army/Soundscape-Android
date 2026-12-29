@@ -138,3 +138,11 @@ Left for a speaker:
 - `osm_signal` «Signal» → «Železniški signal»
 - `osm_energy` «Energetsko podjetje» → «Trgovina z energetsko opremo»
 - `osm_beach_resort` «Plažno letovišče» → «Urejena plaža»
+
+**2026-12-29 — serious faults from the review against the corrected English comments, no speaker involved.** All `unconfirmed`.
+- `osm_waste_disposal` «Odlagališče odpadkov» → «Zabojniki za odpadke». "Odlagališče odpadkov" is a landfill site; this is a place with large bins for household rubbish.
+- `osm_apartment` «Stanovanje» → «Apartma». "Stanovanje" is somebody's home; a flat rented by holidaymakers is "apartma".
+- `osm_greengrocer` «Zelenjadnica» → «Sadje in zelenjava». "Zelenjadnica" is a vegetable plant, not a shop; greengrocers are signed "Sadje in zelenjava".
+- `osm_stile` «Prestopnica» → «Prelaz čez ograjo». "Prestopnica" is a female offender, so it isn't understood as a stile.
+- `osm_horse_stile` «Prehod za konje» → «Prestopna ovira za konje». "Prehod za konje" sounds like a horse crossing on a road, which the comment rules out; this is a low barrier to step over.
+- `osm_kent_carriage_gap` «Kentska vrzel za vozičke» → «Stebrički s prehodom za kočije». "Vozički" are prams, trolleys or wheelchairs; these posts let horse-drawn carriages through.

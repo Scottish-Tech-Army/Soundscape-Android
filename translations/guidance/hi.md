@@ -155,3 +155,14 @@ Not changed: `directions_ahead_road…` is still a question on the sheet, but th
 - `osm_signal` «सिग्नल» → «रेलवे सिग्नल»
 - `osm_energy` «ऊर्जा कंपनी» → «सौर ऊर्जा उपकरण की दुकान»
 - `osm_beach_resort` «बीच रिज़ॉर्ट» → «सुविधाओं वाला समुद्र तट»
+
+**2026-12-29 — serious faults from the review against the corrected English comments, no speaker involved.** All `unconfirmed`.
+- `osm_garage` «गैराज» → «गाड़ी रखने का गैराज». In India «गैराज» on its own normally means a car repair workshop, which the comment rules out.
+- `osm_garages` «गैराज» → «गाड़ियाँ रखने के गैराज». In India «गैराज» on its own normally means a car repair workshop, which the comment rules out.
+- `osm_assembly_point` «सभा स्थल» → «आपातकालीन एकत्र होने का स्थान». «सभा स्थल» is a venue for meetings or rallies; nothing says it is where people gather in an evacuation.
+- `osm_bike_parking` «बाइक पार्किंग» → «साइकिल पार्किंग». In Hindi «बाइक» means a motorcycle, so this is heard as motorcycle parking.
+- `osm_kitchen` «रसोई सामान की दुकान» → «मॉड्यूलर किचन की दुकान». Means a kitchenware shop, but this one plans and sells fitted kitchens.
+- `osm_free_flying` «फ्री फ्लाइट» → «पैराग्लाइडिंग स्थल». Heard as a free (no cost) plane flight; this is the same feature as osm_pitch_free_flying, whose name fits.
+- `osm_pier` «घाट» → «जेटी». «घाट» is a flight of steps down to a river, not a walkway on supports out over the water.
+- `osm_stile` «स्टाइल» → «बाड़ पार करने की सीढ़ी». «स्टाइल» is heard as the word style and says nothing about steps over a fence.
+- `osm_horse_stile` «हॉर्स स्टाइल» → «घोड़ों के लिए नीचा अवरोध». Heard as horse style; it is a low barrier that horses and walkers step over.

@@ -246,7 +246,7 @@
     <string name="osm_water_point">Miesto s pitnou vodou</string>
     <string name="osm_subway_entrance">Vstup do metra</string>
     <string name="osm_cave_entrance">Vstup do jaskyne</string>
-    <string name="osm_swing_gate">Otváracia bránka</string>
+    <string name="osm_swing_gate">Otočná závora</string>
     <string name="osm_stile">Prielaz</string>
     <string name="osm_car_sharing">Zdieľanie áut</string>
     <string name="osm_customer_service">Zákaznícky servis</string>
@@ -260,7 +260,7 @@
     <string name="osm_tram_stop_named">Zastávka električky: %1$s</string>
     <string name="osm_subway">Stanica metra</string>
     <string name="osm_subway_named">Stanica metra %1$s</string>
-    <string name="osm_hampshire_gate">Hampshirská bránka</string>
+    <string name="osm_hampshire_gate">Drôtená bránka</string>
     <string name="osm_full_height_turnstile">Turniket na celú výšku</string>
     <string name="osm_boat_sharing">Zdieľanie lodí</string>
     <string name="osm_help_point">Miesto pomoci</string>
@@ -268,7 +268,7 @@
     <string name="osm_spending_area">Miesto na krátku zastávku</string>
     <string name="osm_bicycle_repair_station">Stanica na opravu bicyklov</string>
     <string name="osm_motorcycle_barrier">Zábrana pre motocykle</string>
-    <string name="osm_kent_carriage_gap">Kentská medzera</string>
+    <string name="osm_kent_carriage_gap">Stĺpiky proti autám</string>
     <string name="osm_shared_space">Zdieľaný priestor</string>
     <string name="osm_cliff">Útes</string>
     <string name="osm_training_area">Vojenský výcvikový priestor</string>
@@ -356,7 +356,7 @@
     <string name="osm_water_tank">Nádrž na vodu</string>
     <string name="osm_sty">Chliev pre ošípané</string>
     <string name="osm_navigationaid">Letecké navigačné zariadenie</string>
-    <string name="osm_terminal">Dopravný terminál</string>
+    <string name="osm_terminal">Letiskový terminál</string>
     <string name="osm_water_tap">Vodovodný kohútik</string>
     <string name="osm_water_well">Studňa</string>
     <string name="osm_petroleum_well">Ropný vrt</string>
@@ -517,7 +517,7 @@
     <string name="osm_advertising_agency">Reklamná agentúra</string>
     <string name="osm_summer_camp">Letný tábor</string>
     <string name="osm_dance">Tanečné štúdio</string>
-    <string name="osm_amusement_arcade">Herňa s hracími automatmi</string>
+    <string name="osm_amusement_arcade">Herňa s videohrami</string>
     <string name="osm_adult_gaming_centre">Herňa</string>
     <string name="osm_window_construction">Výroba okien</string>
     <string name="osm_upholsterer">Čalúnnik</string>
@@ -547,7 +547,7 @@
     <string name="osm_community_centre">Komunitné centrum</string>
     <string name="osm_brothel">Nevestinec</string>
     <string name="osm_veterinary">Veterinárna klinika</string>
-    <string name="osm_social_facility">Sociálne zariadenie</string>
+    <string name="osm_social_facility">Zariadenie sociálnych služieb</string>
     <string name="osm_clinic">Klinika</string>
     <string name="osm_charging_station">Nabíjacia stanica</string>
     <string name="osm_kindergarten">Materská škola</string>
@@ -689,7 +689,7 @@
     <string name="osm_vacant">Neobsadené priestory</string>
     <string name="osm_lottery">Predajňa lotérie</string>
     <string name="osm_trophy">Obchod s trofejami</string>
-    <string name="osm_music">Hudobniny</string>
+    <string name="osm_music">Obchod s CD a platňami</string>
     <string name="osm_games">Obchod s hrami</string>
     <string name="osm_tyres">Pneuservis</string>
     <string name="osm_sports">Športové potreby</string>
@@ -1545,7 +1545,7 @@ Ak narazíte na akýkoľvek problém, aj keď sa zdá byť malý, dajte nám o �
     <string name="osm_trunk">Cesta I. triedy</string>
     <string name="osm_path">Cestička</string>
     <string name="osm_raceway">Pretekárska dráha</string>
-    <string name="osm_busway">Autobusový pruh</string>
+    <string name="osm_busway">Cesta pre autobusy</string>
     <string name="osm_bus_guideway">Riadená autobusová dráha</string>
     <string name="osm_ferry">Trajektová trasa</string>
     <string name="osm_transit">Trať električky alebo metra</string>

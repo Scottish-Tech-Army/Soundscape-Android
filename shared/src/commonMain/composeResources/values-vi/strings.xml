@@ -205,7 +205,7 @@
     <string name="osm_water_tank">Bể chứa nước</string>
     <string name="osm_sty">Chuồng lợn</string>
     <string name="osm_navigationaid">Thiết bị dẫn đường hàng không</string>
-    <string name="osm_terminal">Bến</string>
+    <string name="osm_terminal">Nhà ga sân bay</string>
     <string name="osm_water_tap">Vòi nước</string>
     <string name="osm_water_well">Giếng nước</string>
     <string name="osm_petroleum_well">Giếng dầu</string>
@@ -233,7 +233,7 @@
     <string name="osm_static_caravan">Nhà lưu động cố định</string>
     <string name="osm_bollard">Cột chắn</string>
     <string name="osm_block">Khối chắn</string>
-    <string name="osm_waste_disposal">Nơi xử lý rác thải</string>
+    <string name="osm_waste_disposal">Điểm tập kết rác</string>
     <string name="osm_photo_booth">Buồng chụp ảnh</string>
     <string name="osm_bbq">Khu nướng BBQ</string>
     <string name="osm_shop">Cửa hàng</string>
@@ -287,7 +287,7 @@
     <string name="osm_biergarten">Vườn bia</string>
     <string name="osm_running">Đường chạy bộ</string>
     <string name="osm_glaziery">Cửa hàng kính</string>
-    <string name="osm_garages">Ga-ra ô tô</string>
+    <string name="osm_garages">Dãy nhà để ô tô</string>
     <string name="osm_retail">Cửa hàng bán lẻ</string>
     <string name="osm_hotel">Khách sạn</string>
     <string name="osm_camp_site">Khu cắm trại</string>
@@ -560,7 +560,7 @@ Vui lòng tiếp tục báo cáo bất kỳ vấn đề nào bạn gặp phải,
     <string name="osm_entrance">Lối vào</string>
     <string name="osm_assembly_point">Điểm tập trung</string>
     <string name="osm_cycle_barrier">Rào chắn xe đạp</string>
-    <string name="osm_turnstile">Cửa xoay</string>
+    <string name="osm_turnstile">Cổng xoay</string>
     <string name="osm_cattle_grid">Lưới chắn gia súc</string>
     <string name="osm_gate">Cổng</string>
     <string name="osm_lift_gate">Thanh chắn nâng</string>
@@ -601,7 +601,7 @@ Vui lòng tiếp tục báo cáo bất kỳ vấn đề nào bạn gặp phải,
     <string name="osm_access_point">Biển báo vị trí cứu hộ</string>
     <string name="osm_life_ring">Phao cứu sinh</string>
     <string name="osm_generic_info">Thông tin chung</string>
-    <string name="osm_turntable">Bàn xoay</string>
+    <string name="osm_turntable">Bàn xoay đầu máy xe lửa</string>
     <string name="osm_survey_point">Điểm khảo sát</string>
     <string name="osm_snow_net">Lưới chắn tuyết</string>
     <string name="osm_silo">Silo chứa</string>
@@ -1176,7 +1176,7 @@ Vui lòng tiếp tục báo cáo bất kỳ vấn đề nào bạn gặp phải,
     <string name="osm_gaelic_games">Môn thể thao Gaelic</string>
     <string name="osm_diving">Nhảy cầu</string>
     <string name="osm_darts">Phi tiêu</string>
-    <string name="osm_climbing_adventure">Leo núi mạo hiểm</string>
+    <string name="osm_climbing_adventure">Khu vui chơi đu dây mạo hiểm</string>
     <string name="osm_basketball">Bóng rổ</string>
     <string name="osm_bandy">Bandy</string>
     <string name="osm_australian_football">Bóng bầu dục Úc</string>
@@ -1211,7 +1211,7 @@ Vui lòng tiếp tục báo cáo bất kỳ vấn đề nào bạn gặp phải,
     <string name="osm_realtor">Đại lý bất động sản</string>
     <string name="osm_company">Công ty</string>
     <string name="osm_accountant">Kế toán viên</string>
-    <string name="osm_bunker_silo">Silo chứa</string>
+    <string name="osm_bunker_silo">Hố ủ thức ăn gia súc</string>
     <string name="osm_hackerspace">Không gian công nghệ sáng tạo</string>
     <string name="osm_lifeguard_base">Trạm nhân viên cứu hộ</string>
     <string name="osm_roofer">Thợ lợp mái</string>
@@ -1219,7 +1219,7 @@ Vui lòng tiếp tục báo cáo bất kỳ vấn đề nào bạn gặp phải,
     <string name="osm_parquet_layer">Thợ lát sàn gỗ</string>
     <string name="osm_gardener">Thợ làm vườn</string>
     <string name="osm_stable">Chuồng ngựa</string>
-    <string name="osm_garage">Ga-ra ô tô</string>
+    <string name="osm_garage">Nhà để ô tô</string>
     <string name="osm_transportation">Cơ sở giao thông vận tải</string>
     <string name="osm_house">Nhà ở</string>
     <string name="osm_helipad">Bãi đáp trực thăng</string>
@@ -1306,7 +1306,7 @@ Vui lòng tiếp tục báo cáo bất kỳ vấn đề nào bạn gặp phải,
     <string name="osm_spending_area">Khu vực nghỉ chân</string>
     <string name="osm_bicycle_repair_station">Trạm sửa xe đạp</string>
     <string name="osm_motorcycle_barrier">Rào chắn xe máy</string>
-    <string name="osm_kent_carriage_gap">Khe chắn xe ngựa Kent</string>
+    <string name="osm_kent_carriage_gap">Hàng cọc chắn ô tô</string>
     <string name="osm_shared_space">Không gian dùng chung</string>
     <string name="osm_cliff">Vách đá</string>
     <string name="osm_training_area">Khu huấn luyện quân sự</string>

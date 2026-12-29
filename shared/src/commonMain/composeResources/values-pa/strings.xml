@@ -956,7 +956,7 @@
     <string name="osm_hut">ਝੌਂਪੜੀ</string>
     <string name="osm_static_caravan">ਸਥਿਰ ਕੈਰਾਵੈਨ ਘਰ</string>
     <string name="osm_bollard">ਬੋਲਾਰਡ</string>
-    <string name="osm_block">ਬਲਾਕ</string>
+    <string name="osm_block">ਰਾਹ ਰੋਕਣ ਵਾਲਾ ਬਲਾਕ</string>
     <string name="osm_waste_disposal">ਕੂੜਾ ਨਿਪਟਾਰਾ</string>
     <string name="osm_photo_booth">ਫ਼ੋਟੋ ਬੂਥ</string>
     <string name="osm_bbq">ਬਾਰਬੀਕਿਊ</string>
@@ -992,7 +992,7 @@
     <string name="osm_handicraft">ਦਸਤਕਾਰੀ ਦੀ ਦੁਕਾਨ</string>
     <string name="osm_cowshed">ਪਸ਼ੂਆਂ ਦਾ ਵਾੜਾ</string>
     <string name="osm_cabin">ਕੈਬਿਨ</string>
-    <string name="osm_barn">ਕੋਠਾ</string>
+    <string name="osm_barn">ਤੂੜੀ ਵਾਲਾ ਕੋਠਾ</string>
     <string name="osm_warehouse">ਗੋਦਾਮ</string>
     <string name="osm_houseboat">ਹਾਊਸਬੋਟ</string>
     <string name="osm_book_store">ਕਿਤਾਬਾਂ ਦੀ ਦੁਕਾਨ</string>
@@ -1003,7 +1003,7 @@
     <string name="osm_animal_shelter">ਪਸ਼ੂ ਆਸਰਾ</string>
     <string name="osm_animal_boarding">ਪਸ਼ੂਆਂ ਦਾ ਰਹਿਣ ਘਰ</string>
     <string name="osm_blood_donation">ਖੂਨਦਾਨ ਕੇਂਦਰ</string>
-    <string name="osm_nursing_home">ਨਰਸਿੰਗ ਹੋਮ</string>
+    <string name="osm_nursing_home">ਬਿਰਧ ਆਸ਼ਰਮ</string>
     <string name="osm_dentist">ਦੰਦਾਂ ਦਾ ਡਾਕਟਰ</string>
     <string name="osm_baby_hatch">ਨਵਜੰਮੇ ਬੱਚਿਆਂ ਦਾ ਪੰਘੂੜਾ ਕੇਂਦਰ</string>
     <string name="osm_language_school">ਭਾਸ਼ਾ ਸਕੂਲ</string>
@@ -1190,7 +1190,7 @@
     <string name="osm_car_repair">ਕਾਰ ਮੁਰੰਮਤ</string>
     <string name="osm_hifi">ਆਡੀਓ ਸਮਾਨ ਦੀ ਦੁਕਾਨ</string>
     <string name="osm_lamps">ਲੈਂਪਾਂ ਦੀ ਦੁਕਾਨ</string>
-    <string name="osm_kitchen">ਰਸੋਈ ਦੇ ਸਮਾਨ ਦੀ ਦੁਕਾਨ</string>
+    <string name="osm_kitchen">ਮਾਡਿਊਲਰ ਰਸੋਈ ਦੀ ਦੁਕਾਨ</string>
     <string name="osm_interior_decoration">ਅੰਦਰੂਨੀ ਸਜਾਵਟ ਦੀ ਦੁਕਾਨ</string>
     <string name="osm_houseware">ਘਰੇਲੂ ਸਮਾਨ ਦੀ ਦੁਕਾਨ</string>
     <string name="osm_erotic">ਬਾਲਗ ਉਤਪਾਦਾਂ ਦੀ ਦੁਕਾਨ</string>
@@ -1463,7 +1463,7 @@
     <string name="osm_peak">ਚੋਟੀ</string>
     <string name="osm_storage_tank">ਭੰਡਾਰਨ ਟੈਂਕੀ</string>
     <string name="osm_lighthouse">ਲਾਈਟਹਾਊਸ</string>
-    <string name="osm_beacon">ਸਿਗਨਲ ਬੱਤੀ</string>
+    <string name="osm_beacon">ਸਮੁੰਦਰੀ ਸੰਕੇਤ ਬੱਤੀ</string>
     <string name="osm_port">ਬੰਦਰਗਾਹ</string>
     <string name="osm_archaeological_site">ਪੁਰਾਤੱਤਵ ਥਾਂ</string>
     <string name="osm_train_station">ਰੇਲਵੇ ਸਟੇਸ਼ਨ</string>
@@ -1473,7 +1473,7 @@
     <string name="osm_historic_monument">ਇਤਿਹਾਸਕ ਯਾਦਗਾਰ</string>
     <string name="osm_generic_landmark">ਲੈਂਡਮਾਰਕ</string>
     <string name="osm_tourism_museum">ਅਜਾਇਬ ਘਰ</string>
-    <string name="osm_register_office">ਰਜਿਸਟਰੀ ਦਫ਼ਤਰ</string>
+    <string name="osm_register_office">ਜਨਮ ਅਤੇ ਵਿਆਹ ਰਜਿਸਟ੍ਰੇਸ਼ਨ ਦਫ਼ਤਰ</string>
     <string name="osm_grave_yard">ਕਬਰਿਸਤਾਨ</string>
     <string name="osm_marketplace">ਬਾਜ਼ਾਰ</string>
     <string name="osm_fire_station">ਫ਼ਾਇਰ ਸਟੇਸ਼ਨ</string>
@@ -1526,7 +1526,7 @@
     <string name="osm_castle">ਕਿਲ੍ਹਾ</string>
     <string name="osm_aircraft">ਹਵਾਈ ਜਹਾਜ਼</string>
     <string name="osm_digester">ਸੀਵਰੇਜ ਡਾਈਜੈਸਟਰ</string>
-    <string name="osm_sally_port">ਗੁਪਤ ਦਰਵਾਜ਼ਾ</string>
+    <string name="osm_sally_port">ਸੁਰੱਖਿਆ ਵਾਲਾ ਦੋਹਰਾ ਗੇਟ</string>
     <string name="osm_aerodrome">ਹਵਾਈ ਅੱਡਾ</string>
     <string name="osm_shopping_mall">ਸ਼ਾਪਿੰਗ ਮਾਲ</string>
     <string name="osm_cinema">ਸਿਨੇਮਾ ਘਰ</string>

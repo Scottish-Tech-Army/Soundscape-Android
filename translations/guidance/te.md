@@ -118,3 +118,19 @@ Left for a speaker:
 - `osm_signal` «సిగ్నల్» → «రైల్వే సిగ్నల్»
 - `osm_energy` «ఇంధన సంస్థ» → «విద్యుత్ ఉత్పత్తి పరికరాల దుకాణం»
 - `osm_beach_resort` «బీచ్ రిసార్ట్» → «సౌకర్యాలున్న బీచ్»
+
+**2026-12-29 — serious faults from the review against the corrected English comments, no speaker involved.** All `unconfirmed`.
+- `osm_garages` «గ్యారేజీలు» → «కార్ల షెడ్లు». In Telugu గ్యారేజీ is above all a vehicle repair workshop, which the comment rules out.
+- `osm_garage` «గ్యారేజీ» → «కారు షెడ్». In Telugu గ్యారేజీ is above all a vehicle repair workshop, which the comment rules out.
+- `osm_nursing_home` «నర్సింగ్ హోమ్» → «వృద్ధుల సంరక్షణ గృహం». In India a "nursing home" is a small private hospital, not a care home for elderly or disabled people.
+- `osm_subway_entrance` «సబ్‌వే ప్రవేశ ద్వారం» → «మెట్రో ప్రవేశ ద్వారం». In India "subway" is a pedestrian underpass, so this sends the listener to a road crossing instead of a metro station.
+- `osm_forestry` «అటవీ ప్రాంతం» → «అటవీ కార్యాలయం». Says "forest area"; the comment says it is the office, not the forest.
+- `osm_fencing` «ఫెన్సింగ్» → «కత్తిసాము». ఫెన్సింగ్ is the everyday word for a wire fence, which the comment rules out; కత్తిసాము is the sport with swords.
+- `osm_pylon` «పైలాన్» → «విద్యుత్ టవర్». In Telugu పైలాన్ is a commemorative column unveiled at public ceremonies, not a tower that carries power lines.
+- `osm_block` «బ్లాక్» → «అడ్డు దిమ్మె». బ్లాక్ is heard as a building block or city block, both ruled out by the comment; this is a concrete or stone obstacle.
+- `osm_watering_place` «నీరు తాగే స్థలం» → «పశువులు నీరు తాగే స్థలం». Says "place to drink water", so a listener would take it as drinking water for people; it is for animals.
+- `osm_shelter` «ఆశ్రయం» → «నీడనిచ్చే షెడ్». ఆశ్రయం means refuge or a home for the needy, which the comment rules out; this is a small roofed structure.
+- `osm_beacon` «నావిగేషన్ బీకాన్» → «ఓడల మార్గదర్శక దీపం». బీకాన్ is the app's own word for its audio beacon, so "navigation beacon" sounds like that; the comment forbids it.
+- `osm_saddler` «జీన్ల తయారీదారు» → «గుర్రపు జీనుల తయారీదారు». జీన్ల is heard as "jeans"; the word for a saddle is జీను, plural జీనులు.
+- `osm_subway` «సబ్‌వే స్టేషన్» → «మెట్రో స్టేషన్». «సబ్‌వే» is a pedestrian underpass in India; changed with `osm_subway_entrance`.
+- `osm_subway_named` «%1$s సబ్‌వే స్టేషన్» → «%1$s మెట్రో స్టేషన్». «సబ్‌వే» is a pedestrian underpass in India; changed with `osm_subway_entrance`.

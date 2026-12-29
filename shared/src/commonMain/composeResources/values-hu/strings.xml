@@ -58,7 +58,7 @@
     <string name="osm_bag">Táskabolt</string>
     <string name="osm_pastry">Cukrászda</string>
     <string name="osm_deli">Csemegebolt</string>
-    <string name="osm_beverages">Italbolt</string>
+    <string name="osm_beverages">Italkereskedés</string>
     <string name="osm_alcohol">Szeszesital-bolt</string>
     <string name="osm_substation">Elektromos alállomás</string>
     <string name="osm_travel_agent">Utazási iroda</string>
@@ -114,8 +114,8 @@
     <string name="osm_funeral_directors">Temetkezési vállalkozás</string>
     <string name="osm_dry_cleaning">Vegytisztító</string>
     <string name="osm_copyshop">Fénymásoló szalon</string>
-    <string name="osm_chalet">Hegyi faház</string>
-    <string name="osm_apartment">Lakás</string>
+    <string name="osm_chalet">Nyaralóház</string>
+    <string name="osm_apartment">Apartman</string>
     <string name="osm_water_ski">Vízisí</string>
     <string name="osm_water_polo">Vízilabda</string>
     <string name="osm_table_soccer">Csocsó</string>
@@ -345,7 +345,7 @@
     <string name="osm_lottery">Lottózó</string>
     <string name="osm_trophy">Trófeabolt</string>
     <string name="osm_music">Zeneműbolt</string>
-    <string name="osm_games">Társasjáték- és videojáték-bolt</string>
+    <string name="osm_games">Társasjátékbolt</string>
     <string name="osm_tyres">Gumiszerviz</string>
     <string name="osm_sports">Sportbolt</string>
     <string name="osm_outdoor">Túrafelszerelés-bolt</string>
@@ -644,7 +644,7 @@
     <string name="osm_customer_service">Ügyfélszolgálat</string>
     <string name="osm_watering_place">Itatóhely</string>
     <string name="osm_platform">Peron</string>
-    <string name="osm_horse_stile">Lóátjáró</string>
+    <string name="osm_horse_stile">Átléphető alacsony korlát</string>
     <string name="osm_bureau_de_change">Valutaváltó</string>
     <string name="osm_stairs">Lépcső</string>
     <string name="osm_bicycle_rental">Kerékpárkölcsönző</string>

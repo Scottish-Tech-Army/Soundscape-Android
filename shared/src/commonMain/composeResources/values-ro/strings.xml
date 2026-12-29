@@ -1295,7 +1295,7 @@ Te rugăm să continui să ne raportezi orice problemă, oricât de mică, prin 
     <string name="osm_castle">Castel</string>
     <string name="osm_aircraft">Aeronavă</string>
     <string name="osm_digester">Digestor de ape uzate</string>
-    <string name="osm_sally_port">Poartă de ieșire</string>
+    <string name="osm_sally_port">Poartă securizată</string>
     <string name="osm_aerodrome">Aerodrom</string>
     <string name="osm_shopping_mall">Centru comercial</string>
     <string name="osm_cinema">Cinema</string>
@@ -1331,7 +1331,7 @@ Te rugăm să continui să ne raportezi orice problemă, oricât de mică, prin 
     <string name="osm_customer_service">Serviciu clienți</string>
     <string name="osm_watering_place">Adăpătoare</string>
     <string name="osm_platform">Peron</string>
-    <string name="osm_horse_stile">Trecere pentru cai</string>
+    <string name="osm_horse_stile">Pârleaz pentru cai</string>
     <string name="osm_bureau_de_change">Casă de schimb valutar</string>
     <string name="osm_stairs">Scări</string>
     <string name="osm_bicycle_rental">Închirieri biciclete</string>

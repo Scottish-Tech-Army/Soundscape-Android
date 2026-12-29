@@ -3,7 +3,7 @@
     <string name="osm_generic_object">Opći objekt</string>
     <string name="osm_signal">Željeznički signal</string>
     <string name="osm_rock">Stijena</string>
-    <string name="osm_kiln">Peć za pečenje</string>
+    <string name="osm_kiln">Peć za opeku i vapno</string>
     <string name="osm_crane">Dizalica</string>
     <string name="osm_rune_stone">Runski kamen</string>
     <string name="osm_milestone">Miljokaz</string>
@@ -39,7 +39,7 @@
     <string name="osm_static_caravan">Stacionirana kamp-kućica</string>
     <string name="osm_bollard">Stupić</string>
     <string name="osm_block">Betonski blok</string>
-    <string name="osm_waste_disposal">Odlagalište otpada</string>
+    <string name="osm_waste_disposal">Kontejneri za otpad</string>
     <string name="osm_photo_booth">Fotokabina</string>
     <string name="osm_bbq">Roštilj</string>
     <string name="osm_shop">Trgovina</string>
@@ -115,7 +115,7 @@
     <string name="osm_dry_cleaning">Kemijska čistionica</string>
     <string name="osm_copyshop">Kopirnica</string>
     <string name="osm_chalet">Planinska kućica</string>
-    <string name="osm_apartment">Stan</string>
+    <string name="osm_apartment">Apartman</string>
     <string name="osm_water_ski">Skijanje na vodi</string>
     <string name="osm_water_polo">Vaterpolo</string>
     <string name="osm_table_soccer">Stolni nogomet</string>
@@ -638,13 +638,13 @@
     <string name="osm_water_point">Javna pipa za vodu</string>
     <string name="osm_subway_entrance">Ulaz u metro stanicu</string>
     <string name="osm_cave_entrance">Ulaz u špilju</string>
-    <string name="osm_swing_gate">Vrata na otvaranje</string>
+    <string name="osm_swing_gate">Zakretna rampa</string>
     <string name="osm_stile">Prijelaz preko ograde</string>
     <string name="osm_car_sharing">Mjesto za dijeljenje automobila</string>
     <string name="osm_customer_service">Korisnička služba</string>
     <string name="osm_watering_place">Pojilište</string>
     <string name="osm_platform">Peron</string>
-    <string name="osm_horse_stile">Prijelaz za konje</string>
+    <string name="osm_horse_stile">Niska prepreka na stazi za konje</string>
     <string name="osm_bureau_de_change">Mjenjačnica</string>
     <string name="osm_stairs">Stube</string>
     <string name="osm_bicycle_rental">Najam bicikala</string>

@@ -891,7 +891,7 @@ Continua a segnalarci eventuali problemi, per quanto piccoli, tramite «Contatta
     <string name="osm_childcare">Asilo nido</string>
     <string name="osm_sports_hall">Palazzetto dello sport</string>
     <string name="osm_prep_school">Centro di ripetizioni</string>
-    <string name="osm_public_bath">Bagno pubblico</string>
+    <string name="osm_public_bath">Terme pubbliche</string>
     <string name="osm_fashion_accessories">Negozio di accessori moda</string>
     <string name="osm_mine">Miniera</string>
     <string name="osm_pet_grooming">Toelettatura per animali</string>
@@ -914,7 +914,7 @@ Continua a segnalarci eventuali problemi, per quanto piccoli, tramite «Contatta
     <string name="osm_indoor_play">Area giochi al coperto</string>
     <string name="osm_escape_game">Escape room</string>
     <string name="osm_resort">Villaggio turistico</string>
-    <string name="osm_folly">Folly</string>
+    <string name="osm_folly">Edificio ornamentale</string>
     <string name="osm_agrarian">Consorzio agrario</string>
     <string name="osm_hairdresser_supply">Forniture per parrucchieri</string>
     <string name="osm_doors">Negozio di porte</string>
@@ -964,7 +964,7 @@ Continua a segnalarci eventuali problemi, per quanto piccoli, tramite «Contatta
     <string name="osm_carpet_layer">Posatore di moquette</string>
     <string name="osm_beekeeper">Apicoltore</string>
     <string name="osm_public">Struttura pubblica</string>
-    <string name="osm_dormitory">Dormitorio</string>
+    <string name="osm_dormitory">Residenza per studenti</string>
     <string name="osm_apartments">Appartamenti</string>
     <string name="osm_internet_cafe">Internet café</string>
     <string name="osm_shoe_shop">Negozio di scarpe</string>
@@ -1000,7 +1000,7 @@ Continua a segnalarci eventuali problemi, per quanto piccoli, tramite «Contatta
     <string name="osm_vacant">Locale sfitto</string>
     <string name="osm_lottery">Rivendita lotterie</string>
     <string name="osm_trophy">Negozio di trofei</string>
-    <string name="osm_music">Negozio di musica e strumenti</string>
+    <string name="osm_music">Negozio di dischi</string>
     <string name="osm_games">Negozio di giochi</string>
     <string name="osm_tyres">Gommista</string>
     <string name="osm_sports">Negozio di articoli sportivi</string>
@@ -1189,7 +1189,7 @@ Continua a segnalarci eventuali problemi, per quanto piccoli, tramite «Contatta
     <string name="osm_chapel">Cappella</string>
     <string name="osm_cathedral">Cattedrale</string>
     <string name="osm_train_terminal">Terminal ferroviario</string>
-    <string name="osm_college">Istituto universitario</string>
+    <string name="osm_college">Istituto di formazione post-diploma</string>
     <string name="osm_arts_centre">Centro delle arti</string>
     <string name="osm_ranger_station">Stazione dei guardiaparco</string>
     <string name="osm_hospital">Ospedale</string>
@@ -1295,7 +1295,7 @@ Continua a segnalarci eventuali problemi, per quanto piccoli, tramite «Contatta
     <string name="osm_customer_service">Servizio clienti</string>
     <string name="osm_watering_place">Abbeveratoio</string>
     <string name="osm_platform">Banchina</string>
-    <string name="osm_horse_stile">Passaggio per cavalli</string>
+    <string name="osm_horse_stile">Barriera scavalcabile dai cavalli</string>
     <string name="osm_bureau_de_change">Ufficio cambio</string>
     <string name="osm_stairs">Scale</string>
     <string name="osm_bicycle_rental">Noleggio biciclette</string>

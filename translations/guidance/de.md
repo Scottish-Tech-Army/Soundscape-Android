@@ -157,3 +157,6 @@ Also changed: `menu_manage_locale` «Sprache und Region», `voice_engine` «Text
 - `osm_signal` «Signal» → «Eisenbahnsignal»
 - `osm_energy` «Energieversorger» → «Geschäft für Energietechnik»
 - `osm_beach_resort` «Strandresort» → «Strandbad»
+
+**2026-12-29 — serious faults from the review against the corrected English comments, no speaker involved.** All `unconfirmed`.
+- `osm_apartment` «Wohnung» → «Ferienwohnung». «Wohnung» is an ordinary home; this is a flat that holidaymakers rent.

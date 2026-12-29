@@ -473,3 +473,10 @@ Left for a speaker: `street_description_until` «a 50 metros hasta …»; would 
 - `osm_signal` «Señal» → «Señal ferroviaria»
 - `osm_energy` «Empresa energética» → «Tienda de equipos de energía»
 - `osm_beach_resort` «Resort de playa» → «Playa con servicios»
+
+**2026-12-29 — serious faults from the review against the corrected English comments, no speaker involved.** All `unconfirmed`.
+- `osm_covered_pavilion` «Pabellón cubierto» → «Zona cubierta». «Pabellón cubierto» is heard as an indoor sports hall, which the comment rules out; this is an open-sided roof.
+- `osm_educational_institution` «Centro educativo» → «Oficina de institución educativa». «Centro educativo» is the usual term for a school, which the comment rules out; this is an office.
+- `osm_sailmaker` «Fabricante de velas» → «Fabricante de velas para barcos». «Fabricante de velas» is most naturally heard as a candle maker.
+- `osm_studio` «Estudio» → «Estudio de grabación». «Estudio» alone is commonly a small flat, which the comment rules out.
+- `osm_horse_stile` «Paso para caballos» → «Barrera baja con paso para caballos». «Paso para caballos» sounds like a horse crossing, which the comment rules out, and hides a low barrier to step over.

@@ -137,3 +137,8 @@ Left for a speaker: `osm_dock` «Δεξαμενή» is also a tank («Προβλ
 - `osm_signal` «Σηματοδότης» → «Σιδηροδρομικός σηματοδότης»
 - `osm_energy` «Εταιρεία ενέργειας» → «Κατάστημα ενεργειακών συστημάτων»
 - `osm_beach_resort` «Παραθαλάσσιο θέρετρο» → «Οργανωμένη παραλία»
+
+**2026-12-29 — serious faults from the review against the corrected English comments, no speaker involved.** All `unconfirmed`.
+- `stationary_on_way` «Χωρίς κίνηση στην %1$s» → «Στέκεστε στην %1$s». «Χωρίς κίνηση» is the everyday phrase for "no traffic", so it describes the road, not the user standing still.
+- `osm_covered_pavilion` «Σκεπαστό περίπτερο» → «Σκεπαστός χώρος». «Περίπτερο» is heard as a street kiosk that sells things; this is only a roof on posts.
+- `osm_games` «Κατάστημα επιτραπέζιων και βιντεοπαιχνιδιών» → «Κατάστημα επιτραπέζιων παιχνιδιών». Adds video games, which the comment rules out and which have their own name.

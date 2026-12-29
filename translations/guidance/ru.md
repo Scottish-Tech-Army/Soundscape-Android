@@ -162,3 +162,7 @@ Held for a speaker, because the wording is Yurt Page's: `directions_traveling_*`
 - `osm_signal` «Сигнальное устройство» → «Железнодорожный сигнал»
 - `osm_energy` «Энергетическая компания» → «Магазин энергетического оборудования»
 - `osm_beach_resort` «Пляжный курорт» → «Оборудованный пляж»
+
+**2026-12-29 — serious faults from the review against the corrected English comments, no speaker involved.** All `unconfirmed`.
+- `osm_art` «Художественный магазин» → «Магазин произведений искусства». «Художественный магазин» is understood as a shop for artists' materials, not one that sells works of art.
+- `osm_marina` «Марина» → «Яхтенная стоянка». Heard alone, «Марина» is a woman's first name; few listeners would take it as a yacht harbour.
