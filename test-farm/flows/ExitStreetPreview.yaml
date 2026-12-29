@@ -1,0 +1,20 @@
+appId: org.scottishtecharmy.soundscape
+# Leaves Street Preview if it's on. Releases before the streetPreviewExit
+# testTag are matched by the button's English label, which only works while the
+# app is in English; the monkey can change that. Once every release in apks/ has
+# the tag, the fallback can go.
+---
+- runFlow:
+    when:
+      visible:
+        id: streetPreviewExit
+    commands:
+      - tapOn:
+          id: streetPreviewExit
+- runFlow:
+    when:
+      visible:
+        text: "Exit location simulation"
+    commands:
+      - tapOn:
+          text: "Exit location simulation"

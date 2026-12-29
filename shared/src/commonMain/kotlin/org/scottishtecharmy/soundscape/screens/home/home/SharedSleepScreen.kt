@@ -298,13 +298,13 @@ fun WakeButtons(
                     SleepScreenState.Sleeping -> 0.5f
                     is SleepScreenState.Snoozing -> 1.0f
                 }
-            )
+            ).testTag("sleepWakeUpNow"),
         )
         if (sleepScreenState is SleepScreenState.Sleeping) {
             WakeButton(
                 text = stringResource(Res.string.sleep_wake_on_leave),
                 onClick = wakeOnLeaveOnClick,
-                modifier = Modifier,
+                modifier = Modifier.testTag("sleepWakeOnLeave"),
             )
         }
     }
@@ -319,8 +319,7 @@ fun WakeButton(
     Button(
         onClick = onClick,
         modifier = modifier
-            .height(spacing.targetSize * 4)
-            .testTag("sleepWakeUpNow"),
+            .height(spacing.targetSize * 4),
         shape = RoundedCornerShape(spacing.tiny),
         colors = if (!LocalInspectionMode.current) currentAppButtonColors else ButtonDefaults.buttonColors(),
     ) {

@@ -43,6 +43,7 @@ import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import org.jetbrains.compose.resources.stringResource
+import org.scottishtecharmy.soundscape.platform.testTagsAsResourceId
 import org.scottishtecharmy.soundscape.resources.Res
 import org.scottishtecharmy.soundscape.resources.no_language_selected
 import org.scottishtecharmy.soundscape.resources.offline_maps_free_space
@@ -151,6 +152,8 @@ fun StorageDropDownMenu(
             expanded = expanded,
             onDismissRequest = { expanded = false },
             modifier = Modifier
+                // A popup is its own window, outside the theme's testTagsAsResourceId.
+                .testTagsAsResourceId()
                 .background(MaterialTheme.colorScheme.surface)
                 .selectableGroup()
                 .heightIn(

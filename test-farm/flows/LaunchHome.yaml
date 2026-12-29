@@ -26,15 +26,8 @@ appId: org.scottishtecharmy.soundscape
     text: "Close Release Notes"
     optional: true
 # The monkey can leave Street Preview ("Simulate Location") on. Its Home has no
-# search bar and Back doesn't leave it; its exit button has no testTag, so it's
-# found by its accessibility label.
-- runFlow:
-    when:
-      visible:
-        text: "Exit location simulation"
-    commands:
-      - tapOn:
-          text: "Exit location simulation"
+# search bar and Back doesn't leave it.
+- runFlow: ExitStreetPreview.yaml
 # The monkey can start the guided tutorial from the menu. Its instructions are
 # dialogs which only Continue closes (Back doesn't), and it's cancelled from the
 # menu it was started from, once back on Home.
@@ -78,13 +71,7 @@ appId: org.scottishtecharmy.soundscape
                 id: mainSearchBarBackButton
       # Backing out of another screen can land on Street Preview's Home, which
       # Back doesn't leave either.
-      - runFlow:
-          when:
-            visible:
-              text: "Exit location simulation"
-          commands:
-            - tapOn:
-                text: "Exit location simulation"
+      - runFlow: ExitStreetPreview.yaml
       # Closing the full screen map may already have reached Home.
       - runFlow:
           when:
@@ -117,33 +104,7 @@ appId: org.scottishtecharmy.soundscape
     when:
       true: ${output.tour}
     commands:
-      - tapOn:
-          id: topBarMenu
-      - scrollUntilVisible:
-          element:
-            id: menuAudioTutorial
-          direction: DOWN
-      # The item reads "Cancel guided tutorial" while the tour runs; it may
-      # already have finished, when tapping it would start a new one.
-      - runFlow:
-          when:
-            visible:
-              text: "Cancel guided tutorial"
-          commands:
-            - tapOn:
-                text: "Cancel guided tutorial"
-            - tapOn:
-                id: audioTourInstructionContinue
-      - runFlow:
-          when:
-            notVisible:
-              id: mainSearchBarCollapsed
-          commands:
-            - back
-      - runFlow:
-          file: ../../maestro/WaitForScreen.yaml
-          env:
-            screen: Home
+      - runFlow: CancelTourFromMenu.yaml
 # On a small screen (the Cubot's 480x854) Home scrolls, and stopping a beacon or
 # the monkey can leave it scrolled down with Places Nearby, Markers and Routes
 # off the top. The flows look for those without scrolling up, so scroll back to

@@ -149,6 +149,7 @@ fun AddWaypointsList(
                     },
                     modifier = Modifier
                         .talkbackHint(stringResource(folderItem.talkbackDescriptionResource))
+                        .testTag("addWaypointsFolder-$index")
                 )
             }
         } else {
@@ -162,6 +163,7 @@ fun AddWaypointsList(
                 locationDescription.process(localizedStrings, placesNearbyUiState.countryCode)
                 LocationItem(
                     item = locationDescription,
+                    modifier = Modifier.testTag("addWaypointsPlace-$index"),
                     decoration = LocationItemDecoration(
                         location = true,
                         details = EnabledFunction(
@@ -189,6 +191,7 @@ fun AddWaypointsList(
                                     stringResource(Res.string.search_use_current_location),
                                     location = currentLocation
                                 ),
+                                modifier = Modifier.testTag("addWaypointsCurrentLocation"),
                                 decoration = LocationItemDecoration(
                                     location = true,
                                     editRoute = EnabledFunction(false),

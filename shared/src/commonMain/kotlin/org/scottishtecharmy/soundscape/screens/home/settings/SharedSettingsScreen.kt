@@ -46,6 +46,7 @@ import me.zhanghai.compose.preference.rememberPreferenceState
 import me.zhanghai.compose.preference.sliderPreference
 import me.zhanghai.compose.preference.switchPreference
 import org.jetbrains.compose.resources.stringResource
+import org.scottishtecharmy.soundscape.platform.testTagsAsResourceId
 import org.scottishtecharmy.soundscape.screens.onboarding.audiobeacons.getBeaconResourceId
 import org.scottishtecharmy.soundscape.screens.onboarding.language.Language
 import org.scottishtecharmy.soundscape.screens.onboarding.language.LanguageDropDownList
@@ -195,6 +196,8 @@ fun SharedSettingsScreen(
     val showResetDialog = rememberSaveable { mutableStateOf(false) }
     if (showResetDialog.value && onResetSettings != null) {
         AlertDialog(
+            // A dialog is its own window, outside the theme's testTagsAsResourceId.
+            modifier = Modifier.testTagsAsResourceId(),
             onDismissRequest = { showResetDialog.value = false },
             title = { Text(stringResource(Res.string.settings_reset_dialog_title)) },
             text = { Text(stringResource(Res.string.settings_reset_dialog_message)) },
@@ -204,6 +207,7 @@ fun SharedSettingsScreen(
                         showResetDialog.value = false
                         onResetSettings()
                     },
+                    modifier = Modifier.testTag("settingsResetConfirm"),
                 ) {
                     Text(
                         text = stringResource(Res.string.ui_continue),
@@ -212,7 +216,10 @@ fun SharedSettingsScreen(
                 }
             },
             dismissButton = {
-                TextButton(onClick = { showResetDialog.value = false }) {
+                TextButton(
+                    onClick = { showResetDialog.value = false },
+                    modifier = Modifier.testTag("settingsResetCancel"),
+                ) {
                     Text(stringResource(Res.string.general_alert_cancel))
                 }
             },
@@ -345,13 +352,13 @@ fun SharedSettingsScreen(
                     CalloutVerbositySlider(
                         names = verbosityNames,
                         textColor = textColor,
-                        modifier = expandedSectionModifier,
+                        modifier = expandedSectionModifier.testTag("settingsCalloutVerbosity"),
                     )
                 }
                 switchPreference(
                     key = PreferenceKeys.STREETS_AND_JUNCTIONS,
                     defaultValue = PreferenceDefaults.STREETS_AND_JUNCTIONS,
-                    modifier = expandedSectionModifier,
+                    modifier = expandedSectionModifier.testTag("settingsStreetsAndJunctions"),
                     title = {
                         SettingDetails(
                             Res.string.callouts_streets_and_junctions,
@@ -366,13 +373,13 @@ fun SharedSettingsScreen(
                         names = placesDescriptions,
                         textColor = textColor,
                         enabled = allowCallouts,
-                        modifier = expandedSectionModifier,
+                        modifier = expandedSectionModifier.testTag("settingsPlacesToCallOut"),
                     )
                 }
                 switchPreference(
                     key = PreferenceKeys.DISTANCE_TO_BEACON,
                     defaultValue = PreferenceDefaults.DISTANCE_TO_BEACON,
-                    modifier = expandedSectionModifier,
+                    modifier = expandedSectionModifier.testTag("settingsDistanceToBeacon"),
                     // Not gated on the callout level: the beacon distance is the one automatic
                     // callout Silent leaves running - it belongs to a beacon the user set - so
                     // greying its switch out at Silent would leave no way to stop it.
@@ -403,7 +410,7 @@ fun SharedSettingsScreen(
                 switchPreference(
                     key = PreferenceKeys.POSITION_INCLUDES_HEADING_AND_DISTANCE,
                     defaultValue = PreferenceDefaults.POSITION_INCLUDES_HEADING_AND_DISTANCE,
-                    modifier = expandedSectionModifier,
+                    modifier = expandedSectionModifier.testTag("settingsPositionIncludesHeading"),
                     title = {
                         SettingDetails(
                             Res.string.callout_settings_position_text,
@@ -417,7 +424,7 @@ fun SharedSettingsScreen(
                     key = PreferenceKeys.DIRECTION_MODE,
                     defaultValue = PreferenceDefaults.DIRECTION_MODE,
                     values = directionModeValues,
-                    modifier = expandedSectionModifier,
+                    modifier = expandedSectionModifier.testTag("settingsDirectionMode"),
                     title = {
                         SettingTitle(Res.string.settings_direction_mode_text, textColor)
                     },
@@ -485,7 +492,7 @@ fun SharedSettingsScreen(
                     key = PreferenceKeys.SEARCH_LANGUAGE,
                     defaultValue = PreferenceDefaults.SEARCH_LANGUAGE,
                     values = searchLanguageValues,
-                    modifier = expandedSectionModifier,
+                    modifier = expandedSectionModifier.testTag("settingsSearchLanguage"),
                     title = { SettingTitle(Res.string.settings_search_results_language, textColor) },
                     item = { value, currentValue, onClick ->
                         ListPreferenceItem(
@@ -590,7 +597,7 @@ fun SharedSettingsScreen(
                         BeaconStylePreference(
                             beaconTypes = beaconTypes,
                             preferencesProvider = preferencesProvider,
-                            modifier = expandedSectionModifier,
+                            modifier = expandedSectionModifier.testTag("settingsBeaconStyle"),
                             textColor = textColor,
                             onPreviewStart = onBeaconPreviewStart,
                             onPreviewUpdate = onBeaconPreviewUpdate,
@@ -604,7 +611,7 @@ fun SharedSettingsScreen(
                 sliderPreference(
                     key = PreferenceKeys.SPEECH_RATE,
                     defaultValue = PreferenceDefaults.SPEECH_RATE,
-                    modifier = expandedSectionModifier,
+                    modifier = expandedSectionModifier.testTag("settingsSpeechRate"),
                     title = {
                         Text(
                             text = stringResource(Res.string.voice_settings_speaking_rate),
@@ -640,7 +647,7 @@ fun SharedSettingsScreen(
                     key = PreferenceKeys.MEASUREMENT_UNITS,
                     defaultValue = PreferenceDefaults.MEASUREMENT_UNITS,
                     values = unitsValues,
-                    modifier = expandedSectionModifier,
+                    modifier = expandedSectionModifier.testTag("settingsMeasurementUnits"),
                     title = { SettingTitle(Res.string.settings_section_units, textColor) },
                     item = { value, currentValue, onClick ->
                         ListPreferenceItem(
@@ -701,7 +708,7 @@ fun SharedSettingsScreen(
                     key = PreferenceKeys.MEDIA_CONTROLS_MODE,
                     defaultValue = PreferenceDefaults.MEDIA_CONTROLS_MODE,
                     values = defaultMediaControlsValues,
-                    modifier = expandedSectionModifier,
+                    modifier = expandedSectionModifier.testTag("settingsMediaControlsMode"),
                     title = { SettingTitle(Res.string.settings_section_media_controls, textColor) },
                     item = { value, currentValue, onClick ->
                         ListPreferenceItem(
@@ -745,7 +752,7 @@ fun SharedSettingsScreen(
                         key = PreferenceKeys.POI_RANK_STRATEGY,
                         defaultValue = PreferenceDefaults.POI_RANK_STRATEGY,
                         values = PoiRankStrategy.keys,
-                        modifier = expandedSectionModifier,
+                        modifier = expandedSectionModifier.testTag("settingsPoiRankStrategy"),
                         title = {
                             Text(text = "Nearby POI ranking", color = textColor)
                         },
@@ -771,7 +778,7 @@ fun SharedSettingsScreen(
                 switchPreference(
                     key = PreferenceKeys.RECORD_TRAVEL,
                     defaultValue = PreferenceDefaults.RECORD_TRAVEL,
-                    modifier = expandedSectionModifier,
+                    modifier = expandedSectionModifier.testTag("settingsRecordTravel"),
                     title = {
                         SettingDetails(
                             Res.string.settings_travel_recording,
@@ -817,7 +824,8 @@ fun SharedSettingsScreen(
                                 modifier = Modifier
                                     .fillMaxWidth()
                                     .background(MaterialTheme.colorScheme.surface)
-                                    .mediumPadding(),
+                                    .mediumPadding()
+                                    .testTag("settingsAdvancedMarkersAndRoutes"),
                                 shape = RoundedCornerShape(spacing.extraSmall),
                                 text = stringResource(Res.string.menu_advanced_markers_and_routes),
                                 textStyle = MaterialTheme.typography.bodyLarge,
@@ -837,7 +845,8 @@ fun SharedSettingsScreen(
                                 modifier = Modifier
                                     .fillMaxWidth()
                                     .smallPadding()
-                                    .talkbackHint(stringResource(Res.string.settings_reset_button_hint)),
+                                    .talkbackHint(stringResource(Res.string.settings_reset_button_hint))
+                                    .testTag("settingsReset"),
                                 buttonColor = MaterialTheme.colorScheme.errorContainer,
                                 contentColor = MaterialTheme.colorScheme.onErrorContainer,
                                 shape = RoundedCornerShape(spacing.small),
@@ -979,6 +988,8 @@ private fun BeaconStylePreference(
         }
 
         AlertDialog(
+            // A dialog is its own window, outside the theme's testTagsAsResourceId.
+            modifier = Modifier.testTagsAsResourceId(),
             onDismissRequest = {
                 onPreviewStop?.invoke(false, null)
                 showDialog = false
@@ -1010,19 +1021,25 @@ private fun BeaconStylePreference(
                 }
             },
             confirmButton = {
-                TextButton(onClick = {
-                    preferencesProvider?.putString(PreferenceKeys.BEACON_TYPE, selectedInDialog)
-                    onPreviewStop?.invoke(true, selectedInDialog)
-                    showDialog = false
-                }) {
+                TextButton(
+                    onClick = {
+                        preferencesProvider?.putString(PreferenceKeys.BEACON_TYPE, selectedInDialog)
+                        onPreviewStop?.invoke(true, selectedInDialog)
+                        showDialog = false
+                    },
+                    modifier = Modifier.testTag("settingsBeaconStyleConfirm"),
+                ) {
                     Text(stringResource(Res.string.ui_continue))
                 }
             },
             dismissButton = {
-                TextButton(onClick = {
-                    onPreviewStop?.invoke(false, null)
-                    showDialog = false
-                }) {
+                TextButton(
+                    onClick = {
+                        onPreviewStop?.invoke(false, null)
+                        showDialog = false
+                    },
+                    modifier = Modifier.testTag("settingsBeaconStyleCancel"),
+                ) {
                     Text(stringResource(Res.string.general_alert_cancel))
                 }
             },
@@ -1093,7 +1110,7 @@ private fun CalloutVerbositySlider(
                             val level = CalloutVerbosity.entries[position.levelIndex()]
                             if (level.preferenceValue != stored) stored = level.preferenceValue
                         },
-                        modifier = Modifier.weight(1f).semantics {
+                        modifier = Modifier.weight(1f).testTag("settingsCalloutVerbositySlider").semantics {
                             contentDescription = title
                             stateDescription = names[index]
                         },
@@ -1189,6 +1206,8 @@ private fun PlacesToCallOutPreference(
 
     if (showDialog) {
         AlertDialog(
+            // A dialog is its own window, outside the theme's testTagsAsResourceId.
+            modifier = Modifier.testTagsAsResourceId(),
             onDismissRequest = { showDialog = false },
             title = {
                 Text(
@@ -1204,6 +1223,7 @@ private fun PlacesToCallOutPreference(
                         MultiSelectPreferenceItem(
                             description = names[index],
                             checked = ticked,
+                            testTag = "settingsOption-${kind.preferenceValue}",
                             onToggle = {
                                 chosenInDialog = if (ticked) {
                                     (chosenInDialog - kind).normalized()
@@ -1216,15 +1236,21 @@ private fun PlacesToCallOutPreference(
                 }
             },
             confirmButton = {
-                TextButton(onClick = {
-                    stored = chosenInDialog.toPreference()
-                    showDialog = false
-                }) {
+                TextButton(
+                    onClick = {
+                        stored = chosenInDialog.toPreference()
+                        showDialog = false
+                    },
+                    modifier = Modifier.testTag("settingsPlacesToCallOutConfirm"),
+                ) {
                     Text(stringResource(Res.string.ui_continue))
                 }
             },
             dismissButton = {
-                TextButton(onClick = { showDialog = false }) {
+                TextButton(
+                    onClick = { showDialog = false },
+                    modifier = Modifier.testTag("settingsPlacesToCallOutCancel"),
+                ) {
                     Text(stringResource(Res.string.general_alert_cancel))
                 }
             },

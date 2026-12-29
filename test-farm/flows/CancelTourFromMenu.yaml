@@ -1,0 +1,49 @@
+appId: org.scottishtecharmy.soundscape
+# From Home, opens the menu and cancels the guided tutorial if it's running,
+# then goes back to Home. The menu item is menuAudioTutorialCancel while the
+# tutorial runs and menuAudioTutorial otherwise, when tapping it would start a
+# new one. Releases before menuAudioTutorialCancel are matched by the English
+# label, which only works while the app is in English. Once every release in
+# apks/ has the tag, the fallback can go.
+---
+- tapOn:
+    id: topBarMenu
+- scrollUntilVisible:
+    element:
+      id: "menuAudioTutorial(Cancel)?"
+    direction: DOWN
+- evalScript: ${output.cancelled = false}
+- runFlow:
+    when:
+      visible:
+        id: menuAudioTutorialCancel
+    commands:
+      - evalScript: ${output.cancelled = true}
+      - tapOn:
+          id: menuAudioTutorialCancel
+- runFlow:
+    when:
+      true: ${!output.cancelled}
+      visible:
+        text: "Cancel guided tutorial"
+    commands:
+      - evalScript: ${output.cancelled = true}
+      - tapOn:
+          text: "Cancel guided tutorial"
+# Cancelling closes the menu and shows one last instruction.
+- runFlow:
+    when:
+      true: ${output.cancelled}
+    commands:
+      - tapOn:
+          id: audioTourInstructionContinue
+- runFlow:
+    when:
+      notVisible:
+        id: mainSearchBarCollapsed
+    commands:
+      - back
+- runFlow:
+    file: ../../maestro/WaitForScreen.yaml
+    env:
+      screen: Home

@@ -58,7 +58,9 @@ fun SharedHomeTopAppBar(
                 IconButton(
                     enabled = true,
                     onClick = { streetPreviewFunctions.exit() },
-                    modifier = Modifier.talkbackHint(stringResource(Res.string.street_preview_exit)),
+                    modifier = Modifier
+                        .talkbackHint(stringResource(Res.string.street_preview_exit))
+                        .testTag("streetPreviewExit"),
                 ) {
                     Icon(
                         Icons.AutoMirrored.Rounded.ExitToApp,
