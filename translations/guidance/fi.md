@@ -219,3 +219,5 @@ Not changed: the comma in «Herää kun poistut» (see 2026-12-07).
 - `relative_clock_hour_1` (and 11 like it): «1» → «yhdessä». Heard as: a time of day: "Postbox, 10 metres, six o'clock", for example the collection time.
 - `osm_lawyer`: «Asianajaja» → «Asianajotoimisto». Heard as: a lawyer (the person) is 20 metres away.
 - `confect_name_joins`: «%1$s, joka yhdistää tiet %2$s ja %3$s» → «%1$s kohteiden %2$s ja %3$s välillä». Heard as: on the road "Road", which connects the roads "Parking area" and Station Road.
+
+**2026-12-29 — unnamed ways after "On…" (FI-G2, in code).** «Tiellä Tie kohteiden…» said "on the road Road", and the rule could inflect the destination («Polku kohteeseen Kauppatie») instead of the way. The way itself now takes the ending: «Tiellä kohteiden…», «Polulla kohteeseen Kauppatie». Unknown names keep the label. No speaker has checked it.

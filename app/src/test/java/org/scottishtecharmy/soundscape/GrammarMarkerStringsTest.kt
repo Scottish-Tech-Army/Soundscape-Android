@@ -85,7 +85,7 @@ class GrammarMarkerStringsTest {
 
     @Test
     fun everyUnnamedWayIsDeclined() {
-        for (language in listOf("et", "sl", "sr", "ta")) {
+        for (language in listOf("et", "fi", "sl", "sr", "ta")) {
             val strings = strings(language)
             val templates = listOf("directions_on_road", "stationary_on_way")
             for (way in ways) {
@@ -102,6 +102,7 @@ class GrammarMarkerStringsTest {
                             "sl" -> "a $name"
                             "sr" -> "а $name"
                             "ta" -> "$name இல்"
+                            "fi" -> "llä $name"
                             else -> "eel $name"
                         }
                         assertEquals("$language $way: $spoken", false, spoken.contains(wrong))
@@ -131,9 +132,9 @@ class GrammarMarkerStringsTest {
 
     @Test
     fun noMarkerIsLeftToBeReadAloud() {
-        for (language in articles.keys + listOf("ca", "fr", "fr-rCA", "es", "it", "pt", "pt-rBR", "et", "sl", "sr", "ta")) {
+        for (language in articles.keys + listOf("ca", "fr", "fr-rCA", "es", "it", "pt", "pt-rBR", "et", "fi", "sl", "sr", "ta")) {
             for ((key, template) in strings(language)) {
-                if (!template.contains(Regex("\\{((fr|es|it|pt|ca|sv|da|nb|nl|el|ta):|(sl|sr)-|kuni |[Tt]eel |[Tt]änaval )"))) continue
+                if (!template.contains(Regex("\\{((fr|es|it|pt|ca|sv|da|nb|nl|el|ta):|(sl|sr)-|kuni |[Tt]eel |[Tt]änaval |[Tt]iellä |[Kk]adulla )"))) continue
                 val spoken = resolveGrammarMarkers(fill(template, "Aa", "Bb", "Cc", "Dd"))
                 assertEquals("$language $key: $spoken", false, spoken.contains('{') || spoken.contains('}'))
             }

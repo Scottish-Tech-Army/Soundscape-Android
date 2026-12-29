@@ -406,6 +406,23 @@ class GrammarMarkersTest {
     }
 
     @Test
+    fun finnishDescribedWayTakesTheEndingItself() {
+        assertEquals("Tiellä kohteiden Pysäköintialue ja Station Road välillä",
+            fi("{Tiellä Tie kohteiden Pysäköintialue ja Station Road välillä}"))
+        assertEquals("Polulla kohteeseen Kauppatie", fi("{Kadulla Polku kohteeseen Kauppatie}"))
+        assertEquals("Olet paikallasi polulla, umpikuja, Portaat reitillä",
+            fi("Olet paikallasi {tiellä Polku, umpikuja, Portaat reitillä}"))
+        assertEquals("Jalkakäytävällä tien Mannerheimintie vieressä",
+            fi("{Tiellä Jalkakäytävä tien Mannerheimintie vieressä}"))
+        assertEquals("Hämeentiellä lukitulle portille", fi("{Tiellä Hämeentie lukitulle portille}"))
+        assertEquals("Tiellä M80, umpikuja", fi("{Tiellä M80, umpikuja}"))
+        assertEquals("Ohjatulla bussiväylällä", fi("{Tiellä Ohjattu bussiväylä}"))
+        assertEquals("Raitiotiellä ja lähellä", fi("{Tiellä raitiotie} ja lähellä"))
+        // A comma can be part of a name
+        assertEquals("Tiellä Glasgow, Barrhead and Kilmarnock Line", fi("{Tiellä Glasgow, Barrhead and Kilmarnock Line}"))
+    }
+
+    @Test
     fun finnishMarkerLeavesOtherBracesAlone() {
         assertEquals("{Jotain muuta}", fi("{Jotain muuta}"))
     }
