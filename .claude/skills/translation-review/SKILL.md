@@ -1,6 +1,6 @@
 ---
 name: translation-review
-description: Review Soundscape-Android's already-translated strings (the repo's shared/composeResources values-*/strings.xml) for a given language, checking they make sense against the English source, preserve placeholders/formatting, and match project terminology. Reports findings in-session; can apply confident fixes to the files and commit them, but ONLY in a separate step the user explicitly asks for by name in their own message — the review itself never edits anything. Use when the user asks to review, check, audit, or proofread existing translations for a language, as opposed to translating untranslated strings (that's [[translate]]).
+description: Review Soundscape-Android's already-translated strings (the repo's shared/composeResources values-*/strings.xml) for a given language, checking they make sense against the English source, preserve placeholders/formatting, and match project terminology. Reports findings in-session; can apply confident fixes to the files and commit them, but ONLY in a separate step the user explicitly asks for by name in their own message — the review itself never edits anything. Also has a changed-strings mode, which reviews only the strings whose English or comment changed since a commit, in any number of languages. Use when the user asks to review, check, audit, or proofread existing translations for a language, or to re-check translations after English strings or comments were changed, as opposed to translating untranslated strings (that's [[translate]]).
 ---
 
 # Translation review
@@ -23,6 +23,9 @@ codes are the ones `translations/guidance/` uses (e.g. `de`, `fr_CA`, `zh_Hans`,
 review rather than guessing — reviewing every language in one pass is a lot
 of output for the user to sift through, so don't default to "all" the way
 `translate` does with untranslated strings.
+
+With `--since <commit>`, review only what changed: follow "Changed strings only"
+below instead of the Procedure. No language then means all of them.
 
 ## Procedure
 
@@ -170,6 +173,74 @@ Only after every worker reports back do you concatenate their output files
 yourself into the final `<code>-findings.json` for the summary and for the
 "Applying fixes" step below.
 
+## Changed strings only (`--since <commit>`)
+
+A clearer English text or comment often shows that existing translations are
+wrong, and nothing else brings that up: a changed comment doesn't make a
+string stale. Prefer this to reviewing everything again when a new model comes
+out. It is read-only too.
+
+1. **See what changed**, and read the English before any translation:
+   ```
+   python3 .claude/skills/translation-review/scripts/changed_strings.py list --since <commit>
+   ```
+   If an English text or comment is itself vague or wrong, stop and tell the
+   user. Every language would be judged against it.
+
+2. **Make the sheets**, in a new directory `<out>` in the session's scratchpad.
+   `--lang` limits the languages. `--keys` picks strings by name instead:
+   ```
+   python3 scripts/compare-id-translations.py --out-dir <out>/id
+   python3 .claude/skills/translation-review/scripts/changed_strings.py make --since <commit> --out <out>
+   ```
+   Stale and untranslated strings are left out, and counted. They are
+   [[translate]]'s job.
+
+3. **Review each language.** Read `translations/guidance/_common.md`,
+   `translations/guidance/<code>.md`, and every `<out>/<code>/part*.txt`. Judge
+   the `NOW` text against the English and its comment, by the criteria in step
+   2c above. Use `<out>/<code>/other-names.txt`, the map names that aren't
+   being reviewed, so as not to suggest a name that something else has. Write
+   `<out>/<code>/findings.json`, even if it is `[]`: a list of
+   `{context, suggested, severity, category, reason}`.
+   - `severity` is `high` if a listener would be told the wrong thing,
+     `medium` if they would be unsure, and `low` for style.
+   - `DECIDED` means that a recorded decision mentions the string. Read that
+     section first. It outranks your opinion and the new comment.
+   - `PERSON` means that a named translator chose the text. Doubts about it
+     are questions for a speaker, not fixes.
+   - `iD` is evidence, not the answer.
+   - If the fault comes from the English, start `reason` with `ENGLISH:`.
+
+   For a few strings or languages, do this yourself. For many, use one fresh
+   `general-purpose` agent per language, never `fork`, at most 8 at a time.
+   Put the rules of this step in the prompt with real paths, and say that its
+   `findings.json` is the only file it may write, and that it must not read
+   other languages, use git, go online or start agents. Tell the user how many
+   agents that is before starting them, unless they have already agreed.
+
+4. **Collect:**
+   ```
+   python3 .claude/skills/translation-review/scripts/changed_strings.py collect --out <out>
+   ```
+   Resolve every `CHECK` line. It means that a suggestion would break a
+   placeholder, use a straight quote, or give two map features one name, or
+   that the string has changed since. Languages with no findings file were not
+   reviewed: say so.
+
+5. **Trace faults back to the English.** The strings found wrong in many
+   languages come next in the output. Read the English for each. If it is
+   vague or wrong, propose the English fix first, because translating around
+   it would leave the fault for the next language. After an English fix, make
+   new sheets for those strings with `--keys`.
+
+6. **Report** as in step 3 of the Procedure, with the English faults first,
+   and the strings under "ask, don't apply" as questions for speakers.
+
+To apply fixes, follow the next section, with `<out>/<code>-findings.json` as
+the findings file. Leave out everything listed under "ask, don't apply" unless
+the user, having been told who confirmed it, says to change it.
+
 ## Applying fixes (separate step — only on the user's own explicit request)
 
 This step changes the shipped translation files and commits, so treat it as a
@@ -219,8 +290,14 @@ sent in this turn, naming what to apply — e.g. "apply the French fixes",
    python3 .claude/skills/translate/scripts/strings_sync.py apply --lang <code> --file /tmp/translation-review/<code>-apply.json --revise
    ```
    `--revise` allows keys that aren't pending, which review fixes never are. It
-   validates first and writes nothing if anything fails. Check `git diff`, then commit
-   on main, naming the language and what kind of fixes they were. Don't push.
+   validates first and writes nothing if anything fails. Check `git diff`. If any changed
+   string is spoken, replay the callouts, and read them:
+   ```
+   python3 scripts/render-callouts.py --run --lang <qualifiers>
+   python3 scripts/render-callouts.py --problems --lang <qualifiers>
+   ```
+   `--problems` and `--string` only read the last replay, so without `--run` they
+   pass on the old text. Then run `scripts/check-translations.py`, and commit on main, naming the language and what kind of fixes they were. Don't push.
 
 6. Report back: how many were applied, the commit, and the full list of still-skipped
    findings (context, reason) so the user knows what still needs a human look.
