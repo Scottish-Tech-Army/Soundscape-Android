@@ -194,3 +194,6 @@ Left for a speaker: `relative_left_right_direction_ahead` and its left and right
 - `osm_stand_builder` «Allestitore di stand» → «Allestitore di stand fieristici»
 - `osm_ses_station` «Stazione dei servizi di emergenza» → «Postazione della protezione civile»
 - `osm_public` «Struttura pubblica» → «Edificio pubblico»
+
+**2026-12-29 — two more vague English map names, no speaker involved.** `osm_nuclear_explosion_site` is now "Nuclear Test Site" (a weapon was tested there, it is not an accident) and `osm_apartments` "Apartment Building" (one building, not flats to rent). All `unconfirmed`.
+- `osm_apartments` «Appartamenti» → «Condominio»

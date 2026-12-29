@@ -210,3 +210,6 @@ Not changed: «preko» in the `_via` strings has the wrong case with the app's o
 - `osm_stand_builder` «Izrada štandova» → «Izrada sajamskih štandova»
 - `osm_ses_station` «Postaja hitne službe» → «Postaja civilne zaštite»
 - `osm_public` «Javni objekt» → «Javna zgrada»
+
+**2026-12-29 — two more vague English map names, no speaker involved.** `osm_nuclear_explosion_site` is now "Nuclear Test Site" (a weapon was tested there, it is not an accident) and `osm_apartments` "Apartment Building" (one building, not flats to rent). All `unconfirmed`.
+- `osm_nuclear_explosion_site` «Mjesto nuklearne eksplozije» → «Mjesto nuklearnog pokusa»

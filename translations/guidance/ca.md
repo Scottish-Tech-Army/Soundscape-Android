@@ -162,3 +162,6 @@ Left for a speaker:
 - `osm_stand_builder` «Constructor d'estands» → «Constructor d'estands per a fires»
 - `osm_ses_station` «Estació de serveis d'emergència» → «Base de protecció civil»
 - `osm_public` «Equipament públic» → «Edifici públic»
+
+**2026-12-29 — two more vague English map names, no speaker involved.** `osm_nuclear_explosion_site` is now "Nuclear Test Site" (a weapon was tested there, it is not an accident) and `osm_apartments` "Apartment Building" (one building, not flats to rent). All `unconfirmed`.
+- `osm_nuclear_explosion_site` «Lloc d'explosió nuclear» → «Lloc de proves nuclears»

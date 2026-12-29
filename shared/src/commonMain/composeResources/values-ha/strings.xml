@@ -488,7 +488,7 @@
     <string name="osm_beekeeper">Mai Kiwon Ƙudan Zuma</string>
     <string name="osm_public">Ginin Jama'a</string>
     <string name="osm_dormitory">Ɗakin Kwana na Ɗalibai</string>
-    <string name="osm_apartments">Gidajen Haya</string>
+    <string name="osm_apartments">Ginin Rukunin Gidaje</string>
     <string name="osm_internet_cafe">Kafen Intanet</string>
     <string name="osm_shoe_shop">Shagon Takalma</string>
     <string name="osm_generic_shop">Shago</string>
@@ -1329,7 +1329,7 @@ Da fatan za a ci gaba da ba da rahoton duk wata matsala, ko da ƙarama ce, ta ha
     <string name="osm_jersey_barrier">Shingen Kankare</string>
     <string name="osm_construction_site">Wurin Gini</string>
     <string name="osm_ridge">Tudu</string>
-    <string name="osm_nuclear_explosion_site">Wurin Fashewar Nukiliya</string>
+    <string name="osm_nuclear_explosion_site">Wurin Gwajin Nukiliya</string>
     <string name="osm_dyke">Katangar Ruwa</string>
     <string name="osm_sump_buster">Shamakin Hana Motoci Marasa Tsayi</string>
     <string name="osm_rope">Igiya</string>

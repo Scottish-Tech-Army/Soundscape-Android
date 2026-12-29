@@ -344,7 +344,7 @@
     <string name="osm_office_building">Bürogebäude</string>
     <string name="osm_school_building">Schulgebäude</string>
     <string name="osm_covered_pavilion">Überdachung</string>
-    <string name="osm_convenience_store">Convenience-Shop</string>
+    <string name="osm_convenience_store">Minimarkt</string>
     <string name="osm_building_entrance">Gebäudeeingang</string>
     <string name="osm_assembly_point">Sammelpunkt</string>
     <string name="osm_cycle_barrier">Umlaufsperre</string>
@@ -658,7 +658,7 @@ Bitte melden Sie weiterhin alle Probleme, egal wie klein, über „Support konta
     <string name="osm_kiln">Brennofen</string>
     <string name="osm_crane">Kran</string>
     <string name="osm_rune_stone">Runenstein</string>
-    <string name="osm_milestone">Meilenstein</string>
+    <string name="osm_milestone">Kilometerstein</string>
     <string name="osm_lifeguard_platform">Rettungsschwimmer-Plattform</string>
     <string name="osm_water_tank">Wassertank</string>
     <string name="osm_sty">Schweinestall</string>
@@ -683,7 +683,7 @@ Bitte melden Sie weiterhin alle Probleme, egal wie klein, über „Support konta
     <string name="osm_stone">Stein</string>
     <string name="osm_surveillance">Überwachungskamera</string>
     <string name="osm_monitoring_station">Messstation</string>
-    <string name="osm_wayside_shrine">Wegkapelle</string>
+    <string name="osm_wayside_shrine">Bildstock</string>
     <string name="osm_wayside_cross">Wegkreuz</string>
     <string name="osm_tomb">Grabmal</string>
     <string name="osm_traffic_signals">Ampelanlage</string>
@@ -691,7 +691,7 @@ Bitte melden Sie weiterhin alle Probleme, egal wie klein, über „Support konta
     <string name="osm_static_caravan">Feststehender Wohnwagen</string>
     <string name="osm_bollard">Poller</string>
     <string name="osm_block">Betonblock</string>
-    <string name="osm_waste_disposal">Müllentsorgung</string>
+    <string name="osm_waste_disposal">Müllcontainer</string>
     <string name="osm_photo_booth">Fotoautomat</string>
     <string name="osm_bbq">Grillstelle</string>
     <string name="osm_shop">Geschäft</string>
@@ -720,7 +720,7 @@ Bitte melden Sie weiterhin alle Probleme, egal wie klein, über „Support konta
     <string name="osm_wildlife_hide">Beobachtungshütte</string>
     <string name="osm_watchmaker">Uhrmacherwerkstatt</string>
     <string name="osm_tinsmith">Blechwarenwerkstatt</string>
-    <string name="osm_sun_protection">Sonnenschutzgeschäft</string>
+    <string name="osm_sun_protection">Fachbetrieb für Markisen und Jalousien</string>
     <string name="osm_sculptor">Bildhaueratelier</string>
     <string name="osm_metal_construction">Metallbau</string>
     <string name="osm_handicraft">Kunsthandwerkstatt</string>
@@ -853,9 +853,9 @@ Bitte melden Sie weiterhin alle Probleme, egal wie klein, über „Support konta
     <string name="osm_nightclub">Nachtclub</string>
     <string name="osm_community_centre">Gemeindezentrum</string>
     <string name="osm_brothel">Bordell</string>
-    <string name="osm_veterinary">Tierklinik</string>
+    <string name="osm_veterinary">Tierarztpraxis</string>
     <string name="osm_social_facility">Soziale Einrichtung</string>
-    <string name="osm_clinic">Klinik</string>
+    <string name="osm_clinic">Ärztezentrum</string>
     <string name="osm_charging_station">Ladestation</string>
     <string name="osm_kindergarten">Kindergarten</string>
     <string name="osm_ice_cream">Eisdiele</string>
@@ -953,7 +953,7 @@ Bitte melden Sie weiterhin alle Probleme, egal wie klein, über „Support konta
     <string name="osm_saddler">Sattler</string>
     <string name="osm_plumber">Klempner</string>
     <string name="osm_plasterer">Verputzer</string>
-    <string name="osm_painter">Maler</string>
+    <string name="osm_painter">Malerbetrieb</string>
     <string name="osm_jeweller">Goldschmiede</string>
     <string name="osm_floorer">Bodenleger</string>
     <string name="osm_distillery">Brennerei</string>
@@ -961,7 +961,7 @@ Bitte melden Sie weiterhin alle Probleme, egal wie klein, über „Support konta
     <string name="osm_beekeeper">Imker</string>
     <string name="osm_public">Öffentliches Gebäude</string>
     <string name="osm_dormitory">Wohnheim</string>
-    <string name="osm_apartments">Wohnungen</string>
+    <string name="osm_apartments">Mehrfamilienhaus</string>
     <string name="osm_internet_cafe">Internetcafé</string>
     <string name="osm_shoe_shop">Schuhgeschäft</string>
     <string name="osm_generic_shop">Geschäft</string>
@@ -1032,7 +1032,7 @@ Bitte melden Sie weiterhin alle Probleme, egal wie klein, über „Support konta
     <string name="osm_gardener">Gärtner</string>
     <string name="osm_stable">Pferdestall</string>
     <string name="osm_garage">Garage</string>
-    <string name="osm_transportation">Verkehrsanlage</string>
+    <string name="osm_transportation">Gebäude für den öffentlichen Verkehr</string>
     <string name="osm_house">Haus</string>
     <string name="osm_helipad">Hubschrauberlandeplatz</string>
     <string name="osm_apron">Flugzeugvorfeld</string>
@@ -1252,7 +1252,7 @@ Bitte melden Sie weiterhin alle Probleme, egal wie klein, über „Support konta
     <string name="osm_ice_rink">Eisbahn</string>
     <string name="osm_manor">Herrenhaus</string>
     <string name="osm_city_gate">Stadttor</string>
-    <string name="osm_castle">Burg</string>
+    <string name="osm_castle">Burg oder Schloss</string>
     <string name="osm_aircraft">Flugzeug</string>
     <string name="osm_digester">Faulturm</string>
     <string name="osm_sally_port">Sicherheitsschleuse</string>
@@ -1311,7 +1311,7 @@ Bitte melden Sie weiterhin alle Probleme, egal wie klein, über „Support konta
     <string name="osm_jersey_barrier">Betonschutzwand</string>
     <string name="osm_construction_site">Baustelle</string>
     <string name="osm_ridge">Grat</string>
-    <string name="osm_nuclear_explosion_site">Ort einer Nuklearexplosion</string>
+    <string name="osm_nuclear_explosion_site">Atomtestgelände</string>
     <string name="osm_dyke">Deich</string>
     <string name="osm_sump_buster">Hindernis für Fahrzeuge mit geringer Bodenfreiheit</string>
     <string name="osm_rope">Seil</string>
@@ -1534,7 +1534,7 @@ Bitte melden Sie weiterhin alle Probleme, egal wie klein, über „Support konta
     <string name="osm_path">Pfad</string>
     <string name="osm_raceway">Rennstrecke</string>
     <string name="osm_busway">Busstraße</string>
-    <string name="osm_bus_guideway">Geführte Busspur</string>
+    <string name="osm_bus_guideway">Spurbusstrecke</string>
     <string name="osm_ferry">Fährroute</string>
     <string name="osm_transit">Straßen- oder U-Bahn-Strecke</string>
     <string name="osm_tunnel">Tunnel</string>

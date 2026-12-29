@@ -166,3 +166,7 @@ Also changed: `osm_running` «پیست دویدن» («مسیر» is the Routes 
 - `osm_works` «کارگاه صنعتی» → «کارخانه»
 - `osm_stand_builder` «غرفه‌ساز» → «غرفه‌ساز نمایشگاه»
 - `osm_public` «مکان عمومی» → «ساختمان عمومی»
+
+**2026-12-29 — two more vague English map names, no speaker involved.** `osm_nuclear_explosion_site` is now "Nuclear Test Site" (a weapon was tested there, it is not an accident) and `osm_apartments` "Apartment Building" (one building, not flats to rent). All `unconfirmed`.
+- `osm_nuclear_explosion_site` «محل انفجار هسته‌ای» → «محل آزمایش هسته‌ای»
+- `osm_apartments` «آپارتمان‌ها» → «ساختمان آپارتمانی»

@@ -257,7 +257,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Διαμερίσματα» sounds like flats to rent and is close to osm_apartment; the everyday word for a block of flats is «πολυκατοικία».",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_scuba_diving",

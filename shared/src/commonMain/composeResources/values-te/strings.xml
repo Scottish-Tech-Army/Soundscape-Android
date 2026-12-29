@@ -488,7 +488,7 @@
     <string name="osm_beekeeper">తేనెటీగల పెంపకందారు</string>
     <string name="osm_public">ప్రజా భవనం</string>
     <string name="osm_dormitory">వసతి గృహం</string>
-    <string name="osm_apartments">అపార్టుమెంట్లు</string>
+    <string name="osm_apartments">అపార్టుమెంట్ భవనం</string>
     <string name="osm_internet_cafe">ఇంటర్నెట్ కేఫ్</string>
     <string name="osm_shoe_shop">చెప్పుల దుకాణం</string>
     <string name="osm_generic_shop">దుకాణం</string>
@@ -1329,7 +1329,7 @@
     <string name="osm_jersey_barrier">ట్రాఫిక్ అడ్డు గోడ</string>
     <string name="osm_construction_site">నిర్మాణ స్థలం</string>
     <string name="osm_ridge">శిఖర రేఖ</string>
-    <string name="osm_nuclear_explosion_site">అణు విస్ఫోటన స్థలం</string>
+    <string name="osm_nuclear_explosion_site">అణు పరీక్షా స్థలం</string>
     <string name="osm_dyke">కరకట్ట</string>
     <string name="osm_sump_buster">కార్లను ఆపే రోడ్డు దిమ్మె</string>
     <string name="osm_rope">తాడు</string>

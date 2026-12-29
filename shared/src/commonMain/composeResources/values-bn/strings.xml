@@ -985,7 +985,7 @@
     <string name="osm_beekeeper">মৌমাছি পালক</string>
     <string name="osm_public">সরকারি ভবন</string>
     <string name="osm_dormitory">ছাত্রাবাস</string>
-    <string name="osm_apartments">অ্যাপার্টমেন্ট</string>
+    <string name="osm_apartments">অ্যাপার্টমেন্ট ভবন</string>
     <string name="osm_internet_cafe">ইন্টারনেট ক্যাফে</string>
     <string name="osm_shoe_shop">জুতার দোকান</string>
     <string name="osm_generic_shop">দোকান</string>
@@ -1329,7 +1329,7 @@
     <string name="osm_jersey_barrier">রাস্তার ভারী ব্যারিয়ার</string>
     <string name="osm_construction_site">নির্মাণস্থল</string>
     <string name="osm_ridge">শৈলশিরা</string>
-    <string name="osm_nuclear_explosion_site">পারমাণবিক বিস্ফোরণস্থল</string>
+    <string name="osm_nuclear_explosion_site">পারমাণবিক পরীক্ষাস্থল</string>
     <string name="osm_dyke">বেড়িবাঁধ</string>
     <string name="osm_sump_buster">গাড়ি আটকানোর উঁচু ব্লক</string>
     <string name="osm_rope">দড়ি</string>

@@ -224,3 +224,6 @@ Left for a person: `terms_of_use_message` lacks the English emphasis (asterisks)
 - `osm_stand_builder` «Constructeur de stands» → «Constructeur de stands d'exposition»
 - `osm_ses_station` «Station des services d'urgence» → «Poste de la sécurité civile»
 - `osm_public` «Équipement public» → «Bâtiment public»
+
+**2026-12-29 — two more vague English map names, no speaker involved.** `osm_nuclear_explosion_site` is now "Nuclear Test Site" (a weapon was tested there, it is not an accident) and `osm_apartments` "Apartment Building" (one building, not flats to rent). All `unconfirmed`.
+- `osm_apartments` «Appartements» → «Immeuble d'appartements»

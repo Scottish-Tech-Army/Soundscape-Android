@@ -367,7 +367,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Appartements sounds identical to Appartement (osm_apartment, a holiday let); this is a whole block.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_apartment",

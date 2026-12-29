@@ -244,3 +244,6 @@ Words made consistent: «основно меню», «мултимедийни �
 - `osm_works` «Промишлено предприятие» → «Фабрика»
 - `osm_stand_builder` «Строител на щандове» → «Строител на изложбени щандове»
 - `osm_public` «Обществен обект» → «Обществена сграда»
+
+**2026-12-29 — two more vague English map names, no speaker involved.** `osm_nuclear_explosion_site` is now "Nuclear Test Site" (a weapon was tested there, it is not an accident) and `osm_apartments` "Apartment Building" (one building, not flats to rent). All `unconfirmed`.
+- `osm_nuclear_explosion_site` «Място на ядрен взрив» → «Ядрен полигон»

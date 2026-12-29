@@ -1227,7 +1227,7 @@
     <string name="osm_beekeeper">ਮਧੂ-ਮੱਖੀ ਪਾਲਕ</string>
     <string name="osm_public">ਜਨਤਕ ਇਮਾਰਤ</string>
     <string name="osm_dormitory">ਹੋਸਟਲ</string>
-    <string name="osm_apartments">ਅਪਾਰਟਮੈਂਟ</string>
+    <string name="osm_apartments">ਅਪਾਰਟਮੈਂਟ ਇਮਾਰਤ</string>
     <string name="osm_internet_cafe">ਇੰਟਰਨੈੱਟ ਕੈਫ਼ੇ</string>
     <string name="osm_shoe_shop">ਜੁੱਤੀਆਂ ਦੀ ਦੁਕਾਨ</string>
     <string name="osm_generic_shop">ਦੁਕਾਨ</string>
@@ -1586,7 +1586,7 @@
     <string name="osm_jersey_barrier">ਕੰਕਰੀਟ ਬੈਰੀਅਰ</string>
     <string name="osm_construction_site">ਉਸਾਰੀ ਵਾਲੀ ਥਾਂ</string>
     <string name="osm_ridge">ਪਹਾੜੀ ਧਾਰ</string>
-    <string name="osm_nuclear_explosion_site">ਪ੍ਰਮਾਣੂ ਧਮਾਕੇ ਦੀ ਥਾਂ</string>
+    <string name="osm_nuclear_explosion_site">ਪ੍ਰਮਾਣੂ ਪ੍ਰੀਖਣ ਦੀ ਥਾਂ</string>
     <string name="osm_dyke">ਬੰਨ੍ਹ</string>
     <string name="osm_sump_buster">ਕਾਰਾਂ ਰੋਕਣ ਵਾਲਾ ਉਭਾਰ</string>
     <string name="osm_rope">ਰੱਸੀ</string>

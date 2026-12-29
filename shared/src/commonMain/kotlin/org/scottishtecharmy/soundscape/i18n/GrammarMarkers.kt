@@ -604,6 +604,9 @@ private val frenchTypes: Map<String, NounType> = buildMap {
         "esplanade", "autoroute")
     // Not a street word: the app's own osm_entrance_* phrases open with it, in lowercase
     words(NounType(Gender.F, elides = true, lowercase = true), "entrée")
+    // Nor are these: they open the app's own names for a post box, a recycling bin and a playground
+    words(NounType(Gender.F, lowercase = true), "boîte", "poubelle")
+    words(NounType(Gender.F, elides = true, lowercase = true), "aire")
     words(NounType(Gender.M, lowercase = true), "chemin", "square", "sentier", "passage", "boulevard",
         "rond-point", "clos", "quai", "mail", "pont", "hameau", "cours", "carrefour", "tunnel", "parvis",
         "faubourg", "rang", "croissant", "lotissement", "domaine")

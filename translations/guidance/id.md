@@ -155,3 +155,6 @@ Words made consistent: to call out «memberitahukan» (not «mengumumkan»), hom
 - `osm_paddle_tennis` «Tenis Paddle» → «Padel»
 - `osm_works` «Pabrik Industri» → «Pabrik»
 - `osm_public` «Fasilitas Umum» → «Gedung Publik»
+
+**2026-12-29 — two more vague English map names, no speaker involved.** `osm_nuclear_explosion_site` is now "Nuclear Test Site" (a weapon was tested there, it is not an accident) and `osm_apartments` "Apartment Building" (one building, not flats to rent). All `unconfirmed`.
+- `osm_nuclear_explosion_site` «Lokasi Ledakan Nuklir» → «Lokasi Uji Coba Nuklir»

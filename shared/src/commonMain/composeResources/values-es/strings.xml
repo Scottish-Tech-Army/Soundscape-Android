@@ -965,7 +965,7 @@ Sigue informándonos de cualquier problema, por pequeño que sea, a través de �
     <string name="osm_beekeeper">Apicultor</string>
     <string name="osm_public">Edificio público</string>
     <string name="osm_dormitory">Residencia de estudiantes</string>
-    <string name="osm_apartments">Apartamentos</string>
+    <string name="osm_apartments">Edificio de apartamentos</string>
     <string name="osm_internet_cafe">Cibercafé</string>
     <string name="osm_shoe_shop">Zapatería</string>
     <string name="osm_generic_shop">Tienda</string>
@@ -1315,7 +1315,7 @@ Sigue informándonos de cualquier problema, por pequeño que sea, a través de �
     <string name="osm_jersey_barrier">Barrera de hormigón</string>
     <string name="osm_construction_site">Zona de construcción</string>
     <string name="osm_ridge">Cresta</string>
-    <string name="osm_nuclear_explosion_site">Sitio de explosión nuclear</string>
+    <string name="osm_nuclear_explosion_site">Sitio de pruebas nucleares</string>
     <string name="osm_dyke">Dique</string>
     <string name="osm_sump_buster">Tope para vehículos de baja altura</string>
     <string name="osm_rope">Cuerda</string>

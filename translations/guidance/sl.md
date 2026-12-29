@@ -187,3 +187,6 @@ Left for a speaker:
 - `osm_works` «Industrijski obrat» → «Tovarna»
 - `osm_ses_station` «Postaja reševalne službe» → «Postaja civilne zaščite»
 - `osm_public` «Javni objekt» → «Javna stavba»
+
+**2026-12-29 — two more vague English map names, no speaker involved.** `osm_nuclear_explosion_site` is now "Nuclear Test Site" (a weapon was tested there, it is not an accident) and `osm_apartments` "Apartment Building" (one building, not flats to rent). All `unconfirmed`.
+- `osm_nuclear_explosion_site` «Mesto jedrske eksplozije» → «Mesto jedrskega poskusa»

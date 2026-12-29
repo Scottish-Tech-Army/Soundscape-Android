@@ -170,3 +170,7 @@ Left for a speaker:
 **2026-12-29 — map names whose English was vague or wrong, no speaker involved.** Eight English names changed, and the comment of `osm_water_tap`: it is any public tap, so its name must not promise that the water is safe. All `unconfirmed`.
 - `osm_paddle_tennis` «Tanis na Paddle» → «Wasan Padel»
 - `osm_public` «Wurin Jama'a» → «Ginin Jama'a»
+
+**2026-12-29 — two more vague English map names, no speaker involved.** `osm_nuclear_explosion_site` is now "Nuclear Test Site" (a weapon was tested there, it is not an accident) and `osm_apartments` "Apartment Building" (one building, not flats to rent). All `unconfirmed`.
+- `osm_nuclear_explosion_site` «Wurin Fashewar Nukiliya» → «Wurin Gwajin Nukiliya»
+- `osm_apartments` «Gidajen Haya» → «Ginin Rukunin Gidaje»

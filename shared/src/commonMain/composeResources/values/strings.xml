@@ -2394,7 +2394,7 @@ Please continue to report any problems, however small, through “Contact suppor
     <!-- OpenStreetMap building=dormitory. A building where students live, or shared accommodation for workers. Not a single bedroom with many beds. -->
     <string name="osm_dormitory">Dormitory</string>
     <!-- OpenStreetMap building=apartments. A block of flats. -->
-    <string name="osm_apartments">Apartments</string>
+    <string name="osm_apartments">Apartment Building</string>
     <!-- OpenStreetMap amenity=internet_cafe. Cafe offering public internet access and computers. -->
     <string name="osm_internet_cafe">Internet Cafe</string>
     <!-- No current OpenStreetMap tag has this value, so users rarely if ever hear it. A shop that sells shoes. Same meaning as osm_shoes. -->
@@ -3112,7 +3112,7 @@ Please continue to report any problems, however small, through “Contact suppor
     <!-- OpenStreetMap natural=ridge. Long narrow elevated landform or crest. -->
     <string name="osm_ridge">Ridge</string>
     <!-- OpenStreetMap military=nuclear_explosion_site. A place where a nuclear weapon was tested. -->
-    <string name="osm_nuclear_explosion_site">Nuclear Explosion Site</string>
+    <string name="osm_nuclear_explosion_site">Nuclear Test Site</string>
     <!-- OpenStreetMap man_made=dyke. A long bank of earth that holds back water. -->
     <string name="osm_dyke">Dyke</string>
     <!-- OpenStreetMap barrier=sump_buster. A block or ridge in the road that damages ordinary cars, so that only buses or lorries use it. -->

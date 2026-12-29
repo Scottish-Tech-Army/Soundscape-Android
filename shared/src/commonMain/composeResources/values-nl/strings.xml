@@ -961,7 +961,7 @@ Meld eventuele problemen, hoe klein ook, via “Contact opnemen met ondersteunin
     <string name="osm_beekeeper">Imker</string>
     <string name="osm_public">Openbaar gebouw</string>
     <string name="osm_dormitory">Studentenhuis</string>
-    <string name="osm_apartments">Appartementen</string>
+    <string name="osm_apartments">Appartementengebouw</string>
     <string name="osm_internet_cafe">Internetcafé</string>
     <string name="osm_shoe_shop">Schoenenwinkel</string>
     <string name="osm_generic_shop">Winkel</string>
@@ -1311,7 +1311,7 @@ Meld eventuele problemen, hoe klein ook, via “Contact opnemen met ondersteunin
     <string name="osm_jersey_barrier">Betonnen wegafscheiding</string>
     <string name="osm_construction_site">Bouwplaats</string>
     <string name="osm_ridge">Bergkam</string>
-    <string name="osm_nuclear_explosion_site">Locatie van een kernexplosie</string>
+    <string name="osm_nuclear_explosion_site">Locatie van een kernproef</string>
     <string name="osm_dyke">Dijk</string>
     <string name="osm_sump_buster">Blokkeerder voor lage voertuigen</string>
     <string name="osm_rope">Touw</string>

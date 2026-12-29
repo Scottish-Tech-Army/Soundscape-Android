@@ -480,6 +480,14 @@ class GrammarMarkersTest {
         assertEquals("À proximité de l’entrée", fr("À proximité {fr:de Entrée}"))
     }
 
+    // A path to something without a name of its own ends in the app's word for it
+    @Test
+    fun frenchMapFeaturesTakeTheirArticle() {
+        assertEquals("Chemin menant à la boîte aux lettres", fr("Chemin menant {fr:à Boîte aux lettres}"))
+        assertEquals("Arrêt de bus près de la poubelle de recyclage", fr("Arrêt de bus près {fr:de Poubelle de recyclage}"))
+        assertEquals("Route menant à l’aire de jeux", fr("Route menant {fr:à Aire de jeux}"))
+    }
+
     @Test
     fun frenchNamesWithTheirOwnArticleContract() {
         assertEquals("Vous approchez du Bon Marché", fr("Vous approchez {fr:de Le Bon Marché}"))

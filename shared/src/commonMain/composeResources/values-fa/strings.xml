@@ -962,7 +962,7 @@
     <string name="osm_beekeeper">زنبوردار</string>
     <string name="osm_public">ساختمان عمومی</string>
     <string name="osm_dormitory">خوابگاه</string>
-    <string name="osm_apartments">آپارتمان‌ها</string>
+    <string name="osm_apartments">ساختمان آپارتمانی</string>
     <string name="osm_internet_cafe">کافی‌نت</string>
     <string name="osm_shoe_shop">کفش‌فروشی</string>
     <string name="osm_generic_shop">فروشگاه</string>
@@ -1312,7 +1312,7 @@
     <string name="osm_jersey_barrier">جداساز بتنی (جِرسی)</string>
     <string name="osm_construction_site">محل ساخت‌وساز</string>
     <string name="osm_ridge">خط‌الراس</string>
-    <string name="osm_nuclear_explosion_site">محل انفجار هسته‌ای</string>
+    <string name="osm_nuclear_explosion_site">محل آزمایش هسته‌ای</string>
     <string name="osm_dyke">سد خاکی (دایک)</string>
     <string name="osm_sump_buster">مانع عبور خودروهای کم‌ارتفاع</string>
     <string name="osm_rope">طناب</string>

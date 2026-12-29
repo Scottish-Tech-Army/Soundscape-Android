@@ -115,7 +115,7 @@
     <string name="osm_beekeeper">نحّال</string>
     <string name="osm_public">مبنى عام</string>
     <string name="osm_dormitory">سكن جماعي</string>
-    <string name="osm_apartments">شقق سكنية</string>
+    <string name="osm_apartments">عمارة سكنية</string>
     <string name="osm_internet_cafe">مقهى إنترنت</string>
     <string name="osm_shoe_shop">محل أحذية</string>
     <string name="osm_generic_shop">متجر</string>
@@ -986,7 +986,7 @@
     <string name="osm_jersey_barrier">حاجز خرساني</string>
     <string name="osm_construction_site">موقع بناء</string>
     <string name="osm_ridge">حافة جبلية</string>
-    <string name="osm_nuclear_explosion_site">موقع تفجير نووي</string>
+    <string name="osm_nuclear_explosion_site">موقع تجارب نووية</string>
     <string name="osm_dyke">سد ترابي</string>
     <string name="osm_sump_buster">حاجز لمنع المركبات المنخفضة</string>
     <string name="osm_rope">حبل</string>

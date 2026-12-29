@@ -357,7 +357,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Rental houses' doesn't convey a block of flats.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_safety_training",

@@ -961,7 +961,7 @@ Fortsätt gärna rapportera eventuella problem, hur små de än är, via ”Kont
     <string name="osm_beekeeper">Biodlare</string>
     <string name="osm_public">Offentlig byggnad</string>
     <string name="osm_dormitory">Studenthem</string>
-    <string name="osm_apartments">Lägenheter</string>
+    <string name="osm_apartments">Flerbostadshus</string>
     <string name="osm_internet_cafe">Internetcafé</string>
     <string name="osm_shoe_shop">Skobutik</string>
     <string name="osm_generic_shop">Butik</string>

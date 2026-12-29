@@ -1329,7 +1329,7 @@
     <string name="osm_jersey_barrier">ஜெர்சி தடுப்பு</string>
     <string name="osm_construction_site">கட்டுமான தளம்</string>
     <string name="osm_ridge">மலை முகடு</string>
-    <string name="osm_nuclear_explosion_site">அணுகுண்டு வெடிப்பு தளம்</string>
+    <string name="osm_nuclear_explosion_site">அணுகுண்டு சோதனை தளம்</string>
     <string name="osm_dyke">கரையணை</string>
     <string name="osm_sump_buster">கார் தடுப்பு மேடு</string>
     <string name="osm_rope">கயிறு</string>
