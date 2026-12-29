@@ -1577,7 +1577,7 @@ Meld eventuele problemen, hoe klein ook, via “Contact opnemen met ondersteunin
     <string name="menu_manage_locale">Taal en regio</string>
     <string name="callouts_audio_beacon_distance">Het baken is momenteel %1$s verwijderd</string>
     <string name="directions_street_settlement">%1$s, %2$s</string>
-    <string name="confect_name_next_to">%1$s naast %2$s</string>
+    <string name="confect_name_next_to">%1$s langs %2$s</string>
     <string name="street_description_relative_near">Op %1$s bij %2$s</string>
     <string name="directions_road_with_ref_and_name">%1$s (%2$s)</string>
     <string name="oboe_copyright">[Oboe-bibliotheek ©The Android Open Source Project](https://github.com/google/oboe) wordt gebruikt om de audio met lage latentie af te spelen en is beschikbaar voor gebruik onder de [Apache 2.0-licentie](https://github.com/google/oboe/blob/main/LICENSE).</string>
@@ -1675,7 +1675,7 @@ Meld eventuele problemen, hoe klein ook, via “Contact opnemen met ondersteunin
     <string name="siri_short_detail">Detail</string>
     <string name="siri_param_level">Niveau</string>
     <string name="siri_desc_callout_detail">Stelt in hoeveel Soundscape zegt terwijl u loopt.</string>
-    <string name="intersection_approaching_intersection_distance">Kruispunt %1$s verwijderd</string>
+    <string name="intersection_approaching_intersection_distance">Kruispunt over %1$s</string>
     <string name="microsoft_copyright">[De oorspronkelijke Soundscape-app ©Microsoft Corporation](https://github.com/microsoft/soundscape) leverde de geluiden van het audiobaken en veel van de vertalingen, en is beschikbaar voor gebruik onder de [MIT-licentie](https://github.com/microsoft/soundscape/blob/main/LICENSE.txt).</string>
     <string name="soundscape_community_copyright">Vrijwilligers van [Soundscape Community ©Soundscape Community contributors](https://github.com/soundscape-community/soundscape) hebben verschillende vertalingen verbeterd, die beschikbaar zijn voor gebruik onder de [MIT-licentie](https://github.com/soundscape-community/soundscape/blob/main/LICENSE.txt).</string>
     <string name="help_gps_accuracy_page_title">GPS-nauwkeurigheid</string>
@@ -1690,8 +1690,8 @@ Meld eventuele problemen, hoe klein ook, via “Contact opnemen met ondersteunin
     <string name="menu_beacon_info">Bakeninformatie</string>
     <string name="markers_action_add_to_markers">Toevoegen aan markeringen</string>
     <string name="callouts_no_beacon_active">Geen baken actief</string>
-    <string name="directions_name_is_currently_street_address">%1$s is nu %2$s. Adres is %3$s.</string>
-    <string name="directions_name_is_currently">%1$s is nu %2$s.</string>
+    <string name="directions_name_is_currently_street_address">%1$s ligt nu op %2$s. Het adres is %3$s.</string>
+    <string name="directions_name_is_currently">%1$s ligt nu op %2$s.</string>
     <string name="search_synonyms_pharmacy">apotheek, drogist</string>
     <string name="search_synonyms_cafe">café, koffiezaak, koffiebar, lunchroom</string>
     <string name="search_synonyms_restaurant">restaurant, eetcafé, eethuis</string>

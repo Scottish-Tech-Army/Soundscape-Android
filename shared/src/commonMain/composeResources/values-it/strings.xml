@@ -526,10 +526,10 @@
     <string name="settings_record_head_tracker_input">Registra i dati del sensore di tracciamento della testa</string>
     <string name="settings_record_head_tracker_input_description">Aggiunge alle registrazioni del viaggio tutto ciò che invia il sensore di tracciamento della testa, così che una camminata possa essere riprodotta esattamente durante il debug. Con un sensore WitMotion le registrazioni aumentano di circa 20 MB per ogni ora di cammino.</string>
     <string name="settings_debug_heading">Opzioni di debug</string>
-    <string name="confect_name_to_via">%1$s che porta {it:a %2$s} tramite %3$s</string>
-    <string name="confect_name_to">%1$s {it:a %2$s}</string>
+    <string name="confect_name_to_via">%1$s fino {it:a %2$s}, passando per %3$s</string>
+    <string name="confect_name_to">%1$s fino {it:a %2$s}</string>
     <string name="confect_name_joins">%1$s che collega %2$s e %3$s</string>
-    <string name="confect_name_via">%1$s tramite %2$s</string>
+    <string name="confect_name_via">%1$s passando per %2$s</string>
     <string name="confect_name_pavement_next_to">Marciapiede accanto {it:a %1$s}</string>
     <string name="confect_name_pavement">Marciapiede</string>
     <string name="confect_name_dead_end">vicolo cieco</string>
@@ -1450,8 +1450,8 @@ Continua a segnalarci eventuali problemi, per quanto piccoli, tramite «Contatta
     <string name="relative_left_right_direction_ahead">avanti</string>
     <string name="relative_left_right_direction_ahead_left">avanti a sinistra</string>
     <string name="relative_left_right_direction_ahead_right">avanti a destra</string>
-    <string name="relative_left_right_direction_left">sinistra</string>
-    <string name="relative_left_right_direction_right">destra</string>
+    <string name="relative_left_right_direction_left">a sinistra</string>
+    <string name="relative_left_right_direction_right">a destra</string>
     <string name="relative_left_right_direction_behind_left">dietro a sinistra</string>
     <string name="relative_left_right_direction_behind_right">dietro a destra</string>
     <string name="relative_left_right_direction_behind">dietro</string>
@@ -1568,7 +1568,7 @@ Continua a segnalarci eventuali problemi, per quanto piccoli, tramite «Contatta
     <string name="directions_at_junction_inline">{it:a %1$s}</string>
     <string name="directions_on_road_and_settlement_since">{it:Su %1$s} e vicino {it:a %2$s}, %3$s {it:da %4$s}</string>
     <string name="directions_towards_settlement">verso %1$s, a %2$s di distanza</string>
-    <string name="directions_away_from_settlement">lontano {it:da %1$s}, %2$s dietro di te</string>
+    <string name="directions_away_from_settlement">allontanandoti {it:da %1$s}, %2$s dietro di te</string>
     <string name="directions_near_settlement_inline">vicino {it:a %1$s}</string>
     <string name="directions_close_to_settlement_inline">vicino {it:a %1$s}</string>
     <string name="directions_generic_train">La ferrovia</string>
@@ -1759,7 +1759,7 @@ Continua a segnalarci eventuali problemi, per quanto piccoli, tramite «Contatta
     <string name="open_in_app_remember">Usa sempre questa app</string>
     <string name="open_in_app_change">Scegli un'altra app</string>
     <string name="confect_name_to_dead_end">%1$s senza uscita</string>
-    <string name="confect_name_to_dead_end_via">%1$s senza uscita tramite %2$s</string>
+    <string name="confect_name_to_dead_end_via">%1$s senza uscita, passando per %2$s</string>
     <string name="confect_name_to_locked_gate">%1$s fino a un cancello chiuso a chiave</string>
     <string name="confect_name_to_locked_gate_via">%1$s fino a un cancello chiuso a chiave, passando per %2$s</string>
     <string name="confect_name_locked_gate">Cancello chiuso a chiave</string>

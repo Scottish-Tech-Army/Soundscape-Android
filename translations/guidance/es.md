@@ -530,3 +530,14 @@ Left for a speaker: `street_description_until` «a 50 metros hasta …»; would 
 Left for a speaker:
 - `osm_water_fountain`: would «Fuente de agua potable» be clearer than Microsoft's «Fuente de agua», which can be an ornamental fountain?
 - `osm_bench`: is Microsoft's «Banco» clear enough, given that it is also a bank? The alternative is «Banco para sentarse».
+
+**2026-12-29 — blind review of the spoken callouts, no speaker involved.** A reader who saw only the translation wrote down what the callouts mean, and that was compared with the English. The high-confidence faults were changed. All `unconfirmed`.
+- `directions_ahead_road` (and 8 like it): «Adelante %1$s» → «Delante, %1$s». Heard as: 'Forward! Main Street, walking north': an order to go on, or a cheer.
+- `directions_name_continues_ahead`: «%1$s, continúa hacia adelante» → «%1$s, de frente». Heard as: 'Main Street, keep going forward': an instruction to the listener.
+- `stationary_on_way`: «Sin movimiento {es:en %1$s}» → «Estás {es:en %1$s}, sin moverte». Heard as: nothing is moving on Main Street: a quiet street with no traffic or people.
+- `directions_away_from_settlement`: «alejándose {es:de %1$s}, a %2$s por detrás» → «alejándote {es:de %1$s}, a %2$s detrás de ti». Heard as: moving away from Cumbernauld, trailing 1.3 km behind; unclear who is behind what.
+
+Left for a speaker, or for code:
+- `street_description_since` and `street_description_until`: «a 40 metros hasta Station Road» was heard as ungrammatical. Proposed: «{es:En %1$s}, %2$s después {es:de %3$s}» and «{es:En %1$s}, a %2$s de llegar {es:a %3$s}». Right?
+- «a las 5 en punto» was heard first as a time of day. Would plain «a las 5» be clearer?
+- Not a wording fault: road numbers get no article («por M80»). It needs a rule in `GrammarMarkers.kt`.

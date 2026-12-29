@@ -88,20 +88,21 @@ indicatore come waypoint nel tuo percorso".
 
 **La domanda:** va bene "waypoint", o è meglio "tappa" o "punto di passaggio"?
 
-### Q3 — "Sentiero a vicolo cieco" *(Dead-end way description)*
+### Q3 — "Sentiero fino a Moor Road" *(Path to a road, and dead-end way description)*
 
 **Quando lo senti:** mentre cammini e passi davanti a una diramazione. L'app dice
 dove porta.
 
 **In inglese:** "Path to Moor Road", "Path to dead end".
 
-**Come suona ora:** "Sentiero a Moor Road", "Sentiero a vicolo cieco".
+**Come suona ora:** "Sentiero fino a Moor Road" (fino al 29 dicembre 2026: "Sentiero a
+Moor Road"), "Sentiero senza uscita".
 
-**Cosa ci lascia in dubbio:** "a" davanti al nome di una via o a "vicolo cieco"
-non suona naturale.
+**Cosa ci lascia in dubbio:** "Sentiero a Moor Road" sembrava un sentiero che si trova
+in quella via. La nuova forma non è stata ancora controllata da un madrelingua.
 
-**La domanda:** è meglio "Sentiero verso un vicolo cieco", "Sentiero che porta a
-un vicolo cieco", o altro?
+**La domanda:** queste due forme suonano naturali, o è meglio "Sentiero che porta a
+Moor Road", o altro?
 
 ### Q4 — "Sei pronto!" *(Gendered "you're ready")*
 
