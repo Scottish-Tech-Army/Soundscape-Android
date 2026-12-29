@@ -796,7 +796,7 @@ Continua informant-nos de qualsevol problema, per petit que sigui, mitjançant �
     <string name="osm_busway">Via bus</string>
     <string name="osm_bus_guideway">Via guiada per a autobusos</string>
     <string name="osm_ferry">Ruta de ferri</string>
-    <string name="osm_transit">Ruta de transport públic</string>
+    <string name="osm_transit">Via de tramvia o metro</string>
     <string name="osm_highway">Carretera principal</string>
     <string name="osm_intersection">Cruïlla</string>
     <string name="osm_roundabout">Rotonda</string>
@@ -845,7 +845,7 @@ Continua informant-nos de qualsevol problema, per petit que sigui, mitjançant �
     <string name="osm_information_point">Punt d'informació</string>
     <string name="osm_wetland">Zona humida</string>
     <string name="osm_mud">Fang</string>
-    <string name="osm_access_point">Punt d'accés</string>
+    <string name="osm_access_point">Punt de localització d'emergència</string>
     <string name="osm_life_ring">Anella salvavides</string>
     <string name="osm_generic_info">Informació genèrica</string>
     <string name="osm_turntable">Plataforma giratòria</string>
@@ -856,7 +856,7 @@ Continua informant-nos de qualsevol problema, per petit que sigui, mitjançant �
     <string name="osm_bird_hide">Observatori d'ocells</string>
     <string name="osm_transformer_tower">Torre de transformadors</string>
     <string name="osm_generic_object">Objecte genèric</string>
-    <string name="osm_signal">Senyal</string>
+    <string name="osm_signal">Senyal ferroviari</string>
     <string name="osm_rock">Roca</string>
     <string name="osm_kiln">Forn de cocció</string>
     <string name="osm_crane">Grua</string>
@@ -865,7 +865,7 @@ Continua informant-nos de qualsevol problema, per petit que sigui, mitjançant �
     <string name="osm_lifeguard_platform">Plataforma de socorrisme</string>
     <string name="osm_water_tank">Dipòsit d'aigua</string>
     <string name="osm_sty">Cort de porcs</string>
-    <string name="osm_navigationaid">Ajuda a la navegació</string>
+    <string name="osm_navigationaid">Ajuda a la navegació aèria</string>
     <string name="osm_terminal">Terminal</string>
     <string name="osm_water_tap">Aixeta d'aigua</string>
     <string name="osm_water_well">Pou d'aigua</string>
@@ -907,7 +907,7 @@ Continua informant-nos de qualsevol problema, per petit que sigui, mitjançant �
     <string name="osm_trade">Magatzem de materials de construcció</string>
     <string name="osm_garden_centre">Centre de jardineria</string>
     <string name="osm_florist">Floristeria</string>
-    <string name="osm_fireplace">Llar de foc</string>
+    <string name="osm_fireplace">Botiga de llars de foc</string>
     <string name="osm_massage">Massatges</string>
     <string name="osm_herbalist">Herbolari</string>
     <string name="osm_bag">Botiga de bosses</string>
@@ -923,7 +923,7 @@ Continua informant-nos de qualsevol problema, per petit que sigui, mitjançant �
     <string name="osm_wildlife_hide">Amagatall d'observació de fauna</string>
     <string name="osm_watchmaker">Rellotgeria</string>
     <string name="osm_tinsmith">Llauneria</string>
-    <string name="osm_sun_protection">Botiga de protecció solar</string>
+    <string name="osm_sun_protection">Botiga de tendals</string>
     <string name="osm_sculptor">Taller d'escultor</string>
     <string name="osm_metal_construction">Construcció metàl·lica</string>
     <string name="osm_handicraft">Botiga d'artesania</string>
@@ -1002,7 +1002,7 @@ Continua informant-nos de qualsevol problema, per petit que sigui, mitjançant �
     <string name="osm_books">Llibreria</string>
     <string name="osm_bookmaker">Casa d'apostes</string>
     <string name="osm_photo">Botiga de fotografia</string>
-    <string name="osm_craft">Botiga d'artesania</string>
+    <string name="osm_craft">Botiga de manualitats</string>
     <string name="osm_motorcycle">Botiga de motocicletes</string>
     <string name="osm_hunting">Botiga de caça</string>
     <string name="osm_window_blind">Botiga de persianes</string>
@@ -1019,7 +1019,7 @@ Continua informant-nos de qualsevol problema, per petit que sigui, mitjançant �
     <string name="osm_baby_goods">Botiga d'articles per a bebès</string>
     <string name="osm_tea">Botiga de te</string>
     <string name="osm_pasta">Botiga de pasta</string>
-    <string name="osm_coffee">Cafeteria</string>
+    <string name="osm_coffee">Botiga de cafè</string>
     <string name="osm_quango">Organisme públic</string>
     <string name="osm_political_party">Partit polític</string>
     <string name="osm_association">Associació</string>
@@ -1076,7 +1076,7 @@ Continua informant-nos de qualsevol problema, per petit que sigui, mitjançant �
     <string name="osm_wrestling">Lluita</string>
     <string name="osm_toboggan">Pista de trineus</string>
     <string name="osm_skiing">Esquí</string>
-    <string name="osm_rc_car">Cotxe teledirigit</string>
+    <string name="osm_rc_car">Circuit de cotxes teledirigits</string>
     <string name="osm_paddle_tennis">Pàdel</string>
     <string name="osm_hockey">Hoquei</string>
     <string name="osm_fencing">Esgrima</string>
@@ -1189,7 +1189,7 @@ Continua informant-nos de qualsevol problema, per petit que sigui, mitjançant �
     <string name="osm_handball">Handbol</string>
     <string name="osm_golf">Golf</string>
     <string name="osm_gaelic_games">Esports gaèlics</string>
-    <string name="osm_diving">Busseig</string>
+    <string name="osm_diving">Salts de trampolí</string>
     <string name="osm_darts">Dards</string>
     <string name="osm_climbing_adventure">Aventura d'escalada</string>
     <string name="osm_basketball">Bàsquet</string>
@@ -1211,7 +1211,7 @@ Continua informant-nos de qualsevol problema, per petit que sigui, mitjançant �
     <string name="osm_candles">Botiga d'espelmes</string>
     <string name="osm_hardware">Ferreteria</string>
     <string name="osm_gas">Botiga de gas embotellat</string>
-    <string name="osm_energy">Companyia energètica</string>
+    <string name="osm_energy">Botiga d'equips energètics</string>
     <string name="osm_doityourself">Botiga de bricolatge</string>
     <string name="osm_bathroom_furnishing">Botiga d'articles de bany</string>
     <string name="osm_medical_supply">Botiga de material mèdic</string>
@@ -1230,7 +1230,7 @@ Continua informant-nos de qualsevol problema, per petit que sigui, mitjançant �
     <string name="osm_hackerspace">Hackerspace</string>
     <string name="osm_lifeguard_base">Base de socorristes</string>
     <string name="osm_roofer">Teulador</string>
-    <string name="osm_rigger">Muntador d'estructures</string>
+    <string name="osm_rigger">Taller d'eixàrcies</string>
     <string name="osm_parquet_layer">Instal·lador de parquet</string>
     <string name="osm_gardener">Jardiner</string>
     <string name="osm_stable">Quadra</string>
@@ -1312,7 +1312,7 @@ Continua informant-nos de qualsevol problema, per petit que sigui, mitjançant �
     <string name="osm_sailmaker">Veler</string>
     <string name="osm_photographic_laboratory">Laboratori fotogràfic</string>
     <string name="osm_photographer">Fotògraf</string>
-    <string name="osm_insulation">Aïllament</string>
+    <string name="osm_insulation">Empresa d'aïllaments</string>
     <string name="osm_electrician">Electricista</string>
     <string name="osm_dressmaker">Modista</string>
     <string name="osm_caterer">Servei de càtering</string>
@@ -1373,14 +1373,14 @@ Continua informant-nos de qualsevol problema, per petit que sigui, mitjançant �
     <string name="osm_alpine_hut">Refugi de muntanya</string>
     <string name="osm_plant">Central elèctrica</string>
     <string name="osm_insurance">Oficina d'assegurances</string>
-    <string name="osm_airfield">Camp d'aviació</string>
+    <string name="osm_airfield">Aeròdrom militar</string>
     <string name="osm_water_tower">Torre d'aigua</string>
     <string name="osm_pumping_station">Estació de bombeig</string>
     <string name="osm_hot_water_tank">Dipòsit d'aigua calenta</string>
     <string name="osm_campanile">Campanar</string>
     <string name="osm_sports_centre">Centre esportiu</string>
     <string name="osm_fitness_centre">Gimnàs</string>
-    <string name="osm_beach_resort">Complex turístic de platja</string>
+    <string name="osm_beach_resort">Platja amb serveis</string>
     <string name="osm_village_green">Zona verda comunal</string>
     <string name="osm_ship">Vaixell</string>
     <string name="osm_memorial">Memorial</string>
@@ -1518,7 +1518,7 @@ Continua informant-nos de qualsevol problema, per petit que sigui, mitjançant �
     <string name="osm_kent_carriage_gap">Pas Kent per a carruatges</string>
     <string name="osm_shared_space">Espai compartit</string>
     <string name="osm_cliff">Penya-segat</string>
-    <string name="osm_training_area">Zona d'entrenament</string>
+    <string name="osm_training_area">Zona d'entrenament militar</string>
     <string name="osm_log">Tronc</string>
     <string name="osm_jersey_barrier">Barrera de formigó</string>
     <string name="osm_construction_site">Obres de construcció</string>

@@ -128,3 +128,22 @@ Left for a speaker: `beacon_styles_drop` «Queda» (Microsoft's, "a fall"): «Go
 
 **2026-12-28 — findings of `scripts/check-translations.py`, no speaker involved.** Names that two different features shared, or that differed for the same English, compared with the names in OpenStreetMap's editor where it has them. All `unconfirmed`.
 - `osm_fountain` «Fonte» → «Fonte decorativa»
+
+**2026-12-29 — map names whose English was misleading, no speaker involved.** Nineteen English names were changed to say what the feature is, and the comment of `osm_beach_resort` was corrected: it is a managed bathing beach, not a holiday resort. All `unconfirmed`.
+- `osm_access_point` «Ponto de acesso» → «Ponto de localização de emergência»
+- `osm_sun_protection` «Loja de proteção solar» → «Loja de toldos e estores»
+- `osm_coffee` «Café» → «Loja de café»
+- `osm_diving` «Mergulho» → «Saltos para a água»
+- `osm_fireplace` «Lareira» → «Loja de lareiras»
+- `osm_craft` «Loja de artesanato» → «Loja de materiais para trabalhos manuais»
+- `osm_chemist` «Parafarmácia» → «Drogaria»
+- `osm_rigger` «Montador de equipamentos» → «Oficina de cabos e mastros para veleiros»
+- `osm_food` «Estabelecimento alimentar» → «Loja de produtos alimentares»
+- `osm_insulation` «Isolamento» → «Empresa de isolamentos»
+- `osm_airfield` «Aeródromo» → «Aeródromo militar»
+- `osm_transit` «Rota de transporte público» → «Linha de elétrico ou metro»
+- `osm_navigationaid` «Auxílio à navegação» → «Auxílio à navegação aérea»
+- `osm_training_area` «Área de treino» → «Área de treino militar»
+- `osm_signal` «Sinal» → «Sinal ferroviário»
+- `osm_energy` «Empresa de energia» → «Loja de equipamentos de energia»
+- `osm_beach_resort` «Estância balnear» → «Praia concessionada»

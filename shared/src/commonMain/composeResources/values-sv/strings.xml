@@ -642,7 +642,7 @@ Fortsätt gärna rapportera eventuella problem, hur små de än är, via ”Kont
     <string name="osm_information_point">Informationspunkt</string>
     <string name="osm_wetland">Våtmark</string>
     <string name="osm_mud">Lera</string>
-    <string name="osm_access_point">Åtkomstpunkt</string>
+    <string name="osm_access_point">Räddningspunkt</string>
     <string name="osm_life_ring">Livboj</string>
     <string name="osm_generic_info">Allmän information</string>
     <string name="osm_turntable">Vändskiva</string>
@@ -653,7 +653,7 @@ Fortsätt gärna rapportera eventuella problem, hur små de än är, via ”Kont
     <string name="osm_bird_hide">Fågelskådarskjul</string>
     <string name="osm_transformer_tower">Transformatorstorn</string>
     <string name="osm_generic_object">Allmänt objekt</string>
-    <string name="osm_signal">Signal</string>
+    <string name="osm_signal">Järnvägssignal</string>
     <string name="osm_rock">Stenblock</string>
     <string name="osm_kiln">Brännugn</string>
     <string name="osm_crane">Kran</string>
@@ -662,7 +662,7 @@ Fortsätt gärna rapportera eventuella problem, hur små de än är, via ”Kont
     <string name="osm_lifeguard_platform">Badvaktstorn</string>
     <string name="osm_water_tank">Vattentank</string>
     <string name="osm_sty">Svinhus</string>
-    <string name="osm_navigationaid">Navigationsmärke</string>
+    <string name="osm_navigationaid">Flygnavigeringshjälpmedel</string>
     <string name="osm_terminal">Terminal</string>
     <string name="osm_water_tap">Vattenkran</string>
     <string name="osm_water_well">Vattenbrunn</string>
@@ -704,7 +704,7 @@ Fortsätt gärna rapportera eventuella problem, hur små de än är, via ”Kont
     <string name="osm_trade">Byggvaruhandel</string>
     <string name="osm_garden_centre">Trädgårdscenter</string>
     <string name="osm_florist">Blomsteraffär</string>
-    <string name="osm_fireplace">Eldstad</string>
+    <string name="osm_fireplace">Kaminbutik</string>
     <string name="osm_massage">Massagesalong</string>
     <string name="osm_herbalist">Örtbutik</string>
     <string name="osm_bag">Väskaffär</string>
@@ -720,7 +720,7 @@ Fortsätt gärna rapportera eventuella problem, hur små de än är, via ”Kont
     <string name="osm_wildlife_hide">Viltskådarskjul</string>
     <string name="osm_watchmaker">Urmakeri</string>
     <string name="osm_tinsmith">Plåtslagarverkstad</string>
-    <string name="osm_sun_protection">Solskyddsbutik</string>
+    <string name="osm_sun_protection">Markisfirma</string>
     <string name="osm_sculptor">Skulptörateljé</string>
     <string name="osm_metal_construction">Metallverkstad</string>
     <string name="osm_handicraft">Hantverksbutik</string>
@@ -799,7 +799,7 @@ Fortsätt gärna rapportera eventuella problem, hur små de än är, via ”Kont
     <string name="osm_books">Bokhandel</string>
     <string name="osm_bookmaker">Spelombud</string>
     <string name="osm_photo">Fotobutik</string>
-    <string name="osm_craft">Hantverksbutik</string>
+    <string name="osm_craft">Hobbybutik</string>
     <string name="osm_motorcycle">Motorcykelbutik</string>
     <string name="osm_hunting">Jaktbutik</string>
     <string name="osm_window_blind">Persiennbutik</string>
@@ -928,7 +928,7 @@ Fortsätt gärna rapportera eventuella problem, hur små de än är, via ”Kont
     <string name="osm_interior_decoration">Inredningsbutik</string>
     <string name="osm_houseware">Hushållsbutik</string>
     <string name="osm_erotic">Erotikbutik</string>
-    <string name="osm_beauty">Skönhetsbutik</string>
+    <string name="osm_beauty">Skönhetssalong</string>
     <string name="osm_wine">Vinbutik</string>
     <string name="osm_dairy">Mejeributik</string>
     <string name="osm_cheese">Ostbutik</string>
@@ -986,7 +986,7 @@ Fortsätt gärna rapportera eventuella problem, hur små de än är, via ”Kont
     <string name="osm_handball">Handboll</string>
     <string name="osm_golf">Golf</string>
     <string name="osm_gaelic_games">Gäliska sporter</string>
-    <string name="osm_diving">Dykning</string>
+    <string name="osm_diving">Simhopp</string>
     <string name="osm_darts">Dart</string>
     <string name="osm_climbing_adventure">Klätterpark</string>
     <string name="osm_basketball">Basket</string>
@@ -1008,7 +1008,7 @@ Fortsätt gärna rapportera eventuella problem, hur små de än är, via ”Kont
     <string name="osm_candles">Ljusbutik</string>
     <string name="osm_hardware">Järnhandel</string>
     <string name="osm_gas">Gasolbutik</string>
-    <string name="osm_energy">Energibolag</string>
+    <string name="osm_energy">Butik för energiutrustning</string>
     <string name="osm_doityourself">Gör-det-själv-butik</string>
     <string name="osm_bathroom_furnishing">Badrumsbutik</string>
     <string name="osm_medical_supply">Butik för medicinsk utrustning</string>
@@ -1027,7 +1027,7 @@ Fortsätt gärna rapportera eventuella problem, hur små de än är, via ”Kont
     <string name="osm_hackerspace">Hackerspace</string>
     <string name="osm_lifeguard_base">Livräddningsstation</string>
     <string name="osm_roofer">Takläggare</string>
-    <string name="osm_rigger">Riggare</string>
+    <string name="osm_rigger">Båtriggare</string>
     <string name="osm_parquet_layer">Parkettläggare</string>
     <string name="osm_gardener">Trädgårdsmästare</string>
     <string name="osm_stable">Stall</string>
@@ -1109,7 +1109,7 @@ Fortsätt gärna rapportera eventuella problem, hur små de än är, via ”Kont
     <string name="osm_sailmaker">Segelmakare</string>
     <string name="osm_photographic_laboratory">Fotolab</string>
     <string name="osm_photographer">Fotograf</string>
-    <string name="osm_insulation">Isolering</string>
+    <string name="osm_insulation">Isoleringsfirma</string>
     <string name="osm_electrician">Elektriker</string>
     <string name="osm_dressmaker">Sömmerska</string>
     <string name="osm_caterer">Cateringfirma</string>
@@ -1123,7 +1123,7 @@ Fortsätt gärna rapportera eventuella problem, hur små de än är, via ”Kont
     <string name="osm_religion">Religiös organisation</string>
     <string name="osm_kiosk">Kiosk</string>
     <string name="osm_residential">Bostadsområde</string>
-    <string name="osm_food">Matställe</string>
+    <string name="osm_food">Livsmedelsbutik</string>
     <string name="osm_waterfall">Vattenfall</string>
     <string name="osm_boatyard">Båtvarv</string>
     <string name="osm_theme_park">Nöjespark</string>
@@ -1169,14 +1169,14 @@ Fortsätt gärna rapportera eventuella problem, hur små de än är, via ”Kont
     <string name="osm_alpine_hut">Fjällstuga</string>
     <string name="osm_plant">Kraftverk</string>
     <string name="osm_insurance">Försäkringskontor</string>
-    <string name="osm_airfield">Flygfält</string>
+    <string name="osm_airfield">Militärt flygfält</string>
     <string name="osm_water_tower">Vattentorn</string>
     <string name="osm_pumping_station">Pumpstation</string>
     <string name="osm_hot_water_tank">Varmvattentank</string>
     <string name="osm_campanile">Klocktorn</string>
     <string name="osm_sports_centre">Idrottsanläggning</string>
     <string name="osm_fitness_centre">Gym</string>
-    <string name="osm_beach_resort">Strandresort</string>
+    <string name="osm_beach_resort">Badstrand med service</string>
     <string name="osm_village_green">Byallmänning</string>
     <string name="osm_ship">Fartyg</string>
     <string name="osm_memorial">Minnesmärke</string>
@@ -1274,7 +1274,7 @@ Fortsätt gärna rapportera eventuella problem, hur små de än är, via ”Kont
     <string name="osm_pharmacy">Apotek</string>
     <string name="osm_kneipp_water_cure">Kneippkur</string>
     <string name="osm_food_court">Matgalleria</string>
-    <string name="osm_chemist">Apotek</string>
+    <string name="osm_chemist">Drogeri</string>
     <string name="osm_checkpoint">Kontrollpunkt</string>
     <string name="osm_dog_park">Hundrastgård</string>
     <string name="osm_kissing_gate">Passagegrind</string>
@@ -1306,7 +1306,7 @@ Fortsätt gärna rapportera eventuella problem, hur små de än är, via ”Kont
     <string name="osm_kent_carriage_gap">Vagnspassage</string>
     <string name="osm_shared_space">Delat utrymme</string>
     <string name="osm_cliff">Stup</string>
-    <string name="osm_training_area">Övningsområde</string>
+    <string name="osm_training_area">Militärt övningsområde</string>
     <string name="osm_log">Stock</string>
     <string name="osm_jersey_barrier">Betongbarriär</string>
     <string name="osm_construction_site">Byggarbetsplats</string>
@@ -1536,7 +1536,7 @@ Fortsätt gärna rapportera eventuella problem, hur små de än är, via ”Kont
     <string name="osm_busway">Bussgata</string>
     <string name="osm_bus_guideway">Spårbussbana</string>
     <string name="osm_ferry">Färjerutt</string>
-    <string name="osm_transit">Kollektivtrafikrutt</string>
+    <string name="osm_transit">Spårvägs- eller tunnelbanelinje</string>
     <string name="osm_tunnel">Tunnel</string>
     <string name="directions_transit_stop_near_settlement">%1$s, %2$s</string>
     <string name="directions_transit_stop_near_poi">%1$s nära %2$s</string>

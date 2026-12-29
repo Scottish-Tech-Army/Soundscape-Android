@@ -164,3 +164,16 @@ Also changed: `relative_left_right_direction_ahead_left`, `relative_left_right_d
 - `osm_rigger` «Hijsmonteur» works with lifting gear, not sailing boats → «Scheepstuiger»
 - `osm_access_point` «Toegangspunt» is an entrance or a Wi-Fi access point → «Locatiebord voor noodgevallen»
 - `tour_beacon_demo_locked` «vlak voor u houden» is heard as "right in front of you" → «plat voor u houden», as in the help pages
+
+**2026-12-29 — map names whose English was misleading, no speaker involved.** Nineteen English names were changed to say what the feature is, and the comment of `osm_beach_resort` was corrected: it is a managed bathing beach, not a holiday resort. All `unconfirmed`.
+- `osm_sun_protection` «Zonnebeschermingswinkel» → «Zonweringsbedrijf»
+- `osm_diving` «Duiklocatie» → «Schoonspringlocatie»
+- `osm_food` «Voedselwinkel» → «Levensmiddelenwinkel»
+- `osm_insulation` «Isolatie» → «Isolatiebedrijf»
+- `osm_airfield` «Vliegveld» → «Militair vliegveld»
+- `osm_transit` «Route openbaar vervoer» → «Tram- of metrolijn»
+- `osm_navigationaid` «Navigatiehulpmiddel» → «Luchtvaartnavigatiemiddel»
+- `osm_training_area` «Oefenterrein» → «Militair oefenterrein»
+- `osm_signal` «Signaal» → «Spoorwegsein»
+- `osm_energy` «Energiebedrijf» → «Winkel voor energieapparatuur»
+- `osm_beach_resort` «Strandresort» → «Strandbad»

@@ -133,3 +133,25 @@ Not changed: `directions_ahead_road…` is still a question on the sheet, but th
 
 **2026-12-28 — findings of `scripts/check-translations.py`, no speaker involved.** Names that two different features shared, or that differed for the same English, compared with the names in OpenStreetMap's editor where it has them. All `unconfirmed`.
 - `osm_water_tank` «पानी की टंकी» → «अग्निशमन जल टंकी»
+
+**2026-12-29 — map names whose English was misleading, no speaker involved.** Nineteen English names were changed to say what the feature is, and the comment of `osm_beach_resort` was corrected: it is a managed bathing beach, not a holiday resort. All `unconfirmed`.
+- `osm_access_point` «प्रवेश बिंदु» → «आपातकालीन स्थान चिह्न»
+- `osm_sun_protection` «धूप से सुरक्षा की दुकान» → «सायबान और ब्लाइंड की दुकान»
+- `osm_coffee` «कॉफ़ी की दुकान» → «कॉफ़ी बीन्स की दुकान»
+- `osm_diving` «डाइविंग» → «डाइविंग बोर्ड»
+- `osm_fireplace` «अंगीठी» → «फ़ायरप्लेस की दुकान»
+- `osm_craft` «हस्तशिल्प की दुकान» → «कला और शिल्प सामग्री की दुकान»
+- `osm_chemist` «केमिस्ट की दुकान» → «प्रसाधन और सफ़ाई सामान की दुकान»
+- `osm_rigger` «रिगर» → «पाल-नाव की रस्सियाँ लगाने वाला»
+- `osm_rc_car` «रिमोट-कंट्रोल कार» → «रिमोट-कंट्रोल कार ट्रैक»
+- `osm_beauty` «ब्यूटी शॉप» → «ब्यूटी पार्लर»
+- `osm_food` «खाद्य दुकान» → «खाद्य सामग्री की दुकान»
+- `osm_insulation` «इन्सुलेशन» → «इन्सुलेशन लगाने वाला»
+- `osm_airfield` «हवाई पट्टी» → «सैन्य हवाई पट्टी»
+- `osm_tea` «चाय की दुकान» → «चायपत्ती की दुकान»
+- `osm_transit` «परिवहन मार्ग» → «मेट्रो या ट्राम लाइन»
+- `osm_navigationaid` «नौवहन सहायक» → «विमान नेविगेशन संकेत»
+- `osm_training_area` «प्रशिक्षण क्षेत्र» → «सैन्य प्रशिक्षण क्षेत्र»
+- `osm_signal` «सिग्नल» → «रेलवे सिग्नल»
+- `osm_energy` «ऊर्जा कंपनी» → «सौर ऊर्जा उपकरण की दुकान»
+- `osm_beach_resort` «बीच रिज़ॉर्ट» → «सुविधाओं वाला समुद्र तट»

@@ -97,3 +97,24 @@ Left for a speaker:
 **2026-12-28 — findings of `scripts/check-translations.py`, no speaker involved.** Names that two different features shared, or that differed for the same English, compared with the names in OpenStreetMap's editor where it has them. All `unconfirmed`.
 - `osm_beauty` «సౌందర్య సాధనాల దుకాణం» → «బ్యూటీ పార్లర్»
 - `osm_pitch_climbing` «అధిరోహణ ప్రాంతం» → «రాక్ క్లైంబింగ్ ప్రాంతం»
+
+**2026-12-29 — map names whose English was misleading, no speaker involved.** Nineteen English names were changed to say what the feature is, and the comment of `osm_beach_resort` was corrected: it is a managed bathing beach, not a holiday resort. All `unconfirmed`.
+- `osm_access_point` «యాక్సెస్ పాయింట్» → «అత్యవసర స్థాన సూచిక»
+- `osm_sun_protection` «ఎండ నుండి రక్షణ దుకాణం» → «సన్‌షేడ్‌ల దుకాణం»
+- `osm_coffee` «కాఫీ దుకాణం» → «కాఫీ పొడి దుకాణం»
+- `osm_diving` «డైవింగ్» → «డైవింగ్ బోర్డ్»
+- `osm_fireplace` «ఫైర్‌ప్లేస్» → «ఫైర్‌ప్లేస్ దుకాణం»
+- `osm_craft` «క్రాఫ్ట్ దుకాణం» → «క్రాఫ్ట్ సామగ్రి దుకాణం»
+- `osm_chemist` «కెమిస్ట్ దుకాణం» → «పరిశుభ్రత వస్తువుల దుకాణం»
+- `osm_rigger` «రిగ్గర్» → «నౌకా తాళ్ల తయారీదారు»
+- `osm_rc_car` «రిమోట్ కంట్రోల్ కారు» → «రిమోట్ కంట్రోల్ కార్ల ట్రాక్»
+- `osm_food` «ఆహార దుకాణం» → «ఆహార పదార్థాల దుకాణం»
+- `osm_insulation` «ఇన్సులేషన్» → «ఇన్సులేషన్ సేవలు»
+- `osm_airfield` «విమానాశ్రయ మైదానం» → «సైనిక విమాన క్షేత్రం»
+- `osm_tea` «టీ దుకాణం» → «టీ పొడి దుకాణం»
+- `osm_transit` «ట్రాన్సిట్ మార్గం» → «ట్రామ్ లేదా మెట్రో లైన్»
+- `osm_navigationaid` «నావిగేషన్ సహాయం» → «విమాన నావిగేషన్ పరికరం»
+- `osm_training_area` «శిక్షణ ప్రాంతం» → «సైనిక శిక్షణ ప్రాంతం»
+- `osm_signal` «సిగ్నల్» → «రైల్వే సిగ్నల్»
+- `osm_energy` «ఇంధన సంస్థ» → «విద్యుత్ ఉత్పత్తి పరికరాల దుకాణం»
+- `osm_beach_resort` «బీచ్ రిసార్ట్» → «సౌకర్యాలున్న బీచ్»

@@ -454,3 +454,22 @@ Also changed the same day:
 Also changed: `offline_maps_free_space`, `offline_maps_storage`, `settings_search_auto`, `settings_theme_auto`, `menu_manage_locale`, `settings_voice_command_listening_prompt_description`, `location_detail_action_edit_hint`, `tour_create_marker_done`, `universal_links_marker_share_message`, `osm_pylon` «Torre de alta tensión», `osm_camp_site` «Camping», `osm_chemist` «Parafarmacia», `osm_fire_flapper` «Batefuegos», `osm_bunker_silo` «Silo trinchera», `osm_climbing_adventure` «Parque de aventura», `osm_dormitory` «Residencia de estudiantes», `osm_kiln` «Horno de cerámica», `osm_water` «Masa de agua», `osm_block` «Bloque de hormigón», `osm_religion` «Lugar religioso», `osm_rc_car` «Circuito de coches teledirigidos», `osm_multi` «Instalación polivalente», `osm_jersey_barrier` «Barrera de hormigón», `osm_unmanaged_crossing` «Paso de peatones sin semáforo», `osm_beachvolleyball` «Pista de vóley playa», `osm_realtor` «Agencia inmobiliaria», `osm_consumer_electronics_store` «Tienda de electrónica».
 
 Left for a speaker: `street_description_until` «a 50 metros hasta …»; would it be clearer without «a»? The string was reworked in the September 2026 speaker round with «a» kept.
+
+**2026-12-29 — map names whose English was misleading, no speaker involved.** Nineteen English names were changed to say what the feature is, and the comment of `osm_beach_resort` was corrected: it is a managed bathing beach, not a holiday resort. All `unconfirmed`.
+- `osm_access_point` «Punto de acceso» → «Punto de localización para emergencias»
+- `osm_sun_protection` «Tienda de protección solar» → «Tienda de toldos»
+- `osm_coffee` «Cafetería» → «Tienda de café»
+- `osm_diving` «Buceo» → «Saltos de trampolín»
+- `osm_fireplace` «Chimenea» → «Tienda de chimeneas»
+- `osm_craft` «Tienda de artesanía» → «Tienda de manualidades»
+- `osm_rigger` «Especialista en rigging» → «Taller de jarcias»
+- `osm_beauty` «Tienda de belleza» → «Salón de belleza»
+- `osm_food` «Establecimiento de comida» → «Tienda de alimentos»
+- `osm_insulation` «Aislamiento» → «Empresa de aislamientos»
+- `osm_airfield` «Aeródromo» → «Aeródromo militar»
+- `osm_transit` «Ruta de transporte público» → «Línea de tranvía o metro»
+- `osm_navigationaid` «Ayuda a la navegación» → «Ayuda a la navegación aérea»
+- `osm_training_area` «Zona de entrenamiento» → «Zona de entrenamiento militar»
+- `osm_signal` «Señal» → «Señal ferroviaria»
+- `osm_energy` «Empresa energética» → «Tienda de equipos de energía»
+- `osm_beach_resort` «Resort de playa» → «Playa con servicios»

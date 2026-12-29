@@ -646,7 +646,7 @@ Continua a segnalarci eventuali problemi, per quanto piccoli, tramite «Contatta
     <string name="osm_information_point">Punto informazioni</string>
     <string name="osm_wetland">Zona umida</string>
     <string name="osm_mud">Fango</string>
-    <string name="osm_access_point">Punto di accesso</string>
+    <string name="osm_access_point">Punto di riferimento per i soccorsi</string>
     <string name="osm_life_ring">Salvagente</string>
     <string name="osm_generic_info">Informazione generica</string>
     <string name="osm_turntable">Piattaforma girevole</string>
@@ -657,7 +657,7 @@ Continua a segnalarci eventuali problemi, per quanto piccoli, tramite «Contatta
     <string name="osm_bird_hide">Capanno per osservazione degli uccelli</string>
     <string name="osm_transformer_tower">Torre del trasformatore</string>
     <string name="osm_generic_object">Oggetto generico</string>
-    <string name="osm_signal">Segnale</string>
+    <string name="osm_signal">Segnale ferroviario</string>
     <string name="osm_rock">Roccia</string>
     <string name="osm_kiln">Fornace</string>
     <string name="osm_crane">Gru</string>
@@ -666,7 +666,7 @@ Continua a segnalarci eventuali problemi, per quanto piccoli, tramite «Contatta
     <string name="osm_lifeguard_platform">Torretta del bagnino</string>
     <string name="osm_water_tank">Serbatoio d'acqua</string>
     <string name="osm_sty">Porcilaia</string>
-    <string name="osm_navigationaid">Aiuto alla navigazione</string>
+    <string name="osm_navigationaid">Aiuto alla navigazione aerea</string>
     <string name="osm_terminal">Terminal</string>
     <string name="osm_water_tap">Rubinetto dell'acqua potabile</string>
     <string name="osm_water_well">Pozzo d'acqua</string>
@@ -708,7 +708,7 @@ Continua a segnalarci eventuali problemi, per quanto piccoli, tramite «Contatta
     <string name="osm_trade">Rivendita di materiali edili</string>
     <string name="osm_garden_centre">Centro di giardinaggio</string>
     <string name="osm_florist">Fioraio</string>
-    <string name="osm_fireplace">Caminetto</string>
+    <string name="osm_fireplace">Negozio di caminetti e stufe</string>
     <string name="osm_massage">Centro massaggi</string>
     <string name="osm_herbalist">Erboristeria</string>
     <string name="osm_bag">Negozio di borse</string>
@@ -724,7 +724,7 @@ Continua a segnalarci eventuali problemi, per quanto piccoli, tramite «Contatta
     <string name="osm_wildlife_hide">Capanno per osservazione della fauna</string>
     <string name="osm_watchmaker">Orologeria</string>
     <string name="osm_tinsmith">Officina di lattoniere</string>
-    <string name="osm_sun_protection">Negozio di prodotti solari</string>
+    <string name="osm_sun_protection">Negozio di tende da sole</string>
     <string name="osm_sculptor">Laboratorio di scultura</string>
     <string name="osm_metal_construction">Carpenteria metallica</string>
     <string name="osm_handicraft">Negozio di prodotti artigianali</string>
@@ -803,7 +803,7 @@ Continua a segnalarci eventuali problemi, per quanto piccoli, tramite «Contatta
     <string name="osm_books">Libreria</string>
     <string name="osm_bookmaker">Agenzia di scommesse</string>
     <string name="osm_photo">Negozio di fotografia</string>
-    <string name="osm_craft">Negozio di artigianato</string>
+    <string name="osm_craft">Negozio di materiale per hobby creativi</string>
     <string name="osm_motorcycle">Negozio di motociclette</string>
     <string name="osm_hunting">Negozio di articoli per caccia</string>
     <string name="osm_window_blind">Negozio di tende e veneziane</string>
@@ -820,7 +820,7 @@ Continua a segnalarci eventuali problemi, per quanto piccoli, tramite «Contatta
     <string name="osm_baby_goods">Negozio di prodotti per bambini</string>
     <string name="osm_tea">Negozio di tè</string>
     <string name="osm_pasta">Negozio di pasta</string>
-    <string name="osm_coffee">Caffetteria</string>
+    <string name="osm_coffee">Negozio di caffè</string>
     <string name="osm_quango">Ente pubblico</string>
     <string name="osm_political_party">Partito politico</string>
     <string name="osm_association">Associazione</string>
@@ -990,7 +990,7 @@ Continua a segnalarci eventuali problemi, per quanto piccoli, tramite «Contatta
     <string name="osm_handball">Pallamano</string>
     <string name="osm_golf">Golf</string>
     <string name="osm_gaelic_games">Giochi gaelici</string>
-    <string name="osm_diving">Immersione</string>
+    <string name="osm_diving">Tuffi</string>
     <string name="osm_darts">Freccette</string>
     <string name="osm_climbing_adventure">Parco avventura</string>
     <string name="osm_basketball">Pallacanestro</string>
@@ -1012,7 +1012,7 @@ Continua a segnalarci eventuali problemi, per quanto piccoli, tramite «Contatta
     <string name="osm_candles">Negozio di candele</string>
     <string name="osm_hardware">Ferramenta</string>
     <string name="osm_gas">Negozio di bombole di gas</string>
-    <string name="osm_energy">Fornitore di energia</string>
+    <string name="osm_energy">Negozio di impianti per l'energia</string>
     <string name="osm_doityourself">Negozio fai-da-te</string>
     <string name="osm_bathroom_furnishing">Negozio di arredamento per il bagno</string>
     <string name="osm_medical_supply">Negozio di forniture mediche</string>
@@ -1031,7 +1031,7 @@ Continua a segnalarci eventuali problemi, per quanto piccoli, tramite «Contatta
     <string name="osm_hackerspace">Spazio hacker</string>
     <string name="osm_lifeguard_base">Postazione dei bagnini</string>
     <string name="osm_roofer">Tettoista</string>
-    <string name="osm_rigger">Addetto al montaggio di impianti di sollevamento</string>
+    <string name="osm_rigger">Attrezzatore di barche a vela</string>
     <string name="osm_parquet_layer">Posatore di parquet</string>
     <string name="osm_gardener">Giardiniere</string>
     <string name="osm_stable">Scuderia</string>
@@ -1113,7 +1113,7 @@ Continua a segnalarci eventuali problemi, per quanto piccoli, tramite «Contatta
     <string name="osm_sailmaker">Veleria</string>
     <string name="osm_photographic_laboratory">Laboratorio fotografico</string>
     <string name="osm_photographer">Fotografo</string>
-    <string name="osm_insulation">Isolamento</string>
+    <string name="osm_insulation">Impresa di isolamento termico</string>
     <string name="osm_electrician">Elettricista</string>
     <string name="osm_dressmaker">Sartoria</string>
     <string name="osm_caterer">Servizio di catering</string>
@@ -1127,7 +1127,7 @@ Continua a segnalarci eventuali problemi, per quanto piccoli, tramite «Contatta
     <string name="osm_religion">Organizzazione religiosa</string>
     <string name="osm_kiosk">Chiosco</string>
     <string name="osm_residential">Zona residenziale</string>
-    <string name="osm_food">Punto ristoro</string>
+    <string name="osm_food">Negozio di alimentari</string>
     <string name="osm_waterfall">Cascata</string>
     <string name="osm_boatyard">Cantiere navale</string>
     <string name="osm_theme_park">Parco divertimenti</string>
@@ -1173,14 +1173,14 @@ Continua a segnalarci eventuali problemi, per quanto piccoli, tramite «Contatta
     <string name="osm_alpine_hut">Rifugio alpino</string>
     <string name="osm_plant">Centrale elettrica</string>
     <string name="osm_insurance">Agenzia assicurativa</string>
-    <string name="osm_airfield">Aviosuperficie</string>
+    <string name="osm_airfield">Aeroporto militare</string>
     <string name="osm_water_tower">Torre dell'acqua</string>
     <string name="osm_pumping_station">Stazione di pompaggio</string>
     <string name="osm_hot_water_tank">Serbatoio per acqua calda</string>
     <string name="osm_campanile">Campanile</string>
     <string name="osm_sports_centre">Centro sportivo</string>
     <string name="osm_fitness_centre">Centro fitness</string>
-    <string name="osm_beach_resort">Località balneare</string>
+    <string name="osm_beach_resort">Stabilimento balneare</string>
     <string name="osm_village_green">Area verde del villaggio</string>
     <string name="osm_ship">Nave</string>
     <string name="osm_memorial">Monumento commemorativo</string>
@@ -1278,7 +1278,7 @@ Continua a segnalarci eventuali problemi, per quanto piccoli, tramite «Contatta
     <string name="osm_pharmacy">Farmacia</string>
     <string name="osm_kneipp_water_cure">Cura Kneipp</string>
     <string name="osm_food_court">Area ristoro</string>
-    <string name="osm_chemist">Parafarmacia</string>
+    <string name="osm_chemist">Negozio di prodotti per l'igiene e la casa</string>
     <string name="osm_checkpoint">Posto di controllo</string>
     <string name="osm_dog_park">Parco per cani</string>
     <string name="osm_kissing_gate">Cancelletto a passaggio limitato</string>
@@ -1310,7 +1310,7 @@ Continua a segnalarci eventuali problemi, per quanto piccoli, tramite «Contatta
     <string name="osm_kent_carriage_gap">Passaggio per carrozze tipo Kent</string>
     <string name="osm_shared_space">Spazio condiviso</string>
     <string name="osm_cliff">Dirupo</string>
-    <string name="osm_training_area">Area di addestramento</string>
+    <string name="osm_training_area">Area di addestramento militare</string>
     <string name="osm_log">Tronco</string>
     <string name="osm_jersey_barrier">Barriera Jersey</string>
     <string name="osm_construction_site">Cantiere</string>
@@ -1552,7 +1552,7 @@ Continua a segnalarci eventuali problemi, per quanto piccoli, tramite «Contatta
     <string name="osm_busway">Strada riservata agli autobus</string>
     <string name="osm_bus_guideway">Percorso guidato per autobus</string>
     <string name="osm_ferry">Linea traghetto</string>
-    <string name="osm_transit">Linea di trasporto pubblico</string>
+    <string name="osm_transit">Linea di tram o metropolitana</string>
     <string name="osm_tunnel">Galleria</string>
     <string name="directions_transit_stop_near_settlement">%1$s, %2$s</string>
     <string name="directions_transit_stop_near_poi">%1$s vicino {it:a %2$s}</string>

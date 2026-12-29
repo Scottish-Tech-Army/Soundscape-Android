@@ -230,7 +230,7 @@
     <string name="osm_information_point">Infopunkt</string>
     <string name="osm_wetland">Märgala</string>
     <string name="osm_mud">Muda</string>
-    <string name="osm_access_point">Ligipääsupunkt</string>
+    <string name="osm_access_point">Hädaabi asukohatähis</string>
     <string name="osm_life_ring">Päästerõngas</string>
     <string name="osm_generic_info">Üldine teave</string>
     <string name="osm_turntable">Pöördlaud</string>
@@ -241,7 +241,7 @@
     <string name="osm_bird_hide">Linnuvaatluskoda</string>
     <string name="osm_transformer_tower">Trafotorn</string>
     <string name="osm_generic_object">Üldine objekt</string>
-    <string name="osm_signal">Signaal</string>
+    <string name="osm_signal">Raudteesignaal</string>
     <string name="osm_rock">Rahn</string>
     <string name="osm_kiln">Põletusahi</string>
     <string name="osm_crane">Kraana</string>
@@ -250,7 +250,7 @@
     <string name="osm_lifeguard_platform">Rannavalve platvorm</string>
     <string name="osm_water_tank">Veemahuti</string>
     <string name="osm_sty">Seasula</string>
-    <string name="osm_navigationaid">Navigatsioonimärk</string>
+    <string name="osm_navigationaid">Lennunavigatsiooniseade</string>
     <string name="osm_terminal">Terminal</string>
     <string name="osm_water_tap">Veekraan</string>
     <string name="osm_water_well">Kaev</string>
@@ -292,7 +292,7 @@
     <string name="osm_trade">Ehitusmaterjalide kauplus</string>
     <string name="osm_garden_centre">Aiakeskus</string>
     <string name="osm_florist">Lillepood</string>
-    <string name="osm_fireplace">Kamin</string>
+    <string name="osm_fireplace">Kaminapood</string>
     <string name="osm_massage">Massaaž</string>
     <string name="osm_herbalist">Ravimtaimede pood</string>
     <string name="osm_bag">Kotipood</string>
@@ -308,7 +308,7 @@
     <string name="osm_wildlife_hide">Loomavaatlusvarjualune</string>
     <string name="osm_watchmaker">Kellassepa töökoda</string>
     <string name="osm_tinsmith">Plekksepatöökoda</string>
-    <string name="osm_sun_protection">Päikesekaitsevahendite pood</string>
+    <string name="osm_sun_protection">Markiiside ja ruloode valmistaja</string>
     <string name="osm_sculptor">Skulptoristuudio</string>
     <string name="osm_metal_construction">Metallikonstruktsioonide töökoda</string>
     <string name="osm_handicraft">Käsitööpood</string>
@@ -404,7 +404,7 @@
     <string name="osm_baby_goods">Beebikaupade pood</string>
     <string name="osm_tea">Teepood</string>
     <string name="osm_pasta">Pastapood</string>
-    <string name="osm_coffee">Kohvik</string>
+    <string name="osm_coffee">Kohvipood</string>
     <string name="osm_quango">Avalik-õiguslik asutus</string>
     <string name="osm_political_party">Erakonna kontor</string>
     <string name="osm_association">Ühing</string>
@@ -734,7 +734,7 @@ Palun anna edaspidigi kõigist probleemidest teada, olgu need kui tahes väikese
     <string name="osm_sailmaker">Purjetegija</string>
     <string name="osm_photographic_laboratory">Fotolabor</string>
     <string name="osm_photographer">Fotograaf</string>
-    <string name="osm_insulation">Soojustus</string>
+    <string name="osm_insulation">Soojustusettevõte</string>
     <string name="osm_electrician">Elektrik</string>
     <string name="osm_dressmaker">Õmbleja</string>
     <string name="osm_caterer">Toitlustaja</string>
@@ -748,7 +748,7 @@ Palun anna edaspidigi kõigist probleemidest teada, olgu need kui tahes väikese
     <string name="osm_religion">Usuorganisatsioon</string>
     <string name="osm_kiosk">Kiosk</string>
     <string name="osm_residential">Elamurajoon</string>
-    <string name="osm_food">Toidukoht</string>
+    <string name="osm_food">Toidupood</string>
     <string name="osm_waterfall">Juga</string>
     <string name="osm_boatyard">Paaditöökoda</string>
     <string name="osm_theme_park">Teemapark</string>
@@ -794,14 +794,14 @@ Palun anna edaspidigi kõigist probleemidest teada, olgu need kui tahes väikese
     <string name="osm_alpine_hut">Mägionn</string>
     <string name="osm_plant">Elektrijaam</string>
     <string name="osm_insurance">Kindlustusbüroo</string>
-    <string name="osm_airfield">Lennuväli</string>
+    <string name="osm_airfield">Sõjaväelennuväli</string>
     <string name="osm_water_tower">Veetorn</string>
     <string name="osm_pumping_station">Pumbajaam</string>
     <string name="osm_hot_water_tank">Soojaveemahuti</string>
     <string name="osm_campanile">Kellatorn</string>
     <string name="osm_sports_centre">Spordikeskus</string>
     <string name="osm_fitness_centre">Fitnessikeskus</string>
-    <string name="osm_beach_resort">Rannakuurort</string>
+    <string name="osm_beach_resort">Supelrand</string>
     <string name="osm_village_green">Küla haljasala</string>
     <string name="osm_ship">Laev</string>
     <string name="osm_memorial">Mälestusmärk</string>
@@ -943,7 +943,7 @@ Palun anna edaspidigi kõigist probleemidest teada, olgu need kui tahes väikese
     <string name="osm_handball">Käsipall</string>
     <string name="osm_golf">Golf</string>
     <string name="osm_gaelic_games">Gaeli spordimängud</string>
-    <string name="osm_diving">Sukeldumine</string>
+    <string name="osm_diving">Vettehüpped</string>
     <string name="osm_darts">Noolemäng</string>
     <string name="osm_climbing_adventure">Seikluspark</string>
     <string name="osm_basketball">Korvpall</string>
@@ -965,7 +965,7 @@ Palun anna edaspidigi kõigist probleemidest teada, olgu need kui tahes väikese
     <string name="osm_candles">Küünlapood</string>
     <string name="osm_hardware">Rauapood</string>
     <string name="osm_gas">Balloonigaasi kauplus</string>
-    <string name="osm_energy">Energiaettevõte</string>
+    <string name="osm_energy">Energiaseadmete pood</string>
     <string name="osm_doityourself">Ehituspood</string>
     <string name="osm_bathroom_furnishing">Vannitoapood</string>
     <string name="osm_medical_supply">Meditsiinitarvete pood</string>
@@ -984,7 +984,7 @@ Palun anna edaspidigi kõigist probleemidest teada, olgu need kui tahes väikese
     <string name="osm_hackerspace">Häkkerikoda</string>
     <string name="osm_lifeguard_base">Vetelpäästejaam</string>
     <string name="osm_roofer">Katuseehitaja</string>
-    <string name="osm_rigger">Rigger</string>
+    <string name="osm_rigger">Taglasemeister</string>
     <string name="osm_parquet_layer">Parketipaigaldaja</string>
     <string name="osm_gardener">Aednik</string>
     <string name="osm_stable">Tall</string>
@@ -1079,7 +1079,7 @@ Palun anna edaspidigi kõigist probleemidest teada, olgu need kui tahes väikese
     <string name="osm_pharmacy">Apteek</string>
     <string name="osm_kneipp_water_cure">Kneippi veeravi</string>
     <string name="osm_food_court">Toitlustusala</string>
-    <string name="osm_chemist">Apteek</string>
+    <string name="osm_chemist">Drogerii</string>
     <string name="osm_checkpoint">Kontrollpunkt</string>
     <string name="osm_dog_park">Koerteväljak</string>
     <string name="osm_kissing_gate">Jalgvärav</string>
@@ -1115,7 +1115,7 @@ Palun anna edaspidigi kõigist probleemidest teada, olgu need kui tahes väikese
     <string name="osm_kent_carriage_gap">Kenti vankriava</string>
     <string name="osm_shared_space">Jagatud ala</string>
     <string name="osm_cliff">Järsak</string>
-    <string name="osm_training_area">Väljaõppeala</string>
+    <string name="osm_training_area">Sõjaväe harjutusväli</string>
     <string name="osm_log">Palk</string>
     <string name="osm_jersey_barrier">Betoonpiire</string>
     <string name="osm_construction_site">Ehitusplats</string>
@@ -1175,7 +1175,7 @@ Palun anna edaspidigi kõigist probleemidest teada, olgu need kui tahes väikese
     <string name="osm_busway">Bussitee</string>
     <string name="osm_bus_guideway">Bussijuhttee</string>
     <string name="osm_ferry">Praamiliin</string>
-    <string name="osm_transit">Ühistranspordimarsruut</string>
+    <string name="osm_transit">Trammi- või metrooliin</string>
     <string name="osm_tunnel">Tunnel</string>
     <string name="osm_range">Lasketiir</string>
     <string name="osm_ambulance_station">Kiirabijaam</string>

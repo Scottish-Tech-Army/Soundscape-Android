@@ -187,3 +187,21 @@ Also changed the same day:
 Words made consistent: «основно меню», «мултимедийни контроли», «Начален екран», service road «Обслужващ път», Wi-Fi. Also changed: `callouts_streets_and_junctions_description` (now covers vehicles), `osm_pylon`, `osm_bmx`, `osm_table_soccer` «Джаги», `osm_water`, and swimming, climbing, paragliding, estate agent and electronics names that differed for the same English.
 
 **2026-12-28 — changes from the full review undone after checking the map data, no speaker involved.** `osm_mast` is «Мачта» again. «Антенна мачта» was too narrow: in OpenStreetMap about 60% of masts are for communications, but 30% carry lights.
+
+**2026-12-29 — map names whose English was misleading, no speaker involved.** Nineteen English names were changed to say what the feature is, and the comment of `osm_beach_resort` was corrected: it is a managed bathing beach, not a holiday resort. All `unconfirmed`.
+- `osm_access_point` «Точка за достъп» → «Табела за спешни случаи»
+- `osm_sun_protection` «Магазин за слънцезащита» → «Фирма за сенници и щори»
+- `osm_coffee` «Кафене» → «Магазин за кафе»
+- `osm_diving` «Гмуркане» → «Скокове във вода»
+- `osm_fireplace` «Камина» → «Магазин за камини»
+- `osm_craft` «Магазин за занаяти» → «Магазин за творчески материали»
+- `osm_rigger` «Такелажник» → «Майстор на корабен такелаж»
+- `osm_rc_car` «Радиоуправляем автомобил» → «Писта за радиоуправляеми коли»
+- `osm_insulation` «Изолации» → «Фирма за изолации»
+- `osm_airfield` «Летателно поле» → «Военно летище»
+- `osm_transit` «Транспортна линия» → «Трамвайна или метро линия»
+- `osm_navigationaid` «Навигационно средство» → «Авиационно навигационно средство»
+- `osm_training_area` «Тренировъчна зона» → «Военен полигон»
+- `osm_signal` «Сигнал» → «Железопътен сигнал»
+- `osm_energy` «Енергийна компания» → «Магазин за енергийно оборудване»
+- `osm_beach_resort` «Плажен курорт» → «Уреден плаж»

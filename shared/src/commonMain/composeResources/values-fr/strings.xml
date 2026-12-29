@@ -646,7 +646,7 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="osm_information_point">Point d'information</string>
     <string name="osm_wetland">Zone humide</string>
     <string name="osm_mud">Boue</string>
-    <string name="osm_access_point">Point d'accès</string>
+    <string name="osm_access_point">Point de rencontre des secours</string>
     <string name="osm_life_ring">Bouée de sauvetage</string>
     <string name="osm_generic_info">Information générique</string>
     <string name="osm_turntable">Plaque tournante</string>
@@ -657,7 +657,7 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="osm_bird_hide">Observatoire ornithologique</string>
     <string name="osm_transformer_tower">Tour transformateur</string>
     <string name="osm_generic_object">Objet générique</string>
-    <string name="osm_signal">Signal</string>
+    <string name="osm_signal">Signal ferroviaire</string>
     <string name="osm_rock">Rocher</string>
     <string name="osm_kiln">Four à céramique</string>
     <string name="osm_crane">Grue</string>
@@ -666,7 +666,7 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="osm_lifeguard_platform">Plate-forme de sauveteur</string>
     <string name="osm_water_tank">Réservoir d'eau</string>
     <string name="osm_sty">Porcherie</string>
-    <string name="osm_navigationaid">Aide à la navigation</string>
+    <string name="osm_navigationaid">Aide à la navigation aérienne</string>
     <string name="osm_terminal">Terminal</string>
     <string name="osm_water_tap">Robinet d'eau potable</string>
     <string name="osm_water_well">Puits</string>
@@ -708,7 +708,7 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="osm_trade">Négoce de matériaux</string>
     <string name="osm_garden_centre">Jardinerie</string>
     <string name="osm_florist">Fleuriste</string>
-    <string name="osm_fireplace">Cheminée</string>
+    <string name="osm_fireplace">Magasin de cheminées</string>
     <string name="osm_massage">Salon de massage</string>
     <string name="osm_herbalist">Herboristerie</string>
     <string name="osm_bag">Magasin de sacs et bagages</string>
@@ -1012,7 +1012,7 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="osm_candles">Magasin de bougies</string>
     <string name="osm_hardware">Quincaillerie</string>
     <string name="osm_gas">Magasin de bouteilles de gaz</string>
-    <string name="osm_energy">Fournisseur d'énergie</string>
+    <string name="osm_energy">Magasin d'équipements énergétiques</string>
     <string name="osm_doityourself">Magasin de bricolage</string>
     <string name="osm_bathroom_furnishing">Magasin d'aménagement de salle de bains</string>
     <string name="osm_medical_supply">Magasin de matériel médical</string>
@@ -1113,7 +1113,7 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="osm_sailmaker">Fabricant de voiles</string>
     <string name="osm_photographic_laboratory">Laboratoire photographique</string>
     <string name="osm_photographer">Photographe</string>
-    <string name="osm_insulation">Isolation</string>
+    <string name="osm_insulation">Entreprise d'isolation</string>
     <string name="osm_electrician">Électricien</string>
     <string name="osm_dressmaker">Couturier</string>
     <string name="osm_caterer">Traiteur</string>
@@ -1173,14 +1173,14 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="osm_alpine_hut">Refuge alpin</string>
     <string name="osm_plant">Centrale électrique</string>
     <string name="osm_insurance">Agence d'assurance</string>
-    <string name="osm_airfield">Terrain d'aviation</string>
+    <string name="osm_airfield">Aérodrome militaire</string>
     <string name="osm_water_tower">Château d'eau</string>
     <string name="osm_pumping_station">Station de pompage</string>
     <string name="osm_hot_water_tank">Réservoir d'eau chaude</string>
     <string name="osm_campanile">Campanile</string>
     <string name="osm_sports_centre">Centre sportif</string>
     <string name="osm_fitness_centre">Salle de sport</string>
-    <string name="osm_beach_resort">Station balnéaire</string>
+    <string name="osm_beach_resort">Plage aménagée</string>
     <string name="osm_village_green">Espace vert communal</string>
     <string name="osm_ship">Navire</string>
     <string name="osm_memorial">Mémorial</string>
@@ -1310,7 +1310,7 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="osm_kent_carriage_gap">Passage pour attelages de type Kent</string>
     <string name="osm_shared_space">Espace partagé</string>
     <string name="osm_cliff">Falaise</string>
-    <string name="osm_training_area">Zone d'entraînement</string>
+    <string name="osm_training_area">Zone d'entraînement militaire</string>
     <string name="osm_log">Tronc d'arbre</string>
     <string name="osm_jersey_barrier">Séparateur en béton</string>
     <string name="osm_construction_site">Chantier</string>
@@ -1552,7 +1552,7 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="osm_busway">Voie réservée aux bus</string>
     <string name="osm_bus_guideway">Voie guidée pour bus</string>
     <string name="osm_ferry">Traversée en ferry</string>
-    <string name="osm_transit">Ligne de transport</string>
+    <string name="osm_transit">Ligne de tramway ou de métro</string>
     <string name="osm_tunnel">Tunnel</string>
     <string name="directions_transit_stop_near_settlement">%1$s, %2$s</string>
     <string name="directions_transit_stop_near_poi">%1$s près {fr:de %2$s}</string>

@@ -114,7 +114,7 @@ husker man dem ikke.
 **Hvornår du hører det:** når du går forbi en butik, der ikke har et navn på
 kortet, eller hvis navnet mangler. Så siger appen, hvilken slags butik det er.
 
-**På engelsk:** "Ice Cream Shop", "Coffee Shop", "Pet Shop", "Houseware Shop",
+**På engelsk:** "Ice Cream Shop", "Coffee Bean Shop", "Pet Shop", "Houseware Shop",
 "Alcohol Shop", "Watch Shop".
 
 **Sådan lyder det nu:** «Isbutik», «Kaffebutik», «Dyrehandel», «Isenkræmmer»,
@@ -130,7 +130,7 @@ mønstret -butik/-forretning/-handel, men nogle af dem siger man måske ikke.
 
 **Hvornår du hører det:** når du går forbi et sted, der ikke har et navn på kortet. Så siger appen, hvilken slags sted det er.
 
-**På engelsk:** "Amusement Arcade", "Chemist Shop", "Caravan Site", "City", "Shared Space".
+**På engelsk:** "Amusement Arcade", "Toiletries Shop", "Caravan Site", "City", "Shared Space".
 
 **Sådan lyder det nu:** «Arkadehal», «Materialist», «Autocamperplads», «Storby», «Sivegade». Før delte de navn med en anden slags sted («Spillehal», «Apotek», «Campingplads», «By») eller betød noget andet («Fællesområde»).
 

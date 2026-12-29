@@ -120,3 +120,21 @@ Not changed: «do» with the app's own place words («do Poštovní schránka»)
 - `offline_maps_extract_damaged` «Poškozeno – smazat a stáhnout znovu» → «Poškozeno – odstranit a stáhnout znovu»
 - `offline_map_details_delete` «Smazat offline mapu» → «Odstranit offline mapu»
 - `advanced_markers_and_routes_clear_all_button` «Smazat všechny značky a trasy» → «Odstranit všechny značky a trasy»
+
+**2026-12-29 — map names whose English was misleading, no speaker involved.** Nineteen English names were changed to say what the feature is, and the comment of `osm_beach_resort` was corrected: it is a managed bathing beach, not a holiday resort. All `unconfirmed`.
+- `osm_access_point` «Přístupový bod» → «Bod záchrany»
+- `osm_sun_protection` «Obchod s ochranou proti slunci» → «Stínicí technika»
+- `osm_coffee` «Kavárna» → «Obchod s kávou»
+- `osm_diving` «Potápění» → «Skoky do vody»
+- `osm_fireplace` «Krb» → «Obchod s krby»
+- `osm_craft` «Řemeslné potřeby» → «Výtvarné potřeby»
+- `osm_rigger` «Vazač břemen» → «Výroba takeláže»
+- `osm_rc_car` «Auto na dálkové ovládání» → «Dráha pro RC modely aut»
+- `osm_insulation` «Izolace» → «Zateplování budov»
+- `osm_airfield` «Přistávací plocha» → «Vojenské letiště»
+- `osm_transit` «Linka veřejné dopravy» → «Trať tramvaje nebo metra»
+- `osm_navigationaid` «Plavební znak» → «Letecké navigační zařízení»
+- `osm_training_area` «Cvičná oblast» → «Vojenský výcvikový prostor»
+- `osm_signal` «Signalizační zařízení» → «Železniční návěstidlo»
+- `osm_energy` «Energetická společnost» → «Obchod s energetickou technikou»
+- `osm_beach_resort` «Plážový resort» → «Pláž s vybavením»

@@ -65,7 +65,7 @@
     <string name="osm_sailmaker">Thợ may buồm</string>
     <string name="osm_photographic_laboratory">Phòng rửa ảnh</string>
     <string name="osm_photographer">Nhiếp ảnh gia</string>
-    <string name="osm_insulation">Cách nhiệt</string>
+    <string name="osm_insulation">Nhà thầu cách nhiệt</string>
     <string name="osm_electrician">Thợ điện</string>
     <string name="osm_dressmaker">Thợ may đầm</string>
     <string name="osm_caterer">Dịch vụ cung cấp thức ăn</string>
@@ -126,14 +126,14 @@
     <string name="osm_alpine_hut">Nhà trú trên núi</string>
     <string name="osm_plant">Nhà máy điện</string>
     <string name="osm_insurance">Văn phòng bảo hiểm</string>
-    <string name="osm_airfield">Sân bay nhỏ</string>
+    <string name="osm_airfield">Sân bay quân sự</string>
     <string name="osm_water_tower">Tháp nước</string>
     <string name="osm_pumping_station">Trạm bơm</string>
     <string name="osm_hot_water_tank">Bồn nước nóng</string>
     <string name="osm_campanile">Tháp chuông</string>
     <string name="osm_sports_centre">Trung tâm thể thao</string>
     <string name="osm_fitness_centre">Trung tâm thể hình</string>
-    <string name="osm_beach_resort">Khu nghỉ dưỡng bãi biển</string>
+    <string name="osm_beach_resort">Bãi tắm có dịch vụ</string>
     <string name="osm_village_green">Bãi cỏ chung của làng</string>
     <string name="osm_ship">Tàu thủy</string>
     <string name="osm_memorial">Đài tưởng niệm</string>
@@ -195,7 +195,7 @@
     <string name="osm_public_building">Tòa nhà công cộng</string>
     <string name="osm_clock">Đồng hồ</string>
     <string name="osm_generic_object">Vật thể</string>
-    <string name="osm_signal">Tín hiệu</string>
+    <string name="osm_signal">Tín hiệu đường sắt</string>
     <string name="osm_rock">Đá</string>
     <string name="osm_kiln">Lò nung</string>
     <string name="osm_crane">Cần cẩu</string>
@@ -204,7 +204,7 @@
     <string name="osm_lifeguard_platform">Đài quan sát cứu hộ</string>
     <string name="osm_water_tank">Bể chứa nước</string>
     <string name="osm_sty">Chuồng lợn</string>
-    <string name="osm_navigationaid">Thiết bị hỗ trợ hàng hải</string>
+    <string name="osm_navigationaid">Thiết bị dẫn đường hàng không</string>
     <string name="osm_terminal">Bến</string>
     <string name="osm_water_tap">Vòi nước</string>
     <string name="osm_water_well">Giếng nước</string>
@@ -246,7 +246,7 @@
     <string name="osm_trade">Cửa hàng vật liệu xây dựng</string>
     <string name="osm_garden_centre">Trung tâm làm vườn</string>
     <string name="osm_florist">Cửa hàng hoa</string>
-    <string name="osm_fireplace">Lò sưởi</string>
+    <string name="osm_fireplace">Cửa hàng lò sưởi</string>
     <string name="osm_massage">Dịch vụ mát-xa</string>
     <string name="osm_herbalist">Cửa hàng thảo dược</string>
     <string name="osm_bag">Cửa hàng túi xách</string>
@@ -262,7 +262,7 @@
     <string name="osm_wildlife_hide">Lều quan sát động vật hoang dã</string>
     <string name="osm_watchmaker">Cửa hàng đồng hồ</string>
     <string name="osm_tinsmith">Cửa hàng đồ thiếc</string>
-    <string name="osm_sun_protection">Cửa hàng chống nắng</string>
+    <string name="osm_sun_protection">Xưởng làm mái hiên và rèm che nắng</string>
     <string name="osm_sculptor">Xưởng điêu khắc</string>
     <string name="osm_metal_construction">Xưởng kết cấu kim loại</string>
     <string name="osm_handicraft">Cửa hàng thủ công mỹ nghệ</string>
@@ -341,7 +341,7 @@
     <string name="osm_books">Cửa hàng sách</string>
     <string name="osm_bookmaker">Nhà cái cá cược</string>
     <string name="osm_photo">Cửa hàng ảnh</string>
-    <string name="osm_craft">Cửa hàng đồ thủ công</string>
+    <string name="osm_craft">Cửa hàng nguyên liệu làm đồ thủ công</string>
     <string name="osm_motorcycle">Cửa hàng xe máy</string>
     <string name="osm_hunting">Cửa hàng đồ săn bắn</string>
     <string name="osm_window_blind">Cửa hàng rèm cửa</string>
@@ -358,7 +358,7 @@
     <string name="osm_baby_goods">Cửa hàng đồ trẻ em</string>
     <string name="osm_tea">Cửa hàng trà</string>
     <string name="osm_pasta">Cửa hàng mì Ý</string>
-    <string name="osm_coffee">Quán cà phê</string>
+    <string name="osm_coffee">Cửa hàng cà phê hạt</string>
     <string name="osm_quango">Tổ chức bán công</string>
     <string name="osm_political_party">Trụ sở đảng chính trị</string>
     <string name="osm_association">Hiệp hội</string>
@@ -549,7 +549,7 @@ Vui lòng tiếp tục báo cáo bất kỳ vấn đề nào bạn gặp phải,
     <string name="osm_busway">Đường dành riêng cho xe buýt</string>
     <string name="osm_bus_guideway">Đường dẫn hướng xe buýt</string>
     <string name="osm_ferry">Tuyến phà</string>
-    <string name="osm_transit">Tuyến giao thông công cộng</string>
+    <string name="osm_transit">Đường tàu điện hoặc tàu điện ngầm</string>
     <string name="osm_highway">Xa lộ</string>
     <string name="osm_intersection">Giao lộ</string>
     <string name="osm_roundabout">Vòng xuyến</string>
@@ -598,7 +598,7 @@ Vui lòng tiếp tục báo cáo bất kỳ vấn đề nào bạn gặp phải,
     <string name="osm_information_point">Điểm thông tin</string>
     <string name="osm_wetland">Đầm lầy</string>
     <string name="osm_mud">Bùn lầy</string>
-    <string name="osm_access_point">Điểm tiếp cận</string>
+    <string name="osm_access_point">Biển báo vị trí cứu hộ</string>
     <string name="osm_life_ring">Phao cứu sinh</string>
     <string name="osm_generic_info">Thông tin chung</string>
     <string name="osm_turntable">Bàn xoay</string>
@@ -1061,7 +1061,7 @@ Vui lòng tiếp tục báo cáo bất kỳ vấn đề nào bạn gặp phải,
     <string name="osm_wrestling">Đấu vật</string>
     <string name="osm_toboggan">Trượt máng</string>
     <string name="osm_skiing">Trượt tuyết</string>
-    <string name="osm_rc_car">Xe điều khiển từ xa</string>
+    <string name="osm_rc_car">Đường đua xe điều khiển từ xa</string>
     <string name="osm_paddle_tennis">Quần vợt Paddle</string>
     <string name="osm_hockey">Khúc côn cầu</string>
     <string name="osm_fencing">Đấu kiếm</string>
@@ -1174,7 +1174,7 @@ Vui lòng tiếp tục báo cáo bất kỳ vấn đề nào bạn gặp phải,
     <string name="osm_handball">Bóng ném</string>
     <string name="osm_golf">Golf</string>
     <string name="osm_gaelic_games">Môn thể thao Gaelic</string>
-    <string name="osm_diving">Lặn</string>
+    <string name="osm_diving">Nhảy cầu</string>
     <string name="osm_darts">Phi tiêu</string>
     <string name="osm_climbing_adventure">Leo núi mạo hiểm</string>
     <string name="osm_basketball">Bóng rổ</string>
@@ -1196,7 +1196,7 @@ Vui lòng tiếp tục báo cáo bất kỳ vấn đề nào bạn gặp phải,
     <string name="osm_candles">Cửa hàng nến</string>
     <string name="osm_hardware">Cửa hàng ngũ kim</string>
     <string name="osm_gas">Cửa hàng gas</string>
-    <string name="osm_energy">Công ty năng lượng</string>
+    <string name="osm_energy">Cửa hàng thiết bị năng lượng</string>
     <string name="osm_doityourself">Cửa hàng đồ sửa chữa nhà</string>
     <string name="osm_bathroom_furnishing">Cửa hàng thiết bị phòng tắm</string>
     <string name="osm_medical_supply">Cửa hàng thiết bị y tế</string>
@@ -1215,7 +1215,7 @@ Vui lòng tiếp tục báo cáo bất kỳ vấn đề nào bạn gặp phải,
     <string name="osm_hackerspace">Không gian công nghệ sáng tạo</string>
     <string name="osm_lifeguard_base">Trạm nhân viên cứu hộ</string>
     <string name="osm_roofer">Thợ lợp mái</string>
-    <string name="osm_rigger">Thợ dựng giàn</string>
+    <string name="osm_rigger">Xưởng lắp dây buồm</string>
     <string name="osm_parquet_layer">Thợ lát sàn gỗ</string>
     <string name="osm_gardener">Thợ làm vườn</string>
     <string name="osm_stable">Chuồng ngựa</string>
@@ -1273,7 +1273,7 @@ Vui lòng tiếp tục báo cáo bất kỳ vấn đề nào bạn gặp phải,
     <string name="osm_pharmacy">Nhà thuốc</string>
     <string name="osm_kneipp_water_cure">Liệu pháp nước Kneipp</string>
     <string name="osm_food_court">Khu ẩm thực</string>
-    <string name="osm_chemist">Hiệu thuốc</string>
+    <string name="osm_chemist">Cửa hàng hóa mỹ phẩm</string>
     <string name="osm_checkpoint">Trạm kiểm soát</string>
     <string name="osm_dog_park">Công viên cho chó</string>
     <string name="osm_kissing_gate">Cổng chỉ dành cho người đi bộ</string>
@@ -1309,7 +1309,7 @@ Vui lòng tiếp tục báo cáo bất kỳ vấn đề nào bạn gặp phải,
     <string name="osm_kent_carriage_gap">Khe chắn xe ngựa Kent</string>
     <string name="osm_shared_space">Không gian dùng chung</string>
     <string name="osm_cliff">Vách đá</string>
-    <string name="osm_training_area">Khu vực huấn luyện</string>
+    <string name="osm_training_area">Khu huấn luyện quân sự</string>
     <string name="osm_log">Khúc gỗ</string>
     <string name="osm_jersey_barrier">Rào chắn bê tông Jersey</string>
     <string name="osm_construction_site">Công trường xây dựng</string>

@@ -100,3 +100,23 @@ Left for a speaker: `directions_ahead_road` and the eight `directions_ahead_road
 - `osm_realtor` «وكيل عقاري» → «وكيل عقارات»
 - `osm_clothing_store` «متجر ملابس» → «محل ملابس»
 - `osm_pitch_running` «مضمار الجري» → «مضمار جري»
+
+**2026-12-29 — map names whose English was misleading, no speaker involved.** Nineteen English names were changed to say what the feature is, and the comment of `osm_beach_resort` was corrected: it is a managed bathing beach, not a holiday resort. All `unconfirmed`.
+- `osm_access_point` «نقطة وصول» → «نقطة وصول للطوارئ»
+- `osm_sun_protection` «متجر وقاية من الشمس» → «ورشة مظلات وستائر»
+- `osm_coffee` «مقهى» → «متجر قهوة»
+- `osm_diving` «موقع الغوص» → «منصة غطس»
+- `osm_fireplace` «موقد» → «متجر مواقد»
+- `osm_craft` «متجر مشغولات يدوية» → «متجر مستلزمات الحرف اليدوية»
+- `osm_chemist` «صيدلية» → «متجر أدوات النظافة الشخصية»
+- `osm_rigger` «فني تجهيز الحبال» → «فني حبال وأشرعة القوارب»
+- `osm_rc_car` «سيارة تحكم عن بعد» → «حلبة سيارات تحكم عن بعد»
+- `osm_beauty` «متجر تجميل» → «صالون تجميل»
+- `osm_food` «منفذ طعام» → «متجر مواد غذائية»
+- `osm_airfield` «مهبط طائرات» → «مطار عسكري»
+- `osm_transit` «خط نقل عام» → «خط ترام أو مترو»
+- `osm_navigationaid` «وسيلة ملاحية» → «جهاز ملاحة جوية»
+- `osm_training_area` «منطقة تدريب» → «منطقة تدريب عسكري»
+- `osm_signal` «إشارة» → «إشارة سكة حديد»
+- `osm_energy` «شركة طاقة» → «متجر معدات الطاقة»
+- `osm_beach_resort` «منتجع شاطئي» → «شاطئ مجهز بالخدمات»

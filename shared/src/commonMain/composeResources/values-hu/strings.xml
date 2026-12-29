@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="osm_generic_object">Általános objektum</string>
-    <string name="osm_signal">Jelzőberendezés</string>
+    <string name="osm_signal">Vasúti jelző</string>
     <string name="osm_rock">Szikla</string>
     <string name="osm_kiln">Égetőkemence</string>
     <string name="osm_crane">Daru</string>
@@ -10,7 +10,7 @@
     <string name="osm_lifeguard_platform">Vízimentő figyelőtorony</string>
     <string name="osm_water_tank">Víztartály</string>
     <string name="osm_sty">Disznóól</string>
-    <string name="osm_navigationaid">Hajózási jelzőeszköz</string>
+    <string name="osm_navigationaid">Légi navigációs berendezés</string>
     <string name="osm_terminal">Közlekedési terminál</string>
     <string name="osm_water_tap">Ivóvízcsap</string>
     <string name="osm_water_well">Kút</string>
@@ -52,7 +52,7 @@
     <string name="osm_trade">Építőanyag-kereskedés</string>
     <string name="osm_garden_centre">Kertészeti áruház</string>
     <string name="osm_florist">Virágbolt</string>
-    <string name="osm_fireplace">Kandalló</string>
+    <string name="osm_fireplace">Kandallóbolt</string>
     <string name="osm_massage">Masszázsszalon</string>
     <string name="osm_herbalist">Gyógynövénybolt</string>
     <string name="osm_bag">Táskabolt</string>
@@ -68,7 +68,7 @@
     <string name="osm_wildlife_hide">Vadmegfigyelő les</string>
     <string name="osm_watchmaker">Órás</string>
     <string name="osm_tinsmith">Bádogos</string>
-    <string name="osm_sun_protection">Napvédő termékek boltja</string>
+    <string name="osm_sun_protection">Árnyékolástechnika</string>
     <string name="osm_sculptor">Szobrászműhely</string>
     <string name="osm_metal_construction">Fémszerkezet-gyártó</string>
     <string name="osm_handicraft">Kézműves bolt</string>
@@ -164,7 +164,7 @@
     <string name="osm_baby_goods">Bababolt</string>
     <string name="osm_tea">Teabolt</string>
     <string name="osm_pasta">Tésztabolt</string>
-    <string name="osm_coffee">Kávézó</string>
+    <string name="osm_coffee">Kávébolt</string>
     <string name="osm_quango">Közszervezet</string>
     <string name="osm_political_party">Pártiroda</string>
     <string name="osm_association">Egyesület</string>
@@ -334,7 +334,7 @@
     <string name="osm_handball">Kézilabda</string>
     <string name="osm_golf">Golf</string>
     <string name="osm_gaelic_games">Gael sportok pályája</string>
-    <string name="osm_diving">Merülés</string>
+    <string name="osm_diving">Műugrás</string>
     <string name="osm_darts">Darts</string>
     <string name="osm_climbing_adventure">Kalandpark</string>
     <string name="osm_basketball">Kosárlabda</string>
@@ -356,7 +356,7 @@
     <string name="osm_candles">Gyertyabolt</string>
     <string name="osm_hardware">Vasárubolt</string>
     <string name="osm_gas">Palackozottgáz-bolt</string>
-    <string name="osm_energy">Energiaszolgáltató</string>
+    <string name="osm_energy">Energetikai szaküzlet</string>
     <string name="osm_doityourself">Barkácsbolt</string>
     <string name="osm_bathroom_furnishing">Fürdőszoba-felszerelési bolt</string>
     <string name="osm_medical_supply">Gyógyászatisegédeszköz-bolt</string>
@@ -457,7 +457,7 @@
     <string name="osm_sailmaker">Vitorlakészítő</string>
     <string name="osm_photographic_laboratory">Fotólabor</string>
     <string name="osm_photographer">Fényképész</string>
-    <string name="osm_insulation">Szigetelés</string>
+    <string name="osm_insulation">Épületszigetelő</string>
     <string name="osm_electrician">Villanyszerelő</string>
     <string name="osm_dressmaker">Varrónő</string>
     <string name="osm_caterer">Étkeztetési szolgáltató</string>
@@ -518,14 +518,14 @@
     <string name="osm_alpine_hut">Menedékház</string>
     <string name="osm_plant">Erőmű</string>
     <string name="osm_insurance">Biztosító iroda</string>
-    <string name="osm_airfield">Kisrepülőtér</string>
+    <string name="osm_airfield">Katonai repülőtér</string>
     <string name="osm_water_tower">Víztorony</string>
     <string name="osm_pumping_station">Szivattyúállomás</string>
     <string name="osm_hot_water_tank">Melegvíztartály</string>
     <string name="osm_campanile">Harangtorony</string>
     <string name="osm_sports_centre">Sportközpont</string>
     <string name="osm_fitness_centre">Fitneszközpont</string>
-    <string name="osm_beach_resort">Strandüdülő</string>
+    <string name="osm_beach_resort">Strandfürdő</string>
     <string name="osm_village_green">Községi zöldterület</string>
     <string name="osm_ship">Hajó</string>
     <string name="osm_memorial">Emlékhely</string>
@@ -663,7 +663,7 @@
     <string name="osm_kent_carriage_gap">Kenti kocsiáthajtó rés</string>
     <string name="osm_shared_space">Közös használatú tér</string>
     <string name="osm_cliff">Sziklafal</string>
-    <string name="osm_training_area">Gyakorlóterület</string>
+    <string name="osm_training_area">Katonai gyakorlótér</string>
     <string name="osm_log">Fatörzs</string>
     <string name="osm_jersey_barrier">Betonterelő korlát</string>
     <string name="osm_construction_site">Építési terület</string>
@@ -1516,7 +1516,7 @@ Kérjük, továbbra is jelezze nekünk a felmerülő problémákat, bármilyen k
     <string name="osm_busway">Buszút</string>
     <string name="osm_bus_guideway">Vezérsínes buszút</string>
     <string name="osm_ferry">Kompjárat</string>
-    <string name="osm_transit">Tömegközlekedési útvonal</string>
+    <string name="osm_transit">Villamos- vagy metróvonal</string>
     <string name="osm_highway">Országút</string>
     <string name="osm_intersection">Kereszteződés</string>
     <string name="osm_roundabout">Körforgalom</string>
@@ -1565,7 +1565,7 @@ Kérjük, továbbra is jelezze nekünk a felmerülő problémákat, bármilyen k
     <string name="osm_information_point">Információs pont</string>
     <string name="osm_wetland">Vizes élőhely</string>
     <string name="osm_mud">Sár</string>
-    <string name="osm_access_point">Hozzáférési pont</string>
+    <string name="osm_access_point">Mentési pont</string>
     <string name="osm_life_ring">Mentőgyűrű</string>
     <string name="osm_generic_info">Általános információ</string>
     <string name="osm_turntable">Fordítókorong</string>

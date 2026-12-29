@@ -110,3 +110,23 @@ Also changed: `osm_running` «پیست دویدن» («مسیر» is the Routes 
 - `osm_pitch_climbing` «محوطهٔ صخره‌نوردی» → «محل صخره‌نوردی»
 - `osm_clothes` «فروشگاه پوشاک» → «فروشگاه لباس»
 - `osm_reservoir` «مخزن آب» → «دریاچهٔ سد»
+
+**2026-12-29 — map names whose English was misleading, no speaker involved.** Nineteen English names were changed to say what the feature is, and the comment of `osm_beach_resort` was corrected: it is a managed bathing beach, not a holiday resort. All `unconfirmed`.
+- `osm_access_point` «نقطه دسترسی» → «تابلوی موقعیت اضطراری»
+- `osm_sun_protection` «فروشگاه محصولات ضدآفتاب» → «نصب سایبان و کرکره»
+- `osm_coffee` «کافه» → «قهوه‌فروشی»
+- `osm_diving` «غواصی» → «شیرجه»
+- `osm_fireplace` «شومینه» → «فروشگاه شومینه»
+- `osm_craft` «فروشگاه صنایع‌دستی» → «فروشگاه لوازم هنری و کاردستی»
+- `osm_chemist` «داروخانه» → «فروشگاه مواد شوینده و بهداشتی»
+- `osm_rigger` «ریگر (نصاب تجهیزات بالابری)» → «نصاب طناب و بادبان قایق»
+- `osm_rc_car` «ماشین کنترلی» → «پیست ماشین کنترلی»
+- `osm_beauty` «فروشگاه زیبایی و آرایشی» → «سالن زیبایی»
+- `osm_food` «محل عرضه غذا» → «فروشگاه مواد غذایی»
+- `osm_airfield` «فرودگاه کوچک» → «فرودگاه نظامی»
+- `osm_transit` «مسیر حمل‌و‌نقل عمومی» → «خط تراموا یا مترو»
+- `osm_navigationaid` «وسیله کمک ناوبری» → «وسیله ناوبری هوایی»
+- `osm_training_area` «منطقهٔ تمرین» → «منطقهٔ تمرین نظامی»
+- `osm_signal` «سیگنال» → «سیگنال راه‌آهن»
+- `osm_energy` «شرکت انرژی» → «فروشگاه تجهیزات انرژی»
+- `osm_beach_resort` «استراحتگاه ساحلی» → «پلاژ»

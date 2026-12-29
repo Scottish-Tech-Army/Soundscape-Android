@@ -102,3 +102,21 @@ Left for a speaker:
 **2026-12-28 — findings of `scripts/check-translations.py`, no speaker involved.** Names that two different features shared, or that differed for the same English, compared with the names in OpenStreetMap's editor where it has them. All `unconfirmed`.
 - `osm_pitch_free_flying` «Loc de parapantă» → «Zonă de parapantă»
 - `osm_realtor` «Agent imobiliar» → «Agenție imobiliară»
+
+**2026-12-29 — map names whose English was misleading, no speaker involved.** Nineteen English names were changed to say what the feature is, and the comment of `osm_beach_resort` was corrected: it is a managed bathing beach, not a holiday resort. All `unconfirmed`.
+- `osm_access_point` «Punct de acces» → «Punct de localizare pentru urgențe»
+- `osm_sun_protection` «Magazin de protecție solară» → «Montaj de copertine și jaluzele»
+- `osm_coffee` «Cafenea» → «Magazin de cafea»
+- `osm_diving` «Scufundări» → «Sărituri în apă»
+- `osm_fireplace` «Șemineu» → «Magazin de șeminee»
+- `osm_craft` «Magazin de artizanat» → «Magazin de materiale pentru hobby»
+- `osm_rigger` «Legător de sarcină» → «Atelier de greement»
+- `osm_food` «Unitate alimentară» → «Magazin de alimente»
+- `osm_insulation` «Izolații» → «Firmă de izolații»
+- `osm_airfield` «Aerodrom» → «Aerodrom militar»
+- `osm_transit` «Rută de transport public» → «Linie de tramvai sau metrou»
+- `osm_navigationaid` «Ajutor de navigație» → «Echipament de navigație aeriană»
+- `osm_training_area` «Teren de antrenament» → «Teren de instrucție militară»
+- `osm_signal` «Semnal» → «Semnal feroviar»
+- `osm_energy` «Companie de energie» → «Magazin de echipamente energetice»
+- `osm_beach_resort` «Stațiune turistică de litoral» → «Plajă amenajată»

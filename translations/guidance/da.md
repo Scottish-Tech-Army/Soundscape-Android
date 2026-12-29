@@ -139,3 +139,19 @@ Words made consistent: main menu «Hovedmenu» (was «Topmenu»), service road �
 Kept as Microsoft's: «Lytte til Soundscape», «vælg dine præferencer», «alle forretninger», «Nærmer sig kryds», «Telefon», «Indgang» for a parking entrance.
 
 Left for a speaker: `sleep_wake_up_now` «Aktivér nu» (Microsoft's, "activate now"): would «Væk nu» be clearer?
+
+**2026-12-29 — map names whose English was misleading, no speaker involved.** Nineteen English names were changed to say what the feature is, and the comment of `osm_beach_resort` was corrected: it is a managed bathing beach, not a holiday resort. All `unconfirmed`.
+- `osm_access_point` «Adgangspunkt» → «Redningspunkt»
+- `osm_sun_protection` «Butik med solbeskyttelse» → «Markiseforretning»
+- `osm_diving` «Dykning» → «Udspring»
+- `osm_fireplace` «Pejs» → «Brændeovnsbutik»
+- `osm_rigger` «Rigger» → «Bådrigger»
+- `osm_food` «Spisested» → «Fødevarebutik»
+- `osm_insulation` «Isolering» → «Isoleringsfirma»
+- `osm_airfield` «Flyveplads» → «Militær flyveplads»
+- `osm_transit` «Rute for offentlig transport» → «Letbane- eller metrolinje»
+- `osm_navigationaid` «Navigationsmærke» → «Flynavigationsanlæg»
+- `osm_training_area` «Træningsområde» → «Militært øvelsesområde»
+- `osm_signal` «Signal» → «Jernbanesignal»
+- `osm_energy` «Energiselskab» → «Butik med energiudstyr»
+- `osm_beach_resort` «Strandresort» → «Badestrand med faciliteter»

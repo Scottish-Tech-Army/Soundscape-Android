@@ -678,7 +678,7 @@ Te rugăm să continui să ne raportezi orice problemă, oricât de mică, prin 
     <string name="osm_information_point">Punct de informare</string>
     <string name="osm_wetland">Zonă umedă</string>
     <string name="osm_mud">Noroi</string>
-    <string name="osm_access_point">Punct de acces</string>
+    <string name="osm_access_point">Punct de localizare pentru urgențe</string>
     <string name="osm_life_ring">Colac de salvare</string>
     <string name="osm_generic_info">Informații generale</string>
     <string name="osm_turntable">Placă turnantă</string>
@@ -689,7 +689,7 @@ Te rugăm să continui să ne raportezi orice problemă, oricât de mică, prin 
     <string name="osm_bird_hide">Observator de păsări</string>
     <string name="osm_transformer_tower">Turn de transformator</string>
     <string name="osm_generic_object">Obiect generic</string>
-    <string name="osm_signal">Semnal</string>
+    <string name="osm_signal">Semnal feroviar</string>
     <string name="osm_rock">Stâncă</string>
     <string name="osm_kiln">Cuptor</string>
     <string name="osm_crane">Macara</string>
@@ -698,7 +698,7 @@ Te rugăm să continui să ne raportezi orice problemă, oricât de mică, prin 
     <string name="osm_lifeguard_platform">Platformă de salvamar</string>
     <string name="osm_water_tank">Rezervor de apă</string>
     <string name="osm_sty">Cocină</string>
-    <string name="osm_navigationaid">Ajutor de navigație</string>
+    <string name="osm_navigationaid">Echipament de navigație aeriană</string>
     <string name="osm_terminal">Terminal</string>
     <string name="osm_water_tap">Robinet de apă</string>
     <string name="osm_water_well">Puț de apă</string>
@@ -740,7 +740,7 @@ Te rugăm să continui să ne raportezi orice problemă, oricât de mică, prin 
     <string name="osm_trade">Depozit de materiale de construcții</string>
     <string name="osm_garden_centre">Centru de grădinărit</string>
     <string name="osm_florist">Florărie</string>
-    <string name="osm_fireplace">Șemineu</string>
+    <string name="osm_fireplace">Magazin de șeminee</string>
     <string name="osm_massage">Masaj</string>
     <string name="osm_herbalist">Plafar</string>
     <string name="osm_bag">Magazin de genți</string>
@@ -756,7 +756,7 @@ Te rugăm să continui să ne raportezi orice problemă, oricât de mică, prin 
     <string name="osm_wildlife_hide">Observator de animale sălbatice</string>
     <string name="osm_watchmaker">Ceasornicărie</string>
     <string name="osm_tinsmith">Tinichigerie</string>
-    <string name="osm_sun_protection">Magazin de protecție solară</string>
+    <string name="osm_sun_protection">Montaj de copertine și jaluzele</string>
     <string name="osm_sculptor">Atelier de sculptură</string>
     <string name="osm_metal_construction">Construcții metalice</string>
     <string name="osm_handicraft">Magazin de artizanat</string>
@@ -835,7 +835,7 @@ Te rugăm să continui să ne raportezi orice problemă, oricât de mică, prin 
     <string name="osm_books">Librărie</string>
     <string name="osm_bookmaker">Agenție de pariuri</string>
     <string name="osm_photo">Magazin foto</string>
-    <string name="osm_craft">Magazin de artizanat</string>
+    <string name="osm_craft">Magazin de materiale pentru hobby</string>
     <string name="osm_motorcycle">Magazin de motociclete</string>
     <string name="osm_hunting">Magazin de vânătoare</string>
     <string name="osm_window_blind">Magazin de jaluzele</string>
@@ -852,7 +852,7 @@ Te rugăm să continui să ne raportezi orice problemă, oricât de mică, prin 
     <string name="osm_baby_goods">Magazin de articole pentru bebeluși</string>
     <string name="osm_tea">Magazin de ceai</string>
     <string name="osm_pasta">Magazin de paste</string>
-    <string name="osm_coffee">Cafenea</string>
+    <string name="osm_coffee">Magazin de cafea</string>
     <string name="osm_quango">Organism public</string>
     <string name="osm_political_party">Partid politic</string>
     <string name="osm_association">Asociație</string>
@@ -1022,7 +1022,7 @@ Te rugăm să continui să ne raportezi orice problemă, oricât de mică, prin 
     <string name="osm_handball">Handbal</string>
     <string name="osm_golf">Golf</string>
     <string name="osm_gaelic_games">Sporturi gaelice</string>
-    <string name="osm_diving">Scufundări</string>
+    <string name="osm_diving">Sărituri în apă</string>
     <string name="osm_darts">Darts</string>
     <string name="osm_climbing_adventure">Aventură de escaladă</string>
     <string name="osm_basketball">Baschet</string>
@@ -1044,7 +1044,7 @@ Te rugăm să continui să ne raportezi orice problemă, oricât de mică, prin 
     <string name="osm_candles">Magazin de lumânări</string>
     <string name="osm_hardware">Magazin de fierărie</string>
     <string name="osm_gas">Magazin de butelii de gaz</string>
-    <string name="osm_energy">Companie de energie</string>
+    <string name="osm_energy">Magazin de echipamente energetice</string>
     <string name="osm_doityourself">Magazin de bricolaj</string>
     <string name="osm_bathroom_furnishing">Magazin de obiecte sanitare</string>
     <string name="osm_medical_supply">Magazin de echipamente medicale</string>
@@ -1063,7 +1063,7 @@ Te rugăm să continui să ne raportezi orice problemă, oricât de mică, prin 
     <string name="osm_hackerspace">Hackerspace</string>
     <string name="osm_lifeguard_base">Post de salvare</string>
     <string name="osm_roofer">Montator de acoperișuri</string>
-    <string name="osm_rigger">Legător de sarcină</string>
+    <string name="osm_rigger">Atelier de greement</string>
     <string name="osm_parquet_layer">Parchetar</string>
     <string name="osm_gardener">Grădinar</string>
     <string name="osm_stable">Grajd</string>
@@ -1145,7 +1145,7 @@ Te rugăm să continui să ne raportezi orice problemă, oricât de mică, prin 
     <string name="osm_sailmaker">Velărie</string>
     <string name="osm_photographic_laboratory">Laborator fotografic</string>
     <string name="osm_photographer">Fotograf</string>
-    <string name="osm_insulation">Izolații</string>
+    <string name="osm_insulation">Firmă de izolații</string>
     <string name="osm_electrician">Electrician</string>
     <string name="osm_dressmaker">Croitor</string>
     <string name="osm_caterer">Catering</string>
@@ -1159,7 +1159,7 @@ Te rugăm să continui să ne raportezi orice problemă, oricât de mică, prin 
     <string name="osm_religion">Organizație religioasă</string>
     <string name="osm_kiosk">Chioșc</string>
     <string name="osm_residential">Zonă rezidențială</string>
-    <string name="osm_food">Unitate alimentară</string>
+    <string name="osm_food">Magazin de alimente</string>
     <string name="osm_waterfall">Cascadă</string>
     <string name="osm_boatyard">Șantier naval</string>
     <string name="osm_theme_park">Parc de distracții</string>
@@ -1205,14 +1205,14 @@ Te rugăm să continui să ne raportezi orice problemă, oricât de mică, prin 
     <string name="osm_alpine_hut">Cabană alpină</string>
     <string name="osm_plant">Centrală electrică</string>
     <string name="osm_insurance">Birou de asigurări</string>
-    <string name="osm_airfield">Aerodrom</string>
+    <string name="osm_airfield">Aerodrom militar</string>
     <string name="osm_water_tower">Turn de apă</string>
     <string name="osm_pumping_station">Stație de pompare</string>
     <string name="osm_hot_water_tank">Rezervor de apă caldă</string>
     <string name="osm_campanile">Clopotniță</string>
     <string name="osm_sports_centre">Centru sportiv</string>
     <string name="osm_fitness_centre">Sală de fitness</string>
-    <string name="osm_beach_resort">Stațiune turistică de litoral</string>
+    <string name="osm_beach_resort">Plajă amenajată</string>
     <string name="osm_village_green">Pajiște comunală</string>
     <string name="osm_ship">Navă</string>
     <string name="osm_memorial">Memorial</string>
@@ -1350,7 +1350,7 @@ Te rugăm să continui să ne raportezi orice problemă, oricât de mică, prin 
     <string name="osm_kent_carriage_gap">Trecere Kent pentru atelaje</string>
     <string name="osm_shared_space">Spațiu partajat</string>
     <string name="osm_cliff">Stâncă abruptă</string>
-    <string name="osm_training_area">Teren de antrenament</string>
+    <string name="osm_training_area">Teren de instrucție militară</string>
     <string name="osm_log">Buștean</string>
     <string name="osm_jersey_barrier">Barieră Jersey</string>
     <string name="osm_construction_site">Șantier de construcții</string>
@@ -1552,7 +1552,7 @@ Te rugăm să continui să ne raportezi orice problemă, oricât de mică, prin 
     <string name="osm_busway">Drum pentru autobuze</string>
     <string name="osm_bus_guideway">Cale ghidată pentru autobuze</string>
     <string name="osm_ferry">Rută de feribot</string>
-    <string name="osm_transit">Rută de transport public</string>
+    <string name="osm_transit">Linie de tramvai sau metrou</string>
     <string name="osm_tunnel">Tunel</string>
     <string name="directions_transit_stop_near_settlement">%1$s, %2$s</string>
     <string name="directions_transit_stop_near_poi">%1$s lângă %2$s</string>

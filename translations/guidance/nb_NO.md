@@ -110,3 +110,23 @@ Left for a speaker: setting a beacon is «angi» in Microsoft's text and the bea
 **2026-12-28 — findings of `scripts/check-translations.py`, no speaker involved.** Names that two different features shared, or that differed for the same English, compared with the names in OpenStreetMap's editor where it has them. All `unconfirmed`.
 - `osm_newsagent` «Kiosk» → «Aviskiosk»
 - `osm_chalet` «Hytte» → «Feriehytte»
+
+**2026-12-29 — map names whose English was misleading, no speaker involved.** Nineteen English names were changed to say what the feature is, and the comment of `osm_beach_resort` was corrected: it is a managed bathing beach, not a holiday resort. All `unconfirmed`.
+- `osm_access_point` «Tilgangspunkt» → «Redningspunkt»
+- `osm_sun_protection` «Butikk for solbeskyttelse» → «Butikk for solskjerming»
+- `osm_coffee` «Kafé» → «Kaffebutikk»
+- `osm_diving` «Dykking» → «Stuping»
+- `osm_fireplace` «Peis» → «Peisbutikk»
+- `osm_craft` «Hobby- og håndverksbutikk» → «Hobbybutikk»
+- `osm_chemist` «Apotek» → «Helse- og skjønnhetsbutikk»
+- `osm_rigger` «Riggarbeider» → «Riggverksted for seilbåter»
+- `osm_beauty` «Skjønnhetsbutikk» → «Skjønnhetssalong»
+- `osm_food` «Matutsalg» → «Matbutikk»
+- `osm_insulation` «Isolasjon» → «Isolasjonsfirma»
+- `osm_airfield` «Flyfelt» → «Militær flyplass»
+- `osm_transit` «Kollektivrute» → «Trikk- eller T-banelinje»
+- `osm_navigationaid` «Navigasjonsmerke» → «Flynavigasjonsanlegg»
+- `osm_training_area` «Øvingsområde» → «Militært øvingsområde»
+- `osm_signal` «Signal» → «Jernbanesignal»
+- `osm_energy` «Energiselskap» → «Energiutstyrsbutikk»
+- `osm_beach_resort` «Strandresort» → «Badestrand med fasiliteter»

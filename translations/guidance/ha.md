@@ -106,3 +106,23 @@ Left for a speaker:
 - `osm_motocross` «Filin Tseren Babura» → «Hanyar Motocross»
 - `osm_beachvolleyball` «Filin Wasan Ƙwallon Raga a Bakin Teku» → «Filin Ƙwallon Raga na Bakin Teku»
 - `osm_athletics` «Filin Wasannin Guje-guje» → «Hanyar Wasannin Guje-guje»
+
+**2026-12-29 — map names whose English was misleading, no speaker involved.** Nineteen English names were changed to say what the feature is, and the comment of `osm_beach_resort` was corrected: it is a managed bathing beach, not a holiday resort. All `unconfirmed`.
+- `osm_access_point` «Wurin Shiga» → «Alamar Wurin Kiran Agaji»
+- `osm_sun_protection` «Kantin Kayan Kariya daga Rana» → «Kantin Rumfunan Kare Rana»
+- `osm_diving` «Nutsewa» → «Tsalle Cikin Ruwa»
+- `osm_fireplace` «Murhu» → «Kantin Murhu»
+- `osm_craft` «Kantin Sana'ar Hannu» → «Kantin Kayan Yin Sana'ar Hannu»
+- `osm_chemist` «Shagon Magani» → «Shagon Kayan Tsafta»
+- `osm_rigger` «Mai Shirya Kayan Ɗagawa» → «Mai Gyaran Igiyoyin Jirgin Ruwa»
+- `osm_rc_car` «Motar Sarrafawa daga Nesa» → «Filin Tseren Motocin Rimot»
+- `osm_beauty` «Shagon Kayan Kwalliya» → «Salon Kwalliya»
+- `osm_food` «Wurin Sayar da Abinci» → «Kantin Kayan Abinci»
+- `osm_insulation` «Kayan Hana Zafi da Sanyi» → «Mai Sanya Kayan Hana Zafi da Sanyi»
+- `osm_airfield` «Filin Jirgin Sama Ƙarami» → «Filin Jirgin Saman Soja»
+- `osm_transit` «Hanyar Sufuri» → «Layin Dogo na Cikin Gari»
+- `osm_navigationaid` «Na'urar Taimakon Kewayawa» → «Na'urar Jagorar Jiragen Sama»
+- `osm_training_area` «Wurin Horo» → «Filin Horon Soja»
+- `osm_signal` «Sigina» → «Siginar Jirgin Ƙasa»
+- `osm_energy` «Kamfanin Makamashi» → «Shagon Kayan Makamashi»
+- `osm_beach_resort` «Otal a Bakin Teku» → «Bakin Tekun Wanka»

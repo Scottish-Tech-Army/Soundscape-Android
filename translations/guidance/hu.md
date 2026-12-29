@@ -231,3 +231,18 @@ Left for a speaker: `contact_support_recording_title` «utazás rögzítése» i
 
 **2026-12-28 — findings of `scripts/check-translations.py`, no speaker involved.** Names that two different features shared, or that differed for the same English, compared with the names in OpenStreetMap's editor where it has them. All `unconfirmed`.
 - `osm_convenience_store` «Vegyesbolt» → «Kisbolt»
+
+**2026-12-29 — map names whose English was misleading, no speaker involved.** Nineteen English names were changed to say what the feature is, and the comment of `osm_beach_resort` was corrected: it is a managed bathing beach, not a holiday resort. All `unconfirmed`.
+- `osm_access_point` «Hozzáférési pont» → «Mentési pont»
+- `osm_sun_protection` «Napvédő termékek boltja» → «Árnyékolástechnika»
+- `osm_coffee` «Kávézó» → «Kávébolt»
+- `osm_diving` «Merülés» → «Műugrás»
+- `osm_fireplace` «Kandalló» → «Kandallóbolt»
+- `osm_insulation` «Szigetelés» → «Épületszigetelő»
+- `osm_airfield` «Kisrepülőtér» → «Katonai repülőtér»
+- `osm_transit` «Tömegközlekedési útvonal» → «Villamos- vagy metróvonal»
+- `osm_navigationaid` «Hajózási jelzőeszköz» → «Légi navigációs berendezés»
+- `osm_training_area` «Gyakorlóterület» → «Katonai gyakorlótér»
+- `osm_signal` «Jelzőberendezés» → «Vasúti jelző»
+- `osm_energy` «Energiaszolgáltató» → «Energetikai szaküzlet»
+- `osm_beach_resort` «Strandüdülő» → «Strandfürdő»

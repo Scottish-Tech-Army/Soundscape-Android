@@ -109,3 +109,25 @@ Words made consistent: voice command «व्हॉइस आदेश», share 
 
 Left for a speaker:
 - `osm_campanile` «घंटाघर» usually means a clock tower. Is there a word for a bell tower?
+
+**2026-12-29 — map names whose English was misleading, no speaker involved.** Nineteen English names were changed to say what the feature is, and the comment of `osm_beach_resort` was corrected: it is a managed bathing beach, not a holiday resort. All `unconfirmed`.
+- `osm_access_point` «प्रवेश बिंदू» → «आपत्कालीन स्थान फलक»
+- `osm_sun_protection` «सूर्यसंरक्षण दुकान» → «ऑनिंग आणि ब्लाइंड्स कारागीर»
+- `osm_coffee` «कॉफी शॉप» → «कॉफी पावडरचे दुकान»
+- `osm_diving` «डायव्हिंग» → «डायव्हिंग बोर्ड»
+- `osm_fireplace` «शेगडी» → «फायरप्लेसचे दुकान»
+- `osm_craft` «कारागिरी दुकान» → «हस्तकला साहित्य दुकान»
+- `osm_chemist` «केमिस्ट दुकान» → «प्रसाधन व स्वच्छता साहित्य दुकान»
+- `osm_rigger` «रिगिंग कारागीर» → «शिडाच्या बोटींच्या दोऱ्यांचा कारागीर»
+- `osm_rc_car` «रिमोट-कंट्रोल कार» → «रिमोट-कंट्रोल कार ट्रॅक»
+- `osm_beauty` «सौंदर्य दुकान» → «ब्युटी पार्लर»
+- `osm_food` «खाद्यपदार्थ विक्री ठिकाण» → «खाद्यपदार्थांचे दुकान»
+- `osm_insulation` «इन्सुलेशन» → «इन्सुलेशन सेवा»
+- `osm_airfield` «हवाई पट्टी» → «लष्करी हवाई पट्टी»
+- `osm_tea` «चहा दुकान» → «चहा पावडरचे दुकान»
+- `osm_transit` «सार्वजनिक वाहतूक मार्ग» → «ट्राम किंवा मेट्रो मार्ग»
+- `osm_navigationaid` «नौवहन साधन» → «विमान दिशादर्शक उपकरण»
+- `osm_training_area` «प्रशिक्षण क्षेत्र» → «लष्करी प्रशिक्षण क्षेत्र»
+- `osm_signal` «सिग्नल» → «रेल्वे सिग्नल»
+- `osm_energy` «ऊर्जा कंपनी» → «ऊर्जा उपकरणांचे दुकान»
+- `osm_beach_resort` «बीच रिसॉर्ट» → «सुविधा असलेला समुद्रकिनारा»

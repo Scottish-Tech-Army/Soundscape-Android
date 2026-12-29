@@ -97,3 +97,22 @@ Words made consistent: `menu_manage_callouts` is now «Quản lý thông báo â
 **2026-12-28 — findings of `scripts/check-translations.py`, no speaker involved.** Names that two different features shared, or that differed for the same English, compared with the names in OpenStreetMap's editor where it has them. All `unconfirmed`.
 - `osm_music` «Cửa hàng nhạc cụ» → «Cửa hàng băng đĩa nhạc»
 - `osm_lifeguard_base` «Trạm cứu hộ» → «Trạm nhân viên cứu hộ»
+
+**2026-12-29 — map names whose English was misleading, no speaker involved.** Nineteen English names were changed to say what the feature is, and the comment of `osm_beach_resort` was corrected: it is a managed bathing beach, not a holiday resort. All `unconfirmed`.
+- `osm_access_point` «Điểm tiếp cận» → «Biển báo vị trí cứu hộ»
+- `osm_sun_protection` «Cửa hàng chống nắng» → «Xưởng làm mái hiên và rèm che nắng»
+- `osm_coffee` «Quán cà phê» → «Cửa hàng cà phê hạt»
+- `osm_diving` «Lặn» → «Nhảy cầu»
+- `osm_fireplace` «Lò sưởi» → «Cửa hàng lò sưởi»
+- `osm_craft` «Cửa hàng đồ thủ công» → «Cửa hàng nguyên liệu làm đồ thủ công»
+- `osm_chemist` «Hiệu thuốc» → «Cửa hàng hóa mỹ phẩm»
+- `osm_rigger` «Thợ dựng giàn» → «Xưởng lắp dây buồm»
+- `osm_rc_car` «Xe điều khiển từ xa» → «Đường đua xe điều khiển từ xa»
+- `osm_insulation` «Cách nhiệt» → «Nhà thầu cách nhiệt»
+- `osm_airfield` «Sân bay nhỏ» → «Sân bay quân sự»
+- `osm_transit` «Tuyến giao thông công cộng» → «Đường tàu điện hoặc tàu điện ngầm»
+- `osm_navigationaid` «Thiết bị hỗ trợ hàng hải» → «Thiết bị dẫn đường hàng không»
+- `osm_training_area` «Khu vực huấn luyện» → «Khu huấn luyện quân sự»
+- `osm_signal` «Tín hiệu» → «Tín hiệu đường sắt»
+- `osm_energy` «Công ty năng lượng» → «Cửa hàng thiết bị năng lượng»
+- `osm_beach_resort` «Khu nghỉ dưỡng bãi biển» → «Bãi tắm có dịch vụ»

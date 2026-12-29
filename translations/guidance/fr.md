@@ -468,3 +468,15 @@ Left for a person: `terms_of_use_message` lacks the English emphasis (asterisks)
 - `osm_dormitory` «Dortoir» is a room with many beds → «Résidence étudiante»
 - `osm_craft` «Boutique d'artisanat» sells finished handmade things, and was also the name of `osm_handicraft` → «Magasin de loisirs créatifs»
 - `osm_sun_protection` «Boutique de protection solaire» is heard as sun cream → «Installateur de stores et d'auvents»
+
+**2026-12-29 — map names whose English was misleading, no speaker involved.** Nineteen English names were changed to say what the feature is, and the comment of `osm_beach_resort` was corrected: it is a managed bathing beach, not a holiday resort. All `unconfirmed`.
+- `osm_access_point` «Point d'accès» → «Point de rencontre des secours»
+- `osm_fireplace` «Cheminée» → «Magasin de cheminées»
+- `osm_insulation` «Isolation» → «Entreprise d'isolation»
+- `osm_airfield` «Terrain d'aviation» → «Aérodrome militaire»
+- `osm_transit` «Ligne de transport» → «Ligne de tramway ou de métro»
+- `osm_navigationaid` «Aide à la navigation» → «Aide à la navigation aérienne»
+- `osm_training_area` «Zone d'entraînement» → «Zone d'entraînement militaire»
+- `osm_signal` «Signal» → «Signal ferroviaire»
+- `osm_energy` «Fournisseur d'énergie» → «Magasin d'équipements énergétiques»
+- `osm_beach_resort` «Station balnéaire» → «Plage aménagée»

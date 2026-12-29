@@ -266,3 +266,20 @@ Held for a person: `directions_along_heading_n` (reviewer: awaiting); `direction
 «ви ідете» → «ви йдете» in the 8 `directions_ahead_road_heading_*` and 8 `directions_along_heading_*` callouts. That is spelling only: the wording of the UK-G3 templates still waits for the reporter's notes.
 
 Also changed: `callouts_streets_and_junctions_description` (now covers vehicles), `menu_manage_locale` «Мова та регіон», `first_launch_beacon_message_1` «Йдучи за його звуком», `menu_open_source_licenses`, `action_no_location` and `siri_desc_surroundings` «перебуваєте», `action_no_route_active` «не запущено», `first_launch_callouts_example_1` «Кафе» (as `osm_cafe`), `osm_toboggan` «Санна траса», `osm_surveillance`, `osm_water` «Водойма», `osm_pylon`, `osm_block`, `osm_religion`, `osm_contact_line` «Контактний провід», `osm_jersey_barrier`, `osm_multi`, `osm_pavillion`, and beach volleyball, motocross, climbing and paragliding names that differed for the same English.
+
+**2026-12-29 — map names whose English was misleading, no speaker involved.** Nineteen English names were changed to say what the feature is, and the comment of `osm_beach_resort` was corrected: it is a managed bathing beach, not a holiday resort. All `unconfirmed`.
+- `osm_access_point` «Точка доступу» → «Табличка для виклику рятувальників»
+- `osm_sun_protection` «Магазин засобів сонцезахисту» → «Майстерня маркіз і жалюзі»
+- `osm_coffee` «Кав'ярня» → «Магазин кави»
+- `osm_diving` «Місце для дайвінгу» → «Стрибки у воду»
+- `osm_fireplace` «Камін» → «Магазин камінів»
+- `osm_rigger` «Такелажник» → «Майстер вітрильного такелажу»
+- `osm_food` «Заклад харчування» → «Продуктовий магазин»
+- `osm_insulation` «Ізоляція» → «Утеплення будівель»
+- `osm_airfield` «Аеродром» → «Військовий аеродром»
+- `osm_transit` «Маршрут громадського транспорту» → «Лінія трамвая або метро»
+- `osm_navigationaid` «Навігаційний засіб» → «Аеронавігаційний знак»
+- `osm_training_area` «Тренувальна зона» → «Військовий полігон»
+- `osm_signal` «Сигнал» → «Залізничний світлофор»
+- `osm_energy` «Енергетична компанія» → «Магазин енергетичного обладнання»
+- `osm_beach_resort` «Пляжний курорт» → «Обладнаний пляж»

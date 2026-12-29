@@ -98,3 +98,24 @@ Words made consistent: the app's Settings «ترتیبات» (the phone's stay �
 
 Left for a speaker:
 - `preview_title` «مقام کی نقالی» is "mimicry of a location", and a noun on a button. Is it understood as trying out a place?
+
+**2026-12-29 — map names whose English was misleading, no speaker involved.** Nineteen English names were changed to say what the feature is, and the comment of `osm_beach_resort` was corrected: it is a managed bathing beach, not a holiday resort. All `unconfirmed`.
+- `osm_access_point` «رسائی پوائنٹ» → «ہنگامی مقام کا نشان»
+- `osm_sun_protection` «دھوپ سے تحفظ کی دکان» → «سائبان اور بلائنڈز کی دکان»
+- `osm_coffee` «کافی شاپ» → «کافی بینز کی دکان»
+- `osm_diving` «غوطہ خوری» → «پانی میں چھلانگ لگانے کی جگہ»
+- `osm_fireplace` «آتش دان» → «آتش دان کی دکان»
+- `osm_craft` «دستکاری کی دکان» → «دستکاری کے سامان کی دکان»
+- `osm_chemist` «کیمسٹ کی دکان» → «ذاتی نگہداشت کے سامان کی دکان»
+- `osm_rigger` «سازوسامان نصب کرنے والا» → «بادبانی کشتیوں کی رسیاں لگانے والا»
+- `osm_rc_car` «ریموٹ کنٹرول کار» → «ریموٹ کنٹرول کاروں کا ٹریک»
+- `osm_beauty` «بیوٹی شاپ» → «بیوٹی پارلر»
+- `osm_insulation` «موصلیت کار» → «عمارتوں کی انسولیشن کرنے والا»
+- `osm_airfield` «ہوائی میدان» → «فوجی ہوائی اڈہ»
+- `osm_tea` «چائے کی دکان» → «چائے کی پتی کی دکان»
+- `osm_transit` «ٹرانزٹ روٹ» → «ٹرام یا میٹرو لائن»
+- `osm_navigationaid` «بحری رہنمائی کا آلہ» → «ہوائی جہازوں کی رہنمائی کا آلہ»
+- `osm_training_area` «تربیتی علاقہ» → «فوجی تربیتی علاقہ»
+- `osm_signal` «سگنل» → «ریلوے سگنل»
+- `osm_energy` «توانائی کمپنی» → «سولر اور توانائی کے سامان کی دکان»
+- `osm_beach_resort` «ساحلی ریزورٹ» → «سہولیات والا ساحل»

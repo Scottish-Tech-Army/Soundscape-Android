@@ -164,3 +164,19 @@ French still has the old wording for several of these («Paramètres régionaux�
 Left for a person: `terms_of_use_message` lacks the English emphasis (asterisks); legal text.
 
 **2026-12-28 — motorway exits, no speaker involved.** `directions_junction_with_ref` and `directions_junction_with_ref_and_name` always follow a preposition, and had no article: «à Sortie 12» → «la sortie …», giving «à la sortie 12». Same as French. AI choice, `unconfirmed`.
+
+**2026-12-29 — map names whose English was misleading, no speaker involved.** Nineteen English names were changed to say what the feature is, and the comment of `osm_beach_resort` was corrected: it is a managed bathing beach, not a holiday resort. All `unconfirmed`.
+- `osm_access_point` «Point d'accès» → «Point de localisation d'urgence»
+- `osm_sun_protection` «Magasin de protection solaire» → «Installateur de stores et d'auvents»
+- `osm_coffee` «Café» → «Boutique de café»
+- `osm_diving` «Plongée» → «Plongeon»
+- `osm_fireplace` «Cheminée» → «Magasin de foyers»
+- `osm_craft` «Magasin d'artisanat» → «Magasin de loisirs créatifs»
+- `osm_insulation` «Isolation» → «Entreprise d'isolation»
+- `osm_airfield` «Aérodrome» → «Aérodrome militaire»
+- `osm_transit` «Ligne de transport en commun» → «Ligne de tramway ou de métro»
+- `osm_navigationaid` «Aide à la navigation» → «Aide à la navigation aérienne»
+- `osm_training_area` «Zone d'entraînement» → «Zone d'entraînement militaire»
+- `osm_signal` «Signal» → «Signal ferroviaire»
+- `osm_energy` «Compagnie d'énergie» → «Magasin d'équipement énergétique»
+- `osm_beach_resort` «Station balnéaire» → «Plage aménagée»

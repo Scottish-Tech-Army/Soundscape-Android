@@ -127,3 +127,23 @@ Also changed the same day:
 Also changed: `osm_health_food` «Health Food Shop», `osm_surveillance` «Surveillance System», `osm_multi` «Multi-use Sports Facility», `osm_religion` «Religious Site», `osm_sport` «Sports Venue», `osm_rc_car` «Remote-Control Car Track», `osm_block` «Concrete Block», `osm_pavillion` «Sports Pavilion», `osm_toys` «Toy Shop», `osm_subway_named`, `menu_manage_locale`.
 
 Left for a person: `osm_water_tap` «Drinking Water Tap» promises that the water is safe. The note says potable; does OpenStreetMap use the tag for other taps too?
+
+**2026-12-29 — map names whose English was misleading, no speaker involved.** Nineteen English names were changed to say what the feature is, and the comment of `osm_beach_resort` was corrected: it is a managed bathing beach, not a holiday resort. All `unconfirmed`.
+- `osm_access_point` «Access Point» → «Emergency Location Sign»
+- `osm_sun_protection` «Sun Protection Shop» → «Awning and Blind Fitter»
+- `osm_coffee` «Coffee Shop» → «Coffee Bean Shop»
+- `osm_diving` «Diving» → «Diving Boards»
+- `osm_fireplace` «Fireplace» → «Fireplace Shop»
+- `osm_craft` «Craft Shop» → «Craft Supplies Shop»
+- `osm_chemist` «Chemist» → «Toiletries Shop»
+- `osm_rigger` «Rigger» → «Sailing Boat Rigger»
+- `osm_beauty` «Beauty Shop» → «Beauty Salon»
+- `osm_food` «Food Outlet» → «Food Shop»
+- `osm_insulation` «Insulation» → «Insulation Installer»
+- `osm_airfield` «Airfield» → «Military Airfield»
+- `osm_tea` «Tea Shop» → «Loose Tea Shop»
+- `osm_transit` «Transit Route» → «Tram or Underground Line»
+- `osm_navigationaid` «Navigation Aid» → «Aircraft Navigation Aid»
+- `osm_training_area` «Training Area» → «Military Training Area»
+- `osm_signal` «Signal» → «Railway Signal»
+- `osm_energy` «Energy Company» → «Energy Equipment Shop»
