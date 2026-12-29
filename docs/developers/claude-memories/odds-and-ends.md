@@ -29,6 +29,13 @@ the service has been given one.
 
 `SpeechStreamTest` covers both, by taking the place of the TTS engine.
 
+Android can also kill the TTS service to free memory. `synthesizeToFile` then returns `ERROR`
+(`not bound to TTS engine` in logcat), and no listener is ever called for that speech. The failed call
+makes `TextToSpeech` reconnect, which took 0.3 seconds on a Moto G62, so `SpeechRequester` tries again
+for a few seconds. Speech that's still refused is dropped, so that what's queued after it can play. If
+Android tells `TextToSpeech` about the kill first, it waits for Android to restart the service, often
+for over 30 seconds, and speech in that time is dropped.
+
 ## Opening the email app for Contact Support
 
 `MainActivity.contactSupport()` opens the user's email app directly, with no chooser, and fills

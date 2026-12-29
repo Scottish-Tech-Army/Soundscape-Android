@@ -32,6 +32,8 @@ These changes are in the beta and will be in the next production release.
   the beacon from the home screen too.
 * **On Android, callouts are no longer cut short** when a busy phone is slow to produce the speech.
   This could also stop the next callout from being spoken.
+* **On Android, a callout is no longer lost** when the phone has just closed its speech engine to free
+  memory and can restart it quickly.
 * On iPhone, opening *Settings* no longer crashes after you've changed some of the switches there.
 * **Place names.** A place is called by its name in your language, then by its English name if
   your language is written in Latin letters, and otherwise by its local name. Computer-generated

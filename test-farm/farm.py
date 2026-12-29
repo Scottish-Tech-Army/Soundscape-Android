@@ -604,7 +604,10 @@ class LocationFeeder(threading.Thread):
 QUEUE_STALL_TEXT = "Queue start timeout: clearing"
 # Written by ~TtsAudioSource in AudioBeaconBuffer.cpp, when the TTS engine stops partway through.
 SPEECH_CUT_TEXT = "Speech cut short:"
-QUEUE_STALL_RE = re.compile(rf" AudioEngine\s*: ({QUEUE_STALL_TEXT}|{SPEECH_CUT_TEXT})")
+# Written by TtsEngine.kt, when the TTS service has gone and doesn't come back in time.
+SPEECH_DROPPED_TEXT = "Speech dropped:"
+QUEUE_STALL_RE = re.compile(rf" (AudioEngine\s*: ({QUEUE_STALL_TEXT}|{SPEECH_CUT_TEXT})"
+                            rf"|TTS\s*: {SPEECH_DROPPED_TEXT})")
 LOGCAT_TIME_RE = re.compile(r"^(\d\d-\d\d \d\d:\d\d:\d\d\.\d{3}) ")
 # SoundscapeApplication sends the app's whole log to logcat when this is VERBOSE; release builds
 # otherwise only send warnings and errors.
@@ -615,7 +618,8 @@ class LogWatcher(threading.Thread):
     """Follows everything the app writes to logcat. Saves it as app.log in the cycle's folder, and
     records an `audio_stall` event, with the lines that led up to it, each time the audio engine
     clears its queue because the TTS engine never started its speech, or cuts speech short because
-    the TTS engine stopped partway through it.
+    the TTS engine stopped partway through it, and each time speech is dropped because the TTS
+    service refused it.
 
     Followed live rather than taken from the logcat saved at the end of a cycle: some phones' log
     buffers only go back a few minutes, and a cycle takes an hour.

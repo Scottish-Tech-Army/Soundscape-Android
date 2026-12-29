@@ -111,6 +111,13 @@ class SpeechStreamTest {
         assertTrue("Played for $played s", played in 1.5..3.0)
     }
 
+    /** How TtsEngine drops speech that the TTS service refused, so that it doesn't hold the queue up. */
+    @Test
+    fun speechWithNoAudioEndsAtOnce() {
+        val played = speak { }.playedFor(10)
+        assertTrue("Played for $played s", played < 1.0)
+    }
+
     /** If the TTS engine stops for good, it's given up on, and isn't left blocked if it resumes. */
     @Test
     fun engineThatStopsIsGivenUpOn() {
@@ -145,6 +152,38 @@ class SpeechStreamTest {
         assertTrue("Played for $played s", played in 4.0..20.0)
         assertTrue("$log", log.any { "TTS EOF socket" in it })
         assertFalse("$log", log.any { "Speech cut short" in it })
+    }
+
+    /**
+     * Android can kill the TTS service at any time. Speech asked for next must either be spoken, if
+     * the service comes back in time, or be dropped before it holds the queue up for 10 seconds.
+     */
+    @Test
+    fun speechAfterTheServiceIsKilledDoesNotStall() {
+        val first = audioEngine.createTextToSpeech("Before", AudioType.STANDARD)
+        assumeTrue("No TTS engine on this phone", first != 0L)
+        Speech(first).playedFor(10)
+
+        val automation = InstrumentationRegistry.getInstrumentation().uiAutomation
+        fun shell(command: String) = ParcelFileDescriptor.AutoCloseInputStream(
+            automation.executeShellCommand(command)
+        ).bufferedReader().readText().trim()
+
+        val service = shell("settings get secure tts_default_synth")
+            .takeIf { "." in it } ?: "com.google.android.tts"
+        val pid = shell("pidof $service")
+        shell("am crash $service")
+        // It dies a moment later. Until then it still accepts speech, which is then lost.
+        repeat(50) {
+            if (shell("pidof $service") == pid) Thread.sleep(20)
+        }
+        audioEngine.clearTextToSpeechQueue()
+        val played = Speech(audioEngine.createTextToSpeech("After", AudioType.STANDARD))
+            .playedFor(15)
+        val log = shell("logcat -d -s TTS TextToSpeech AudioEngine").lines()
+            .takeLastWhile { "AudioEngine: created" !in it }
+        assertTrue("Played for $played s", played < 9.0)
+        assertFalse("$log", log.any { "Queue start timeout" in it })
     }
 
     companion object {

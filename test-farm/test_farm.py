@@ -395,6 +395,12 @@ class LogWatcherTest(ShellTestCase):
         self.handle(cut)
         self.assertEqual(self.events, [("S", "audio_stall", 1126, f"{cut}\n\nBefore it:")])
 
+    def test_dropped_speech_is_recorded(self):
+        dropped = ("12-29 13:32:21.240 16724  7515  7560 W TTS     : Speech dropped: the TTS "
+                   "service refused 150/2 (41 attempts)")
+        self.handle(dropped)
+        self.assertEqual(self.events, [("S", "audio_stall", 1126, f"{dropped}\n\nBefore it:")])
+
     def test_carrying_on_skips_the_lines_sent_again(self):
         self.handle(self.BEFORE, self.STALL)
         self.assertEqual(self.watcher.since, "12-26 11:10:35.140")
@@ -431,6 +437,11 @@ class LogWatcherTest(ShellTestCase):
                            ("AudioBeaconBuffer.cpp", farm.SPEECH_CUT_TEXT)):
             with open(os.path.join(farm.REPO_DIR, "app", "src", "main", "cpp", name)) as f:
                 self.assertIn(f'SUPPORT_LOG("{text}', f.read())
+        with open(os.path.join(farm.REPO_DIR, "app", "src", "main", "java", "org",
+                               "scottishtecharmy", "soundscape", "audio", "TtsEngine.kt")) as f:
+            source = f.read()
+        self.assertIn('TAG = "TTS"', source)
+        self.assertIn(f'logger.w {{ "{farm.SPEECH_DROPPED_TEXT}', source)
 
 
 if __name__ == "__main__":

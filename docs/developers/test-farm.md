@@ -46,8 +46,9 @@ Each Android phone loops through a **cycle**:
 Throughout, it follows the app's log live and saves it as `app.log` in the
 cycle's folder. It records an `audio_stall` event, with the log lines that led up
 to it, whenever the audio engine clears its queue because the TTS engine never
-started its speech, or cuts speech short because the engine stopped partway
-through it. The app recovers by itself, so this doesn't fail the cycle;
+started its speech, cuts speech short because the engine stopped partway
+through it, or drops speech because Android had closed the engine and it didn't
+come back in time. The app recovers by itself, so this doesn't fail the cycle;
 the summary page counts them for each phone.
 
 Results go into `test-farm/farm.db`, with a summary page at
