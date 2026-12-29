@@ -43,6 +43,18 @@ it was cut off by the app.
 An app that has said nothing for 10 minutes starts a new file. To start one sooner, move
 or delete the old one.
 
+## Replaying a walk
+
+`replay.py` plays a GPX recording to the phone as mock location, in real time, so apps can
+be compared on the same walk without going on it. It needs the farm's location helper
+(`../mock-location`) installed and allowed. Each run gets new log files; earlier ones are
+moved to `Download/tts-log/earlier`. Open the apps first and check that each shows its
+ongoing notification: Android freezes a background app that has none.
+
+```
+test-farm/tts-logger/replay.py SERIAL walk.gpx OUTPUT_DIR --hold 5
+```
+
 ## Limits
 
 - Only apps that use Android's text-to-speech with this engine are logged, not ones that
