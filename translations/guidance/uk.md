@@ -331,3 +331,9 @@ Also changed: `callouts_streets_and_junctions_description` (now covers vehicles)
 - `osm_frame` «Магазин рам» → «Багетна майстерня»
 - `osm_model` «Магазин моделей» → «Магазин масштабних моделей»
 - `osm_wreck` «Уламки» → «Затонуле судно»
+
+**2026-12-29 — blind review of the spoken callouts, no speaker involved.** A reader who saw only the translation wrote down what the callouts mean, and that was compared with the English. The high-confidence faults were changed. All `unconfirmed`.
+- `directions_away_from_settlement`: «віддаляєтеся від %1$s, %2$s позаду вас» → «віддаляючись від %1$s, %2$s позаду вас». Heard as: You are travelling north-east on the M80 you are moving away from Cumbernauld, 1.3 km behind you.
+- `action_no_route_active`: «Жоден маршрут не запущено» → «Жодного маршруту не запущено». Heard as: Understood as no route started, but plainly ungrammatical.
+- `callouts_verbosity_set`: «Деталізація оголошень: %1$s» → «Рівень деталізації оголошень: %1$s». Heard as: Level of detail of announcements: a masculine 'Basic' with nothing to agree with.
+- `directions_transit_stop_street_locality_bound` (and 2 like it): «%1$s, %2$s %3$s» → «%1$s, %2$s, %3$s». Heard as: The direction runs on from the stop or town name, and on into the landmark: "to the west near Roseberry Crescent".

@@ -1439,8 +1439,8 @@ Fortsätt gärna rapportera eventuella problem, hur små de än är, via ”Kont
     <string name="callout_settings_position_description">Som standard innehåller informationsljud om intressepunkter varken avstånd eller riktning. Den här inställningen lägger till dem.</string>
     <string name="relative_clock_direction">på klockan %1$s</string>
     <plurals name="relative_degrees_direction">
-        <item quantity="one">vid %1$s grad</item>
-        <item quantity="other">vid %1$s grader</item>
+        <item quantity="one">i riktning %1$s grad</item>
+        <item quantity="other">i riktning %1$s grader</item>
     </plurals>
     <string name="relative_left_right_direction_ahead">rakt fram</string>
     <string name="relative_left_right_direction_ahead_left">framåt till vänster</string>
@@ -1531,7 +1531,7 @@ Fortsätt gärna rapportera eventuella problem, hur små de än är, via ”Kont
     <string name="sleep_wake_on_leave">Väck Soundscape när jag lämnar</string>
     <string name="osm_motorway">Motorväg</string>
     <string name="osm_trunk">Stamväg</string>
-    <string name="osm_path">Stig</string>
+    <string name="osm_path">Gångväg</string>
     <string name="osm_raceway">Tävlingsbana</string>
     <string name="osm_busway">Bussgata</string>
     <string name="osm_bus_guideway">Spårbussbana</string>
@@ -1742,8 +1742,8 @@ Fortsätt gärna rapportera eventuella problem, hur små de än är, via ”Kont
     <string name="open_in_app_dialog_title">Välj vilken app som ska användas</string>
     <string name="open_in_app_remember">Använd alltid den här appen</string>
     <string name="open_in_app_change">Välj en annan app</string>
-    <string name="confect_name_to_dead_end">%1$s till återvändsgata</string>
-    <string name="confect_name_to_dead_end_via">%1$s till återvändsgata via %2$s</string>
+    <string name="confect_name_to_dead_end">%1$s, återvändsgata</string>
+    <string name="confect_name_to_dead_end_via">%1$s via %2$s, återvändsgata</string>
     <string name="confect_name_to_locked_gate">%1$s till låst grind</string>
     <string name="confect_name_to_locked_gate_via">%1$s till låst grind via %2$s</string>
     <string name="confect_name_locked_gate">Låst grind</string>

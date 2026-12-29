@@ -57,7 +57,7 @@ Nothing yet.
 2. Callout «επεξήγηση»: natural for a short spoken description?
 3. The four detail levels (Λεπτομερές / Απλοποιημένο / Βασικό / Σιωπηλό), renamed 2026-09-30 (C22): clear by ear? Better names for the middle two?
 4. Snooze «αναβολή»: clear?
-5. Clock-face directions «στις %1$s η ώρα»: 1 needs «στη μία», and the TTS may read «στις 3» with the neuter «τρία». Write the hours as words? (all-language review 2026-09-30, C20)
+5. Clock-face directions: the hours are words since 2026-12-29 («στη μία η ώρα», «στις τρεις η ώρα»; AI choice). Natural, or plain «στις τρεις»? (C20)
 6. **Junctions** (`directions_junction_with_ref*`, `directions_on_road_at_junction`, `directions_at_junction_inline`): «Στην M8 στον κόμβο 2, Robroyston» since 2026-12-04 (AI choice; was «σε Κόμβος 2»). Natural? «κόμβος» or «έξοδος» for a numbered motorway exit?
 7. Anything else.
 
@@ -196,3 +196,12 @@ Left for a speaker: `osm_dock` «Δεξαμενή» is also a tank («Προβλ
 - `osm_repair` «Συνεργείο επισκευών» → «Κατάστημα επισκευών»
 - `osm_doityourself` «Κατάστημα ειδών για το σπίτι (DIY)» → «Κατάστημα ειδών μαστορέματος»
 - `osm_bunker_silo` «Σιλό αποθήκευσης (bunker)» → «Οριζόντιο σιλό ζωοτροφών»
+
+**2026-12-29 — blind review of the spoken callouts, no speaker involved.** A reader who saw only the translation wrote down what the callouts mean, and that was compared with the English. The high-confidence faults were changed. All `unconfirmed`.
+- `osm_pier` (and 1 like it): «Αποβάθρα» → «Προβλήτα». Heard as: pier: a train platform; platform: a raised deck.
+- `directions_name_is_currently` (and 1 like it): «%1$s βρίσκεται αυτή τη στιγμή %2$s.» → «%1$s απέχει αυτή τη στιγμή %2$s.». Heard as: X is located at this moment 40 metres.
+- `intersection_approaching_intersection_distance` (and 1 like it): «Διασταύρωση σε απόσταση %1$s» → «Διασταύρωση σε %1$s». Heard as: junction at a distance of 10 metres, with the wrong case on "metres".
+- `relative_clock_direction` (and 12 like it): «στις %1$s η ώρα» → «%1$s η ώρα». Heard as: at (plural) 1 o'clock.
+
+Left for a speaker, or for code:
+- Not a wording fault: «Στην Μονοπάτι» and «Στην Δρόμος» have the wrong gender when the way has no name. It needs a marker in code (C18).

@@ -75,20 +75,21 @@ låta som om appen är avstängd för gott.
 
 **Frågan:** Låter det bra? Skulle du använda andra ord?
 
-### Q2 — "Stig till återvändsgata" *(Dead-end way description)*
+### Q2 — "Gångväg, återvändsgata" *(Path, and dead-end way description)*
 
 **När du hör det:** medan man går och passerar en sidoväg. Appen säger vart den
 sidovägen leder.
 
 **På engelska:** "Path to Moor Road", "Path to dead end".
 
-**Så låter det nu:** "Stig till Moor Road", "Stig till återvändsgata".
+**Så låter det nu:** "Gångväg till Moor Road", "Gångväg, återvändsgata". Till och
+med den 29 december 2026 var det "Stig till Moor Road", "Stig till återvändsgata".
 
-**Det här är vi osäkra på:** om "till återvändsgata" låter naturligt utan
-"en".
+**Det här är vi osäkra på:** "Stig" kunde höras som en uppmaning ("stig!") eller
+som ett namn. Ingen med svenska som modersmål har kontrollerat de nya orden än.
 
-**Frågan:** Låter det bra, eller bör det vara "till en återvändsgata", eller
-något helt annat?
+**Frågan:** Låter "Gångväg" bra även för en stig utanför stan? Fungerar
+"återvändsgata" om en gångväg, eller skulle du säga något annat?
 
 ### Q3 — Siri-kommandon *(Siri phrases)*
 

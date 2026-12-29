@@ -1134,7 +1134,7 @@
     <string name="osm_works">Εργοστάσιο</string>
     <string name="osm_water_works">Εγκαταστάσεις ύδρευσης</string>
     <string name="osm_telescope">Τηλεσκόπιο</string>
-    <string name="osm_pier">Αποβάθρα</string>
+    <string name="osm_pier">Προβλήτα</string>
     <string name="osm_observatory">Αστεροσκοπείο</string>
     <string name="osm_reservoir">Ταμιευτήρας νερού</string>
     <string name="osm_monument">Μνημείο</string>
@@ -1290,7 +1290,7 @@
     <string name="osm_car_sharing">Κοινή χρήση αυτοκινήτου</string>
     <string name="osm_customer_service">Εξυπηρέτηση πελατών</string>
     <string name="osm_watering_place">Ποτίστρα ζώων</string>
-    <string name="osm_platform">Πλατφόρμα σταθμού</string>
+    <string name="osm_platform">Αποβάθρα σταθμού</string>
     <string name="osm_horse_stile">Χαμηλό εμπόδιο που περνούν τα άλογα</string>
     <string name="osm_bureau_de_change">Γραφείο συναλλάγματος</string>
     <string name="osm_stairs">Σκάλες</string>
@@ -1437,7 +1437,7 @@
     <string name="settings_direction_mode_left_right">Αριστερά/Δεξιά</string>
     <string name="callout_settings_position_text">Συμπεριλάβετε την απόσταση και την κατεύθυνση όταν ανακοινώνονται σημεία ενδιαφέροντος</string>
     <string name="callout_settings_position_description">Κατά προεπιλογή, οι επεξηγήσεις για σημεία ενδιαφέροντος δεν περιλαμβάνουν απόσταση ή κατεύθυνση. Αυτή η ρύθμιση τις προσθέτει.</string>
-    <string name="relative_clock_direction">στις %1$s η ώρα</string>
+    <string name="relative_clock_direction">%1$s η ώρα</string>
     <plurals name="relative_degrees_direction">
         <item quantity="one">στους %1$s βαθμούς</item>
         <item quantity="other">στους %1$s βαθμούς</item>
@@ -1575,7 +1575,7 @@
     <string name="first_launch_permissions_location_denied">Δεν έχει οριστεί σε «Πάντα». Πατήστε για να ανοίξετε τις Ρυθμίσεις, μετά επιλέξτε «Τοποθεσία», επιλέξτε «Πάντα» και ενεργοποιήστε την «Ακριβής τοποθεσία».</string>
     <string name="talkback_double_tap_template">Πατήστε δύο φορές για να %1$s</string>
     <string name="menu_manage_locale">Τοπικές ρυθμίσεις</string>
-    <string name="callouts_audio_beacon_distance">Το ηχητικό σήμα βρίσκεται αυτήν τη στιγμή σε απόσταση %1$s</string>
+    <string name="callouts_audio_beacon_distance">Το ηχητικό σήμα απέχει αυτήν τη στιγμή %1$s</string>
     <string name="directions_street_settlement">%1$s, %2$s</string>
     <string name="confect_name_next_to">%1$s δίπλα σε %2$s</string>
     <string name="street_description_relative_near">Στην %1$s, κοντά σε %2$s</string>
@@ -1675,7 +1675,7 @@
     <string name="siri_short_detail">Λεπτομέρεια</string>
     <string name="siri_param_level">Επίπεδο</string>
     <string name="siri_desc_callout_detail">Ορίζει πόσα λέει το Soundscape καθώς περπατάτε.</string>
-    <string name="intersection_approaching_intersection_distance">Διασταύρωση σε απόσταση %1$s</string>
+    <string name="intersection_approaching_intersection_distance">Διασταύρωση σε %1$s</string>
     <string name="microsoft_copyright">[Η αρχική εφαρμογή Soundscape ©Microsoft Corporation](https://github.com/microsoft/soundscape) παρείχε τους ήχους του ηχητικού σήματος και πολλές από τις μεταφράσεις, και διατίθεται για χρήση υπό την [άδεια MIT](https://github.com/microsoft/soundscape/blob/main/LICENSE.txt).</string>
     <string name="soundscape_community_copyright">Εθελοντές του [Soundscape Community ©Soundscape Community contributors](https://github.com/soundscape-community/soundscape) βελτίωσαν αρκετές από τις μεταφράσεις, οι οποίες διατίθενται για χρήση υπό την [άδεια MIT](https://github.com/soundscape-community/soundscape/blob/main/LICENSE.txt).</string>
     <string name="help_gps_accuracy_page_title">Ακρίβεια GPS</string>
@@ -1690,8 +1690,8 @@
     <string name="menu_beacon_info">Πληροφορίες ηχητικού σήματος</string>
     <string name="markers_action_add_to_markers">Προσθήκη σε δείκτες</string>
     <string name="callouts_no_beacon_active">Κανένα ενεργό ηχητικό σήμα</string>
-    <string name="directions_name_is_currently_street_address">%1$s βρίσκεται αυτή τη στιγμή %2$s. Διεύθυνση: %3$s.</string>
-    <string name="directions_name_is_currently">%1$s βρίσκεται αυτή τη στιγμή %2$s.</string>
+    <string name="directions_name_is_currently_street_address">%1$s απέχει αυτή τη στιγμή %2$s. Διεύθυνση: %3$s.</string>
+    <string name="directions_name_is_currently">%1$s απέχει αυτή τη στιγμή %2$s.</string>
     <string name="search_synonyms_pharmacy">φαρμακείο, φαρμακεία</string>
     <string name="search_synonyms_cafe">καφετέρια, καφέ, καφενείο</string>
     <string name="search_synonyms_restaurant">εστιατόριο, ταβέρνα</string>
@@ -1750,16 +1750,16 @@
     <string name="confect_name_to_no_access_gate">%1$s προς πύλη με απαγόρευση εισόδου</string>
     <string name="confect_name_to_no_access_gate_via">%1$s προς πύλη με απαγόρευση εισόδου, περνώντας από %2$s</string>
     <string name="confect_name_no_access_gate">Πύλη με απαγόρευση εισόδου</string>
-    <string name="relative_clock_hour_1">1</string>
-    <string name="relative_clock_hour_2">2</string>
-    <string name="relative_clock_hour_3">3</string>
-    <string name="relative_clock_hour_4">4</string>
-    <string name="relative_clock_hour_5">5</string>
-    <string name="relative_clock_hour_6">6</string>
-    <string name="relative_clock_hour_7">7</string>
-    <string name="relative_clock_hour_8">8</string>
-    <string name="relative_clock_hour_9">9</string>
-    <string name="relative_clock_hour_10">10</string>
-    <string name="relative_clock_hour_11">11</string>
-    <string name="relative_clock_hour_12">12</string>
+    <string name="relative_clock_hour_1">στη μία</string>
+    <string name="relative_clock_hour_2">στις δύο</string>
+    <string name="relative_clock_hour_3">στις τρεις</string>
+    <string name="relative_clock_hour_4">στις τέσσερις</string>
+    <string name="relative_clock_hour_5">στις πέντε</string>
+    <string name="relative_clock_hour_6">στις έξι</string>
+    <string name="relative_clock_hour_7">στις επτά</string>
+    <string name="relative_clock_hour_8">στις οκτώ</string>
+    <string name="relative_clock_hour_9">στις εννέα</string>
+    <string name="relative_clock_hour_10">στις δέκα</string>
+    <string name="relative_clock_hour_11">στις έντεκα</string>
+    <string name="relative_clock_hour_12">στις δώδεκα</string>
 </resources>

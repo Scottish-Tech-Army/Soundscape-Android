@@ -164,3 +164,11 @@ Words made consistent: to call out «memberitahukan» (not «mengumumkan»), hom
 - `osm_kitchen` «Toko Dapur» → «Toko Kitchen Set»
 - `osm_sailmaker` «Pembuat Layar» → «Pembuat Layar Kapal»
 - `osm_water_point` «Titik Air» → «Tempat Pengisian Air»
+
+**2026-12-29 — blind review of the spoken callouts, no speaker involved.** A reader who saw only the translation wrote down what the callouts mean, and that was compared with the English. The high-confidence faults were changed. All `unconfirmed`.
+- `osm_road`: «Jalan» → «Jalan Tanpa Nama». Heard as: an order: walk to the playground, straight on.
+- `street_description_since` (and 1 like it): «Di %1$s, %2$s sejak %3$s» → «Di %1$s, %2$s setelah %3$s». Heard as: 630 metres "since (the time of)" the park; not clear whether it has been passed.
+- `confect_name_to_dead_end` (and 1 like it): «%1$s ke jalan buntu» → «%1$s yang buntu». Heard as: from Haymarket to some dead-end road.
+- `osm_entrance_with_destination` (and 1 like it): «%1$s, %2$s» → «%2$s %1$s». Heard as: path to Douglas House, whose main entrance is through a tunnel.
+- `osm_shelter`: «Tempat Berlindung» → «Tempat Berteduh». Heard as: a refuge from danger.
+- `directions_name_is_currently_street_address`: «%1$s saat ini berjarak %2$s. Alamat jalannya adalah %3$s.» → «%1$s saat ini berjarak %2$s. Alamatnya %3$s.». Heard as: its "street address", or the address of the way there.

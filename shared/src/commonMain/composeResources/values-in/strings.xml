@@ -281,7 +281,7 @@
     <string name="location_item_move_down">Pindahkan ke bawah dalam daftar</string>
     <string name="street_description_between">Di %1$s antara %2$s dan %3$s</string>
     <string name="street_description_until">Di %1$s, %2$s sampai %3$s</string>
-    <string name="street_description_since">Di %1$s, %2$s sejak %3$s</string>
+    <string name="street_description_since">Di %1$s, %2$s setelah %3$s</string>
     <string name="street_description_relative_before">Di %1$s tepat sebelum %2$s</string>
     <string name="street_description_relative_after">Di %1$s tepat setelah %2$s</string>
     <string name="street_description_intersection">Dekat persimpangan %1$s</string>
@@ -368,8 +368,8 @@ Silakan terus laporkan masalah apa pun, sekecil apa pun itu, melalui “Hubungi 
     <string name="osm_pitch_free_flying">Lokasi Paralayang</string>
     <string name="osm_picnic_area">Area Piknik</string>
     <string name="osm_main_entrance">pintu masuk utama</string>
-    <string name="osm_entrance_named_with_destination">%1$s, %2$s dari %3$s</string>
-    <string name="osm_entrance_with_destination">%1$s, %2$s</string>
+    <string name="osm_entrance_named_with_destination">%2$s %1$s dari %3$s</string>
+    <string name="osm_entrance_with_destination">%2$s %1$s</string>
     <string name="osm_tag_ferry_terminal">Terminal Feri</string>
     <string name="osm_tag_ferry_terminal_named">Terminal Feri %1$s</string>
     <string name="osm_crossing">Penyeberangan Pejalan Kaki</string>
@@ -383,7 +383,7 @@ Silakan terus laporkan masalah apa pun, sekecil apa pun itu, melalui “Hubungi 
     <string name="osm_bicycle_path">Jalur Sepeda</string>
     <string name="osm_residential_street">Jalan Permukiman</string>
     <string name="osm_service_road">Jalan Servis</string>
-    <string name="osm_road">Jalan</string>
+    <string name="osm_road">Jalan Tanpa Nama</string>
     <string name="osm_motorway">Jalan Bebas Hambatan</string>
     <string name="osm_trunk">Jalan Utama</string>
     <string name="osm_path">Jalan Setapak</string>
@@ -1025,7 +1025,7 @@ Silakan terus laporkan masalah apa pun, sekecil apa pun itu, melalui “Hubungi 
     <string name="directions_on_road_and_settlement">Di %1$s dan tidak jauh dari %2$s</string>
     <string name="directions_on_road_at_junction">Di %1$s pada %2$s</string>
     <string name="directions_at_junction_inline">pada %1$s</string>
-    <string name="directions_on_road_and_settlement_since">Di %1$s dan tidak jauh dari %2$s, %3$s sejak %4$s</string>
+    <string name="directions_on_road_and_settlement_since">Di %1$s, tidak jauh dari %2$s, %3$s setelah %4$s</string>
     <string name="directions_towards_settlement">menuju %1$s, %2$s jauhnya</string>
     <string name="directions_away_from_settlement">menjauh dari %1$s, %2$s di belakang Anda</string>
     <string name="directions_near_settlement_inline">dekat %1$s</string>
@@ -1280,7 +1280,7 @@ Silakan terus laporkan masalah apa pun, sekecil apa pun itu, melalui “Hubungi 
     <string name="osm_car_rental">Penyewaan Mobil</string>
     <string name="osm_pedestrianised_area">Area Pejalan Kaki</string>
     <string name="osm_escalator">Eskalator</string>
-    <string name="osm_shelter">Tempat Berlindung</string>
+    <string name="osm_shelter">Tempat Berteduh</string>
     <string name="osm_water_point">Tempat Pengisian Air</string>
     <string name="osm_subway_entrance">Pintu Masuk Kereta Bawah Tanah</string>
     <string name="osm_cave_entrance">Pintu Masuk Gua</string>
@@ -1674,7 +1674,7 @@ Silakan terus laporkan masalah apa pun, sekecil apa pun itu, melalui “Hubungi 
     <string name="menu_beacon_info">Info Suar</string>
     <string name="markers_action_add_to_markers">Tambahkan ke Penanda</string>
     <string name="callouts_no_beacon_active">Tidak ada suar yang aktif</string>
-    <string name="directions_name_is_currently_street_address">%1$s saat ini berjarak %2$s. Alamat jalannya adalah %3$s.</string>
+    <string name="directions_name_is_currently_street_address">%1$s saat ini berjarak %2$s. Alamatnya %3$s.</string>
     <string name="directions_name_is_currently">%1$s saat ini berjarak %2$s.</string>
     <string name="search_synonyms_pharmacy">apotek, toko obat, farmasi</string>
     <string name="search_synonyms_cafe">kafe, kedai kopi, warung kopi, warkop, coffee shop</string>
@@ -1726,8 +1726,8 @@ Silakan terus laporkan masalah apa pun, sekecil apa pun itu, melalui “Hubungi 
     <string name="open_in_app_dialog_title">Pilih aplikasi untuk membuka</string>
     <string name="open_in_app_remember">Selalu gunakan aplikasi ini</string>
     <string name="open_in_app_change">Pilih aplikasi lain</string>
-    <string name="confect_name_to_dead_end">%1$s ke jalan buntu</string>
-    <string name="confect_name_to_dead_end_via">%1$s ke jalan buntu melalui %2$s</string>
+    <string name="confect_name_to_dead_end">%1$s yang buntu</string>
+    <string name="confect_name_to_dead_end_via">%1$s yang buntu, melalui %2$s</string>
     <string name="confect_name_to_locked_gate">%1$s ke gerbang terkunci</string>
     <string name="confect_name_to_locked_gate_via">%1$s ke gerbang terkunci melalui %2$s</string>
     <string name="confect_name_locked_gate">Gerbang terkunci</string>

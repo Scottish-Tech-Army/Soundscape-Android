@@ -16,7 +16,7 @@ Read with [`_common.md`](_common.md).
 - The hints are «a»-infinitives that compose with «Atinge de două ori pentru
   %1$s».
 - `confect_name_to` «%1$s până la %2$s» needs no ending on the name.
-- «continuă la stânga» is descriptive (C11).
+- «spre stânga» is descriptive (C11). It was «continuă la stânga» until 2026-12-29, when a blind reader heard an order.
 - There is no `ro.lproj`, so the Siri phrases stay in English (PL-C1).
 
 Questions: `docs/translation-questions/questions-ro.md` (Q1…Q7).
@@ -96,7 +96,7 @@ Also changed the same day:
 Also changed: `osm_tax` «Birou de consultanță fiscală» (an adviser, not the authority), `osm_water_works` «Stație de tratare a apei», `osm_bathroom_furnishing` «Magazin de obiecte sanitare», `osm_horseshoes` «Aruncarea potcoavei», `osm_biergarten` «Berărie în aer liber», `osm_escape_game` «Escape room», `osm_multi` «Spațiu multifuncțional», `osm_motocross` spelled «motocros».
 
 Left for a speaker:
-- `directions_ahead_road` and the eight `directions_ahead_road_heading_*` strings: «Înainte %1$s» may be heard as "before X". «În față, %1$s» would match the relative directions.
+- `directions_ahead_road` and the eight `directions_ahead_road_heading_*` strings: «Înainte %1$s» may be heard as "before X". «În față, %1$s» would match the relative directions. **Changed to that on 2026-12-29** (AI choice, after a blind review).
 - `first_launch_prompt_title` «Ești pregătit!» is masculine (RO-R1).
 
 **2026-12-28 — findings of `scripts/check-translations.py`, no speaker involved.** Names that two different features shared, or that differed for the same English, compared with the names in OpenStreetMap's editor where it has them. All `unconfirmed`.
@@ -202,3 +202,9 @@ Left for a speaker:
 - `osm_skating` «Patinoar» → «Pistă de patinaj»
 - `osm_college` «Colegiu» → «Școală postliceală»
 - `osm_shrine` «Altar» → «Sanctuar»
+
+**2026-12-29 — blind review of the spoken callouts, no speaker involved.** A reader who saw only the translation wrote down what the callouts mean, and that was compared with the English. The high-confidence faults were changed. All `unconfirmed`.
+- `directions_name_goes_left` (and 2 like it): «%1$s, continuă la stânga» → «%1$s, spre stânga». Heard as: A road as far as a dead end. Continue left!.
+- `directions_ahead_road` (and 8 like it): «Înainte %1$s» → «În față, %1$s». Heard as: Forward, footpath as far as the recycling bin (an order), or 'before X'.
+- `confect_name_joins`: «%1$s care leagă %2$s și %3$s» → «%1$s între %2$s și %3$s». Heard as: On the way that links parking and Station Road and near Orchardhill.
+- `action_route_started`: «Pornesc %1$s» → «Pornesc ruta %1$s». Heard as: I am setting off, To the library.

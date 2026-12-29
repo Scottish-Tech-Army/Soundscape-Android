@@ -305,3 +305,14 @@ Left for a speaker: `contact_support_recording_title` «utazás rögzítése» i
 - `osm_wreck` «Roncs» → «Hajóroncs»
 - `osm_castle` «Vár» → «Vár vagy kastély»
 - `osm_sinkhole` «Víznyelő» → «Talajbeszakadás»
+
+**2026-12-29 — blind review of the spoken callouts, no speaker involved.** A reader who saw only the translation wrote down what the callouts mean, and that was compared with the English. The high-confidence faults were changed. All `unconfirmed`.
+- `confect_name_joins`: «%1$s, amely összeköti a(z) %2$s és a(z) %3$s utakat» → «%2$s és %3$s közötti %1$s». Heard as: collapsed sentence: "The Path, which connects the roads A and B, on road"; also calls a car park a road.
+- `directions_name_is_currently` (and 1 like it): «%1$s jelenleg %2$s.» → «%1$s távolsága jelenleg %2$s.». Heard as: the library is currently 40 metres, as if that were its size.
+- `stationary_on_way`: «Nem mozog a(z) %1$s{úton}» → «Ön egy helyben áll a(z) %1$s{úton}». Heard as: it / he / something is not moving on Main Street, perhaps stuck or broken.
+- `confect_name_via` (and 2 like it): «%1$s, %2$s érintésével» → «%1$s, útközben %2$s». Heard as: a path "touching" a staircase, tunnel or bridge, perhaps only passing beside it.
+- `directions_cardinal_north_bound` (and 9 like it): «északra tartó» → «északi irány». Heard as: "Milngavie heading to the north": the town or road seems to be going north; a word is missing at the end.
+- `directions_crossing_waterway` (and 3 like it): «%1$s feletti áthaladás» → «Áthaladás a(z) %1$s felett». Heard as: "the over-Allander-Water passage": the name of a crossing or an unfinished sentence, not what I am doing.
+
+Left for a speaker, or for code:
+- "Via" is now «útközben Lépcső» ("on the way: steps"). It replaces «érintésével», which was heard as "touching". Natural?
