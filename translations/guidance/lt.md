@@ -212,4 +212,4 @@ Also changed: `osm_pylon` «Elektros linijos atrama», `osm_block` «Betono blok
 - `osm_music` «Muzikos parduotuvė» → «Muzikos įrašų parduotuvė»
 - `osm_art` «Meno parduotuvė» → «Meno kūrinių parduotuvė»
 
-**2026-12-29 — `osm_swing_gate` waiting for Dave.** The English is now "Swing Barrier": a bar that turns sideways. A named translator wrote «Varstomi vartai» (hinged gate) from "Swing Gate", so it was not changed and shows as stale: don't retranslate it without asking. Suggested, AI, `unconfirmed`: «Pasukamas užkardas», to go with `osm_lift_gate` «Užkardas».
+**2026-12-29 — `osm_swing_gate` (Dave's decision), no speaker involved.** The English is now "Swing Barrier": a bar that turns sideways. A named translator had written «Varstomi vartai» (hinged gate) from "Swing Gate" → «Pasukamas užkardas», to go with `osm_lift_gate` «Užkardas». AI, `unconfirmed`.
