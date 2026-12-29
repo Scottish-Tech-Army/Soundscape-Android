@@ -223,3 +223,5 @@ Left for a speaker:
 - `directions_approaching_name` (and 1 like it): «%1$s এগিয়ে আসছে» → «%1$s-এর কাছাকাছি পৌঁছাচ্ছেন». Heard as: 'Thornliebank is coming forward, towards you'.
 - `confect_name_joins`: «%2$s এবং %3$s সংযুক্তকারী %1$s» → «%2$s এবং %3$s সংযোগকারী %1$s». Heard as: 'A road connecting a parking lot and Station Road', in odd Bengali.
 - `osm_recycling_bin`: «পুনর্ব্যবহার বিন» → «রিসাইক্লিং বিন». Heard as: 'A reuse bin'.
+
+**2026-12-29 — endings and articles on ways and places without a name, in code (C18), no speaker involved.** The app's own words take the form that the sentence needs; map names stay as they are. The ending is joined to any word written in Bengali: «পথে», «রাস্তার কাছে», «কাম্বারনল্ডের দিকে». Latin names keep the hyphen. An AI choice, `unconfirmed`.

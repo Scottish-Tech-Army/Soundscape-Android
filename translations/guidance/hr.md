@@ -232,3 +232,5 @@ Not changed: «preko» in the `_via` strings has the wrong case with the app's o
 
 **2026-12-29 — medium-confidence findings of the blind callout review, no speaker involved.** Checked a second time, then changed. All `unconfirmed`.
 - `osm_clock`: «Sat» → «Javni sat». Heard as: A clock, or an hour.
+
+**2026-12-29 — endings and articles on ways and places without a name, in code (C18), no speaker involved.** The app's own words take the form that the sentence needs; map names stay as they are. «Na stazi između…», «do dječjeg igrališta». Along a way without a name, «cestom» gives way to the word itself: «prema sjeveru stazom». The label «usput Most» keeps the nominative. An AI choice, `unconfirmed`.

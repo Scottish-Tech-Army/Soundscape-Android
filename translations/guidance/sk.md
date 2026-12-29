@@ -230,3 +230,5 @@ Not changed: «do» with the app's own place words («do Poštová schránka»),
 - `confect_name_to_via`: «%1$s do %2$s cez %3$s» → «%1$s do %2$s, cez %3$s». Heard as: a path going inside the postbox or recycling bin, in broken Slovak; or a main entrance reached through the tunnel.
 - `stationary_on_way`: «Bez pohybu na %1$s» → «Stojíte na %1$s». Heard as: no movement on Main Street, perhaps traffic at a standstill.
 - `callouts_verbosity_set` (and 1 like it): «Podrobnosť oznámení: %1$s» → «Podrobnosť oznámení: režim %1$s». Heard as: level of detail: basic, with an ending that matches nothing heard.
+
+**2026-12-29 — endings and articles on ways and places without a name, in code (C18), no speaker involved.** The app's own words take the form that the sentence needs; map names stay as they are. «Na cestičke medzi…», «do nástupišťa», «tesne za cestičkou». An AI choice, `unconfirmed`.

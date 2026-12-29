@@ -216,3 +216,5 @@ Left for a speaker:
 - `directions_away_from_settlement`: «îndepărtându-te de %1$s, la %2$s în urma ta» → «cu %1$s la %2$s în urma ta». Heard as: Movement north-east on the M80, you moving away from Cumbernauld, 1.3 km behind you.
 - `directions_facing_n` (and 15 like it): «Orientare spre nord» → «Ești cu fața spre nord». Heard as: Orientation towards the north on Main Street: me, or the street itself.
 - `osm_pier`: «Ponton» → «Debarcader». Heard as: A floating pontoon.
+
+**2026-12-29 — endings and articles on ways and places without a name, in code (C18), no speaker involved.** The app's own words take the form that the sentence needs; map names stay as they are. A noun that something describes takes the article («Pe cărarea între…», «până la locul de joacă»), and a bare one doesn't («până la peron»). The label «pe drum: Pod» keeps the plain form. An AI choice, `unconfirmed`.

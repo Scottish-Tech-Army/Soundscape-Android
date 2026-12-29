@@ -26,7 +26,8 @@ fun resolveGrammarMarkersWithTowns(text: String, towns: List<TownName>): String 
     val hungarian = resolveHungarianArticles(resolveHungarianTerminative(resolveHungarianRoadCase(text)))
     val articles = resolveGreekArticles(resolveGermanicArticles(resolveRomanceArticles(hungarian, towns)))
     val finnic = resolveEstonianTerminative(resolveEstonianRoadCase(resolveFinnishRoadCase(articles)))
-    val cases = resolvePostpositions(resolveTamilCases(resolveSlavicCases(resolveEnglishArticles(finnic))))
+    val slavic = resolveWordTables(resolveSlavicCases(resolveEnglishArticles(finnic)))
+    val cases = resolvePostpositions(resolveBengaliEndings(resolveTamilCases(slavic)))
     return restoreNames(resolveTurkishSuffixes(resolveKoreanParticles(cases)))
 }
 
@@ -849,6 +850,20 @@ private val spanishTypes: Map<String, NounType> = buildMap {
         "estadio", "banco", "aeropuerto", "gimnasio", "parqueo")
 }
 
+// The app's own words for places and ways that aren't in [spanishTypes]. Unlike those, they take an
+// article only on their own or before a description: «hacia el andén», but «hacia Andén 2».
+private val spanishOwnWords: Map<String, String> = buildMap {
+    listOf("andén", "buzón de correos", "estacionamiento", "contenedor de reciclaje", "paso de peatones", "muelle",
+        "túnel", "refugio contra la lluvia", "mirador", "lugar de culto", "minimercado", "ayuntamiento",
+        "campo deportivo", "campo de fútbol", "cajero automático", "cubo de basura", "pub", "ascensor")
+        .forEach { put(it, "el ") }
+    listOf("acera", "pista", "pista de carreras", "puerta", "mesa de pícnic", "fuente", "galería de arte",
+        "piscina", "cafetería").forEach { put(it, "la ") }
+    put("escaleras", "las ")
+}
+private val spanishOwnWordsLongestFirst = spanishOwnWords.keys.sortedByDescending { it.length }
+private val spanishConnectors = setOf("hacia", "entre", "vía", "junto")
+
 private val spanishFeminineOrdinal = Regex("^\\d+[aª]$")
 private val spanishMasculineOrdinal = Regex("^\\d+[oº]$")
 
@@ -869,6 +884,11 @@ private fun spanishPhrase(preposition: String, name: String, typed: Boolean): St
         // An abbreviation («Av.», «Pje.») keeps the name's own spelling.
         val word = if (type.lowercase && !first.endsWith('.')) first.lowercase() else first
         return withArticle(article) + word + rest
+    }
+    spanishOwnWordsLongestFirst.firstOrNull {
+        name.startsWith(it, ignoreCase = true) && isDescription(name.substring(it.length), spanishConnectors)
+    }?.takeIf { typed }?.let {
+        return withArticle(spanishOwnWords.getValue(it)) + it + name.substring(it.length)
     }
     // «la A-7», «la M-30», for autovía or carretera
     if (roadNumberLetters(name) != null) return withArticle("la ") + name
@@ -895,7 +915,28 @@ private val italianArticulated = mapOf(
     "in" to listOf("nel", "nello", "nella", "nell’", "nei", "negli", "nelle"),
     "su" to listOf("sul", "sullo", "sulla", "sull’", "sui", "sugli", "sulle"),
 )
+private val italianPlainArticles = listOf("il", "lo", "la", "l’", "i", "gli", "le")
 private val italianArticles = listOf("Il", "Lo", "La", "L’", "I", "Gli", "Le")
+
+// The app's own words for places and ways do take the article: «sul sentiero», «alla banchina». They
+// are only recognised on their own or before a description, so «Strada del Vino» stays as it is.
+private val italianOwnWords: Map<String, Int> = buildMap {
+    fun words(article: String, vararg words: String) = words.forEach { put(it, italianPlainArticles.indexOf(article)) }
+    words("il", "sentiero", "marciapiede", "molo", "parco", "parco giochi", "giardino", "bar", "cancello", "ponte",
+        "tunnel", "riparo", "punto panoramico", "tavolo per picnic", "luogo di culto", "cimitero", "minimarket",
+        "supermercato", "ristorante", "pub", "municipio", "campo sportivo", "campo da calcio", "centro sportivo",
+        "contenitore per la raccolta differenziata", "contenitore per rifiuti", "terminal dei traghetti")
+    words("lo", "sportello bancomat")
+    words("la", "strada", "pista", "strada principale", "pista ciclabile", "strada riservata agli autobus",
+        "corsia per autobus a guida vincolata", "pista di gara", "banchina", "fermata dell'autobus", "fermata tram",
+        "stazione ferroviaria", "stazione della metropolitana", "buca delle lettere", "scuola", "panchina", "fontana",
+        "chiesa", "galleria d'arte", "piscina", "biblioteca", "farmacia", "stazione di servizio", "stazione di polizia")
+    words("l’", "autostrada", "isola pedonale", "attraversamento pedonale", "area di parcheggio", "ingresso",
+        "ingresso principale", "ascensore", "università", "ospedale", "hotel")
+    words("gli", "scalini")
+}
+private val italianOwnWordsLongestFirst = italianOwnWords.keys.sortedByDescending { it.length }
+private val italianConnectors = setOf("fino", "che", "passando", "accanto", "senza")
 
 private fun italianPhrase(preposition: String, name: String): String {
     roadNumberLetters(name)?.let { letters ->
@@ -903,6 +944,15 @@ private fun italianPhrase(preposition: String, name: String): String {
         val fused = italianArticulated[preposition.lowercase()]?.get(if (elides) 3 else 2)
         val opening = if (fused != null) capitaliseLike(preposition, fused) else "$preposition ${if (elides) "l’" else "la"}"
         return opening + (if (elides) "" else " ") + name
+    }
+    val ownWord = italianOwnWordsLongestFirst.firstOrNull {
+        name.startsWith(it, ignoreCase = true) && isDescription(name.substring(it.length), italianConnectors)
+    }
+    if (ownWord != null) {
+        val index = italianOwnWords.getValue(ownWord)
+        val opening = italianArticulated[preposition.lowercase()]?.let { capitaliseLike(preposition, it[index]) }
+            ?: "$preposition ${italianPlainArticles[index]}"
+        return opening + (if (index == 3) "" else " ") + ownWord + name.substring(ownWord.length)
     }
     val forms = italianArticulated[preposition.lowercase()] ?: return "$preposition $name"
     val normalised = name.replace("L'", "L’")

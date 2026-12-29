@@ -29,12 +29,23 @@ private class Declined(val loc: String, val gen: String, val acc: String, val in
  * after a way type. Only those show that a longer text is a description: «Cesta do Moor Road» is
  * one, «Park Tivoli» is a name. GrammarMarkerStringsTest checks both against the translations.
  */
-private class SlavicWords(val words: Map<String, Declined>, val connectors: Set<String>) {
+// Only a way has a description, so in Slovenian «Hotel do Chiado» is a name although «do» is a connector.
+// Serbian needs no [ways], because its connectors are in Cyrillic.
+private class SlavicWords(
+    val words: Map<String, Declined>,
+    val connectors: Set<String>,
+    val ways: Set<String>? = null,
+) {
     val longestFirst = words.keys.sortedByDescending { it.length }
 }
 
 private val slovenianWords = SlavicWords(
     connectors = setOf("do", "ki", "ob", "brez"),
+    ways = setOf(
+        "cesta", "pešpot", "steza", "stopnice", "avtocesta", "hitra cesta", "kolesarska pot",
+        "ulica za pešce", "avtobusna cesta", "vodena avtobusna proga", "dirkališče", "prehod za pešce",
+        "peron", "pomol", "pločnik",
+    ),
     words = buildMap {
         // Each helper takes the stem, then any adjective stems, then words that never change
         fun name(adjectives: List<String>, ending: String, noun: String, tail: String) =
@@ -199,7 +210,8 @@ internal fun resolveSlavicCases(text: String): String {
         val table = if (language == "sl") slovenianWords else serbianWords
         val lower = name.lowercase()
         val word = table.longestFirst.firstOrNull {
-            lower.startsWith(it) && isDescription(name.substring(it.length), table.connectors)
+            val connectors = if (table.ways == null || it in table.ways) table.connectors else emptySet()
+            lower.startsWith(it) && isDescription(name.substring(it.length), connectors)
         } ?: return@replace name
         val form = table.words.getValue(word).form(case) ?: return@replace name
         form + name.substring(word.length)
@@ -280,7 +292,8 @@ private fun isShortSyllable(text: String): Boolean =
         (text.length == 2 && text[0] in TAMIL_CONSONANTS && text[1] in TAMIL_SHORT_SIGNS)
 
 // ---------------------------------------------------------------------------------------------
-// Marathi and Punjabi: «{mr:%1$s|वर}», «{pa:%1$s|'ਤੇ}» put a word into the oblique before a postposition.
+// Marathi, Punjabi and Urdu: «{mr:%1$s|वर}», «{pa:%1$s|'ਤੇ}», «{ur:%1$s|پر}» put a word into the oblique
+// before a postposition.
 // ---------------------------------------------------------------------------------------------
 
 // The text after the bar is the postposition, with anything that belongs to it («च्या शेजारील»).
@@ -289,7 +302,7 @@ private fun isShortSyllable(text: String): Boolean =
 //
 // Some descriptions start with the way («वाट, डेड एंडपर्यंत»). The postposition belongs to the way, not
 // to the end of the description, so it goes there: «वाटेवर, डेड एंडपर्यंत».
-private val postpositionMarker = Regex("\\{(mr|pa):([^{}|]+)\\|([^{}]+)\\}")
+private val postpositionMarker = Regex("\\{(mr|pa|ur):([^{}|]+)\\|([^{}]+)\\}")
 
 private class PostpositionRules(
     /** The names of ways, which can start a description. GrammarMarkerStringsTest checks them. */
@@ -366,17 +379,41 @@ private val punjabiPostpositions = PostpositionRules(
     joined = false,
 )
 
+// Nouns in -ہ or -اں change. The others are here because a «کا» before them does: «بچوں کے پارک تک».
+private val urduOblique = mapOf("راستہ" to "راستے", "فوارہ" to "فوارے", "سیڑھیاں" to "سیڑھیوں",
+    "پارک" to "پارک", "میدان" to "میدان", "مرکز" to "مرکز")
+
+private val urduPostpositions = PostpositionRules(
+    ways = setOf("سڑک", "راستہ", "ٹریک", "سیڑھیاں", "موٹروے", "مرکزی شاہراہ", "سائیکل کا راستہ", "پیدل سڑک",
+        "بس وے", "بس گائیڈ وے", "ریس ٹریک", "پیدل کراسنگ", "پلیٹ فارم", "جیٹی", "فٹ پاتھ"),
+    oblique = { urduOblique[it] },
+    agree = { text ->
+        val head = text.substringBeforeLast(' ', "")
+        // Only the «کا» that belongs to this noun, which is the last one
+        val at = head.lastIndexOf(" کا")
+        if (at >= 0 && head.getOrElse(at + 3) { ' ' } == ' ') text.replaceRange(at, at + 3, " کے") else text
+    },
+    joined = false,
+)
+
 internal fun resolvePostpositions(text: String): String {
     if ('{' !in text) return text
     return postpositionMarker.replace(text) { match ->
         val (language, name, postposition) = match.destructured
-        val rules = if (language == "mr") marathiPostpositions else punjabiPostpositions
+        val rules = when (language) {
+            "mr" -> marathiPostpositions
+            "pa" -> punjabiPostpositions
+            else -> urduPostpositions
+        }
+        val separator = if (language == "ur") "، " else ", "
 
-        val way = name.substringBefore(", ")
-        if (way.length < name.length && way in rules.ways) {
+        val way = name.substringBefore(separator)
+        // In Urdu the way can come after what it leads to: «Lennox Park تک راستہ، بذریعہ پل»
+        val isWay = way in rules.ways || (language == "ur" && rules.ways.any { way.endsWith(" $it") })
+        if (way.length < name.length && isWay) {
             val next = text.getOrNull(match.range.last + 1)
             // The rest of the description now ends the phrase, so it needs a comma after it
-            val comma = if (next == ' ') "," else ""
+            val comma = if (next == ' ') separator.trim() else ""
             rules.attach(way, postposition) + name.substring(way.length) + comma
         } else {
             rules.attach(name, postposition)
