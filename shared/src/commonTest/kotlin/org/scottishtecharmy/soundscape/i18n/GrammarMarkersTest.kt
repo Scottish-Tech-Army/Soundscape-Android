@@ -564,6 +564,16 @@ class GrammarMarkersTest {
         assertEquals("vicino agli Uffizi", it("vicino {it:a Gli Uffizi}"))
     }
 
+    // The name of a building's entrance is built from the app's own words
+    @Test
+    fun italianEntrancesTakeTheirArticle() {
+        assertEquals(
+            "Sentiero che porta all’ingresso principale di Douglas House tramite Galleria",
+            it("Sentiero che porta {it:a ingresso principale di Douglas House} tramite Galleria"),
+        )
+        assertEquals("vicino all’ingresso", it("vicino {it:a Ingresso}"))
+    }
+
     @Test
     fun italianStreetTypesNeedNothing() {
         assertEquals("Su Via Roma", it("{it:Su Via Roma}"))
