@@ -459,6 +459,8 @@ private val finnishStreetEndings = mapOf(
     "reuna" to "reunalla", "pelto" to "pellolla", "suora" to "suoralla", "harju" to "harjulla",
     "haara" to "haaralla", "varsi" to "varrella", "koukku" to "koukulla",
     "kierros" to "kierroksella", "ympyrä" to "ympyrällä",
+    // Only as the app's own words
+    "asuinalue" to "asuinalueella", "työmaa" to "työmaalla",
 )
 private val finnishStreetEndingsLongestFirst = finnishStreetEndings.keys.sortedByDescending { it.length }
 
@@ -472,6 +474,7 @@ private val finnishLeadingWords = mapOf(
     "neljäs" to "neljännellä", "viides" to "viidennellä", "kuudes" to "kuudennella",
     "seitsemäs" to "seitsemännellä", "kahdeksas" to "kahdeksannella",
     "yhdeksäs" to "yhdeksännellä", "kymmenes" to "kymmenennellä",
+    "ohjattu" to "ohjatulla",
 )
 
 internal fun resolveFinnishRoadCase(text: String): String {
@@ -479,11 +482,23 @@ internal fun resolveFinnishRoadCase(text: String): String {
     return finnishRoadCase.replace(text) { match ->
         val label = match.groupValues[1]
         val name = match.groupValues[2]
-        finnishAdessive(name) ?: "$label $name"
+        // «Raitiotie» and «Polku» can open a sentence, so they follow the label's capital
+        finnishAdessive(name)?.let { capitaliseLike(label, it) } ?: "$label $name"
     }
 }
 
+// What the confect_name_* templates put after a way: «Polku kohteeseen Moor Road», «Tie, umpikuja»,
+// «Jalkakäytävä tien Mannerheimintie vieressä». The way takes the ending, not the last word of that.
+private val finnishDescription = Regex(
+    "^(.+?)( (?:kohteeseen|kohteiden|kohteen|kulkien kohteen) .*|, umpikuja.*| tien .* vieressä" +
+        "| lukitulle portille.*| portille(?:,| kulkien) .*)$"
+)
+
 private fun finnishAdessive(name: String): String? {
+    finnishDescription.find(name)?.let { match ->
+        val (way, description) = match.destructured
+        return finnishAdessive(way)?.plus(description)
+    }
     val words = name.split(' ').toMutableList()
     val last = words.last()
     val lower = last.lowercase()
