@@ -19,7 +19,10 @@ validate → apply) by a native speaker working with Claude. The glossary rows
 marked `confirmed` were approved by the native speaker before translation
 started. The rules marked `agreed` were chosen during translation and are
 applied across the whole corpus; the native speaker read the result and did not
-object, but nobody has yet *heard* them in the app, because Lithuanian is not
+object, but **the text itself was drafted by AI, and there is no guarantee that
+every string was checked** (Dave, 2026-12-29). So a string counts as a person's
+choice only where an entry here says so, although the import commit carries
+Robertas's name. Nobody has yet *heard* them in the app, because Lithuanian is not
 enabled. No blind Lithuanian user has tested it. There is no `lt.lproj`, so the
 Siri phrases stay in English (the quoted phrases in `help_text_assistant_*`).
 
@@ -217,4 +220,11 @@ Also changed: `osm_pylon` «Elektros linijos atrama», `osm_block` «Betono blok
 **2026-12-29 — the medium findings of the review against the corrected comments, no speaker involved.** Each was judged a second time by AI, and these held up. All `unconfirmed`.
 
 Left for a speaker:
-- `osm_catalogue` «Katalogų parduotuvė»: A named translator may have written this.
+- `osm_catalogue` «Katalogų parduotuvė»: held because the import carries a translator's name. It is AI wording like the rest.
+
+**2026-12-29 — blind review of the spoken callouts, no speaker involved.** A reader who saw only the translation wrote down what the callouts mean, and that was compared with the English. The high-confidence faults were changed. All `unconfirmed`.
+- `directions_on_road_and_settlement_since`: «Važiuojate: %1$s, netoli: %2$s, %3$s nuo paskutinės stoties: %4$s» → «Važiuojate: %1$s, netoli: %2$s, %3$s nuo: %4$s». Heard as: 0.3 km from the last station of the line, Giffnock (the terminus).
+- `street_description_relative_after`: «Esate: %1$s, ką tik praėjote: %2$s» → «Esate: %1$s, ką tik buvo: %2$s». Heard as: You are: path ..., you have just walked past: path (wrong case).
+- `directions_away_from_settlement`: «už nugaros – %1$s, nutolta %2$s» → «toldami nuo: %1$s, atstumas %2$s». Heard as: You are travelling north-east, the M80 is behind you; Cumbernauld, 1.3 km.
+
+Held at first as Robertas's wording, then changed: see "Status of this file".

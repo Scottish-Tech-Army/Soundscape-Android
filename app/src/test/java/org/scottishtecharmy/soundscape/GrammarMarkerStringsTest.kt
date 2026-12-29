@@ -10,7 +10,8 @@ import javax.xml.parsers.DocumentBuilderFactory
 /**
  * The article rules in GrammarMarkers.kt recognise the app's own names for ways, and the words its
  * templates put after them. Nothing else would notice if a translation changed one of those and the
- * article quietly disappeared, so this checks every combination in the real strings.
+ * article quietly disappeared, so this checks every combination in the real strings. The same goes
+ * for the words GrammarCases.kt declines.
  */
 class GrammarMarkerStringsTest {
 
@@ -69,11 +70,70 @@ class GrammarMarkerStringsTest {
         }
     }
 
+    // Places without a name that a way can lead to, beside the way types themselves
+    private val places = listOf(
+        "osm_main_entrance", "osm_entrance", "osm_bus_stop", "osm_tram_stop", "osm_train_station",
+        "osm_subway", "osm_ferry_terminal", "osm_parking_lot", "osm_playground", "osm_recycling_bin",
+        "osm_post_box", "osm_park", "osm_garden", "osm_school", "osm_cafe", "osm_gate", "osm_bridge",
+        "osm_tunnel", "osm_elevator", "osm_bench", "osm_shelter", "osm_viewpoint", "osm_picnic_table",
+        "osm_fountain", "osm_place_of_worship", "osm_church", "osm_grave_yard", "osm_convenience_store",
+        "osm_supermarket", "osm_restaurant", "osm_pub", "osm_townhall", "osm_gallery", "osm_university",
+        "osm_sports_field", "osm_pitch_soccer", "osm_swimming_pool", "osm_sports_centre", "osm_library",
+        "osm_atm", "osm_waste_basket", "osm_pharmacy", "osm_hospital", "osm_hotel", "osm_fuel",
+        "osm_police",
+    )
+
+    @Test
+    fun everyUnnamedWayIsDeclined() {
+        for (language in listOf("et", "sl", "sr", "ta")) {
+            val strings = strings(language)
+            val templates = listOf("directions_on_road", "stationary_on_way")
+            for (way in ways) {
+                val name = strings.getValue(way)
+                val names = listOf(name) + descriptions.map {
+                    resolveGrammarMarkers(fill(strings.getValue(it), name, "Aa", "Bb"))
+                }
+                for (template in templates) {
+                    val bare = resolveGrammarMarkers(fill(strings.getValue(template), name))
+                    for (described in names) {
+                        val spoken = resolveGrammarMarkers(fill(strings.getValue(template), described))
+                        // Neither the undeclined word nor a label in front of it is left
+                        val wrong = when (language) {
+                            "sl" -> "a $name"
+                            "sr" -> "а $name"
+                            "ta" -> "$name இல்"
+                            else -> "eel $name"
+                        }
+                        assertEquals("$language $way: $spoken", false, spoken.contains(wrong))
+                        // The description doesn't change how the way itself is said
+                        if (language == "ta") assertTrue(spoken, spoken.endsWith(bare))
+                        else assertTrue("$language $way: $spoken / $bare", spoken.startsWith(bare))
+                    }
+                }
+            }
+        }
+    }
+
+    @Test
+    fun everyUnnamedPlaceIsDeclinedAsADestination() {
+        for (language in listOf("et", "sl", "sr")) {
+            val strings = strings(language)
+            for (place in places + ways) {
+                val name = strings.getValue(place)
+                // Not things that a way leads to
+                if (language == "et" && place in ways && resolveGrammarMarkers("{kuni $name}").startsWith("kuni")) continue
+                val spoken = resolveGrammarMarkers(fill(strings.getValue("confect_name_to"), "X", name))
+                // Undeclined words keep their capital; a declined one is written small
+                assertTrue("$language $place: $spoken", spoken.substringAfterLast("X ").none { it.isUpperCase() })
+            }
+        }
+    }
+
     @Test
     fun noMarkerIsLeftToBeReadAloud() {
-        for (language in articles.keys + listOf("ca", "fr", "fr-rCA", "es", "it", "pt", "pt-rBR")) {
+        for (language in articles.keys + listOf("ca", "fr", "fr-rCA", "es", "it", "pt", "pt-rBR", "et", "sl", "sr", "ta")) {
             for ((key, template) in strings(language)) {
-                if (!template.contains(Regex("\\{(fr|es|it|pt|ca|sv|da|nb|nl|el):"))) continue
+                if (!template.contains(Regex("\\{((fr|es|it|pt|ca|sv|da|nb|nl|el|ta):|(sl|sr)-|kuni |[Tt]eel |[Tt]änaval )"))) continue
                 val spoken = resolveGrammarMarkers(fill(template, "Aa", "Bb", "Cc", "Dd"))
                 assertEquals("$language $key: $spoken", false, spoken.contains('{') || spoken.contains('}'))
             }

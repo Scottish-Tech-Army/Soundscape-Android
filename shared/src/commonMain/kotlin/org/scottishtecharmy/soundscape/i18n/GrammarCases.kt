@@ -1,0 +1,278 @@
+package org.scottishtecharmy.soundscape.i18n
+
+// Case endings for the app's own words. A map name reads acceptably undeclined after a preposition
+// («Na Main Street», «Main Street இல்»), but the app also puts its own words there when a way or a
+// place has no name, and those sound broken: «Na Pešpot» is "onto the footpath", not "on" it.
+// Called from [resolveGrammarMarkers].
+
+// ---------------------------------------------------------------------------------------------
+// Slovenian and Serbian: «Na {sl-loc:%1$s}» puts the app's own word into the named case.
+// ---------------------------------------------------------------------------------------------
+
+// The template names the case its preposition takes: loc, gen, ins or acc. A word in the tables
+// below is declined and written small («Na pešpoti do Lennox Park»); everything else, map names
+// included, stays as it is.
+private val slavicMarker = Regex("\\{(sl|sr)-(loc|gen|ins|acc):([^{}]+)\\}")
+
+/** The forms of a word. Serbian templates never need the instrumental, so it is null there. */
+private class Declined(val loc: String, val gen: String, val acc: String, val ins: String? = null) {
+    fun form(case: String): String? = when (case) {
+        "loc" -> loc
+        "gen" -> gen
+        "acc" -> acc
+        else -> ins
+    }
+}
+
+/**
+ * Declined words by their lowercase name, and the words the confect_name_* templates put straight
+ * after a way type. Only those show that a longer text is a description: «Cesta do Moor Road» is
+ * one, «Park Tivoli» is a name. GrammarMarkerStringsTest checks both against the translations.
+ */
+private class SlavicWords(val words: Map<String, Declined>, val connectors: Set<String>) {
+    val longestFirst = words.keys.sortedByDescending { it.length }
+}
+
+private val slovenianWords = SlavicWords(
+    connectors = setOf("do", "ki", "ob"),
+    words = buildMap {
+        // Each helper takes the stem, then any adjective stems, then words that never change
+        fun name(adjectives: List<String>, ending: String, noun: String, tail: String) =
+            (adjectives.map { it + ending } + noun).joinToString(" ") + tail
+
+        fun feminine(stem: String, vararg adjectives: String, tail: String = "") {
+            val adj = adjectives.toList()
+            put(name(adj, "a", stem + "a", tail), Declined(
+                loc = name(adj, "i", stem + "i", tail),
+                gen = name(adj, "e", stem + "e", tail),
+                acc = name(adj, "o", stem + "o", tail),
+                ins = name(adj, "o", stem + "o", tail)))
+        }
+        fun masculine(word: String, adjective: String? = null, tail: String = "", stem: String = word, ins: String = "om") {
+            val adj = listOfNotNull(adjective)
+            put(name(adj, "i", word, tail), Declined(
+                loc = name(adj, "em", stem + "u", tail),
+                gen = name(adj, "ega", stem + "a", tail),
+                acc = name(adj, "i", word, tail),
+                ins = name(adj, "im", stem + ins, tail)))
+        }
+        fun neuter(word: String, adjective: String? = null) {
+            val adj = listOfNotNull(adjective)
+            val stem = word.dropLast(1)
+            put(name(adj, "o", word, ""), Declined(
+                loc = name(adj, "em", stem + "u", ""),
+                gen = name(adj, "ega", stem + "a", ""),
+                acc = name(adj, "o", word, ""),
+                ins = name(adj, "im", word + "m", "")))
+        }
+
+        // Ways
+        put("pešpot", Declined("pešpoti", "pešpoti", "pešpot", "pešpotjo"))
+        put("kolesarska pot", Declined("kolesarski poti", "kolesarske poti", "kolesarsko pot", "kolesarsko potjo"))
+        put("stopnice", Declined("stopnicah", "stopnic", "stopnice", "stopnicami"))
+        listOf("cest", "stez", "avtocest").forEach { feminine(it) }
+        feminine("cest", "hitr")
+        feminine("cest", "avtobusn")
+        feminine("prog", "voden", "avtobusn")
+        feminine("ulic", tail = " za pešce")
+        feminine("ulic", "stanovanjsk")
+        feminine("linij", "trajektn")
+        neuter("dirkališče")
+        neuter("gradbišče")
+        neuter("območje", "stanovanjsk")
+        listOf("pločnik", "peron", "pomol").forEach { masculine(it) }
+        masculine("prehod", tail = " za pešce")
+
+        // What a way leads to, or passes
+        put("most", Declined("mostu", "mostu", "most", "mostom"))
+        put("vrata", Declined("vratih", "vrat", "vrata", "vrati"))
+        put("klop", Declined("klopi", "klopi", "klop", "klopjo"))
+        put("cerkev", Declined("cerkvi", "cerkve", "cerkev", "cerkvijo"))
+        put("postaja podzemne železnice", Declined("postaji podzemne železnice", "postaje podzemne železnice",
+            "postajo podzemne železnice", "postajo podzemne železnice"))
+        listOf("predor", "vhod", "park", "vrt", "supermarket", "bazen", "bankomat", "hotel").forEach { masculine(it) }
+        masculine("vhod", "glavn")
+        masculine("nabiralnik", "poštn")
+        masculine("objekt", "versk")
+        masculine("terminal", "trajektn")
+        masculine("center", "športn", stem = "centr")
+        masculine("zabojnik", tail = " za recikliranje")
+        masculine("koš", tail = " za smeti", ins = "em")
+        listOf("parkirišče", "pokopališče", "zavetje").forEach { neuter(it) }
+        put("dvigalo", Declined("dvigalu", "dvigala", "dvigalo", "dvigalom"))
+        neuter("igrišče", "otrošk")
+        neuter("igrišče", "športn")
+        neuter("igrišče", "nogometn")
+        neuter("postajališče", "avtobusn")
+        neuter("postajališče", "tramvajsk")
+        listOf("šol", "kavarn", "fontan", "restavracij", "pivnic", "galerij", "univerz", "knjižnic",
+            "lekarn", "bolnišnic").forEach { feminine(it) }
+        feminine("hiš", "mestn")
+        feminine("točk", "razgledn")
+        feminine("črpalk", "bencinsk")
+        feminine("postaj", "policijsk")
+        feminine("postaj", "železnišk")
+        feminine("miz", tail = " za piknik")
+        feminine("trgovin", tail = " z mešanim blagom")
+    },
+)
+
+private val serbianWords = SlavicWords(
+    connectors = setOf("до", "што", "поред"),
+    words = buildMap {
+        fun feminine(stem: String, adjective: String? = null, tail: String = "", locStem: String = stem) {
+            fun adj(ending: String) = adjective?.let { "$it$ending " }.orEmpty()
+            put(adj("а") + stem + "а" + tail, Declined(
+                loc = adj("ој") + locStem + "и" + tail,
+                gen = adj("е") + stem + "е" + tail,
+                acc = adj("у") + stem + "у" + tail))
+        }
+        fun masculine(word: String, adjective: String? = null, tail: String = "", stem: String = word) {
+            fun adj(ending: String) = adjective?.let { "$it$ending " }.orEmpty()
+            put(adj("и") + word + tail, Declined(
+                loc = adj("ом") + stem + "у" + tail,
+                gen = adj("ог") + stem + "а" + tail,
+                acc = adj("и") + word + tail))
+        }
+        fun neuter(word: String, adjective: String? = null, stem: String = word.dropLast(1)) {
+            fun adj(ending: String) = adjective?.let { "$it$ending " }.orEmpty()
+            put(adj("о") + word, Declined(
+                loc = adj("ом") + stem + "у",
+                gen = adj("ог") + stem + "а",
+                acc = adj("о") + word))
+        }
+
+        // Ways
+        put("степенице", Declined("степеницама", "степеница", "степенице"))
+        listOf("пут", "аутопут", "тротоар", "перон", "пристан").forEach { masculine(it) }
+        masculine("пут", "магистралн")
+        masculine("пут", tail = " само за аутобусе")
+        masculine("прелаз", "пешачк")
+        feminine("стаз")
+        feminine("стаз", "бициклистичк")
+        feminine("стаз", tail = " за ауто-мото трке")
+        feminine("зон", "пешачк")
+        feminine("улиц", "стамбен")
+        feminine("линиј", "трајектн")
+        put("вођена аутобуска трака",
+            Declined("вођеној аутобуској траци", "вођене аутобуске траке", "вођену аутобуску траку"))
+        feminine("пруг", "трамвајск", locStem = "пруз")
+        feminine("пруг", "железничк", locStem = "пруз")
+        neuter("градилиште")
+        neuter("подручје", "стамбен")
+
+        // What a way leads to, or passes
+        listOf("тунел", "мост", "улаз", "парк", "врт", "паркинг", "кафић", "лифт", "супермаркет", "мини маркет",
+            "ресторан", "паб", "универзитет", "базен", "банкомат", "хотел").forEach { masculine(it) }
+        masculine("улаз", "главн")
+        masculine("терен", "спортск")
+        masculine("терен", "фудбалск")
+        masculine("терминал", "трајектн")
+        masculine("објекат", "верск", stem = "објект")
+        masculine("центар", "спортск", stem = "центр")
+        masculine("видиковац", stem = "видиковц")
+        masculine("сто", tail = " за пикник", stem = "стол")
+        masculine("контејнер", tail = " за рециклажу")
+        listOf("игралиште", "гробље").forEach { neuter(it) }
+        neuter("сандуче", "поштанск", stem = "сандучет")
+        neuter("стајалиште", "аутобуск")
+        neuter("стајалиште", "трамвајск")
+        listOf("школ", "капиј", "клуп", "надстрешниц", "фонтан", "цркв", "галериј", "болниц")
+            .forEach { feminine(it) }
+        feminine("библиотек", locStem = "библиотец")
+        feminine("апотек", locStem = "апотец")
+        feminine("већниц", "градск")
+        feminine("пумп", "бензинск")
+        feminine("станиц", "железничк")
+        feminine("станиц", "полицијск")
+        feminine("станиц", tail = " метроа")
+        feminine("кант", tail = " за отпатке")
+    },
+)
+
+internal fun resolveSlavicCases(text: String): String {
+    if ('{' !in text) return text
+    return slavicMarker.replace(text) { match ->
+        val (language, case, name) = match.destructured
+        val table = if (language == "sl") slovenianWords else serbianWords
+        val lower = name.lowercase()
+        val word = table.longestFirst.firstOrNull {
+            lower.startsWith(it) && isDescription(name.substring(it.length), table.connectors)
+        } ?: return@replace name
+        val form = table.words.getValue(word).form(case) ?: return@replace name
+        form + name.substring(word.length)
+    }
+}
+
+// ---------------------------------------------------------------------------------------------
+// Tamil: «{ta:%1$s இல்}» joins the ending to a word written in Tamil.
+// ---------------------------------------------------------------------------------------------
+
+// An ending is written apart after a Latin name («Main Street இல்»), but it is part of a Tamil word:
+// «சாலை» → «சாலையில்», «தெரு» → «தெருவில்», «பாலம்» → «பாலத்தில்». Only the last word of the name
+// takes it, so Tamil street names work as well as the app's own words.
+private val tamilMarker = Regex("\\{ta:([^{}]+?)(?: (இலிருந்து|இல்)|-(க்கு|ஐ))\\}")
+
+private const val PULLI = '\u0BCD'
+private const val TAMIL_U = '\u0BC1'
+private const val TAMIL_CONSONANTS = "கஙசஞடணதநபமயரலவழளறனஜஷஸஹ"
+private const val TAMIL_SHORT_SIGNS = "ிுெொ"
+
+// Front vowels (i, ī, e, ē, ai), as signs and as letters: these join with «ய», the others with «வ»
+private const val TAMIL_FRONT_VOWELS = "ிீெேைஇஈஎஏஐ"
+
+internal fun resolveTamilCases(text: String): String {
+    if ('{' !in text) return text
+    return tamilMarker.replace(text) { match ->
+        val (name, spaced, hyphenated) = match.destructured
+        val asWritten = if (spaced.isNotEmpty()) "$name $spaced" else "$name-$hyphenated"
+        val lastWord = name.substringAfterLast(' ')
+        val stem = tamilStem(lastWord) ?: return@replace asWritten
+        val head = name.dropLast(lastWord.length)
+        head + when {
+            spaced == "இல்" -> stem + "ில்"
+            spaced == "இலிருந்து" -> stem + "ிலிருந்து"
+            hyphenated == "ஐ" -> stem + "ை"
+            lastWord.last() in TAMIL_FRONT_VOWELS -> lastWord + "க்கு"
+            else -> stem + "ுக்கு"
+        }
+    }
+}
+
+/** The form that endings attach to, up to its last consonant, or null if [word] isn't Tamil. */
+private fun tamilStem(word: String): String? {
+    if (word.length < 2) return null
+    val last = word.last()
+    val before = word[word.length - 2]
+    return when {
+        last == PULLI -> {
+            val beforeThat = word.getOrNull(word.length - 3)
+            when {
+                // «பாலம்» → «பாலத்த-», but a borrowed «டிராம்» → «டிராம-»
+                before == 'ம' && beforeThat != null && beforeThat in TAMIL_CONSONANTS ->
+                    word.dropLast(2) + "த்த"
+                // One short syllable doubles its consonant: «கல்» → «கல்ல-»
+                isShortSyllable(word.dropLast(2)) -> word + before
+                else -> word.dropLast(1)
+            }
+        }
+        last == TAMIL_U -> {
+            val start = word.dropLast(2)
+            when {
+                // «தெரு» keeps its vowel, and so does any word this short
+                isShortSyllable(start) || word.endsWith("தெரு") -> word + "வ"
+                // «ரோடு» → «ரோட்ட-», «ஆறு» → «ஆற்ற-», but «வண்டு» → «வண்ட-»
+                (before == 'ட' || before == 'ற') && start.lastOrNull() != PULLI ->
+                    start + before + PULLI + before
+                else -> word.dropLast(1)
+            }
+        }
+        last in TAMIL_FRONT_VOWELS -> word + "ய"
+        last in TAMIL_CONSONANTS || last in '\u0BBE'..'\u0BCC' -> word + "வ"
+        else -> null
+    }
+}
+
+private fun isShortSyllable(text: String): Boolean =
+    (text.length == 1 && (text[0] in TAMIL_CONSONANTS || text[0] in "அஇஉஎஒ")) ||
+        (text.length == 2 && text[0] in TAMIL_CONSONANTS && text[1] in TAMIL_SHORT_SIGNS)

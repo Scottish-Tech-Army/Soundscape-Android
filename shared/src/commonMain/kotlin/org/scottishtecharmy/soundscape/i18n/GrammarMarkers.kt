@@ -4,7 +4,8 @@ package org.scottishtecharmy.soundscape.i18n
  * Resolves the "either form" markers that translators write when a word's form depends on the
  * text a placeholder is replaced with, e.g. Hungarian «a(z) %1$s», Korean «%1$s을(를)»,
  * Turkish «%1$s'{DA}», Finnish «{Tiellä %1$s}», Estonian «{Tänaval %1$s}», the Romance
- * «le long {fr:de %1$s}», the Germanic «{sv:På %1$s}» or the Greek «{el:Στην %1$s}».
+ * «le long {fr:de %1$s}», the Germanic «{sv:På %1$s}», the Greek «{el:Στην %1$s}» or the Slovenian
+ * «Na {sl-loc:%1$s}».
  *
  * A translation can't pick the right form because it doesn't know the street or place name that
  * will be filled in, so it writes both. On screen that's merely awkward, but a screen reader
@@ -18,8 +19,9 @@ fun resolveGrammarMarkers(text: String): String {
     if ('(' !in text && '{' !in text) return text
     val hungarian = resolveHungarianArticles(resolveHungarianTerminative(resolveHungarianRoadCase(text)))
     val articles = resolveGreekArticles(resolveGermanicArticles(resolveRomanceArticles(hungarian)))
-    val finnic = resolveEstonianRoadCase(resolveFinnishRoadCase(articles))
-    return resolveTurkishSuffixes(resolveKoreanParticles(finnic))
+    val finnic = resolveEstonianTerminative(resolveEstonianRoadCase(resolveFinnishRoadCase(articles)))
+    val cases = resolveTamilCases(resolveSlavicCases(finnic))
+    return resolveTurkishSuffixes(resolveKoreanParticles(cases))
 }
 
 // ---------------------------------------------------------------------------------------------
@@ -511,6 +513,8 @@ private val estonianStreetWords = mapOf(
     "ring" to "ringil", "allee" to "alleel", "plats" to "platsil", "väljak" to "väljakul",
     "käik" to "käigul", "promenaad" to "promenaadil", "trepp" to "trepil", "park" to "pargis",
     "turg" to "turul", "rand" to "rannal", "kallas" to "kaldal",
+    // Only as the app's own way types
+    "peron" to "peronil", "kai" to "kail", "praamiliin" to "praamiliinil", "ehitustööd" to "ehitustöödel",
 )
 private val estonianStreetWordsLongestFirst = estonianStreetWords.keys.sortedByDescending { it.length }
 
@@ -526,7 +530,32 @@ internal fun resolveEstonianRoadCase(text: String): String {
     }
 }
 
+// What the confect_name_* templates put after a way: «Rada, mis ühendab…», «Rada kuni Lennox Park»,
+// «Tee lukustatud väravani», «Kõnnitee Main Street kõrval», and «Rada peronini» once
+// [resolveEstonianTerminative] has run. The way takes the ending, not the last word of all that.
+// A comma alone doesn't show a description: «Glasgow, Barrhead and Kilmarnock Line» is a name.
+private val estonianDescription = Regex(
+    "^(.+?)(, mis .*|, teepeal .*| kuni .*| lukustatud väravani.*| läbipääsukeeluga väravani.*)$"
+)
+
+private val estonianWayTypes = listOf(
+    "tee", "rada", "trepp", "kiirtee", "peamaantee", "jalgrattatee", "jalakäijate tänav", "bussitee",
+    "juhtrööpaga bussitee", "võidusõidurada", "ülekäigurada", "peron", "kai", "praamiliin", "ehitustööd",
+    "kõnnitee",
+)
+
 private fun estonianAdessive(name: String): String? {
+    estonianDescription.find(name)?.let { match ->
+        val (way, description) = match.destructured
+        return estonianAdessive(way)?.plus(description)
+    }
+    val described = estonianWayTypes.firstOrNull {
+        name.startsWith("$it ", ignoreCase = true) &&
+            (name.endsWith(" kõrval") || name.substring(it.length + 1) in estonianTerminatives.values)
+    }
+    if (described != null) {
+        return estonianAdessive(name.take(described.length))?.plus(name.drop(described.length))
+    }
     val words = name.split(' ')
     val last = words.last()
     val lower = last.lowercase().trimEnd('.')
@@ -549,6 +578,40 @@ private fun estonianAdessive(name: String): String? {
         return "$last tänaval"
     }
     return null
+}
+
+// «{kuni %2$s}» is "as far as X". A name keeps «kuni» («kuni Lennox Park»), but an ordinary word
+// takes the ending -ni instead: «Rada peronini», «Rada mänguväljakuni». These are the app's own
+// words for the places without a name that ways most often lead to.
+private val estonianTerminativeMarker = Regex("\\{([Kk]uni) ([^{}]+)\\}")
+
+private val estonianTerminatives = mapOf(
+    "tee" to "teeni", "rada" to "rajani", "trepp" to "trepini", "peron" to "peronini", "kai" to "kaini",
+    "kõnnitee" to "kõnniteeni", "ülekäigurada" to "ülekäigurajani", "sild" to "sillani",
+    "tunnel" to "tunnelini", "värav" to "väravani", "sissepääs" to "sissepääsuni",
+    "peasissepääs" to "peasissepääsuni", "bussipeatus" to "bussipeatuseni",
+    "trammipeatus" to "trammipeatuseni", "raudteejaam" to "raudteejaamani", "metroojaam" to "metroojaamani",
+    "praamiterminal" to "praamiterminalini", "parkla" to "parklani", "mänguväljak" to "mänguväljakuni",
+    "taaskasutuskonteiner" to "taaskasutuskonteinerini", "postkast" to "postkastini",
+    "prügikast" to "prügikastini", "park" to "pargini", "aed" to "aiani", "kool" to "koolini",
+    "kohvik" to "kohvikuni", "lift" to "liftini", "pink" to "pingini", "varjualune" to "varjualuseni",
+    "vaateplats" to "vaateplatsini", "piknikulaud" to "piknikulauani", "purskkaev" to "purskkaevuni",
+    "pühakoda" to "pühakojani", "kirik" to "kirikuni", "kalmistu" to "kalmistuni",
+    "lähipood" to "lähipoeni", "supermarket" to "supermarketini", "restoran" to "restoranini",
+    "pubi" to "pubini", "raekoda" to "raekojani", "galerii" to "galeriini", "ülikool" to "ülikoolini",
+    "spordiväljak" to "spordiväljakuni", "jalgpalliväljak" to "jalgpalliväljakuni",
+    "ujumisbassein" to "ujumisbasseinini", "spordikeskus" to "spordikeskuseni",
+    "raamatukogu" to "raamatukoguni", "sularahaautomaat" to "sularahaautomaadini",
+    "apteek" to "apteegini", "haigla" to "haiglani", "hotell" to "hotellini", "tankla" to "tanklani",
+    "politseijaoskond" to "politseijaoskonnani",
+)
+
+internal fun resolveEstonianTerminative(text: String): String {
+    if ('{' !in text) return text
+    return estonianTerminativeMarker.replace(text) { match ->
+        val (kuni, name) = match.destructured
+        estonianTerminatives[name.lowercase()] ?: "$kuni $name"
+    }
 }
 
 // ---------------------------------------------------------------------------------------------
@@ -988,7 +1051,7 @@ internal fun resolveGermanicArticles(text: String): String {
     }
 }
 
-private fun isDescription(rest: String, connectors: Set<String>): Boolean =
+internal fun isDescription(rest: String, connectors: Set<String>): Boolean =
     rest.isEmpty() || rest[0] == ',' ||
         (rest[0] == ' ' && rest.substring(1).takeWhile { it.isLetter() } in connectors)
 

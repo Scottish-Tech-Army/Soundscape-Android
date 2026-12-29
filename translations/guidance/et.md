@@ -44,12 +44,16 @@ help. Pick one and sweep. Estonian apps are commonly informal, but ask.
 ("path up to the dead end"), close to the C10 misreading. «%2$s viiv %1$s»
 ("path leading to…") may be better, but «viiv» then needs the name in the
 illative. Ask.
+**2026-12-29:** a dead end is now «%1$s, mis lõpeb tupikuga» (AI choice), and an ordinary word after
+«kuni» takes the ending in code («Rada peronini», C18). «kuni» stays before names.
 
 ### ET-S1 — «Liigub põhja suunas» has no subject (`unconfirmed`)
 
 The same as RU-S1. Traveling (in a vehicle) is third person without a
 subject, while Heading «Kõnnib…» is also third person. «Sõidate põhja
 suunas» / «Kõnnite…» would address the user.
+**2026-12-29:** a blind reader heard somebody else moving, so they are now «Sõidad…» in a vehicle and
+«Liigud…» on foot. The «sina» follows the spoken replies; ET-R1 is still open.
 
 ## Rejected
 
@@ -69,13 +73,13 @@ label. **New road templates must use the wrapped form.**
 ## Open questions
 
 1. Register: «sina» or «teie»? The app currently mixes them. (ET-R1)
-2. «Rada kuni ummiktee»: how should "path to a dead end" be said? (ET-G1)
-3. «Liigub põhja suunas»: natural, or «Sõidate…»? (ET-S1)
+2. «Rada, mis lõpeb tupikuga», since 2026-12-29: natural? (ET-G1)
+3. «Sõidad põhja suunas», since 2026-12-29: natural, or «Sõidate…»? (ET-S1)
 4. Callout «häälteade»: natural?
 5. Snooze «Uinak»: clear?
-6. Street names are now inflected («Pärnu maanteel», «Metsa tänaval») instead of «Teel X». Right? Especially: is every single-word name a «tänav»? (ET-G2) Since 2026-12-07 the 24 «along %1$s» callouts use it too («Liigub põhja suunas Pärnu maanteel», was «mööda %1$s»).
+6. Street names are now inflected («Pärnu maanteel», «Metsa tänaval») instead of «Teel X». Right? Especially: is every single-word name a «tänav»? (ET-G2) Since 2026-12-07 the 24 «along %1$s» callouts use it too («Sõidad põhja suunas Pärnu maanteel», was «mööda %1$s»).
 7. **The four detail levels** (Üksikasjalik / Lihtsustatud / Põhiline / Hääletu), renamed 2026-09-30 (C22) and retranslated literally: distinct by ear? Better names for the middle two?
-8. Clock-face directions «kell %1$s» sounds like a time of day. «kella kolme suunas» instead, with genitive hour words? (all-language review 2026-09-30, C20)
+8. Clock-face directions: «kella kolme suunas» since 2026-12-29 (was «kell 3», heard as a time). Right? (all-language review 2026-09-30, C20)
 9. Anything else.
 
 ## Provenance
@@ -204,3 +208,15 @@ Left for a speaker: `osm_chemist` is «Apteek», the same as the pharmacy; is th
 - `osm_bunker_silo` «Punkersiilo» → «Silohoidla»
 - `osm_ridge` «Hari» → «Mäehari»
 - `osm_town` «Alev» → «Väikelinn»
+
+**2026-12-29 — blind review of the spoken callouts, no speaker involved.** A reader who saw only the translation wrote down what the callouts mean, and that was compared with the English. The high-confidence faults were changed. All `unconfirmed`.
+- `directions_heading_n` (and 31 like it): «Kõnnib põhja suunas» → «Liigud põhja suunas». Heard as: he, she or it is walking (or moving) north: somebody else, not me.
+- `directions_ahead_road` (and 8 like it): «Otse %1$s» → «Otse ees %1$s». Heard as: go straight along Main Street.
+- `intersection_approaching_intersection_distance` (and 4 like it): «Ristmik %1$s kaugusel» → «Ristmikuni on %1$s». Heard as: a junction 10 metres away, with a wrong case ending.
+- `confect_name_to_dead_end` (and 1 like it): «%1$s kuni ummiktee» → «%1$s, mis lõpeb tupikuga». Heard as: a road that goes as far as some other, dead-end street.
+- `directions_entering_tunnel_named` (and 1 like it): «Sisenemine kohta %1$s» → «Sisened tunnelisse %1$s». Heard as: entering, about Clyde Tunnel.
+- `stationary_on_way`: «Ei liigu {teel %1$s}» → «Seisad paigal {teel %1$s}». Heard as: someone or something is not moving on, or not travelling along, Main Street.
+- `directions_transit_stop_street_locality_bound` (and 1 like it): «%1$s, %2$s %3$s» → «%1$s, %2$s, %3$s». Heard as: a bus stop towards a place called Milngavie Põhja (Milngavie North).
+- `relative_clock_direction` (and 12 like it): «kell %1$s» → «kella %1$s suunas». Heard as: at five o'clock, possibly a time of day (for a post box, a collection time).
+
+`street_description_*` and `directions_*` with an unnamed way: the way now takes the ending («Rajal, mis ühendab…»), not a label in front («Tänaval Rada…»). The case after «pärast», «enne», «vahel» and «lähedal» is still the nominative.

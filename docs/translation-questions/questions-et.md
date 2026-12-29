@@ -68,33 +68,36 @@ tea, kumb sobib sellisele rakendusele paremini.
 
 **Küsimus:** kumba peaks kasutama kõikjal?
 
-### Q2 — „Rada kuni ummiktee“ *(Dead-end way description)*
+### Q2 — „Rada, mis lõpeb tupikuga“ *(Dead-end way description)*
 
 **Millal see kõlab:** kõndimise ajal, kui möödute kõrvalteest. Rakendus ütleb,
 kuhu see viib.
 
 **Inglise keeles:** „Path to Moor Road“, „Path to dead end“.
 
-**Kuidas see praegu kõlab:** „Rada kuni Moor Road“, „Rada kuni ummiktee“.
+**Kuidas see praegu kõlab:** „Rada kuni Moor Road“, „Rada, mis lõpeb tupikuga“.
+29. detsembrini 2026 oli viimane „Rada kuni ummiktee“.
 
 **Mis meid kahtlema paneb:** „kuni“ väldib nime käänamist (rakendus ei oska
-nimesid käänata), kuid „kuni ummiktee“ kõlab kohmakalt.
+nimesid käänata), kuid „kuni ummiktee“ kõlas nii, nagu viiks
+rada mõnele teisele tänavale. Uut sõnastust ei ole ükski emakeelne kõneleja kontrollinud.
 
-**Küsimus:** kuidas oleks loomulikum?
+**Küsimus:** kas „Rada, mis lõpeb tupikuga“ kõlab loomulikult või ütleksite teisiti?
 
-### Q3 — „Liigub põhja suunas“ *(Traveling, used in a vehicle)*
+### Q3 — „Sõidad põhja suunas“ *(Traveling, used in a vehicle)*
 
 **Millal see kõlab:** kui kasutaja sõidab (näiteks bussiga) ja rakendus ütleb
 sõidusuuna.
 
 **Inglise keeles:** „Traveling north“, „Traveling north along Viru tänav“.
 
-**Kuidas see praegu kõlab:** „Liigub põhja suunas“, „Liigub põhja suunas Viru
-tänaval“.
+**Kuidas see praegu kõlab:** „Sõidad põhja suunas“, „Sõidad põhja suunas Viru
+tänaval“. 29. detsembrini 2026 oli see „Liigub põhja suunas“.
 
-**Mis meid kahtlema paneb:** lausel pole alust („liigub“ – kes?).
+**Mis meid kahtlema paneb:** „Liigub“ kõlas nii, nagu räägitaks kellestki teisest.
+Kõndides ütleb rakendus nüüd „Liigud põhja suunas“.
 
-**Küsimus:** kas „Sõidate põhja suunas“ oleks parem?
+**Küsimus:** kas see kõlab loomulikult või oleks „Sõidate põhja suunas“ parem?
 
 ### Q4 — „Häälteade“ *(Callout)*
 
@@ -136,7 +139,7 @@ praegusest kohast lahkute (näiteks kodust).
 tänavanimed ilma sõnata „tänav“ („Metsa“), nii et ühesõnalise nime puhul ütleb
 rakendus „Metsa tänaval“. Kui nime ei saa käänata (nt „E20“), jääb „Teel E20“.
 Sama käänamine on nüüd ka teadetes „Traveling north along …“: varem „Liigub
-põhja suunas mööda Pärnu maantee“, nüüd „Liigub põhja suunas Pärnu maanteel“.
+põhja suunas mööda Pärnu maantee“, nüüd „Sõidad põhja suunas Pärnu maanteel“.
 
 **Mis meid kahtlema paneb:** kas iga ühesõnaline nimi on tõesti tänav.
 
@@ -154,7 +157,7 @@ põhja suunas mööda Pärnu maantee“, nüüd „Liigub põhja suunas Pärnu m
 
 **Küsimus:** kas neli taset on kuuldes kergesti eristatavad ja arusaadavad? Kas nimetaksid kaks keskmist teisiti?
 
-### Q8 — „Kell 3“ *(Clock-face directions)*
+### Q8 — „Kella kolme suunas“ *(Clock-face directions)*
 
 **Millal see kõlab:** kui valite seadetes „Kella numbrilaud“, ütleb rakendus,
 kus miski asub nagu kella sihverplaadil: kell 12 otse ees, kell 3 paremal, kell
@@ -162,14 +165,14 @@ kus miski asub nagu kella sihverplaadil: kell 12 otse ees, kell 3 paremal, kell
 
 **Inglise keeles:** „Cafe, 20 meters, at 3 o'clock“.
 
-**Kuidas see praegu kõlab:** „kell %1$s“, näiteks „kell 3“.
+**Kuidas see praegu kõlab:** „kella %1$s suunas“, näiteks „kella kolme suunas“.
+29. detsembrini 2026 oli see „kell 3“.
 
-**Mis meid kahtlema paneb:** „kell 3“ on tavaline kellaaeg, nii et teade võib
-kõlada nagu lahtiolekuaeg. Suuna kohta öeldakse ehk pigem „kella kolme
-suunas“.
+**Mis meid kahtlema paneb:** „kell 3“ on tavaline kellaaeg, nii et teade
+kõlas nagu lahtiolekuaeg. Uut sõnastust ei ole ükski emakeelne kõneleja kontrollinud.
 
-**Küsimus:** kas „kell 3“ on suunana arusaadav, või peaks olema „kella kolme
-suunas“ või midagi muud?
+**Küsimus:** kas „kella kolme suunas“ on suunana arusaadav ja loomulik, või
+ütleksite teisiti?
 
 ### Q9 — Midagi muud? *(Anything else)*
 
