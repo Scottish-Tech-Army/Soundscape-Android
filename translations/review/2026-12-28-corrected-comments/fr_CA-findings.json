@@ -117,7 +117,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Peintre alone can be an artist, which the comment rules out.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_garage",
@@ -237,7 +237,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "In Quebec a brasserie is commonly a tavern or restaurant, not a place that brews beer.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_sewing",
@@ -337,7 +337,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Piste cycliste is almost identical by ear to piste cyclable, an ordinary cycle path.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_works",
@@ -397,7 +397,7 @@
     "severity": "low",
     "category": "terminology",
     "reason": "Cure names the treatment, not the pool that the user passes.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_upholsterer",
@@ -417,7 +417,7 @@
     "severity": "low",
     "category": "terminology",
     "reason": "Constructeur alone is unnatural for a building company and can mean a car or boat maker.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_forestry",

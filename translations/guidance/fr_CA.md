@@ -227,3 +227,13 @@ Left for a person: `terms_of_use_message` lacks the English emphasis (asterisks)
 
 **2026-12-29 — two more vague English map names, no speaker involved.** `osm_nuclear_explosion_site` is now "Nuclear Test Site" (a weapon was tested there, it is not an accident) and `osm_apartments` "Apartment Building" (one building, not flats to rent). All `unconfirmed`.
 - `osm_apartments` «Appartements» → «Immeuble d'appartements»
+
+**2026-12-29 — map names carried over from the French review, no speaker involved.** All `unconfirmed`. Two French changes were left out on purpose: «Clinique» is the usual Quebec word for a medical centre without beds, and «Réservoir» for a body of stored water (réservoir Manicouagan).
+- `osm_brewery` «Brasserie» → «Brasserie artisanale»
+- `osm_pitch_cycling` «Piste cycliste» → «Piste de course cycliste»
+- `osm_painter` «Peintre» → «Peintre en bâtiment»
+- `osm_builder` «Constructeur» → «Entrepreneur en construction»
+- `osm_kent_carriage_gap` «Passage type Kent» → «Passage pour attelages»
+- `osm_kneipp_water_cure` «Cure Kneipp» → «Bassin Kneipp»
+- `osm_aircraft` «Aéronef» → «Avion historique»
+- `osm_station` «Station» → «Gare»
