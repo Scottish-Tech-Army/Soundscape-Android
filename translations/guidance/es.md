@@ -503,3 +503,5 @@ Left for a speaker: `street_description_until` «a 50 metros hasta …»; would 
 - `osm_hampshire_gate` «Puerta estilo Hampshire» → «Puerta de alambre».
 - `osm_swing_gate` «Puerta batiente» → «Barrera giratoria».
 - `osm_cattle_grid` «Reja para ganado» → «Guardaganado». «Reja para ganado» sounds like an upright fence or grille, not bars underfoot in the road.
+
+**2026-12-29 — kept as it is.** «hacia» in `confect_name_to` was checked against C10 ("to" arrives) and kept: JJ confirmed it (ES-G1). Worth asking JJ whether «hasta» or «que lleva a» would be more exact.

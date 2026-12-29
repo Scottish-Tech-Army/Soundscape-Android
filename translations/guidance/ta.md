@@ -37,7 +37,7 @@ VoiceOver hints are «-க்க» infinitives that compose correctly with «%1$
 ### TA-G1 — `confect_name_to` said "from … to" (`agreed` defect, `fixed` 2026-12-28, wording `unconfirmed`)
 
 «%1$s முதல் %2$s வரை» meant "from the path up to Moor Road". See C10. It is now
-«%2$s நோக்கிச் செல்லும் %1$s», the same construction as `_via`.
+«%2$s வரை செல்லும் %1$s», the same construction as `_via`.
 
 ### TA-T1 — Quiet vs Silent may not be distinct enough (`unconfirmed`)
 
@@ -177,3 +177,7 @@ Left for a speaker:
 - `osm_sump_buster` «சம்ப் பஸ்டர்» → «கார் தடுப்பு மேடு». The transliteration isn't understandable; it is a block or ridge in the road that stops cars.
 - `osm_kissing_gate` «கிஸிங் கேட்» → «ஒருவர் மட்டும் செல்லும் வாயில்». The transliterated English means nothing to a Tamil listener, or suggests kissing; it is a gate that lets one person through at a time.
 - `osm_swing_gate` «ஆடும் வாயில்» → «பக்கவாட்டில் திறக்கும் தடுப்பு».
+
+**2026-12-29 — "to" says that the path arrives (C10, Dave's point), no speaker involved.** «நோக்கி» means "towards"; «வரை» is "as far as". TA-G1's "from … to" fault came from «முதல்», which isn't used. All `unconfirmed`. `directions_towards_settlement` does mean "towards" and is unchanged.
+- `confect_name_to` «%2$s நோக்கிச் செல்லும் %1$s» → «%2$s வரை செல்லும் %1$s»
+- `confect_name_to_via` «%3$s வழியாக %2$s நோக்கிச் செல்லும் %1$s» → «%3$s வழியாக %2$s வரை செல்லும் %1$s»

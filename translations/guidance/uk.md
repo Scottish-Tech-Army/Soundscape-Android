@@ -312,3 +312,5 @@ Also changed: `callouts_streets_and_junctions_description` (now covers vehicles)
 - `directions_crossing_railway_generic` «Проїзд над залізницею» → «Ви над залізницею». «Проїзд» only fits driving, but this is also spoken on foot.
 - `directions_going_under_railway` «Проїзд під %1$s» → «Ви під %1$s». «Проїзд» only fits driving, but this is also spoken on foot; keep symmetrical with directions_crossing_waterway.
 - `directions_going_under_railway_generic` «Проїзд під залізницею» → «Ви під залізницею». «Проїзд» only fits driving, but this is also spoken on foot.
+
+**2026-12-29 — kept as it is.** «напрямок: …» in `confect_name_to` was checked against C10 ("to" arrives) and kept: the reporter confirmed the label form (UK-G2). Worth asking whether another label would say that the path arrives.

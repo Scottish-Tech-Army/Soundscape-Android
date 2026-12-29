@@ -213,3 +213,7 @@ Left for a person: `terms_of_use_message` lacks the English emphasis (asterisks)
 - `osm_hampshire_gate` «Portillon de type Hampshire» → «Barrière en fil de fer».
 - `osm_bollard` «Borne» → «Bollard». Borne is also a milestone, charging point or information terminal; bollard is the Quebec word for this obstacle.
 - `osm_swing_gate` «Portail battant» → «Barrière pivotante».
+
+**2026-12-29 — "to" says that the path arrives (C10, Dave's point), no speaker involved.** «vers» can mean only "towards". «menant à» is what French says. «vers» had been kept because «à» needs an article, which the {fr:…} marker now supplies. All `unconfirmed`. `directions_towards_settlement` does mean "towards" and is unchanged.
+- `confect_name_to` «%1$s {fr:vers %2$s}» → «%1$s menant {fr:à %2$s}»
+- `confect_name_to_via` «%1$s {fr:vers %2$s} via %3$s» → «%1$s menant {fr:à %2$s} via %3$s»

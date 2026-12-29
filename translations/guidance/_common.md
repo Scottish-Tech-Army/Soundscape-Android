@@ -236,6 +236,8 @@ user and X, so "with steps" or "containing steps" says too little as well.
 > **Case (de, 2026-12-29):** «Pfad mit Tunnel Richtung Moor Road» ("path with a tunnel,
 > towards Moor Road") → «Pfad via Tunnel bis Moor Road». el «με», ro «cu» and tr «içeren»
 > had the same "with" fault.
+> fr_CA «vers», hu «felé», ta «நோக்கி», pa «ਵੱਲ» and ro «spre» said "towards". es and uk
+> do too, but speakers confirmed them, so they stay until a speaker says otherwise.
 
 ## C11 — "goes left" describes a road; it is not a turn instruction
 

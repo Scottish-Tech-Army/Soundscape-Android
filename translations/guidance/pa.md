@@ -53,8 +53,8 @@ CLDR `pa`: `one` (n = 0..1), `other`. Compose Resources knows the locale.
 
 ### PA-S1 — street templates follow Hindi order (`unconfirmed`)
 
-`confect_name_to` «%1$s, %2$s ਵੱਲ», `confect_name_via` «%1$s, %2$s ਰਾਹੀਂ»,
-`confect_name_next_to` «%2$s ਦੇ ਨਾਲ %1$s», dead-end templates «%1$s, ਬੰਦ ਗਲੀ ਵੱਲ».
+`confect_name_to` «%1$s, %2$s ਤੱਕ», `confect_name_via` «%1$s, %2$s ਰਾਹੀਂ»,
+`confect_name_next_to` «%2$s ਦੇ ਨਾਲ %1$s», dead-end templates «%1$s, ਬੰਦ ਗਲੀ ਤੱਕ».
 Map names are substituted undeclined, so postpositions always follow the name.
 
 ### PA-S2 — "spatial audio" is 3D ਆਵਾਜ਼, never ਸਥਾਨਕ (`agreed`, self-review 2026-09-30)
@@ -172,3 +172,13 @@ Left for a speaker:
 - `directions_name_is_currently` «%1$s ਇਸ ਵੇਲੇ %2$s ਹੈ।» → «%1$s ਦੀ ਮੌਜੂਦਾ ਦੂਰੀ %2$s ਹੈ।». Says that the place is 700 metres, with no word for distance, so it can be heard as its size.
 - `osm_kissing_gate` «ਕਿਸਿੰਗ ਗੇਟ» → «ਇੱਕ-ਇੱਕ ਕਰਕੇ ਲੰਘਣ ਵਾਲਾ ਗੇਟ». The transliteration only suggests kissing, which the comment rules out, and does not tell the listener how the gate works.
 - `osm_swing_gate` «ਝੂਲਦਾ ਗੇਟ» → «ਪਾਸੇ ਘੁੰਮਣ ਵਾਲਾ ਬੈਰੀਅਰ».
+
+**2026-12-29 — "to" says that the path arrives (C10, Dave's point), no speaker involved.** «ਵੱਲ» can mean only "towards"; «ਤੱਕ» is "as far as". This replaces the wording in PA-S1; the word order is the same. All `unconfirmed`. `directions_towards_settlement` does mean "towards" and is unchanged.
+- `confect_name_to_via` «%1$s, %2$s ਵੱਲ, %3$s ਰਾਹੀਂ» → «%1$s, %2$s ਤੱਕ, %3$s ਰਾਹੀਂ»
+- `confect_name_to` «%1$s, %2$s ਵੱਲ» → «%1$s, %2$s ਤੱਕ»
+- `confect_name_to_dead_end` «%1$s, ਬੰਦ ਗਲੀ ਵੱਲ» → «%1$s, ਬੰਦ ਗਲੀ ਤੱਕ»
+- `confect_name_to_dead_end_via` «%1$s, ਬੰਦ ਗਲੀ ਵੱਲ, %2$s ਰਾਹੀਂ» → «%1$s, ਬੰਦ ਗਲੀ ਤੱਕ, %2$s ਰਾਹੀਂ»
+- `confect_name_to_locked_gate` «%1$s, ਤਾਲਾਬੰਦ ਗੇਟ ਵੱਲ» → «%1$s, ਤਾਲਾਬੰਦ ਗੇਟ ਤੱਕ»
+- `confect_name_to_locked_gate_via` «%1$s, ਤਾਲਾਬੰਦ ਗੇਟ ਵੱਲ, %2$s ਰਾਹੀਂ» → «%1$s, ਤਾਲਾਬੰਦ ਗੇਟ ਤੱਕ, %2$s ਰਾਹੀਂ»
+- `confect_name_to_no_access_gate` «%1$s, ਦਾਖ਼ਲਾ ਮਨ੍ਹਾ ਵਾਲੇ ਗੇਟ ਵੱਲ» → «%1$s, ਦਾਖ਼ਲਾ ਮਨ੍ਹਾ ਵਾਲੇ ਗੇਟ ਤੱਕ»
+- `confect_name_to_no_access_gate_via` «%1$s, ਦਾਖ਼ਲਾ ਮਨ੍ਹਾ ਵਾਲੇ ਗੇਟ ਵੱਲ, %2$s ਰਾਹੀਂ» → «%1$s, ਦਾਖ਼ਲਾ ਮਨ੍ਹਾ ਵਾਲੇ ਗੇਟ ਤੱਕ, %2$s ਰਾਹੀਂ»
