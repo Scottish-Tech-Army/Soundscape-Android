@@ -206,6 +206,12 @@ screens.
 | ko | 을(를), 이(가), 은(는), 과(와) and the reversed forms, (으)로, (이) | final consonant of the preceding syllable; ㄹ takes 로; numbers in Sino-Korean, Latin by letter name or spelling |
 | tr | '{DA} '{DAn} '{A} '{I} '{In} (locative, ablative, dative, accusative, genitive) | last vowel (harmony) and final sound of the preceding word: İstanbul'da, Park'ta, Ankara'ya; the possessive ending of «Caddesi», «Parkı», «Mahallesi»… adds n (Caddesi'nde); numbers by their last spoken word (3'te, 40'ta, 5'in); abbreviations by letter name (TRT'ye) |
 
+**Towns.** In fr, es, pt and ca, a street's first word gives the article («na Ponte Vasco da Gama»), but a town's
+doesn't («perto de Ponte de Lima», «cerca de Puente Genil»). The engine passes a town or district as a
+`TownName`, and only the words in `townWords` take an article there («do Bairro Alto»). Portuguese also has a short
+list of towns that take one without showing it («do Porto»), and «Vila» takes one only in a district («da Vila
+Madalena»). Nothing changes in the strings. The lists are AI choices, `unconfirmed` (2026-12-29).
+
 So **keep** these markers in translations and never replace them with one
 fixed form: a bare «와» or «a» is wrong for some names. A marker that isn't
 in the table is read aloud as written. Add it to the code (with a test)

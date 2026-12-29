@@ -2,6 +2,7 @@ package org.scottishtecharmy.soundscape
 
 import junit.framework.TestCase.assertEquals
 import org.scottishtecharmy.soundscape.rtree.PerfCounters
+import org.scottishtecharmy.soundscape.geoengine.SettlementTier
 import org.scottishtecharmy.soundscape.geoengine.callouts.CalloutPoiSelection
 import junit.framework.TestCase.assertFalse
 import junit.framework.TestCase.assertNotNull
@@ -88,6 +89,7 @@ import org.scottishtecharmy.soundscape.geojsonparser.geojson.LngLatAlt
 import org.scottishtecharmy.soundscape.geojsonparser.geojson.Point
 import org.scottishtecharmy.soundscape.geojsonparser.geojson.Polygon
 import org.scottishtecharmy.soundscape.geojsonparser.moshi.GeoJsonObjectMoshiAdapter
+import org.scottishtecharmy.soundscape.i18n.TownName
 import org.scottishtecharmy.soundscape.i18n.LocalizedStrings
 import org.scottishtecharmy.soundscape.i18n.PluralKey
 import org.scottishtecharmy.soundscape.i18n.StringKey
@@ -888,6 +890,14 @@ class MvtTileTest {
         val motorwaySettlementGrid = getGridStateForLocation(motorwayLocation, 12, 3)
         assertEquals(
             "Port Dundas", nearestSettlement(motorwaySettlementGrid, motorwayLocation).name
+        )
+        // A district of Glasgow, which some languages give an article where a town has none
+        assertEquals(
+            TownName("Port Dundas", isDistrict = true),
+            nearestSettlement(motorwaySettlementGrid, motorwayLocation).townName
+        )
+        assertEquals(
+            false, nearestSettlement(motorwaySettlementGrid, motorwayLocation, SettlementTier.TOWN).townName!!.isDistrict
         )
         val motorwayResult = describeReverseGeocode(
             UserGeometry(location = motorwayLocation, speed = 25.0), motorwayGridState,

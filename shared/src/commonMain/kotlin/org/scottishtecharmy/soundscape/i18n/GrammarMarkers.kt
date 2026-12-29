@@ -15,10 +15,16 @@ package org.scottishtecharmy.soundscape.i18n
  * The markers only occur in the languages that use them, so this needs no language check and
  * leaves every other language untouched.
  */
-fun resolveGrammarMarkers(text: String): String {
+fun resolveGrammarMarkers(text: String): String = resolveGrammarMarkersWithTowns(text, emptyList())
+
+/**
+ * [resolveGrammarMarkers] for text with the names of [towns] or districts filled in, which take
+ * different articles from streets: «na Ponte Vasco da Gama», but «em Ponte de Lima».
+ */
+fun resolveGrammarMarkersWithTowns(text: String, towns: List<TownName>): String {
     if ('(' !in text && '{' !in text) return text
     val hungarian = resolveHungarianArticles(resolveHungarianTerminative(resolveHungarianRoadCase(text)))
-    val articles = resolveGreekArticles(resolveGermanicArticles(resolveRomanceArticles(hungarian)))
+    val articles = resolveGreekArticles(resolveGermanicArticles(resolveRomanceArticles(hungarian, towns)))
     val finnic = resolveEstonianTerminative(resolveEstonianRoadCase(resolveFinnishRoadCase(articles)))
     val cases = resolvePostpositions(resolveTamilCases(resolveSlavicCases(resolveEnglishArticles(finnic))))
     return resolveTurkishSuffixes(resolveKoreanParticles(cases))
@@ -641,16 +647,48 @@ internal fun resolveEstonianTerminative(text: String): String {
 // distance or a count.
 private val romanceMarker = Regex("\\{(fr|es|it|pt|ca):(\\S+) ([^{}]+)\\}")
 
-internal fun resolveRomanceArticles(text: String): String {
+/**
+ * The name of a town, village or district, to pass to [LocalizedStrings] in place of its text.
+ * [isDistrict] is true for a part of a town. Brazil's «Vila Madalena» is a district and takes an
+ * article, but the towns «Vila Real» and «Vila Velha» don't.
+ */
+data class TownName(val name: String, val isDistrict: Boolean) {
+    override fun toString() = name
+}
+
+/** The words that open the name of a town or district and do take an article there */
+private class TownWords(always: String, inDistricts: String = "") {
+    private val always = always.split(' ').toSet()
+    private val inDistricts = inDistricts.split(' ').toSet()
+
+    fun takesArticle(town: TownName): Boolean {
+        val first = town.name.substringBefore(' ').lowercase()
+        // «Jardim» or «Colonia» alone is the name of a town
+        return (first.length < town.name.length) &&
+            ((first in always) || (town.isDistrict && (first in inDistricts)))
+    }
+}
+
+private val townWords = mapOf(
+    "fr" to TownWords("cité faubourg hameau domaine lotissement résidence quartier"),
+    "es" to TownWords("barrio urbanización", inDistricts = "colonia"),
+    "pt" to TownWords("bairro parque jardim quinta condomínio urbanização", inDistricts = "vila"),
+    "ca" to TownWords("barri urbanització"),
+)
+
+internal fun resolveRomanceArticles(text: String, towns: List<TownName> = emptyList()): String {
     if ('{' !in text) return text
     return romanceMarker.replace(text) { match ->
         val (language, preposition, name) = match.destructured
+        // A town's first word isn't a street or place type, unless it's one of townWords
+        val town = towns.firstOrNull { it.name == name }
+        val typed = (town == null) || (townWords[language]?.takesArticle(town) == true)
         when (language) {
-            "fr" -> frenchPhrase(preposition, name)
-            "es" -> spanishPhrase(preposition, name)
+            "fr" -> frenchPhrase(preposition, name, typed)
+            "es" -> spanishPhrase(preposition, name, typed)
             "it" -> italianPhrase(preposition, name)
-            "ca" -> catalanPhrase(preposition, name)
-            else -> portuguesePhrase(preposition, name)
+            "ca" -> catalanPhrase(preposition, name, typed)
+            else -> portuguesePhrase(preposition, name, typed, isTown = town != null)
         }
     }
 }
@@ -697,7 +735,7 @@ private val frenchTypes: Map<String, NounType> = buildMap {
     words(NounType(Gender.F, elides = true, lowercase = true), "aire")
     words(NounType(Gender.M, lowercase = true), "chemin", "square", "sentier", "passage", "boulevard",
         "rond-point", "clos", "quai", "mail", "pont", "hameau", "cours", "carrefour", "tunnel", "parvis",
-        "faubourg", "rang", "croissant", "lotissement", "domaine")
+        "faubourg", "quartier", "rang", "croissant", "lotissement", "domaine")
     words(NounType(Gender.F), "pharmacie", "maison", "mairie", "crèche", "boucherie", "gare", "salle",
         "boulangerie", "porte", "bibliothèque", "piscine", "station", "banque", "poste", "clinique")
     words(NounType(Gender.F, elides = true), "école", "église")
@@ -709,7 +747,7 @@ private val frenchTypes: Map<String, NounType> = buildMap {
 
 private const val FRENCH_VOWELS = "aeiouyàâéèêëîïôûüœAEIOUYÀÂÉÈÊËÎÏÔÛÜŒ"
 
-private fun frenchPhrase(preposition: String, name: String): String {
+private fun frenchPhrase(preposition: String, name: String, typed: Boolean): String {
     val first = name.substringBefore(' ')
     val rest = name.substring(first.length)
     val lower = preposition.lowercase()
@@ -723,7 +761,7 @@ private fun frenchPhrase(preposition: String, name: String): String {
         else -> "$preposition $article"
     }
 
-    frenchTypes[first.lowercase()]?.let { type ->
+    frenchTypes[first.lowercase()]?.takeIf { typed }?.let { type ->
         val article = when {
             type.elides -> "l’"
             type.gender == Gender.M -> "le "
@@ -758,10 +796,10 @@ private val spanishTypes: Map<String, NounType> = buildMap {
         "colonia", "prolongación", "entrada", "plaza", "ronda", "travesía", "glorieta", "vía", "rambla",
         "cuesta", "carrera", "transversal", "autopista", "autovía", "costanera", "plazoleta", "alameda",
         "rotonda", "cerrada", "privada", "calzada", "ruta", "circunvalación", "bajada", "subida",
-        "vereda", "peatonal", "av.", "avda.")
+        "vereda", "peatonal", "urbanización", "av.", "avda.")
     words(NounType(Gender.M, lowercase = true), "pasaje", "camino", "acceso", "puente", "boulevard",
         "bulevar", "callejón", "redondel", "paseo", "jirón", "sendero", "malecón", "andador",
-        "periférico", "viaducto", "pasadizo", "pje.")
+        "periférico", "viaducto", "pasadizo", "barrio", "pje.")
     words(NounType(Gender.F), "escuela", "farmacia", "iglesia", "comisaría", "estación", "casa",
         "clínica", "alcaldía", "tienda", "cancha", "universidad", "biblioteca", "catedral", "capilla",
         "terminal", "ferretería", "parada")
@@ -773,7 +811,7 @@ private val spanishTypes: Map<String, NounType> = buildMap {
 private val spanishFeminineOrdinal = Regex("^\\d+[aª]$")
 private val spanishMasculineOrdinal = Regex("^\\d+[oº]$")
 
-private fun spanishPhrase(preposition: String, name: String): String {
+private fun spanishPhrase(preposition: String, name: String, typed: Boolean): String {
     val first = name.substringBefore(' ')
     val rest = name.substring(first.length)
     val lower = preposition.lowercase()
@@ -784,7 +822,7 @@ private fun spanishPhrase(preposition: String, name: String): String {
         else -> "$preposition $article"
     }
 
-    val type = spanishTypes[first.lowercase()]
+    val type = spanishTypes[first.lowercase()]?.takeIf { typed }
     if (type != null) {
         val article = if (type.gender == Gender.M) "el " else "la "
         // An abbreviation («Av.», «Pje.») keeps the name's own spelling.
@@ -889,7 +927,14 @@ private val portugueseFused = mapOf(
     "por" to listOf("pelo", "pela", "pelos", "pelas"),
 )
 
-private fun portuguesePhrase(preposition: String, name: String): String {
+// Towns whose article isn't part of the name on the map: «no Porto», «da Figueira da Foz»
+private val portugueseMasculineTowns = setOf("Porto", "Rio de Janeiro", "Funchal", "Barreiro", "Seixal", "Montijo",
+    "Estoril", "Entroncamento", "Cartaxo", "Fundão", "Bombarral", "Cadaval", "Cacém")
+private val portugueseFeminineTowns = setOf("Guarda", "Covilhã", "Figueira da Foz", "Amadora", "Trofa", "Maia",
+    "Nazaré", "Golegã", "Lourinhã", "Marinha Grande", "Moita", "Póvoa de Varzim", "Póvoa de Lanhoso", "Ericeira",
+    "Costa da Caparica")
+
+private fun portuguesePhrase(preposition: String, name: String, typed: Boolean, isTown: Boolean): String {
     val first = name.substringBefore(' ')
     val rest = name.substring(first.length)
     val base = portugueseBase[preposition.lowercase()] ?: preposition.lowercase()
@@ -901,7 +946,11 @@ private fun portuguesePhrase(preposition: String, name: String): String {
         return capitaliseLike(preposition, fused) + " " + body
     }
 
-    portugueseTypes[first.lowercase()]?.let { type ->
+    if (isTown) {
+        if (name in portugueseMasculineTowns) return phrase(0, name)
+        if (name in portugueseFeminineTowns) return phrase(1, name)
+    }
+    portugueseTypes[first.lowercase()]?.takeIf { typed }?.let { type ->
         return phrase((if (type.gender == Gender.M) 0 else 1) + (if (type.plural) 2 else 0), name)
     }
     // Road numbers are feminine («na A1», «da BR-101») except the itinerários («no IC19», «no IP3»)
@@ -920,12 +969,12 @@ private fun portuguesePhrase(preposition: String, name: String): String {
 private val catalanTypes: Map<String, NounType> = buildMap {
     words(NounType(Gender.M, lowercase = true), "carrer", "passeig", "passatge", "camí", "carreró",
         "pont", "túnel", "sender", "moll", "torrent", "viaducte", "circuit", "ferrocarril", "pas",
-        "contenidor", "carril", "c/", "pg.", "ptge.")
+        "contenidor", "carril", "barri", "c/", "pg.", "ptge.")
     words(NounType(Gender.F, lowercase = true), "plaça", "ronda", "rambla", "travessera", "travessia",
         "via", "carretera", "baixada", "pujada", "rotonda", "pista", "placeta", "riera", "vorera",
         "ruta", "bústia", "zona", "pl.", "ctra.")
     words(NounType(Gender.F, elides = true, lowercase = true), "avinguda", "autopista", "autovia",
-        "entrada", "andana", "av.", "avda.")
+        "entrada", "andana", "urbanització", "av.", "avda.")
     words(NounType(Gender.M, elides = true, lowercase = true), "aparcament")
     words(NounType(Gender.F, lowercase = true, plural = true), "escales")
     words(NounType(Gender.F), "biblioteca", "universitat", "farmàcia", "parada", "piscina",
@@ -944,7 +993,7 @@ private const val CATALAN_VOWELS = "aeiouàèéíïòóúüAEIOUÀÈÉÍÏÒÓÚ
 // is how a road number is read: «l'N-340», «l'M80», but «la C-32».
 private const val CATALAN_VOWEL_LETTER_NAMES = "AEFHILMNORS"
 
-private fun catalanPhrase(preposition: String, name: String): String {
+private fun catalanPhrase(preposition: String, name: String, typed: Boolean): String {
     val first = name.substringBefore(' ')
     val rest = name.substring(first.length)
     val lower = preposition.lowercase()
@@ -964,7 +1013,7 @@ private fun catalanPhrase(preposition: String, name: String): String {
         }
     }
 
-    catalanTypes[first.lowercase()]?.let { type ->
+    catalanTypes[first.lowercase()]?.takeIf { typed }?.let { type ->
         val article = when {
             type.elides -> "l'"
             type.gender == Gender.M -> if (type.plural) "els " else "el "
