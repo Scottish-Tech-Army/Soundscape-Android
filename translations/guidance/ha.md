@@ -215,3 +215,13 @@ Left for a speaker:
 - `osm_water_point` «Wurin Ruwa» → «Wurin Ɗibar Ruwa»
 - `osm_platform` «Dandali» → «Dandamalin Fasinjoji»
 - `osm_health_food` «Abincin Lafiya» → «Shagon Abincin Lafiya»
+
+**2026-12-29 — blind review of the spoken callouts, no speaker involved.** A reader who saw only the translation wrote down what the callouts mean, and that was compared with the English. The high-confidence faults were changed. All `unconfirmed`.
+- `directions_heading_n` (and 23 like it): «Ana nufin arewa» → «Ana nufar arewa». Heard as: North is meant / it means north.
+- `confect_name_to_via` (and 4 like it): «%1$s zuwa %2$s ta %3$s» → «%1$s da ke bi ta %3$s zuwa %2$s». Heard as: A path to a gate where entering by the stairs is forbidden; a path to Main Street of the Stairs.
+- `street_description_relative_before` (and 1 like it): «A kan %1$s daf da %2$s» → «A kan %1$s kaɗan kafin a kai %2$s». Heard as: Before: right beside the bridge. After: a short while later, in time.
+- `distance_format_meters` (and 4 like it): «one: %1$s mita | other: %1$s mita» → «one: mita %1$s | other: mita %1$s». Heard as: Understood as the distance, but in English word order.
+- `directions_approaching_name` (and 1 like it): «Ana kusanto %1$s» → «Ana kusantar %1$s». Heard as: Thornliebank is coming nearer to here.
+- `callouts_audio_beacon_distance`: «Siginar sauti tana nisan %1$s a yanzu» → «Siginar sauti tana a nisan %1$s a yanzu». Heard as: The sound signal is 1.2 km distance now (a word missing).
+
+For a speaker: waypoint «matsayi» was heard as "rank" («matsayi na farko», "in first place"). It is used throughout the app, so change it everywhere or not at all.

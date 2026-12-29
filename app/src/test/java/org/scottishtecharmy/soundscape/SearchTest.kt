@@ -83,14 +83,14 @@ class SearchTest {
     fun offlineReverseGeocode_craigmillarAvenueUntilTannochDrive() = assertOfflineReverseGeocode(
         LngLatAlt(-4.3108846, 55.9495440),
         180.0,
-        "On Craigmillar Avenue, 340 metres until Tannoch Drive"
+        "On Craigmillar Avenue, 340 metres before Tannoch Drive"
     )
 
     @Test
     fun offlineReverseGeocode_craigmillarAvenueSinceTannochDrive() = assertOfflineReverseGeocode(
         LngLatAlt(-4.3117919, 55.9486518),
         0.0,
-        "On Craigmillar Avenue, 220 metres since Tannoch Drive"
+        "On Craigmillar Avenue, 220 metres past Tannoch Drive"
     )
 
     @Test

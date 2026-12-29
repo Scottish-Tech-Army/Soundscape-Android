@@ -591,9 +591,9 @@
     <string name="directions_transit_stop_street_locality_bound">%1$s, %2$s %3$s</string>
     <string name="directions_transit_stop_common_name_bound">%1$s %2$s</string>
     <string name="directions_transit_stop_with_landmark">%1$s karibu na %2$s</string>
-    <string name="directions_name_goes_left">%1$s, inaelekea kushoto</string>
-    <string name="directions_name_goes_right">%1$s, inaelekea kulia</string>
-    <string name="directions_name_continues_ahead">%1$s, inaendelea mbele</string>
+    <string name="directions_name_goes_left">%1$s, kuelekea kushoto</string>
+    <string name="directions_name_goes_right">%1$s, kuelekea kulia</string>
+    <string name="directions_name_continues_ahead">%1$s, kuelekea mbele</string>
     <string name="directions_ahead_road">Mbele %1$s</string>
     <string name="directions_ahead_road_heading_n">Mbele %1$s, unatembea kuelekea kaskazini</string>
     <string name="directions_ahead_road_heading_ne">Mbele %1$s, unatembea kuelekea kaskazini mashariki</string>
@@ -612,7 +612,7 @@
     <string name="directions_at_junction_inline">katika %1$s</string>
     <string name="directions_on_road_and_settlement_since">Kwenye %1$s na si mbali na %2$s, %3$s kutoka %4$s</string>
     <string name="directions_towards_settlement">kuelekea %1$s, umbali wa %2$s</string>
-    <string name="directions_away_from_settlement">mbali na %1$s, %2$s nyuma yako</string>
+    <string name="directions_away_from_settlement">ukitoka %1$s, %2$s nyuma yako</string>
     <string name="directions_near_settlement_inline">karibu na %1$s</string>
     <string name="directions_close_to_settlement_inline">si mbali na %1$s</string>
     <string name="directions_generic_train">reli</string>
@@ -1079,8 +1079,8 @@
     <string name="street_description_between">Kwenye %1$s kati ya %2$s na %3$s</string>
     <string name="street_description_until">Kwenye %1$s, %2$s hadi %3$s</string>
     <string name="street_description_since">Kwenye %1$s, %2$s kutoka %3$s</string>
-    <string name="street_description_relative_before">Kwenye %1$s kabla kidogo ya %2$s</string>
-    <string name="street_description_relative_after">Kwenye %1$s baada kidogo ya %2$s</string>
+    <string name="street_description_relative_before">Kwenye %1$s, kidogo kabla ya %2$s</string>
+    <string name="street_description_relative_after">Kwenye %1$s, kidogo baada ya %2$s</string>
     <string name="street_description_intersection">Karibu na makutano ya %1$s</string>
     <string name="new_version_info_text">Taarifa za toleo jipya</string>
     <string name="new_version_info_completed">Funga dirisha la toleo jipya</string>
@@ -1745,10 +1745,10 @@ Tafadhali endelea kuripoti tatizo lolote, hata liwe dogo kiasi gani, kupitia “
     <string name="confect_name_to_dead_end">%1$s hadi mwisho wa barabara</string>
     <string name="confect_name_to_dead_end_via">%1$s hadi mwisho wa barabara kupitia %2$s</string>
     <string name="confect_name_to_locked_gate">%1$s hadi lango lililofungwa kwa kufuli</string>
-    <string name="confect_name_to_locked_gate_via">%1$s hadi lango lililofungwa kwa kufuli kupitia %2$s</string>
+    <string name="confect_name_to_locked_gate_via">%1$s kupitia %2$s hadi lango lililofungwa kwa kufuli</string>
     <string name="confect_name_locked_gate">Lango lililofungwa kwa kufuli</string>
     <string name="confect_name_to_no_access_gate">%1$s hadi lango lenye marufuku ya kuingia</string>
-    <string name="confect_name_to_no_access_gate_via">%1$s hadi lango lenye marufuku ya kuingia kupitia %2$s</string>
+    <string name="confect_name_to_no_access_gate_via">%1$s kupitia %2$s hadi lango lenye marufuku ya kuingia</string>
     <string name="confect_name_no_access_gate">Lango lenye marufuku ya kuingia</string>
     <string name="relative_clock_hour_1">1</string>
     <string name="relative_clock_hour_2">2</string>

@@ -195,3 +195,12 @@ Left for a person: `osm_water_tap` «Drinking Water Tap» promises that the wate
 - `osm_frame` «Frame Shop» → «Picture Framer»
 - `osm_ses_station` «Emergency Service Station» → «State Emergency Service Station» *
 - `osm_bicycle_rental` «Bicycle Hire» → «Cycle Hire»
+
+**2026-12-29 — blind review of the spoken callouts, no speaker involved.** A reader who saw only the translation wrote down what the callouts mean, and that was compared with the English. The high-confidence faults were changed. All `unconfirmed`.
+- `street_description_since` (and 2 like it): «On %1$s, %2$s since %3$s» → «On %1$s, %2$s past %3$s». Heard as: it has been 630 metres since the park, as if distance were time.
+- `relative_left_right_direction_behind_right` (and 3 like it): «Behind right» → «Behind to the right». Heard as: 'behind right' is easily taken for 'right behind', which is directly behind.
+- `directions_generic_tram` (and 1 like it): «tram» → «the tram». Heard as: 'on tram', a clipped phrase.
+
+The US English had the same faults and changed with it. The nine strings were acknowledged as not stale in the other languages, because the meaning is the same.
+
+Left for code: road numbers need an article in UK English only («along the M80», but US «along I-80»), and so do railway lines, rivers and tunnels.

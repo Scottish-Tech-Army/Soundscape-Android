@@ -335,14 +335,14 @@ class OfflineGeocoder(
                             nearbyName,
                             formattedAheadDistance,
                             result.ahead.name
-                        ) ?: "On $nearbyName, $formattedAheadDistance until ${result.ahead.name}"
+                        ) ?: "On $nearbyName, $formattedAheadDistance before ${result.ahead.name}"
                     } else if (result.behind.name.isNotEmpty()) {
                         text = localizedStrings?.get(
                             StringKey.StreetDescriptionSince,
                             nearbyName,
                             formattedBehindDistance,
                             result.behind.name
-                        ) ?: "On $nearbyName, $formattedBehindDistance since ${result.behind.name}"
+                        ) ?: "On $nearbyName, $formattedBehindDistance past ${result.behind.name}"
                     }
                 }
                 if (text.isNotEmpty()) {

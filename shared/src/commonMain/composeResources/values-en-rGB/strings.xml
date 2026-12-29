@@ -1341,8 +1341,8 @@ Please continue to report any problems, however small, through “Contact suppor
     <string name="location_item_move_up">Move up in list</string>
     <string name="location_item_move_down">Move down in list</string>
     <string name="street_description_between">On %1$s between %2$s and %3$s</string>
-    <string name="street_description_until">On %1$s, %2$s until %3$s</string>
-    <string name="street_description_since">On %1$s, %2$s since %3$s</string>
+    <string name="street_description_until">On %1$s, %2$s before %3$s</string>
+    <string name="street_description_since">On %1$s, %2$s past %3$s</string>
     <string name="osm_city">City</string>
     <string name="osm_town">Town</string>
     <string name="osm_neighbourhood">Neighbourhood</string>
@@ -1443,12 +1443,12 @@ Please continue to report any problems, however small, through “Contact suppor
         <item quantity="other">at %1$s degrees</item>
     </plurals>
     <string name="relative_left_right_direction_ahead">Ahead</string>
-    <string name="relative_left_right_direction_ahead_left">Ahead left</string>
-    <string name="relative_left_right_direction_ahead_right">Ahead right</string>
+    <string name="relative_left_right_direction_ahead_left">Ahead to the left</string>
+    <string name="relative_left_right_direction_ahead_right">Ahead to the right</string>
     <string name="relative_left_right_direction_left">Left</string>
     <string name="relative_left_right_direction_right">Right</string>
-    <string name="relative_left_right_direction_behind_left">Behind left</string>
-    <string name="relative_left_right_direction_behind_right">Behind right</string>
+    <string name="relative_left_right_direction_behind_left">Behind to the left</string>
+    <string name="relative_left_right_direction_behind_right">Behind to the right</string>
     <string name="relative_left_right_direction_behind">Behind</string>
     <string name="settings_collapse_section">Collapse section</string>
     <string name="settings_expand_section">Expand section</string>
@@ -1550,12 +1550,12 @@ Please continue to report any problems, however small, through “Contact suppor
     <string name="directions_on_road_and_settlement">On %1$s and close to %2$s</string>
     <string name="directions_on_road_at_junction">On %1$s at %2$s</string>
     <string name="directions_at_junction_inline">at %1$s</string>
-    <string name="directions_on_road_and_settlement_since">On %1$s and close to %2$s, %3$s since %4$s</string>
+    <string name="directions_on_road_and_settlement_since">On %1$s, close to %2$s, %3$s past %4$s</string>
     <string name="directions_towards_settlement">towards %1$s, %2$s away</string>
     <string name="directions_away_from_settlement">away from %1$s, %2$s behind you</string>
     <string name="directions_near_settlement_inline">near %1$s</string>
     <string name="directions_close_to_settlement_inline">close to %1$s</string>
-    <string name="directions_generic_train">train</string>
+    <string name="directions_generic_train">the train</string>
     <string name="directions_crossing_waterway">Passing over %1$s</string>
     <string name="directions_crossing_railway_generic">Passing over the railway</string>
     <string name="directions_going_under_railway">Passing under %1$s</string>
@@ -1639,7 +1639,7 @@ Please continue to report any problems, however small, through “Contact suppor
     <string name="legacy_migration_failed">Your data couldn't be imported. Your previous version of Soundscape still has it — please contact support from Settings, Help.</string>
     <string name="legacy_migration_continue">Continue</string>
     <string name="directions_approaching_name">Approaching %1$s</string>
-    <string name="directions_generic_tram">tram</string>
+    <string name="directions_generic_tram">the tram</string>
     <string name="ios_permission_location_when_in_use">Soundscape needs your location to provide audio navigation and describe your surroundings.</string>
     <string name="ios_permission_location_always">Soundscape needs your location to provide audio navigation even when the app is in the background.</string>
     <string name="ios_permission_motion">Soundscape uses motion data to detect the direction you are facing, tell when you are walking, and orient audio callouts to your surroundings.</string>

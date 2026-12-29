@@ -520,7 +520,7 @@ class MvtTileTest {
                     geocoder.getAddressForFeature(UserGeometry(location), null, false)?.name
                 )
                 assertEquals(
-                    "On Coldharbour Lane, 35 metres since University of the West of England (Frenchay Campus)",
+                    "On Coldharbour Lane, 35 metres past University of the West of England (Frenchay Campus)",
                     geocoder.getAddressFromLngLat(
                         UserGeometry(location, phoneHeading = 90.0), null, false
                     )?.name
@@ -614,7 +614,7 @@ class MvtTileTest {
             .take(400)
         assertTrue("no sample points found", samples.size > 100)
 
-        val directional = listOf("just before", "just after", " until ", " since ")
+        val directional = listOf("just before", "just after", " before ", " past ")
         var headingResults = 0
         var directionalWithHeading = 0
         var nearWithoutHeading = 0
@@ -3272,7 +3272,7 @@ class MvtTileTest {
      * station in where OSM carries no railway=stop node), it should be tracked in a
      * LastStationTracker so a later call can describe progress as "distance since
      * {station}" - but only combined with a nearby settlement, e.g. "On the line and close to
-     * Merchant City, 0.2 km since Argyle Street" - a standalone since-distance with nothing
+     * Merchant City, 0.2 km past Argyle Street" - a standalone since-distance with nothing
      * else to describe would fire on every location update as the distance keeps climbing, which
      * is too frequent on its own (see real train-1/train-2.gpx replays). See LastStationTracker.
      *
@@ -3345,9 +3345,9 @@ class MvtTileTest {
 
         assertNotNull(result)
         assertTrue(
-            "Expected the distance since Test Station, got: ${result!!.text}",
-            result.text.contains("since Test Station") &&
-                result.text.startsWith("On Fake Railway Line and close to ")
+            "Expected the distance past Test Station, got: ${result!!.text}",
+            result.text.contains("past Test Station") &&
+                result.text.startsWith("On Fake Railway Line, close to ")
         )
         // The station the distance is measured from, and nothing else. The distance is out
         // because it climbs on every call; the settlement is out because at line speed the
@@ -3601,7 +3601,7 @@ class MvtTileTest {
         val result = describeReverseGeocode(userGeometry, gridState, settlementGrid, null)
 
         assertNotNull(result)
-        assertEquals("On train and close to Port Dundas", result!!.text)
+        assertEquals("On the train and close to Port Dundas", result!!.text)
     }
 
     /**
@@ -3631,7 +3631,7 @@ class MvtTileTest {
         val result = describeReverseGeocode(userGeometry, gridState, settlementGrid, null)
 
         assertNotNull(result)
-        assertEquals("On tram and close to Port Dundas", result!!.text)
+        assertEquals("On the tram and close to Port Dundas", result!!.text)
 
         // ...and a light rail line, which shares the transit type, still says train.
         val unnamedLightRail = Way().apply {
@@ -3643,7 +3643,7 @@ class MvtTileTest {
             gridState, settlementGrid, null
         )
         assertNotNull(lightRailResult)
-        assertEquals("On train and close to Port Dundas", lightRailResult!!.text)
+        assertEquals("On the train and close to Port Dundas", lightRailResult!!.text)
     }
 
     /**
