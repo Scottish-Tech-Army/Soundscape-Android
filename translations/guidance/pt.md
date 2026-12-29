@@ -38,6 +38,8 @@ Questions: `docs/translation-questions/questions-pt.md` (Q1…Q8).
 
 `confect_name_to` «%1$s para %2$s» gives «Caminho para beco sem saída», with
 no article. Candidate: dead end → «um beco sem saída».
+**2026-12-29:** a blind reader heard a road to some separate cul-de-sac, so the template is now
+«%1$s sem saída» (AI choice).
 
 ### PT-R1 — Drift introduced a gender (`agreed` defect, `unconfirmed` wording)
 
@@ -61,7 +63,7 @@ Nothing yet.
 
 ## Open questions
 
-1. «Caminho para um beco sem saída»? (PT-G1)
+1. «Caminho sem saída», since 2026-12-29: natural? (PT-G1)
 2. «Está tudo pronto!» (title and the message under it): applied 2026-09-30 by the all-language review. Natural? (PT-R1)
 3. The four detail levels (Detalhado / Simplificado / Essencial / Silencioso), renamed 2026-09-30 (C22): clear by ear? Better names for the middle two?
 4. Siri phrases «Soundscape arredores / rota / sinal / parar sinal…»: natural?
@@ -207,3 +209,11 @@ Left for a speaker: `beacon_styles_drop` «Queda» (Microsoft's, "a fall"): «Go
 Left for a speaker:
 - `osm_water_fountain`: would «Fonte de água potável» be clearer than Microsoft's «Fonte», which can be an ornamental fountain?
 - `osm_construction`: would «Estaleiro de obras» be clearer than Microsoft's «Construção»?
+
+**2026-12-29 — blind review of the spoken callouts, no speaker involved.** A reader who saw only the translation wrote down what the callouts mean, and that was compared with the English. The high-confidence faults were changed. All `unconfirmed`.
+- `stationary_on_way`: «Sem movimento {pt:em %1$s}» → «Está {pt:na %1$s}, sem se mover». Heard as: There is no traffic or activity on Main Street: the street is quiet.
+- `directions_name_goes_left` (and 4 like it): «%1$s, continua à esquerda» → «%1$s, à esquerda». Heard as: 'Path to Lennox Park, keep going left', or that the path itself carries on to the left.
+- `confect_name_to_dead_end` (and 1 like it): «%1$s {pt:para beco sem saída}» → «%1$s sem saída». Heard as: A road leading to some particular, separate cul-de-sac; 208 sounds like a journey from Haymarket to one.
+- `street_description_relative_after` (and 5 like it): «{pt:Em %1$s}, pouco depois {pt:de %2$s}» → «{pt:Na %1$s}, pouco depois {pt:de %2$s}». Heard as: Understood, but with the article missing: "In Rupert Street", "In M80".
+
+The two `first_launch_callouts_example_*` texts changed with «continua à esquerda», so that onboarding matches what is spoken.

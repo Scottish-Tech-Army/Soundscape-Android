@@ -180,3 +180,6 @@ Left for a speaker:
 - `osm_contact_line` «Línia de contacte» → «Catenària»
 - `osm_pavillion` «Pavelló» → «Vestidors»
 - `osm_sport` «Esport» → «Instal·lació esportiva»
+
+**2026-12-29 — blind review of the spoken callouts, no speaker involved.** A reader who saw only the translation wrote down what the callouts mean, and that was compared with the English. The high-confidence faults were changed. All `unconfirmed`.
+- `confect_name_joins`: «%1$s que uneix %2$s i %3$s» → «%1$s entre %2$s i %3$s». Heard as: At 'Path' that joins New pathway and the towpath: as if Path were a proper name.

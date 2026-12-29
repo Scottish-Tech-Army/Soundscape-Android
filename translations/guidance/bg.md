@@ -59,6 +59,8 @@ omission is correct.** Bulgarian has lost noun case, so «Пътека до за
 улица» (`confect_name_to` «%1$s до %2$s») is grammatical as it stands. OSM
 names in the same slot are fine for the same reason. Recorded so that a
 reviewer applying C9 across the Slavic languages doesn't "fix" it.
+**2026-12-29:** that settled the grammar only. «към задънена улица» was heard as leading to some other
+street, so the template is now «%1$s без изход» (AI choice, `unconfirmed`).
 
 ### BG-R1 — Formal «Вие» throughout (`unconfirmed`)
 
@@ -259,3 +261,10 @@ Words made consistent: «основно меню», «мултимедийни �
 - `osm_orienteering` «Ориентиране» → «Спортно ориентиране»
 - `osm_bunker_silo` «Силозен бункер» → «Силажна яма»
 - `osm_studio` «Студио» → «Звукозаписно или телевизионно студио»
+
+**2026-12-29 — blind review of the spoken callouts, no speaker involved.** A reader who saw only the translation wrote down what the callouts mean, and that was compared with the English. The high-confidence faults were changed. All `unconfirmed`.
+- `directions_away_from_settlement`: «далеч от %1$s, на %2$s зад Вас» → «и се отдалечавате от %1$s, вече на %2$s зад Вас». Heard as: You are travelling north-east on the M80, a long way from Cumbernauld, 1.3 km behind you.
+- `stationary_on_way`: «Без движение на %1$s» → «Стоите неподвижно на %1$s». Heard as: There is no traffic on Main Street.
+- `confect_name_next_to` (and 1 like it): «%1$s до %2$s» → «%1$s покрай %2$s». Heard as: A path that goes as far as Allander Water.
+- `confect_name_to_dead_end` (and 1 like it): «%1$s към задънена улица» → «%1$s без изход». Heard as: A road or path that leads to some other street, which is a dead end.
+- `osm_tram_stop` (and 1 like it): «Спирка на трамвай» → «Трамвайна спирка». Heard as: A stop of a tram.

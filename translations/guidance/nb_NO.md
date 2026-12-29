@@ -16,7 +16,8 @@ Norwegian started from Microsoft's professional translation (C14), and every
 core term is still Microsoft's. There are no defects:
 - The VoiceOver template composes correctly («Dobbelttrykk for å slå av
   lydsignalet»).
-- «blindvei» is lowercase and reads naturally in «Sti til blindvei».
+- «blindvei» is lowercase. «Sti til blindvei» was heard as leading to another road, so since 2026-12-29
+  it is «Sti, blindvei».
 - The Siri phrases (`nb.lproj`) match the help text.
 
 Questions are confirmations. Questions: `docs/translation-questions/questions-nb_NO.md`
@@ -172,3 +173,9 @@ Left for a speaker: setting a beacon is «angi» in Microsoft's text and the bea
 **2026-12-29 — the medium findings of the review against the corrected comments, no speaker involved.** Each was judged a second time by AI, and these held up. All `unconfirmed`.
 - `osm_monitoring_station` «Overvåkningsstasjon» → «Målestasjon»
 - `osm_candles` «Lysbutikk» → «Stearinlysbutikk»
+
+**2026-12-29 — blind review of the spoken callouts, no speaker involved.** A reader who saw only the translation wrote down what the callouts mean, and that was compared with the English. The high-confidence faults were changed. All `unconfirmed`.
+- `osm_road`: «Vei» → «Bilvei». Heard as: 'On the way that joins...': 'på vei' is the fixed phrase for 'on the way'.
+- `confect_name_to_dead_end` (and 1 like it): «%1$s til blindvei» → «%1$s, blindvei». Heard as: a road that leads to some other road, which is a dead end.
+
+For a speaker: is «Bilvei» right for an unnamed road in the country?

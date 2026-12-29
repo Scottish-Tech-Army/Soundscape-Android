@@ -335,7 +335,7 @@
     <string name="osm_bicycle_path">Sykkelsti</string>
     <string name="osm_residential_street">Boliggate</string>
     <string name="osm_service_road">Stikkvei</string>
-    <string name="osm_road">Vei</string>
+    <string name="osm_road">Bilvei</string>
     <string name="osm_highway">Motorvei</string>
     <string name="osm_intersection">Veikryss</string>
     <string name="osm_roundabout">Rundkjøring</string>
@@ -1742,8 +1742,8 @@ Fortsett gjerne å rapportere eventuelle problemer, uansett hvor små de er, via
     <string name="open_in_app_dialog_title">Velg hvilken app du vil åpne med</string>
     <string name="open_in_app_remember">Bruk alltid denne appen</string>
     <string name="open_in_app_change">Velg en annen app</string>
-    <string name="confect_name_to_dead_end">%1$s til blindvei</string>
-    <string name="confect_name_to_dead_end_via">%1$s til blindvei via %2$s</string>
+    <string name="confect_name_to_dead_end">%1$s, blindvei</string>
+    <string name="confect_name_to_dead_end_via">%1$s via %2$s, blindvei</string>
     <string name="confect_name_to_locked_gate">%1$s til låst port</string>
     <string name="confect_name_to_locked_gate_via">%1$s til låst port via %2$s</string>
     <string name="confect_name_locked_gate">Låst port</string>

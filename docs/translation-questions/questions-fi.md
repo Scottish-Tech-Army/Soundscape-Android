@@ -58,21 +58,22 @@ Kaikkeen ei tarvitse vastata. Jos jokin on jo hyvin, lyhyt "OK" auttaa myös.
 
 ---
 
-### Q1 — "Polku kohteeseen umpikuja" *(Dead-end way description)*
+### Q1 — "Polku, umpikuja" *(Dead-end way description)*
 
 **Milloin sen kuulee:** kävellessä, kun ohitat sivutien. Sovellus kertoo,
 minne se johtaa.
 
 **Englanniksi:** "Path to Moor Road", "Path to dead end".
 
-**Nyt se kuulostaa tältä:** "Polku kohteeseen Moor Road", "Polku kohteeseen
-umpikuja".
+**Nyt se kuulostaa tältä:** "Polku kohteeseen Moor Road", "Polku, umpikuja".
+29. joulukuuta 2026 asti jälkimmäinen oli "Polku kohteeseen umpikuja".
 
 **Mikä meitä epäilyttää:** "kohteeseen" on kiertotie, jolla vältetään
 paikannimen taivuttaminen (sovellus ei osaa taivuttaa nimiä). Umpikujan kohdalla
-se kuulostaa kuitenkin kömpelöltä.
+se kuulosti paikalta, jonka nimi on Umpikuja. Uutta sanamuotoa ei ole vielä
+tarkistanut kukaan suomea äidinkielenään puhuva.
 
-**Kysymys:** olisiko "Polku umpikujaan" parempi, tai jokin muu?
+**Kysymys:** kuulostaako "Polku, umpikuja" luontevalta, vai olisiko "Polku umpikujaan" parempi?
 
 ### Q2 — "Ilmoitus" *(Callout vs phone notifications)*
 
@@ -148,7 +149,7 @@ Sovellus kertoo, missä suunnassa jokin on, niin kuin kellon viisari osoittaisi.
 
 **Englanniksi:** "at 3 o'clock".
 
-**Nyt se kuulostaa tältä:** «kello 3».
+**Nyt se kuulostaa tältä:** «kello kolmessa». 29. joulukuuta 2026 asti se oli «kello 3».
 
 **Mikä meitä epäilyttää:** «kello 3» kuulostaa ehkä kellonajalta eikä suunnalta.
 Emme tiedä, sanotaanko suomeksi mieluummin «kello kolmessa» tai «kello kolmen
