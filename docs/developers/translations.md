@@ -72,6 +72,14 @@ A fault that shows up in many languages usually belongs to the template or to th
 
 The `callout-review` skill has these callouts reviewed blind. One agent sees only the translation and writes down what a listener would understand, and a second compares that with the English. It finds wording that reads well but says something else, such as a "Facing north" that is heard as moving north. It doesn't change anything, and it marks wording that a named translator chose, so that a doubt about it becomes a question for a speaker.
 
+### Reviewing only what changed
+
+Making an English string or its comment clearer often shows that translations of it are wrong. A changed comment doesn't make a string stale, so nothing else brings that up. The `translation-review` skill has a mode for this, `/translation-review --since <commit>`, which checks only those strings, in every language:
+```
+.claude/skills/translation-review/scripts/changed_strings.py list --since <commit>   # what changed
+```
+It shows the reviewer which translations a named translator wrote and which are covered by a recorded decision, so that those become questions instead of fixes. When the same string is wrong in many languages, look at the English first: it is usually the cause.
+
 ### Checking for repeated faults
 
 `scripts/check-translations.py` looks for faults that reviews have found more than once. It takes about a second, and needs no build:
