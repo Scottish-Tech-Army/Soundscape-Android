@@ -820,6 +820,62 @@ class GrammarMarkersTest {
         assertEquals("Em Lisboa", pt("{pt:Em Lisboa}"))
     }
 
+    // ---- Towns ----
+
+    private fun near(marker: String, town: String, isDistrict: Boolean = false) =
+        resolveGrammarMarkersWithTowns("{$marker $town}", listOf(TownName(town, isDistrict)))
+
+    @Test
+    fun portugueseTownsTakeNoArticleFromTheirFirstWord() {
+        for (town in listOf("Vila Real", "Vila Nova de Gaia", "Vila do Conde", "Vila Velha", "Castelo Branco",
+            "Campo Maior", "Ponte de Lima", "Casal de Cambra", "Lisboa", "Jardim")) {
+            assertEquals("de $town", near("pt:de", town))
+            assertEquals("a $town", near("pt:a", town))
+        }
+        // The same words still take one in a street or a place
+        assertEquals("Na Ponte Vasco da Gama", pt("{pt:Na Ponte Vasco da Gama}"))
+        assertEquals("perto do Castelo de São Jorge", pt("perto {pt:de Castelo de São Jorge}"))
+    }
+
+    @Test
+    fun portugueseTownsAndDistrictsThatTakeAnArticleGetIt() {
+        assertEquals("do Porto", near("pt:de", "Porto"))
+        assertEquals("ao Rio de Janeiro", near("pt:a", "Rio de Janeiro"))
+        assertEquals("da Figueira da Foz", near("pt:de", "Figueira da Foz"))
+        assertEquals("da Quinta do Conde", near("pt:de", "Quinta do Conde"))
+        assertEquals("do Bairro Alto", near("pt:de", "Bairro Alto", isDistrict = true))
+        assertEquals("à Vila Madalena", near("pt:a", "Vila Madalena", isDistrict = true))
+    }
+
+    @Test
+    fun otherRomanceTownsTakeNoArticleFromTheirFirstWord() {
+        assertEquals("de Puente Genil", near("es:de", "Puente Genil"))
+        assertEquals("de Casa de Campo", near("es:de", "Casa de Campo"))
+        assertEquals("de Colonia del Sacramento", near("es:de", "Colonia del Sacramento"))
+        assertEquals("de la colonia Roma Norte", near("es:de", "Colonia Roma Norte", isDistrict = true))
+        assertEquals("de Castell d'Aro", near("ca:de", "Castell d'Aro"))
+        assertEquals("de Platja d'Aro", near("ca:de", "Platja d'Aro"))
+        assertEquals("de Pont Rouge", near("fr:de", "Pont Rouge"))
+        assertEquals("du quartier Latin", near("fr:de", "Quartier Latin", isDistrict = true))
+    }
+
+    @Test
+    fun aTownKeepsItsOwnArticleAndElision() {
+        assertEquals("du Havre", near("fr:de", "Le Havre"))
+        assertEquals("d’Orléans", near("fr:de", "Orléans"))
+        assertEquals("del Escorial", near("es:de", "El Escorial"))
+        assertEquals("del Prat de Llobregat", near("ca:de", "El Prat de Llobregat"))
+        assertEquals("d'Olot", near("ca:de", "Olot"))
+        assertEquals("all’Aquila", near("it:a", "L'Aquila"))
+        assertEquals("a Ponte di Legno", near("it:a", "Ponte di Legno"))
+    }
+
+    @Test
+    fun onlyTheTownInASentenceFollowsTheTownRules() {
+        assertEquals("Na Ponte Nova e perto de Ponte de Lima",
+            resolveGrammarMarkersWithTowns("{pt:Na Ponte Nova} e perto {pt:de Ponte de Lima}", listOf(TownName("Ponte de Lima", false))))
+    }
+
     // ---- Road numbers ----
 
     @Test

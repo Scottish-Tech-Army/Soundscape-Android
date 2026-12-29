@@ -25,6 +25,7 @@ import org.scottishtecharmy.soundscape.geojsonparser.geojson.Point
 import org.scottishtecharmy.soundscape.i18n.LocalizedStrings
 import org.scottishtecharmy.soundscape.i18n.PluralKey
 import org.scottishtecharmy.soundscape.i18n.StringKey
+import org.scottishtecharmy.soundscape.i18n.TownName
 import kotlin.math.abs
 import kotlin.math.round
 import kotlin.math.roundToInt
@@ -39,7 +40,12 @@ import kotlin.math.roundToInt
 data class NearestSettlement(val feature: MvtFeature?, val isCity: Boolean) {
     val name: String? get() = feature?.name
     val displayName: String? get() = feature?.displayName
+
+    /** [displayName] as an argument for LocalizedStrings, which needs to know that it's a town's */
+    val townName: TownName? get() = displayName?.let { TownName(it, isDistrict = feature?.featureType in districtTypes) }
 }
+
+private val districtTypes = setOf("suburb", "quarter", "neighbourhood", "city_block")
 
 /**
  * The size tiers settlements are grouped into, smallest first, so that a caller which only cares
@@ -716,7 +722,7 @@ private fun travellingReverseGeocodeName(
             return ReverseGeocodeText(
                 text = localized?.get(
                     StringKey.DirectionsOnRoadAndSettlementSince,
-                    spokenRoadName, nearestSettlementName, distanceText, sinceStationName
+                    spokenRoadName, settlement.townName, distanceText, sinceStationName
                 ) ?: "On $spokenRoadName, close to $nearestSettlementName, $distanceText past $sinceStationName",
                 // The station this is measured from is the whole key. The settlement is left out
                 // for the same reason a numbered road's street name is (see roadDedup): at line
@@ -739,7 +745,7 @@ private fun travellingReverseGeocodeName(
             return ReverseGeocodeText(
                 text = if (nearestSettlementName != null) {
                     localized?.get(
-                        StringKey.DirectionsOnRoadAndSettlement, spokenRoadName, nearestSettlementName
+                        StringKey.DirectionsOnRoadAndSettlement, spokenRoadName, settlement.townName
                     ) ?: "On $spokenRoadName and close to $nearestSettlementName"
                 } else {
                     phrase
@@ -765,7 +771,7 @@ private fun travellingReverseGeocodeName(
             if (nearestSettlementIsCity) {
                 return ReverseGeocodeText(
                     text = "$phrase " + (
-                        localized?.get(StringKey.DirectionsCloseToSettlementInline, nearestSettlementName)
+                        localized?.get(StringKey.DirectionsCloseToSettlementInline, settlement.townName)
                             ?: "close to $nearestSettlementName"
                         ),
                     // The same key as every other road-and-settlement phrasing - see below.
@@ -783,7 +789,7 @@ private fun travellingReverseGeocodeName(
                         speed = userGeometry.speed
                     )
                     localized?.get(
-                        StringKey.DirectionsTowardsSettlement, nearestSettlementName, distanceText
+                        StringKey.DirectionsTowardsSettlement, settlement.townName, distanceText
                     ) ?: "towards $nearestSettlementName, $distanceText away"
                 }
                 headingOffset >= 135.0 -> {
@@ -792,10 +798,10 @@ private fun travellingReverseGeocodeName(
                         speed = userGeometry.speed
                     )
                     localized?.get(
-                        StringKey.DirectionsAwayFromSettlement, nearestSettlementName, distanceText
+                        StringKey.DirectionsAwayFromSettlement, settlement.townName, distanceText
                     ) ?: "away from $nearestSettlementName, $distanceText away"
                 }
-                else -> localized?.get(StringKey.DirectionsNearSettlementInline, nearestSettlementName)
+                else -> localized?.get(StringKey.DirectionsNearSettlementInline, settlement.townName)
                     ?: "near $nearestSettlementName"
             }
             return ReverseGeocodeText(
@@ -816,7 +822,7 @@ private fun travellingReverseGeocodeName(
         return ReverseGeocodeText(
             text = if (nearestSettlementName != null) {
                 localized?.get(
-                    StringKey.DirectionsOnRoadAndSettlement, spokenRoadName, nearestSettlementName
+                    StringKey.DirectionsOnRoadAndSettlement, spokenRoadName, settlement.townName
                 ) ?: "On $spokenRoadName and close to $nearestSettlementName"
             } else {
                 phrase
@@ -836,7 +842,7 @@ private fun travellingReverseGeocodeName(
 
     if (nearestSettlementName != null) {
         return ReverseGeocodeText(
-            localized?.get(StringKey.DirectionsNearName, nearestSettlementName)
+            localized?.get(StringKey.DirectionsNearName, settlement.townName)
                 ?: "Near $nearestSettlementName"
         )
     }

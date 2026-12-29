@@ -251,7 +251,10 @@ private val singularFractionLanguages = setOf("bn", "fa", "fr", "hi", "mr", "pt"
 class ComposeLocalizedStrings : LocalizedStrings {
     override fun get(key: StringKey, vararg args: Any?): String =
         runBlocking {
-            resolveGrammarMarkers(getString(resId(key), *args.map { it ?: "" }.toTypedArray()))
+            resolveGrammarMarkersWithTowns(
+                getString(resId(key), *args.map { it ?: "" }.toTypedArray()),
+                towns = args.filterIsInstance<TownName>()
+            )
         }
 
     override fun getOrNull(key: StringKey, vararg args: Any?): String? =
