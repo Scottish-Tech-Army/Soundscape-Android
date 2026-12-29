@@ -406,7 +406,7 @@
     <string name="osm_pitch_boules">Terrain de pétanque</string>
     <string name="osm_pitch_athletics">Piste d'athlétisme</string>
     <string name="osm_pitch_running">Piste de course à pied</string>
-    <string name="osm_pitch_cycling">Piste cycliste</string>
+    <string name="osm_pitch_cycling">Piste de course cycliste</string>
     <string name="osm_pitch_motocross">Piste de motocross</string>
     <string name="osm_pitch_karting">Piste de karting</string>
     <string name="osm_pitch_bmx">Piste de BMX</string>
@@ -839,10 +839,10 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="osm_hvac">Entrepreneur en chauffage et climatisation</string>
     <string name="osm_clockmaker">Horloger</string>
     <string name="osm_carpenter">Charpentier</string>
-    <string name="osm_builder">Constructeur</string>
+    <string name="osm_builder">Entrepreneur en construction</string>
     <string name="osm_bookbinder">Relieur</string>
     <string name="osm_boatbuilder">Constructeur de bateaux</string>
-    <string name="osm_brewery">Brasserie</string>
+    <string name="osm_brewery">Brasserie artisanale</string>
     <string name="osm_blacksmith">Forgeron</string>
     <string name="osm_basket_maker">Fabricant de paniers</string>
     <string name="osm_greenhouse">Serre</string>
@@ -957,7 +957,7 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="osm_saddler">Sellier</string>
     <string name="osm_plumber">Plombier</string>
     <string name="osm_plasterer">Plâtrier</string>
-    <string name="osm_painter">Peintre</string>
+    <string name="osm_painter">Peintre en bâtiment</string>
     <string name="osm_jeweller">Atelier de bijouterie</string>
     <string name="osm_floorer">Poseur de planchers</string>
     <string name="osm_distillery">Distillerie</string>
@@ -1257,7 +1257,7 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="osm_manor">Manoir</string>
     <string name="osm_city_gate">Porte de la ville</string>
     <string name="osm_castle">Château</string>
-    <string name="osm_aircraft">Aéronef</string>
+    <string name="osm_aircraft">Avion historique</string>
     <string name="osm_digester">Digesteur d’eaux usées</string>
     <string name="osm_sally_port">Entrée sécurisée</string>
     <string name="osm_aerodrome">Aérodrome</string>
@@ -1271,12 +1271,12 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="osm_police">Poste de police</string>
     <string name="osm_embassy">Ambassade</string>
     <string name="osm_bus_station">Gare routière</string>
-    <string name="osm_station">Station</string>
+    <string name="osm_station">Gare</string>
     <string name="osm_toll_booth">Cabine de péage</string>
     <string name="osm_lift">Ascenseur</string>
     <string name="osm_unmanaged_crossing">Passage pour piétons sans feux</string>
     <string name="osm_pharmacy">Pharmacie</string>
-    <string name="osm_kneipp_water_cure">Cure Kneipp</string>
+    <string name="osm_kneipp_water_cure">Bassin Kneipp</string>
     <string name="osm_food_court">Aire de restauration</string>
     <string name="osm_chemist">Parapharmacie</string>
     <string name="osm_checkpoint">Poste de contrôle</string>
@@ -1307,7 +1307,7 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="osm_spending_area">Zone de halte</string>
     <string name="osm_bicycle_repair_station">Station de réparation de vélos</string>
     <string name="osm_motorcycle_barrier">Barrière anti-motos</string>
-    <string name="osm_kent_carriage_gap">Passage type Kent</string>
+    <string name="osm_kent_carriage_gap">Passage pour attelages</string>
     <string name="osm_shared_space">Espace partagé</string>
     <string name="osm_cliff">Falaise</string>
     <string name="osm_training_area">Zone d'entraînement militaire</string>
