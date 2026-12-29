@@ -137,7 +137,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "A calque of an English regional name that tells a Bulgarian listener nothing; it is an opening section of wire fence.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_covered_pavilion",
@@ -227,7 +227,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Болард' is a technical and nautical loanword many listeners won't know; people call these posts 'антипаркинг колчета'.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_transit",
@@ -347,7 +347,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Gate on hinges' describes an ordinary gate; this is a bar that turns sideways to let vehicles through.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_horse_stile",
@@ -357,7 +357,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Прелаз за коне' sounds like a horse crossing, which the comment rules out; it is a low barrier to step over.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_jersey_barrier",
@@ -367,7 +367,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "A half-translated name that says only 'Jersey barrier'; it doesn't tell a listener that it is a heavy traffic barrier.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_sally_port",
@@ -377,7 +377,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Потерна' is a fortification term few people know, and it doesn't fit a prison entrance.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_studio",

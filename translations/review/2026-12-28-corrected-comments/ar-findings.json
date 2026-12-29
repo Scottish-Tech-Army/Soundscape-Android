@@ -217,7 +217,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«كتلة» alone is just a mass or bloc, so it isn't recognised as a concrete block in the way.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_hunting",
@@ -317,7 +317,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "The transliterated English place name tells a listener nothing; it is a gate made of wire fence.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_kent_carriage_gap",
@@ -327,7 +327,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«كنت» is read as the Arabic word for “I was”, so the phrase makes no sense; it is a row of posts that stops cars.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_variety_store",

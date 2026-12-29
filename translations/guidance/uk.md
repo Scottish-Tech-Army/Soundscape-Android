@@ -304,3 +304,11 @@ Also changed: `callouts_streets_and_junctions_description` (now covers vehicles)
 - `osm_retail` «Роздрібний магазин» → «Торгова будівля»
 - `osm_music` «Музичний магазин» → «Магазин музичних записів»
 - `osm_art` «Магазин мистецтва та художніх матеріалів» → «Магазин творів мистецтва»
+
+**2026-12-29 — obstacles, "via" phrases, distances and crossings, no speaker involved.** Medium findings of the review in `translations/review/2026-12-28-corrected-comments/`. In English, `osm_hampshire_gate` is now "Wire Fence Gate" and `osm_swing_gate` "Swing Barrier". All `unconfirmed`.
+- `osm_hampshire_gate` «Гемпширські ворота» → «Дротяні ворота».
+- `osm_swing_gate` «Розпашні ворота» → «Поворотний шлагбаум».
+- `directions_crossing_waterway` «Проїзд над %1$s» → «Ви над %1$s». «Проїзд» only fits driving, but this is also spoken on foot; «Ви над» suits walkers and passengers (the undeclined map name is the separate, already known UK-G3 problem).
+- `directions_crossing_railway_generic` «Проїзд над залізницею» → «Ви над залізницею». «Проїзд» only fits driving, but this is also spoken on foot.
+- `directions_going_under_railway` «Проїзд під %1$s» → «Ви під %1$s». «Проїзд» only fits driving, but this is also spoken on foot; keep symmetrical with directions_crossing_waterway.
+- `directions_going_under_railway_generic` «Проїзд під залізницею» → «Ви під залізницею». «Проїзд» only fits driving, but this is also spoken on foot.

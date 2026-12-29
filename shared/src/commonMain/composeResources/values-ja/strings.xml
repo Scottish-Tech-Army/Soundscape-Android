@@ -343,7 +343,7 @@
     <string name="osm_convenience_store">コンビニエンスストア</string>
     <string name="osm_building_entrance">建造物入口</string>
     <string name="osm_assembly_point">集合場所</string>
-    <string name="osm_cycle_barrier">歩行者自転車用柵</string>
+    <string name="osm_cycle_barrier">自転車止め</string>
     <string name="osm_turnstile">回転式ゲート</string>
     <string name="osm_cattle_grid">牛除けグレーチング</string>
     <string name="osm_gate">ゲート</string>
@@ -686,7 +686,7 @@
     <string name="osm_hut">小屋</string>
     <string name="osm_static_caravan">常設トレーラーハウス</string>
     <string name="osm_bollard">車止め</string>
-    <string name="osm_block">ブロック</string>
+    <string name="osm_block">車止めブロック</string>
     <string name="osm_waste_disposal">ごみ集積所</string>
     <string name="osm_photo_booth">証明写真ボックス</string>
     <string name="osm_bbq">バーベキュー場</string>
@@ -1251,7 +1251,7 @@
     <string name="osm_castle">城</string>
     <string name="osm_aircraft">航空機</string>
     <string name="osm_digester">汚泥消化槽</string>
-    <string name="osm_sally_port">サリーポート</string>
+    <string name="osm_sally_port">保安ゲート</string>
     <string name="osm_aerodrome">飛行場</string>
     <string name="osm_shopping_mall">ショッピングモール</string>
     <string name="osm_cinema">映画館</string>
@@ -1273,7 +1273,7 @@
     <string name="osm_chemist">ドラッグストア</string>
     <string name="osm_checkpoint">検問所</string>
     <string name="osm_dog_park">ドッグラン</string>
-    <string name="osm_kissing_gate">キッシングゲート</string>
+    <string name="osm_kissing_gate">家畜よけゲート</string>
     <string name="osm_car_rental">レンタカー</string>
     <string name="osm_pedestrianised_area">歩行者専用区域</string>
     <string name="osm_escalator">エスカレーター</string>
@@ -1281,7 +1281,7 @@
     <string name="osm_water_point">給水所</string>
     <string name="osm_subway_entrance">地下鉄入口</string>
     <string name="osm_cave_entrance">洞窟入口</string>
-    <string name="osm_swing_gate">スイングゲート</string>
+    <string name="osm_swing_gate">旋回式遮断機</string>
     <string name="osm_stile">柵越え階段</string>
     <string name="osm_car_sharing">カーシェアリング</string>
     <string name="osm_customer_service">カスタマーサービス</string>
@@ -1291,7 +1291,7 @@
     <string name="osm_bureau_de_change">両替所</string>
     <string name="osm_stairs">階段</string>
     <string name="osm_bicycle_rental">レンタサイクル</string>
-    <string name="osm_hampshire_gate">ハンプシャーゲート</string>
+    <string name="osm_hampshire_gate">ワイヤーゲート</string>
     <string name="osm_full_height_turnstile">全高回転ゲート</string>
     <string name="osm_boat_sharing">ボートシェアリング</string>
     <string name="osm_help_point">ヘルプポイント</string>
@@ -1299,7 +1299,7 @@
     <string name="osm_spending_area">短時間滞在エリア</string>
     <string name="osm_bicycle_repair_station">自転車修理ステーション</string>
     <string name="osm_motorcycle_barrier">オートバイ進入防止柵</string>
-    <string name="osm_kent_carriage_gap">ケント・キャリッジギャップ</string>
+    <string name="osm_kent_carriage_gap">車止め柱の列</string>
     <string name="osm_shared_space">歩車共存道路</string>
     <string name="osm_cliff">崖</string>
     <string name="osm_training_area">軍事演習場</string>
@@ -1309,7 +1309,7 @@
     <string name="osm_ridge">尾根</string>
     <string name="osm_nuclear_explosion_site">核実験跡地</string>
     <string name="osm_dyke">堤防</string>
-    <string name="osm_sump_buster">サンプバスター</string>
+    <string name="osm_sump_buster">一般車進入防止ブロック</string>
     <string name="osm_rope">ロープ</string>
     <string name="osm_debris">がれき</string>
     <string name="osm_road_works">道路工事</string>

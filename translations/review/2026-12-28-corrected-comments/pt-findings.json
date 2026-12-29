@@ -187,7 +187,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Grade para gado» sounds like a railing or fence for cattle, not a grid of bars in the ground that is uneven to walk on.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_surveillance",
@@ -377,7 +377,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Portão de abrir» only says a gate that opens; the feature is a bar that turns sideways to let vehicles through.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_stile",
@@ -387,7 +387,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Escada de passagem» sounds like an ordinary staircase, with nothing about getting over or through a fence.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_hampshire_gate",
@@ -397,7 +397,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Estilo Hampshire» means nothing to a Portuguese listener; the feature is a piece of wire fence used as a gate.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_sump_buster",
@@ -407,7 +407,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "It says a barrier for lowered vehicles, but it stops all ordinary cars and lets only buses or lorries through.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_gallows",

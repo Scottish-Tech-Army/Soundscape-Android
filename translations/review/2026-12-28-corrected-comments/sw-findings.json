@@ -397,7 +397,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Gate that opens' describes any gate; this is a bar that turns sideways.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_hampshire_gate",
@@ -407,7 +407,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Hampshire' means nothing to a listener; it is a piece of wire fence used as a gate.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_cliff",

@@ -144,3 +144,9 @@ Words made consistent: to call out «memberitahukan» (not «mengumumkan»), hom
 - `osm_retail` «Toko Ritel» → «Gedung Pertokoan»
 - `osm_music` «Toko Musik» → «Toko Kaset dan CD»
 - `osm_art` «Toko Seni» → «Toko Karya Seni»
+
+**2026-12-29 — obstacles, "via" phrases, distances and crossings, no speaker involved.** Medium findings of the review in `translations/review/2026-12-28-corrected-comments/`. In English, `osm_hampshire_gate` is now "Wire Fence Gate" and `osm_swing_gate` "Swing Barrier". All `unconfirmed`.
+- `osm_kent_carriage_gap` «Celah Kereta Kent» → «Celah Kereta Kuda». "Kereta" alone is heard as a train; the gap is for horse-drawn carriages.
+- `osm_horse_stile` «Tangga Pagar Kuda» → «Palang Rendah Jalur Kuda».
+- `osm_hampshire_gate` «Gerbang Hampshire» → «Gerbang Kawat».
+- `osm_swing_gate` «Gerbang Ayun» → «Palang Putar».

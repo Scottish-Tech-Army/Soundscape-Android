@@ -693,7 +693,7 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="osm_traffic_signals">Feux de signalisation</string>
     <string name="osm_hut">Hutte</string>
     <string name="osm_static_caravan">Caravane statique</string>
-    <string name="osm_bollard">Borne</string>
+    <string name="osm_bollard">Bollard</string>
     <string name="osm_block">Bloc de béton</string>
     <string name="osm_waste_disposal">Point de dépôt des déchets</string>
     <string name="osm_photo_booth">Cabine photo</string>
@@ -1289,7 +1289,7 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="osm_water_point">Point d'eau</string>
     <string name="osm_subway_entrance">Entrée du métro</string>
     <string name="osm_cave_entrance">Entrée de grotte</string>
-    <string name="osm_swing_gate">Portail battant</string>
+    <string name="osm_swing_gate">Barrière pivotante</string>
     <string name="osm_stile">Échelle de clôture</string>
     <string name="osm_car_sharing">Auto-partage</string>
     <string name="osm_customer_service">Service à la clientèle</string>
@@ -1299,7 +1299,7 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="osm_bureau_de_change">Bureau de change</string>
     <string name="osm_stairs">Escaliers</string>
     <string name="osm_bicycle_rental">Location de vélos</string>
-    <string name="osm_hampshire_gate">Portillon de type Hampshire</string>
+    <string name="osm_hampshire_gate">Barrière en fil de fer</string>
     <string name="osm_full_height_turnstile">Tourniquet pleine hauteur</string>
     <string name="osm_boat_sharing">Partage de bateaux</string>
     <string name="osm_help_point">Point d'aide</string>

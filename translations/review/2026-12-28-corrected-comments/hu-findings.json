@@ -147,7 +147,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Korlát is a railing or handrail; the feature is an obstacle that restricts bicycles.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_motorcycle_barrier",
@@ -157,7 +157,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Korlát is a railing or handrail; the feature is an obstacle that keeps motorcycles out.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_cattle_grid",
@@ -167,7 +167,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Terelőrács (a diverting grid) doesn't say what it is; the listener needs to know it is a cattle grid underfoot.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_fire_flapper",
@@ -417,7 +417,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Says a gate that swings to and fro; the feature is a bar that turns sideways to let vehicles through.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_hampshire_gate",
@@ -427,7 +427,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "The English regional name means nothing in Hungarian; the feature is a piece of wire fence that opens.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_training_area",

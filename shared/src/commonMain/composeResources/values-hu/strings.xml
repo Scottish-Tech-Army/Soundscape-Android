@@ -638,7 +638,7 @@
     <string name="osm_water_point">Ivóvízvételi hely</string>
     <string name="osm_subway_entrance">Metróbejárat</string>
     <string name="osm_cave_entrance">Barlangbejárat</string>
-    <string name="osm_swing_gate">Lengőkapu</string>
+    <string name="osm_swing_gate">Elforduló sorompó</string>
     <string name="osm_stile">Kerítésátjáró</string>
     <string name="osm_car_sharing">Autómegosztás</string>
     <string name="osm_customer_service">Ügyfélszolgálat</string>
@@ -652,14 +652,14 @@
     <string name="osm_tram_stop_named">Villamosmegálló: %1$s</string>
     <string name="osm_subway">Metróállomás</string>
     <string name="osm_subway_named">%1$s metróállomás</string>
-    <string name="osm_hampshire_gate">Hampshire-kapu</string>
+    <string name="osm_hampshire_gate">Drótkapu</string>
     <string name="osm_full_height_turnstile">Teljes magasságú forgókapu</string>
     <string name="osm_boat_sharing">Csónakmegosztás</string>
     <string name="osm_help_point">Segélyhívó pont</string>
     <string name="osm_open_space">Nyílt terület</string>
     <string name="osm_spending_area">Rövid tartózkodásra szolgáló terület</string>
     <string name="osm_bicycle_repair_station">Kerékpárszerviz-állomás</string>
-    <string name="osm_motorcycle_barrier">Motorkerékpár-korlát</string>
+    <string name="osm_motorcycle_barrier">Motorkerékpár-akadály</string>
     <string name="osm_kent_carriage_gap">Kenti kocsiáthajtó rés</string>
     <string name="osm_shared_space">Közös használatú tér</string>
     <string name="osm_cliff">Sziklafal</string>
@@ -1526,9 +1526,9 @@ Kérjük, továbbra is jelezze nekünk a felmerülő problémákat, bármilyen k
     <string name="osm_school">Iskola</string>
     <string name="osm_entrance">Bejárat</string>
     <string name="osm_assembly_point">Gyülekezőhely</string>
-    <string name="osm_cycle_barrier">Kerékpáros korlát</string>
+    <string name="osm_cycle_barrier">Kerékpáros akadály</string>
     <string name="osm_turnstile">Forgókapu</string>
-    <string name="osm_cattle_grid">Terelőrács</string>
+    <string name="osm_cattle_grid">Marharács</string>
     <string name="osm_gate">Kapu</string>
     <string name="osm_lift_gate">Sorompó</string>
     <string name="osm_parking_entrance">Parkoló bejárata</string>

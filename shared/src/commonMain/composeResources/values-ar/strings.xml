@@ -30,7 +30,7 @@
     <string name="osm_hut">كوخ</string>
     <string name="osm_static_caravan">كرفان ثابت</string>
     <string name="osm_bollard">عمود حاجز</string>
-    <string name="osm_block">كتلة</string>
+    <string name="osm_block">كتلة خرسانية</string>
     <string name="osm_waste_disposal">مرفق التخلص من النفايات</string>
     <string name="osm_photo_booth">كشك تصوير</string>
     <string name="osm_bbq">منطقة شواء</string>
@@ -956,7 +956,7 @@
     <string name="osm_water_point">نقطة مياه</string>
     <string name="osm_subway_entrance">مدخل مترو الأنفاق</string>
     <string name="osm_cave_entrance">مدخل كهف</string>
-    <string name="osm_swing_gate">بوابة متأرجحة</string>
+    <string name="osm_swing_gate">حاجز يُفتح جانبيًا</string>
     <string name="osm_stile">درج عبور السياج</string>
     <string name="osm_car_sharing">مشاركة السيارات</string>
     <string name="osm_customer_service">خدمة العملاء</string>
@@ -970,7 +970,7 @@
     <string name="osm_tram_stop_named">محطة ترام: %1$s</string>
     <string name="osm_subway">محطة مترو الأنفاق</string>
     <string name="osm_subway_named">محطة مترو الأنفاق %1$s</string>
-    <string name="osm_hampshire_gate">بوابة هامبشير</string>
+    <string name="osm_hampshire_gate">بوابة أسلاك</string>
     <string name="osm_full_height_turnstile">بوابة دوارة كاملة الارتفاع</string>
     <string name="osm_boat_sharing">مشاركة القوارب</string>
     <string name="osm_help_point">نقطة مساعدة</string>
@@ -978,7 +978,7 @@
     <string name="osm_spending_area">منطقة توقف قصير</string>
     <string name="osm_bicycle_repair_station">محطة إصلاح الدراجات</string>
     <string name="osm_motorcycle_barrier">حاجز الدراجات النارية</string>
-    <string name="osm_kent_carriage_gap">فجوة كنت للعربات</string>
+    <string name="osm_kent_carriage_gap">أعمدة لمنع مرور السيارات</string>
     <string name="osm_shared_space">مساحة مشتركة</string>
     <string name="osm_cliff">جرف</string>
     <string name="osm_training_area">منطقة تدريب عسكري</string>

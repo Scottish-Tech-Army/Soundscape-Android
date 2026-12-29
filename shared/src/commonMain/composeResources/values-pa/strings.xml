@@ -222,8 +222,8 @@
     <string name="intersection_approaching_intersection">ਚੌਂਕ ਨੇੜੇ ਆ ਰਿਹਾ ਹੈ</string>
     <string name="intersection_approaching_intersection_distance">ਚੌਂਕ %1$s ਦੂਰ</string>
     <string name="directions_at_poi">%1$s 'ਤੇ</string>
-    <string name="directions_name_is_currently_street_address">%1$s ਇਸ ਵੇਲੇ %2$s ਹੈ। ਗਲੀ ਦਾ ਪਤਾ %3$s ਹੈ।</string>
-    <string name="directions_name_is_currently">%1$s ਇਸ ਵੇਲੇ %2$s ਹੈ।</string>
+    <string name="directions_name_is_currently_street_address">%1$s ਦੀ ਮੌਜੂਦਾ ਦੂਰੀ %2$s ਹੈ। ਗਲੀ ਦਾ ਪਤਾ %3$s ਹੈ।</string>
+    <string name="directions_name_is_currently">%1$s ਦੀ ਮੌਜੂਦਾ ਦੂਰੀ %2$s ਹੈ।</string>
     <string name="directions_my_location">ਮੇਰਾ ਟਿਕਾਣਾ</string>
     <string name="directions_near_name">%1$s ਦੇ ਨੇੜੇ</string>
     <string name="directions_approaching_name">%1$s ਨੇੜੇ ਆ ਰਿਹਾ ਹੈ</string>
@@ -1548,7 +1548,7 @@
     <string name="osm_chemist">ਸਾਬਣ ਅਤੇ ਸਫ਼ਾਈ ਸਮਾਨ ਦੀ ਦੁਕਾਨ</string>
     <string name="osm_checkpoint">ਚੈੱਕਪੋਸਟ</string>
     <string name="osm_dog_park">ਕੁੱਤਿਆਂ ਦਾ ਪਾਰਕ</string>
-    <string name="osm_kissing_gate">ਕਿਸਿੰਗ ਗੇਟ</string>
+    <string name="osm_kissing_gate">ਇੱਕ-ਇੱਕ ਕਰਕੇ ਲੰਘਣ ਵਾਲਾ ਗੇਟ</string>
     <string name="osm_car_rental">ਕਿਰਾਏ ਦੀਆਂ ਕਾਰਾਂ</string>
     <string name="osm_pedestrianised_area">ਪੈਦਲ ਖੇਤਰ</string>
     <string name="osm_escalator">ਐਸਕੇਲੇਟਰ</string>
@@ -1556,7 +1556,7 @@
     <string name="osm_water_point">ਪਾਣੀ ਭਰਨ ਦੀ ਥਾਂ</string>
     <string name="osm_subway_entrance">ਮੈਟਰੋ ਦਾ ਦਰਵਾਜ਼ਾ</string>
     <string name="osm_cave_entrance">ਗੁਫ਼ਾ ਦਾ ਮੂੰਹ</string>
-    <string name="osm_swing_gate">ਝੂਲਦਾ ਗੇਟ</string>
+    <string name="osm_swing_gate">ਪਾਸੇ ਘੁੰਮਣ ਵਾਲਾ ਬੈਰੀਅਰ</string>
     <string name="osm_stile">ਵਾੜ ਟੱਪਣ ਦੀਆਂ ਪੌੜੀਆਂ</string>
     <string name="osm_car_sharing">ਸਾਂਝੀ ਕਾਰ ਸੇਵਾ</string>
     <string name="osm_customer_service">ਗਾਹਕ ਸੇਵਾ</string>
@@ -1578,7 +1578,7 @@
     <string name="osm_spending_area">ਕੁੱਤਿਆਂ ਲਈ ਥਾਂ</string>
     <string name="osm_bicycle_repair_station">ਸਾਈਕਲ ਮੁਰੰਮਤ ਕੇਂਦਰ</string>
     <string name="osm_motorcycle_barrier">ਮੋਟਰਸਾਈਕਲ ਰੋਕ</string>
-    <string name="osm_kent_carriage_gap">ਕੈਂਟ ਕੈਰਿਜ ਗੈਪ</string>
+    <string name="osm_kent_carriage_gap">ਬੱਘੀਆਂ ਲਈ ਖੰਭਿਆਂ ਵਾਲਾ ਲਾਂਘਾ</string>
     <string name="osm_shared_space">ਸਾਂਝੀ ਥਾਂ</string>
     <string name="osm_cliff">ਖੜ੍ਹੀ ਚੱਟਾਨ</string>
     <string name="osm_training_area">ਫ਼ੌਜੀ ਸਿਖਲਾਈ ਖੇਤਰ</string>
@@ -1588,7 +1588,7 @@
     <string name="osm_ridge">ਪਹਾੜੀ ਧਾਰ</string>
     <string name="osm_nuclear_explosion_site">ਪ੍ਰਮਾਣੂ ਧਮਾਕੇ ਦੀ ਥਾਂ</string>
     <string name="osm_dyke">ਬੰਨ੍ਹ</string>
-    <string name="osm_sump_buster">ਸੰਪ ਬਸਟਰ</string>
+    <string name="osm_sump_buster">ਕਾਰਾਂ ਰੋਕਣ ਵਾਲਾ ਉਭਾਰ</string>
     <string name="osm_rope">ਰੱਸੀ</string>
     <string name="osm_debris">ਮਲਬਾ</string>
     <string name="osm_road_works">ਸੜਕ ਦਾ ਕੰਮ</string>

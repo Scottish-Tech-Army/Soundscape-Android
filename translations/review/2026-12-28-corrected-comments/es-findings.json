@@ -57,7 +57,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Reja para ganado» sounds like an upright fence or grille, not bars underfoot in the road.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_bench",
@@ -427,7 +427,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Puerta batiente» is a swinging door; this is a bar that turns sideways to let vehicles through.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_horse_stile",
@@ -447,7 +447,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Estilo Hampshire» means nothing to a Spanish speaker; the useful fact is that the gate is made of wire.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_kent_carriage_gap",

@@ -169,3 +169,7 @@ Left for a person: `osm_water_tap` «Drinking Water Tap» promises that the wate
 - `osm_music` «Music Shop» → «Record Shop»
 - `osm_beacon` «Beacon» → «Shipping Beacon»
 - `osm_art` «Art Shop» → «Art Dealer»
+
+**2026-12-29 — obstacles, "via" phrases, distances and crossings, no speaker involved.** Medium findings of the review in `translations/review/2026-12-28-corrected-comments/`. In English, `osm_hampshire_gate` is now "Wire Fence Gate" and `osm_swing_gate` "Swing Barrier". All `unconfirmed`.
+- `osm_hampshire_gate` «Hampshire Gate» → «Wire Fence Gate».
+- `osm_swing_gate` «Swing Gate» → «Swing Barrier».

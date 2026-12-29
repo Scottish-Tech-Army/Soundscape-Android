@@ -287,7 +287,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Says only animal barrier, so the listener isn't told about the grid of bars underfoot.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_information",
@@ -587,7 +587,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "A transliteration that means nothing in Hindi and can be heard as a port called Sally.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_kissing_gate",
@@ -597,7 +597,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "A transliteration heard as a gate for kissing, which the comment rules out.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_car_rental",
@@ -637,7 +637,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "The English place name tells a Hindi listener nothing; it is a piece of wire fence used as a gate.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_kent_carriage_gap",
@@ -647,7 +647,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "A transliteration that is not understandable; it is a row of posts that lets carriages through and stops cars.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_jersey_barrier",
@@ -657,7 +657,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«जर्सी» is heard as the garment, which the comment rules out.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_sump_buster",
@@ -667,7 +667,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "A transliteration that is not understandable; it is a block in the road that stops ordinary cars.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_spikes",
@@ -677,7 +677,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "The bare loanword suggests spiked shoes or hair and doesn't mention the road.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_sinkhole",

@@ -1255,7 +1255,7 @@ Bitte melden Sie weiterhin alle Probleme, egal wie klein, über „Support konta
     <string name="osm_castle">Burg</string>
     <string name="osm_aircraft">Flugzeug</string>
     <string name="osm_digester">Faulturm</string>
-    <string name="osm_sally_port">Ausfallpforte</string>
+    <string name="osm_sally_port">Sicherheitsschleuse</string>
     <string name="osm_aerodrome">Flugplatz</string>
     <string name="osm_shopping_mall">Einkaufszentrum</string>
     <string name="osm_cinema">Kino</string>
@@ -1285,7 +1285,7 @@ Bitte melden Sie weiterhin alle Probleme, egal wie klein, über „Support konta
     <string name="osm_water_point">Wasserstelle</string>
     <string name="osm_subway_entrance">U-Bahn-Eingang</string>
     <string name="osm_cave_entrance">Höhleneingang</string>
-    <string name="osm_swing_gate">Schwenktor</string>
+    <string name="osm_swing_gate">Drehschranke</string>
     <string name="osm_stile">Zauntritt</string>
     <string name="osm_car_sharing">Carsharing</string>
     <string name="osm_customer_service">Kundenservice</string>
@@ -1295,7 +1295,7 @@ Bitte melden Sie weiterhin alle Probleme, egal wie klein, über „Support konta
     <string name="osm_bureau_de_change">Wechselstube</string>
     <string name="osm_stairs">Treppe</string>
     <string name="osm_bicycle_rental">Fahrradverleih</string>
-    <string name="osm_hampshire_gate">Hampshire-Gatter</string>
+    <string name="osm_hampshire_gate">Drahtgatter</string>
     <string name="osm_full_height_turnstile">Drehkreuz in voller Höhe</string>
     <string name="osm_boat_sharing">Bootsharing</string>
     <string name="osm_help_point">Hilfepunkt</string>
@@ -1303,7 +1303,7 @@ Bitte melden Sie weiterhin alle Probleme, egal wie klein, über „Support konta
     <string name="osm_spending_area">Aufenthaltsbereich</string>
     <string name="osm_bicycle_repair_station">Fahrradreparaturstation</string>
     <string name="osm_motorcycle_barrier">Motorradsperre</string>
-    <string name="osm_kent_carriage_gap">Kent-Durchlass</string>
+    <string name="osm_kent_carriage_gap">Kutschendurchlass</string>
     <string name="osm_shared_space">Shared Space</string>
     <string name="osm_cliff">Klippe</string>
     <string name="osm_training_area">Truppenübungsplatz</string>

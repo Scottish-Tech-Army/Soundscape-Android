@@ -179,3 +179,9 @@ Also changed: `menu_manage_locale` «Sprache und Region», `voice_engine` «Text
 - `osm_jeweller` «Juwelier» → «Goldschmiede»
 - `osm_retail` «Einzelhandelsgeschäft» → «Ladengebäude»
 - `osm_music` «Musikgeschäft» → «Plattenladen»
+
+**2026-12-29 — obstacles, "via" phrases, distances and crossings, no speaker involved.** Medium findings of the review in `translations/review/2026-12-28-corrected-comments/`. In English, `osm_hampshire_gate` is now "Wire Fence Gate" and `osm_swing_gate` "Swing Barrier". All `unconfirmed`.
+- `osm_hampshire_gate` «Hampshire-Gatter» → «Drahtgatter».
+- `osm_kent_carriage_gap` «Kent-Durchlass» → «Kutschendurchlass». «Kent-Durchlass» means nothing to a German listener and does not say that it is a gap for carriages.
+- `osm_swing_gate` «Schwenktor» → «Drehschranke».
+- `osm_sally_port` «Ausfallpforte» → «Sicherheitsschleuse». «Ausfallpforte» is an obscure term for medieval fortresses only; the comment describes a controlled entrance with two sets of doors, also at prisons.

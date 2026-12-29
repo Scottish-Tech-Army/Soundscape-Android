@@ -190,3 +190,11 @@ Not changed: the comma in «Herää kun poistut» (see 2026-12-07).
 - `osm_jeweller` «Koruliike» → «Kultaseppä»
 - `osm_retail` «Vähittäiskauppa» → «Myymälärakennus»
 - `osm_music` «Musiikkikauppa» → «Levykauppa»
+
+**2026-12-29 — obstacles, "via" phrases, distances and crossings, no speaker involved.** Medium findings of the review in `translations/review/2026-12-28-corrected-comments/`. In English, `osm_hampshire_gate` is now "Wire Fence Gate" and `osm_swing_gate` "Swing Barrier". All `unconfirmed`.
+- `osm_swing_gate` «Heiluriportti» → «Kääntöpuomi».
+- `osm_horse_stile` «Hevosportti» → «Matala este hevospolulla».
+- `directions_name_is_currently_street_address` «%1$s on tällä hetkellä %2$s. Katuosoite on %3$s.» → «%1$s, etäisyys tällä hetkellä %2$s. Katuosoite on %3$s.». "X on tällä hetkellä 700 metriä" sounds like the size of the place; keep it the same as directions_name_is_currently.
+- `directions_name_is_currently` «%1$s on tällä hetkellä %2$s.» → «%1$s, etäisyys tällä hetkellä %2$s.». "X on tällä hetkellä 700 metriä" sounds like the size of the place; "etäisyys" makes it a distance, as in the other distance callouts.
+- `osm_toll_booth` «Maksupiste» → «Tietullipiste». "Maksupiste" is any place to pay, such as a till; it doesn't say road toll.
+- `osm_hampshire_gate` «Hampshire-portti» → «Lanka-aitaportti».

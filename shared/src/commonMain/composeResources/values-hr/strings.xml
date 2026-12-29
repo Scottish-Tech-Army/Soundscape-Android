@@ -608,7 +608,7 @@
     <string name="osm_castle">Dvorac</string>
     <string name="osm_aircraft">Zrakoplov</string>
     <string name="osm_digester">Digestor otpadnih voda</string>
-    <string name="osm_sally_port">Obrambeni prolaz</string>
+    <string name="osm_sally_port">Osigurani ulaz</string>
     <string name="osm_aerodrome">Aerodrom</string>
     <string name="osm_shopping_mall">Trgovački centar</string>
     <string name="osm_cinema">Kino</string>
@@ -652,7 +652,7 @@
     <string name="osm_tram_stop_named">Tramvajsko stajalište: %1$s</string>
     <string name="osm_subway">Metro stanica</string>
     <string name="osm_subway_named">Metro stanica %1$s</string>
-    <string name="osm_hampshire_gate">Hampshire vrata</string>
+    <string name="osm_hampshire_gate">Žičana vrata</string>
     <string name="osm_full_height_turnstile">Turniket pune visine</string>
     <string name="osm_boat_sharing">Mjesto za dijeljenje plovila</string>
     <string name="osm_help_point">Točka za pomoć</string>
@@ -1350,10 +1350,10 @@
     <string name="settings_debug_heading">Opcije za otklanjanje pogrešaka</string>
     <string name="settings_search_results_language">Jezik pretraživanja</string>
     <string name="settings_search_results_language_description">Možete dopustiti internetskom pretraživanju da koristi lokalni jezik rezultata ili ga prisiliti da vraća rezultate na engleskom, francuskom ili njemačkom jeziku.</string>
-    <string name="confect_name_to_via">%1$s do %2$s preko %3$s</string>
+    <string name="confect_name_to_via">%1$s do %2$s, usput %3$s</string>
     <string name="confect_name_to">%1$s do %2$s</string>
     <string name="confect_name_joins">%1$s između %2$s i %3$s</string>
-    <string name="confect_name_via">%1$s preko %2$s</string>
+    <string name="confect_name_via">%1$s, usput %2$s</string>
     <string name="confect_name_pavement_next_to">Pločnik pored %1$s</string>
     <string name="confect_name_pavement">Pločnik</string>
     <string name="confect_name_dead_end">slijepe ulice</string>
@@ -1706,8 +1706,8 @@ Molimo vas da nam i dalje prijavljujete sve probleme, koliko god bili mali, pute
     <string name="menu_beacon_info">Informacije o svjetioniku</string>
     <string name="markers_action_add_to_markers">Dodaj u oznake</string>
     <string name="callouts_no_beacon_active">Nema aktivnog svjetionika</string>
-    <string name="directions_name_is_currently_street_address">%1$s je trenutačno %2$s. Adresa je %3$s.</string>
-    <string name="directions_name_is_currently">%1$s je trenutačno %2$s.</string>
+    <string name="directions_name_is_currently_street_address">%1$s, trenutačna udaljenost: %2$s. Adresa je %3$s.</string>
+    <string name="directions_name_is_currently">%1$s, trenutačna udaljenost: %2$s.</string>
     <string name="search_synonyms_pharmacy">ljekarna, apoteka, ljekarne</string>
     <string name="search_synonyms_cafe">kafić, kavana, caffe bar</string>
     <string name="search_synonyms_restaurant">restoran, gostionica, konoba</string>
@@ -1759,12 +1759,12 @@ Molimo vas da nam i dalje prijavljujete sve probleme, koliko god bili mali, pute
     <string name="open_in_app_remember">Uvijek koristi ovu aplikaciju</string>
     <string name="open_in_app_change">Odaberi drugu aplikaciju</string>
     <string name="confect_name_to_dead_end">%1$s bez izlaza</string>
-    <string name="confect_name_to_dead_end_via">%1$s bez izlaza preko %2$s</string>
+    <string name="confect_name_to_dead_end_via">%1$s bez izlaza, usput %2$s</string>
     <string name="confect_name_to_locked_gate">%1$s do zaključanih vrata</string>
-    <string name="confect_name_to_locked_gate_via">%1$s do zaključanih vrata preko %2$s</string>
+    <string name="confect_name_to_locked_gate_via">%1$s do zaključanih vrata, usput %2$s</string>
     <string name="confect_name_locked_gate">Zaključana vrata</string>
     <string name="confect_name_to_no_access_gate">%1$s do vrata sa zabranom prolaza</string>
-    <string name="confect_name_to_no_access_gate_via">%1$s do vrata sa zabranom prolaza preko %2$s</string>
+    <string name="confect_name_to_no_access_gate_via">%1$s do vrata sa zabranom prolaza, usput %2$s</string>
     <string name="confect_name_no_access_gate">Vrata sa zabranom prolaza</string>
     <string name="relative_clock_hour_1">1 sat</string>
     <string name="relative_clock_hour_2">2 sata</string>

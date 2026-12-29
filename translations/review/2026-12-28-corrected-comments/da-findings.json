@@ -67,7 +67,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"X er i øjeblikket 700 meter\" doesn't say it is a distance away and can sound like a size when no direction follows.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "directions_name_is_currently",
@@ -77,7 +77,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"X er i øjeblikket 700 meter\" doesn't say it is a distance away and can sound like a size when no direction follows.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_transit",
@@ -347,7 +347,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Udfaldsport\" is an obscure fortress term that doesn't convey a secure entrance with two sets of doors.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_swing_gate",
@@ -357,7 +357,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Port\" suggests a full gate, but this is a bar that turns sideways.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_fire_flapper",
@@ -467,7 +467,7 @@
     "severity": "low",
     "category": "tone",
     "reason": "\"Hampshire-låge\" copies an English name that Danes don't know.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_events_venue",

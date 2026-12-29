@@ -1286,7 +1286,7 @@
     <string name="osm_water_point">شیر آب عمومی</string>
     <string name="osm_subway_entrance">ورودی مترو</string>
     <string name="osm_cave_entrance">ورودی غار</string>
-    <string name="osm_swing_gate">درب لولایی</string>
+    <string name="osm_swing_gate">راه‌بند چرخان</string>
     <string name="osm_stile">پله‌گذر (برای عبور از حصار)</string>
     <string name="osm_car_sharing">خودروی اشتراکی</string>
     <string name="osm_customer_service">خدمات مشتریان</string>
@@ -1575,7 +1575,7 @@
     <string name="first_launch_permissions_location_always">وقتی iOS درباره موقعیت مکانی شما سؤال می‌کند، «Allow While Using App» را انتخاب کنید. بعداً iOS می‌پرسد که آیا ساند‌اسکیپ می‌تواند وقتی از اپلیکیشن استفاده نمی‌کنید هم از موقعیت مکانی شما استفاده کند. «Change to Always Allow» را انتخاب کنید، وگرنه ساند‌اسکیپ وقتی گوشی قفل است از کار می‌افتد.</string>
     <string name="first_launch_permissions_location_denied">روی «Always» تنظیم نشده است. برای باز کردن تنظیمات ضربه بزنید، سپس «Location» را انتخاب کنید، «Always» را برگزینید و «Precise Location» را روشن کنید.</string>
     <string name="talkback_double_tap_template">دو بار ضربه بزنید تا %1$s</string>
-    <string name="menu_manage_locale">تنظیمات محلی</string>
+    <string name="menu_manage_locale">زبان و منطقه</string>
     <string name="callouts_audio_beacon_distance">جهت‌نما در حال حاضر %1$s فاصله دارد</string>
     <string name="directions_street_settlement">%1$s، %2$s</string>
     <string name="confect_name_next_to">%1$s کنار %2$s</string>

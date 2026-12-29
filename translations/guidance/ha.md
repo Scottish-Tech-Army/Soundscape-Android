@@ -156,3 +156,13 @@ Left for a speaker:
 - `osm_retail` «Kantin Sayar da Kayayyaki» → «Ginin Shaguna»
 - `osm_beacon` «Alamar Sigina» → «Alamar Jiragen Ruwa»
 - `osm_art` «Shagon Fasaha» → «Shagon Zane-zane»
+
+**2026-12-29 — obstacles, "via" phrases, distances and crossings, no speaker involved.** Medium findings of the review in `translations/review/2026-12-28-corrected-comments/`. In English, `osm_hampshire_gate` is now "Wire Fence Gate" and `osm_swing_gate` "Swing Barrier". All `unconfirmed`.
+- `osm_hampshire_gate` «Ƙofar Hampshire» → «Ƙofar Shingen Waya».
+- `osm_swing_gate` «Ƙofa Mai Juyawa» → «Ƙofar Sanda Mai Juyawa».
+- `osm_sally_port` «Ƙofar Ɓoye» → «Ƙofar Tsaro». Says 'hidden door'; it is a secure, controlled entrance.
+- `osm_cattle_grid` «Shingen Shanu» → «Ragar Ƙarfe ta Hana Shanu». Says 'cattle fence'; the listener isn't told of a grid of bars in the road surface.
+- `directions_name_is_currently_street_address` «%1$s yana %2$s a yanzu. Adireshin titi shi ne %3$s.» → «%1$s yana a nisan %2$s a yanzu. Adireshin titi shi ne %3$s.». 'X is 700 metres' has no word for distance, so it can be heard as a size; the comment asks for 'away' or 'distance'.
+- `directions_name_is_currently` «%1$s yana %2$s a yanzu.» → «%1$s yana a nisan %2$s a yanzu.». Same fault as directions_name_is_currently_street_address: no word for distance.
+- `osm_log` «Katakon Itace» → «Gungumen Itace». 'Katako' is a sawn plank; the obstacle is a tree trunk ('gungume').
+- `menu_manage_locale` «Yanki» → «Harshe da Yanki». Only says 'area'; the settings group also covers language, which is what the user will look for.

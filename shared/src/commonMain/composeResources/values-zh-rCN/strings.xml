@@ -775,7 +775,7 @@
     <string name="osm_castle">城堡</string>
     <string name="osm_aircraft">飞机</string>
     <string name="osm_digester">污泥消化池</string>
-    <string name="osm_sally_port">出击门</string>
+    <string name="osm_sally_port">双重安全门</string>
     <string name="osm_aerodrome">机场</string>
     <string name="osm_shopping_mall">购物中心</string>
     <string name="osm_cinema">电影院</string>
@@ -805,13 +805,13 @@
     <string name="osm_water_point">取水点</string>
     <string name="osm_subway_entrance">地铁入口</string>
     <string name="osm_cave_entrance">洞穴入口</string>
-    <string name="osm_swing_gate">摆动门</string>
+    <string name="osm_swing_gate">平开式栏杆</string>
     <string name="osm_stile">翻越梯</string>
     <string name="osm_car_sharing">共享汽车</string>
     <string name="osm_customer_service">客户服务</string>
     <string name="osm_watering_place">牲畜饮水处</string>
     <string name="osm_platform">站台</string>
-    <string name="osm_horse_stile">马匹通道</string>
+    <string name="osm_horse_stile">可跨越矮栏</string>
     <string name="osm_bureau_de_change">外币兑换处</string>
     <string name="osm_stairs">楼梯</string>
     <string name="osm_bicycle_rental">自行车租赁</string>
@@ -819,7 +819,7 @@
     <string name="osm_tram_stop_named">有轨电车站：%1$s</string>
     <string name="osm_subway">地铁站</string>
     <string name="osm_subway_named">%1$s地铁站</string>
-    <string name="osm_hampshire_gate">汉普郡门</string>
+    <string name="osm_hampshire_gate">铁丝网门</string>
     <string name="osm_full_height_turnstile">全高旋转闸</string>
     <string name="osm_boat_sharing">共享船只</string>
     <string name="osm_help_point">求助点</string>

@@ -3052,7 +3052,7 @@ Please continue to report any problems, however small, through “Contact suppor
     <!-- OpenStreetMap natural=cave_entrance. Natural opening leading into a cave system. -->
     <string name="osm_cave_entrance">Cave Entrance</string>
     <!-- OpenStreetMap barrier=swing_gate. A bar or pole that turns sideways to let vehicles through. -->
-    <string name="osm_swing_gate">Swing Gate</string>
+    <string name="osm_swing_gate">Swing Barrier</string>
     <!-- OpenStreetMap barrier=stile. Steps or a gap that let people, but not animals, over or through a fence or wall. -->
     <string name="osm_stile">Stile</string>
     <!-- OpenStreetMap amenity=car_sharing. Designated spot for shared-use vehicles. -->
@@ -3080,7 +3080,7 @@ Please continue to report any problems, however small, through “Contact suppor
     <!-- OSM tag for named subway station (underground trains) e.g. "Kings Cross underground station -->
     <string name="osm_subway_named">%1$s Subway Station</string>
     <!-- OpenStreetMap barrier=hampshire_gate. A piece of wire fence that can be unhooked and used as a gate. -->
-    <string name="osm_hampshire_gate">Hampshire Gate</string>
+    <string name="osm_hampshire_gate">Wire Fence Gate</string>
     <!-- OpenStreetMap barrier=full-height_turnstile. Tall turnstile controlling pedestrian access. -->
     <string name="osm_full_height_turnstile">Full-Height Turnstile</string>
     <!-- OpenStreetMap amenity=boat_sharing. Shared boat docking point for communal vessels. -->

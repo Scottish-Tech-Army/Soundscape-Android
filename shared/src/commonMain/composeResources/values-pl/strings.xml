@@ -1293,7 +1293,7 @@ Prosimy o dalsze zgłaszanie wszelkich problemów, nawet najmniejszych, za pomoc
     <string name="osm_water_point">Punkt poboru wody</string>
     <string name="osm_subway_entrance">Wejście do metra</string>
     <string name="osm_cave_entrance">Wejście do jaskini</string>
-    <string name="osm_swing_gate">Bramka skrzydłowa</string>
+    <string name="osm_swing_gate">Szlaban obrotowy</string>
     <string name="osm_stile">Przejście przez ogrodzenie</string>
     <string name="osm_car_sharing">Miejsce carsharingu</string>
     <string name="osm_customer_service">Punkt obsługi klienta</string>
@@ -1303,7 +1303,7 @@ Prosimy o dalsze zgłaszanie wszelkich problemów, nawet najmniejszych, za pomoc
     <string name="osm_bureau_de_change">Punkt wymiany walut</string>
     <string name="osm_stairs">Schody</string>
     <string name="osm_bicycle_rental">Wypożyczalnia rowerów</string>
-    <string name="osm_hampshire_gate">Bramka typu Hampshire</string>
+    <string name="osm_hampshire_gate">Bramka z drutu</string>
     <string name="osm_full_height_turnstile">Bramka obrotowa pełnej wysokości</string>
     <string name="osm_boat_sharing">Miejsce współdzielenia łodzi</string>
     <string name="osm_help_point">Punkt pomocy</string>

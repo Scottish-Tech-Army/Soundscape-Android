@@ -194,3 +194,14 @@ Not changed: «preko» in the `_via` strings has the wrong case with the app's o
 - `osm_retail` «Prodavaonica» → «Zgrada s trgovinama»
 - `osm_music` «Trgovina glazbom» → «Prodavaonica ploča i CD-ova»
 - `osm_beacon` «Signalna oznaka» → «Pomorska signalna oznaka»
+
+**2026-12-29 — obstacles, "via" phrases, distances and crossings, no speaker involved.** Medium findings of the review in `translations/review/2026-12-28-corrected-comments/`. In English, `osm_hampshire_gate` is now "Wire Fence Gate" and `osm_swing_gate` "Swing Barrier". All `unconfirmed`.
+- `osm_hampshire_gate` «Hampshire vrata» → «Žičana vrata».
+- `osm_sally_port` «Obrambeni prolaz» → «Osigurani ulaz». "Obrambeni prolaz" ("defensive passage") does not convey a secure, controlled entrance to a prison or fortress.
+- `directions_name_is_currently_street_address` «%1$s je trenutačno %2$s. Adresa je %3$s.» → «%1$s, trenutačna udaljenost: %2$s. Adresa je %3$s.». "X je trenutačno 700 metara" states a measurement of the place, not how far away it is.
+- `directions_name_is_currently` «%1$s je trenutačno %2$s.» → «%1$s, trenutačna udaljenost: %2$s.». "X je trenutačno 700 metara" states a measurement of the place, not how far away it is.
+- `confect_name_to_via` «%1$s do %2$s preko %3$s» → «%1$s do %2$s, usput %3$s». "preko" says "over the top of" (wrong for a tunnel) and needs a genitive that the filled-in word lacks; hr.md holds this for a speaker.
+- `confect_name_via` «%1$s preko %2$s» → «%1$s, usput %2$s». "preko" says "over the top of" (wrong for a tunnel) and needs a genitive that the filled-in word lacks; hr.md holds this for a speaker.
+- `confect_name_to_dead_end_via` «%1$s bez izlaza preko %2$s» → «%1$s bez izlaza, usput %2$s». "preko" says "over the top of" (wrong for a tunnel) and needs a genitive that the filled-in word lacks; hr.md holds this for a speaker.
+- `confect_name_to_locked_gate_via` «%1$s do zaključanih vrata preko %2$s» → «%1$s do zaključanih vrata, usput %2$s». "preko" says "over the top of" (wrong for a tunnel) and needs a genitive that the filled-in word lacks; hr.md holds this for a speaker.
+- `confect_name_to_no_access_gate_via` «%1$s do vrata sa zabranom prolaza preko %2$s» → «%1$s do vrata sa zabranom prolaza, usput %2$s». "preko" says "over the top of" (wrong for a tunnel) and needs a genitive that the filled-in word lacks; hr.md holds this for a speaker.

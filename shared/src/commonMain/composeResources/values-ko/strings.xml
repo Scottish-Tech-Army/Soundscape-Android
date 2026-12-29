@@ -863,7 +863,7 @@
     <string name="osm_hut">오두막</string>
     <string name="osm_static_caravan">고정식 캐러밴</string>
     <string name="osm_bollard">볼라드</string>
-    <string name="osm_block">블록</string>
+    <string name="osm_block">차단 블록</string>
     <string name="osm_waste_disposal">폐기물 처리소</string>
     <string name="osm_photo_booth">증명사진 부스</string>
     <string name="osm_bbq">바비큐장</string>
@@ -1433,7 +1433,7 @@
     <string name="osm_castle">성</string>
     <string name="osm_aircraft">항공기</string>
     <string name="osm_digester">하수 소화조</string>
-    <string name="osm_sally_port">샐리 포트</string>
+    <string name="osm_sally_port">이중 보안 출입문</string>
     <string name="osm_aerodrome">비행장</string>
     <string name="osm_shopping_mall">쇼핑몰</string>
     <string name="osm_cinema">영화관</string>
@@ -1455,7 +1455,7 @@
     <string name="osm_chemist">드러그스토어</string>
     <string name="osm_checkpoint">검문소</string>
     <string name="osm_dog_park">반려견 놀이터</string>
-    <string name="osm_kissing_gate">키싱 게이트</string>
+    <string name="osm_kissing_gate">가축 방지 쪽문</string>
     <string name="osm_car_rental">렌터카</string>
     <string name="osm_pedestrianised_area">보행자 구역</string>
     <string name="osm_escalator">에스컬레이터</string>
@@ -1477,7 +1477,7 @@
     <string name="osm_tram_stop_named">트램 정류장: %1$s</string>
     <string name="osm_subway">지하철역</string>
     <string name="osm_subway_named">%1$s 지하철역</string>
-    <string name="osm_hampshire_gate">햄프셔 게이트</string>
+    <string name="osm_hampshire_gate">철사 울타리 문</string>
     <string name="osm_full_height_turnstile">전신 회전문</string>
     <string name="osm_boat_sharing">보트 셰어링</string>
     <string name="osm_help_point">비상 안내소</string>
@@ -1485,7 +1485,7 @@
     <string name="osm_spending_area">활동 구역</string>
     <string name="osm_bicycle_repair_station">자전거 수리소</string>
     <string name="osm_motorcycle_barrier">오토바이 차단기</string>
-    <string name="osm_kent_carriage_gap">켄트 캐리지 갭</string>
+    <string name="osm_kent_carriage_gap">마차 통로</string>
     <string name="osm_shared_space">공유 공간</string>
     <string name="osm_cliff">절벽</string>
     <string name="osm_training_area">군사 훈련장</string>

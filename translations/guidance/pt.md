@@ -176,3 +176,10 @@ Left for a speaker: `beacon_styles_drop` «Queda» (Microsoft's, "a fall"): «Go
 - `osm_music` «Loja de música» → «Loja de discos»
 - `osm_beacon` «Baliza» → «Baliza de navegação»
 - `osm_art` «Loja de arte» → «Loja de obras de arte»
+
+**2026-12-29 — obstacles, "via" phrases, distances and crossings, no speaker involved.** Medium findings of the review in `translations/review/2026-12-28-corrected-comments/`. In English, `osm_hampshire_gate` is now "Wire Fence Gate" and `osm_swing_gate` "Swing Barrier". All `unconfirmed`.
+- `osm_hampshire_gate` «Portão estilo Hampshire» → «Portão de arame».
+- `osm_swing_gate` «Portão de abrir» → «Cancela giratória».
+- `osm_cattle_grid` «Grade para gado» → «Grelha no chão para gado». «Grade para gado» sounds like a railing or fence for cattle, not a grid of bars in the ground that is uneven to walk on.
+- `osm_sump_buster` «Barreira para veículos rebaixados» → «Barreira para automóveis ligeiros». It says a barrier for lowered vehicles, but it stops all ordinary cars and lets only buses or lorries through.
+- `osm_stile` «Escada de passagem» → «Passagem na vedação». «Escada de passagem» sounds like an ordinary staircase, with nothing about getting over or through a fence.

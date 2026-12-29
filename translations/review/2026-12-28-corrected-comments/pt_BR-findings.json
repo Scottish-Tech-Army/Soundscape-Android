@@ -517,7 +517,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Portão de Abrir» describes an ordinary hinged gate; this is a bar that turns sideways, as in OpenStreetMap's «Cancela giratória».",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_horse_stile",
@@ -527,7 +527,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Sounds like a horse crossing, which the comment rules out, and doesn't warn of the low barrier to step over.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_hampshire_gate",
@@ -537,7 +537,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Estilo Hampshire» means nothing to a Brazilian listener; it is a wire gate, as OpenStreetMap's editor says.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_training_area",

@@ -197,7 +197,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Cửa xoay» is a revolving door; should match the corrected Turnstile.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "confect_name_to_no_access_gate_via",
@@ -207,7 +207,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«cấm vào qua cầu» runs together as 'no entry via the bridge'; putting what is passed first avoids it.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_transit",
@@ -257,7 +257,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Lưới chắn» sounds like a mesh fence, so a walker isn't told of bars over a pit in the road.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_mast",
@@ -447,7 +447,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Says 'hinged gate', an ordinary gate; it is a bar that turns sideways, the partner of Lift Gate «Thanh chắn nâng».",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_hampshire_gate",
@@ -457,7 +457,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "The English place name means nothing to a listener; it is a gate made of wire fence.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_platform",

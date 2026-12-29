@@ -196,3 +196,8 @@ Left for a speaker: `beacon_styles_drop` «Queda» (Microsoft's, "a fall"): «Go
 - `osm_music` «Loja de música» → «Loja de discos»
 - `osm_beacon` «Baliza» → «Baliza Náutica»
 - `osm_art` «Loja de arte e materiais artísticos» → «Loja de obras de arte»
+
+**2026-12-29 — obstacles, "via" phrases, distances and crossings, no speaker involved.** Medium findings of the review in `translations/review/2026-12-28-corrected-comments/`. In English, `osm_hampshire_gate` is now "Wire Fence Gate" and `osm_swing_gate` "Swing Barrier". All `unconfirmed`.
+- `osm_hampshire_gate` «Portão estilo Hampshire» → «Portão de arame».
+- `osm_swing_gate` «Portão de Abrir» → «Cancela Giratória».
+- `osm_horse_stile` «Passagem para Cavalos» → «Passagem com Barreira Baixa para Cavalos».

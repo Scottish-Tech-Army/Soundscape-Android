@@ -531,3 +531,7 @@ Not changed: the app's own place words stay in the nominative after «do» and �
 - `osm_retail` «Sklep detaliczny» → «Budynek handlowy»
 - `osm_music` «Sklep muzyczny» → «Sklep z płytami»
 - `osm_art` «Sklep artystyczny» → «Sklep z dziełami sztuki»
+
+**2026-12-29 — obstacles, "via" phrases, distances and crossings, no speaker involved.** Medium findings of the review in `translations/review/2026-12-28-corrected-comments/`. In English, `osm_hampshire_gate` is now "Wire Fence Gate" and `osm_swing_gate` "Swing Barrier". All `unconfirmed`.
+- `osm_hampshire_gate` «Bramka typu Hampshire» → «Bramka z drutu».
+- `osm_swing_gate` «Bramka skrzydłowa» → «Szlaban obrotowy».

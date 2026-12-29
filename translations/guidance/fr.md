@@ -501,3 +501,7 @@ Left for a person: `terms_of_use_message` lacks the English emphasis (asterisks)
 - `osm_music` «Magasin de musique» → «Disquaire»
 - `osm_beacon` «Balise» → «Balise maritime»
 - `osm_art` «Boutique d'art» → «Marchand d'art»
+
+**2026-12-29 — obstacles, "via" phrases, distances and crossings, no speaker involved.** Medium findings of the review in `translations/review/2026-12-28-corrected-comments/`. In English, `osm_hampshire_gate` is now "Wire Fence Gate" and `osm_swing_gate` "Swing Barrier". All `unconfirmed`.
+- `osm_hampshire_gate` «Portillon de type Hampshire» → «Portillon en fil de fer».
+- `osm_swing_gate` «Portail battant» → «Barrière pivotante».

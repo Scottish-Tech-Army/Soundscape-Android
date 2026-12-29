@@ -1299,7 +1299,7 @@ Tafadhali endelea kuripoti tatizo lolote, hata liwe dogo kiasi gani, kupitia “
     <string name="osm_water_point">Kituo cha Maji</string>
     <string name="osm_subway_entrance">Mlango wa Treni ya Chini ya Ardhi</string>
     <string name="osm_cave_entrance">Mlango wa Pango</string>
-    <string name="osm_swing_gate">Lango Linalofunguka</string>
+    <string name="osm_swing_gate">Kizuizi cha Kufunguka Pembeni</string>
     <string name="osm_stile">Ngazi ya Kuvukia Uzio</string>
     <string name="osm_car_sharing">Kushiriki Gari</string>
     <string name="osm_customer_service">Huduma kwa Wateja</string>
@@ -1313,7 +1313,7 @@ Tafadhali endelea kuripoti tatizo lolote, hata liwe dogo kiasi gani, kupitia “
     <string name="osm_tram_stop_named">Kituo cha Tramu: %1$s</string>
     <string name="osm_subway">Kituo cha Treni ya Chini ya Ardhi</string>
     <string name="osm_subway_named">Kituo cha Treni ya Chini ya Ardhi cha %1$s</string>
-    <string name="osm_hampshire_gate">Lango la Hampshire</string>
+    <string name="osm_hampshire_gate">Lango la Waya</string>
     <string name="osm_full_height_turnstile">Geti la Kuzungusha Urefu Kamili</string>
     <string name="osm_boat_sharing">Kushiriki Boti</string>
     <string name="osm_help_point">Kituo cha Msaada</string>

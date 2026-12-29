@@ -1253,7 +1253,7 @@ Bliv endelig ved med at rapportere eventuelle problemer, uanset hvor små de er,
     <string name="osm_castle">Slot</string>
     <string name="osm_aircraft">Fly</string>
     <string name="osm_digester">Rådnetank</string>
-    <string name="osm_sally_port">Udfaldsport</string>
+    <string name="osm_sally_port">Sikkerhedssluse</string>
     <string name="osm_aerodrome">Flyveplads</string>
     <string name="osm_shopping_mall">Indkøbscenter</string>
     <string name="osm_cinema">Biograf</string>
@@ -1283,7 +1283,7 @@ Bliv endelig ved med at rapportere eventuelle problemer, uanset hvor små de er,
     <string name="osm_water_point">Vandpost</string>
     <string name="osm_subway_entrance">Metroindgang</string>
     <string name="osm_cave_entrance">Huleindgang</string>
-    <string name="osm_swing_gate">Svingport</string>
+    <string name="osm_swing_gate">Svingbom</string>
     <string name="osm_stile">Trin over hegn</string>
     <string name="osm_car_sharing">Delebil</string>
     <string name="osm_customer_service">Kundeservice</string>
@@ -1293,7 +1293,7 @@ Bliv endelig ved med at rapportere eventuelle problemer, uanset hvor små de er,
     <string name="osm_bureau_de_change">Valutaveksling</string>
     <string name="osm_stairs">Trappe</string>
     <string name="osm_bicycle_rental">Cykeludlejning</string>
-    <string name="osm_hampshire_gate">Hampshire-låge</string>
+    <string name="osm_hampshire_gate">Trådlåge</string>
     <string name="osm_full_height_turnstile">Drejekors i fuld højde</string>
     <string name="osm_boat_sharing">Delebåd</string>
     <string name="osm_help_point">Hjælpepunkt</string>
@@ -1690,8 +1690,8 @@ Bliv endelig ved med at rapportere eventuelle problemer, uanset hvor små de er,
     <string name="menu_beacon_info">Oplysninger om lydfyr</string>
     <string name="markers_action_add_to_markers">Føj til mærker</string>
     <string name="callouts_no_beacon_active">Intet lydfyr aktivt</string>
-    <string name="directions_name_is_currently_street_address">%1$s er i øjeblikket %2$s. Adressen er %3$s.</string>
-    <string name="directions_name_is_currently">%1$s er i øjeblikket %2$s.</string>
+    <string name="directions_name_is_currently_street_address">%1$s er i øjeblikket i en afstand af %2$s. Adressen er %3$s.</string>
+    <string name="directions_name_is_currently">%1$s er i øjeblikket i en afstand af %2$s.</string>
     <string name="search_synonyms_pharmacy">apotek, apoteket</string>
     <string name="search_synonyms_cafe">café, cafe, kaffebar, kaffe</string>
     <string name="search_synonyms_restaurant">restaurant, spisested</string>

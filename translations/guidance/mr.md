@@ -160,3 +160,16 @@ Left for a speaker:
 - `osm_retail` «किरकोळ दुकान» → «दुकानांची इमारत»
 - `osm_music` «संगीत दुकान» → «संगीत सीडी दुकान»
 - `osm_art` «कला दुकान» → «कलाकृतींचे दुकान»
+
+**2026-12-29 — obstacles, "via" phrases, distances and crossings, no speaker involved.** Medium findings of the review in `translations/review/2026-12-28-corrected-comments/`. In English, `osm_hampshire_gate` is now "Wire Fence Gate" and `osm_swing_gate` "Swing Barrier". All `unconfirmed`.
+- `osm_hampshire_gate` «हॅम्पशायर गेट» → «तारेचे गेट».
+- `osm_kent_carriage_gap` «केंट कॅरेज गॅप» → «गाड्या रोखणारे खांब». The English name spelled in Marathi isn't understood; it is a row of posts that stops cars.
+- `osm_swing_gate` «झुलता दरवाजा» → «बाजूला फिरणारा अडथळा».
+- `osm_horse_stile` «अश्व फाटक» → «घोड्यांनी ओलांडण्याचा कमी उंचीचा अडथळा».
+- `osm_jersey_barrier` «जर्सी बॅरियर» → «रस्त्यावरील जड अडथळा». जर्सी is heard as the garment, and the name doesn't say that it is a heavy road barrier.
+- `osm_sump_buster` «सम्प बस्टर» → «गाड्या रोखणारा उंचवटा». The English name spelled in Marathi isn't understood; it is a block or ridge in the road that stops ordinary cars.
+- `directions_name_is_currently_street_address` «%1$s सध्या %2$s आहे. रस्त्याचा पत्ता %3$s आहे.» → «%1$s पर्यंतचे सध्याचे अंतर: %2$s. पत्ता %3$s आहे.». रस्त्याचा पत्ता means 'the address of the road', and '%1$s is 700 metres' doesn't say that it is a distance away.
+- `confect_name_to_via` «%3$s मार्गे %2$s कडे जाणारा %1$s» → «%1$s, %3$s मार्गे %2$s कडे». जाणारा is masculine but वाट (Path) is feminine, giving the ungrammatical «जाणारा वाट»; this form matches the dead-end strings (confect_name_to has the same fault).
+- `menu_manage_locale` «भाषा» → «भाषा आणि प्रदेश». 'Language' alone hides that the region and distance units are in this group.
+- `osm_kissing_gate` «किसिंग गेट» → «एकेक व्यक्तीसाठी गेट». The transliteration is heard as 'kissing', which the comment rules out, and doesn't tell what the gate does.
+- `directions_name_is_currently` «%1$s सध्या %2$s आहे.» → «%1$s पर्यंतचे सध्याचे अंतर: %2$s.».

@@ -227,7 +227,7 @@
     "severity": "medium",
     "category": "terminology",
     "reason": "'Helhöjdsvridspärr' is an invented compound that is hard to catch by ear; the usual term is 'rotationsgrind'.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_horse_stile",
@@ -237,7 +237,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Hästpassage' sounds like a crossing for horses, which the comment rules out, and hides that there is a low barrier to step over; no good short replacement known.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_range",
@@ -327,7 +327,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Hampshiregrind' means nothing to a Swedish listener; 'trådgrind' says that it is a gate made of wire.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_energy",
@@ -347,7 +347,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "With 'via' last it can be heard as 'access forbidden via steps'; the steps belong to the path, so 'via' should come before the gate.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_stile",

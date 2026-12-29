@@ -307,7 +307,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Portail battant is a full hinged gate; this is a bar or pole that turns sideways.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_hampshire_gate",
@@ -317,7 +317,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Type Hampshire means nothing to a listener; it is an unhookable piece of wire fence.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_bollard",
@@ -327,7 +327,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Borne is also a milestone, charging point or information terminal; bollard is the Quebec word for this obstacle.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_pitch_cycling",

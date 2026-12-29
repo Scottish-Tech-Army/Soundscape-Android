@@ -187,7 +187,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "The verb says \"it is going\"; the recorded decision is to use the -న్నారు form for what the user is doing.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "directions_crossing_railway_generic",
@@ -197,7 +197,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "The verb says \"it is going\", as if the railway or a train were moving; use the -న్నారు form for what the user is doing.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "directions_going_under_railway",
@@ -207,7 +207,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "The verb says \"it is going\"; the recorded decision is to use the -న్నారు form for what the user is doing.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "directions_going_under_railway_generic",
@@ -217,7 +217,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "The verb says \"it is going\", as if the railway or a train were moving; use the -న్నారు form for what the user is doing.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "stationary_on_way",
@@ -227,7 +227,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "No subject, so it can be heard as the traffic not moving; the comment says it is the user who is standing still.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "menu_manage_locale",
@@ -237,7 +237,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Transliterates the computing term \"locale\", which the comment says to avoid and most users won't know.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "directions_name_is_currently_street_address",
@@ -267,7 +267,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "మీదుగా literally says \"over the top of\", so with a tunnel it can be heard as going over it; ద్వారా means through or by way of.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "confect_name_via",
@@ -277,7 +277,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "మీదుగా literally says \"over the top of\", so with a tunnel it can be heard as going over it; ద్వారా means through or by way of.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "confect_name_to_dead_end_via",
@@ -287,7 +287,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "మీదుగా literally says \"over the top of\", so with a tunnel it can be heard as going over it; ద్వారా means through or by way of.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "confect_name_to_locked_gate_via",
@@ -297,7 +297,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "మీదుగా literally says \"over the top of\", so with a tunnel it can be heard as going over it; ద్వారా means through or by way of.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "confect_name_to_no_access_gate_via",
@@ -307,7 +307,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "మీదుగా literally says \"over the top of\", so with a tunnel it can be heard as going over it; ద్వారా means through or by way of.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_assembly_point",
@@ -637,7 +637,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "The bare loanword is not understood and పోర్ట్ is heard as a harbour; it is a secure entrance to a prison or fortress.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_kissing_gate",
@@ -647,7 +647,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "The transliteration is heard as \"kissing\", which the comment rules out; it is a gate that lets one person through at a time.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_hampshire_gate",
@@ -657,7 +657,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "The English place name tells a Telugu listener nothing; it is a piece of wire fence used as a gate.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_kent_carriage_gap",
@@ -667,7 +667,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "The bare transliteration is not understandable; it is a row of posts that stops cars, an obstacle worth naming clearly.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_jersey_barrier",
@@ -677,7 +677,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "జెర్సీ is heard as the garment, which the comment rules out; it is a heavy barrier that separates or blocks traffic.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_sump_buster",
@@ -687,7 +687,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "The bare transliteration is not understandable; it is a block in the road that stops ordinary cars.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_training_area",
@@ -717,7 +717,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Thorn barriers\" is heard as a thorn hedge or barbed wire; these are spikes in the road that damage tyres.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_neighbourhood",

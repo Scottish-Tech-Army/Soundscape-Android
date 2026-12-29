@@ -185,3 +185,10 @@ Held for a speaker, because the wording is Yurt Page's: `directions_traveling_*`
 - `osm_jeweller` «Ювелирный магазин» → «Ювелирная мастерская»
 - `osm_retail` «Розничный магазин» → «Торговое здание»
 - `osm_music` «Музыкальный магазин» → «Магазин музыкальных записей»
+
+**2026-12-29 — obstacles, "via" phrases, distances and crossings, no speaker involved.** Medium findings of the review in `translations/review/2026-12-28-corrected-comments/`. In English, `osm_hampshire_gate` is now "Wire Fence Gate" and `osm_swing_gate` "Swing Barrier". All `unconfirmed`.
+- `osm_hampshire_gate` «Хэмпширские ворота» → «Проволочные ворота».
+- `osm_swing_gate` «Распашные ворота» → «Поворотный шлагбаум».
+- `osm_horse_stile` «Проход для лошадей» → «Перелаз для лошадей».
+- `osm_sump_buster` «Барьер для низко расположенных автомобилей» → «Препятствие для легковых автомобилей». «Низко расположенных автомобилей» means cars located low down; the feature stops ordinary cars.
+- `osm_toll_booth` «Пункт оплаты» → «Пункт оплаты проезда». «Пункт оплаты» does not mention a road toll and is easily confused with the bill payment office («Пункт приёма платежей»).

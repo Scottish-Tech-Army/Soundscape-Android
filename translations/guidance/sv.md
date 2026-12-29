@@ -177,3 +177,10 @@ Left for a speaker: `osm_chemist` is «Apotek», the same as the pharmacy. The l
 - `osm_games` «Spelbutik» → «Brädspelsbutik»
 - `osm_retail` «Butik» → «Butiksbyggnad»
 - `osm_music` «Musikaffär» → «Skivaffär»
+
+**2026-12-29 — obstacles, "via" phrases, distances and crossings, no speaker involved.** Medium findings of the review in `translations/review/2026-12-28-corrected-comments/`. In English, `osm_hampshire_gate` is now "Wire Fence Gate" and `osm_swing_gate` "Swing Barrier". All `unconfirmed`.
+- `osm_hampshire_gate` «Hampshiregrind» → «Trådgrind».
+- `osm_horse_stile` «Hästpassage» → «Lågt hinder på ridväg».
+- `confect_name_to_no_access_gate_via` «%1$s till grind med tillträde förbjudet via %2$s» → «%1$s via %2$s till grind med tillträde förbjudet». With 'via' last it can be heard as 'access forbidden via steps'; the steps belong to the path, so 'via' should come before the gate.
+- `osm_full_height_turnstile` «Helhöjdsvridspärr» → «Rotationsgrind». 'Helhöjdsvridspärr' is an invented compound that is hard to catch by ear; the usual term is 'rotationsgrind'.
+- `osm_swing_gate` «Svänggrind» → «Svängbom».

@@ -187,3 +187,14 @@ Not changed: `directions_ahead_road…` is still a question on the sheet, but th
 - `osm_music` «संगीत की दुकान» → «म्यूज़िक सीडी की दुकान»
 - `osm_beacon` «नेविगेशन संकेत चिह्न» → «जहाज़ों के लिए संकेत दीप»
 - `osm_art` «कला की दुकान» → «कलाकृतियों की दुकान»
+
+**2026-12-29 — obstacles, "via" phrases, distances and crossings, no speaker involved.** Medium findings of the review in `translations/review/2026-12-28-corrected-comments/`. In English, `osm_hampshire_gate` is now "Wire Fence Gate" and `osm_swing_gate` "Swing Barrier". All `unconfirmed`.
+- `osm_hampshire_gate` «हैम्पशायर गेट» → «तार की बाड़ का गेट».
+- `osm_kent_carriage_gap` «केंट कैरिज गैप» → «घोड़ागाड़ी के लिए खंभों का अवरोध». A transliteration that is not understandable; it is a row of posts that lets carriages through and stops cars.
+- `osm_jersey_barrier` «जर्सी बैरियर» → «सड़क का भारी बैरियर». «जर्सी» is heard as the garment, which the comment rules out.
+- `osm_sally_port` «सैली पोर्ट» → «दोहरे दरवाज़े वाला सुरक्षा द्वार». A transliteration that means nothing in Hindi and can be heard as a port called Sally.
+- `osm_cattle_grid` «पशु अवरोधक» → «पशु रोधक जाली». Says only animal barrier, so the listener isn't told about the grid of bars underfoot.
+- `osm_sump_buster` «सम्प बस्टर» → «कार रोकने वाला सड़क अवरोध». A transliteration that is not understandable; it is a block in the road that stops ordinary cars.
+- `osm_kissing_gate` «किसिंग गेट» → «एक-एक व्यक्ति वाला गेट». A transliteration heard as a gate for kissing, which the comment rules out.
+- `osm_spikes` «स्पाइक्स» → «सड़क पर लगी कीलें». The bare loanword suggests spiked shoes or hair and doesn't mention the road.
+- `osm_swing_gate` «स्विंग गेट» → «बगल में घूमने वाला बैरियर».

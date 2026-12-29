@@ -144,3 +144,10 @@ Words made consistent: `menu_manage_callouts` is now «Quản lý thông báo â
 - `osm_jeweller` «Cửa hàng trang sức» → «Xưởng kim hoàn»
 - `osm_retail` «Cửa hàng bán lẻ» → «Tòa nhà cửa hàng»
 - `osm_art` «Cửa hàng nghệ thuật» → «Cửa hàng tác phẩm nghệ thuật»
+
+**2026-12-29 — obstacles, "via" phrases, distances and crossings, no speaker involved.** Medium findings of the review in `translations/review/2026-12-28-corrected-comments/`. In English, `osm_hampshire_gate` is now "Wire Fence Gate" and `osm_swing_gate` "Swing Barrier". All `unconfirmed`.
+- `osm_hampshire_gate` «Cổng Hampshire» → «Cổng rào dây thép».
+- `osm_swing_gate` «Cổng bản lề» → «Thanh chắn xoay ngang».
+- `osm_cattle_grid` «Lưới chắn gia súc» → «Rãnh song sắt chắn gia súc». «Lưới chắn» sounds like a mesh fence, so a walker isn't told of bars over a pit in the road.
+- `confect_name_to_no_access_gate_via` «%1$s đến cổng cấm vào qua %2$s» → «%1$s qua %2$s đến cổng cấm vào». «cấm vào qua cầu» runs together as 'no entry via the bridge'; putting what is passed first avoids it.
+- `osm_full_height_turnstile` «Cửa xoay toàn thân» → «Cổng xoay cao toàn thân». «Cửa xoay» is a revolving door; should match the corrected Turnstile.

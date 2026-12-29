@@ -1048,7 +1048,7 @@
     <string name="osm_castle">Дворац</string>
     <string name="osm_aircraft">Авион</string>
     <string name="osm_digester">Резервоар за ферментацију отпадног муља</string>
-    <string name="osm_sally_port">Излазна капија тврђаве</string>
+    <string name="osm_sally_port">Сигурносна капија</string>
     <string name="osm_aerodrome">Аеродром</string>
     <string name="osm_shopping_mall">Тржни центар</string>
     <string name="osm_cinema">Биоскоп</string>
@@ -1078,7 +1078,7 @@
     <string name="osm_water_point">Место за точење воде</string>
     <string name="osm_subway_entrance">Улаз у метро</string>
     <string name="osm_cave_entrance">Улаз у пећину</string>
-    <string name="osm_swing_gate">Капија на шарке</string>
+    <string name="osm_swing_gate">Окретна рампа</string>
     <string name="osm_stile">Прелаз преко ограде</string>
     <string name="osm_car_sharing">Дељење аутомобила</string>
     <string name="osm_customer_service">Кориснички сервис</string>
@@ -1092,7 +1092,7 @@
     <string name="osm_tram_stop_named">Трамвајско стајалиште: %1$s</string>
     <string name="osm_subway">Станица метроа</string>
     <string name="osm_subway_named">Станица метроа %1$s</string>
-    <string name="osm_hampshire_gate">Хемпшир капија</string>
+    <string name="osm_hampshire_gate">Жичана капија</string>
     <string name="osm_full_height_turnstile">Окретна баријера пуне висине</string>
     <string name="osm_boat_sharing">Дељење чамаца</string>
     <string name="osm_help_point">Тачка за помоћ</string>
@@ -1350,10 +1350,10 @@
     <string name="settings_debug_heading">Опције за отклањање грешака</string>
     <string name="settings_search_results_language">Језик претраге</string>
     <string name="settings_search_results_language_description">Можете дозволити онлајн претрази да користи локални језик резултата, или је приморати да враћа резултате на енглеском, француском или немачком.</string>
-    <string name="confect_name_to_via">%1$s до %2$s преко %3$s</string>
+    <string name="confect_name_to_via">%1$s до %2$s, успут %3$s</string>
     <string name="confect_name_to">%1$s до %2$s</string>
     <string name="confect_name_joins">%1$s што спаја %2$s и %3$s</string>
-    <string name="confect_name_via">%1$s преко %2$s</string>
+    <string name="confect_name_via">%1$s, успут %2$s</string>
     <string name="confect_name_pavement_next_to">Тротоар поред %1$s</string>
     <string name="confect_name_pavement">Тротоар</string>
     <string name="confect_name_dead_end">ћорсокака</string>
@@ -1706,8 +1706,8 @@
     <string name="menu_beacon_info">Информације о бакену</string>
     <string name="markers_action_add_to_markers">Додај у маркере</string>
     <string name="callouts_no_beacon_active">Нема активног бакена</string>
-    <string name="directions_name_is_currently_street_address">%1$s је тренутно %2$s. Адреса је %3$s.</string>
-    <string name="directions_name_is_currently">%1$s је тренутно %2$s.</string>
+    <string name="directions_name_is_currently_street_address">%1$s: тренутна удаљеност %2$s. Адреса је %3$s.</string>
+    <string name="directions_name_is_currently">%1$s: тренутна удаљеност %2$s.</string>
     <string name="search_synonyms_pharmacy">апотека, апотеке</string>
     <string name="search_synonyms_cafe">кафић, кафана, кафетерија</string>
     <string name="search_synonyms_restaurant">ресторан, кафана, гостионица</string>
@@ -1759,12 +1759,12 @@
     <string name="open_in_app_remember">Увек користи ову апликацију</string>
     <string name="open_in_app_change">Изабери другу апликацију</string>
     <string name="confect_name_to_dead_end">%1$s до ћорсокака</string>
-    <string name="confect_name_to_dead_end_via">%1$s до ћорсокака преко %2$s</string>
+    <string name="confect_name_to_dead_end_via">%1$s до ћорсокака, успут %2$s</string>
     <string name="confect_name_to_locked_gate">%1$s до закључане капије</string>
-    <string name="confect_name_to_locked_gate_via">%1$s до закључане капије преко %2$s</string>
+    <string name="confect_name_to_locked_gate_via">%1$s до закључане капије, успут %2$s</string>
     <string name="confect_name_locked_gate">Закључана капија</string>
     <string name="confect_name_to_no_access_gate">%1$s до капије са забраном пролаза</string>
-    <string name="confect_name_to_no_access_gate_via">%1$s до капије са забраном пролаза преко %2$s</string>
+    <string name="confect_name_to_no_access_gate_via">%1$s до капије са забраном пролаза, успут %2$s</string>
     <string name="confect_name_no_access_gate">Капија са забраном пролаза</string>
     <string name="relative_clock_hour_1">1 сат</string>
     <string name="relative_clock_hour_2">2 сата</string>

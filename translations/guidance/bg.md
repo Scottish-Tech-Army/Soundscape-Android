@@ -231,3 +231,11 @@ Words made consistent: «основно меню», «мултимедийни �
 - `osm_retail` «Магазин на дребно» → «Сграда с магазини»
 - `osm_music` «Магазин за музика» → «Магазин за музикални записи»
 - `osm_art` «Магазин за изкуство» → «Магазин за произведения на изкуството»
+
+**2026-12-29 — obstacles, "via" phrases, distances and crossings, no speaker involved.** Medium findings of the review in `translations/review/2026-12-28-corrected-comments/`. In English, `osm_hampshire_gate` is now "Wire Fence Gate" and `osm_swing_gate` "Swing Barrier". All `unconfirmed`.
+- `osm_hampshire_gate` «Хампширска порта» → «Телена порта».
+- `osm_bollard` «Болард» → «Антипаркинг колче». 'Болард' is a technical and nautical loanword many listeners won't know; people call these posts 'антипаркинг колчета'.
+- `osm_swing_gate` «Порта на панти» → «Въртяща се бариера».
+- `osm_horse_stile` «Прелаз за коне» → «Ниска преграда за коне».
+- `osm_jersey_barrier` «Джърси бариера» → «Пътна разделителна преграда». A half-translated name that says only 'Jersey barrier'; it doesn't tell a listener that it is a heavy traffic barrier.
+- `osm_sally_port` «Потерна» → «Охраняем вход». 'Потерна' is a fortification term few people know, and it doesn't fit a prison entrance.

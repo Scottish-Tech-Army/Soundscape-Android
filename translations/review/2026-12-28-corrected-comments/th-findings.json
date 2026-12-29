@@ -467,7 +467,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Current text is heard as a swing door; the feature is a bar that turns sideways to let vehicles through.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_hampshire_gate",
@@ -477,7 +477,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "The transliterated English county name tells a Thai listener nothing; it is a gate made of wire fence.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_range",

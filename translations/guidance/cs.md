@@ -161,3 +161,6 @@ Not changed: «do» with the app's own place words («do Poštovní schránka»)
 - `osm_retail` «Maloobchod» → «Budova s obchody»
 - `osm_music` «Hudebniny» → «Obchod s deskami a CD»
 - `osm_beacon` «Signální maják» → «Námořní signální maják»
+
+**2026-12-29 — obstacles, "via" phrases, distances and crossings, no speaker involved.** Medium findings of the review in `translations/review/2026-12-28-corrected-comments/`. In English, `osm_hampshire_gate` is now "Wire Fence Gate" and `osm_swing_gate` "Swing Barrier". All `unconfirmed`.
+- `osm_hampshire_gate` «Hampshirská branka» → «Drátěná branka».

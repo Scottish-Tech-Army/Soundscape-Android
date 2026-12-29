@@ -267,7 +267,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Schwenktor» is a gate; this is a bar that turns sideways.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_sally_port",
@@ -277,7 +277,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Ausfallpforte» is an obscure term for medieval fortresses only; the comment describes a controlled entrance with two sets of doors, also at prisons.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_hampshire_gate",
@@ -287,7 +287,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Hampshire-Gatter» means nothing to a German listener; it is a section of wire fence used as a gate.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_kent_carriage_gap",
@@ -297,7 +297,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Kent-Durchlass» means nothing to a German listener and does not say that it is a gap for carriages.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_folly",

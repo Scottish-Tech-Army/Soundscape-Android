@@ -247,7 +247,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Rusl» is litter; this is rubble or loose material that obstructs the way.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_lock_gate",
@@ -267,7 +267,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Gap» in Icelandic is a gaping mouth or void, so this word-for-word copy is not understood; the feature is a row of posts.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_horse_stile",
@@ -277,7 +277,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Sounds like a ladder or staircase for horses, not a low barrier that they step over; no sure replacement, so the current text is kept.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_bunker_silo",

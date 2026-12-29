@@ -87,7 +87,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Fără deplasare pe» can be heard as no travel or no traffic on the road; it should say that the user is standing still.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "confect_name_to_via",
@@ -97,7 +97,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«prin scări» and «prin pod» are not idiomatic («prin» means through the inside of); «cu» fits steps, tunnel and bridge unchanged.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "confect_name_via",
@@ -107,7 +107,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«prin scări» and «prin pod» are not idiomatic («prin» means through the inside of); «cu» fits steps, tunnel and bridge unchanged.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "confect_name_to_dead_end_via",
@@ -117,7 +117,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Same «prin scări» / «prin pod» fault as confect_name_via; change them together.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "confect_name_to_locked_gate_via",
@@ -127,7 +127,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Same «prin scări» / «prin pod» fault as confect_name_via; change them together.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "confect_name_to_no_access_gate_via",
@@ -137,7 +137,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Same «prin scări» / «prin pod» fault as confect_name_via; change them together.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_entrance_with_destination",
@@ -527,7 +527,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Hampshire» means nothing to a Romanian listener; the thing is a gate made of wire fence.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_general",

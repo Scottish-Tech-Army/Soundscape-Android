@@ -542,7 +542,7 @@
     <string name="osm_traffic_signals">Светофар</string>
     <string name="osm_hut">Колиба</string>
     <string name="osm_static_caravan">Стационарна каравана</string>
-    <string name="osm_bollard">Болард</string>
+    <string name="osm_bollard">Антипаркинг колче</string>
     <string name="osm_block">Бетонен блок</string>
     <string name="osm_waste_disposal">Пункт за отпадъци</string>
     <string name="osm_photo_booth">Фотокабина</string>
@@ -1113,7 +1113,7 @@
     <string name="osm_castle">Замък</string>
     <string name="osm_aircraft">Самолет</string>
     <string name="osm_digester">Метантанк</string>
-    <string name="osm_sally_port">Потерна</string>
+    <string name="osm_sally_port">Охраняем вход</string>
     <string name="osm_aerodrome">Аеродрум</string>
     <string name="osm_shopping_mall">Търговски център</string>
     <string name="osm_cinema">Кино</string>
@@ -1143,13 +1143,13 @@
     <string name="osm_water_point">Чешма</string>
     <string name="osm_subway_entrance">Вход на метростанция</string>
     <string name="osm_cave_entrance">Вход на пещера</string>
-    <string name="osm_swing_gate">Порта на панти</string>
+    <string name="osm_swing_gate">Въртяща се бариера</string>
     <string name="osm_stile">Прелаз през ограда</string>
     <string name="osm_car_sharing">Споделено ползване на автомобили</string>
     <string name="osm_customer_service">Обслужване на клиенти</string>
     <string name="osm_watering_place">Водопой</string>
     <string name="osm_platform">Перон</string>
-    <string name="osm_horse_stile">Прелаз за коне</string>
+    <string name="osm_horse_stile">Ниска преграда за коне</string>
     <string name="osm_bureau_de_change">Обменно бюро</string>
     <string name="osm_stairs">Стълби</string>
     <string name="osm_bicycle_rental">Велосипеди под наем</string>
@@ -1157,7 +1157,7 @@
     <string name="osm_tram_stop_named">Спирка на трамвай: %1$s</string>
     <string name="osm_subway">Метростанция</string>
     <string name="osm_subway_named">Метростанция %1$s</string>
-    <string name="osm_hampshire_gate">Хампширска порта</string>
+    <string name="osm_hampshire_gate">Телена порта</string>
     <string name="osm_full_height_turnstile">Турникет с пълна височина</string>
     <string name="osm_boat_sharing">Споделено ползване на лодки</string>
     <string name="osm_help_point">Пункт за помощ</string>
@@ -1170,7 +1170,7 @@
     <string name="osm_cliff">Урва</string>
     <string name="osm_training_area">Военен полигон</string>
     <string name="osm_log">Дънер</string>
-    <string name="osm_jersey_barrier">Джърси бариера</string>
+    <string name="osm_jersey_barrier">Пътна разделителна преграда</string>
     <string name="osm_construction_site">Строителна площадка</string>
     <string name="osm_ridge">Хребет</string>
     <string name="osm_nuclear_explosion_site">Място на ядрен взрив</string>

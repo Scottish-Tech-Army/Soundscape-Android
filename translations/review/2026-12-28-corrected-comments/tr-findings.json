@@ -347,7 +347,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Turnstile gate' names a different barrier and is easily confused with osm_turnstile 'Turnike'.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_swing_gate",
@@ -357,7 +357,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Hinged door' describes almost any door; this is a bar that turns sideways to let vehicles through.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_sally_port",
@@ -367,7 +367,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "It says 'castle exit gate', but it is a secure entrance that may also be at a prison.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_hampshire_gate",
@@ -377,7 +377,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "The English place name tells a Turkish listener nothing; it is a gate made from a piece of wire fence.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_cattle_grid",
@@ -387,7 +387,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Izgara' is also a grill, so it can be heard as an animal grill, and it doesn't say that the grid stops animals.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_shelter",
@@ -407,7 +407,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'X is currently 700 metres' doesn't say that this is how far away it is, as the comment asks.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "directions_name_is_currently_street_address",
@@ -417,7 +417,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Same fault as directions_name_is_currently: the distance isn't said to be a distance away.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "confect_name_via",
@@ -427,7 +427,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Üzerinden' also means 'over the top of', which the comment rules out, so 'Tünel üzerinden' puts the path above the tunnel.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "confect_name_to_via",
@@ -437,7 +437,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Üzerinden' also means 'over the top of', which the comment rules out, so 'Tünel üzerinden' puts the path above the tunnel.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "confect_name_to_dead_end_via",
@@ -447,7 +447,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Üzerinden' also means 'over the top of', which the comment rules out, so 'Tünel üzerinden' puts the path above the tunnel.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "confect_name_to_locked_gate_via",
@@ -457,7 +457,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Üzerinden' also means 'over the top of', which the comment rules out, so 'Tünel üzerinden' puts the path above the tunnel.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "confect_name_to_no_access_gate_via",
@@ -467,7 +467,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Üzerinden' also means 'over the top of', which the comment rules out, so 'Tünel üzerinden' puts the path above the tunnel.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_doityourself",

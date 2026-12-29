@@ -171,3 +171,13 @@ Words made consistent: main menu «トップメニュー» (its label), phone «
 - `osm_jeweller` «宝飾店» → «宝飾工房»
 - `osm_retail` «小売店» → «店舗ビル»
 - `osm_art` «アートショップ» → «美術品店»
+
+**2026-12-29 — obstacles, "via" phrases, distances and crossings, no speaker involved.** Medium findings of the review in `translations/review/2026-12-28-corrected-comments/`. In English, `osm_hampshire_gate` is now "Wire Fence Gate" and `osm_swing_gate` "Swing Barrier". All `unconfirmed`.
+- `osm_block` «ブロック» → «車止めブロック». On its own it is easily taken for tactile paving or a city block; the feature is a large block that stops vehicles.
+- `osm_hampshire_gate` «ハンプシャーゲート» → «ワイヤーゲート».
+- `osm_kent_carriage_gap` «ケント・キャリッジギャップ» → «車止め柱の列». A transliteration that listeners won't understand; the feature is a row of posts that stops cars.
+- `osm_sally_port` «サリーポート» → «保安ゲート». A bare loanword that listeners won't understand; the feature is a secure, controlled entrance.
+- `osm_sump_buster` «サンプバスター» → «一般車進入防止ブロック». A transliteration that listeners won't understand; the feature is a block in the road that stops ordinary cars.
+- `osm_kissing_gate` «キッシングゲート» → «家畜よけゲート». A transliteration that is heard as "kissing", which the comment rules out, and doesn't say what the gate is.
+- `osm_cycle_barrier` «歩行者自転車用柵» → «自転車止め». This is the term for railings that protect pedestrians and cyclists, not a barrier that restricts bicycles.
+- `osm_swing_gate` «スイングゲート» → «旋回式遮断機».

@@ -149,3 +149,9 @@ Left for a speaker: `directions_ahead_road` and the eight `directions_ahead_road
 - `osm_retail` «متجر تجزئة» → «مبنى متاجر»
 - `osm_music` «محل موسيقى» → «محل أسطوانات موسيقية»
 - `osm_art` «محل فنون» → «محل أعمال فنية»
+
+**2026-12-29 — obstacles, "via" phrases, distances and crossings, no speaker involved.** Medium findings of the review in `translations/review/2026-12-28-corrected-comments/`. In English, `osm_hampshire_gate` is now "Wire Fence Gate" and `osm_swing_gate` "Swing Barrier". All `unconfirmed`.
+- `osm_block` «كتلة» → «كتلة خرسانية». «كتلة» alone is just a mass or bloc, so it isn't recognised as a concrete block in the way.
+- `osm_hampshire_gate` «بوابة هامبشير» → «بوابة أسلاك».
+- `osm_kent_carriage_gap` «فجوة كنت للعربات» → «أعمدة لمنع مرور السيارات». «كنت» is read as the Arabic word for “I was”, so the phrase makes no sense; it is a row of posts that stops cars.
+- `osm_swing_gate` «بوابة متأرجحة» → «حاجز يُفتح جانبيًا».

@@ -1284,13 +1284,13 @@ Silakan terus laporkan masalah apa pun, sekecil apa pun itu, melalui “Hubungi 
     <string name="osm_water_point">Titik Air</string>
     <string name="osm_subway_entrance">Pintu Masuk Kereta Bawah Tanah</string>
     <string name="osm_cave_entrance">Pintu Masuk Gua</string>
-    <string name="osm_swing_gate">Gerbang Ayun</string>
+    <string name="osm_swing_gate">Palang Putar</string>
     <string name="osm_stile">Tangga Pagar</string>
     <string name="osm_car_sharing">Berbagi Mobil</string>
     <string name="osm_customer_service">Layanan Pelanggan</string>
     <string name="osm_watering_place">Tempat Minum Hewan</string>
     <string name="osm_platform">Peron</string>
-    <string name="osm_horse_stile">Tangga Pagar Kuda</string>
+    <string name="osm_horse_stile">Palang Rendah Jalur Kuda</string>
     <string name="osm_bureau_de_change">Tempat Penukaran Uang</string>
     <string name="osm_stairs">Tangga</string>
     <string name="osm_bicycle_rental">Penyewaan Sepeda</string>
@@ -1298,7 +1298,7 @@ Silakan terus laporkan masalah apa pun, sekecil apa pun itu, melalui “Hubungi 
     <string name="osm_tram_stop_named">Halte Trem: %1$s</string>
     <string name="osm_subway">Stasiun Kereta Bawah Tanah</string>
     <string name="osm_subway_named">Stasiun Kereta Bawah Tanah %1$s</string>
-    <string name="osm_hampshire_gate">Gerbang Hampshire</string>
+    <string name="osm_hampshire_gate">Gerbang Kawat</string>
     <string name="osm_full_height_turnstile">Pintu Putar Tinggi Penuh</string>
     <string name="osm_boat_sharing">Berbagi Perahu</string>
     <string name="osm_help_point">Titik Bantuan</string>
@@ -1306,7 +1306,7 @@ Silakan terus laporkan masalah apa pun, sekecil apa pun itu, melalui “Hubungi 
     <string name="osm_spending_area">Area Perbelanjaan</string>
     <string name="osm_bicycle_repair_station">Stasiun Perbaikan Sepeda</string>
     <string name="osm_motorcycle_barrier">Penghalang Sepeda Motor</string>
-    <string name="osm_kent_carriage_gap">Celah Kereta Kent</string>
+    <string name="osm_kent_carriage_gap">Celah Kereta Kuda</string>
     <string name="osm_shared_space">Ruang Bersama</string>
     <string name="osm_cliff">Tebing</string>
     <string name="osm_training_area">Area Latihan Militer</string>

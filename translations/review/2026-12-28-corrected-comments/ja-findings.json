@@ -167,7 +167,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "This is the term for railings that protect pedestrians and cyclists, not a barrier that restricts bicycles.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_information",
@@ -267,7 +267,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "On its own it is easily taken for tactile paving or a city block; the feature is a large block that stops vehicles.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_fireplace",
@@ -457,7 +457,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "A bare loanword that listeners won't understand; the feature is a secure, controlled entrance.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_kissing_gate",
@@ -467,7 +467,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "A transliteration that is heard as \"kissing\", which the comment rules out, and doesn't say what the gate is.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_hampshire_gate",
@@ -477,7 +477,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "A transliterated English place name that says nothing about a wire fence that opens as a gate.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_kent_carriage_gap",
@@ -487,7 +487,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "A transliteration that listeners won't understand; the feature is a row of posts that stops cars.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_sump_buster",
@@ -497,7 +497,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "A transliteration that listeners won't understand; the feature is a block in the road that stops ordinary cars.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_lock_gate",

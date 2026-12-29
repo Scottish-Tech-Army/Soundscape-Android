@@ -157,3 +157,7 @@ Also changed: `osm_running` «پیست دویدن» («مسیر» is the Routes 
 - `osm_retail` «فروشگاه خرده‌فروشی» → «ساختمان فروشگاهی»
 - `osm_music` «فروشگاه موسیقی» → «فروشگاه آلبوم موسیقی»
 - `osm_beacon` «چراغ نشانگر» → «چراغ راهنمای کشتی‌ها»
+
+**2026-12-29 — obstacles, "via" phrases, distances and crossings, no speaker involved.** Medium findings of the review in `translations/review/2026-12-28-corrected-comments/`. In English, `osm_hampshire_gate` is now "Wire Fence Gate" and `osm_swing_gate` "Swing Barrier". All `unconfirmed`.
+- `osm_swing_gate` «درب لولایی» → «راه‌بند چرخان».
+- `menu_manage_locale` «تنظیمات محلی» → «زبان و منطقه». 'Local settings' is the computing term the comment asks to avoid and doesn't tell the user that language is here.

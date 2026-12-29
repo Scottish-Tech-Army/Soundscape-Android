@@ -177,7 +177,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "रस्त्याचा पत्ता means 'the address of the road', and '%1$s is 700 metres' doesn't say that it is a distance away.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "directions_name_is_currently",
@@ -187,7 +187,7 @@
     "severity": "low",
     "category": "meaning",
     "reason": "'%1$s is currently 700 metres' doesn't say that it is a distance away; keep it the same as the version with an address.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "menu_manage_locale",
@@ -197,7 +197,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Language' alone hides that the region and distance units are in this group.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "confect_name_to_via",
@@ -207,7 +207,7 @@
     "severity": "medium",
     "category": "gender",
     "reason": "जाणारा is masculine but वाट (Path) is feminine, giving the ungrammatical «जाणारा वाट»; this form matches the dead-end strings (confect_name_to has the same fault).",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_entrance_named_with_destination",
@@ -467,7 +467,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Swinging door' is a door; this is a bar or pole across a road that turns sideways.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_horse_stile",
@@ -477,7 +477,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Horse gate' suggests something that opens; it is a low barrier that must be stepped over.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_kissing_gate",
@@ -487,7 +487,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "The transliteration is heard as 'kissing', which the comment rules out, and doesn't tell what the gate does.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_hampshire_gate",
@@ -497,7 +497,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "The English name spelled in Marathi isn't understood; it is a gate made of wire fence.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_kent_carriage_gap",
@@ -507,7 +507,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "The English name spelled in Marathi isn't understood; it is a row of posts that stops cars.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_sump_buster",
@@ -517,7 +517,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "The English name spelled in Marathi isn't understood; it is a block or ridge in the road that stops ordinary cars.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_jersey_barrier",
@@ -527,7 +527,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "जर्सी is heard as the garment, and the name doesn't say that it is a heavy road barrier.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_ridge",
