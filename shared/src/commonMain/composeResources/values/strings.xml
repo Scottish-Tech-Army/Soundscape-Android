@@ -1196,7 +1196,7 @@
     <!-- Title for settings page group of audio settings -->
     <string name="menu_manage_audio">Audio</string>
     <!-- Title of the group of settings for language, region and units of distance. Use everyday words such as "Language and region", not the computing term "locale". -->
-    <string name="menu_manage_locale">Locale</string>
+    <string name="menu_manage_locale">Language and region</string>
     <!-- Title for settings page group of accessibility settings -->
     <string name="menu_manage_accessibility">Accessibility</string>
     <!-- Title for settings page group of settings for the media controls -->
