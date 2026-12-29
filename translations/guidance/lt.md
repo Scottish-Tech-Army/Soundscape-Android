@@ -176,16 +176,16 @@ enough once the user has heard the beacon. LT-G6 handles the one clash.
 
 Also changed: `osm_pylon` «Elektros linijos atrama», `osm_block` «Betono blokas», `osm_religion` «Religinė vieta», `osm_monitoring_station` «Matavimo stotis», `osm_pitch_swimming` «Maudykla», `osm_swimming` «Baseinas».
 
-**2026-12-29 — English map names changed, translations waiting for Dave.** Nineteen misleading English names were changed, and the comment of `osm_beach_resort` corrected. A named translator wrote the Lithuanian from the old English, so nothing was changed. These no longer match the English, and show as stale (except `osm_beach_resort`, whose English text is the same): don't retranslate them without asking. The suggestions are AI, `unconfirmed`.
-- `osm_access_point` «Prieigos taškas»: suggested «Gelbėjimo taškas»
-- `osm_sun_protection` «Apsaugos nuo saulės priemonių parduotuvė»: suggested «Markizių ir žaliuzių dirbtuvė»
-- `osm_diving` «Nardymas»: suggested «Šuoliai į vandenį»
-- `osm_fireplace` «Ugniakuras»: suggested «Židinių parduotuvė»
-- `osm_rigger` «Takelažininkas»: suggested «Burlaivių takelažo meistras»
-- `osm_airfield` «Aerodromas»: suggested «Karinis aerodromas»
-- `osm_transit` «Viešojo transporto maršrutas»: suggested «Tramvajaus ar metro linija»
-- `osm_navigationaid` «Navigacijos ženklas»: suggested «Aeronavigacijos ženklas»
-- `osm_training_area` «Pratybų teritorija»: suggested «Karinis poligonas»
-- `osm_signal` «Signalinis įrenginys»: suggested «Geležinkelio signalas»
-- `osm_energy` «Energetikos įmonė»: suggested «Energetikos įrangos parduotuvė»
-- `osm_beach_resort` «Paplūdimio poilsiavietė»: suggested «Įrengtas paplūdimys»
+**2026-12-29 — map names whose English was misleading (Dave's decision), no speaker involved.** Nineteen English names were changed to say what the feature is, and the comment of `osm_beach_resort` was corrected: it is a managed bathing beach, not a holiday resort. A named translator had written these from the old English. The new wording is AI, `unconfirmed`.
+- `osm_access_point` «Prieigos taškas» → «Gelbėjimo taškas»
+- `osm_sun_protection` «Apsaugos nuo saulės priemonių parduotuvė» → «Markizių ir žaliuzių dirbtuvė»
+- `osm_diving` «Nardymas» → «Šuoliai į vandenį»
+- `osm_fireplace` «Ugniakuras» → «Židinių parduotuvė»
+- `osm_rigger` «Takelažininkas» → «Burlaivių takelažo meistras»
+- `osm_airfield` «Aerodromas» → «Karinis aerodromas»
+- `osm_transit` «Viešojo transporto maršrutas» → «Tramvajaus ar metro linija»
+- `osm_navigationaid` «Navigacijos ženklas» → «Aeronavigacijos ženklas»
+- `osm_training_area` «Pratybų teritorija» → «Karinis poligonas»
+- `osm_signal` «Signalinis įrenginys» → «Geležinkelio signalas»
+- `osm_energy` «Energetikos įmonė» → «Energetikos įrangos parduotuvė»
+- `osm_beach_resort` «Paplūdimio poilsiavietė» → «Įrengtas paplūdimys»
