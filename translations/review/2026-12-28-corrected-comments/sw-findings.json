@@ -127,7 +127,7 @@
     "severity": "medium",
     "category": "formatting",
     "reason": "The place and the entrance run together when spoken; both entrance words are 'mlango', so 'mlango mkuu wa X' is grammatical.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_entrance_named_with_destination",
@@ -137,7 +137,7 @@
     "severity": "medium",
     "category": "formatting",
     "reason": "The place and the entrance run together when spoken; 'mlango mkuu wa X kutoka Y' is the natural order.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_signal",
@@ -187,7 +187,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Tall post' could be any pole; this is a tower that carries power lines.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_cannon",
@@ -197,7 +197,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Mzinga' alone is also the everyday word for a beehive.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_fireplace",
@@ -217,7 +217,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Adds 'bread' (mikate), so it is confused with the bakery, which the comment keeps separate.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_camp_site",
@@ -227,7 +227,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Kambi' alone is any camp, such as a military or refugee camp; this is a place for tents and caravans.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_multi",
@@ -247,7 +247,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Uwanja wa Mbio' sounds like a running track; this is for cars, motorbikes or karts.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_toys",
@@ -257,7 +257,7 @@
     "severity": "medium",
     "category": "terminology",
     "reason": "'Children's games shop' is easily confused with osm_games; osm_toy_shop, with the same meaning, already uses the clear word for toys.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_games",
@@ -277,7 +277,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Mbunifu' alone is any designer or creative person; 'majengo' makes it an architect.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_upholsterer",
@@ -287,7 +287,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Furniture craftsman' sounds like a furniture maker; an upholsterer covers sofas and chairs.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_greenhouse",
@@ -297,7 +297,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Chafu' heard alone is the everyday word for 'dirty'.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_darts",
@@ -307,7 +307,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Game of arrows' sounds like archery; darts are 'vishale'.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_vacant",
@@ -327,7 +327,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "One sound away from osm_rescue_station 'Kituo cha Uokoaji'; this one is for lifeguards at a beach or pool.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_paragliding",
@@ -347,7 +347,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Vyakula vya asili' is usually heard as traditional foods; organic farming is 'kilimo hai'.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_food",
@@ -367,7 +367,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Ndege' heard alone also means a bird; this is an old aircraft on display.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_airfield",
@@ -417,7 +417,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Genge' alone is commonly heard as a gang or a small food stall, which hides a hazard.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_training_area",
@@ -437,7 +437,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Names the food, but the feature is a shop that sells it.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_key_cutter",

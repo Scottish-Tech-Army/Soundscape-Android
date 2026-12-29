@@ -177,7 +177,7 @@
     "severity": "medium",
     "category": "formatting",
     "reason": "The place and the entrance run together, and the opening ਤੋਂ sounds like a journey from the street to the place.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_entrance_with_destination",
@@ -187,7 +187,7 @@
     "severity": "medium",
     "category": "formatting",
     "reason": "The place and the entrance run together with no postposition or pause; the comment asks for a comma or reordering.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_path",
@@ -197,7 +197,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "ਰਸਤਾ is any way or route, so before a road name it sounds like the way to that road rather than a footpath; the only clash is osm_walking_path, which means the same and is not used.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_assembly_point",
@@ -207,7 +207,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "ਇਕੱਠ alone sounds like a social gathering or rally; nothing says that it is for emergencies.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_water",
@@ -217,7 +217,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "ਪਾਣੀ alone is heard as drinking water, while the comment says it is a place such as a lake or pond.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_access_point",
@@ -247,7 +247,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Says it is an antenna tower, but the comment says a mast may carry lights or other equipment and is not only for aerials.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_signal",
@@ -277,7 +277,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Sounds like a security surveillance centre, next to ਨਿਗਰਾਨੀ ਕੈਮਰਾ; it measures air, weather or water.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_substation",
@@ -287,7 +287,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Without the word for electricity it can be heard as a small station, which the comment rules out.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_tinsmith",
@@ -297,7 +297,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "A ਕਲੀਗਰ re-coats cooking pots with tin, a different trade from making things out of sheet tin.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_animal_boarding",
@@ -307,7 +307,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "ਪਸ਼ੂ means cattle and livestock, so this sounds like a cattle house, not a place that looks after pets.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_garages",
@@ -317,7 +317,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "ਗੈਰਾਜ alone commonly means a repair workshop, which the comment rules out; these are lock-ups for people's own cars.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_garage",
@@ -327,7 +327,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "ਗੈਰਾਜ alone commonly means a repair workshop, which the comment rules out; this is where a private car is kept.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_retail",
@@ -377,7 +377,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "ਮਿਸਤਰੀ is an individual mason, mechanic or carpenter, while the feature is a building company.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_bungalow",
@@ -387,7 +387,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "In Punjabi a ਬੰਗਲਾ is a large, grand house, not a single-storey one.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_public",
@@ -437,7 +437,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "ਚੜ੍ਹਾਈ is also an uphill slope, so a walker hears a steep area rather than a place for the sport of climbing.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_pitch_climbing",
@@ -447,7 +447,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "ਚੜ੍ਹਾਈ is also an uphill slope, so a walker hears a steep area rather than a place for the sport of climbing.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_vacant",
@@ -487,7 +487,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Sounds like a military bunker or a tower silo, both of which the comment rules out; naming the silage makes it clear.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_rigger",
@@ -507,7 +507,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "ਐਪਰਨ is known only as the kitchen garment, and ਜਹਾਜ਼ can also be a ship.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_hostel",
@@ -517,7 +517,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Identical to osm_dormitory, and ਹੋਸਟਲ alone means student housing; this is budget accommodation for travellers.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_weightlifting",
@@ -527,7 +527,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Sounds like a place where loads are lifted rather than a venue for the sport.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_pawnbroker",
@@ -537,7 +537,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "ਗਹਿਣੇ also means jewellery, so this is easily heard as a jewellery shop.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_model",
@@ -557,7 +557,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "ਨਾਈ is a traditional men's barber, while the feature is a hair salon for anyone; osm_hair_dresser already says ਹੇਅਰ ਸੈਲੂਨ.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_forestry",
@@ -607,7 +607,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "The bare loanword sounds like a round house, which the comment rules out; it is where locomotives are kept.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_shelter",
@@ -617,7 +617,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "ਆਸਰਾ means support or refuge and is used for homes for destitute people or animals, which the comment rules out.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_training_area",
@@ -647,7 +647,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "ਸੇਵਾ is mainly voluntary or religious service, so nothing suggests a motorway stop with fuel and food.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_dock",
@@ -657,7 +657,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "ਗੋਦੀ alone is the everyday word for a lap; naming ships makes the dock sense clear.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_kissing_gate",
@@ -697,7 +697,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Says only healthy food, without saying that it is a shop as the other shop names do.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_water_fountain",

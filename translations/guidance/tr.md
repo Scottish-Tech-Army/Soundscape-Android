@@ -244,3 +244,17 @@ Not changed: «5. Kavşak» is still a question on the sheet, but the blind read
 
 **2026-12-29 — two more vague English map names, no speaker involved.** `osm_nuclear_explosion_site` is now "Nuclear Test Site" (a weapon was tested there, it is not an accident) and `osm_apartments` "Apartment Building" (one building, not flats to rent). All `unconfirmed`.
 - `osm_nuclear_explosion_site` «Nükleer Patlama Alanı» → «Nükleer Deneme Alanı»
+
+**2026-12-29 — the medium findings of the review against the corrected comments, no speaker involved.** Each was judged a second time by AI, and these held up. All `unconfirmed`.
+- `osm_adult_gaming_centre` «Yetişkin Oyun Merkezi» → «Kumar Makineleri Salonu»
+- `osm_marketplace` «Çarşı» → «Pazar Yeri»
+- `osm_waste_disposal` «Atık Bertarafı» → «Çöp Konteyneri»
+- `osm_fishing` «Balıkçılık» → «Balık Tutma Yeri»
+- `osm_cycling` «Bisiklet» → «Bisiklet Sporu»
+- `osm_bowls` «Çim Topu» → «Çim Bovlingi»
+- `osm_model` «Model Dükkanı» → «Maket Dükkanı»
+- `osm_trophy` «Kupa Dükkanı» → «Kupa ve Madalya Dükkanı»
+- `osm_tax` «Vergi Danışmanlık Bürosu» → «Vergi Bürosu»
+
+Left for a speaker:
+- `osm_shelter` «Barınak»: It can be heard as an animal shelter, but no replacement is certain and tr.md records this as a question for a speaker.

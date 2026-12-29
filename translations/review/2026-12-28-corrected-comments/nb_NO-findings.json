@@ -167,7 +167,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Sounds like a surveillance post; a station measuring air, weather or water is a målestasjon.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_handicraft",
@@ -197,7 +197,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Lys means both light and candle, so this sounds like a lighting shop (osm_lamps).",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_forestry",

@@ -147,7 +147,7 @@
     "severity": "medium",
     "category": "formatting",
     "reason": "The place and the entrance run together when spoken («Supermarket intrare principală»); the comment asks for a comma or reordering.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_entrance_named_with_destination",
@@ -157,7 +157,7 @@
     "severity": "medium",
     "category": "formatting",
     "reason": "The place and the entrance run together when spoken; the comment asks for a comma or reordering.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_covered_pavilion",
@@ -197,7 +197,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Rampă» suggests a sloping ramp, which the comment rules out; the Romanian word for a slip road is «bretea».",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_water",
@@ -207,7 +207,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Apă» heard alone can be taken for water to drink; the comment says it is a place, a body of water.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_access_point",
@@ -237,7 +237,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Pilon» is commonly a bridge pier or tower, which the comment rules out; this carries power lines.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_bird_hide",
@@ -247,7 +247,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Observator de păsări» is heard as a birdwatcher, a person, not a hut for watching birds.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_wildlife_hide",
@@ -257,7 +257,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Observator de animale» is heard as a person who watches animals, not a hut for watching them.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_signal",
@@ -277,7 +277,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Cuptor» alone is a kitchen oven, which the comment rules out; this fires pottery, bricks or lime.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_navigationaid",
@@ -317,7 +317,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Tinichigerie» is usually heard as a car bodywork shop; this makes tinware and metal household items.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_handicraft",
@@ -347,7 +347,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Salon de jocuri» is easily heard as a gambling hall, which the comment rules out.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_toboggan",
@@ -357,7 +357,7 @@
     "severity": "medium",
     "category": "terminology",
     "reason": "Misspelt: the word is «săniuș», so speech says a word that does not exist.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_confectionery",
@@ -367,7 +367,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Cofetărie» is a cake shop, often with tables; this shop sells sweets and chocolate.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_educational_institution",
@@ -437,7 +437,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Buncăr» suggests a military bunker, which the comment rules out; «siloz orizontal» is the open-topped farm type.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_lifeguard_base",
@@ -447,7 +447,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Post de salvare» can be heard as an ambulance post («Salvare» is the ambulance); naming the lifeguards makes it clear.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_lifeguard_place",
@@ -457,7 +457,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Post de salvare» can be heard as an ambulance post; keep it the same as osm_lifeguard_base.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_rescue_station",
@@ -467,7 +467,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Stație de salvare» is the everyday name for an ambulance station, which is osm_ambulance_station.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_skating",
@@ -477,7 +477,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Patinoar» is normally an ice rink, but the comment says it may be for roller skating.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_forestry",
@@ -507,7 +507,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "In Romania a «colegiu» is usually a high school; the comment describes students who have already left school.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_shrine",
@@ -517,7 +517,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Altar» is the altar inside a church; this is a building that is a sacred place.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_hampshire_gate",

@@ -515,3 +515,18 @@ Left for a speaker: `street_description_until` «a 50 metros hasta …»; would 
 **2026-12-29 — two more vague English map names, no speaker involved.** `osm_nuclear_explosion_site` is now "Nuclear Test Site" (a weapon was tested there, it is not an accident) and `osm_apartments` "Apartment Building" (one building, not flats to rent). All `unconfirmed`.
 - `osm_nuclear_explosion_site` «Sitio de explosión nuclear» → «Sitio de pruebas nucleares»
 - `osm_apartments` «Apartamentos» → «Edificio de apartamentos»
+
+**2026-12-29 — the medium findings of the review against the corrected comments, no speaker involved.** Each was judged a second time by AI, and these held up. All `unconfirmed`.
+- `osm_construction` «Construcción» → «Obra en construcción»
+- `osm_metal_construction` «Construcción metálica» → «Taller de carpintería metálica»
+- `osm_baby_hatch` «Ventana segura para bebés» → «Buzón para bebés»
+- `osm_amusement_arcade` «Sala de juegos» → «Sala de videojuegos»
+- `osm_gambling` «Local de apuestas» → «Local de juegos de azar»
+- `osm_orienteering` «Orientación» → «Carreras de orientación»
+- `osm_stonemason` «Cantero» → «Taller de cantería»
+- `osm_chocolate` «Chocolatería» → «Tienda de chocolates»
+- `osm_shelter` «Refugio» → «Refugio contra la lluvia»
+
+Left for a speaker:
+- `osm_water_fountain`: would «Fuente de agua potable» be clearer than Microsoft's «Fuente de agua», which can be an ornamental fountain?
+- `osm_bench`: is Microsoft's «Banco» clear enough, given that it is also a bank? The alternative is «Banco para sentarse».

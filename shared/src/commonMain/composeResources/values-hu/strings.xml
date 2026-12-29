@@ -102,7 +102,7 @@
     <string name="osm_multi">Többfunkciós sportlétesítmény</string>
     <string name="osm_ice_hockey">Jégkorong</string>
     <string name="osm_hapkido">Hapkido</string>
-    <string name="osm_croquet">Krokett</string>
+    <string name="osm_croquet">Krokettpálya</string>
     <string name="osm_cricket">Krikett</string>
     <string name="osm_cockfighting">Kakasviadal</string>
     <string name="osm_boxing">Ökölvívás</string>
@@ -203,7 +203,7 @@
     <string name="osm_brothel">Bordélyház</string>
     <string name="osm_veterinary">Állatorvosi rendelő</string>
     <string name="osm_social_facility">Szociális intézmény</string>
-    <string name="osm_clinic">Klinika</string>
+    <string name="osm_clinic">Rendelőintézet</string>
     <string name="osm_charging_station">Töltőállomás</string>
     <string name="osm_kindergarten">Óvoda</string>
     <string name="osm_ice_cream">Fagyizó</string>
@@ -225,7 +225,7 @@
     <string name="osm_paddle_tennis">Padel tenisz</string>
     <string name="osm_hockey">Hoki</string>
     <string name="osm_fencing">Vívás</string>
-    <string name="osm_bowls">Bowls</string>
+    <string name="osm_bowls">Gyepbowling</string>
     <string name="osm_badminton">Tollaslabda</string>
     <string name="osm_archery">Íjászat</string>
     <string name="osm_american_football">Amerikai futball</string>
@@ -282,7 +282,7 @@
     <string name="osm_cheese">Sajtbolt</string>
     <string name="osm_bakery">Pékség</string>
     <string name="osm_telecommunication">Távközlési bolt</string>
-    <string name="osm_tax">Adótanácsadó iroda</string>
+    <string name="osm_tax">Adóügyi iroda</string>
     <string name="osm_real_estate_agent">Ingatlanügynök</string>
     <string name="osm_notary">Közjegyző</string>
     <string name="osm_ngo">Civil szervezet irodája</string>
@@ -301,7 +301,7 @@
     <string name="osm_saddler">Nyerges</string>
     <string name="osm_plumber">Vízvezeték-szerelő</string>
     <string name="osm_plasterer">Vakoló</string>
-    <string name="osm_painter">Festő</string>
+    <string name="osm_painter">Szobafestő</string>
     <string name="osm_jeweller">Ékszerészműhely</string>
     <string name="osm_floorer">Padlóburkoló</string>
     <string name="osm_distillery">Szeszfőzde</string>
@@ -343,7 +343,7 @@
     <string name="osm_9pin">Kilencbábus tekepálya</string>
     <string name="osm_vacant">Üres üzlethelyiség</string>
     <string name="osm_lottery">Lottózó</string>
-    <string name="osm_trophy">Trófeabolt</string>
+    <string name="osm_trophy">Kupa- és érembolt</string>
     <string name="osm_music">Lemezbolt</string>
     <string name="osm_games">Társasjátékbolt</string>
     <string name="osm_tyres">Gumiszerviz</string>
@@ -371,7 +371,7 @@
     <string name="osm_realtor">Ingatlanügynök</string>
     <string name="osm_company">Vállalat</string>
     <string name="osm_accountant">Könyvelő</string>
-    <string name="osm_bunker_silo">Takarmánysiló</string>
+    <string name="osm_bunker_silo">Falközi siló</string>
     <string name="osm_hackerspace">Hackerspace</string>
     <string name="osm_lifeguard_base">Vízimentő állomás</string>
     <string name="osm_roofer">Tetőfedő</string>
@@ -571,7 +571,7 @@
     <string name="osm_gasometer">Gáztároló</string>
     <string name="osm_water_park">Vízipark</string>
     <string name="osm_bandstand">Zenepavilon</string>
-    <string name="osm_wreck">Roncs</string>
+    <string name="osm_wreck">Hajóroncs</string>
     <string name="osm_pillory">Pellengér</string>
     <string name="osm_monastery">Kolostor</string>
     <string name="osm_locomotive">Mozdony</string>
@@ -605,7 +605,7 @@
     <string name="osm_ice_rink">Jégpálya</string>
     <string name="osm_manor">Kúria</string>
     <string name="osm_city_gate">Városkapu</string>
-    <string name="osm_castle">Vár</string>
+    <string name="osm_castle">Vár vagy kastély</string>
     <string name="osm_aircraft">Repülőgép</string>
     <string name="osm_digester">Szennyvíz-rothasztó</string>
     <string name="osm_sally_port">Kitörőkapu</string>
@@ -675,7 +675,7 @@
     <string name="osm_debris">Törmelék</string>
     <string name="osm_road_works">Útmunkálatok</string>
     <string name="osm_lock_gate">Zsilipkapu</string>
-    <string name="osm_sinkhole">Víznyelő</string>
+    <string name="osm_sinkhole">Talajbeszakadás</string>
     <string name="osm_range">Katonai lőtér</string>
     <string name="osm_ambulance_station">Mentőállomás</string>
     <string name="osm_spikes">Tüskés útakadály</string>
@@ -1493,7 +1493,7 @@ Kérjük, továbbra is jelezze nekünk a felmerülő problémákat, bármilyen k
     <string name="osm_pitch_free_flying">Siklóernyőzőhely</string>
     <string name="osm_picnic_area">Piknikező terület</string>
     <string name="osm_main_entrance">főbejárat</string>
-    <string name="osm_entrance_named_with_destination">%1$s, %2$s, innen: %3$s</string>
+    <string name="osm_entrance_named_with_destination">%1$s, %2$s a(z) %3$s felől</string>
     <string name="osm_entrance_with_destination">%1$s, %2$s</string>
     <string name="osm_tag_ferry_terminal">Kompkikötő</string>
     <string name="osm_tag_ferry_terminal_named">%1$s kompkikötő</string>
@@ -1561,7 +1561,7 @@ Kérjük, továbbra is jelezze nekünk a felmerülő problémákat, bármilyen k
     <string name="osm_guide">Idegenvezetői iroda</string>
     <string name="osm_water">Vízfelület</string>
     <string name="osm_fire_hose">Tűzoltótömlő</string>
-    <string name="osm_fire_flapper">Tűzcsapó</string>
+    <string name="osm_fire_flapper">Szikracsapó</string>
     <string name="osm_information_point">Információs pont</string>
     <string name="osm_wetland">Vizes élőhely</string>
     <string name="osm_mud">Sár</string>
@@ -1569,10 +1569,10 @@ Kérjük, továbbra is jelezze nekünk a felmerülő problémákat, bármilyen k
     <string name="osm_life_ring">Mentőgyűrű</string>
     <string name="osm_generic_info">Általános információ</string>
     <string name="osm_turntable">Vasúti fordítókorong</string>
-    <string name="osm_survey_point">Felmérési pont</string>
+    <string name="osm_survey_point">Földmérési pont</string>
     <string name="osm_snow_net">Hóvédő háló</string>
     <string name="osm_silo">Siló</string>
-    <string name="osm_mast">Antennaárboc</string>
+    <string name="osm_mast">Magas oszlop</string>
     <string name="osm_bird_hide">Madárles</string>
     <string name="osm_transformer_tower">Transzformátorállomás</string>
     <string name="callouts_audio_beacon_distance">Az irányjelző hang jelenleg %1$s távolságra van</string>

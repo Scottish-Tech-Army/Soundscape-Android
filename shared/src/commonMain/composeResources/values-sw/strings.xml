@@ -19,11 +19,11 @@
     <string name="osm_gallows">Mti wa Kunyongea</string>
     <string name="osm_speed_camera">Kamera ya Mwendo</string>
     <string name="osm_siren">King'ora</string>
-    <string name="osm_pylon">Nguzo Ndefu</string>
+    <string name="osm_pylon">Mnara wa Nyaya za Umeme</string>
     <string name="osm_mineshaft">Shimo la Mgodi</string>
     <string name="osm_flagpole">Mlingoti wa Bendera</string>
     <string name="osm_optical_telegraph">Telegrafu ya Kuona</string>
-    <string name="osm_cannon">Mzinga</string>
+    <string name="osm_cannon">Mzinga wa Kivita</string>
     <string name="osm_boundary_stone">Jiwe la Mpaka</string>
     <string name="osm_shed">Banda</string>
     <string name="osm_traffic_cones">Koni za Trafiki</string>
@@ -56,7 +56,7 @@
     <string name="osm_massage">Masaji</string>
     <string name="osm_herbalist">Duka la Dawa za Miti Shamba</string>
     <string name="osm_bag">Duka la Mikoba</string>
-    <string name="osm_pastry">Duka la Keki na Mikate</string>
+    <string name="osm_pastry">Duka la Keki</string>
     <string name="osm_deli">Duka la Vyakula Tayari</string>
     <string name="osm_beverages">Duka la Vinywaji</string>
     <string name="osm_alcohol">Duka la Pombe</string>
@@ -96,7 +96,7 @@
     <string name="osm_garages">Vibanda vya Kuegesha Magari</string>
     <string name="osm_retail">Jengo la Maduka</string>
     <string name="osm_hotel">Hoteli</string>
-    <string name="osm_camp_site">Kambi</string>
+    <string name="osm_camp_site">Eneo la Kupiga Kambi</string>
     <string name="osm_rugby_league">Raga ya Ligi</string>
     <string name="osm_roller_skating">Kuteleza kwa Magurudumu</string>
     <string name="osm_multi">Uwanja wa Michezo Mbalimbali</string>
@@ -108,7 +108,7 @@
     <string name="osm_boxing">Ndondi</string>
     <string name="osm_bmx">BMX</string>
     <string name="osm_billiards">Biliadi</string>
-    <string name="osm_toys">Duka la Michezo ya Watoto</string>
+    <string name="osm_toys">Duka la Vitu vya Kuchezea</string>
     <string name="osm_pyrotechnics">Duka la Fataki</string>
     <string name="osm_laundry">Dobi</string>
     <string name="osm_funeral_directors">Nyumba ya Mazishi</string>
@@ -168,14 +168,14 @@
     <string name="osm_quango">Shirika la Umma</string>
     <string name="osm_political_party">Chama cha Siasa</string>
     <string name="osm_association">Chama</string>
-    <string name="osm_architect">Ofisi ya Mbunifu</string>
+    <string name="osm_architect">Ofisi ya Mbunifu Majengo</string>
     <string name="osm_advertising_agency">Wakala wa Matangazo</string>
     <string name="osm_summer_camp">Kambi ya Likizo</string>
     <string name="osm_dance">Studio ya Dansi</string>
     <string name="osm_amusement_arcade">Sehemu ya Michezo ya Kielektroniki</string>
     <string name="osm_adult_gaming_centre">Ukumbi wa Kamari</string>
     <string name="osm_window_construction">Utengenezaji wa Madirisha</string>
-    <string name="osm_upholsterer">Fundi wa Samani</string>
+    <string name="osm_upholsterer">Fundi wa Makochi</string>
     <string name="osm_shoemaker">Fundi Viatu</string>
     <string name="osm_sawmill">Kiwanda cha Mbao</string>
     <string name="osm_pottery">Studio ya Ufinyanzi</string>
@@ -189,7 +189,7 @@
     <string name="osm_brewery">Kiwanda cha Bia</string>
     <string name="osm_blacksmith">Mhunzi</string>
     <string name="osm_basket_maker">Mfumaji wa Vikapu</string>
-    <string name="osm_greenhouse">Chafu</string>
+    <string name="osm_greenhouse">Kitalu Nyumba</string>
     <string name="osm_farm_auxiliary">Jengo la Shambani</string>
     <string name="osm_civic">Jengo la Kiraia</string>
     <string name="osm_bungalow">Bungalo</string>
@@ -335,7 +335,7 @@
     <string name="osm_golf">Gofu</string>
     <string name="osm_gaelic_games">Michezo ya Kigaeli</string>
     <string name="osm_diving">Mahali pa Kurukia Majini</string>
-    <string name="osm_darts">Mchezo wa Mishale</string>
+    <string name="osm_darts">Mchezo wa Vishale</string>
     <string name="osm_climbing_adventure">Bustani ya Michezo ya Kamba</string>
     <string name="osm_basketball">Mpira wa Kikapu</string>
     <string name="osm_bandy">Mchezo wa Bandy</string>
@@ -373,7 +373,7 @@
     <string name="osm_accountant">Mhasibu</string>
     <string name="osm_bunker_silo">Silo ya Kuhifadhi Malisho</string>
     <string name="osm_hackerspace">Nafasi ya Ushirika wa Kiteknolojia</string>
-    <string name="osm_lifeguard_base">Kituo cha Waokoaji</string>
+    <string name="osm_lifeguard_base">Kituo cha Waokoaji wa Majini</string>
     <string name="osm_roofer">Fundi wa Paa</string>
     <string name="osm_rigger">Fundi wa Kamba za Mashua za Tanga</string>
     <string name="osm_parquet_layer">Fundi wa Kuweka Sakafu ya Mbao</string>
@@ -439,7 +439,7 @@
     <string name="osm_leather">Duka la Bidhaa za Ngozi</string>
     <string name="osm_general">Duka la Bidhaa Mchanganyiko</string>
     <string name="osm_seafood">Duka la Samaki na Dagaa</string>
-    <string name="osm_organic">Duka la Vyakula vya Asili</string>
+    <string name="osm_organic">Duka la Vyakula vya Kilimo Hai</string>
     <string name="osm_greengrocer">Duka la Mboga na Matunda</string>
     <string name="osm_chocolate">Duka la Chokoleti</string>
     <string name="osm_brewing_supplies">Duka la Vifaa vya Kutengeneza Pombe</string>
@@ -1165,8 +1165,8 @@ Tafadhali endelea kuripoti tatizo lolote, hata liwe dogo kiasi gani, kupitia “
     <string name="osm_pitch_free_flying">Eneo la Paragliding</string>
     <string name="osm_picnic_area">Eneo la Piknik</string>
     <string name="osm_main_entrance">mlango mkuu</string>
-    <string name="osm_entrance_named_with_destination">%1$s %2$s kutoka %3$s</string>
-    <string name="osm_entrance_with_destination">%1$s %2$s</string>
+    <string name="osm_entrance_named_with_destination">%2$s wa %1$s kutoka %3$s</string>
+    <string name="osm_entrance_with_destination">%2$s wa %1$s</string>
     <string name="osm_tag_ferry_terminal">Kituo cha Feri</string>
     <string name="osm_tag_ferry_terminal_named">Kituo cha Feri cha %1$s</string>
     <string name="osm_crossing">Kivuko cha Waenda kwa Miguu</string>
@@ -1184,7 +1184,7 @@ Tafadhali endelea kuripoti tatizo lolote, hata liwe dogo kiasi gani, kupitia “
     <string name="osm_motorway">Barabara Kuu ya Mwendokasi</string>
     <string name="osm_trunk">Barabara Kuu</string>
     <string name="osm_path">Kijia</string>
-    <string name="osm_raceway">Uwanja wa Mbio</string>
+    <string name="osm_raceway">Uwanja wa Mbio za Magari</string>
     <string name="osm_busway">Barabara Maalum ya Basi</string>
     <string name="osm_bus_guideway">Njia Elekezi ya Basi</string>
     <string name="osm_ferry">Njia ya Feri</string>
@@ -1267,7 +1267,7 @@ Tafadhali endelea kuripoti tatizo lolote, hata liwe dogo kiasi gani, kupitia “
     <string name="osm_manor">Jumba la Kifahari</string>
     <string name="osm_city_gate">Lango la Mji</string>
     <string name="osm_castle">Kasri</string>
-    <string name="osm_aircraft">Ndege</string>
+    <string name="osm_aircraft">Ndege ya Kihistoria</string>
     <string name="osm_digester">Tangi la Uchakataji Maji Taka</string>
     <string name="osm_sally_port">Lango la Ulinzi lenye Milango Miwili</string>
     <string name="osm_aerodrome">Uwanja Mdogo wa Ndege</string>
@@ -1323,7 +1323,7 @@ Tafadhali endelea kuripoti tatizo lolote, hata liwe dogo kiasi gani, kupitia “
     <string name="osm_motorcycle_barrier">Kizuizi cha Pikipiki</string>
     <string name="osm_kent_carriage_gap">Nguzo za Kupitisha Magari ya Farasi</string>
     <string name="osm_shared_space">Eneo la Pamoja</string>
-    <string name="osm_cliff">Genge</string>
+    <string name="osm_cliff">Genge la Mwamba</string>
     <string name="osm_training_area">Eneo la Mafunzo ya Kijeshi</string>
     <string name="osm_log">Gogo</string>
     <string name="osm_jersey_barrier">Kizuizi cha Zege</string>
@@ -1357,7 +1357,7 @@ Tafadhali endelea kuripoti tatizo lolote, hata liwe dogo kiasi gani, kupitia “
     <string name="osm_wood">Msitu</string>
     <string name="osm_pavillion">Banda la Michezo</string>
     <string name="osm_sport">Michezo</string>
-    <string name="osm_health_food">Chakula cha Afya</string>
+    <string name="osm_health_food">Duka la Vyakula vya Afya</string>
     <string name="osm_events_venue">Ukumbi wa Matukio</string>
     <string name="tour_welcome">Karibu kwenye mafunzo elekezi. Mafunzo haya yatakuongoza kupitia vipengele muhimu vya programu. Unaweza kusitisha mafunzo wakati wowote kwa kugusa Ghairi Mafunzo Elekezi kwenye Menyu Kuu. Tuanze na Sehemu za Karibu. Hukuwezesha kupata sehemu za kuvutia karibu nawe. Kitufe cha Sehemu za Karibu kiko kwenye skrini ya mwanzo, chini kidogo ya Sehemu ya Utafutaji. Gusa sasa ujaribu.</string>
     <string name="tour_select_place">Sehemu za Karibu hupanga sehemu za kuvutia kulingana na aina. Pitia sehemu zilizo kwenye orodha kisha uchague moja.</string>

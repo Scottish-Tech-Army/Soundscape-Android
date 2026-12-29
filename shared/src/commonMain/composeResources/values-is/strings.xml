@@ -334,7 +334,7 @@
     <string name="osm_covered_pavilion">Yfirbyggt svæði</string>
     <string name="osm_convenience_store">Hverfisbúð</string>
     <string name="osm_building_entrance">Inngangur byggingarinnar</string>
-    <string name="osm_assembly_point">Samkomusvæði</string>
+    <string name="osm_assembly_point">Söfnunarsvæði í neyð</string>
     <string name="osm_cycle_barrier">Hjólreiðahindrun</string>
     <string name="osm_turnstile">Snúningshlið</string>
     <string name="osm_cattle_grid">Rimlahlið</string>
@@ -651,14 +651,14 @@ Vinsamlegast haltu áfram að láta okkur vita af öllum vandamálum, sama hvers
     <string name="osm_silo">Síló</string>
     <string name="osm_mast">Mastur</string>
     <string name="osm_bird_hide">Fuglaskoðunarskýli</string>
-    <string name="osm_transformer_tower">Rafmagnsturn</string>
+    <string name="osm_transformer_tower">Spennistöð</string>
     <string name="osm_generic_object">Almennur hlutur</string>
     <string name="osm_signal">Járnbrautarmerki</string>
     <string name="osm_rock">Klettur</string>
     <string name="osm_kiln">Brennsluofn</string>
     <string name="osm_crane">Krani</string>
     <string name="osm_rune_stone">Rúnasteinn</string>
-    <string name="osm_milestone">Áfangasteinn</string>
+    <string name="osm_milestone">Vegalengdarmerki</string>
     <string name="osm_lifeguard_platform">Björgunarpallur</string>
     <string name="osm_water_tank">Vatnstankur</string>
     <string name="osm_sty">Grísastía</string>
@@ -842,7 +842,7 @@ Vinsamlegast haltu áfram að láta okkur vita af öllum vandamálum, sama hvers
     <string name="osm_blacksmith">Járnsmiður</string>
     <string name="osm_basket_maker">Körfusmiður</string>
     <string name="osm_greenhouse">Gróðurhús</string>
-    <string name="osm_farm_auxiliary">Bæjarbygging</string>
+    <string name="osm_farm_auxiliary">Útihús</string>
     <string name="osm_civic">Opinber bygging</string>
     <string name="osm_bungalow">Einhæðarhús</string>
     <string name="osm_detached">Einbýlishús</string>
@@ -952,7 +952,7 @@ Vinsamlegast haltu áfram að láta okkur vita af öllum vandamálum, sama hvers
     <string name="osm_stand_builder">Sýningarbásasmiður</string>
     <string name="osm_saddler">Söðlasmiður</string>
     <string name="osm_plumber">Pípulagningamaður</string>
-    <string name="osm_plasterer">Pússari</string>
+    <string name="osm_plasterer">Múrari</string>
     <string name="osm_painter">Málari</string>
     <string name="osm_jeweller">Gullsmiður</string>
     <string name="osm_floorer">Gólfverktaki</string>
@@ -976,7 +976,7 @@ Vinsamlegast haltu áfram að láta okkur vita af öllum vandamálum, sama hvers
     <string name="osm_soccer">Fótboltavöllur</string>
     <string name="osm_shooting">Skotæfingasvæði</string>
     <string name="osm_rugby_union">Rugbývöllur</string>
-    <string name="osm_orienteering">Rötunarsvæði</string>
+    <string name="osm_orienteering">Rathlaupasvæði</string>
     <string name="osm_netball">Netboltavöllur</string>
     <string name="osm_motor">Akstursíþróttir</string>
     <string name="osm_kitesurfing">Flugdrekabrettasvæði</string>
@@ -1023,7 +1023,7 @@ Vinsamlegast haltu áfram að láta okkur vita af öllum vandamálum, sama hvers
     <string name="osm_realtor">Fasteignasali</string>
     <string name="osm_company">Fyrirtæki</string>
     <string name="osm_accountant">Bókari</string>
-    <string name="osm_bunker_silo">Bunkersíló</string>
+    <string name="osm_bunker_silo">Votheysgryfja</string>
     <string name="osm_hackerspace">Hakkerrými</string>
     <string name="osm_lifeguard_base">Baðvörðastöð</string>
     <string name="osm_roofer">Þaksmiður</string>
@@ -1075,7 +1075,7 @@ Vinsamlegast haltu áfram að láta okkur vita af öllum vandamálum, sama hvers
     <string name="osm_pawnbroker">Veðlánsbúð</string>
     <string name="osm_ticket">Miðasala</string>
     <string name="osm_stationery">Ritfangaverslun</string>
-    <string name="osm_video_games">Leikjavöruverslun</string>
+    <string name="osm_video_games">Tölvuleikjabúð</string>
     <string name="osm_model">Líkanaverslun</string>
     <string name="osm_frame">Rammaverslun</string>
     <string name="osm_art">Listabúð</string>
@@ -1132,7 +1132,7 @@ Vinsamlegast haltu áfram að láta okkur vita af öllum vandamálum, sama hvers
     <string name="osm_beach">Strönd</string>
     <string name="osm_naval_base">Flotastöð</string>
     <string name="osm_works">Verksmiðja</string>
-    <string name="osm_water_works">Vatnsveita</string>
+    <string name="osm_water_works">Vatnshreinsistöð</string>
     <string name="osm_telescope">Stjörnukíkir</string>
     <string name="osm_pier">Bryggja</string>
     <string name="osm_observatory">Stjörnuathugunarstöð</string>
@@ -1317,7 +1317,7 @@ Vinsamlegast haltu áfram að láta okkur vita af öllum vandamálum, sama hvers
     <string name="osm_rope">Reipi</string>
     <string name="osm_debris">Laust grjót og brak</string>
     <string name="osm_road_works">Vegavinna</string>
-    <string name="osm_lock_gate">Slusshlið</string>
+    <string name="osm_lock_gate">Skipastigahlið</string>
     <string name="osm_sinkhole">Jarðfall</string>
     <string name="osm_range">Skotæfingasvæði hersins</string>
     <string name="osm_ambulance_station">Sjúkrabílastöð</string>

@@ -147,7 +147,7 @@
     "severity": "medium",
     "category": "terminology",
     "reason": "\"Motriteljska\" suggests a post for human observers; a station that measures air or water is a \"mjerna postaja\".",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_wayside_shrine",
@@ -197,7 +197,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Obrtnička trgovina\" sounds like a shop run by craftspeople, not a supplier that sells to them.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_wildlife_hide",
@@ -227,7 +227,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Metalne konstrukcije\" is heard as metal structures standing there, not a metalwork business.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_handicraft",
@@ -277,7 +277,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Antikvarijat\" is mostly understood as a second-hand bookshop.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_amusement_arcade",
@@ -287,7 +287,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Automati\" suggests slot machines, and the name is easily confused with \"Salon s automatima\", the gambling arcade.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_adult_gaming_centre",
@@ -297,7 +297,7 @@
     "severity": "medium",
     "category": "terminology",
     "reason": "\"Salon s automatima\" doesn't say gambling and is close to the children's arcade; \"automat klub\" is the everyday name.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_basket_maker",
@@ -307,7 +307,7 @@
     "severity": "medium",
     "category": "terminology",
     "reason": "\"Košaraš\" is easily misheard as \"košarkaš\", a basketball player.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_clinic",
@@ -317,7 +317,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "In Croatia \"klinika\" usually means a teaching hospital with inpatients; an outpatient centre with several doctors is a \"poliklinika\".",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_rc_car",
@@ -337,7 +337,7 @@
     "severity": "medium",
     "category": "terminology",
     "reason": "\"Kuglanje\" is skittles or tenpin bowling; osm_pitch_bowls already uses \"boćanje na travi\".",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_payment_centre",
@@ -347,7 +347,7 @@
     "severity": "medium",
     "category": "terminology",
     "reason": "\"Platno\" is heard as \"canvas\"; the everyday term for a place to pay bills is \"uplatno mjesto\".",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_escape_game",
@@ -377,7 +377,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "This is a shop that sells telecom equipment, not the office or shop of a phone or internet company.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_tax",
@@ -387,7 +387,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "This says it is a tax adviser, but the data doesn't say whether it is an adviser or the government office.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_educational_institution",
@@ -467,7 +467,7 @@
     "severity": "medium",
     "category": "terminology",
     "reason": "\"Morski plodovi\" means shellfish and squid, not fish; a fishmonger is a \"ribarnica\".",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_organic",
@@ -587,6 +587,6 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Sportski teren\" is a pitch or court, but this is a sports venue or centre.",
-    "status": "open"
+    "status": "changed"
   }
 ]

@@ -65,7 +65,7 @@ Nothing yet.
 6. Is «আপনি» right?
 7. **The four detail levels** (বিস্তারিত / সরলীকৃত / প্রয়োজনীয় / নীরব), renamed 2026-09-30 (C22) and retranslated literally: distinct by ear? Better names for the middle two?
 8. **"Ahead" + road name** (`directions_ahead_road`, C24): «%1$s সামনে» since 2026-09-30, name first like «%1$s-এর কাছে» (AI choice; was «সামনে %1$s»). Natural by ear?
-9. **Water: «জল» or «পানি»?** The corpus is mostly «জল» (West Bengal: «পানীয় জল», «জলাধার», and `osm_water_fountain` since 2026-12-04), but `osm_water_point` is «পানির কল» (Bangladesh). No variety has been chosen. Which, and should it be one throughout?
+9. **Water: «জল» or «পানি»?** The corpus is mostly «জল» (West Bengal: «পানীয় জল», «জলাধার», and `osm_water_fountain` since 2026-12-04), and `osm_water_point` too since 2026-12-29 («জল ভরার স্থান»; was «পানির কল», Bangladesh). No variety has been chosen. Which, and should it be one throughout?
 10. Anything else.
 
 ## Provenance
@@ -175,3 +175,30 @@ Left for a speaker:
 **2026-12-29 — two more vague English map names, no speaker involved.** `osm_nuclear_explosion_site` is now "Nuclear Test Site" (a weapon was tested there, it is not an accident) and `osm_apartments` "Apartment Building" (one building, not flats to rent). All `unconfirmed`.
 - `osm_nuclear_explosion_site` «পারমাণবিক বিস্ফোরণস্থল» → «পারমাণবিক পরীক্ষাস্থল»
 - `osm_apartments` «অ্যাপার্টমেন্ট» → «অ্যাপার্টমেন্ট ভবন»
+
+**2026-12-29 — the medium findings of the review against the corrected comments, no speaker involved.** Each was judged a second time by AI, and these held up. All `unconfirmed`.
+- `osm_shelter` «আশ্রয়স্থল» → «ছাউনি»
+- `osm_assembly_point` «সমাবেশ স্থল» → «জরুরি সমাবেশ স্থল»
+- `osm_fire_flapper` «ফায়ার ফ্ল্যাপার» → «আগুন নেভানোর ঝাড়ু»
+- `osm_mast` «মাস্ট» → «উঁচু খুঁটি»
+- `osm_pylon` «পাইলন» → «বিদ্যুতের টাওয়ার»
+- `osm_wayside_shrine` «পথপার্শ্বের মন্দির» → «পথপার্শ্বের ছোট উপাসনাস্থল»
+- `osm_waste_disposal` «বর্জ্য নিষ্কাশন» → «আবর্জনা ফেলার স্থান»
+- `osm_garden_centre` «বাগান কেন্দ্র» → «বাগান সামগ্রীর দোকান»
+- `osm_deli` «ডেলি দোকান» → «তৈরি খাবারের দোকান»
+- `osm_cabin` «কেবিন» → «কাঠের ছোট ঘর»
+- `osm_garages` «গ্যারেজ» → «গাড়ি রাখার সারিবদ্ধ গ্যারেজ»
+- `osm_garage` «গ্যারেজ» → «গাড়ি রাখার গ্যারেজ»
+- `osm_shoemaker` «জুতা প্রস্তুতকারক» → «জুতা তৈরি ও মেরামতের দোকান»
+- `osm_kitchen` «রান্নাঘরের সরঞ্জামের দোকান» → «মডুলার কিচেনের দোকান»
+- `osm_bunker_silo` «বাংকার সাইলো» → «পশুখাদ্যের খোলা সাইলো»
+- `osm_frame` «ফ্রেমের দোকান» → «ছবি বাঁধাইয়ের দোকান»
+- `osm_seafood` «সামুদ্রিক খাবারের দোকান» → «মাছের দোকান»
+- `osm_dressmaker` «পোশাক প্রস্তুতকারক» → «মহিলাদের পোশাকের দর্জি»
+- `osm_scaffolder` «স্ক্যাফোল্ডার» → «ভারা বাঁধার মিস্ত্রি»
+- `osm_roundhouse` «রাউন্ডহাউস» → «রেল ইঞ্জিনের গোলাকার শেড»
+- `osm_wreck` «ভগ্নাবশেষ» → «জাহাজের ধ্বংসাবশেষ»
+- `osm_services` «সার্ভিস এলাকা» → «হাইওয়ের বিশ্রাম এলাকা»
+- `osm_digester` «পয়ঃডাইজেস্টার» → «বায়োগ্যাস ট্যাংক»
+- `osm_water_point` «পানির কল» → «জল ভরার স্থান»
+- `osm_watermill` «জলকল» → «জলচালিত মিল»

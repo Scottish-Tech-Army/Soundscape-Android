@@ -215,3 +215,14 @@ Also changed: `menu_manage_locale` «Sprache und Region», `voice_engine` «Text
 - `osm_bus_guideway` «Geführte Busspur» → «Spurbusstrecke»
 - `osm_apartments` «Wohnungen» → «Mehrfamilienhaus»
 - `osm_nuclear_explosion_site` «Ort einer Nuklearexplosion» → «Atomtestgelände»
+
+**2026-12-29 — the medium findings of the review against the corrected comments, no speaker involved.** Each was judged a second time by AI, and these held up. All `unconfirmed`.
+- `osm_health_food` «Naturkostladen» → «Reformhaus»
+- `osm_parking_entrance` «Parkplatzeinfahrt» → «Parkhauseinfahrt»
+- `osm_station` «Station» → «Bahnhof»
+- `osm_observatory` «Sternwarte» → «Observatorium»
+- `osm_college` «Hochschule» → «Fachschule»
+
+Left for a speaker:
+- `osm_platform` «Bahnsteig»: «Bahnsteig» is wrong at a bus platform, but the alternative is long to hear.
+- `osm_folly` «Folly»: Only a speaker can say whether «Folly» or «Zierbau» is understood.

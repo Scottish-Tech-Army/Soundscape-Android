@@ -317,7 +317,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Heard as a venue for meetings; nothing says it is the gathering place in an emergency.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_fire_flapper",
@@ -327,7 +327,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Says \"device for putting out fire\", which anyone would take as a fire extinguisher, a different feature.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_turntable",
@@ -397,7 +397,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "కొట్టం is a shed for cattle or horses (osm_cowshed is పశువుల కొట్టం); this building stores crops.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_cabin",
@@ -407,7 +407,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "In Telugu కేబిన్ is a partitioned office room; this is a small wooden house.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_hunting_stand",
@@ -417,7 +417,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "వేదిక is a stage or venue, so this sounds like a hunting venue; మంచె is the everyday word for a raised lookout platform.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_multi",
@@ -467,7 +467,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "In Telugu బంగళా is a large mansion, but this is a single-storey house.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_houseware",
@@ -477,7 +477,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "గృహోపకరణాలు is the usual word for appliances such as fridges, which is osm_appliance; this shop sells utensils and household goods.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_kitchen",
@@ -487,7 +487,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Says \"kitchen items shop\", as if for utensils; it plans and sells fitted kitchens, known in India as modular kitchens.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_party",
@@ -497,7 +497,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "పార్టీ సామగ్రి can be heard as political party materials, which the comment rules out.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_educational_institution",
@@ -517,7 +517,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Says \"path with obstacles\", which a blind walker could take as a warning about a path; it is a training or sports course.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_vacant",
@@ -547,7 +547,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "బంకర్ sounds military, which the comment rules out, and సైలో sounds like a tower; this is an open store for silage.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_rigger",
@@ -577,7 +577,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "మోడల్ దుకాణం is heard as an exemplary shop, like మోడల్ స్కూల్; it sells scale models and kits.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_free_flying",
@@ -597,7 +597,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "The loanword is heard as a round house, which the comment rules out; it is a shed for locomotives.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_attraction",
@@ -607,7 +607,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "ఆకర్షణ alone is the abstract \"attraction\" or appeal; it needs the word for tourist.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_airfield",
@@ -627,7 +627,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "A word-for-word \"service area\" doesn't say that it is a stop beside a motorway with fuel, food and toilets.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_sally_port",
@@ -707,7 +707,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "ప్రమాద ప్రాంతం is usually heard as an accident spot; this is an area closed because of military danger.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_spikes",
@@ -737,7 +737,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Has the same name as osm_sports_field, \"sports field\", but this is a sports venue that may be a building.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_cattle_grid",

@@ -169,3 +169,24 @@ Left for a speaker:
 
 **2026-12-29 — two more vague English map names, no speaker involved.** `osm_nuclear_explosion_site` is now "Nuclear Test Site" (a weapon was tested there, it is not an accident) and `osm_apartments` "Apartment Building" (one building, not flats to rent). All `unconfirmed`.
 - `osm_nuclear_explosion_site` «核爆地点» → «核试验场»
+
+**2026-12-29 — the medium findings of the review against the corrected comments, no speaker involved.** Each was judged a second time by AI, and these held up. All `unconfirmed`.
+- `osm_busway` «公交专用道» → «公交专用路»
+- `osm_playground` «游乐场» → «儿童游乐场»
+- `osm_information_point` «信息点» → «问讯处»
+- `osm_tomb` «墓» → «陵墓»
+- `osm_kiln` «窑» → «窑炉»
+- `osm_weir` «堰» → «拦河堰»
+- `osm_waste_disposal` «废物处理站» → «垃圾投放点»
+- `osm_watchmaker` «钟表店» → «钟表维修店»
+- `osm_beverages` «饮品店» → «瓶装饮料店»
+- `osm_pasta` «意面店» → «意面食材店»
+- `osm_toboggan` «平底雪橇» → «雪橇滑道»
+- `osm_bobsleigh` «有舵雪橇» → «雪车赛道»
+- `osm_hockey` «曲棍球» → «曲棍球或冰球场»
+- `osm_upholsterer` «家具装饰师» → «沙发翻新店»
+- `osm_ev_charging` «电动车充电站» → «电动汽车充电站»
+- `osm_gambling` «赌场» → «博彩场所»
+- `osm_memorial` «纪念地» → «纪念物»
+- `osm_studio` «工作室» → «演播室»
+- `osm_pavillion` «体育馆» → «运动场更衣室»

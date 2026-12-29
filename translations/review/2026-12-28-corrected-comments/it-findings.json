@@ -187,7 +187,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Percorso guidato is the usual phrase for a guided tour, and percorso is also the app's word for a route.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_waste_disposal",
@@ -197,7 +197,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Names the process of waste disposal rather than the large bins where people bring rubbish.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_signal",
@@ -307,7 +307,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Doesn't say that the danger is military, and duplicates osm_dangerous_area.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_training_area",
@@ -327,7 +327,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Autorimessa usually suggests a commercial or public garage; a private one is a garage in everyday Italian.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_wilderness_hut",
@@ -337,7 +337,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Rifugio suggests a staffed mountain hut with food and beds; an unstaffed remote shelter is a bivacco.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_roundhouse",
@@ -347,7 +347,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Rotonda is the app's word for a roundabout, so this can be heard as a railway roundabout rather than a locomotive shed.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_water_works",
@@ -357,7 +357,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Impianto idrico is a plumbing or water supply system, not a plant that makes water safe to drink.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_weir",
@@ -367,7 +367,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Sbarramento alone can be heard as a barrier or roadblock across the way; it needs the river.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_studio",
@@ -377,7 +377,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Studio alone is normally a professional's office in Italian, not a broadcasting studio.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_chemist",

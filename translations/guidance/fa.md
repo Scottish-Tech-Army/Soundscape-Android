@@ -170,3 +170,15 @@ Also changed: `osm_running` «پیست دویدن» («مسیر» is the Routes 
 **2026-12-29 — two more vague English map names, no speaker involved.** `osm_nuclear_explosion_site` is now "Nuclear Test Site" (a weapon was tested there, it is not an accident) and `osm_apartments` "Apartment Building" (one building, not flats to rent). All `unconfirmed`.
 - `osm_nuclear_explosion_site` «محل انفجار هسته‌ای» → «محل آزمایش هسته‌ای»
 - `osm_apartments` «آپارتمان‌ها» → «ساختمان آپارتمانی»
+
+**2026-12-29 — the medium findings of the review against the corrected comments, no speaker involved.** Each was judged a second time by AI, and these held up. All `unconfirmed`.
+- `osm_roundhouse` «آشیانهٔ گردان لوکوموتیو» → «آشیانهٔ مدور لوکوموتیو»
+- `osm_waste_disposal` «محل دفع زباله» → «مخزن زباله»
+- `osm_watchmaker` «ساعت‌فروشی و تعمیرات» → «تعمیرات ساعت»
+- `osm_repair` «تعمیرگاه» → «تعمیرگاه لوازم خانگی و الکترونیکی»
+- `osm_houseware` «فروشگاه لوازم خانه» → «فروشگاه ظروف و وسایل خانه»
+- `osm_bunker_silo` «سیلوی انباری» → «سیلوی زمینی علوفه»
+- `osm_water_works` «تأسیسات آب» → «تصفیه‌خانهٔ آب»
+- `osm_attraction` «جاذبه» → «جاذبهٔ گردشگری»
+- `osm_food_court` «سالن غذاخوری» → «فودکورت»
+- `osm_dyke` «سد خاکی (دایک)» → «سیل‌بند»

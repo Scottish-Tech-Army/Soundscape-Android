@@ -692,7 +692,7 @@
     <string name="osm_static_caravan">کاروان ثابت</string>
     <string name="osm_bollard">ستونک</string>
     <string name="osm_block">بلوک بتنی</string>
-    <string name="osm_waste_disposal">محل دفع زباله</string>
+    <string name="osm_waste_disposal">مخزن زباله</string>
     <string name="osm_photo_booth">غرفهٔ عکاسی</string>
     <string name="osm_bbq">باربیکیو</string>
     <string name="osm_shop">فروشگاه</string>
@@ -719,7 +719,7 @@
     <string name="osm_newspaper">دفتر روزنامه</string>
     <string name="osm_ammunition">انبار مهمات</string>
     <string name="osm_wildlife_hide">پناهگاه مشاهده حیات‌وحش</string>
-    <string name="osm_watchmaker">ساعت‌فروشی و تعمیرات</string>
+    <string name="osm_watchmaker">تعمیرات ساعت</string>
     <string name="osm_tinsmith">کارگاه ساخت ظروف فلزی</string>
     <string name="osm_sun_protection">نصب سایبان و کرکره</string>
     <string name="osm_sculptor">آتلیه مجسمه‌سازی</string>
@@ -896,7 +896,7 @@
     <string name="osm_reception_desk">پذیرش</string>
     <string name="osm_love_hotel">لاو هتل</string>
     <string name="osm_appliance">فروشگاه لوازم خانگی</string>
-    <string name="osm_repair">تعمیرگاه</string>
+    <string name="osm_repair">تعمیرگاه لوازم خانگی و الکترونیکی</string>
     <string name="osm_sewing">فروشگاه لوازم خیاطی</string>
     <string name="osm_post_depot">مرکز توزیع پست</string>
     <string name="osm_payment_centre">مرکز پرداخت قبوض</string>
@@ -927,7 +927,7 @@
     <string name="osm_lamps">فروشگاه لوازم روشنایی</string>
     <string name="osm_kitchen">فروشگاه کابینت آشپزخانه</string>
     <string name="osm_interior_decoration">فروشگاه دکوراسیون داخلی</string>
-    <string name="osm_houseware">فروشگاه لوازم خانه</string>
+    <string name="osm_houseware">فروشگاه ظروف و وسایل خانه</string>
     <string name="osm_erotic">فروشگاه محصولات بزرگسالان (اروتیک)</string>
     <string name="osm_beauty">سالن زیبایی</string>
     <string name="osm_wine">فروشگاه شراب</string>
@@ -1024,7 +1024,7 @@
     <string name="osm_realtor">مشاور املاک</string>
     <string name="osm_company">شرکت</string>
     <string name="osm_accountant">حسابدار</string>
-    <string name="osm_bunker_silo">سیلوی انباری</string>
+    <string name="osm_bunker_silo">سیلوی زمینی علوفه</string>
     <string name="osm_hackerspace">فضای کار اشتراکی فناوری</string>
     <string name="osm_lifeguard_base">پایگاه غریق‌نجات</string>
     <string name="osm_roofer">سقف‌کار</string>
@@ -1128,12 +1128,12 @@
     <string name="osm_waterfall">آبشار</string>
     <string name="osm_boatyard">کارگاه کشتی‌سازی و تعمیر قایق</string>
     <string name="osm_theme_park">پارک موضوعی</string>
-    <string name="osm_roundhouse">آشیانهٔ گردان لوکوموتیو</string>
+    <string name="osm_roundhouse">آشیانهٔ مدور لوکوموتیو</string>
     <string name="osm_generator">مولد برق</string>
     <string name="osm_beach">ساحل</string>
     <string name="osm_naval_base">پایگاه نیروی دریایی</string>
     <string name="osm_works">کارخانه</string>
-    <string name="osm_water_works">تأسیسات آب</string>
+    <string name="osm_water_works">تصفیه‌خانهٔ آب</string>
     <string name="osm_telescope">تلسکوپ</string>
     <string name="osm_pier">اسکله</string>
     <string name="osm_observatory">رصدخانه</string>
@@ -1147,7 +1147,7 @@
     <string name="osm_bridge">پل</string>
     <string name="osm_hangar">هَنگَر (آشیانهٔ هواپیما)</string>
     <string name="osm_tower">برج</string>
-    <string name="osm_attraction">جاذبه</string>
+    <string name="osm_attraction">جاذبهٔ گردشگری</string>
     <string name="osm_zoo">باغ‌وحش</string>
     <string name="osm_gallery">نگارخانه</string>
     <string name="osm_artwork">اثر هنری</string>
@@ -1274,7 +1274,7 @@
     <string name="osm_unmanaged_crossing">عبورگاه بدون کنترل</string>
     <string name="osm_pharmacy">داروخانه</string>
     <string name="osm_kneipp_water_cure">آب‌درمانی کنایپ</string>
-    <string name="osm_food_court">سالن غذاخوری</string>
+    <string name="osm_food_court">فودکورت</string>
     <string name="osm_chemist">فروشگاه مواد شوینده و بهداشتی</string>
     <string name="osm_checkpoint">ایست بازرسی</string>
     <string name="osm_dog_park">پارک مخصوص سگ‌ها</string>
@@ -1313,7 +1313,7 @@
     <string name="osm_construction_site">محل ساخت‌وساز</string>
     <string name="osm_ridge">خط‌الراس</string>
     <string name="osm_nuclear_explosion_site">محل آزمایش هسته‌ای</string>
-    <string name="osm_dyke">سد خاکی (دایک)</string>
+    <string name="osm_dyke">سیل‌بند</string>
     <string name="osm_sump_buster">مانع عبور خودروهای کم‌ارتفاع</string>
     <string name="osm_rope">طناب</string>
     <string name="osm_debris">آوار</string>

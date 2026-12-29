@@ -165,3 +165,18 @@ Left for a speaker:
 
 **2026-12-29 — two more vague English map names, no speaker involved.** `osm_nuclear_explosion_site` is now "Nuclear Test Site" (a weapon was tested there, it is not an accident) and `osm_apartments` "Apartment Building" (one building, not flats to rent). All `unconfirmed`.
 - `osm_nuclear_explosion_site` «Lloc d'explosió nuclear» → «Lloc de proves nuclears»
+
+**2026-12-29 — the medium findings of the review against the corrected comments, no speaker involved.** Each was judged a second time by AI, and these held up. All `unconfirmed`.
+- `osm_trunk` «Via ràpida» → «Carretera principal»
+- `osm_assembly_point` «Punt de trobada» → «Punt de trobada d'emergència»
+- `osm_fountain` «Font» → «Font ornamental»
+- `osm_metal_construction` «Construcció metàl·lica» → «Taller de construccions metàl·liques»
+- `osm_swingerclub` «Club liberal» → «Club d'intercanvi de parelles»
+- `osm_water_works` «Estació de tractament d'aigua» → «Planta potabilitzadora»
+- `osm_gallery` «Galeria» → «Galeria d'art»
+- `osm_college` «Centre d'educació superior» → «Centre de formació professional»
+- `osm_studio` «Estudi» → «Estudi audiovisual»
+- `osm_shelter` «Refugi» → «Aixopluc»
+- `osm_contact_line` «Línia de contacte» → «Catenària»
+- `osm_pavillion` «Pavelló» → «Vestidors»
+- `osm_sport` «Esport» → «Instal·lació esportiva»

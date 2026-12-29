@@ -252,13 +252,13 @@
     <string name="osm_metal_construction">లోహ నిర్మాణ పనులు</string>
     <string name="osm_handicraft">హస్తకళల కార్యశాల</string>
     <string name="osm_cowshed">పశువుల కొట్టం</string>
-    <string name="osm_cabin">కేబిన్</string>
-    <string name="osm_barn">కొట్టం</string>
+    <string name="osm_cabin">చెక్క ఇల్లు</string>
+    <string name="osm_barn">వ్యవసాయ గిడ్డంగి</string>
     <string name="osm_warehouse">గోదాము</string>
     <string name="osm_houseboat">హౌస్‌బోట్</string>
     <string name="osm_book_store">పుస్తకాల దుకాణం</string>
     <string name="osm_generic_place">స్థలం</string>
-    <string name="osm_hunting_stand">వేట వేదిక</string>
+    <string name="osm_hunting_stand">వేట మంచె</string>
     <string name="osm_game_feeding">వన్యప్రాణుల ఆహార కేంద్రం</string>
     <string name="osm_crypt">భూగర్భ సమాధి</string>
     <string name="osm_animal_shelter">జంతు సంరక్షణ కేంద్రం</string>
@@ -371,7 +371,7 @@
     <string name="osm_greenhouse">గ్రీన్‌హౌస్</string>
     <string name="osm_farm_auxiliary">వ్యవసాయ భవనం</string>
     <string name="osm_civic">పౌర భవనం</string>
-    <string name="osm_bungalow">బంగళా</string>
+    <string name="osm_bungalow">ఒకే అంతస్తు ఇల్లు</string>
     <string name="osm_detached">విడి ఇల్లు</string>
     <string name="osm_hair_dresser">కేశాలంకరణ సెలూన్</string>
     <string name="osm_clothing_store">దుస్తుల దుకాణం</string>
@@ -427,7 +427,7 @@
     <string name="osm_post_depot">తపాలా పంపిణీ కేంద్రం</string>
     <string name="osm_payment_centre">బిల్లు చెల్లింపు కేంద్రం</string>
     <string name="osm_karaoke_box">కరోకే</string>
-    <string name="osm_party">పార్టీ సామగ్రి దుకాణం</string>
+    <string name="osm_party">వేడుకల సామగ్రి దుకాణం</string>
     <string name="osm_motorcycle_repair">మోటార్‌సైకిల్ మరమ్మతు</string>
     <string name="osm_tiles">టైల్స్ దుకాణం</string>
     <string name="osm_flooring">ఫ్లోరింగ్ దుకాణం</string>
@@ -451,9 +451,9 @@
     <string name="osm_car_repair">కారు మరమ్మతు దుకాణం</string>
     <string name="osm_hifi">హై-ఫై దుకాణం</string>
     <string name="osm_lamps">దీపాల దుకాణం</string>
-    <string name="osm_kitchen">వంటగది వస్తువుల దుకాణం</string>
+    <string name="osm_kitchen">మాడ్యులర్ కిచెన్ దుకాణం</string>
     <string name="osm_interior_decoration">ఇంటీరియర్ డెకరేషన్ దుకాణం</string>
-    <string name="osm_houseware">గృహోపకరణాల దుకాణం</string>
+    <string name="osm_houseware">ఇంటి సామాన్ల దుకాణం</string>
     <string name="osm_erotic">వయోజన వస్తువుల దుకాణం</string>
     <string name="osm_beauty">బ్యూటీ పార్లర్</string>
     <string name="osm_wine">వైన్ దుకాణం</string>
@@ -497,7 +497,7 @@
     <string name="osm_stripclub">స్ట్రిప్ క్లబ్</string>
     <string name="osm_ev_charging">EV ఛార్జింగ్</string>
     <string name="osm_pub">పబ్</string>
-    <string name="osm_obstacle_course">అవరోధాల మార్గం</string>
+    <string name="osm_obstacle_course">అవరోధాల శిక్షణ మైదానం</string>
     <string name="osm_volleyball">వాలీబాల్</string>
     <string name="osm_tennis">టెన్నిస్</string>
     <string name="osm_soccer">ఫుట్‌బాల్</string>
@@ -550,7 +550,7 @@
     <string name="osm_realtor">రియల్ ఎస్టేట్ ఏజెంట్</string>
     <string name="osm_company">కంపెనీ</string>
     <string name="osm_accountant">అకౌంటెంట్</string>
-    <string name="osm_bunker_silo">బంకర్ సైలో</string>
+    <string name="osm_bunker_silo">పశువుల మేత నిల్వ స్థలం</string>
     <string name="osm_hackerspace">హ్యాకర్‌స్పేస్</string>
     <string name="osm_lifeguard_base">లైఫ్‌గార్డ్ కేంద్రం</string>
     <string name="osm_roofer">పైకప్పు వేసేవారు</string>
@@ -603,7 +603,7 @@
     <string name="osm_ticket">టికెట్ కార్యాలయం</string>
     <string name="osm_stationery">స్టేషనరీ దుకాణం</string>
     <string name="osm_video_games">వీడియో గేమ్ దుకాణం</string>
-    <string name="osm_model">మోడల్ దుకాణం</string>
+    <string name="osm_model">స్కేల్ మోడళ్ల దుకాణం</string>
     <string name="osm_frame">ఫ్రేమ్ దుకాణం</string>
     <string name="osm_art">కళాఖండాల దుకాణం</string>
     <string name="osm_car_parts">కారు విడిభాగాల దుకాణం</string>
@@ -654,7 +654,7 @@
     <string name="osm_waterfall">జలపాతం</string>
     <string name="osm_boatyard">పడవల నిర్మాణశాల</string>
     <string name="osm_theme_park">థీమ్ పార్క్</string>
-    <string name="osm_roundhouse">రౌండ్‌హౌస్</string>
+    <string name="osm_roundhouse">రైలు ఇంజిన్ల షెడ్</string>
     <string name="osm_generator">జనరేటర్</string>
     <string name="osm_beach">బీచ్</string>
     <string name="osm_naval_base">నౌకాదళ స్థావరం</string>
@@ -674,7 +674,7 @@
     <string name="osm_tunnel">సొరంగం</string>
     <string name="osm_hangar">హ్యాంగర్</string>
     <string name="osm_tower">టవర్</string>
-    <string name="osm_attraction">ఆకర్షణ</string>
+    <string name="osm_attraction">పర్యాటక ఆకర్షణ</string>
     <string name="osm_zoo">జంతు ప్రదర్శనశాల</string>
     <string name="osm_gallery">కళా ప్రదర్శనశాల</string>
     <string name="osm_artwork">కళాకృతి</string>
@@ -755,7 +755,7 @@
     <string name="osm_monastery">మఠం</string>
     <string name="osm_locomotive">లోకోమోటివ్</string>
     <string name="osm_fort">కోట</string>
-    <string name="osm_services">సేవా ప్రాంతం</string>
+    <string name="osm_services">హైవే విశ్రాంతి కేంద్రం</string>
     <string name="osm_lifeguard_tower">లైఫ్‌గార్డ్ టవర్</string>
     <string name="osm_temple">దేవాలయం</string>
     <string name="osm_national_park">జాతీయ ఉద్యానవనం</string>
@@ -951,7 +951,7 @@
     <string name="osm_office">కార్యాలయం</string>
     <string name="osm_school">పాఠశాల</string>
     <string name="osm_entrance">ప్రవేశ ద్వారం</string>
-    <string name="osm_assembly_point">సమావేశ స్థలం</string>
+    <string name="osm_assembly_point">అత్యవసర సమావేశ స్థలం</string>
     <string name="osm_cycle_barrier">సైకిల్ అవరోధం</string>
     <string name="osm_turnstile">టర్న్‌స్టైల్</string>
     <string name="osm_cattle_grid">పశువుల గ్రిడ్</string>
@@ -987,7 +987,7 @@
     <string name="osm_guide">టూర్ గైడ్ కార్యాలయం</string>
     <string name="osm_water">నీరు</string>
     <string name="osm_fire_hose">అగ్నిమాపక గొట్టం</string>
-    <string name="osm_fire_flapper">అగ్నిని ఆర్పే పరికరం</string>
+    <string name="osm_fire_flapper">మంటలను ఆర్పే చీపురు</string>
     <string name="osm_information_point">సమాచార కేంద్రం</string>
     <string name="osm_wetland">చిత్తడి నేల</string>
     <string name="osm_mud">బురద</string>
@@ -1342,7 +1342,7 @@
     <string name="osm_spikes">రోడ్డుపై ఇనుప ముళ్లు</string>
     <string name="osm_generic_hazard">సాధారణ ప్రమాదం</string>
     <string name="osm_contact_line">విద్యుత్ తీగ</string>
-    <string name="osm_danger_area">ప్రమాద ప్రాంతం</string>
+    <string name="osm_danger_area">సైనిక ప్రమాదకర ప్రాంతం</string>
     <string name="osm_chain">గొలుసు అవరోధం</string>
     <string name="osm_parking_space">పార్కింగ్ స్థలం</string>
     <string name="osm_motorcycle_parking">మోటార్‌సైకిల్ పార్కింగ్</string>
@@ -1356,7 +1356,7 @@
     <string name="osm_railway">రైల్వే మార్గం</string>
     <string name="osm_wood">అడవి</string>
     <string name="osm_pavillion">పెవిలియన్</string>
-    <string name="osm_sport">క్రీడా మైదానం</string>
+    <string name="osm_sport">క్రీడా ప్రాంగణం</string>
     <string name="osm_health_food">ఆరోగ్య ఆహార దుకాణం</string>
     <string name="osm_events_venue">వేడుకల వేదిక</string>
     <string name="tour_welcome">గైడెడ్ ట్యుటోరియల్‌కు స్వాగతం. ఈ ట్యుటోరియల్ యాప్‌లోని ప్రధాన ఫీచర్లను మీకు పరిచయం చేస్తుంది. ప్రధాన మెనూలోని 'గైడెడ్ ట్యుటోరియల్ రద్దు చేయి' నొక్కడం ద్వారా మీరు ఎప్పుడైనా ట్యుటోరియల్‌ను ఆపవచ్చు. 'సమీప స్థలాలు'తో మొదలుపెడదాం, ఇది ఆసక్తికరమైన ప్రదేశాలను కనుగొనడానికి సహాయపడుతుంది. సమీప స్థలాలు బటన్ హోమ్ స్క్రీన్‌లో శోధన పట్టీ కింద ఉంటుంది. ఇప్పుడు దాన్ని ప్రయత్నించడానికి నొక్కండి.</string>

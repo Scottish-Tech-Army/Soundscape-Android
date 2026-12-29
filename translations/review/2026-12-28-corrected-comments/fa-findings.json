@@ -207,7 +207,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Says a revolving locomotive shed; the building is round and doesn't turn.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_signal",
@@ -247,7 +247,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Sounds like a landfill or disposal site; it is a place with large bins for household rubbish.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_fireplace",
@@ -267,7 +267,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Leads with 'watch seller', but this is a workshop that makes and repairs watches.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_chalet",
@@ -287,7 +287,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Alone, the word is heard as a car repair garage; this shop repairs electronics and household items.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_houseware",
@@ -297,7 +297,7 @@
     "severity": "medium",
     "category": "terminology",
     "reason": "Almost identical by ear to osm_appliance; this shop sells household goods and utensils, not appliances.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_jeweller",
@@ -337,7 +337,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Storage silo' doesn't separate it from a tower silo; it is a ground-level silage store.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_works",
@@ -357,7 +357,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Water installations' is vague; it is a drinking water treatment plant, matching the word used for the wastewater plant.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_attraction",
@@ -367,7 +367,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Alone, the word means attraction or gravity; it needs 'tourist' to be understood.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_food_court",
@@ -377,7 +377,7 @@
     "severity": "medium",
     "category": "terminology",
     "reason": "Says dining hall or canteen; the everyday word in Iranian shopping centres is the loanword.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_swing_gate",
@@ -407,7 +407,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Says 'earth dam', a barrier across a river; a dyke is a long bank that holds back water.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_shed",

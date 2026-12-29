@@ -217,7 +217,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«আশ্রয়স্থল» suggests a refuge or home for people, which the comment rules out; a weather shelter is «ছাউনি», as in iD.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_transit",
@@ -237,7 +237,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«সমাবেশ স্থল» alone is a venue for a rally or public meeting; the emergency sense is missing.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_cattle_grid",
@@ -257,7 +257,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "The transliteration means nothing to a Bengali listener; it is a broom-like tool for beating out fires.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_turntable",
@@ -277,7 +277,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«মাস্ট» is not an everyday word and sounds like English \"must\".",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_signal",
@@ -327,7 +327,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«পাইলন» is not understood in everyday Bengali; people say «বিদ্যুতের টাওয়ার».",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_surveillance",
@@ -347,7 +347,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«মন্দির» is specifically a Hindu temple; a wayside shrine can be of any religion.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_block",
@@ -367,7 +367,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Names the process of waste disposal or drainage, not a place with bins.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_garden_centre",
@@ -377,7 +377,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Garden centre\" word for word sounds like a garden, not a shop that sells plants and supplies.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_fireplace",
@@ -397,7 +397,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«ডেলি» is not known in Bengali and is heard as \"daily\".",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_sun_protection",
@@ -417,7 +417,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«কেবিন» is usually a private hospital room or a restaurant booth; this is a small wooden house.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_garages",
@@ -427,7 +427,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«গ্যারেজ» alone is commonly a car repair workshop, which the comment rules out.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_garage",
@@ -437,7 +437,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«গ্যারেজ» alone is commonly a car repair workshop, which the comment rules out.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_multi",
@@ -477,7 +477,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Shoe manufacturer\" hides that shoes are repaired here, which is what the tag mostly marks.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_rc_car",
@@ -497,7 +497,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Says kitchen equipment, close to the houseware shop; this one plans and sells fitted kitchens.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_educational_institution",
@@ -557,7 +557,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«বাংকার» suggests a military bunker, which the comment rules out; it is an open farm store for silage.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_model",
@@ -577,7 +577,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«ফ্রেমের দোকান» can be a shop for spectacle frames; the everyday name for picture framing is «ছবি বাঁধাই».",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_seafood",
@@ -587,7 +587,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Sounds like a seafood eatery; a fishmonger is «মাছের দোকান».",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_dressmaker",
@@ -597,7 +597,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Sounds like a garment manufacturer; it makes women's clothes to order.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_scaffolder",
@@ -607,7 +607,7 @@
     "severity": "medium",
     "category": "terminology",
     "reason": "The transliteration is not understood; scaffolding is «ভারা» in everyday Bengali.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_free_flying",
@@ -627,7 +627,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "The transliteration is just \"round house\", which the comment rules out; the railway word is «লোকো শেড».",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_wreck",
@@ -637,7 +637,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Remains\" is nearly the same as osm_ruins and does not say that it is a shipwreck.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_services",
@@ -647,7 +647,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«সার্ভিস» suggests vehicle servicing or a service road; it is a motorway stop with food, fuel and toilets.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_geyser",
@@ -667,7 +667,7 @@
     "severity": "medium",
     "category": "terminology",
     "reason": "Joins a formal word for sewage to an unknown loanword; people know the thing as a biogas tank.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_sally_port",
@@ -687,7 +687,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Says \"water tap\", the same name as osm_water_tap apart from «পানি» for «জল»; it is a place to fill large containers.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_watermill",
@@ -697,7 +697,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«জলকল» is easily heard as «জলের কল», the name of osm_water_tap.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_hampshire_gate",

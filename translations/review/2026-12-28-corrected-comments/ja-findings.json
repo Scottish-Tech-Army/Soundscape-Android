@@ -147,7 +147,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "This word suggests a running, horse or cycle racing track, but the feature is for cars, motorbikes or karts.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_assembly_point",
@@ -157,7 +157,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Says any meeting place, with nothing about emergencies or evacuation.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_cycle_barrier",
@@ -177,7 +177,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Says a staffed information office, but the feature may be only a sign, board or map.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_turntable",
@@ -197,7 +197,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Says a net that keeps snow off, but the feature prevents avalanches.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_mast",
@@ -207,7 +207,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Says an antenna tower, but the comment says a mast is not only for aerials and may carry lights or other equipment.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_water_tank",
@@ -217,7 +217,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Usually a building's drinking water tank; the tank for firefighting has its own everyday name.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_navigationaid",
@@ -297,7 +297,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Says a soccer ground, but the data doesn't say which kind of football it is.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_pasta",
@@ -307,7 +307,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Normally understood as a pasta restaurant, but this is a shop that sells pasta.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_commercial",
@@ -317,7 +317,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Usually means a shopping complex, but the feature is any building used for business.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_kitchen",
@@ -327,7 +327,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Says a kitchenware shop as well, but the shop plans and sells fitted kitchens.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_beauty",
@@ -347,7 +347,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Says a tax accountant's office, but it may be the government tax office and the data doesn't say which.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_educational_institution",
@@ -387,7 +387,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "A calque that suggests a desert caravan; Japanese has an everyday word for a site for camper vans.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_forestry",
@@ -417,7 +417,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Water treatment\" suggests wastewater; the plant that makes drinking water has a common everyday name.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_airfield",
@@ -437,7 +437,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Means a tiny wayside shrine, which misdescribes a shrine building; in Japan this is normally a Shinto shrine.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_register_office",
@@ -447,7 +447,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Says only \"registration office\", with no hint that it is for births, deaths and marriages.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_sally_port",
@@ -507,7 +507,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Sounds the same as the word for a school gate (and \"anus\"), so it will be misheard when spoken.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_training_area",

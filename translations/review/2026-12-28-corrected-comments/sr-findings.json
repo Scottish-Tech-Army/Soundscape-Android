@@ -147,7 +147,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Патовање» is not an everyday word and is easily misheard as «путовање» (journey) or as suffering.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_raceway",
@@ -157,7 +157,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Стаза за трке» can be heard as a running track; this one is for cars, motorbikes or karts.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_transit",
@@ -177,7 +177,7 @@
     "severity": "medium",
     "category": "terminology",
     "reason": "«Место за окупљање» sounds like a social meeting place; the evacuation point is signed «зборно место».",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_turntable",
@@ -197,7 +197,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Трансформаторски стуб» is a pole with a transformer on it; this is a small, tall building.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_signal",
@@ -217,7 +217,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Пећ за печење» sounds like a baking oven, which the comment rules out.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_handicraft",
@@ -267,7 +267,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Платно место» is not an everyday phrase and «платно» is heard as canvas or cloth.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_love_hotel",
@@ -277,7 +277,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Spoken Serbian «лав» means lion, so this is heard as Lion Hotel.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_vacant",
@@ -317,7 +317,7 @@
     "severity": "medium",
     "category": "terminology",
     "reason": "«Морски плодови» are mainly shellfish and squid; the everyday word for a fishmonger is «рибарница».",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_forestry",
@@ -347,7 +347,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Водопривредно» covers all water management, such as dams and flood control; this plant makes water safe to drink.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_airfield",
@@ -387,7 +387,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Имање» is the estate and its land; the feature is the house.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_sally_port",

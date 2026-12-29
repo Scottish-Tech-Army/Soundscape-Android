@@ -159,3 +159,22 @@ Left for a speaker: `menu_media_controls` «Vidhibiti vya Sauti» reads as volum
 
 **2026-12-29 — two more vague English map names, no speaker involved.** `osm_nuclear_explosion_site` is now "Nuclear Test Site" (a weapon was tested there, it is not an accident) and `osm_apartments` "Apartment Building" (one building, not flats to rent). All `unconfirmed`.
 - `osm_nuclear_explosion_site` «Eneo la Mlipuko wa Nyuklia» → «Eneo la Majaribio ya Nyuklia»
+
+**2026-12-29 — the medium findings of the review against the corrected comments, no speaker involved.** Each was judged a second time by AI, and these held up. All `unconfirmed`.
+- `osm_entrance_with_destination` «%1$s %2$s» → «%2$s wa %1$s»
+- `osm_entrance_named_with_destination` «%1$s %2$s kutoka %3$s» → «%2$s wa %1$s kutoka %3$s»
+- `osm_pylon` «Nguzo Ndefu» → «Mnara wa Nyaya za Umeme»
+- `osm_cannon` «Mzinga» → «Mzinga wa Kivita»
+- `osm_pastry` «Duka la Keki na Mikate» → «Duka la Keki»
+- `osm_camp_site` «Kambi» → «Eneo la Kupiga Kambi»
+- `osm_raceway` «Uwanja wa Mbio» → «Uwanja wa Mbio za Magari»
+- `osm_toys` «Duka la Michezo ya Watoto» → «Duka la Vitu vya Kuchezea»
+- `osm_architect` «Ofisi ya Mbunifu» → «Ofisi ya Mbunifu Majengo»
+- `osm_upholsterer` «Fundi wa Samani» → «Fundi wa Makochi»
+- `osm_greenhouse` «Chafu» → «Kitalu Nyumba»
+- `osm_darts` «Mchezo wa Mishale» → «Mchezo wa Vishale»
+- `osm_lifeguard_base` «Kituo cha Waokoaji» → «Kituo cha Waokoaji wa Majini»
+- `osm_organic` «Duka la Vyakula vya Asili» → «Duka la Vyakula vya Kilimo Hai»
+- `osm_aircraft` «Ndege» → «Ndege ya Kihistoria»
+- `osm_cliff` «Genge» → «Genge la Mwamba»
+- `osm_health_food` «Chakula cha Afya» → «Duka la Vyakula vya Afya»

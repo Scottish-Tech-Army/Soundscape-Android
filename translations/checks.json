@@ -311,11 +311,6 @@
         "osm_convenience_store": "The everyday name for both"
       }
     },
-    "pa": {
-      "shared": {
-        "osm_dormitory": "The everyday word for both"
-      }
-    },
     "pt": {
       "avoid": {
         "osm_telephone": "A public telephone"
@@ -336,11 +331,6 @@
         "faq_mobile_data_use_question": "Mobile data",
         "osm_mobile_phone": "A mobile phone shop",
         "search_synonyms_phone_shop": "Words people search for"
-      }
-    },
-    "te": {
-      "shared": {
-        "osm_sport": "Both are a sports ground where the sport isn't known"
       }
     },
     "th": {

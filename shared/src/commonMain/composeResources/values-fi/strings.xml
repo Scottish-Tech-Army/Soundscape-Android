@@ -353,7 +353,7 @@
     <string name="osm_gate">Portti</string>
     <string name="osm_restroom">WC</string>
     <string name="osm_parking_lot">Pysäköintialue</string>
-    <string name="osm_parking_entrance">Pysäköinnin sisäänkäynti</string>
+    <string name="osm_parking_entrance">Pysäköintihallin sisäänajo</string>
     <string name="osm_bench">Penkki</string>
     <string name="osm_taxi_waiting_area">Taksin odotusalue</string>
     <string name="osm_post_office">Postitoimisto</string>
@@ -682,10 +682,10 @@ Ilmoita meille jatkossakin kaikista ongelmista, olivatpa ne kuinka pieniä tahan
     <string name="osm_firepit">Nuotiopaikka</string>
     <string name="osm_stone">Kivi</string>
     <string name="osm_surveillance">Valvontakamera</string>
-    <string name="osm_monitoring_station">Valvontasema</string>
+    <string name="osm_monitoring_station">Mittausasema</string>
     <string name="osm_wayside_shrine">Tienvarsipyhäkkö</string>
     <string name="osm_wayside_cross">Tienvarsiristi</string>
-    <string name="osm_tomb">Hautamuistomerkki</string>
+    <string name="osm_tomb">Hauta</string>
     <string name="osm_traffic_signals">Liikennevalot</string>
     <string name="osm_hut">Maja</string>
     <string name="osm_static_caravan">Kiinteä asuntovaunu</string>
@@ -895,7 +895,7 @@ Ilmoita meille jatkossakin kaikista ongelmista, olivatpa ne kuinka pieniä tahan
     <string name="osm_reception_desk">Vastaanotto</string>
     <string name="osm_love_hotel">Love hotel</string>
     <string name="osm_appliance">Kodinkonekauppa</string>
-    <string name="osm_repair">Korjaamo</string>
+    <string name="osm_repair">Korjauspalvelu</string>
     <string name="osm_sewing">Ompelutarvikekauppa</string>
     <string name="osm_post_depot">Postikeskus</string>
     <string name="osm_payment_centre">Laskunmaksupiste</string>
@@ -1032,7 +1032,7 @@ Ilmoita meille jatkossakin kaikista ongelmista, olivatpa ne kuinka pieniä tahan
     <string name="osm_gardener">Puutarhuri</string>
     <string name="osm_stable">Talli</string>
     <string name="osm_garage">Autotalli</string>
-    <string name="osm_transportation">Liikennepaikka</string>
+    <string name="osm_transportation">Joukkoliikenteen rakennus</string>
     <string name="osm_house">Talo</string>
     <string name="osm_helipad">Helikopterin laskeutumisalue</string>
     <string name="osm_apron">Lentokoneiden asemataso</string>
@@ -1075,7 +1075,7 @@ Ilmoita meille jatkossakin kaikista ongelmista, olivatpa ne kuinka pieniä tahan
     <string name="osm_pawnbroker">Panttilainaamo</string>
     <string name="osm_ticket">Lipunmyyntipiste</string>
     <string name="osm_stationery">Paperi- ja toimistotarvikekauppa</string>
-    <string name="osm_video_games">Peliliike</string>
+    <string name="osm_video_games">Videopelikauppa</string>
     <string name="osm_model">Pienoismallikauppa</string>
     <string name="osm_frame">Kehystysliike</string>
     <string name="osm_art">Taidekauppa</string>
@@ -1156,7 +1156,7 @@ Ilmoita meille jatkossakin kaikista ongelmista, olivatpa ne kuinka pieniä tahan
     <string name="osm_artwork_mosaic">Mosaiikki</string>
     <string name="osm_artwork_graffiti">Graffiti</string>
     <string name="osm_artwork_installation">Taideinstallaatio</string>
-    <string name="osm_information_guidepost">Viitta</string>
+    <string name="osm_information_guidepost">Opasviitta</string>
     <string name="osm_information_board">Infotaulu</string>
     <string name="osm_information_map">Karttataulu</string>
     <string name="osm_information_route_marker">Reittimerkki</string>

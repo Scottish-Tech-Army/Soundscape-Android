@@ -277,7 +277,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Đá» alone is unclear (also 'ice' or 'kick') and identical to Stone; this is rock that is part of the ground.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_stone",
@@ -287,7 +287,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Đá» alone is unclear (also 'ice' or 'kick') and identical to Rock; this is a single large stone.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_milestone",
@@ -297,7 +297,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Cột mốc» is any marker post and also a figurative milestone; the everyday word for a roadside distance marker is «cột cây số».",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_shoemaker",
@@ -307,7 +307,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Says only a person who makes shoes, but the tag is a shoe repair shop.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_handicraft",
@@ -337,7 +337,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Same name as Watch Shop, but this is a workshop that makes and repairs watches.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_jeweller",
@@ -387,7 +387,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Heard as a scale model of an airport, not a site for flying model aircraft.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_toboggan",
@@ -397,7 +397,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Trượt máng» suggests a chute or water slide, not sledging on snow.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_paddle_tennis",
@@ -437,7 +437,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "In Vietnamese «studio» is usually a photo studio or a small flat; this is a broadcasting or recording studio.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_swing_gate",

@@ -142,7 +142,7 @@
     <string name="osm_chapel">Kaplnka</string>
     <string name="osm_cathedral">Katedrála</string>
     <string name="osm_train_terminal">Železničný terminál</string>
-    <string name="osm_college">Vysoká škola</string>
+    <string name="osm_college">Vyššia odborná škola</string>
     <string name="osm_arts_centre">Centrum umenia</string>
     <string name="osm_ranger_station">Stanovište strážcu parku</string>
     <string name="osm_hospital">Nemocnica</string>
@@ -348,12 +348,12 @@
     <string name="osm_generic_object">Všeobecný objekt</string>
     <string name="osm_signal">Železničné návestidlo</string>
     <string name="osm_rock">Skala</string>
-    <string name="osm_kiln">Keramická pec</string>
+    <string name="osm_kiln">Vypaľovacia pec</string>
     <string name="osm_crane">Žeriav</string>
     <string name="osm_rune_stone">Runový kameň</string>
     <string name="osm_milestone">Míľnik</string>
     <string name="osm_lifeguard_platform">Plošina plavčíka</string>
-    <string name="osm_water_tank">Nádrž na vodu</string>
+    <string name="osm_water_tank">Požiarna nádrž</string>
     <string name="osm_sty">Chliev pre ošípané</string>
     <string name="osm_navigationaid">Letecké navigačné zariadenie</string>
     <string name="osm_terminal">Letiskový terminál</string>
@@ -384,7 +384,7 @@
     <string name="osm_static_caravan">Stacionárny karavan</string>
     <string name="osm_bollard">Stĺpik</string>
     <string name="osm_block">Betónový blok</string>
-    <string name="osm_waste_disposal">Miesto na likvidáciu odpadu</string>
+    <string name="osm_waste_disposal">Kontajnery na odpad</string>
     <string name="osm_photo_booth">Fotoautomat</string>
     <string name="osm_bbq">Gril</string>
     <string name="osm_shop">Obchod</string>
@@ -481,7 +481,7 @@
     <string name="osm_cricket_nets">Kriketové siete</string>
     <string name="osm_cliff_diving">Skoky zo skál</string>
     <string name="osm_boules">Petang</string>
-    <string name="osm_bobsleigh">Bob</string>
+    <string name="osm_bobsleigh">Bobová dráha</string>
     <string name="osm_baseball">Bejzbal</string>
     <string name="osm_aikido">Aikido</string>
     <string name="osm_10pin">Bowling</string>
@@ -548,7 +548,7 @@
     <string name="osm_brothel">Nevestinec</string>
     <string name="osm_veterinary">Veterinárna klinika</string>
     <string name="osm_social_facility">Zariadenie sociálnych služieb</string>
-    <string name="osm_clinic">Klinika</string>
+    <string name="osm_clinic">Poliklinika</string>
     <string name="osm_charging_station">Nabíjacia stanica</string>
     <string name="osm_kindergarten">Materská škola</string>
     <string name="osm_ice_cream">Zmrzlináreň</string>
@@ -646,7 +646,7 @@
     <string name="osm_saddler">Sedlár</string>
     <string name="osm_plumber">Inštalatér</string>
     <string name="osm_plasterer">Omietkar</string>
-    <string name="osm_painter">Maliar</string>
+    <string name="osm_painter">Maliar a natierač</string>
     <string name="osm_jeweller">Zlatnícka dielňa</string>
     <string name="osm_floorer">Podlahár</string>
     <string name="osm_distillery">Liehovar</string>
@@ -688,7 +688,7 @@
     <string name="osm_9pin">Kolky</string>
     <string name="osm_vacant">Prázdny obchod</string>
     <string name="osm_lottery">Predajňa lotérie</string>
-    <string name="osm_trophy">Obchod s trofejami</string>
+    <string name="osm_trophy">Obchod s pohármi a medailami</string>
     <string name="osm_music">Obchod s CD a platňami</string>
     <string name="osm_games">Obchod so spoločenskými hrami</string>
     <string name="osm_tyres">Pneuservis</string>
@@ -725,7 +725,7 @@
     <string name="osm_gardener">Záhradník</string>
     <string name="osm_stable">Stajňa</string>
     <string name="osm_garage">Garáž</string>
-    <string name="osm_transportation">Dopravné zariadenie</string>
+    <string name="osm_transportation">Budova verejnej dopravy</string>
     <string name="osm_house">Dom</string>
     <string name="osm_helipad">Pristávacia plocha pre vrtuľníky</string>
     <string name="osm_apron">Odbavovacia plocha</string>

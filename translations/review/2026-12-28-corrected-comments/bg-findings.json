@@ -167,7 +167,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Sounds the same as a shop that sells watches (osm_watches); this is a workshop that makes and repairs them.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_jeweller",
@@ -187,7 +187,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Кран' heard alone can equally be a water tap; adding 'подемен' makes it the lifting machine.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_signal",
@@ -207,7 +207,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Пътен камък' is just a 'road stone'; the established name for a distance stone is 'километричен камък'.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_fire_flapper",
@@ -217,7 +217,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Device for putting out fires' would be heard as a fire extinguisher (osm_fire_extinguisher); this is a beater.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_bollard",
@@ -247,7 +247,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Сладкарски изделия' are cakes and pastries (osm_pastry); this shop sells sweets and chocolate.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_chalet",
@@ -267,7 +267,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Магазин за модели' doesn't say what kind of models; 'моделизъм' is the hobby of scale models and kits.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_rigger",
@@ -287,7 +287,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Платна' alone also means cloth or canvases, so sails are not understood.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_orienteering",
@@ -297,7 +297,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Ориентиране' alone means finding your bearings, which is confusing in a navigation app; the sport is 'спортно ориентиране'.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_climbing_adventure",
@@ -317,7 +317,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Suggests a hopper or tower silo; the farm term for a drive-in silage store is 'силажна яма'.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_range",
@@ -387,7 +387,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Студио' alone is also the everyday word for a one-room flat, which the comment rules out.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_energy",

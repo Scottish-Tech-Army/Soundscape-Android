@@ -227,7 +227,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«صيد» alone also means fishing, so this is easily heard as a fishing tackle shop.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_hunting_stand",
@@ -237,7 +237,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«صيد» alone also means fishing, so this is easily heard as a fishing platform.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_multi",
@@ -257,7 +257,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«البولز» is an unknown transliteration that sounds like the word for urine; use the name in osm_pitch_bowls.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_games",
@@ -297,7 +297,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«حطام» alone is any wreckage or debris; the feature is a shipwreck.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_geyser",
@@ -307,7 +307,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«غيزر» is also a word for a water heater in some Arabic dialects, which the comment rules out.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_hampshire_gate",

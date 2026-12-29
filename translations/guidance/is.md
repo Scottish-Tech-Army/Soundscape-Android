@@ -279,3 +279,18 @@ Left for a speaker: `osm_digester` «Rotþró» is a septic tank; is there a usu
 
 **2026-12-29 — two more vague English map names, no speaker involved.** `osm_nuclear_explosion_site` is now "Nuclear Test Site" (a weapon was tested there, it is not an accident) and `osm_apartments` "Apartment Building" (one building, not flats to rent). All `unconfirmed`.
 - `osm_apartments` «Íbúðir» → «Fjölbýlishús»
+
+**2026-12-29 — the medium findings of the review against the corrected comments, no speaker involved.** Each was judged a second time by AI, and these held up. All `unconfirmed`.
+- `osm_farm_auxiliary` «Bæjarbygging» → «Útihús»
+- `osm_video_games` «Leikjavöruverslun» → «Tölvuleikjabúð»
+- `osm_transformer_tower` «Rafmagnsturn» → «Spennistöð»
+- `osm_water_works` «Vatnsveita» → «Vatnshreinsistöð»
+- `osm_assembly_point` «Samkomusvæði» → «Söfnunarsvæði í neyð»
+- `osm_plasterer` «Pússari» → «Múrari»
+- `osm_orienteering` «Rötunarsvæði» → «Rathlaupasvæði»
+- `osm_lock_gate` «Slusshlið» → «Skipastigahlið»
+- `osm_bunker_silo` «Bunkersíló» → «Votheysgryfja»
+- `osm_milestone` «Áfangasteinn» → «Vegalengdarmerki»
+
+Left for a speaker:
+- `osm_river` «Á»: «Á» is the correct everyday word but is a single sound that may be misheard alone, while «fljót» means a large river; only a speaker can weigh this.

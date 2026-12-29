@@ -289,3 +289,19 @@ Left for a speaker: `contact_support_recording_title` «utazás rögzítése» i
 
 **2026-12-29 — two more vague English map names, no speaker involved.** `osm_nuclear_explosion_site` is now "Nuclear Test Site" (a weapon was tested there, it is not an accident) and `osm_apartments` "Apartment Building" (one building, not flats to rent). All `unconfirmed`.
 - `osm_nuclear_explosion_site` «Nukleáris robbantás helyszíne» → «Nukleáris kísérlet helyszíne»
+
+**2026-12-29 — the medium findings of the review against the corrected comments, no speaker involved.** Each was judged a second time by AI, and these held up. All `unconfirmed`.
+- `osm_bowls` «Bowls» → «Gyepbowling»
+- `osm_entrance_named_with_destination` «%1$s, %2$s, innen: %3$s» → «%1$s, %2$s a(z) %3$s felől»
+- `osm_fire_flapper` «Tűzcsapó» → «Szikracsapó»
+- `osm_survey_point` «Felmérési pont» → «Földmérési pont»
+- `osm_mast` «Antennaárboc» → «Magas oszlop»
+- `osm_croquet` «Krokett» → «Krokettpálya»
+- `osm_clinic` «Klinika» → «Rendelőintézet»
+- `osm_tax` «Adótanácsadó iroda» → «Adóügyi iroda»
+- `osm_painter` «Festő» → «Szobafestő»
+- `osm_trophy` «Trófeabolt» → «Kupa- és érembolt»
+- `osm_bunker_silo` «Takarmánysiló» → «Falközi siló»
+- `osm_wreck` «Roncs» → «Hajóroncs»
+- `osm_castle` «Vár» → «Vár vagy kastély»
+- `osm_sinkhole` «Víznyelő» → «Talajbeszakadás»

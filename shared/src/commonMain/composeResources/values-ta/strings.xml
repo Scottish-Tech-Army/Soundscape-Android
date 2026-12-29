@@ -522,7 +522,7 @@
     <string name="osm_office_building">அலுவலக கட்டிடம்</string>
     <string name="osm_school_building">பள்ளிக் கட்டிடம்</string>
     <string name="osm_covered_pavilion">கூரைப் பந்தல்</string>
-    <string name="osm_convenience_store">வசதிக் கடை</string>
+    <string name="osm_convenience_store">சிறு மளிகைக் கடை</string>
     <string name="osm_building_entrance">கட்டிட நுழைவாயில்</string>
     <string name="osm_restroom">கழிப்பறை</string>
     <string name="osm_parking_lot">வாகன நிறுத்துமிடம்</string>
@@ -531,7 +531,7 @@
     <string name="osm_gas_station">பெட்ரோல் நிலையம்</string>
     <string name="osm_bus_stop_named">பேருந்து நிறுத்தம்: %1$s</string>
     <string name="osm_recycling_bin">மறுசுழற்சி கூடை</string>
-    <string name="osm_water_fountain">குடிநீர் ஊற்று</string>
+    <string name="osm_water_fountain">குடிநீர்க் குழாய்</string>
     <string name="osm_sports_field">விளையாட்டு மைதானம்</string>
     <string name="osm_pitch_soccer">கால்பந்து மைதானம்</string>
     <string name="osm_pitch_american_football">அமெரிக்க கால்பந்து மைதானம்</string>
@@ -552,7 +552,7 @@
     <string name="osm_pitch_padel">பேடல் மைதானம்</string>
     <string name="osm_pitch_netball">வலைப்பந்து மைதானம்</string>
     <string name="osm_pitch_four_square">ஃபோர் ஸ்கொயர் மைதானம்</string>
-    <string name="osm_pitch_badminton">பூப்பந்து மைதானம்</string>
+    <string name="osm_pitch_badminton">இறகுப்பந்து மைதானம்</string>
     <string name="osm_pitch_handball">எறிபந்து மைதானம்</string>
     <string name="osm_pitch_boules">பெட்டாங்க் மைதானம்</string>
     <string name="osm_pitch_athletics">தடகளப் பாதை</string>
@@ -573,7 +573,7 @@
     <string name="osm_pitch_chess">வெளிப்புறச் சதுரங்கப் பலகை</string>
     <string name="osm_pitch_swimming">நீச்சல் பகுதி</string>
     <string name="osm_pitch_fitness">வெளிப்புற உடற்பயிற்சிப் பகுதி</string>
-    <string name="osm_pitch_climbing">மலையேற்றப் பகுதி</string>
+    <string name="osm_pitch_climbing">பாறை ஏறும் பகுதி</string>
     <string name="osm_pitch_yoga">யோகா பகுதி</string>
     <string name="osm_pitch_gymnastics">சீருடற்பயிற்சிப் பகுதி</string>
     <string name="osm_pitch_free_flying">பாராகிளைடிங் தளம்</string>
@@ -680,7 +680,7 @@
     <string name="osm_gallows">தூக்கு மேடை</string>
     <string name="osm_speed_camera">வேக கண்காணிப்பு கேமரா</string>
     <string name="osm_siren">சைரன்</string>
-    <string name="osm_pylon">மின்கம்பம்</string>
+    <string name="osm_pylon">உயர்மின் கோபுரம்</string>
     <string name="osm_mineshaft">சுரங்கக் குழி</string>
     <string name="osm_flagpole">கொடிக்கம்பம்</string>
     <string name="osm_optical_telegraph">ஒளியியல் தந்தி</string>
@@ -741,8 +741,8 @@
     <string name="osm_book_store">புத்தகக் கடை</string>
     <string name="osm_generic_place">இடம்</string>
     <string name="osm_hunting_stand">வேட்டை மேடை</string>
-    <string name="osm_game_feeding">வேட்டை விலங்கு உணவளிப்பு</string>
-    <string name="osm_crypt">நிலவறை</string>
+    <string name="osm_game_feeding">வனவிலங்குகளுக்கு உணவளிக்கும் இடம்</string>
+    <string name="osm_crypt">நிலத்தடிக் கல்லறை</string>
     <string name="osm_animal_shelter">விலங்கு தங்குமிடம்</string>
     <string name="osm_animal_boarding">விலங்கு தங்கவைப்பு மையம்</string>
     <string name="osm_blood_donation">இரத்த தான மையம்</string>
@@ -756,7 +756,7 @@
     <string name="osm_glaziery">கண்ணாடிக் கடை</string>
     <string name="osm_garages">வாகன நிறுத்தக் கொட்டகைகள்</string>
     <string name="osm_retail">கடைகள் உள்ள கட்டிடம்</string>
-    <string name="osm_hotel">ஹோட்டல்</string>
+    <string name="osm_hotel">தங்கும் விடுதி</string>
     <string name="osm_camp_site">முகாமிடம்</string>
     <string name="osm_rugby_league">ரக்பி லீக்</string>
     <string name="osm_roller_skating">ரோலர் ஸ்கேட்டிங்</string>
@@ -800,7 +800,7 @@
     <string name="osm_bobsleigh">பாப்ஸ்லெய்</string>
     <string name="osm_baseball">பேஸ்பால்</string>
     <string name="osm_aikido">ஐக்கிடோ</string>
-    <string name="osm_10pin">டென்பின் பந்துவீச்சு</string>
+    <string name="osm_10pin">டென்பின் பௌலிங்</string>
     <string name="osm_weapons">ஆயுதக் கடை</string>
     <string name="osm_pet">செல்லப்பிராணி கடை</string>
     <string name="osm_money_lender">கடன் வழங்குநர்</string>
@@ -853,7 +853,7 @@
     <string name="osm_greenhouse">பசுமை இல்லம்</string>
     <string name="osm_farm_auxiliary">பண்ணைக் கட்டிடம்</string>
     <string name="osm_civic">பொதுக் கட்டிடம்</string>
-    <string name="osm_bungalow">பங்களா</string>
+    <string name="osm_bungalow">ஒற்றைத் தள வீடு</string>
     <string name="osm_detached">தனி வீடு</string>
     <string name="osm_hair_dresser">சிகை அலங்கார நிலையம்</string>
     <string name="osm_clothing_store">ஆடை கடை</string>
@@ -880,14 +880,14 @@
     <string name="osm_motel">மோட்டல்</string>
     <string name="osm_guest_house">விருந்தினர் விடுதி</string>
     <string name="osm_wrestling">மல்யுத்தம்</string>
-    <string name="osm_toboggan">பனிச்சறுக்கு பாதை</string>
+    <string name="osm_toboggan">பனிச்சறுக்கு வண்டிப் பாதை</string>
     <string name="osm_skiing">பனிச்சறுக்கு விளையாட்டு</string>
     <string name="osm_rc_car">ரிமோட் கார் பந்தயப் பாதை</string>
     <string name="osm_paddle_tennis">பேடல் டென்னிஸ்</string>
     <string name="osm_hockey">ஹாக்கி</string>
     <string name="osm_fencing">வாள்வீச்சு விளையாட்டு</string>
     <string name="osm_bowls">பவுல்ஸ் விளையாட்டு</string>
-    <string name="osm_badminton">பூப்பந்து</string>
+    <string name="osm_badminton">இறகுப்பந்து</string>
     <string name="osm_archery">வில்வித்தை</string>
     <string name="osm_american_football">அமெரிக்க கால்பந்து</string>
     <string name="osm_travel_agency">பயண முகவர் நிலையம்</string>
@@ -956,7 +956,7 @@
     <string name="osm_miniature_golf">சிறு கோல்ஃப்</string>
     <string name="osm_building">கட்டிடம்</string>
     <string name="osm_winery">ஒயின் தயாரிப்பு ஆலை</string>
-    <string name="osm_tiler">ஓடு பதிப்பவர்</string>
+    <string name="osm_tiler">டைல்ஸ் பதிப்பவர்</string>
     <string name="osm_chimney_sweeper">புகைபோக்கி சுத்தம் செய்பவர்</string>
     <string name="osm_stand_builder">கண்காட்சி மேடை அமைப்பவர்</string>
     <string name="osm_saddler">தோல் சேணம் தயாரிப்பவர்</string>
@@ -969,7 +969,7 @@
     <string name="osm_carpet_layer">கம்பளம் பதிப்பவர்</string>
     <string name="osm_beekeeper">தேனீ வளர்ப்பவர்</string>
     <string name="osm_public">பொது கட்டிடம்</string>
-    <string name="osm_dormitory">பொது உறைவிடம்</string>
+    <string name="osm_dormitory">மாணவர் விடுதி</string>
     <string name="osm_apartments">அடுக்குமாடிக் குடியிருப்புகள்</string>
     <string name="osm_internet_cafe">இணைய கஃபே</string>
     <string name="osm_shoe_shop">காலணி கடை</string>
@@ -978,7 +978,7 @@
     <string name="osm_coworking_space">பகிர்வு பணியிடம்</string>
     <string name="osm_stripclub">ஆடையவிழ் நடன விடுதி</string>
     <string name="osm_ev_charging">மின்சார வாகன மின்னூட்டம்</string>
-    <string name="osm_pub">மதுக்கடை (பப்)</string>
+    <string name="osm_pub">பப்</string>
     <string name="osm_obstacle_course">தடை ஓட்டப் பாதை</string>
     <string name="osm_volleyball">கைப்பந்து</string>
     <string name="osm_tennis">டென்னிஸ்</string>
@@ -1021,7 +1021,7 @@
     <string name="osm_doityourself">சொந்தமாகச் செய் (DIY) கடை</string>
     <string name="osm_bathroom_furnishing">குளியலறை பொருட்கள் கடை</string>
     <string name="osm_medical_supply">மருத்துவ உபகரணக் கடை</string>
-    <string name="osm_variety_store">பல்பொருள் அங்காடி</string>
+    <string name="osm_variety_store">மலிவு விலைப் பொருட்கள் கடை</string>
     <string name="osm_second_hand">பழைய பொருட்கள் கடை</string>
     <string name="osm_charity">தொண்டு நிறுவன கடை</string>
     <string name="osm_fashion">ஃபேஷன் கடை</string>
@@ -1072,10 +1072,10 @@
     <string name="osm_paragliding">பாராகிளைடிங் தளம்</string>
     <string name="osm_parachuting">பாராசூட் தளம்</string>
     <string name="osm_motocross">மோட்டோகிராஸ் பாதை</string>
-    <string name="osm_ice_skating">பனிச் சறுக்கு மைதானம்</string>
+    <string name="osm_ice_skating">ஐஸ் ஸ்கேட்டிங் மைதானம்</string>
     <string name="osm_horse_racing">குதிரை பந்தய பாதை</string>
     <string name="osm_dog_racing">நாய் பந்தய பாதை</string>
-    <string name="osm_climbing">மலையேற்றப் பகுதி</string>
+    <string name="osm_climbing">பாறை ஏறும் பகுதி</string>
     <string name="osm_chess">சதுரங்க கழகம்</string>
     <string name="osm_canadian_football">கனேடிய கால்பந்து மைதானம்</string>
     <string name="osm_beachvolleyball">கடற்கரை கைப்பந்து மைதானம்</string>
@@ -1085,7 +1085,7 @@
     <string name="osm_ticket">டிக்கெட் அலுவலகம்</string>
     <string name="osm_stationery">எழுதுபொருள் கடை</string>
     <string name="osm_video_games">வீடியோ கேம் கடை</string>
-    <string name="osm_model">மாதிரி பொருட்கள் கடை</string>
+    <string name="osm_model">மினியேச்சர் மாடல் கடை</string>
     <string name="osm_frame">படச்சட்ட கடை</string>
     <string name="osm_art">கலைப் பொருட்கள் கடை</string>
     <string name="osm_car_parts">கார் உதிரி பாகங்கள் கடை</string>

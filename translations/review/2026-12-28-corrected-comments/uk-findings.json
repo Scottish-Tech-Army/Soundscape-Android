@@ -117,7 +117,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Валун» is a loose, rounded boulder, while this is rock that is part of the ground.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_stone",
@@ -277,7 +277,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Almost the same name as osm_pastry «Кондитерська», but this shop sells sweets and chocolate, not cakes.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_educational_institution",
@@ -377,7 +377,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Магазин рам» could be window or bicycle frames; a shop that frames pictures is a «багетна майстерня».",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_art",
@@ -397,7 +397,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Bare «моделей» doesn't say what kind of models and can be heard as fashion models or product models.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_insulation",
@@ -437,7 +437,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Уламки» just means debris; nothing says it is a shipwreck.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_water_point",

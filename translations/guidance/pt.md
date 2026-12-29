@@ -193,3 +193,17 @@ Left for a speaker: `beacon_styles_drop` «Queda» (Microsoft's, "a fall"): «Go
 
 **2026-12-29 — two more vague English map names, no speaker involved.** `osm_nuclear_explosion_site` is now "Nuclear Test Site" (a weapon was tested there, it is not an accident) and `osm_apartments` "Apartment Building" (one building, not flats to rent). All `unconfirmed`.
 - `osm_apartments` «Apartamentos» → «Prédio de apartamentos»
+
+**2026-12-29 — the medium findings of the review against the corrected comments, no speaker involved.** Each was judged a second time by AI, and these held up. All `unconfirmed`.
+- `osm_waste_disposal` «Eliminação de resíduos» → «Contentores de lixo»
+- `osm_cabin` «Choupana» → «Casa de madeira»
+- `osm_bunker` «Abrigo subterrâneo» → «Bunker militar»
+- `osm_toboggan` «Pista de tobogã» → «Pista de trenós»
+- `osm_stable` «Estábulo» → «Cavalariça»
+- `osm_stonemason` «Canteiro» → «Oficina de cantaria»
+- `osm_reservoir` «Reservatório» → «Albufeira»
+- `osm_wreck` «Destroços» → «Navio naufragado»
+
+Left for a speaker:
+- `osm_water_fountain`: would «Fonte de água potável» be clearer than Microsoft's «Fonte», which can be an ornamental fountain?
+- `osm_construction`: would «Estaleiro de obras» be clearer than Microsoft's «Construção»?

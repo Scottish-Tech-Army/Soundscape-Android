@@ -33,7 +33,7 @@
     <string name="osm_stationery">স্টেশনারি দোকান</string>
     <string name="osm_video_games">ভিডিও গেমের দোকান</string>
     <string name="osm_model">মডেলের দোকান</string>
-    <string name="osm_frame">ফ্রেমের দোকান</string>
+    <string name="osm_frame">ছবি বাঁধাইয়ের দোকান</string>
     <string name="osm_art">শিল্পকর্মের দোকান</string>
     <string name="osm_car_parts">গাড়ির যন্ত্রাংশের দোকান</string>
     <string name="osm_radiotechnics">রেডিও সরঞ্জামের দোকান</string>
@@ -46,7 +46,7 @@
     <string name="osm_shoes">জুতার দোকান</string>
     <string name="osm_leather">চামড়াজাত পণ্যের দোকান</string>
     <string name="osm_general">মুদি দোকান</string>
-    <string name="osm_seafood">সামুদ্রিক খাবারের দোকান</string>
+    <string name="osm_seafood">মাছের দোকান</string>
     <string name="osm_organic">জৈব পণ্যের দোকান</string>
     <string name="osm_greengrocer">আনাজের দোকান</string>
     <string name="osm_chocolate">চকোলেটের দোকান</string>
@@ -61,13 +61,13 @@
     <string name="osm_ses_station">জরুরি পরিষেবা স্টেশন</string>
     <string name="osm_lifeguard_place">লাইফগার্ড পোস্ট</string>
     <string name="osm_stonemason">পাথরের মিস্ত্রি</string>
-    <string name="osm_scaffolder">স্ক্যাফোল্ডার</string>
+    <string name="osm_scaffolder">ভারা বাঁধার মিস্ত্রি</string>
     <string name="osm_sailmaker">পাল প্রস্তুতকারক</string>
     <string name="osm_photographic_laboratory">ফটোগ্রাফিক ল্যাবরেটরি</string>
     <string name="osm_photographer">আলোকচিত্রী</string>
     <string name="osm_insulation">তাপ নিরোধক বসানোর কারিগর</string>
     <string name="osm_electrician">ইলেকট্রিশিয়ান</string>
-    <string name="osm_dressmaker">পোশাক প্রস্তুতকারক</string>
+    <string name="osm_dressmaker">মহিলাদের পোশাকের দর্জি</string>
     <string name="osm_caterer">ক্যাটারার</string>
     <string name="osm_terrace">সারিবদ্ধ বাড়ি</string>
     <string name="osm_toy_shop">খেলনার দোকান</string>
@@ -83,7 +83,7 @@
     <string name="osm_waterfall">জলপ্রপাত</string>
     <string name="osm_boatyard">নৌকা তৈরির কারখানা</string>
     <string name="osm_theme_park">থিম পার্ক</string>
-    <string name="osm_roundhouse">রাউন্ডহাউস</string>
+    <string name="osm_roundhouse">রেল ইঞ্জিনের গোলাকার শেড</string>
     <string name="osm_generator">জেনারেটর</string>
     <string name="osm_beach">সৈকত</string>
     <string name="osm_naval_base">নৌঘাঁটি</string>
@@ -179,12 +179,12 @@
     <string name="osm_gasometer">গ্যাস ধারক</string>
     <string name="osm_water_park">ওয়াটার পার্ক</string>
     <string name="osm_bandstand">ব্যান্ডস্ট্যান্ড</string>
-    <string name="osm_wreck">ভগ্নাবশেষ</string>
+    <string name="osm_wreck">জাহাজের ধ্বংসাবশেষ</string>
     <string name="osm_pillory">প্রকাশ্য শাস্তির খুঁটি</string>
     <string name="osm_monastery">মঠ</string>
     <string name="osm_locomotive">রেল ইঞ্জিন</string>
     <string name="osm_fort">দুর্গ</string>
-    <string name="osm_services">সার্ভিস এলাকা</string>
+    <string name="osm_services">হাইওয়ের বিশ্রাম এলাকা</string>
     <string name="osm_lifeguard_tower">লাইফগার্ড টাওয়ার</string>
     <string name="osm_temple">মন্দির</string>
     <string name="osm_national_park">জাতীয় উদ্যান</string>
@@ -213,7 +213,7 @@
     <string name="osm_gallows">ফাঁসিকাঠ</string>
     <string name="osm_speed_camera">স্পিড ক্যামেরা</string>
     <string name="osm_siren">সাইরেন</string>
-    <string name="osm_pylon">পাইলন</string>
+    <string name="osm_pylon">বিদ্যুতের টাওয়ার</string>
     <string name="osm_mineshaft">খনি শ্যাফট</string>
     <string name="osm_flagpole">পতাকা দণ্ড</string>
     <string name="osm_optical_telegraph">অপটিক্যাল টেলিগ্রাফ</string>
@@ -225,7 +225,7 @@
     <string name="osm_stone">পাথর</string>
     <string name="osm_surveillance">সিসিটিভি ক্যামেরা</string>
     <string name="osm_monitoring_station">পর্যবেক্ষণ কেন্দ্র</string>
-    <string name="osm_wayside_shrine">পথপার্শ্বের মন্দির</string>
+    <string name="osm_wayside_shrine">পথপার্শ্বের ছোট উপাসনাস্থল</string>
     <string name="osm_wayside_cross">পথপার্শ্বের ক্রুশ</string>
     <string name="osm_tomb">সমাধি</string>
     <string name="osm_traffic_signals">ট্র্যাফিক সিগন্যাল</string>
@@ -233,7 +233,7 @@
     <string name="osm_static_caravan">স্থির ক্যারাভান</string>
     <string name="osm_bollard">বোলার্ড</string>
     <string name="osm_block">পথ আটকানোর ব্লক</string>
-    <string name="osm_waste_disposal">বর্জ্য নিষ্কাশন</string>
+    <string name="osm_waste_disposal">আবর্জনা ফেলার স্থান</string>
     <string name="osm_photo_booth">ফটো বুথ</string>
     <string name="osm_bbq">বারবিকিউ</string>
     <string name="osm_shop">দোকান</string>
@@ -244,14 +244,14 @@
     <string name="osm_mobile_phone">মোবাইল ফোনের দোকান</string>
     <string name="osm_carpet">কার্পেটের দোকান</string>
     <string name="osm_trade">নির্মাণসামগ্রীর দোকান</string>
-    <string name="osm_garden_centre">বাগান কেন্দ্র</string>
+    <string name="osm_garden_centre">বাগান সামগ্রীর দোকান</string>
     <string name="osm_florist">ফুলের দোকান</string>
     <string name="osm_fireplace">ফায়ারপ্লেসের দোকান</string>
     <string name="osm_massage">ম্যাসাজ</string>
     <string name="osm_herbalist">ভেষজ ওষুধের দোকান</string>
     <string name="osm_bag">ব্যাগের দোকান</string>
     <string name="osm_pastry">পেস্ট্রির দোকান</string>
-    <string name="osm_deli">ডেলি দোকান</string>
+    <string name="osm_deli">তৈরি খাবারের দোকান</string>
     <string name="osm_beverages">পানীয়ের দোকান</string>
     <string name="osm_alcohol">মদের দোকান</string>
     <string name="osm_substation">সাবস্টেশন</string>
@@ -267,7 +267,7 @@
     <string name="osm_metal_construction">ধাতব নির্মাণ কারখানা</string>
     <string name="osm_handicraft">হস্তশিল্পের কারখানা</string>
     <string name="osm_cowshed">গোয়ালঘর</string>
-    <string name="osm_cabin">কেবিন</string>
+    <string name="osm_cabin">কাঠের ছোট ঘর</string>
     <string name="osm_barn">শস্যাগার</string>
     <string name="osm_warehouse">গুদাম</string>
     <string name="osm_houseboat">হাউসবোট</string>
@@ -287,7 +287,7 @@
     <string name="osm_biergarten">বিয়ার গার্ডেন</string>
     <string name="osm_running">দৌড়ানোর ট্র্যাক</string>
     <string name="osm_glaziery">কাচের দোকান</string>
-    <string name="osm_garages">গ্যারেজ</string>
+    <string name="osm_garages">গাড়ি রাখার সারিবদ্ধ গ্যারেজ</string>
     <string name="osm_retail">দোকানের ভবন</string>
     <string name="osm_hotel">হোটেল</string>
     <string name="osm_camp_site">ক্যাম্পসাইট</string>
@@ -370,7 +370,7 @@
     <string name="osm_adult_gaming_centre">জুয়ার আর্কেড</string>
     <string name="osm_window_construction">জানালা নির্মাণ</string>
     <string name="osm_upholsterer">আসবাবের গদি কারিগর</string>
-    <string name="osm_shoemaker">জুতা প্রস্তুতকারক</string>
+    <string name="osm_shoemaker">জুতা তৈরি ও মেরামতের দোকান</string>
     <string name="osm_sawmill">করাতকল</string>
     <string name="confect_name_pavement">ফুটপাত</string>
     <string name="confect_name_dead_end">শেষ প্রান্ত</string>
@@ -558,7 +558,7 @@
     <string name="osm_office">অফিস</string>
     <string name="osm_school">স্কুল</string>
     <string name="osm_entrance">প্রবেশপথ</string>
-    <string name="osm_assembly_point">সমাবেশ স্থল</string>
+    <string name="osm_assembly_point">জরুরি সমাবেশ স্থল</string>
     <string name="osm_cycle_barrier">সাইকেল বাধা</string>
     <string name="osm_turnstile">টার্নস্টাইল</string>
     <string name="osm_cattle_grid">গবাদি পশু আটকানোর গ্রিড</string>
@@ -594,7 +594,7 @@
     <string name="osm_guide">ট্যুর গাইড অফিস</string>
     <string name="osm_water">জল</string>
     <string name="osm_fire_hose">ফায়ার হোস</string>
-    <string name="osm_fire_flapper">ফায়ার ফ্ল্যাপার</string>
+    <string name="osm_fire_flapper">আগুন নেভানোর ঝাড়ু</string>
     <string name="osm_information_point">তথ্য কেন্দ্র</string>
     <string name="osm_wetland">জলাভূমি</string>
     <string name="osm_mud">কাদা</string>
@@ -605,7 +605,7 @@
     <string name="osm_survey_point">জরিপ বিন্দু</string>
     <string name="osm_snow_net">তুষার জাল</string>
     <string name="osm_silo">সাইলো</string>
-    <string name="osm_mast">মাস্ট</string>
+    <string name="osm_mast">উঁচু খুঁটি</string>
     <string name="osm_bird_hide">পাখি পর্যবেক্ষণ ঘাঁটি</string>
     <string name="osm_transformer_tower">ট্রান্সফরমার টাওয়ার</string>
     <string name="directions_transit_stop_near_poi">%2$s-এর কাছে %1$s</string>
@@ -948,7 +948,7 @@
     <string name="osm_car_repair">গাড়ি মেরামতের দোকান</string>
     <string name="osm_hifi">অডিও সরঞ্জামের দোকান</string>
     <string name="osm_lamps">বাতির দোকান</string>
-    <string name="osm_kitchen">রান্নাঘরের সরঞ্জামের দোকান</string>
+    <string name="osm_kitchen">মডুলার কিচেনের দোকান</string>
     <string name="osm_interior_decoration">অন্দরসজ্জার দোকান</string>
     <string name="osm_houseware">গৃহস্থালি সামগ্রীর দোকান</string>
     <string name="osm_erotic">প্রাপ্তবয়স্কদের সামগ্রীর দোকান</string>
@@ -1047,7 +1047,7 @@
     <string name="osm_realtor">রিয়েল এস্টেট এজেন্ট</string>
     <string name="osm_company">কোম্পানি</string>
     <string name="osm_accountant">হিসাবরক্ষক</string>
-    <string name="osm_bunker_silo">বাংকার সাইলো</string>
+    <string name="osm_bunker_silo">পশুখাদ্যের খোলা সাইলো</string>
     <string name="osm_hackerspace">হ্যাকারস্পেস</string>
     <string name="osm_lifeguard_base">লাইফগার্ড কেন্দ্র</string>
     <string name="osm_roofer">ছাদ নির্মাতা</string>
@@ -1055,7 +1055,7 @@
     <string name="osm_parquet_layer">কাঠের মেঝে বসানোর কারিগর</string>
     <string name="osm_gardener">মালী</string>
     <string name="osm_stable">আস্তাবল</string>
-    <string name="osm_garage">গ্যারেজ</string>
+    <string name="osm_garage">গাড়ি রাখার গ্যারেজ</string>
     <string name="osm_transportation">পরিবহন স্থাপনা</string>
     <string name="osm_house">বাড়ি</string>
     <string name="osm_helipad">হেলিপ্যাড</string>
@@ -1257,7 +1257,7 @@
     <string name="osm_bay">উপসাগর</string>
     <string name="osm_barracks">ব্যারাক</string>
     <string name="osm_windmill">বায়ুকল</string>
-    <string name="osm_watermill">জলকল</string>
+    <string name="osm_watermill">জলচালিত মিল</string>
     <string name="osm_communications_tower">যোগাযোগ টাওয়ার</string>
     <string name="osm_swimming_area">সাঁতারের এলাকা</string>
     <string name="osm_slipway">নৌকা নামানোর ঢাল</string>
@@ -1268,7 +1268,7 @@
     <string name="osm_city_gate">নগর তোরণ</string>
     <string name="osm_castle">দুর্গ</string>
     <string name="osm_aircraft">বিমান</string>
-    <string name="osm_digester">পয়ঃডাইজেস্টার</string>
+    <string name="osm_digester">বায়োগ্যাস ট্যাংক</string>
     <string name="osm_sally_port">সুরক্ষিত প্রবেশদ্বার</string>
     <string name="osm_aerodrome">বিমানক্ষেত্র</string>
     <string name="osm_shopping_mall">শপিং মল</string>
@@ -1295,8 +1295,8 @@
     <string name="osm_car_rental">গাড়ি ভাড়া</string>
     <string name="osm_pedestrianised_area">পথচারী এলাকা</string>
     <string name="osm_escalator">এস্কেলেটর</string>
-    <string name="osm_shelter">আশ্রয়স্থল</string>
-    <string name="osm_water_point">পানির কল</string>
+    <string name="osm_shelter">ছাউনি</string>
+    <string name="osm_water_point">জল ভরার স্থান</string>
     <string name="osm_subway_entrance">পাতাল রেল প্রবেশপথ</string>
     <string name="osm_cave_entrance">গুহার প্রবেশপথ</string>
     <string name="osm_swing_gate">পাশে ঘোরা ব্যারিয়ার</string>

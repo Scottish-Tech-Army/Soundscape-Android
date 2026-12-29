@@ -190,3 +190,12 @@ Left for a speaker: `osm_chemist` is «Apotek», the same as the pharmacy. The l
 
 **2026-12-29 — two more vague English map names, no speaker involved.** `osm_nuclear_explosion_site` is now "Nuclear Test Site" (a weapon was tested there, it is not an accident) and `osm_apartments` "Apartment Building" (one building, not flats to rent). All `unconfirmed`.
 - `osm_apartments` «Lägenheter» → «Flerbostadshus»
+
+**2026-12-29 — the medium findings of the review against the corrected comments, no speaker involved.** Each was judged a second time by AI, and these held up. All `unconfirmed`.
+- `osm_crane` «Kran» → «Lyftkran»
+- `osm_sports_field` «Idrottsplats» → «Idrottsplan»
+- `osm_assembly_point` «Samlingsplats» → «Återsamlingsplats»
+- `osm_social_centre` «Socialt centrum» → «Samlingslokal»
+- `osm_folly` «Folly» → «Prydnadsbyggnad»
+- `osm_transportation` «Transportanläggning» → «Byggnad för kollektivtrafik»
+- `osm_farm` «Gård» → «Bondgård»

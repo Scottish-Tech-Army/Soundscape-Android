@@ -47,7 +47,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Marmaro' is a spring or ornamental fountain (used for both), so nothing says this is drinking water.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_pitch_skateboard",
@@ -57,7 +57,7 @@
     "severity": "medium",
     "category": "terminology",
     "reason": "'Sketi' sounds the same as the 'Isketi' used for ice and roller skating rinks.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_skateboard",
@@ -67,7 +67,7 @@
     "severity": "medium",
     "category": "terminology",
     "reason": "'Sketi' sounds the same as the 'Isketi' used for ice and roller skating.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_path",
@@ -77,7 +77,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Says 'small road', which can be heard as a minor road for vehicles rather than a footpath.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_raceway",
@@ -87,7 +87,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Racing field' doesn't say it is for motor vehicles and can be heard as a running or horse track.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_transit",
@@ -107,7 +107,7 @@
     "severity": "medium",
     "category": "terminology",
     "reason": "'Zagaye' alone means 'going round' or a round; the everyday Hausa word for a roundabout is 'shataletale'.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_cattle_grid",
@@ -157,7 +157,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Measuring place' doesn't convey a surveyors' pillar or marker.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_mast",
@@ -167,7 +167,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Says 'aerial pole', but the comment says masts are not only for aerials.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_transformer_tower",
@@ -177,7 +177,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Electricity tower' will be heard as a pylon; this is a small building housing a transformer.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_signal",
@@ -217,7 +217,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Place for hanging' can be heard as somewhere to hang things.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_traffic_cones",
@@ -247,7 +247,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Sa ido' means surveillance or supervision; this station measures air, weather or water.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_fireplace",
@@ -297,7 +297,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Shiryayye' means 'arranged', so it isn't heard as a cupboard or shelf.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_garages",
@@ -307,7 +307,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Same words as a car park (plural), so lock-up garages are heard as public parking.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_garage",
@@ -327,7 +327,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Bare 'sansani' is normally a military or displaced people's camp.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_multi",
@@ -367,7 +367,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Horar da tsaro' is heard as training security forces, not safety training.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_casino",
@@ -377,7 +377,7 @@
     "severity": "medium",
     "category": "terminology",
     "reason": "Same name as osm_gambling, whose comment says it isn't a casino.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_antiques",
@@ -387,7 +387,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Kayayyakin gargajiya' are traditional or cultural goods, not antiques.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_architect",
@@ -397,7 +397,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Buildings office' sounds like a construction or public works office, not an architect.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_detached",
@@ -407,7 +407,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Gida daban' means 'a different house'.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_diving",
@@ -427,7 +427,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Mafaka' is any refuge or shelter; nothing says it is a military bunker.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_rc_car",
@@ -457,7 +457,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Pet care place' sounds like boarding or a vet, not grooming.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_kitchen",
@@ -467,7 +467,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Cooking things' suggests pots and pans; the shop sells fitted kitchens.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_beauty",
@@ -527,7 +527,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Bene' is an upper storey, not a floor surface ('daɓe').",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_dormitory",
@@ -537,7 +537,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Ɗakin kwana' is a single bedroom, which the comment rules out; this is a building.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_climbing_adventure",
@@ -597,7 +597,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Bathing things' suggests soap and towels, not bathroom fixtures.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_rigger",
@@ -627,7 +627,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Cibiyar fasaha' is heard as a technology centre.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_gallery",
@@ -637,7 +637,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Nunin fasaha' is heard as a technology exhibition.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_organic",
@@ -647,7 +647,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Shop of natural/creation things' doesn't convey organic food.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_chemist",
@@ -687,7 +687,7 @@
     "severity": "medium",
     "category": "terminology",
     "reason": "Same words as the convenience store 'Ƙaramin Kanti', only reordered.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_planetarium",
@@ -697,7 +697,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Centre for studying space' sounds like an observatory or space agency, not a star show theatre.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_attraction",
@@ -747,7 +747,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Place of service' doesn't convey a motorway stop with fuel, food and toilets.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_windmill",
@@ -757,7 +757,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Wind engine' sounds like a fan or air machine; nothing says it is a mill.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_watermill",
@@ -767,7 +767,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Water engine' sounds like a water pump; nothing says it is a mill.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_sally_port",
@@ -797,7 +797,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Wurin bincike' is heard as a research or investigation site; a checkpoint is commonly 'shingen bincike'.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_car_sharing",
@@ -807,7 +807,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Rabon mota' means giving out or dividing a car.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_boat_sharing",
@@ -817,7 +817,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Rabo' means giving out or dividing, not shared use.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_water_point",
@@ -827,7 +827,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Water place' can be heard as a pond or wet area; this is where containers are filled.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_platform",
@@ -837,7 +837,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Dandali' is an open public square; nothing says it is where passengers wait.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_hampshire_gate",
@@ -897,6 +897,6 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Names the food, not the shop that sells it.",
-    "status": "open"
+    "status": "changed"
   }
 ]

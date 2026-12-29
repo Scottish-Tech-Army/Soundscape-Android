@@ -117,7 +117,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Protisněhová zábrana\" is a fence against drifting snow beside a road; this one prevents avalanches on a steep slope.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_surveillance",
@@ -207,7 +207,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Sýrárna\" is mainly a dairy where cheese is made, not a cheese shop.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_cosmetics",
@@ -217,7 +217,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Kosmetika\" alone is commonly the sign of a beauty salon, which is osm_beauty; this is a shop.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_stand_builder",
@@ -237,7 +237,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Trofeje\" on a shop suggests hunting trophies; sports awards are \"poháry a medaile\".",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_vacant",
@@ -257,7 +257,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Dopravní zařízení\" is the official term for road equipment such as cones and barriers, not a public transport building.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_skating",
@@ -267,7 +267,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Kluziště\" is only an ice rink, but the comment says it can be for ice or roller skating.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_seafood",
@@ -277,7 +277,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Mořské plody\" means shellfish and the like, not fish, so a fishmonger is not recognised.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_free_flying",
@@ -297,7 +297,7 @@
     "severity": "medium",
     "category": "terminology",
     "reason": "Starts with \"Čerpací stanice\", the name of a petrol station, so it is easily misheard, and it can also pump sewage.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_castle",
@@ -307,7 +307,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Hrad\" is only a fortified medieval castle; Czech calls a palace or chateau \"zámek\", which this tag also covers.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_rescue_station",
@@ -317,7 +317,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Záchranná stanice\" is commonly a rescue centre for wild animals.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_training_area",

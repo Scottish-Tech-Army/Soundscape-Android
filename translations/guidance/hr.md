@@ -213,3 +213,19 @@ Not changed: «preko» in the `_via` strings has the wrong case with the app's o
 
 **2026-12-29 — two more vague English map names, no speaker involved.** `osm_nuclear_explosion_site` is now "Nuclear Test Site" (a weapon was tested there, it is not an accident) and `osm_apartments` "Apartment Building" (one building, not flats to rent). All `unconfirmed`.
 - `osm_nuclear_explosion_site` «Mjesto nuklearne eksplozije» → «Mjesto nuklearnog pokusa»
+
+**2026-12-29 — the medium findings of the review against the corrected comments, no speaker involved.** Each was judged a second time by AI, and these held up. All `unconfirmed`.
+- `osm_monitoring_station` «Motriteljska stanica» → «Mjerna postaja»
+- `osm_trade` «Obrtnička trgovina» → «Trgovina za obrtnike»
+- `osm_metal_construction` «Metalne konstrukcije» → «Radionica za obradu metala»
+- `osm_antiques` «Antikvarijat» → «Trgovina antikvitetima»
+- `osm_amusement_arcade` «Igraonica s automatima» → «Igraonica s videoigrama»
+- `osm_adult_gaming_centre` «Salon s automatima» → «Automat klub»
+- `osm_basket_maker` «Košaraš» → «Izrada košara»
+- `osm_clinic` «Klinika» → «Poliklinika»
+- `osm_bowls` «Kuglanje na travi» → «Boćanje na travi»
+- `osm_payment_centre` «Platno mjesto» → «Uplatno mjesto»
+- `osm_telecommunication` «Trgovina telekomunikacijskom opremom» → «Telekomunikacijska tvrtka»
+- `osm_tax` «Ured za porezno savjetovanje» → «Ured za porezna pitanja»
+- `osm_seafood` «Trgovina morskim plodovima» → «Ribarnica»
+- `osm_sport` «Sportski teren» → «Sportski objekt»

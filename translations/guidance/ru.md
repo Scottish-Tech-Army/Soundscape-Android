@@ -200,3 +200,13 @@ Held for a speaker, because the wording is Yurt Page's: `directions_traveling_*`
 
 **2026-12-29 — two more vague English map names, no speaker involved.** `osm_nuclear_explosion_site` is now "Nuclear Test Site" (a weapon was tested there, it is not an accident) and `osm_apartments` "Apartment Building" (one building, not flats to rent). All `unconfirmed`.
 - `osm_nuclear_explosion_site` «Место ядерного взрыва» → «Место ядерного испытания»
+
+**2026-12-29 — the medium findings of the review against the corrected comments, no speaker involved.** Each was judged a second time by AI, and these held up. All `unconfirmed`.
+- `osm_path` «Тропа» → «Дорожка»
+- `osm_tax` «Налоговый консультант» → «Офис по налоговым вопросам»
+- `osm_orienteering` «Место для ориентирования» → «Место для спортивного ориентирования»
+- `osm_general` «Универсальный магазин» → «Магазин смешанных товаров»
+- `osm_stonemason` «Каменщик» → «Мастер по камню»
+- `osm_terrace` «Дома рядовой застройки» → «Таунхаусы»
+- `osm_wreck` «Обломки» → «Остов корабля»
+- `osm_dock` «Пристань» → «Корабельный док»

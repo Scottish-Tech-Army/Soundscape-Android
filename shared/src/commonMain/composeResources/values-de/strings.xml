@@ -353,7 +353,7 @@
     <string name="osm_gate">Tor</string>
     <string name="osm_restroom">Toilette</string>
     <string name="osm_parking_lot">Parkplatz</string>
-    <string name="osm_parking_entrance">Parkplatzeinfahrt</string>
+    <string name="osm_parking_entrance">Parkhauseinfahrt</string>
     <string name="osm_bench">Sitzbank</string>
     <string name="osm_taxi_waiting_area">Taxi-Wartebereich</string>
     <string name="osm_post_office">Postamt</string>
@@ -1135,7 +1135,7 @@ Bitte melden Sie weiterhin alle Probleme, egal wie klein, über „Support konta
     <string name="osm_water_works">Wasserwerk</string>
     <string name="osm_telescope">Teleskop</string>
     <string name="osm_pier">Pier</string>
-    <string name="osm_observatory">Sternwarte</string>
+    <string name="osm_observatory">Observatorium</string>
     <string name="osm_reservoir">Speicherbecken</string>
     <string name="osm_monument">Denkmal</string>
     <string name="osm_battlefield">Schlachtfeld</string>
@@ -1185,7 +1185,7 @@ Bitte melden Sie weiterhin alle Probleme, egal wie klein, über „Support konta
     <string name="osm_chapel">Kapelle</string>
     <string name="osm_cathedral">Kathedrale</string>
     <string name="osm_train_terminal">Kopfbahnhof</string>
-    <string name="osm_college">Hochschule</string>
+    <string name="osm_college">Fachschule</string>
     <string name="osm_arts_centre">Kulturzentrum</string>
     <string name="osm_ranger_station">Rangerstation</string>
     <string name="osm_hospital">Krankenhaus</string>
@@ -1267,7 +1267,7 @@ Bitte melden Sie weiterhin alle Probleme, egal wie klein, über „Support konta
     <string name="osm_police">Polizeiwache</string>
     <string name="osm_embassy">Botschaft</string>
     <string name="osm_bus_station">Busbahnhof</string>
-    <string name="osm_station">Station</string>
+    <string name="osm_station">Bahnhof</string>
     <string name="osm_toll_booth">Mautstelle</string>
     <string name="osm_lift">Aufzug</string>
     <string name="osm_unmanaged_crossing">Fußgängerüberweg ohne Ampel</string>
@@ -1354,7 +1354,7 @@ Bitte melden Sie weiterhin alle Probleme, egal wie klein, über „Support konta
     <string name="osm_wood">Wald</string>
     <string name="osm_pavillion">Sportheim</string>
     <string name="osm_sport">Sportanlage</string>
-    <string name="osm_health_food">Naturkostladen</string>
+    <string name="osm_health_food">Reformhaus</string>
     <string name="osm_events_venue">Veranstaltungsort</string>
     <string name="menu_help">Hilfe</string>
     <string name="tour_welcome">Willkommen zum geführten Tutorial. Dieses Tutorial führt Sie durch die wichtigsten Funktionen der App. Sie können das Tutorial jederzeit beenden, indem Sie im Hauptmenü auf „Geführtes Tutorial abbrechen“ tippen. Beginnen wir mit „Orte in der Nähe“. Damit können Sie Points of Interest finden. Die Schaltfläche „Orte in der Nähe“ befindet sich auf dem Startbildschirm direkt unter der Suchleiste. Tippen Sie jetzt darauf, um es auszuprobieren.</string>

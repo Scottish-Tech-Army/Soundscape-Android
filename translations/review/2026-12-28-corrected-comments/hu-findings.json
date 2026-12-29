@@ -117,7 +117,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "The English word is left untranslated and is easily heard as Bowling, the name of tenpin bowling; osm_pitch_bowls already uses gyepbowling.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_entrance_named_with_destination",
@@ -127,7 +127,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Innen means from here, so the entrance's street sounds like a direction away from the listener; felől says from that side.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_transit",
@@ -177,7 +177,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Differs from tűzcsap (fire hydrant) by one final vowel, so it is likely to be misheard.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_survey_point",
@@ -187,7 +187,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Felmérés is an assessment or opinion survey; land surveying is földmérés.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_mast",
@@ -197,7 +197,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Says an aerial mast, but the comment says masts also carry lights and other equipment.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_signal",
@@ -267,7 +267,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Krokett alone is heard first as the potato croquette; adding pálya makes it the game.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_clinic",
@@ -277,7 +277,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Klinika usually means a university hospital with beds; this is an outpatient centre with several doctors.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_tax",
@@ -287,7 +287,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Always says tax adviser, but it can be the government tax office and the data doesn't say which.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_educational_institution",
@@ -307,7 +307,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Festő alone is also an artist, which the comment rules out.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_jeweller",
@@ -337,7 +337,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Trófea usually means a hunting trophy; the shop sells cups, medals and awards.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_music",
@@ -367,7 +367,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Says any feed silo, including a tower silo, which the comment rules out.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_art",
@@ -397,7 +397,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Roncs alone is usually a wrecked car; the feature is a shipwreck.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_castle",
@@ -407,7 +407,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Vár is only a fortified castle; the tag also covers palaces, which Hungarian calls kastély.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_swing_gate",
@@ -457,7 +457,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Víznyelő in everyday use is a street drain; the feature is a collapsed hole in the ground.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_milestone",

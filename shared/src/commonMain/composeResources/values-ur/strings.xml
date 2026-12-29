@@ -193,7 +193,7 @@
     <string name="osm_realtor">پراپرٹی ڈیلر</string>
     <string name="osm_company">کمپنی</string>
     <string name="osm_accountant">اکاؤنٹنٹ</string>
-    <string name="osm_bunker_silo">بنکر سائیلو</string>
+    <string name="osm_bunker_silo">چارے کا کھلا گودام</string>
     <string name="osm_hackerspace">ہیکر اسپیس</string>
     <string name="osm_lifeguard_base">لائف گارڈ اسٹیشن</string>
     <string name="osm_roofer">چھت ساز</string>
@@ -205,7 +205,7 @@
     <string name="osm_transportation">نقل و حمل کی سہولت</string>
     <string name="osm_house">گھر</string>
     <string name="osm_helipad">ہیلی پیڈ</string>
-    <string name="osm_apron">ہوائی جہازوں کا صحن</string>
+    <string name="osm_apron">ہوائی جہازوں کی پارکنگ</string>
     <string name="osm_consumer_electronics_store">الیکٹرانکس کی دکان</string>
     <string name="osm_speciality_store">خصوصی اشیاء کی دکان</string>
     <string name="osm_defined">متعین</string>
@@ -233,7 +233,7 @@
     <string name="osm_gallows">تختہ دار</string>
     <string name="osm_speed_camera">سپیڈ کیمرہ</string>
     <string name="osm_siren">سائرن</string>
-    <string name="osm_pylon">پائلن</string>
+    <string name="osm_pylon">بجلی کا ٹاور</string>
     <string name="osm_mineshaft">کان کا کنواں</string>
     <string name="osm_flagpole">جھنڈے کا کھمبا</string>
     <string name="osm_optical_telegraph">بصری ٹیلی گراف</string>
@@ -244,8 +244,8 @@
     <string name="osm_firepit">آگ کا گڑھا</string>
     <string name="osm_stone">پتھر</string>
     <string name="osm_surveillance">نگرانی کا کیمرہ</string>
-    <string name="osm_monitoring_station">نگرانی اسٹیشن</string>
-    <string name="osm_wayside_shrine">راستے کا مزار</string>
+    <string name="osm_monitoring_station">پیمائشی اسٹیشن</string>
+    <string name="osm_wayside_shrine">راستے کے کنارے زیارت گاہ</string>
     <string name="osm_wayside_cross">راستے کی صلیب</string>
     <string name="osm_tomb">مقبرہ</string>
     <string name="osm_traffic_signals">ٹریفک سگنلز</string>
@@ -255,7 +255,7 @@
     <string name="osm_block">رکاوٹی بلاک</string>
     <string name="osm_waste_disposal">فضلہ ٹھکانے لگانے کی جگہ</string>
     <string name="osm_photo_booth">فوٹو بوتھ</string>
-    <string name="osm_bbq">باربی کیو</string>
+    <string name="osm_bbq">باربی کیو کی انگیٹھی</string>
     <string name="osm_shop">دکان</string>
     <string name="osm_newsagent">اخبار فروش کی دکان</string>
     <string name="osm_anime">اینیمی کی دکان</string>
@@ -268,13 +268,13 @@
     <string name="osm_florist">پھول فروش کی دکان</string>
     <string name="osm_fireplace">آتش دان کی دکان</string>
     <string name="osm_massage">مالش سینٹر</string>
-    <string name="osm_herbalist">عطار کی دکان</string>
+    <string name="osm_herbalist">جڑی بوٹیوں کی دکان</string>
     <string name="osm_bag">بیگ کی دکان</string>
     <string name="osm_pastry">پیسٹری کی دکان</string>
-    <string name="osm_deli">ڈیلی کی دکان</string>
+    <string name="osm_deli">تیار کھانوں کی دکان</string>
     <string name="osm_beverages">مشروبات کی دکان</string>
     <string name="osm_alcohol">شراب کی دکان</string>
-    <string name="osm_substation">سب اسٹیشن</string>
+    <string name="osm_substation">بجلی کا سب اسٹیشن</string>
     <string name="osm_travel_agent">ٹریول ایجنٹ</string>
     <string name="osm_research">تحقیقی ادارہ</string>
     <string name="osm_newspaper">اخبار کا دفتر</string>
@@ -284,7 +284,7 @@
     <string name="osm_tinsmith">ٹین ساز کی دکان</string>
     <string name="osm_sun_protection">سائبان اور بلائنڈز کی دکان</string>
     <string name="osm_sculptor">مجسمہ ساز کا اسٹوڈیو</string>
-    <string name="osm_metal_construction">دھاتی تعمیرات</string>
+    <string name="osm_metal_construction">دھاتی کام کی ورکشاپ</string>
     <string name="osm_handicraft">دستکاری کی ورکشاپ</string>
     <string name="osm_cowshed">گائے کا باڑہ</string>
     <string name="osm_cabin">کیبن</string>
@@ -301,7 +301,7 @@
     <string name="osm_blood_donation">خون کا عطیہ</string>
     <string name="osm_nursing_home">نرسنگ ہوم</string>
     <string name="osm_dentist">دانتوں کا ڈاکٹر</string>
-    <string name="osm_baby_hatch">بے بی ہیچ</string>
+    <string name="osm_baby_hatch">نوزائیدہ بچہ چھوڑنے کی محفوظ جگہ</string>
     <string name="osm_language_school">زبان کا اسکول</string>
     <string name="osm_public_bookcase">عوامی کتاب الماری</string>
     <string name="osm_biergarten">بیئر گارڈن</string>
@@ -386,7 +386,7 @@
     <string name="osm_advertising_agency">اشتہاری ایجنسی</string>
     <string name="osm_summer_camp">موسم گرما کا کیمپ</string>
     <string name="osm_dance">رقص اسٹوڈیو</string>
-    <string name="osm_amusement_arcade">کھیلوں کا آرکیڈ</string>
+    <string name="osm_amusement_arcade">ویڈیو گیمز کا آرکیڈ</string>
     <string name="osm_adult_gaming_centre">جوئے کا آرکیڈ</string>
     <string name="osm_window_construction">کھڑکی سازی</string>
     <string name="osm_upholsterer">گدی ساز</string>
@@ -540,7 +540,7 @@
     <string name="osm_pitch_chess">کھلی جگہ پر شطرنج کی بساط</string>
     <string name="osm_pitch_swimming">تیراکی کا علاقہ</string>
     <string name="osm_pitch_fitness">کھلی جگہ پر فٹنس ایریا</string>
-    <string name="osm_pitch_climbing">چڑھائی کی جگہ</string>
+    <string name="osm_pitch_climbing">کلائمبنگ ایریا</string>
     <string name="osm_pitch_yoga">یوگا کی جگہ</string>
     <string name="osm_pitch_gymnastics">جمناسٹکس کی جگہ</string>
     <string name="osm_pitch_free_flying">پیرا گلائیڈنگ کی جگہ</string>
@@ -612,9 +612,9 @@
     <string name="osm_fire_extinguisher">آگ بجھانے کا آلہ</string>
     <string name="osm_defibrillator">ڈیفبریلیٹر</string>
     <string name="osm_guide">ٹور گائیڈ کا دفتر</string>
-    <string name="osm_water">پانی</string>
+    <string name="osm_water">جھیل یا تالاب</string>
     <string name="osm_fire_hose">آگ بجھانے کی نلی</string>
-    <string name="osm_fire_flapper">فائر فلیپر</string>
+    <string name="osm_fire_flapper">آگ بجھانے کا جھاڑو</string>
     <string name="osm_information_point">معلوماتی مرکز</string>
     <string name="osm_wetland">دلدلی زمین</string>
     <string name="osm_mud">کیچڑ</string>
@@ -625,7 +625,7 @@
     <string name="osm_survey_point">سروے پوائنٹ</string>
     <string name="osm_snow_net">برف روک جال</string>
     <string name="osm_silo">سائیلو</string>
-    <string name="osm_mast">انٹینا ٹاور</string>
+    <string name="osm_mast">اونچا کھمبا</string>
     <string name="osm_bird_hide">پرندے دیکھنے کی کمین گاہ</string>
     <string name="osm_transformer_tower">ٹرانسفارمر ٹاور</string>
     <string name="general_alert_cancel">منسوخ کریں</string>
@@ -829,7 +829,7 @@
     <string name="osm_ice_skating">آئس اسکیٹنگ رنک</string>
     <string name="osm_horse_racing">گھڑ دوڑ کا ٹریک</string>
     <string name="osm_dog_racing">کتوں کی دوڑ کا ٹریک</string>
-    <string name="osm_climbing">چڑھائی کی جگہ</string>
+    <string name="osm_climbing">کلائمبنگ ایریا</string>
     <string name="osm_chess">شطرنج کلب</string>
     <string name="osm_canadian_football">کینیڈین فٹ بال گراؤنڈ</string>
     <string name="osm_beachvolleyball">بیچ والی بال کورٹ</string>
@@ -839,7 +839,7 @@
     <string name="osm_ticket">ٹکٹ گھر</string>
     <string name="osm_stationery">اسٹیشنری کی دکان</string>
     <string name="osm_video_games">ویڈیو گیم کی دکان</string>
-    <string name="osm_model">ماڈل کی دکان</string>
+    <string name="osm_model">اسکیل ماڈلز کی دکان</string>
     <string name="osm_frame">فریم کی دکان</string>
     <string name="osm_art">فن پاروں کی دکان</string>
     <string name="osm_car_parts">گاڑیوں کے پرزوں کی دکان</string>
@@ -942,7 +942,7 @@
     <string name="osm_fitness_centre">فٹنس سینٹر</string>
     <string name="osm_beach_resort">سہولیات والا ساحل</string>
     <string name="osm_village_green">گاؤں کا سبزہ زار</string>
-    <string name="osm_ship">جہاز</string>
+    <string name="osm_ship">بحری جہاز</string>
     <string name="osm_memorial">یادگاری مقام</string>
     <string name="osm_synagogue">کنیسہ</string>
     <string name="osm_mosque">مسجد</string>
@@ -1051,7 +1051,7 @@
     <string name="osm_escalator">ایسکلیٹر</string>
     <string name="osm_shelter">سائبان</string>
     <string name="osm_water_point">پانی بھرنے کا مقام</string>
-    <string name="osm_subway_entrance">سب وے کا داخلی راستہ</string>
+    <string name="osm_subway_entrance">سب وے اسٹیشن کا داخلی راستہ</string>
     <string name="osm_cave_entrance">غار کا داخلی راستہ</string>
     <string name="osm_swing_gate">ایک طرف گھومنے والا بیریئر</string>
     <string name="osm_stile">باڑ پار کرنے کی سیڑھی</string>

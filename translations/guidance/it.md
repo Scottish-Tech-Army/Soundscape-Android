@@ -197,3 +197,14 @@ Left for a speaker: `relative_left_right_direction_ahead` and its left and right
 
 **2026-12-29 — two more vague English map names, no speaker involved.** `osm_nuclear_explosion_site` is now "Nuclear Test Site" (a weapon was tested there, it is not an accident) and `osm_apartments` "Apartment Building" (one building, not flats to rent). All `unconfirmed`.
 - `osm_apartments` «Appartamenti» → «Condominio»
+
+**2026-12-29 — the medium findings of the review against the corrected comments, no speaker involved.** Each was judged a second time by AI, and these held up. All `unconfirmed`.
+- `osm_bus_guideway` «Percorso guidato per autobus» → «Corsia per autobus a guida vincolata»
+- `osm_waste_disposal` «Smaltimento rifiuti» → «Cassonetti dei rifiuti»
+- `osm_danger_area` «Area pericolosa» → «Zona militare pericolosa»
+- `osm_garage` «Autorimessa» → «Garage»
+- `osm_wilderness_hut` «Rifugio isolato» → «Bivacco»
+- `osm_roundhouse` «Rotonda ferroviaria» → «Rimessa per locomotive»
+- `osm_water_works` «Impianto idrico» → «Impianto di potabilizzazione»
+- `osm_weir` «Sbarramento» → «Sbarramento fluviale»
+- `osm_studio` «Studio» → «Studio radiotelevisivo o di registrazione»

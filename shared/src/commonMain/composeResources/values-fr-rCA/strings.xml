@@ -784,7 +784,7 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="osm_korfball">Korfball</string>
     <string name="osm_ice_stock">Eisstock</string>
     <string name="osm_gymnastics">Gymnastique</string>
-    <string name="osm_football">Soccer</string>
+    <string name="osm_football">Soccer ou football</string>
     <string name="osm_field_hockey">Hockey sur gazon</string>
     <string name="osm_equestrian">Équitation</string>
     <string name="osm_cycling">Cyclisme</string>
@@ -861,7 +861,7 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="osm_social_facility">Établissement de services sociaux</string>
     <string name="osm_clinic">Clinique</string>
     <string name="osm_charging_station">Station de recharge pour véhicules électriques</string>
-    <string name="osm_kindergarten">Maternelle</string>
+    <string name="osm_kindergarten">Prématernelle</string>
     <string name="osm_ice_cream">Boutique de crème glacée</string>
     <string name="osm_fast_food">Restauration rapide</string>
     <string name="osm_commercial">Bâtiment commercial</string>
@@ -900,7 +900,7 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="osm_love_hotel">Love hotel</string>
     <string name="osm_appliance">Magasin d'électroménagers</string>
     <string name="osm_repair">Atelier de réparation</string>
-    <string name="osm_sewing">Mercerie</string>
+    <string name="osm_sewing">Magasin d'articles de couture</string>
     <string name="osm_post_depot">Centre de tri postal</string>
     <string name="osm_payment_centre">Centre de paiement</string>
     <string name="osm_karaoke_box">Karaoké</string>
@@ -933,7 +933,7 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="osm_houseware">Magasin d'articles ménagers</string>
     <string name="osm_erotic">Boutique pour adultes</string>
     <string name="osm_beauty">Salon de beauté</string>
-    <string name="osm_wine">Cave à vin</string>
+    <string name="osm_wine">Magasin de vins</string>
     <string name="osm_dairy">Crémerie</string>
     <string name="osm_cheese">Fromagerie</string>
     <string name="osm_bakery">Boulangerie</string>
@@ -1035,7 +1035,7 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="osm_parquet_layer">Poseur de parquet</string>
     <string name="osm_gardener">Jardinier</string>
     <string name="osm_stable">Écurie</string>
-    <string name="osm_garage">Garage</string>
+    <string name="osm_garage">Garage privé</string>
     <string name="osm_transportation">Installation de transport</string>
     <string name="osm_house">Maison</string>
     <string name="osm_helipad">Héliport</string>
@@ -1245,7 +1245,7 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="osm_dock">Bassin portuaire</string>
     <string name="osm_geyser">Geyser</string>
     <string name="osm_bay">Baie</string>
-    <string name="osm_barracks">Caserne</string>
+    <string name="osm_barracks">Caserne militaire</string>
     <string name="osm_windmill">Moulin à vent</string>
     <string name="osm_watermill">Moulin à eau</string>
     <string name="osm_communications_tower">Tour de communications</string>
@@ -1328,7 +1328,7 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="osm_spikes">Bande à pointes</string>
     <string name="osm_generic_hazard">Danger générique</string>
     <string name="osm_contact_line">Caténaire</string>
-    <string name="osm_danger_area">Zone dangereuse</string>
+    <string name="osm_danger_area">Zone de danger militaire</string>
     <string name="osm_chain">Barrière à chaîne</string>
     <string name="osm_parking_space">Place de stationnement</string>
     <string name="osm_motorcycle_parking">Stationnement pour motos</string>

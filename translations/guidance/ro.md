@@ -181,3 +181,24 @@ Left for a speaker:
 **2026-12-29 — two more vague English map names, no speaker involved.** `osm_nuclear_explosion_site` is now "Nuclear Test Site" (a weapon was tested there, it is not an accident) and `osm_apartments` "Apartment Building" (one building, not flats to rent). All `unconfirmed`.
 - `osm_nuclear_explosion_site` «Loc de explozie nucleară» → «Loc de teste nucleare»
 - `osm_apartments` «Apartamente» → «Bloc de apartamente»
+
+**2026-12-29 — the medium findings of the review against the corrected comments, no speaker involved.** Each was judged a second time by AI, and these held up. All `unconfirmed`.
+- `osm_entrance_with_destination` «%1$s %2$s» → «%1$s, %2$s»
+- `osm_entrance_named_with_destination` «%1$s %2$s dinspre %3$s» → «%1$s, %2$s dinspre %3$s»
+- `osm_highway_ramp` «Rampă de autostradă» → «Bretea de autostradă»
+- `osm_water` «Apă» → «Întindere de apă»
+- `osm_pylon` «Pilon» → «Stâlp de înaltă tensiune»
+- `osm_bird_hide` «Observator de păsări» → «Punct de observare a păsărilor»
+- `osm_wildlife_hide` «Observator de animale sălbatice» → «Punct de observare a animalelor sălbatice»
+- `osm_kiln` «Cuptor» → «Cuptor pentru var sau ceramică»
+- `osm_tinsmith` «Tinichigerie» → «Atelier de obiecte din tablă»
+- `osm_amusement_arcade` «Salon de jocuri» → «Sală de jocuri arcade»
+- `osm_toboggan` «Pârtie de sănius» → «Pârtie de săniuș»
+- `osm_confectionery` «Cofetărie» → «Magazin de dulciuri»
+- `osm_bunker_silo` «Siloz buncăr» → «Siloz orizontal»
+- `osm_lifeguard_base` «Post de salvare» → «Post de salvamar»
+- `osm_lifeguard_place` «Post de salvare» → «Post de salvamar»
+- `osm_rescue_station` «Stație de salvare» → «Centru de intervenție și salvare»
+- `osm_skating` «Patinoar» → «Pistă de patinaj»
+- `osm_college` «Colegiu» → «Școală postliceală»
+- `osm_shrine` «Altar» → «Sanctuar»

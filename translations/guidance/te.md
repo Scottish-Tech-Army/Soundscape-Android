@@ -183,3 +183,22 @@ Left for a speaker:
 **2026-12-29 — two more vague English map names, no speaker involved.** `osm_nuclear_explosion_site` is now "Nuclear Test Site" (a weapon was tested there, it is not an accident) and `osm_apartments` "Apartment Building" (one building, not flats to rent). All `unconfirmed`.
 - `osm_nuclear_explosion_site` «అణు విస్ఫోటన స్థలం» → «అణు పరీక్షా స్థలం»
 - `osm_apartments` «అపార్టుమెంట్లు» → «అపార్టుమెంట్ భవనం»
+
+**2026-12-29 — the medium findings of the review against the corrected comments, no speaker involved.** Each was judged a second time by AI, and these held up. All `unconfirmed`.
+- `osm_assembly_point` «సమావేశ స్థలం» → «అత్యవసర సమావేశ స్థలం»
+- `osm_fire_flapper` «అగ్నిని ఆర్పే పరికరం» → «మంటలను ఆర్పే చీపురు»
+- `osm_barn` «కొట్టం» → «వ్యవసాయ గిడ్డంగి»
+- `osm_cabin` «కేబిన్» → «చెక్క ఇల్లు»
+- `osm_hunting_stand` «వేట వేదిక» → «వేట మంచె»
+- `osm_bungalow` «బంగళా» → «ఒకే అంతస్తు ఇల్లు»
+- `osm_houseware` «గృహోపకరణాల దుకాణం» → «ఇంటి సామాన్ల దుకాణం»
+- `osm_kitchen` «వంటగది వస్తువుల దుకాణం» → «మాడ్యులర్ కిచెన్ దుకాణం»
+- `osm_party` «పార్టీ సామగ్రి దుకాణం» → «వేడుకల సామగ్రి దుకాణం»
+- `osm_obstacle_course` «అవరోధాల మార్గం» → «అవరోధాల శిక్షణ మైదానం»
+- `osm_bunker_silo` «బంకర్ సైలో» → «పశువుల మేత నిల్వ స్థలం»
+- `osm_model` «మోడల్ దుకాణం» → «స్కేల్ మోడళ్ల దుకాణం»
+- `osm_roundhouse` «రౌండ్‌హౌస్» → «రైలు ఇంజిన్ల షెడ్»
+- `osm_attraction` «ఆకర్షణ» → «పర్యాటక ఆకర్షణ»
+- `osm_services` «సేవా ప్రాంతం» → «హైవే విశ్రాంతి కేంద్రం»
+- `osm_danger_area` «ప్రమాద ప్రాంతం» → «సైనిక ప్రమాదకర ప్రాంతం»
+- `osm_sport` «క్రీడా మైదానం» → «క్రీడా ప్రాంగణం»

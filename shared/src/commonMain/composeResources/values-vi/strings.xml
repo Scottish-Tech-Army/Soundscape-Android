@@ -191,16 +191,16 @@
     <string name="osm_heliport">Sân bay trực thăng</string>
     <string name="osm_public_park">Công viên công cộng</string>
     <string name="osm_department_store">Cửa hàng bách hóa</string>
-    <string name="osm_studio">Studio</string>
+    <string name="osm_studio">Phòng thu</string>
     <string name="osm_public_building">Tòa nhà công cộng</string>
     <string name="osm_clock">Đồng hồ</string>
     <string name="osm_generic_object">Vật thể</string>
     <string name="osm_signal">Tín hiệu đường sắt</string>
-    <string name="osm_rock">Đá</string>
+    <string name="osm_rock">Mỏm đá</string>
     <string name="osm_kiln">Lò nung</string>
     <string name="osm_crane">Cần cẩu</string>
     <string name="osm_rune_stone">Đá khắc Rune</string>
-    <string name="osm_milestone">Cột mốc</string>
+    <string name="osm_milestone">Cột cây số</string>
     <string name="osm_lifeguard_platform">Đài quan sát cứu hộ</string>
     <string name="osm_water_tank">Bể chứa nước</string>
     <string name="osm_sty">Chuồng lợn</string>
@@ -222,7 +222,7 @@
     <string name="osm_shed">Nhà kho nhỏ</string>
     <string name="osm_traffic_cones">Chóp giao thông</string>
     <string name="osm_firepit">Hố lửa</string>
-    <string name="osm_stone">Đá</string>
+    <string name="osm_stone">Tảng đá</string>
     <string name="osm_surveillance">Camera giám sát</string>
     <string name="osm_monitoring_station">Trạm quan trắc</string>
     <string name="osm_wayside_shrine">Miếu thờ ven đường</string>
@@ -260,7 +260,7 @@
     <string name="osm_newspaper">Tòa soạn báo</string>
     <string name="osm_ammunition">Kho đạn dược</string>
     <string name="osm_wildlife_hide">Lều quan sát động vật hoang dã</string>
-    <string name="osm_watchmaker">Cửa hàng đồng hồ</string>
+    <string name="osm_watchmaker">Tiệm sửa đồng hồ</string>
     <string name="osm_tinsmith">Cửa hàng đồ thiếc</string>
     <string name="osm_sun_protection">Xưởng làm mái hiên và rèm che nắng</string>
     <string name="osm_sculptor">Xưởng điêu khắc</string>
@@ -318,7 +318,7 @@
     <string name="osm_sailing">Thuyền buồm</string>
     <string name="osm_safety_training">Huấn luyện an toàn</string>
     <string name="osm_rowing">Chèo thuyền</string>
-    <string name="osm_model_aerodrome">Sân bay mô hình</string>
+    <string name="osm_model_aerodrome">Sân bay cho máy bay mô hình</string>
     <string name="osm_korfball">Korfball</string>
     <string name="osm_ice_stock">Ném đá trên băng</string>
     <string name="osm_gymnastics">Thể dục dụng cụ</string>
@@ -370,7 +370,7 @@
     <string name="osm_adult_gaming_centre">Khu trò chơi điện tử có thưởng</string>
     <string name="osm_window_construction">Xưởng lắp đặt cửa sổ</string>
     <string name="osm_upholsterer">Dịch vụ bọc nệm ghế</string>
-    <string name="osm_shoemaker">Thợ đóng giày</string>
+    <string name="osm_shoemaker">Tiệm đóng và sửa giày</string>
     <string name="osm_sawmill">Xưởng cưa xẻ gỗ</string>
     <string name="confect_name_pavement">Vỉa hè</string>
     <string name="confect_name_dead_end">đường cụt</string>
@@ -1059,7 +1059,7 @@ Vui lòng tiếp tục báo cáo bất kỳ vấn đề nào bạn gặp phải,
     <string name="osm_motel">Nhà nghỉ</string>
     <string name="osm_guest_house">Nhà khách</string>
     <string name="osm_wrestling">Đấu vật</string>
-    <string name="osm_toboggan">Trượt máng</string>
+    <string name="osm_toboggan">Trượt tuyết bằng xe trượt</string>
     <string name="osm_skiing">Trượt tuyết</string>
     <string name="osm_rc_car">Đường đua xe điều khiển từ xa</string>
     <string name="osm_paddle_tennis">Padel</string>

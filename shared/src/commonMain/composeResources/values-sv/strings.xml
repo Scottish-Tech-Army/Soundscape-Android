@@ -346,7 +346,7 @@
     <string name="osm_covered_pavilion">Skärmtak</string>
     <string name="osm_convenience_store">Närbutik</string>
     <string name="osm_building_entrance">Ingång till byggnad</string>
-    <string name="osm_assembly_point">Samlingsplats</string>
+    <string name="osm_assembly_point">Återsamlingsplats</string>
     <string name="osm_cycle_barrier">Cykelhinder</string>
     <string name="osm_turnstile">Vändkors</string>
     <string name="osm_cattle_grid">Färist</string>
@@ -377,7 +377,7 @@
     <string name="osm_car_wash">Biltvätt</string>
     <string name="osm_vending_machine">Varuautomat</string>
     <string name="osm_playground">Lekplats</string>
-    <string name="osm_sports_field">Idrottsplats</string>
+    <string name="osm_sports_field">Idrottsplan</string>
     <string name="osm_pitch_soccer">Fotbollsplan</string>
     <string name="osm_pitch_american_football">Plan för amerikansk fotboll</string>
     <string name="osm_pitch_baseball">Basebollplan</string>
@@ -656,7 +656,7 @@ Fortsätt gärna rapportera eventuella problem, hur små de än är, via ”Kont
     <string name="osm_signal">Järnvägssignal</string>
     <string name="osm_rock">Stenblock</string>
     <string name="osm_kiln">Brännugn</string>
-    <string name="osm_crane">Kran</string>
+    <string name="osm_crane">Lyftkran</string>
     <string name="osm_rune_stone">Runsten</string>
     <string name="osm_milestone">Milstolpe</string>
     <string name="osm_lifeguard_platform">Badvaktstorn</string>
@@ -910,7 +910,7 @@ Fortsätt gärna rapportera eventuella problem, hur små de än är, via ”Kont
     <string name="osm_indoor_play">Lekland</string>
     <string name="osm_escape_game">Escape room</string>
     <string name="osm_resort">Semesteranläggning</string>
-    <string name="osm_folly">Folly</string>
+    <string name="osm_folly">Prydnadsbyggnad</string>
     <string name="osm_agrarian">Lantbruksbutik</string>
     <string name="osm_hairdresser_supply">Frisörgrossist</string>
     <string name="osm_doors">Dörrbutik</string>
@@ -1032,7 +1032,7 @@ Fortsätt gärna rapportera eventuella problem, hur små de än är, via ”Kont
     <string name="osm_gardener">Trädgårdsmästare</string>
     <string name="osm_stable">Stall</string>
     <string name="osm_garage">Garage</string>
-    <string name="osm_transportation">Transportanläggning</string>
+    <string name="osm_transportation">Byggnad för kollektivtrafik</string>
     <string name="osm_house">Hus</string>
     <string name="osm_helipad">Helikopterlandningsplats</string>
     <string name="osm_apron">Uppställningsområde för flygplan</string>
@@ -1045,7 +1045,7 @@ Fortsätt gärna rapportera eventuella problem, hur små de än är, via ”Kont
     <string name="osm_gambling">Spelställe</string>
     <string name="osm_music_school">Musikskola</string>
     <string name="osm_bar">Bar</string>
-    <string name="osm_farm">Gård</string>
+    <string name="osm_farm">Bondgård</string>
     <string name="osm_bicycle">Cykelbutik</string>
     <string name="osm_tailor">Skräddare</string>
     <string name="osm_locksmith">Låssmed</string>
@@ -1140,7 +1140,7 @@ Fortsätt gärna rapportera eventuella problem, hur små de än är, via ”Kont
     <string name="osm_monument">Monument</string>
     <string name="osm_battlefield">Slagfält</string>
     <string name="osm_planetarium">Planetarium</string>
-    <string name="osm_social_centre">Socialt centrum</string>
+    <string name="osm_social_centre">Samlingslokal</string>
     <string name="osm_prison">Fängelse</string>
     <string name="osm_courthouse">Domstol</string>
     <string name="osm_bridge">Bro</string>

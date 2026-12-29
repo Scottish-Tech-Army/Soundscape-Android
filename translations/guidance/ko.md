@@ -158,3 +158,21 @@ Words made consistent: service road «서비스 도로», details «세부 정�
 **2026-12-29 — map names whose English was vague or wrong, no speaker involved.** Eight English names changed, and the comment of `osm_water_tap`: it is any public tap, so its name must not promise that the water is safe. All `unconfirmed`.
 - `osm_water_tap` «급수대» → «수도꼭지»
 - `osm_public` «공공시설» → «공공 건물»
+
+**2026-12-29 — the medium findings of the review against the corrected comments, no speaker involved.** Each was judged a second time by AI, and these held up. All `unconfirmed`.
+- `osm_raceway` «경주로» → «자동차 경주 트랙»
+- `osm_mast` «안테나 기둥» → «높은 기둥»
+- `osm_waste_disposal` «폐기물 처리소» → «쓰레기 수거장»
+- `osm_pastry` «제과점» → «케이크 가게»
+- `osm_hunting_stand` «수렵대» → «사냥용 망루»
+- `osm_model_aerodrome` «모형 비행장» → «모형 항공기 비행장»
+- `osm_bookmaker` «마권 판매소» → «베팅 업소»
+- `osm_adult_gaming_centre` «도박장» → «성인 오락실»
+- `osm_charging_station` «충전소» → «전기차 충전소»
+- `osm_telecommunication` «통신기기 판매점» → «통신사 영업점»
+- `osm_internet_cafe` «인터넷 카페» → «PC방»
+- `osm_wilderness_hut` «야생 대피소» → «오지 대피소»
+- `osm_college` «단과대학» → «전문대학»
+- `osm_weir` «보» → «수중보»
+- `osm_slipway` «선박 진수로» → «보트 경사로»
+- `osm_bicycle_repair_station` «자전거 수리소» → «자전거 수리대»

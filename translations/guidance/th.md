@@ -166,3 +166,16 @@ Words made consistent: marking a place is «ปักหมุด» (not «ท�
 
 **2026-12-29 — map names whose English was vague or wrong, no speaker involved.** Eight English names changed, and the comment of `osm_water_tap`: it is any public tap, so its name must not promise that the water is safe. All `unconfirmed`.
 - `osm_public` «สิ่งอำนวยความสะดวกสาธารณะ» → «อาคารราชการ»
+
+**2026-12-29 — the medium findings of the review against the corrected comments, no speaker involved.** Each was judged a second time by AI, and these held up. All `unconfirmed`.
+- `osm_entrance_with_destination` «%1$s %2$s» → «%2$s %1$s»
+- `osm_entrance_named_with_destination` «%1$s %2$s จาก %3$s» → «%2$s %1$s จาก %3$s»
+- `osm_information` «ป้ายข้อมูล» → «จุดข้อมูลนักท่องเที่ยว»
+- `osm_highway_ramp` «ทางลาดเชื่อมทางหลวง» → «ทางเชื่อมเข้าออกทางหลวง»
+- `osm_cliff_diving` «กระโดดหน้าผา» → «กระโดดน้ำจากหน้าผา»
+- `osm_antiques` «ร้านของเก่า» → «ร้านขายของโบราณ»
+- `osm_confectionery` «ร้านขนมหวาน» → «ร้านลูกกวาด»
+- `osm_appliance` «ร้านเครื่องใช้ในครัวเรือน» → «ร้านเครื่องใช้ไฟฟ้า»
+- `osm_electronics` «ร้านเครื่องใช้ไฟฟ้า» → «ร้านอุปกรณ์อิเล็กทรอนิกส์»
+- `osm_consumer_electronics_store` «ร้านเครื่องใช้ไฟฟ้า» → «ร้านอุปกรณ์อิเล็กทรอนิกส์»
+- `osm_pavillion` «ศาลา» → «อาคารข้างสนามกีฬา»

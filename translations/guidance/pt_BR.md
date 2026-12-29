@@ -212,3 +212,18 @@ Left for a speaker: `beacon_styles_drop` «Queda» (Microsoft's, "a fall"): «Go
 **2026-12-29 — two more vague English map names, no speaker involved.** `osm_nuclear_explosion_site` is now "Nuclear Test Site" (a weapon was tested there, it is not an accident) and `osm_apartments` "Apartment Building" (one building, not flats to rent). All `unconfirmed`.
 - `osm_nuclear_explosion_site` «Local de Explosão Nuclear» → «Local de Teste Nuclear»
 - `osm_apartments` «Apartamentos» → «Prédio de Apartamentos»
+
+**2026-12-29 — the medium findings of the review against the corrected comments, no speaker involved.** Each was judged a second time by AI, and these held up. All `unconfirmed`.
+- `osm_love_hotel` «Love hotel» → «Motel»
+- `osm_water_tank` «Reservatório de água» → «Reservatório de água para combate a incêndio»
+- `osm_shed` «Galpão» → «Pequeno depósito»
+- `osm_sailing` «Vela» → «Iatismo»
+- `osm_bowls` «Bowls» → «Campo de Bocha na Grama»
+- `osm_second_hand` «Brechó» → «Loja de Usados»
+- `osm_bed` «Loja de camas e móveis para quarto» → «Loja de camas e colchões»
+- `osm_wreck` «Destroços» → «Naufrágio»
+- `osm_services` «Área de Serviço» → «Parada de Estrada»
+- `osm_bus_station` «Rodoviária» → «Terminal de Ônibus»
+- `osm_danger_area` «Área perigosa» → «Área militar perigosa»
+- `osm_shelter` «Abrigo» → «Abrigo contra Chuva»
+- `osm_town` «Vila» → «Cidade Pequena»

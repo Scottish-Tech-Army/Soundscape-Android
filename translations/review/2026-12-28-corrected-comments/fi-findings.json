@@ -157,7 +157,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Pysäköinnin sisäänkäynti\" is an odd phrase that suggests a door for people; this is the entrance to a multi-storey or underground car park.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_surveillance",
@@ -177,7 +177,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Valvontasema\" sounds like a guard or control post; this station measures air quality, weather or water level.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_tomb",
@@ -187,7 +187,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Hautamuistomerkki\" is a gravestone or grave monument; this is the tomb itself.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_handicraft",
@@ -237,7 +237,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Korjaamo\" heard alone is normally a car repair garage; this shop repairs electronics and household goods.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_jeweller",
@@ -287,7 +287,7 @@
     "severity": "medium",
     "category": "terminology",
     "reason": "\"Peliliike\" and \"Pelikauppa\" (osm_games) mean the same, so video games and board games can't be told apart.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_music",
@@ -327,7 +327,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Liikennepaikka\" is a technical railway term for an operating point; this is a building used for public transport.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_forestry",
@@ -357,7 +357,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Viitta\" heard alone also means a cloak; \"Opasviitta\" is clearly a signpost.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_toll_booth",

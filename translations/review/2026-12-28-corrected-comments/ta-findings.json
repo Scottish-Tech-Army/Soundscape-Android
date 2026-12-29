@@ -147,7 +147,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "In everyday Tamil «ஹோட்டல்» often means a place to eat, so it is easily heard as a restaurant.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_covered_pavilion",
@@ -167,7 +167,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Word-for-word 'convenience/facility shop', which doesn't tell a listener what it sells.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_water_fountain",
@@ -177,7 +177,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«ஊற்று» is a natural spring (the osm_spring word), so it sounds like a drinking-water spring, not a tap.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_pitch_badminton",
@@ -187,7 +187,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "In Tamil Nadu «பூப்பந்து» is ball badminton, a different game; badminton is «இறகுப்பந்து».",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_badminton",
@@ -197,7 +197,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "In Tamil Nadu «பூப்பந்து» is ball badminton, a different game; badminton is «இறகுப்பந்து».",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_pitch_climbing",
@@ -207,7 +207,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«மலையேற்றம்» is mountaineering or hill trekking, not climbing on a rock or bouldering wall.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_climbing",
@@ -217,7 +217,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«மலையேற்றம்» is mountaineering or hill trekking, not climbing on a crag or climbing wall.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_transit",
@@ -277,7 +277,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«மின்கம்பம்» is an ordinary street electricity pole, not a tall power-line tower.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_surveillance",
@@ -307,7 +307,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«மதுக்கடை» is a liquor shop, the same words as osm_alcohol, and the bracketed gloss is awkward when spoken.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_game_feeding",
@@ -317,7 +317,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«வேட்டை விலங்கு» is easily heard as a predator or hunting animal; it is a place where wild animals are fed.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_crypt",
@@ -327,7 +327,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«நிலவறை» is any cellar or basement; the burial sense is missing.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_multi",
@@ -367,7 +367,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«பந்துவீச்சு» is bowling in cricket; osm_9pin already uses «பௌலிங்».",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_bungalow",
@@ -377,7 +377,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "In Tamil «பங்களா» is a large, grand house, not a single-storey one.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_toboggan",
@@ -387,7 +387,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Heard as a ski run because «பனிச்சறுக்கு» is the skiing word here; the sledge is missing.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_ice_skating",
@@ -397,7 +397,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Sounds the same as the skiing word «பனிச்சறுக்கு», so an ice rink is heard as a ski area.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_paddle_tennis",
@@ -417,7 +417,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«ஓடு» is mainly a roof tile, so it sounds like a roofer; osm_tiles already uses «டைல்ஸ்».",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_public",
@@ -437,7 +437,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Public lodging' sounds like somewhere anyone can stay; it is mainly a residence for students.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_vacant",
@@ -467,7 +467,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«பல்பொருள் அங்காடி» is the usual Tamil for a supermarket or department store, not a shop of low-cost household items.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_insulation",
@@ -497,7 +497,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«மாதிரி பொருட்கள்» is heard as 'sample goods', not scale models and kits.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_free_flying",

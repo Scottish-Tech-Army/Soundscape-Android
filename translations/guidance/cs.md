@@ -173,3 +173,15 @@ Not changed: «do» with the app's own place words («do Poštovní schránka»)
 
 **2026-12-29 — two more vague English map names, no speaker involved.** `osm_nuclear_explosion_site` is now "Nuclear Test Site" (a weapon was tested there, it is not an accident) and `osm_apartments` "Apartment Building" (one building, not flats to rent). All `unconfirmed`.
 - `osm_nuclear_explosion_site` «Místo jaderného výbuchu» → «Místo jaderných testů»
+
+**2026-12-29 — the medium findings of the review against the corrected comments, no speaker involved.** Each was judged a second time by AI, and these held up. All `unconfirmed`.
+- `osm_snow_net` «Protisněhová zábrana» → «Protilavinová zábrana»
+- `osm_cheese` «Sýrárna» → «Obchod se sýry»
+- `osm_cosmetics` «Kosmetika» → «Obchod s kosmetikou»
+- `osm_trophy` «Obchod s trofejemi» → «Obchod s poháry a medailemi»
+- `osm_transportation` «Dopravní zařízení» → «Budova veřejné dopravy»
+- `osm_skating` «Kluziště» → «Bruslařská plocha»
+- `osm_seafood` «Obchod s mořskými plody» → «Obchod s rybami a mořskými plody»
+- `osm_pumping_station` «Čerpací stanice vody» → «Přečerpávací stanice»
+- `osm_castle` «Hrad» → «Hrad nebo zámek»
+- `osm_rescue_station` «Záchranná stanice» → «Stanice záchranářů»
