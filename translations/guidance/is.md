@@ -318,3 +318,5 @@ Left for a speaker:
 - `osm_lawyer`: «Lögmaður» → «Lögmannsstofa». Heard as: A lawyer (a person) 20 metres north.
 - `osm_park`: «Grænt svæði» → «Almenningsgarður». Heard as: Some green area.
 - `action_no_route_active`: «Engin leið er í spilun» → «Engin leið er í gangi». Heard as: No route is being played back, like a video.
+
+**2026-12-29 — endings and articles on ways and places without a name, in code (C18), no speaker involved.** The app's own words take the form that the sentence needs; map names stay as they are. «Á stíg sem tengir…», «til bílastæðis», «um tröppur». An AI choice, `unconfirmed`.

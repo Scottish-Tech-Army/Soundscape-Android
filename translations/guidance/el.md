@@ -219,3 +219,5 @@ Left for a speaker, or for code:
 - `callouts_verbosity_set`: «Λεπτομέρεια επεξηγήσεων: %1$s» → «Επίπεδο λεπτομέρειας: %1$s». Heard as: detail of explanations: silent.
 - `action_no_route_active`: «Δεν εκτελείται καμία διαδρομή» → «Δεν υπάρχει ενεργή διαδρομή». Heard as: no route is being executed, or: no bus service is running.
 - `directions_at_poi`: «Σε %1$s» → «Βρίσκεστε σε %1$s». Heard as: in, at or to Giffnock: a cut-off sentence.
+
+**2026-12-29 — endings and articles on ways and places without a name, in code (C18), no speaker involved.** The app's own words take the form that the sentence needs; map names stay as they are. Templates without an article: «προς κάδο ανακύκλωσης», «κοντά σε σταθμό», «μεταξύ δρόμου και…». For a speaker: would the article be better («προς τον κάδο»)? An AI choice, `unconfirmed`.

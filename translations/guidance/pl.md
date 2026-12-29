@@ -574,3 +574,5 @@ Not changed: the app's own place words stay in the nominative after «do» and �
 - `osm_pier`: «Molo» → «Pomost». Heard as: A long seaside promenade pier, here beside a canal.
 - `action_item_not_found`: «Tego nie ma już zapisanego w Soundscape» → «To nie jest już zapisane w Soundscape». Heard as: This thing is no longer there saved in Soundscape.
 - `callouts_verbosity_set`: «Szczegółowość powiadomień: %1$s» → «Poziom szczegółowości powiadomień: %1$s». Heard as: Notification detail: muted, with an adjective that does not match.
+
+**2026-12-29 — endings and articles on ways and places without a name, in code (C18), no speaker involved.** The app's own words take the form that the sentence needs; map names stay as they are. «Na ścieżce między…», «do peronu», «przez schody», «tuż za ścieżką». An AI choice, `unconfirmed`.

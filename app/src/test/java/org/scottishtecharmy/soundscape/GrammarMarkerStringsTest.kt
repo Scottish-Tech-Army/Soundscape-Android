@@ -177,9 +177,10 @@ class GrammarMarkerStringsTest {
 
     @Test
     fun noMarkerIsLeftToBeReadAloud() {
-        for (language in articles.keys + listOf("ca", "fr", "fr-rCA", "es", "it", "pt", "pt-rBR", "et", "fi", "sl", "sr", "ta", "mr", "pa", "en-rGB")) {
+        for (language in articles.keys + listOf("ca", "fr", "fr-rCA", "es", "it", "pt", "pt-rBR", "et", "fi", "sl", "sr", "ta", "mr", "pa", "en-rGB",
+            "pl", "ru", "cs", "sk", "uk", "hr", "is", "ro", "ur", "bn")) {
             for ((key, template) in strings(language)) {
-                if (!template.contains(Regex("\\{((fr|es|it|pt|ca|sv|da|nb|nl|el|ta|mr|pa|en|en-over):|(sl|sr)-|kuni |[Tt]eel |[Tt]änaval |[Tt]iellä |[Kk]adulla )"))) continue
+                if (!template.contains(Regex("\\{((fr|es|it|pt|ca|sv|da|nb|nl|el|ta|mr|pa|en|en-over):|(sl|sr|pl|ru|cs|sk|uk|hr|is|ro|el)-|(ur|bn):|kuni |[Tt]eel |[Tt]änaval |[Tt]iellä |[Kk]adulla )"))) continue
                 val spoken = resolveGrammarMarkers(fill(template, "Aa", "Bb", "Cc", "Dd"))
                 assertEquals("$language $key: $spoken", false, spoken.contains('{') || spoken.contains('}'))
             }
@@ -202,6 +203,71 @@ class GrammarMarkerStringsTest {
                     val rest = spoken.replace(name, "")
                     assertEquals("${folder.name} $key: $spoken", false, rest.contains(Regex("[{}|\uE000-\uE002]")))
                 }
+            }
+        }
+    }
+
+    /** GrammarTables.kt has every word that these languages put after a preposition */
+    @Test
+    fun everyUnnamedWayAndPlaceIsInItsWordTable() {
+        val cases = mapOf(
+            "pl" to "gen ins loc acc", "ru" to "gen ins loc acc dat", "cs" to "gen ins loc acc",
+            "sk" to "gen ins loc acc", "uk" to "gen ins loc acc", "hr" to "gen ins loc", "is" to "acc dat gen",
+            "ro" to "def", "el" to "gen acc",
+        )
+        for ((language, names) in cases) {
+            val strings = strings(language)
+            for (key in ways + places) {
+                val name = strings.getValue(key)
+                if (name == "ATM") continue
+                for (case in names.split(' ')) {
+                    val spoken = resolveGrammarMarkers("{$language-$case:$name}")
+                    // A word that isn't in the table keeps its capital, or its marker
+                    val same = spoken == name && name.first().isUpperCase()
+                    assertEquals("$language $case $key: $spoken", false, same || spoken.contains('{') || spoken.first().isUpperCase())
+                }
+            }
+        }
+    }
+
+    @Test
+    fun everyUnnamedWayIsDeclinedInItsDescriptions() {
+        for (language in listOf("pl", "ru", "cs", "sk", "uk", "hr", "is", "ro", "it", "es", "ur", "bn")) {
+            val strings = strings(language)
+            val onRoad = strings.getValue("directions_on_road")
+            for (way in ways) {
+                val name = strings.getValue(way)
+                val bare = resolveGrammarMarkers(fill(onRoad, name))
+                val preposition = onRoad.substringBefore('{')
+                for (description in descriptions) {
+                    val described = resolveGrammarMarkers(fill(strings.getValue(description), name, "Aa", "Bb"))
+                    val spoken = resolveGrammarMarkers(fill(onRoad, described))
+                    val label = "$language $way $description: $spoken / $bare"
+                    when (language) {
+                        // The way comes last here, unless something follows it after a comma
+                        "ur" -> assertTrue(label, spoken.contains(bare))
+                        "bn" -> assertTrue(label, spoken.substringBefore(',').endsWith(bare))
+                        // The article depends on the description
+                        "ro" -> assertTrue(label, spoken.removePrefix(preposition).first().isLowerCase())
+                        else -> assertTrue(label, spoken.startsWith(bare) && bare != preposition + name)
+                    }
+                }
+            }
+        }
+    }
+
+    @Test
+    fun everyUnnamedPlaceTakesItsItalianAndSpanishArticle() {
+        val articles = mapOf(
+            "it" to listOf("al ", "allo ", "alla ", "all’", "ai ", "agli ", "alle "),
+            "es" to listOf("hacia el ", "hacia la ", "hacia las "),
+        )
+        for ((language, expected) in articles) {
+            val strings = strings(language)
+            for (key in ways + places) {
+                val spoken = resolveGrammarMarkers(fill(strings.getValue("confect_name_to"), "X", strings.getValue(key)))
+                    .removePrefix("X ").removePrefix("fino ")
+                assertTrue("$language $key: $spoken", expected.any { spoken.startsWith(it) })
             }
         }
     }

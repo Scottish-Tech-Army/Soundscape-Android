@@ -2,6 +2,7 @@ package org.scottishtecharmy.soundscape.i18n
 
 import kotlin.test.Test
 import kotlin.test.assertEquals
+import kotlin.test.assertNotEquals
 
 class GrammarMarkersTest {
 
@@ -1039,5 +1040,90 @@ class GrammarMarkersTest {
     fun greekStreetNamesKeepTheTemplateWording() {
         assertEquals("Στην Ερμού", el("{el:Στην Ερμού}"))
         assertEquals("κατά μήκος της M80", el("κατά μήκος {el:της M80}"))
+    }
+
+    // ---- Word tables, Bengali and Urdu ----
+
+    @Test
+    fun unnamedWaysTakeTheCaseTheTemplateNames() {
+        val f = ::resolveGrammarMarkers
+        assertEquals("Na ścieżce do peronu", f("Na {pl-loc:Ścieżka do peronu}"))
+        assertEquals("przez skrzynkę pocztową", f("przez {pl-acc:Skrzynka pocztowa}"))
+        assertEquals("Дорожка к детской площадке", f("Дорожка к {ru-dat:Детская площадка}"))
+        assertEquals("рядом со ступеньками", f("рядом с {ru-ins:Ступеньки}"))
+        assertEquals("рядом со школой", f("рядом с {ru-ins:Школа}"))
+        assertEquals("рядом с садом", f("рядом с {ru-ins:Сад}"))
+        assertEquals("рядом с Сквер", f("рядом с {ru-ins:Сквер}"))
+        assertEquals("Na pěšině spojující Aa a Bb", f("Na {cs-loc:Pěšina spojující Aa a Bb}"))
+        assertEquals("po ceste I. triedy", f("po {sk-loc:Cesta I. triedy}"))
+        assertEquals("На стежці, напрямок: Aa", f("На {uk-loc:Стежка, напрямок: Aa}"))
+        assertEquals("Á stíg sem tengir Aa og Bb", f("Á {is-dat:Stígur sem tengir Aa og Bb}"))
+        assertEquals("προς χώρο στάθμευσης", f("προς {el-acc:Χώρος στάθμευσης}"))
+    }
+
+    @Test
+    fun wordTablesLeaveNamesAlone() {
+        val f = ::resolveGrammarMarkers
+        for (name in listOf("Main Street", "Park Łazienkowski", "Most Poniatowskiego", "Droga Królewska", "Parkway")) {
+            assertEquals("Na $name", f("Na {pl-loc:$name}"))
+        }
+    }
+
+    @Test
+    fun onlyWaysHaveDescriptions() {
+        val f = ::resolveGrammarMarkers
+        for (language in listOf("pl", "cs", "sk", "hr", "sl")) {
+            assertEquals("Hotel do Chiado", f("{$language-loc:Hotel do Chiado}"))
+            assertNotEquals("Hotel", f("{$language-loc:Hotel}"))
+        }
+    }
+
+    @Test
+    fun wordsBeforeTheBarOnlyIntroduceNames() {
+        val f = ::resolveGrammarMarkers
+        assertEquals("prema sjeveru cestom Haymarket", f("prema sjeveru {hr-ins:cestom|Haymarket}"))
+        assertEquals("prema sjeveru stazom do Aa", f("prema sjeveru {hr-ins:cestom|Staza do Aa}"))
+    }
+
+    @Test
+    fun romanianNounsTakeTheirArticleOnlyWhenDescribed() {
+        val f = ::resolveGrammarMarkers
+        assertEquals("până la peron", f("până la {ro-def:Peron}"))
+        assertEquals("până la locul de joacă", f("până la {ro-def:Loc de joacă}"))
+        assertEquals("Pe cărarea între Aa și Bb", f("Pe {ro-def:Cărare între Aa și Bb}"))
+        assertEquals("Pe cărare, pe drum: Pod", f("Pe {ro-def:Cărare, pe drum: Pod}"))
+    }
+
+    @Test
+    fun italianAndSpanishOwnWordsTakeTheirArticle() {
+        val f = ::resolveGrammarMarkers
+        assertEquals("Sul sentiero che collega Aa e Bb", f("{it:Su Sentiero che collega Aa e Bb}"))
+        assertEquals("fino all’area di parcheggio", f("fino {it:a Area di parcheggio}"))
+        assertEquals("passando per gli scalini", f("passando {it:per Scalini}"))
+        assertEquals("a Strada del Vino", f("{it:a Strada del Vino}"))
+        assertEquals("hacia el andén", f("{es:hacia Andén}"))
+        assertEquals("cerca del buzón de correos", f("cerca {es:de Buzón de correos}"))
+        assertEquals("vía las escaleras", f("{es:vía Escaleras}"))
+        assertEquals("hacia Andén 2", f("{es:hacia Andén 2}"))
+    }
+
+    @Test
+    fun bengaliEndingsJoinBengaliWords() {
+        val f = ::resolveGrammarMarkers
+        assertEquals("পথে", f("{bn:পথ-এ}"))
+        assertEquals("রাস্তা\u09DF", f("{bn:রাস্তা-এ}"))
+        assertEquals("জেটিতে", f("{bn:জেটি-এ}"))
+        assertEquals("রাস্তার কাছে", f("{bn:রাস্তা-এর} কাছে"))
+        assertEquals("পথে, কানাগলি", f("{bn:পথ, কানাগলি-এ}"))
+        assertEquals("Main Street-এর কাছে", f("{bn:Main Street-এর} কাছে"))
+    }
+
+    @Test
+    fun urduWordsTakeTheObliqueBeforeAPostposition() {
+        val f = ::resolveGrammarMarkers
+        assertEquals("Aa تک راستے پر", f("{ur:Aa تک راستہ|پر}"))
+        assertEquals("Aa تک راستے پر، بذریعہ پل، شمال", f("{ur:Aa تک راستہ، بذریعہ پل|پر} شمال"))
+        assertEquals("بچوں کے پارک تک", f("{ur:بچوں کا پارک|تک}"))
+        assertEquals("Main Street پر", f("{ur:Main Street|پر}"))
     }
 }

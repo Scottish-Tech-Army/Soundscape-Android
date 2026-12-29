@@ -547,3 +547,5 @@ Left for a speaker, or for code:
 - `callouts_no_beacon_active` (and 3 like it): «No hay ninguna señal activa» → «No hay ninguna señal de audio activa». Heard as: there is no active signal: no phone or GPS reception.
 - `directions_near_road_and_settlement`: «Cerca {es:de %1$s} y próximo {es:a %2$s}» → «Cerca {es:de %1$s} y {es:de %2$s}». Heard as: near Main Street and (a male person) close to Milngavie.
 - `intersection_approaching_intersection`: «Acercándose al cruce» → «Acercándote al cruce». Heard as: approaching the junction, in the formal or third-person form.
+
+**2026-12-29 — endings and articles on ways and places without a name, in code (C18), no speaker involved.** The app's own words take the form that the sentence needs; map names stay as they are. Places that had no article now take it: «hacia el andén», «vía las escaleras». «vía» also takes it before a named street («vía la calle Mayor»). An AI choice, `unconfirmed`.

@@ -207,3 +207,5 @@ Left for a speaker:
 - `stationary_on_way`: «%1$s پر ساکن» → «آپ %1$s پر ہیں، حرکت میں نہیں». Heard as: Stationary on Main Street, or "resident of Main Street".
 - `action_at_route_start`: «آپ پہلے ہی پہلے ویپوائنٹ پر ہیں» → «آپ روٹ کے پہلے ویپوائنٹ پر ہی ہیں». Heard as: You first first waypoint are at: a stumble.
 - `action_no_such_callout_detail`: «%1$s نام کی کوئی کالآؤٹ تفصیل سطح نہیں ہے۔ خاموش، ضروری، سادہ یا تفصیلی منتخب کریں۔» → «کالآؤٹ تفصیل کی %1$s نام کی کوئی سطح نہیں ہے۔ خاموش، ضروری، سادہ یا تفصیلی منتخب کریں۔». Heard as: There is no "callout detail level" called Loud: three bare nouns in a row.
+
+**2026-12-29 — endings and articles on ways and places without a name, in code (C18), no speaker involved.** The app's own words take the form that the sentence needs; map names stay as they are. «راستے پر», «بچوں کے پارک تک». In `confect_name_via`, `confect_name_to_dead_end*` and the two gate templates the way now comes after what it leads to («بند گلی تک راستہ»), as it already did in `confect_name_to`, and "via" is «، بذریعہ …» in all of them. An AI choice, `unconfirmed`.

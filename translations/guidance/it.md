@@ -225,3 +225,5 @@ Left for a speaker: `relative_left_right_direction_ahead` and its left and right
 - `directions_entering_tunnel` (and 3 like it): «Ingresso in una galleria» → «Stai entrando in un tunnel». Heard as: an entrance to a tunnel is here, or we are going in.
 - `osm_tunnel`: «Galleria» → «Tunnel». Heard as: a shopping arcade or gallery.
 - `street_description_intersection`: «Nei pressi dell'incrocio {it:tra %1$s}» → «Nei pressi dell'incrocio: %1$s». Heard as: near the junction between Main Street, Station Road ... (sounds cut off).
+
+**2026-12-29 — endings and articles on ways and places without a name, in code (C18), no speaker involved.** The app's own words take the form that the sentence needs; map names stay as they are. They also take the article: «Sul sentiero che…», «fino alla banchina», «passando per gli scalini». Street names don't change. An AI choice, `unconfirmed`.

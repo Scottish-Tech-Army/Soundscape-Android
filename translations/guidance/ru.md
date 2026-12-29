@@ -216,3 +216,5 @@ Held for a speaker, because the wording is Yurt Page's: `directions_traveling_*`
 - `confect_name_to_dead_end` (and 1 like it): «%1$s к тупику» → «%1$s, тупик». Heard as: Ahead is Haymarket towards a dead end; you are walking west.
 - `directions_transit_stop_with_landmark`: «%1$s рядом с %2$s» → «%1$s, рядом с %2$s». Heard as: Bus stop: Haymarket Station, Haymarket, to the west next to Roseberry Crescent.
 - `directions_cardinal_*_bound`: «На север» → «направление на север»; `directions_name_is_currently*` now says «расстояние»; «близко к» → «недалеко от», and "past" a place is «после». For a speaker: `directions_heading_*` «На север» and the train and tram stand-ins «поезд», «трамвай».
+
+**2026-12-29 — endings and articles on ways and places without a name, in code (C18), no speaker involved.** The app's own words take the form that the sentence needs; map names stay as they are. «На дорожке между…», «к детской площадке», «через ступеньки», «рядом со школой» («с» becomes «со» where it must). This also settles «трамвай» and «поезд»: «На трамвае», «вдоль трамвая». `directions_at_poi` «Вы здесь: …» keeps the nominative. An AI choice, `unconfirmed`.

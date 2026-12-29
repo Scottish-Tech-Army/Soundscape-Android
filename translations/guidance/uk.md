@@ -346,3 +346,5 @@ Also changed: `callouts_streets_and_junctions_description` (now covers vehicles)
 - `directions_name_is_currently` (and 1 like it): «%1$s зараз: %2$s.» → «%1$s, відстань зараз: %2$s.». Heard as: Milngavie Library now: ..., as if news about the library itself.
 - `osm_sports_field`: «Спортивне поле» → «Спортивний майданчик». Heard as: A literal "sports field", not the usual name for such a place.
 - `action_item_not_found`: «Це вже не збережено в Soundscape» → «Цього вже немає серед збереженого в Soundscape». Heard as: This is already not saved, or: this time it failed to save.
+
+**2026-12-29 — endings and articles on ways and places without a name, in code (C18), no speaker involved.** The app's own words take the form that the sentence needs; map names stay as they are. «На стежці між…», «через сходи», «одразу після стежки». The label «напрямок: Платформа» keeps the nominative, as decided in UK-G2. An AI choice, `unconfirmed`.

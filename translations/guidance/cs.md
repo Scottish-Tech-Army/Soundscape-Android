@@ -193,3 +193,5 @@ Not changed: «do» with the app's own place words («do Poštovní schránka»)
 - `relative_degrees_direction`: «one: na %1$s stupních | few: na %1$s stupních | many: na %1$s stupních | other: na %1$s stupních» → «one: ve směru %1$s stupně | few: ve směru %1$s stupňů | many: ve směru %1$s stupně | other: ve směru %1$s stupňů». Heard as: on 140 degrees, like an oven setting or a temperature.
 - `callouts_verbosity_set` (and 1 like it): «Podrobnost hlášení: %1$s» → «Podrobnost hlášení: režim %1$s». Heard as: "level of detail: simplified", with a masculine ending that matches nothing.
 - `directions_heading_n` (and 15 like it): «Chůze na sever» → «Jdete na sever». Heard as: "a walk to the north", like the name of an activity.
+
+**2026-12-29 — endings and articles on ways and places without a name, in code (C18), no speaker involved.** The app's own words take the form that the sentence needs; map names stay as they are. «Na pěšině spojující…», «do poštovní schránky», «těsně za pěšinou». The label «, cestou Most» keeps the nominative. An AI choice, `unconfirmed`.
