@@ -78,8 +78,8 @@ here once ZH-G1 is settled.
 2. «您» or «你»? (ZH-R1)
 3. Callout: «提示» or «播报»? (ZH-T1)
 4. Waypoint: «航点» or «途经点»? (ZH-T2)
-5. «%1$s到%2$s» for "path to Moor Road": clear, or does it sound like "from
-   the path to Moor Road"? (C10)
+5. «通往%2$s的%1$s» for "path to Moor Road" (since 2026-12-29; was «%1$s到%2$s», heard as
+   "from the path to Moor Road"): clear and natural? (C10)
 6. Siri phrases «Soundscape 周围 / 路线 / 信标…»: natural to say?
 7. Beacon «音频信标»: natural? (AI-only term, asked for confirmation)
 8. **The four detail levels** (详细 / 简化 / 基本 / 静音), renamed 2026-09-30 (C22) and retranslated literally: distinct by ear? Better names for the middle two?
@@ -117,7 +117,7 @@ Words made consistent: home screen «主屏幕», spaces around "Soundscape" in 
 
 Left for a speaker:
 - `osm_service_road` «辅路» is mostly a frontage road beside a main road; the English covers access roads and alleys. «内部道路»? It is also in the callout detail description and help.
-- Do the travel callouts «向北行驶» / «向北前行» sound like instructions to go north (C11)?
+- Do the travel callouts sound like descriptions now that they begin «正在» (since 2026-12-29; a blind reader heard «向北行驶» as an instruction, C11)?
 
 **2026-12-28 — findings of `scripts/check-translations.py`, no speaker involved.** Names that two different features shared, or that differed for the same English, compared with the names in OpenStreetMap's editor where it has them. All `unconfirmed`.
 - `osm_music` «乐器店» → «唱片店»
@@ -190,3 +190,13 @@ Left for a speaker:
 - `osm_memorial` «纪念地» → «纪念物»
 - `osm_studio` «工作室» → «演播室»
 - `osm_pavillion` «体育馆» → «运动场更衣室»
+
+**2026-12-29 — blind review of the spoken callouts, no speaker involved.** A reader who saw only the translation wrote down what the callouts mean, and that was compared with the English. The high-confidence faults were changed. All `unconfirmed`.
+- `directions_ahead_road_heading_n` (and 23 like it): «前方 %1$s，向北前行» → «前方 %1$s，您正在向北前行». Heard as: Proceed north (an instruction).
+- `directions_traveling_n` (and 16 like it): «向北行驶» → «正在向北行驶». Heard as: Drive north along the M80 (a driving instruction).
+- `confect_name_to`: «%1$s到%2$s» → «通往%2$s的%1$s». Heard as: just crossed the path and got to New pathway.
+- `confect_name_to_dead_end` (and 5 like it): «%1$s，尽头不通» → «尽头不通的%1$s». Heard as: A road, its end is blocked, so turn left (or: turn left into a dead end).
+- `directions_on_road_and_settlement_since`: «在%1$s，接近%2$s，距%4$s已行驶%3$s» → «在%1$s上，在%2$s附近，离开%4$s后已行驶%3$s». Heard as: approaching West End, yet 250 metres from or past it.
+
+Left for a speaker, or for code:
+- `directions_name_goes_left`, `_right` and `_continues_ahead` are Benjamin Lin's wording. «左转», «右转» and «直行» were heard as orders to turn or go on. Would «%1$s，在左侧» be better?

@@ -70,7 +70,7 @@ Nothing yet.
 5. Register: is 합니다체 right?
 6. Screen reader hints: is «두 번 탭하여 오디오 비콘 음소거하기» natural, and what does Android TalkBack say around the hint? (KO-B1)
 7. **The four detail levels** (상세 / 간소화 / 핵심 / 무음), renamed 2026-09-30 (C22) and retranslated literally: distinct by ear? Better names for the middle two?
-8. Path `osm_path` «소로»: a written-style word, hard to catch by ear? It must stay distinct from «보행로» (`osm_walking_path`) and «경로» (routes). (held by the 2026-12-04 review)
+8. Path `osm_path`: «보행로» since 2026-12-29 (AI choice; a blind reader found «소로» a written-style word, hard to catch). `osm_walking_path` has the same name, but no current map tag produces it. Natural by ear?
 9. **"Ahead" + road name** (`directions_ahead_road`, C24): «앞쪽에 %1$s» since 2026-09-30 (AI choice; was «앞쪽 %1$s» with no particle). Natural, or «%1$s이(가) 앞에 있습니다»?
 10. `directions_on_road_at_junction` «%1$s에 있음, %2$s» drops the "at": understood? «%2$s에» would put the particle on the junction's place name when it has one. (held by the 2026-12-04 review)
 11. Anything else.
@@ -176,3 +176,10 @@ Words made consistent: service road «서비스 도로», details «세부 정�
 - `osm_weir` «보» → «수중보»
 - `osm_slipway` «선박 진수로» → «보트 경사로»
 - `osm_bicycle_repair_station` «자전거 수리소» → «자전거 수리대»
+
+**2026-12-29 — blind review of the spoken callouts, no speaker involved.** A reader who saw only the translation wrote down what the callouts mean, and that was compared with the English. The high-confidence faults were changed. All `unconfirmed`.
+- `directions_away_from_settlement`: «%1$s에서 멀어지는 방향으로, %2$s 뒤» → «%1$s에서 %2$s 멀어짐». Heard as: in 1.3 km from now, something will happen.
+- `directions_at_poi`: «%1$s에서» → «현재 위치: %1$s». Heard as: an unfinished phrase: at Giffnock..., or from Giffnock.
+- `directions_name_is_currently` (and 1 like it): «%1$s은(는) 현재 %2$s에 있습니다.» → «%1$s까지의 거리는 현재 %2$s입니다.». Heard as: the library is currently at (the mark of) 40 metres.
+- `directions_at_junction_inline`: «%1$s에서» → «%1$s 지점». Heard as: at, or from, junction 5... and the sentence is cut off.
+- `osm_path`: «소로» → «보행로». Heard as: a narrow lane, in a written-style word that is hard to recognise by ear.

@@ -175,7 +175,7 @@
     <string name="sleep_wake_up_now">지금 깨우기</string>
     <string name="sleep_wake_on_leave">벗어나면 깨우기</string>
     <string name="intersection_approaching_intersection">교차로 접근 중</string>
-    <string name="directions_at_poi">%1$s에서</string>
+    <string name="directions_at_poi">현재 위치: %1$s</string>
     <string name="directions_my_location">내 위치</string>
     <string name="directions_near_name">%1$s 근처</string>
     <string name="directions_transit_stop_near_settlement">%1$s, %2$s</string>
@@ -202,10 +202,10 @@
     <string name="directions_on_road">%1$s에 있음</string>
     <string name="directions_on_road_and_settlement">%1$s에 있음, %2$s 인근</string>
     <string name="directions_on_road_at_junction">%1$s에 있음, %2$s</string>
-    <string name="directions_at_junction_inline">%1$s에서</string>
+    <string name="directions_at_junction_inline">%1$s 지점</string>
     <string name="directions_on_road_and_settlement_since">%1$s에 있음, %2$s 인근, %4$s부터 %3$s 이동</string>
     <string name="directions_towards_settlement">%1$s 방향으로 %2$s 거리</string>
-    <string name="directions_away_from_settlement">%1$s에서 멀어지는 방향으로, %2$s 뒤</string>
+    <string name="directions_away_from_settlement">%1$s에서 %2$s 멀어짐</string>
     <string name="directions_near_settlement_inline">%1$s 근처</string>
     <string name="directions_close_to_settlement_inline">%1$s 인근</string>
     <string name="directions_generic_train">기차</string>
@@ -761,7 +761,7 @@
     <string name="osm_road">도로</string>
     <string name="osm_motorway">고속도로</string>
     <string name="osm_trunk">간선도로</string>
-    <string name="osm_path">소로</string>
+    <string name="osm_path">보행로</string>
     <string name="osm_raceway">자동차 경주 트랙</string>
     <string name="osm_busway">버스 전용 도로</string>
     <string name="osm_bus_guideway">버스 가이드웨이</string>
@@ -1674,8 +1674,8 @@
     <string name="menu_beacon_info">비콘 정보</string>
     <string name="markers_action_add_to_markers">마커에 추가</string>
     <string name="callouts_no_beacon_active">활성화된 비콘 없음</string>
-    <string name="directions_name_is_currently_street_address">%1$s은(는) 현재 %2$s에 있습니다. 주소는 %3$s입니다.</string>
-    <string name="directions_name_is_currently">%1$s은(는) 현재 %2$s에 있습니다.</string>
+    <string name="directions_name_is_currently_street_address">%1$s까지의 거리는 현재 %2$s입니다. 주소는 %3$s입니다.</string>
+    <string name="directions_name_is_currently">%1$s까지의 거리는 현재 %2$s입니다.</string>
     <string name="search_synonyms_pharmacy">약국, 약방</string>
     <string name="search_synonyms_cafe">카페, 커피숍, 커피전문점</string>
     <string name="search_synonyms_restaurant">식당, 음식점, 레스토랑</string>

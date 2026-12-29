@@ -74,33 +74,37 @@ rastreamento.
 
 **A pergunta:** esses nomes são naturais? Se não, o que você diria?
 
-### Q2 — "Rua X, vira à esquerda" *(Does "vira" sound like an instruction?)*
+### Q2 — "Rua X, à esquerda" *(Which way a road goes at a junction)*
 
 **Quando você ouve:** ao chegar a um cruzamento. O aplicativo diz para onde vai
 cada rua que sai dali.
 
 **Em inglês:** "Rua Augusta, goes left".
 
-**Como soa agora:** "Rua Augusta, vira à esquerda".
+**Como soa agora:** "Rua Augusta, à esquerda" (até 29 de dezembro de 2026: "Rua
+Augusta, vira à esquerda").
 
-**O que nos deixa em dúvida:** isso pode soar como uma *ordem* ("vire à
-esquerda"), quando é só uma descrição.
+**O que nos deixa em dúvida:** "vira à esquerda" podia soar como uma *ordem*, quando é só
+uma descrição. A nova forma ainda não foi conferida por um falante nativo.
 
-**A pergunta:** "Rua Augusta, segue à esquerda" seria melhor, ou outra forma?
+**A pergunta:** a nova forma soa clara e natural, ou "Rua Augusta, segue à
+esquerda" seria melhor?
 
-### Q3 — "Caminho para sem saída" *(Dead-end way description)*
+### Q3 — "Caminho sem saída" *(Dead-end way description)*
 
 **Quando você ouve:** ao caminhar, quando passa por um desvio. O aplicativo diz
 para onde vai esse caminho.
 
 **Em inglês:** "Path to Moor Road", "Path to dead end".
 
-**Como soa agora:** "Caminho para Moor Road", "Caminho para sem saída".
+**Como soa agora:** "Caminho para Moor Road", "Caminho sem saída" (até 29 de
+dezembro de 2026: "Caminho para sem saída").
 
-**O que nos deixa em dúvida:** "para sem saída" não parece correto.
+**O que nos deixa em dúvida:** a nova forma ainda não foi conferida por um falante
+nativo.
 
-**A pergunta:** "Caminho para uma rua sem saída" está certo, ou você diria outra
-coisa?
+**A pergunta:** "Caminho sem saída" e "Rua sem saída" soam naturais, ou você diria
+outra coisa?
 
 ### Q4 — "Tudo pronto!" e "Bem-vindo(a)!" *(Gender-free "you're ready" and "Welcome")*
 

@@ -35,7 +35,7 @@ correctly. The Siri phrases (`pt-BR.lproj`) match the help text. Questions:
 
 `confect_name_dead_end` is the bare adjective «sem saída» ("with no exit"),
 so `confect_name_to` gives «Caminho para sem saída». Candidate: «uma rua sem
-saída».
+saída». **2026-12-29:** the dead-end template is now «%1$s sem saída» (AI choice).
 
 ### PTBR-T1 — Microsoft's «Favoritos» and «Localizador» (`confirmed`, but ask once)
 
@@ -49,7 +49,8 @@ isn't a locator. Ask whether they feel natural before defending them.
 `directions_name_goes_left` «%1$s, vira à esquerda» means "…, turns left",
 with the road as subject. But colloquial Brazilian imperative «vira!» is
 identical, so the listener may hear "turn left!" (C11). «segue à esquerda»
-or «vai para a esquerda» would avoid it.
+or «vai para a esquerda» would avoid it. **2026-12-29:** a blind reader did hear an
+instruction, so it is now «%1$s, à esquerda» (AI choice).
 
 ### PTBR-R1 — «Você está pronto!» is masculine (`agreed` defect, `unconfirmed` wording)
 
@@ -74,8 +75,8 @@ wording. Measured on the Rio Grande do Sul extract: 93% of Portuguese-language s
 ## Open questions
 
 1. Marker «Favoritos» and Waypoint «Localizador»: natural? (PTBR-T1)
-2. «Rua X, vira à esquerda»: does it sound like an instruction? (PTBR-S1)
-3. «Caminho para uma rua sem saída»? (PTBR-G1)
+2. «Rua X, à esquerda» (since 2026-12-29): clear and natural? (PTBR-S1)
+3. «Caminho sem saída» (since 2026-12-29): natural? (PTBR-G1)
 4. The title is «Tudo pronto!» since 2026-09-30 (all-language review). Natural? And «Boas-vindas!» for `first_launch_welcome_title` «Bem-vindo(a)!», and a bracket-free `first_launch_prompt_message` for «Você está pronto(a)…»? (PTBR-R1)
 5. Callout «notificação»: confused with phone notifications?
 6. Siri phrases «Soundscape arredores / rota / sinalizador / parar sinalizador…»: natural?
@@ -227,3 +228,10 @@ Left for a speaker: `beacon_styles_drop` «Queda» (Microsoft's, "a fall"): «Go
 - `osm_danger_area` «Área perigosa» → «Área militar perigosa»
 - `osm_shelter` «Abrigo» → «Abrigo contra Chuva»
 - `osm_town` «Vila» → «Cidade Pequena»
+
+**2026-12-29 — blind review of the spoken callouts, no speaker involved.** A reader who saw only the translation wrote down what the callouts mean, and that was compared with the English. The high-confidence faults were changed. All `unconfirmed`.
+- `directions_name_goes_left` (and 1 like it): «%1$s, vira à esquerda» → «%1$s, à esquerda». Heard as: Turn left / turn right (an instruction), or the path bends left.
+- `stationary_on_way`: «Sem movimento {pt:em %1$s}» → «Você está {pt:na %1$s}, sem se mover». Heard as: Main Street is quiet: no traffic or people on it.
+- `confect_name_to_dead_end` (and 1 like it): «%1$s {pt:para sem saída}» → «%1$s sem saída». Heard as: Street to without exit.
+- `directions_cardinal_north_bound` (and 9 like it): «Indo para norte» → «sentido norte». Heard as: Bus stop X, going north: I, the bus or the stop is going north.
+- `street_description_relative_after` (and 5 like it): «{pt:Em %1$s}, logo {pt:após %2$s}» → «{pt:Na %1$s}, logo {pt:após %2$s}». Heard as: In Rupert Street / In M80, as if it were a town.

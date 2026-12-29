@@ -94,7 +94,7 @@ Also changed the same day:
 
 Also changed: `osm_tax` «مكتب استشارات ضريبية» (an adviser, not the authority), `osm_bus_station` «محطة حافلات رئيسية» (was the same as bus stop), `osm_reservoir` «بحيرة خزان» (was the same as water tank). Sports now match their pitch strings: rugby «الرجبي», motocross «حلبة موتوكروس», field hockey «هوكي الميدان», padel «البادل», karting «كارتينغ», bowling «البولينغ» (`osm_9pin`).
 
-Left for a speaker: `directions_ahead_road` and the eight `directions_ahead_road_heading_*` strings: «للأمام %1$s» is "forwards"; «أمامك %1$s» would match the relative directions. `osm_crossing` and `help_config_voices_content_ios` are still open, both described under 2026-11-27.
+(`directions_ahead_road` and its eight `_heading_*` strings were left for a speaker here. They became «أمامك %1$s» on 2026-12-29, after a blind review.) Left for a speaker: `osm_crossing` and `help_config_voices_content_ios` are still open, both described under 2026-11-27.
 
 **2026-12-28 — findings of `scripts/check-translations.py`, no speaker involved.** Names that two different features shared, or that differed for the same English, compared with the names in OpenStreetMap's editor where it has them. All `unconfirmed`.
 - `osm_realtor` «وكيل عقاري» → «وكيل عقارات»
@@ -170,3 +170,13 @@ Left for a speaker: `directions_ahead_road` and the eight `directions_ahead_road
 - `osm_bowls` «البولز» → «البولينج على العشب»
 - `osm_wreck` «حطام» → «حطام سفينة»
 - `osm_geyser` «غيزر» → «نبع ساخن فوّار»
+
+**2026-12-29 — blind review of the spoken callouts, no speaker involved.** A reader who saw only the translation wrote down what the callouts mean, and that was compared with the English. The high-confidence faults were changed. All `unconfirmed`.
+- `directions_facing_n` (and 15 like it): «مواجهة الشمال» → «وجهك نحو الشمال». Heard as: Confrontation with the West.
+- `confect_name_to_no_access_gate_via`: «%1$s إلى بوابة ممنوع المرور منها عبر %2$s» → «%1$s عبر %2$s إلى بوابة ممنوع المرور منها». Heard as: A path to a gate where passing through by stairs is forbidden.
+- `callouts_nothing_to_call_out_now`: «لا يوجد ما يمكن نداؤه الآن» → «لا يوجد ما يمكن الإعلان عنه الآن». Heard as: There is nobody or nothing to summon or call right now.
+- `directions_ahead_road` (and 8 like it): «للأمام %1$s» → «أمامك %1$s». Heard as: Forward to Gavin's Mill Road; you go (or it goes) west.
+- `osm_entrance_with_destination` (and 1 like it): «%2$s %1$s» → «%2$s إلى %1$s». Heard as: An entrance that is itself called Douglas House.
+
+Left for a speaker, or for code:
+- `osm_shelter` «مظلة» was heard as "umbrella". A better word for a small shelter?

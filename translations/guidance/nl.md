@@ -234,3 +234,12 @@ Also changed: `relative_left_right_direction_ahead_left`, `relative_left_right_d
 - `osm_kent_carriage_gap` «Kent-doorgang voor koetsen» → «Doorgang voor koetsen»
 
 Left for a speaker: `osm_cycle_barrier` «Versmalde doorgang fietspad» is Microsoft's wording. Is «Fietssluis» what people say?
+
+**2026-12-29 — blind review of the spoken callouts, no speaker involved.** A reader who saw only the translation wrote down what the callouts mean, and that was compared with the English. The high-confidence faults were changed. All `unconfirmed`.
+- `intersection_approaching_intersection_distance`: «Kruispunt %1$s verwijderd» → «Kruispunt over %1$s». Heard as: 'junction 10 metres removed'.
+- `directions_name_is_currently` (and 1 like it): «%1$s is nu %2$s.» → «%1$s ligt nu op %2$s.». Heard as: the library is now 40 metres (its size).
+- `confect_name_next_to`: «%1$s naast %2$s» → «%1$s langs %2$s». Heard as: a path standing beside the water.
+
+Left for a speaker, or for code:
+- `directions_along_traveling_*` «U rijdt naar het noorden langs %1$s» is Microsoft's wording, but was heard as driving beside the road. «op» or «over»?
+- `osm_path` and `osm_road` after «Op»: «Op Pad» and «Op Weg» were heard as the idioms "out and about" and "on my way". Needs code («een pad») or another word.

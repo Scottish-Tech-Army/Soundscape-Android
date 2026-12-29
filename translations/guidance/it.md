@@ -37,6 +37,7 @@ help text. Questions: `docs/translation-questions/questions-it.md` (Q1…Q9).
 `confect_name_to` «%1$s a %2$s» gives «Sentiero a vicolo cieco», with no
 article and the wrong preposition, which is FR-G1 again. Candidates:
 «%1$s verso %2$s» with «un vicolo cieco», or «%1$s che porta a %2$s».
+**2026-12-29:** now «%1$s fino {it:a %2$s}», as the gate templates already had (AI choice).
 
 ### IT-R1 — «Sei pronto!» is masculine (`unconfirmed`)
 
@@ -208,3 +209,9 @@ Left for a speaker: `relative_left_right_direction_ahead` and its left and right
 - `osm_water_works` «Impianto idrico» → «Impianto di potabilizzazione»
 - `osm_weir` «Sbarramento» → «Sbarramento fluviale»
 - `osm_studio` «Studio» → «Studio radiotelevisivo o di registrazione»
+
+**2026-12-29 — blind review of the spoken callouts, no speaker involved.** A reader who saw only the translation wrote down what the callouts mean, and that was compared with the English. The high-confidence faults were changed. All `unconfirmed`.
+- `directions_away_from_settlement`: «lontano {it:da %1$s}, %2$s dietro di te» → «allontanandoti {it:da %1$s}, %2$s dietro di te». Heard as: travelling along the M80, far from Cumbernauld, 1.3 km behind you.
+- `confect_name_to`: «%1$s {it:a %2$s}» → «%1$s fino {it:a %2$s}». Heard as: a trail in or at Lennox Park.
+- `confect_name_to_via` (and 2 like it): «%1$s che porta {it:a %2$s} tramite %3$s» → «%1$s fino {it:a %2$s}, passando per %3$s». Heard as: a trail by means of Steps; in the dead-end form, a trail you cannot leave by the steps.
+- `relative_left_right_direction_left` (and 1 like it): «sinistra» → «a sinistra». Heard as: the bare word "left" or "right": a label or a command to turn.

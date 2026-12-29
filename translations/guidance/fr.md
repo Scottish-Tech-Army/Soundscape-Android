@@ -529,3 +529,11 @@ Left for a person: `terms_of_use_message` lacks the English emphasis (asterisks)
 - `osm_nuclear_explosion_site` «Site d'explosion nucléaire» → «Site d'essai nucléaire»
 - `osm_station` «Station» → «Gare»
 - In `GrammarMarkers.kt`, "boîte", "poubelle" and "aire" now take their article: «Chemin menant à la boîte aux lettres».
+
+**2026-12-29 — blind review of the spoken callouts, no speaker involved.** A reader who saw only the translation wrote down what the callouts mean, and that was compared with the English. The high-confidence faults were changed. All `unconfirmed`.
+- `directions_transit_stop_with_landmark` (and 10 like it): «%1$s près {fr:de %2$s}» → «%1$s, près {fr:de %2$s}». Heard as: the direction is near Book World (eastbound is lost).
+- `directions_away_from_settlement`: «en s’éloignant {fr:de %1$s}, à %2$s derrière vous» → «en vous éloignant {fr:de %1$s}, à %2$s derrière vous». Heard as: you are moving northeast… while it/one moves away from Cumbernauld.
+- `relative_left_right_direction_left` (and 1 like it): «Gauche» → «À gauche». Heard as: a bare word "left" / "right"; «Droite» can also be "straight".
+
+Left for a speaker, or for code:
+- Not a wording fault: road numbers get no article («le long de M80»). It needs a rule in `GrammarMarkers.kt`.
