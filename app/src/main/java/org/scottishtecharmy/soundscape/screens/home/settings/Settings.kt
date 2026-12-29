@@ -101,7 +101,7 @@ fun Settings(
                 key = MainActivity.THEME_LIGHTNESS_KEY,
                 defaultValue = MainActivity.THEME_LIGHTNESS_DEFAULT,
                 values = themeLightnessValues,
-                modifier = expandedSectionModifier,
+                modifier = expandedSectionModifier.testTag("settingsThemeLightness"),
                 title = {
                     Text(
                         text = stringResource(Res.string.settings_theme_light_dark),
@@ -130,7 +130,7 @@ fun Settings(
                 key = MainActivity.THEME_CONTRAST_KEY,
                 defaultValue = MainActivity.THEME_CONTRAST_DEFAULT,
                 values = themeContrastValues,
-                modifier = expandedSectionModifier,
+                modifier = expandedSectionModifier.testTag("settingsThemeContrast"),
                 title = {
                     Text(
                         text = stringResource(Res.string.settings_theme_contrast),
@@ -181,7 +181,7 @@ fun Settings(
                 key = MainActivity.SPEECH_ENGINE_KEY,
                 defaultValue = MainActivity.SPEECH_ENGINE_DEFAULT,
                 values = uiState.engineTypes,
-                modifier = expandedSectionModifier,
+                modifier = expandedSectionModifier.testTag("settingsSpeechEngine"),
                 title = { Text(text = stringResource(Res.string.voice_engine), color = textColor) },
                 item = { value, currentValue, onClick ->
                     ListPreferenceItem(

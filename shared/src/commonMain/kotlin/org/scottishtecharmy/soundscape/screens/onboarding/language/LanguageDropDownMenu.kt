@@ -37,6 +37,7 @@ import androidx.compose.ui.semantics.selected
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
 import org.jetbrains.compose.resources.stringResource
+import org.scottishtecharmy.soundscape.platform.testTagsAsResourceId
 import org.scottishtecharmy.soundscape.resources.Res
 import org.scottishtecharmy.soundscape.resources.no_language_selected
 import org.scottishtecharmy.soundscape.ui.theme.spacing
@@ -124,6 +125,8 @@ fun LanguageDropDownList(
         expanded = expanded,
         onDismissRequest = onDismissRequest,
         modifier = Modifier
+            // A popup is its own window, outside the theme's testTagsAsResourceId.
+            .testTagsAsResourceId()
             .background(MaterialTheme.colorScheme.surface)
             .testTag(LANGUAGE_DROPDOWN_MENU)
             .selectableGroup()

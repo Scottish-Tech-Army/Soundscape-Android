@@ -128,7 +128,10 @@ fun SharedRouteDetailsScreen(
             )
         },
         floatingActionButton = {
-            if (showMap) FullScreenMapFab(fullscreenMap)
+            if (showMap) FullScreenMapFab(
+                fullscreenMap,
+                modifier = Modifier.testTag("routeDetailsFullScreenMapFab"),
+            )
         }
     ) { innerPadding ->
         // Full screen is the same content with everything but the map left out - see

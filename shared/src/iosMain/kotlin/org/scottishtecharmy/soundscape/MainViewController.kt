@@ -8,6 +8,7 @@ import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.window.ComposeUIViewController
 import kotlinx.cinterop.ExperimentalForeignApi
 import kotlinx.cinterop.useContents
@@ -136,7 +137,7 @@ fun MainViewController() = ComposeUIViewController {
         switchPreference(
             key = PreferenceKeys.MIX_AUDIO,
             defaultValue = PreferenceDefaults.MIX_AUDIO,
-            modifier = expandedSectionModifier,
+            modifier = expandedSectionModifier.testTag("settingsMixAudio"),
             title = {
                 SettingDetails(
                     Res.string.settings_mix_audio,
@@ -148,7 +149,7 @@ fun MainViewController() = ComposeUIViewController {
         switchPreference(
             key = PreferenceKeys.HEAD_TRACKING_ENABLED,
             defaultValue = PreferenceDefaults.HEAD_TRACKING_ENABLED,
-            modifier = expandedSectionModifier,
+            modifier = expandedSectionModifier.testTag("settingsHeadTracking"),
             title = {
                 SettingDetails(
                     Res.string.settings_head_tracking,

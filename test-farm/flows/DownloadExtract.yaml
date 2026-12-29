@@ -23,13 +23,23 @@ appId: org.scottishtecharmy.soundscape
 # And the farm runs this after every soak on the Cubot, whose shell can't see
 # whether the extract is there, so usually it is. That section is added after
 # the nearby list, moving it down, and a tap made meanwhile landed between
-# entries; wait for it (no testTag, so by its English heading). With nothing
-# downloaded this waits the timeout out.
+# entries; wait for it. With nothing downloaded this waits the timeout out.
+# Releases before the heading's testTag also wait for it by its English text.
 - extendedWaitUntil:
     visible:
-      text: "Maps already downloaded"
+      id: offlineMapsDownloadedHeading
     timeout: 15000
     optional: true
+- runFlow:
+    when:
+      notVisible:
+        id: "offlineMaps(Downloaded|Nearby)Heading"
+    commands:
+      - extendedWaitUntil:
+          visible:
+            text: "Maps already downloaded"
+          timeout: 15000
+          optional: true
 - tapOn:
     text: ${EXTRACT}
     index: 0

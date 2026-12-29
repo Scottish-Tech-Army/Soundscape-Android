@@ -151,7 +151,10 @@ fun SharedDrawerContent(
                             stringResource(Res.string.menu_audio_tutorial)
                         },
                         icon = Icons.Rounded.Headphones,
-                        modifier = Modifier.testTag("menuAudioTutorial"),
+                        // Tagged by what a tap does, as only the label says whether it starts or cancels
+                        modifier = Modifier.testTag(
+                            if (running.value) "menuAudioTutorialCancel" else "menuAudioTutorial"
+                        ),
                     )
                     DrawerMenuItem(
                         onClick = { rateSoundscape() },

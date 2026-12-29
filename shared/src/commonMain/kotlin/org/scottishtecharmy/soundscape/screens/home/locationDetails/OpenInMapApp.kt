@@ -249,7 +249,10 @@ private fun MapAppChooserDialog(
         },
         confirmButton = {},
         dismissButton = {
-            TextButton(onClick = onDismiss) {
+            TextButton(
+                onClick = onDismiss,
+                modifier = Modifier.testTag("mapAppCancel"),
+            ) {
                 Text(stringResource(Res.string.general_alert_cancel))
             }
         },

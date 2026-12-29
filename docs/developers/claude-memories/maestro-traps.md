@@ -25,10 +25,18 @@ renders in a window of its own with its own semantics tree, so the modifier set 
 never reaches it. Every tag inside is then invisible (`adb shell uiautomator dump` shows
 `resource-id=""`), even though the dialog looks fine. Add `Modifier.testTagsAsResourceId()`
 (`shared/.../platform/TestTagsAsResourceId.kt`) to the dialog's own modifier. Any new dialog
-needs it.
+or `DropdownMenu` needs it.
 
 An `optional: true` tap on a dialog element can hide this: the flow passes whether or not the
 element was ever found.
+
+### Matching a label only works in one language
+
+The test farm's random tapping can change the app's language, and then a flow that looks for
+"Exit location simulation" never finds it. Give every control a `testTag` and match on that. When
+one control does two things, tag it by what a tap will do: the menu's guided tutorial item is
+`menuAudioTutorial`, or `menuAudioTutorialCancel` while the tutorial runs. A flow still needs the
+English label as a fallback until every release that the farm tests has the tag.
 
 ### `clearAndSetSemantics` hides the tags beneath it
 

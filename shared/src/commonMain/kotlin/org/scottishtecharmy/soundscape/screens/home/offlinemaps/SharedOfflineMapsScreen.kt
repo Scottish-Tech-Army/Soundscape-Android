@@ -391,7 +391,10 @@ private fun OfflineMapsList(
 
         val downloaded = uiState.downloadedExtracts
         if (downloaded != null && downloaded.features.isNotEmpty()) {
-            SectionHeader(text = stringResource(Res.string.offline_maps_already_downloaded))
+            SectionHeader(
+                text = stringResource(Res.string.offline_maps_already_downloaded),
+                testTag = "offlineMapsDownloadedHeading",
+            )
             Column(
                 modifier = Modifier.semantics {
                     collectionInfo = CollectionInfo(
@@ -404,13 +407,17 @@ private fun OfflineMapsList(
                     OfflineExtractRow(
                         extract = extract,
                         row = index,
+                        testTag = "offlineMapDownloaded-${extract.logicalName()}",
                         onSelect = { onSelectDownloaded(extract) },
                     )
                 }
             }
         }
         HorizontalDivider(modifier = Modifier.padding(spacing.small))
-        SectionHeader(text = stringResource(Res.string.offline_maps_nearby))
+        SectionHeader(
+            text = stringResource(Res.string.offline_maps_nearby),
+            testTag = "offlineMapsNearbyHeading",
+        )
         when (val state = uiState.nearbyExtractsState) {
             is NearbyExtractsState.Loading -> {
                 Row(
@@ -458,6 +465,7 @@ private fun OfflineMapsList(
                         OfflineExtractRow(
                             extract = extract,
                             row = index,
+                            testTag = "offlineMapNearby-${extract.logicalName()}",
                             onSelect = { onSelectNearby(extract) },
                         )
                     }
@@ -482,9 +490,10 @@ private fun OfflineMapsList(
 }
 
 @Composable
-private fun SectionHeader(text: String) {
+private fun SectionHeader(text: String, testTag: String) {
     Row(
         modifier = Modifier
+            .testTag(testTag)
             .fillMaxWidth()
             .defaultMinSize(minHeight = spacing.targetSize),
         verticalAlignment = Alignment.CenterVertically,
@@ -502,10 +511,15 @@ private fun SectionHeader(text: String) {
     }
 }
 
+/** The extract's filename without its build prefix, e.g. "glasgow-gb", for a test tag */
+private fun Feature.logicalName(): String =
+    logicalExtractName(properties?.get("filename")?.toString().orEmpty())
+
 @Composable
 private fun OfflineExtractRow(
     extract: Feature,
     row: Int,
+    testTag: String,
     onSelect: () -> Unit,
 ) {
     val details = remember(extract) { ExtractDetails(extract) }
@@ -516,6 +530,7 @@ private fun OfflineExtractRow(
             .fillMaxWidth()
             .semantics { collectionItemInfo = CollectionItemInfo(row, 0, 0, 0) }
             .clickable(role = Role.Button) { onSelect() }
+            .testTag(testTag)
             .padding(spacing.extraSmall),
         horizontalArrangement = SpaceBetween,
     ) {

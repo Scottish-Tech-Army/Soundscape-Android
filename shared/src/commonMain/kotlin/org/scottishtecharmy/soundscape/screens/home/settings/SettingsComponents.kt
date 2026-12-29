@@ -93,10 +93,12 @@ fun ListPreferenceItem(
 fun MultiSelectPreferenceItem(
     description: String,
     checked: Boolean,
+    testTag: String,
     onToggle: () -> Unit,
 ) {
     Row(
         modifier = Modifier
+            .testTag(testTag)
             .background(MaterialTheme.colorScheme.surfaceContainer)
             .extraSmallPadding()
             .defaultMinSize(minHeight = spacing.targetSize)
