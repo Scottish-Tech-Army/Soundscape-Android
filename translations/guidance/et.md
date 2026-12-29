@@ -191,3 +191,16 @@ Left for a speaker: `osm_chemist` is «Apteek», the same as the pharmacy; is th
 
 **2026-12-29 — two more vague English map names, no speaker involved.** `osm_nuclear_explosion_site` is now "Nuclear Test Site" (a weapon was tested there, it is not an accident) and `osm_apartments` "Apartment Building" (one building, not flats to rent). All `unconfirmed`.
 - `osm_nuclear_explosion_site` «Tuumaplahvatuse koht» → «Tuumakatsetuse koht»
+
+**2026-12-29 — the medium findings of the review against the corrected comments, no speaker involved.** Each was judged a second time by AI, and these held up. All `unconfirmed`.
+- `osm_pitch_cycling` «Jalgrattarada» → «Jalgrattaspordi rada»
+- `osm_bus_guideway` «Bussijuhttee» → «Juhtrööpaga bussitee»
+- `osm_glaziery` «Klaasipood» → «Klaasitöökoda»
+- `osm_ice_stock` «Jääkurling» → «Jääkeegel»
+- `osm_bowls` «Bowls» → «Murukeegel»
+- `osm_adult_gaming_centre` «Mängusaal» → «Hasartmängusaal»
+- `osm_upholsterer` «Tapetseerimistöökoda» → «Polsterdustöökoda»
+- `osm_doors` «Usteopood» → «Uksepood»
+- `osm_bunker_silo` «Punkersiilo» → «Silohoidla»
+- `osm_ridge` «Hari» → «Mäehari»
+- `osm_town` «Alev» → «Väikelinn»

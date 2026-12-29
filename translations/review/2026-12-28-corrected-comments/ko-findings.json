@@ -197,7 +197,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Heard alone, «경주로» also means 'to Gyeongju' (the city), and it doesn't say what kind of race.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_turntable",
@@ -217,7 +217,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Says 'antenna pole', but the comment says masts are not only for aerials.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_signal",
@@ -267,7 +267,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«폐기물 처리소» sounds like a waste treatment plant; this is a place with large bins for household rubbish.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_pastry",
@@ -277,7 +277,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«제과점» is an everyday word for a bakery, so it means the same as osm_bakery «베이커리»; this shop sells cakes and pastries.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_handicraft",
@@ -297,7 +297,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«수렵대» can be heard as a hunting party; this is a raised platform hunters shoot from.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_retail",
@@ -337,7 +337,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«모형 비행장» can be heard as a model of an airfield; it is a place for flying model aircraft.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_bookmaker",
@@ -347,7 +347,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«마권» are horse racing tickets only; a betting shop takes bets on all sports.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_adult_gaming_centre",
@@ -357,7 +357,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Almost the same as osm_gambling «도박시설»; «성인 오락실» is the everyday word for an adults-only arcade with gambling machines.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_charging_station",
@@ -367,7 +367,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«충전소» alone is also the usual word for an LPG filling station; this is for electric vehicles.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_telecommunication",
@@ -377,7 +377,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Says a shop selling communication devices; it is the office or shop of a phone or internet company.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_educational_institution",
@@ -407,7 +407,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "In Korean «인터넷 카페» usually means an online community; the place is called «PC방».",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_climbing_adventure",
@@ -457,7 +457,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«야생 대피소» sounds like a shelter for wildlife; it is a hut for hikers in a remote area.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_forestry",
@@ -487,7 +487,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«단과대학» is a faculty within a university, or a small university; the comment says this is not a university.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_weir",
@@ -497,7 +497,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "The single syllable «보» is very hard to recognise when heard alone.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_slipway",
@@ -507,7 +507,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«선박 진수로» is a technical term for launching ships and is hard to follow by ear; this is a ramp for boats.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_sally_port",
@@ -557,7 +557,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«수리소» suggests a staffed repair shop; this is a stand with tools and a pump.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_training_area",

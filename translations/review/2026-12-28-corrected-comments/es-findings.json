@@ -37,7 +37,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Construcción» alone is commonly heard as a finished building or structure, not a building site.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_assembly_point",
@@ -167,7 +167,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Construcción metálica» is heard as a metal structure, not a metalwork business.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_handicraft",
@@ -197,7 +197,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Ventana segura para bebés» sounds like a childproof window.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_retail",
@@ -247,7 +247,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Sala de juegos» is easily heard as a gambling hall, which the comment rules out.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_gambling",
@@ -257,7 +257,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Local de apuestas» means a betting shop, which the comment rules out and osm_bookmaker already covers.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_beauty",
@@ -307,7 +307,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "In this app «Orientación» alone sounds like the direction the user is facing, not a sport.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_energy",
@@ -357,7 +357,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Cantero» means a flower bed in parts of Latin America, so it can be misheard there.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_food",
@@ -377,7 +377,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "In Spain a «chocolatería» is usually a café serving hot chocolate and churros.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_airfield",
@@ -417,7 +417,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Refugio» alone suggests a mountain hut or a home for people or animals, which the comment rules out.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_swing_gate",

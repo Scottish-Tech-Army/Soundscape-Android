@@ -107,7 +107,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Jalgrattarada» is the everyday word for a cycle path or lane, not a track for racing or training.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_transit",
@@ -127,7 +127,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Bussijuhttee» is heard as «bussijuht» + «tee», 'bus driver road'.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_access_point",
@@ -227,7 +227,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Klaasipood» suggests a shop selling glassware; this business cuts, fits and repairs glass.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_chalet",
@@ -257,7 +257,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Jääkurling» sounds like ordinary curling; the Estonian name of the ice stock sport is «jääkeegel».",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_bowls",
@@ -267,7 +267,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "The English word is not understood and sounds like «Bowling» (osm_10pin); osm_pitch_bowls already uses «murukeegel».",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_9pin",
@@ -317,7 +317,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Mängusaal» does not say that this is gambling, and iD uses it for the ordinary amusement arcade.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_upholsterer",
@@ -327,7 +327,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Tapetseerimine» is easily heard as wallpapering; furniture upholstery is «polsterdamine».",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_doors",
@@ -337,7 +337,7 @@
     "severity": "medium",
     "category": "formatting",
     "reason": "«Usteopood» is a misspelling and not a word.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_educational_institution",
@@ -387,7 +387,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Punkersiilo» is word for word, combining a military bunker and a tower silo; this is an open store for silage («silo»).",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_rigger",
@@ -557,7 +557,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Hari» heard alone is a brush; «mäehari» is clearly a ridge.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_town",
@@ -567,6 +567,6 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Alev» is a small borough ranked below a town, so it understates the size; iD has «Väikelinn».",
-    "status": "open"
+    "status": "changed"
   }
 ]

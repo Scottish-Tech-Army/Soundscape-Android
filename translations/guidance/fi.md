@@ -201,3 +201,12 @@ Not changed: the comma in «Herää kun poistut» (see 2026-12-07).
 
 **2026-12-29 — map names whose English was vague or wrong, no speaker involved.** Eight English names changed, and the comment of `osm_water_tap`: it is any public tap, so its name must not promise that the water is safe. All `unconfirmed`.
 - `osm_public` «Julkinen tila» → «Julkinen rakennus»
+
+**2026-12-29 — the medium findings of the review against the corrected comments, no speaker involved.** Each was judged a second time by AI, and these held up. All `unconfirmed`.
+- `osm_parking_entrance` «Pysäköinnin sisäänkäynti» → «Pysäköintihallin sisäänajo»
+- `osm_monitoring_station` «Valvontasema» → «Mittausasema»
+- `osm_tomb` «Hautamuistomerkki» → «Hauta»
+- `osm_repair` «Korjaamo» → «Korjauspalvelu»
+- `osm_video_games` «Peliliike» → «Videopelikauppa»
+- `osm_transportation` «Liikennepaikka» → «Joukkoliikenteen rakennus»
+- `osm_information_guidepost` «Viitta» → «Opasviitta»

@@ -174,3 +174,44 @@ Left for a speaker:
 **2026-12-29 — two more vague English map names, no speaker involved.** `osm_nuclear_explosion_site` is now "Nuclear Test Site" (a weapon was tested there, it is not an accident) and `osm_apartments` "Apartment Building" (one building, not flats to rent). All `unconfirmed`.
 - `osm_nuclear_explosion_site` «Wurin Fashewar Nukiliya» → «Wurin Gwajin Nukiliya»
 - `osm_apartments` «Gidajen Haya» → «Ginin Rukunin Gidaje»
+
+**2026-12-29 — the medium findings of the review against the corrected comments, no speaker involved.** Each was judged a second time by AI, and these held up. All `unconfirmed`.
+- `osm_water_fountain` «Marmaron Ruwa» → «Famfon Ruwan Sha»
+- `osm_pitch_skateboard` «Filin Wasan Sketi» → «Filin Wasan Skateboard»
+- `osm_skateboard` «Wasan Sketi» → «Wasan Skateboard»
+- `osm_path` «Ƙaramar Hanya» → «Hanyar Ƙafa»
+- `osm_raceway` «Filin Tsere» → «Hanyar Tseren Motoci»
+- `osm_roundabout` «Zagaye» → «Shataletale»
+- `osm_survey_point` «Wurin Aunawa» → «Alamar Masu Auna Ƙasa»
+- `osm_mast` «Ginshiƙin Eriya» → «Dogon Ginshiƙi»
+- `osm_transformer_tower` «Hasumiyar Wutar Lantarki» → «Ginin Taransfoma»
+- `osm_gallows` «Wurin Rataya» → «Wurin Kisa ta Hanyar Rataya»
+- `osm_monitoring_station` «Tashar Sa Ido» → «Tashar Auna Muhalli»
+- `osm_public_bookcase` «Shiryayyen Littattafai na Jama'a» → «Kabad ɗin Littattafai na Jama'a»
+- `osm_garages` «Wuraren Ajiye Motoci» → «Garejojin Ajiye Motoci»
+- `osm_camp_site` «Sansani» → «Wurin Kafa Tanti»
+- `osm_safety_training` «Horar da Tsaro» → «Wurin Horon Kariya daga Haɗari»
+- `osm_casino` «Wurin Caca» → «Gidan Caca»
+- `osm_antiques` «Kantin Kayayyakin Gargajiya» → «Kantin Tsofaffin Kayan Tarihi»
+- `osm_architect` «Ofishin Gine-gine» → «Ofishin Mai Zanen Gine-gine»
+- `osm_detached` «Gida Daban» → «Gidan da Ke Shi Kaɗai»
+- `osm_bunker` «Mafaka» → «Mafakar Soja»
+- `osm_pet_grooming` «Wurin Kula da Dabbobin Gida» → «Wurin Gyaran Gashin Dabbobin Gida»
+- `osm_kitchen` «Shagon Kayan Girki» → «Shagon Kabad ɗin Kicin»
+- `osm_parquet_layer` «Mai Shimfiɗa Katakon Bene» → «Mai Shimfiɗa Daɓen Katako»
+- `osm_dormitory` «Ɗakin Kwana na Ɗalibai» → «Gidan Kwanan Ɗalibai»
+- `osm_bathroom_furnishing` «Shagon Kayan Wanka» → «Shagon Kayan Banɗaki»
+- `osm_arts_centre` «Cibiyar Fasaha» → «Cibiyar Zane-zane da Wasan Kwaikwayo»
+- `osm_gallery` «Zauren Nunin Fasaha» → «Zauren Nunin Zane-zane»
+- `osm_organic` «Shagon Kayan Halitta» → «Shagon Abinci Marar Sinadari»
+- `osm_kiosk` «Kanti Ƙarami» → «Rumfar Sayar da Kaya»
+- `osm_planetarium` «Cibiyar Nazarin Sararin Samaniya» → «Gidan Nunin Taurari»
+- `osm_services` «Wurin Hidima» → «Wurin Hutawa a Bakin Babbar Hanya»
+- `osm_windmill` «Injin Iska» → «Injin Niƙa na Iska»
+- `osm_watermill` «Injin Ruwa» → «Injin Niƙa na Ruwa»
+- `osm_checkpoint` «Wurin Bincike» → «Shingen Bincike»
+- `osm_car_sharing` «Rabon Mota» → «Wurin Motocin da Ake Amfani da Su Tare»
+- `osm_boat_sharing` «Rabon Jirgin Ruwa» → «Wurin Jiragen Ruwan da Ake Amfani da Su Tare»
+- `osm_water_point` «Wurin Ruwa» → «Wurin Ɗibar Ruwa»
+- `osm_platform` «Dandali» → «Dandamalin Fasinjoji»
+- `osm_health_food` «Abincin Lafiya» → «Shagon Abincin Lafiya»

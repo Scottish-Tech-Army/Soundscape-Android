@@ -107,7 +107,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Тропа» is a trodden, unpaved trail, but this is spoken for any unnamed footpath, paved ones included; «дорожка» is the everyday word for both.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_signal",
@@ -207,7 +207,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "The current text says tax adviser, but the data may equally mean the government tax office.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_educational_institution",
@@ -247,7 +247,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Without «спортивного» it sounds like a place for getting your bearings, which is confusing in a navigation app.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_energy",
@@ -267,7 +267,7 @@
     "severity": "medium",
     "category": "terminology",
     "reason": "«Универсальный магазин» is the full form of «универмаг», the name used for osm_department_store.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_forestry",
@@ -287,7 +287,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Каменщик» is usually understood as a bricklayer, not someone who works and carves stone.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_terrace",
@@ -297,7 +297,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Рядовая застройка» is planning jargon that usually means ordinary, unremarkable buildings, not houses joined in a row.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_food",
@@ -317,7 +317,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Обломки» alone means debris; nothing says that it is a shipwreck.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_dock",
@@ -327,7 +327,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Пристань» is a landing stage where boats call, not a dock where ships are also loaded and repaired.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_airfield",

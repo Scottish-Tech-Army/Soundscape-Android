@@ -166,3 +166,28 @@ Left for a speaker:
 **2026-12-29 — two more vague English map names, no speaker involved.** `osm_nuclear_explosion_site` is now "Nuclear Test Site" (a weapon was tested there, it is not an accident) and `osm_apartments` "Apartment Building" (one building, not flats to rent). All `unconfirmed`.
 - `osm_nuclear_explosion_site` «جوہری دھماکے کی جگہ» → «جوہری تجربے کی جگہ»
 - `osm_apartments` «اپارٹمنٹس» → «اپارٹمنٹ کی عمارت»
+
+**2026-12-29 — the medium findings of the review against the corrected comments, no speaker involved.** Each was judged a second time by AI, and these held up. All `unconfirmed`.
+- `osm_water` «پانی» → «جھیل یا تالاب»
+- `osm_fire_flapper` «فائر فلیپر» → «آگ بجھانے کا جھاڑو»
+- `osm_mast` «انٹینا ٹاور» → «اونچا کھمبا»
+- `osm_pylon` «پائلن» → «بجلی کا ٹاور»
+- `osm_monitoring_station` «نگرانی اسٹیشن» → «پیمائشی اسٹیشن»
+- `osm_wayside_shrine` «راستے کا مزار» → «راستے کے کنارے زیارت گاہ»
+- `osm_bbq` «باربی کیو» → «باربی کیو کی انگیٹھی»
+- `osm_herbalist` «عطار کی دکان» → «جڑی بوٹیوں کی دکان»
+- `osm_deli` «ڈیلی کی دکان» → «تیار کھانوں کی دکان»
+- `osm_substation` «سب اسٹیشن» → «بجلی کا سب اسٹیشن»
+- `osm_metal_construction` «دھاتی تعمیرات» → «دھاتی کام کی ورکشاپ»
+- `osm_baby_hatch` «بے بی ہیچ» → «نوزائیدہ بچہ چھوڑنے کی محفوظ جگہ»
+- `osm_amusement_arcade` «کھیلوں کا آرکیڈ» → «ویڈیو گیمز کا آرکیڈ»
+- `osm_pitch_climbing` «چڑھائی کی جگہ» → «کلائمبنگ ایریا»
+- `osm_climbing` «چڑھائی کی جگہ» → «کلائمبنگ ایریا»
+- `osm_bunker_silo` «بنکر سائیلو» → «چارے کا کھلا گودام»
+- `osm_apron` «ہوائی جہازوں کا صحن» → «ہوائی جہازوں کی پارکنگ»
+- `osm_model` «ماڈل کی دکان» → «اسکیل ماڈلز کی دکان»
+- `osm_ship` «جہاز» → «بحری جہاز»
+- `osm_subway_entrance` «سب وے کا داخلی راستہ» → «سب وے اسٹیشن کا داخلی راستہ»
+
+Left for a speaker:
+- `osm_ridge` «پہاڑی کگار»: The current word suggests a brink, but the suggestion says "long mountain peak"; only a speaker can give the usual word for a ridge.

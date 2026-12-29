@@ -114,7 +114,7 @@ Most serious fixed:
 Words made consistent: «domači zaslon», service roads «dovozne ceste», «kontrolniki za predstavnost», start «Zaženi», «aplikacija Soundscape» instead of declining the name, »…« quotation marks, motorcycles «motorna kolesa» (not «motorji», engines), «bejzbol». Also changed: `osm_water_fountain`, `osm_trade`, `osm_tax`, `osm_pylon`, `osm_bollard`, `osm_cabin`, `osm_cliff`, `osm_vacant`, `osm_health_food`.
 
 Left for a speaker:
-- `osm_path` «Pot» is also the word for Routes. Would «Steza» be clearer for an unnamed path?
+- `osm_path` is «Pešpot» since 2026-12-29 (AI choice; «Pot» is also the word for Routes, and «Steza» is `osm_track`). Is it the natural word for an unnamed path?
 - «Pred vami Glavna ulica»: natural by ear?
 
 **2026-12-28 — findings of `scripts/check-translations.py`, no speaker involved.** Names that two different features shared, or that differed for the same English, compared with the names in OpenStreetMap's editor where it has them. All `unconfirmed`.
@@ -190,3 +190,15 @@ Left for a speaker:
 
 **2026-12-29 — two more vague English map names, no speaker involved.** `osm_nuclear_explosion_site` is now "Nuclear Test Site" (a weapon was tested there, it is not an accident) and `osm_apartments` "Apartment Building" (one building, not flats to rent). All `unconfirmed`.
 - `osm_nuclear_explosion_site` «Mesto jedrske eksplozije» → «Mesto jedrskega poskusa»
+
+**2026-12-29 — the medium findings of the review against the corrected comments, no speaker involved.** Each was judged a second time by AI, and these held up. All `unconfirmed`.
+- `osm_path` «Pot» → «Pešpot»
+- `osm_parking_entrance` «Vhod na parkirišče» → «Vhod v parkirno hišo»
+- `osm_mast` «Antenski drog» → «Visok drog»
+- `osm_cabin` «Počitniška hišica» → «Lesena hišica»
+- `osm_antiques` «Antikvariat» → «Starinarnica»
+- `osm_amusement_arcade` «Igralna dvorana» → «Dvorana z arkadnimi igrami»
+- `osm_clinic` «Klinika» → «Zdravstveni dom»
+- `osm_telecommunication` «Trgovina s telekomunikacijsko opremo» → «Telekomunikacijsko podjetje»
+- `osm_doityourself` «Trgovina za domača dela» → «Trgovina za domače mojstre»
+- `osm_unmanaged_crossing` «Neurejen prehod za pešce» → «Prehod za pešce brez semaforja»

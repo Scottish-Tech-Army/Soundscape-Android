@@ -491,7 +491,7 @@
     <string name="osm_guide">Офис на екскурзоводи</string>
     <string name="osm_water">Водоем</string>
     <string name="osm_fire_hose">Пожарен маркуч</string>
-    <string name="osm_fire_flapper">Уред за гасене на пожари</string>
+    <string name="osm_fire_flapper">Тупалка за гасене на пожари</string>
     <string name="osm_information_point">Информационен пункт</string>
     <string name="osm_wetland">Влажна зона</string>
     <string name="osm_mud">Кал</string>
@@ -509,9 +509,9 @@
     <string name="osm_signal">Железопътен сигнал</string>
     <string name="osm_rock">Скала</string>
     <string name="osm_kiln">Пещ</string>
-    <string name="osm_crane">Кран</string>
+    <string name="osm_crane">Подемен кран</string>
     <string name="osm_rune_stone">Рунически камък</string>
-    <string name="osm_milestone">Пътен камък</string>
+    <string name="osm_milestone">Километричен камък</string>
     <string name="osm_lifeguard_platform">Спасителна платформа</string>
     <string name="osm_water_tank">Резервоар за вода</string>
     <string name="osm_sty">Свинарник</string>
@@ -571,7 +571,7 @@
     <string name="osm_newspaper">Редакция на вестник</string>
     <string name="osm_ammunition">Склад за боеприпаси</string>
     <string name="osm_wildlife_hide">Заслон за наблюдение на дивата природа</string>
-    <string name="osm_watchmaker">Часовникарски магазин</string>
+    <string name="osm_watchmaker">Часовникарско ателие</string>
     <string name="osm_tinsmith">Тенекеджийска работилница</string>
     <string name="osm_sun_protection">Фирма за сенници и щори</string>
     <string name="osm_sculptor">Скулпторско ателие</string>
@@ -718,7 +718,7 @@
     <string name="osm_scuba_diving">Гмуркане с акваланг</string>
     <string name="osm_fishing">Риболов</string>
     <string name="osm_optician">Оптика</string>
-    <string name="osm_confectionery">Магазин за сладкарски изделия</string>
+    <string name="osm_confectionery">Магазин за захарни изделия</string>
     <string name="osm_bunker">Бункер</string>
     <string name="osm_sleeping_pods">Капсулно настаняване</string>
     <string name="osm_motel">Мотел</string>
@@ -829,7 +829,7 @@
     <string name="osm_soccer">Футбол</string>
     <string name="osm_shooting">Стрелбище</string>
     <string name="osm_rugby_union">Ръгби юнион</string>
-    <string name="osm_orienteering">Ориентиране</string>
+    <string name="osm_orienteering">Спортно ориентиране</string>
     <string name="osm_netball">Нетбол</string>
     <string name="osm_motor">Моторни спортове</string>
     <string name="osm_kitesurfing">Кайтсърфинг</string>
@@ -876,7 +876,7 @@
     <string name="osm_realtor">Агенция за недвижими имоти</string>
     <string name="osm_company">Фирма</string>
     <string name="osm_accountant">Счетоводител</string>
-    <string name="osm_bunker_silo">Силозен бункер</string>
+    <string name="osm_bunker_silo">Силажна яма</string>
     <string name="osm_hackerspace">Хакерспейс</string>
     <string name="osm_lifeguard_base">База на спасители</string>
     <string name="osm_roofer">Покривчия</string>
@@ -929,7 +929,7 @@
     <string name="osm_ticket">Билетна каса</string>
     <string name="osm_stationery">Магазин за канцеларски материали</string>
     <string name="osm_video_games">Магазин за видеоигри</string>
-    <string name="osm_model">Магазин за модели</string>
+    <string name="osm_model">Магазин за моделизъм</string>
     <string name="osm_frame">Магазин за рамки</string>
     <string name="osm_art">Магазин за произведения на изкуството</string>
     <string name="osm_car_parts">Магазин за авточасти</string>
@@ -959,7 +959,7 @@
     <string name="osm_lifeguard_place">Пост на спасител</string>
     <string name="osm_stonemason">Каменоделец</string>
     <string name="osm_scaffolder">Скелемонтажник</string>
-    <string name="osm_sailmaker">Майстор на платна</string>
+    <string name="osm_sailmaker">Майстор на корабни платна</string>
     <string name="osm_photographic_laboratory">Фотолаборатория</string>
     <string name="osm_photographer">Фотограф</string>
     <string name="osm_insulation">Фирма за изолации</string>
@@ -1088,7 +1088,7 @@
     <string name="osm_heliport">Хелипорт</string>
     <string name="osm_public_park">Обществен парк</string>
     <string name="osm_department_store">Универсален магазин</string>
-    <string name="osm_studio">Студио</string>
+    <string name="osm_studio">Звукозаписно или телевизионно студио</string>
     <string name="osm_public_building">Обществена сграда</string>
     <string name="osm_clock">Часовник</string>
     <string name="osm_casino">Казино</string>

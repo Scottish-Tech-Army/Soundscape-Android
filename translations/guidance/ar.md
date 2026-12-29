@@ -163,3 +163,10 @@ Left for a speaker: `directions_ahead_road` and the eight `directions_ahead_road
 **2026-12-29 — two more vague English map names, no speaker involved.** `osm_nuclear_explosion_site` is now "Nuclear Test Site" (a weapon was tested there, it is not an accident) and `osm_apartments` "Apartment Building" (one building, not flats to rent). All `unconfirmed`.
 - `osm_nuclear_explosion_site` «موقع تفجير نووي» → «موقع تجارب نووية»
 - `osm_apartments` «شقق سكنية» → «عمارة سكنية»
+
+**2026-12-29 — the medium findings of the review against the corrected comments, no speaker involved.** Each was judged a second time by AI, and these held up. All `unconfirmed`.
+- `osm_hunting` «متجر معدات صيد» → «متجر معدات الصيد البري»
+- `osm_hunting_stand` «منصة صيد» → «منصة صيد بري»
+- `osm_bowls` «البولز» → «البولينج على العشب»
+- `osm_wreck` «حطام» → «حطام سفينة»
+- `osm_geyser` «غيزر» → «نبع ساخن فوّار»

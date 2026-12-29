@@ -507,7 +507,7 @@
     <string name="osm_cycling">ปั่นจักรยาน</string>
     <string name="osm_curling">เคอร์ลิง</string>
     <string name="osm_cricket_nets">ตาข่ายฝึกคริกเก็ต</string>
-    <string name="osm_cliff_diving">กระโดดหน้าผา</string>
+    <string name="osm_cliff_diving">กระโดดน้ำจากหน้าผา</string>
     <string name="osm_boules">เปตอง</string>
     <string name="osm_bobsleigh">บ็อบสเลด</string>
     <string name="osm_baseball">เบสบอล</string>
@@ -525,7 +525,7 @@
     <string name="osm_hunting">ร้านอุปกรณ์ล่าสัตว์</string>
     <string name="osm_window_blind">ร้านม่านบังตา</string>
     <string name="osm_curtain">ร้านผ้าม่าน</string>
-    <string name="osm_antiques">ร้านของเก่า</string>
+    <string name="osm_antiques">ร้านขายของโบราณ</string>
     <string name="osm_paint">ร้านสี</string>
     <string name="osm_tattoo">ร้านสักลาย</string>
     <string name="osm_nutrition_supplements">ร้านอาหารเสริม</string>
@@ -936,8 +936,8 @@
     <string name="osm_pitch_free_flying">จุดร่มร่อน</string>
     <string name="osm_picnic_area">พื้นที่ปิกนิก</string>
     <string name="osm_main_entrance">ทางเข้าหลัก</string>
-    <string name="osm_entrance_named_with_destination">%1$s %2$s จาก %3$s</string>
-    <string name="osm_entrance_with_destination">%1$s %2$s</string>
+    <string name="osm_entrance_named_with_destination">%2$s %1$s จาก %3$s</string>
+    <string name="osm_entrance_with_destination">%2$s %1$s</string>
     <string name="osm_tag_ferry_terminal">ท่าเรือเฟอร์รี่</string>
     <string name="osm_tag_ferry_terminal_named">ท่าเรือเฟอร์รี่ %1$s</string>
     <string name="osm_crossing">ทางม้าลาย</string>
@@ -963,7 +963,7 @@
     <string name="osm_highway">ทางหลวง</string>
     <string name="osm_intersection">ทางแยก</string>
     <string name="osm_roundabout">วงเวียน</string>
-    <string name="osm_highway_ramp">ทางลาดเชื่อมทางหลวง</string>
+    <string name="osm_highway_ramp">ทางเชื่อมเข้าออกทางหลวง</string>
     <string name="osm_merging_lane">เลนรวมการจราจร</string>
     <string name="osm_office">สำนักงาน</string>
     <string name="osm_school">โรงเรียน</string>
@@ -998,7 +998,7 @@
     <string name="osm_garden">สวน</string>
     <string name="osm_park">สวนสาธารณะ</string>
     <string name="osm_picnic_table">โต๊ะปิกนิก</string>
-    <string name="osm_information">ป้ายข้อมูล</string>
+    <string name="osm_information">จุดข้อมูลนักท่องเที่ยว</string>
     <string name="osm_fire_extinguisher">ถังดับเพลิง</string>
     <string name="osm_defibrillator">เครื่องกระตุกหัวใจไฟฟ้า</string>
     <string name="osm_guide">สำนักงานมัคคุเทศก์</string>
@@ -1053,7 +1053,7 @@
     <string name="osm_scuba_diving">ดำน้ำลึก</string>
     <string name="osm_fishing">ตกปลา</string>
     <string name="osm_optician">ร้านแว่นตา</string>
-    <string name="osm_confectionery">ร้านขนมหวาน</string>
+    <string name="osm_confectionery">ร้านลูกกวาด</string>
     <string name="osm_bunker">บังเกอร์</string>
     <string name="osm_sleeping_pods">แคปซูลที่พัก</string>
     <string name="osm_motel">โมเต็ล</string>
@@ -1082,7 +1082,7 @@
     <string name="osm_vehicle_inspection">สถานตรวจสภาพรถ</string>
     <string name="osm_reception_desk">แผนกต้อนรับ</string>
     <string name="osm_love_hotel">โรงแรมม่านรูด</string>
-    <string name="osm_appliance">ร้านเครื่องใช้ในครัวเรือน</string>
+    <string name="osm_appliance">ร้านเครื่องใช้ไฟฟ้า</string>
     <string name="osm_repair">ร้านซ่อม</string>
     <string name="osm_sewing">ร้านอุปกรณ์ตัดเย็บ</string>
     <string name="osm_post_depot">ศูนย์คัดแยกไปรษณีย์</string>
@@ -1190,7 +1190,7 @@
     <string name="osm_sports">ร้านอุปกรณ์กีฬา</string>
     <string name="osm_outdoor">ร้านอุปกรณ์กลางแจ้ง</string>
     <string name="osm_car">ตัวแทนจำหน่ายรถยนต์</string>
-    <string name="osm_electronics">ร้านเครื่องใช้ไฟฟ้า</string>
+    <string name="osm_electronics">ร้านอุปกรณ์อิเล็กทรอนิกส์</string>
     <string name="osm_computer">ร้านคอมพิวเตอร์</string>
     <string name="osm_furniture">ร้านเฟอร์นิเจอร์</string>
     <string name="osm_candles">ร้านเทียน</string>
@@ -1224,7 +1224,7 @@
     <string name="osm_house">บ้าน</string>
     <string name="osm_helipad">ลานจอดเฮลิคอปเตอร์</string>
     <string name="osm_apron">ลานจอดอากาศยาน</string>
-    <string name="osm_consumer_electronics_store">ร้านเครื่องใช้ไฟฟ้า</string>
+    <string name="osm_consumer_electronics_store">ร้านอุปกรณ์อิเล็กทรอนิกส์</string>
     <string name="osm_speciality_store">ร้านค้าเฉพาะทาง</string>
     <string name="osm_defined">กำหนดแล้ว</string>
     <string name="osm_sauna">ซาวน่า</string>
@@ -1340,7 +1340,7 @@
     <string name="osm_river">แม่น้ำ</string>
     <string name="osm_railway">ทางรถไฟ</string>
     <string name="osm_wood">ป่าไม้</string>
-    <string name="osm_pavillion">ศาลา</string>
+    <string name="osm_pavillion">อาคารข้างสนามกีฬา</string>
     <string name="osm_sport">สถานที่กีฬา</string>
     <string name="osm_health_food">ร้านขายสินค้าเพื่อสุขภาพ</string>
     <string name="osm_events_venue">สถานที่จัดงาน</string>

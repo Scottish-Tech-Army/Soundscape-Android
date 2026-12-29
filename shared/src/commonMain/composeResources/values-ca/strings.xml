@@ -790,7 +790,7 @@ Continua informant-nos de qualsevol problema, per petit que sigui, mitjançant �
     <string name="osm_service_road">Via de servei</string>
     <string name="osm_road">Via</string>
     <string name="osm_motorway">Autopista</string>
-    <string name="osm_trunk">Via ràpida</string>
+    <string name="osm_trunk">Carretera principal</string>
     <string name="osm_path">Camí</string>
     <string name="osm_raceway">Circuit de carreres</string>
     <string name="osm_busway">Via bus</string>
@@ -805,7 +805,7 @@ Continua informant-nos de qualsevol problema, per petit que sigui, mitjançant �
     <string name="osm_office">Oficina</string>
     <string name="osm_school">Escola</string>
     <string name="osm_entrance">Entrada</string>
-    <string name="osm_assembly_point">Punt de trobada</string>
+    <string name="osm_assembly_point">Punt de trobada d'emergència</string>
     <string name="osm_cycle_barrier">Barrera per a bicicletes</string>
     <string name="osm_turnstile">Torniquet</string>
     <string name="osm_cattle_grid">Pas canadenc</string>
@@ -826,7 +826,7 @@ Continua informant-nos de qualsevol problema, per petit que sigui, mitjançant �
     <string name="osm_bank">Oficina bancària</string>
     <string name="osm_atm">Caixer automàtic</string>
     <string name="osm_bus_stop">Parada d'autobús</string>
-    <string name="osm_fountain">Font</string>
+    <string name="osm_fountain">Font ornamental</string>
     <string name="osm_place_of_worship">Lloc de culte</string>
     <string name="osm_car_wash">Rentat de cotxes</string>
     <string name="osm_vending_machine">Màquina expenedora</string>
@@ -925,7 +925,7 @@ Continua informant-nos de qualsevol problema, per petit que sigui, mitjançant �
     <string name="osm_tinsmith">Llauneria</string>
     <string name="osm_sun_protection">Botiga de tendals</string>
     <string name="osm_sculptor">Taller d'escultor</string>
-    <string name="osm_metal_construction">Construcció metàl·lica</string>
+    <string name="osm_metal_construction">Taller de construccions metàl·liques</string>
     <string name="osm_handicraft">Taller d'artesania</string>
     <string name="osm_cowshed">Estable de vaques</string>
     <string name="osm_cabin">Cabanya</string>
@@ -1319,7 +1319,7 @@ Continua informant-nos de qualsevol problema, per petit que sigui, mitjançant �
     <string name="osm_terrace">Cases adossades</string>
     <string name="osm_toy_shop">Botiga de joguines</string>
     <string name="osm_dive_centre">Centre de busseig</string>
-    <string name="osm_swingerclub">Club liberal</string>
+    <string name="osm_swingerclub">Club d'intercanvi de parelles</string>
     <string name="osm_doctors">Consultori mèdic</string>
     <string name="osm_driving_school">Autoescola</string>
     <string name="osm_free_flying">Zona de parapent</string>
@@ -1335,7 +1335,7 @@ Continua informant-nos de qualsevol problema, per petit que sigui, mitjançant �
     <string name="osm_beach">Platja</string>
     <string name="osm_naval_base">Base naval</string>
     <string name="osm_works">Fàbrica</string>
-    <string name="osm_water_works">Estació de tractament d'aigua</string>
+    <string name="osm_water_works">Planta potabilitzadora</string>
     <string name="osm_telescope">Telescopi</string>
     <string name="osm_pier">Moll</string>
     <string name="osm_observatory">Observatori</string>
@@ -1352,7 +1352,7 @@ Continua informant-nos de qualsevol problema, per petit que sigui, mitjançant �
     <string name="osm_tower">Torre</string>
     <string name="osm_attraction">Atracció</string>
     <string name="osm_zoo">Zoo</string>
-    <string name="osm_gallery">Galeria</string>
+    <string name="osm_gallery">Galeria d'art</string>
     <string name="osm_artwork">Obra d'art</string>
     <string name="osm_artwork_mural">Mural</string>
     <string name="osm_artwork_sculpture">Escultura</string>
@@ -1389,7 +1389,7 @@ Continua informant-nos de qualsevol problema, per petit que sigui, mitjançant �
     <string name="osm_chapel">Capella</string>
     <string name="osm_cathedral">Catedral</string>
     <string name="osm_train_terminal">Terminal de tren</string>
-    <string name="osm_college">Centre d'educació superior</string>
+    <string name="osm_college">Centre de formació professional</string>
     <string name="osm_arts_centre">Centre d'art</string>
     <string name="osm_ranger_station">Estació de guardaboscos</string>
     <string name="osm_hospital">Hospital</string>
@@ -1438,7 +1438,7 @@ Continua informant-nos de qualsevol problema, per petit que sigui, mitjançant �
     <string name="osm_heliport">Heliport</string>
     <string name="osm_public_park">Parc públic</string>
     <string name="osm_department_store">Grans magatzems</string>
-    <string name="osm_studio">Estudi</string>
+    <string name="osm_studio">Estudi audiovisual</string>
     <string name="osm_public_building">Edifici públic</string>
     <string name="osm_clock">Rellotge</string>
     <string name="osm_casino">Casino</string>
@@ -1489,7 +1489,7 @@ Continua informant-nos de qualsevol problema, per petit que sigui, mitjançant �
     <string name="osm_car_rental">Lloguer de cotxes</string>
     <string name="osm_pedestrianised_area">Zona de vianants</string>
     <string name="osm_escalator">Escala mecànica</string>
-    <string name="osm_shelter">Refugi</string>
+    <string name="osm_shelter">Aixopluc</string>
     <string name="osm_water_point">Punt d'aigua</string>
     <string name="osm_subway_entrance">Entrada de metro</string>
     <string name="osm_cave_entrance">Entrada de cova</string>
@@ -1535,7 +1535,7 @@ Continua informant-nos de qualsevol problema, per petit que sigui, mitjançant �
     <string name="osm_ambulance_station">Base d'ambulàncies</string>
     <string name="osm_spikes">Punxes</string>
     <string name="osm_generic_hazard">Perill genèric</string>
-    <string name="osm_contact_line">Línia de contacte</string>
+    <string name="osm_contact_line">Catenària</string>
     <string name="osm_danger_area">Zona de perill</string>
     <string name="osm_chain">Barrera de cadena</string>
     <string name="osm_parking_space">Plaça d'aparcament</string>
@@ -1549,8 +1549,8 @@ Continua informant-nos de qualsevol problema, per petit que sigui, mitjançant �
     <string name="osm_river">Riu</string>
     <string name="osm_railway">Ferrocarril</string>
     <string name="osm_wood">Bosc</string>
-    <string name="osm_pavillion">Pavelló</string>
-    <string name="osm_sport">Esport</string>
+    <string name="osm_pavillion">Vestidors</string>
+    <string name="osm_sport">Instal·lació esportiva</string>
     <string name="osm_health_food">Botiga de dietètica</string>
     <string name="osm_events_venue">Sala d'esdeveniments</string>
     <string name="tour_welcome">Et donem la benvinguda al tutorial guiat. Aquest tutorial et guiarà per les funcions principals de l'aplicació. Pots aturar el tutorial en qualsevol moment tocant Cancel·la el tutorial guiat al Menú principal. Comencem amb Llocs propers. Et permet trobar punts d'interès. El botó Llocs propers es troba a la pantalla principal, just a sota de la Barra de cerca. Toca'l ara per provar-ho.</string>

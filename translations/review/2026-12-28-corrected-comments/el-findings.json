@@ -207,7 +207,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Κατάστημα ποτών» is heard as a liquor shop, so it can't be told apart from osm_alcohol.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_handicraft",
@@ -287,7 +287,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "In Greece «κλινική» is usually a private hospital where patients stay; this is a medical centre without overnight stays.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_bunker",
@@ -297,7 +297,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Καταφύγιο» alone is also a mountain hut or an animal shelter; this one is military.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_repair",
@@ -307,7 +307,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Συνεργείο» is heard as a vehicle garage; this shop repairs electronics and household goods.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_music",
@@ -337,7 +337,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Shop of things for the home\" is heard as a houseware shop (osm_houseware), and the English «DIY» doesn't help a listener.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_bunker_silo",
@@ -347,7 +347,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "The English «bunker» in brackets is read aloud and suggests a military bunker, which the comment rules out.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_forestry",

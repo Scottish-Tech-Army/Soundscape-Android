@@ -81,7 +81,7 @@ Nothing yet.
 6. Hamlet «ਢਾਣੀ» (regional) or «ਛੋਟਾ ਪਿੰਡ»? Simulate Location «ਟਿਕਾਣੇ ਦੀ ਨਕਲ»: does ਨਕਲ read as "copy"?
 7. "Hold the phone flat" is now «ਪੱਧਰਾ ਫੜੋ» (PA-S3): is that clear?
 8. **"Ahead" + road name** (`directions_ahead_road`, C24): «%1$s ਅੱਗੇ» since 2026-09-30, name first like «%1$s ਦੇ ਨੇੜੇ» (AI choice; was «ਅੱਗੇ %1$s»). Natural by ear?
-9. **Path** (`osm_path` «ਰਸਤਾ» reads as "way / the way to somewhere", not a footpath (it is also the %1$s of «%1$s, %2$s ਵੱਲ»). Proposed «ਪਗਡੰਡੀ», which may sound rural; «ਪੈਦਲ ਰਸਤਾ» is taken by `osm_walking_path`. Which word?)
+9. **Path** (`osm_path`): «ਪੈਦਲ ਰਸਤਾ» since 2026-12-29 (AI choice; was «ਰਸਤਾ», which reads as "way / the way to somewhere"). It has the same name as `osm_walking_path`, which means the same. Right, or is «ਪਗਡੰਡੀ» better?
 10. Beacon style "Drop" `beacon_styles_drop` «ਬੂੰਦ» is a liquid droplet; the sound is an object dropped on a hard floor. A better short name?
 11. Anything else.
 
@@ -190,3 +190,32 @@ Left for a speaker:
 **2026-12-29 — two more vague English map names, no speaker involved.** `osm_nuclear_explosion_site` is now "Nuclear Test Site" (a weapon was tested there, it is not an accident) and `osm_apartments` "Apartment Building" (one building, not flats to rent). All `unconfirmed`.
 - `osm_nuclear_explosion_site` «ਪ੍ਰਮਾਣੂ ਧਮਾਕੇ ਦੀ ਥਾਂ» → «ਪ੍ਰਮਾਣੂ ਪ੍ਰੀਖਣ ਦੀ ਥਾਂ»
 - `osm_apartments` «ਅਪਾਰਟਮੈਂਟ» → «ਅਪਾਰਟਮੈਂਟ ਇਮਾਰਤ»
+
+**2026-12-29 — the medium findings of the review against the corrected comments, no speaker involved.** Each was judged a second time by AI, and these held up. All `unconfirmed`.
+- `osm_entrance_named_with_destination` «%3$s ਤੋਂ %1$s %2$s» → «%1$s, %3$s ਵਾਲਾ %2$s»
+- `osm_entrance_with_destination` «%1$s %2$s» → «%1$s, %2$s»
+- `osm_path` «ਰਸਤਾ» → «ਪੈਦਲ ਰਸਤਾ»
+- `osm_assembly_point` «ਇਕੱਠ ਦੀ ਥਾਂ» → «ਐਮਰਜੈਂਸੀ ਇਕੱਠ ਦੀ ਥਾਂ»
+- `osm_water` «ਪਾਣੀ» → «ਝੀਲ ਜਾਂ ਛੱਪੜ»
+- `osm_mast` «ਐਂਟੀਨਾ ਟਾਵਰ» → «ਉੱਚਾ ਖੰਭਾ»
+- `osm_monitoring_station` «ਨਿਗਰਾਨੀ ਕੇਂਦਰ» → «ਵਾਤਾਵਰਨ ਨਿਗਰਾਨੀ ਕੇਂਦਰ»
+- `osm_substation` «ਸਬ-ਸਟੇਸ਼ਨ» → «ਬਿਜਲੀ ਸਬ-ਸਟੇਸ਼ਨ»
+- `osm_tinsmith` «ਕਲੀਗਰ ਦੀ ਦੁਕਾਨ» → «ਟੀਨ ਦੇ ਕਾਰੀਗਰ ਦੀ ਦੁਕਾਨ»
+- `osm_animal_boarding` «ਪਸ਼ੂਆਂ ਦਾ ਰਹਿਣ ਘਰ» → «ਪਾਲਤੂ ਜਾਨਵਰਾਂ ਦਾ ਹੋਸਟਲ»
+- `osm_garages` «ਗੈਰਾਜ» → «ਨਿੱਜੀ ਗੈਰਾਜ»
+- `osm_garage` «ਗੈਰਾਜ» → «ਨਿੱਜੀ ਗੈਰਾਜ»
+- `osm_builder` «ਮਿਸਤਰੀ» → «ਉਸਾਰੀ ਕੰਪਨੀ»
+- `osm_bungalow` «ਬੰਗਲਾ» → «ਇੱਕ ਮੰਜ਼ਿਲਾ ਮਕਾਨ»
+- `osm_climbing` «ਚੜ੍ਹਾਈ ਖੇਤਰ» → «ਕਲਾਈਂਬਿੰਗ ਦੀ ਥਾਂ»
+- `osm_pitch_climbing` «ਚੜ੍ਹਾਈ ਖੇਤਰ» → «ਕਲਾਈਂਬਿੰਗ ਦੀ ਥਾਂ»
+- `osm_bunker_silo` «ਬੰਕਰ ਸਾਇਲੋ» → «ਸਾਈਲੇਜ ਬੰਕਰ»
+- `osm_apron` «ਜਹਾਜ਼ਾਂ ਦਾ ਐਪਰਨ» → «ਹਵਾਈ ਜਹਾਜ਼ਾਂ ਦੀ ਪਾਰਕਿੰਗ»
+- `osm_hostel` «ਹੋਸਟਲ» → «ਸੈਲਾਨੀ ਹੋਸਟਲ»
+- `osm_weightlifting` «ਭਾਰ ਚੁੱਕਣ ਦੀ ਥਾਂ» → «ਵੇਟਲਿਫਟਿੰਗ ਕੇਂਦਰ»
+- `osm_pawnbroker` «ਗਹਿਣੇ ਰੱਖਣ ਵਾਲੀ ਦੁਕਾਨ» → «ਗਿਰਵੀ ਰੱਖਣ ਵਾਲੀ ਦੁਕਾਨ»
+- `osm_hairdresser` «ਨਾਈ» → «ਹੇਅਰ ਸੈਲੂਨ»
+- `osm_roundhouse` «ਰਾਊਂਡਹਾਊਸ» → «ਰੇਲ ਇੰਜਣਾਂ ਦਾ ਸ਼ੈੱਡ»
+- `osm_shelter` «ਆਸਰਾ» → «ਮੀਂਹ ਤੋਂ ਬਚਾਅ ਵਾਲਾ ਸ਼ੈੱਡ»
+- `osm_services` «ਸੇਵਾ ਖੇਤਰ» → «ਹਾਈਵੇ ਸਰਵਿਸ ਏਰੀਆ»
+- `osm_dock` «ਗੋਦੀ» → «ਜਹਾਜ਼ਾਂ ਦੀ ਗੋਦੀ»
+- `osm_health_food` «ਸਿਹਤਮੰਦ ਭੋਜਨ» → «ਸਿਹਤਮੰਦ ਭੋਜਨ ਦੀ ਦੁਕਾਨ»

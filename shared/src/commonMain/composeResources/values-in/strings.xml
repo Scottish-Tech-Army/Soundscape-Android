@@ -94,7 +94,7 @@
     <string name="osm_car_repair">Bengkel Mobil</string>
     <string name="osm_hifi">Toko Perangkat Audio</string>
     <string name="osm_lamps">Toko Lampu</string>
-    <string name="osm_kitchen">Toko Dapur</string>
+    <string name="osm_kitchen">Toko Kitchen Set</string>
     <string name="osm_interior_decoration">Toko Dekorasi Interior</string>
     <string name="osm_houseware">Toko Peralatan Rumah Tangga</string>
     <string name="osm_erotic">Toko Dewasa</string>
@@ -600,7 +600,7 @@ Silakan terus laporkan masalah apa pun, sekecil apa pun itu, melalui “Hubungi 
     <string name="osm_craft">Toko Bahan Kerajinan</string>
     <string name="osm_motorcycle">Toko Motor</string>
     <string name="osm_hunting">Toko Perlengkapan Berburu</string>
-    <string name="osm_window_blind">Toko Tirai Jendela</string>
+    <string name="osm_window_blind">Toko Kerai Jendela</string>
     <string name="osm_curtain">Toko Gorden</string>
     <string name="osm_antiques">Toko Barang Antik</string>
     <string name="osm_paint">Toko Cat</string>
@@ -690,7 +690,7 @@ Silakan terus laporkan masalah apa pun, sekecil apa pun itu, melalui “Hubungi 
     <string name="osm_lifeguard_place">Pos Penjaga Pantai</string>
     <string name="osm_stonemason">Pemahat Batu</string>
     <string name="osm_scaffolder">Tukang Perancah</string>
-    <string name="osm_sailmaker">Pembuat Layar</string>
+    <string name="osm_sailmaker">Pembuat Layar Kapal</string>
     <string name="osm_photographic_laboratory">Laboratorium Foto</string>
     <string name="osm_photographer">Fotografer</string>
     <string name="osm_insulation">Kontraktor Insulasi</string>
@@ -1281,7 +1281,7 @@ Silakan terus laporkan masalah apa pun, sekecil apa pun itu, melalui “Hubungi 
     <string name="osm_pedestrianised_area">Area Pejalan Kaki</string>
     <string name="osm_escalator">Eskalator</string>
     <string name="osm_shelter">Tempat Berlindung</string>
-    <string name="osm_water_point">Titik Air</string>
+    <string name="osm_water_point">Tempat Pengisian Air</string>
     <string name="osm_subway_entrance">Pintu Masuk Kereta Bawah Tanah</string>
     <string name="osm_cave_entrance">Pintu Masuk Gua</string>
     <string name="osm_swing_gate">Palang Putar</string>

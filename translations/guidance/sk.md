@@ -213,3 +213,14 @@ Not changed: «do» with the app's own place words («do Poštová schránka»),
 
 **2026-12-29 — two more vague English map names, no speaker involved.** `osm_nuclear_explosion_site` is now "Nuclear Test Site" (a weapon was tested there, it is not an accident) and `osm_apartments` "Apartment Building" (one building, not flats to rent). All `unconfirmed`.
 - `osm_nuclear_explosion_site` «Miesto jadrového výbuchu» → «Miesto jadrového testu»
+
+**2026-12-29 — the medium findings of the review against the corrected comments, no speaker involved.** Each was judged a second time by AI, and these held up. All `unconfirmed`.
+- `osm_kiln` «Keramická pec» → «Vypaľovacia pec»
+- `osm_water_tank` «Nádrž na vodu» → «Požiarna nádrž»
+- `osm_waste_disposal` «Miesto na likvidáciu odpadu» → «Kontajnery na odpad»
+- `osm_bobsleigh` «Bob» → «Bobová dráha»
+- `osm_clinic` «Klinika» → «Poliklinika»
+- `osm_painter` «Maliar» → «Maliar a natierač»
+- `osm_trophy` «Obchod s trofejami» → «Obchod s pohármi a medailami»
+- `osm_transportation` «Dopravné zariadenie» → «Budova verejnej dopravy»
+- `osm_college` «Vysoká škola» → «Vyššia odborná škola»

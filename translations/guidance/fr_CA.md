@@ -237,3 +237,12 @@ Left for a person: `terms_of_use_message` lacks the English emphasis (asterisks)
 - `osm_kneipp_water_cure` «Cure Kneipp» → «Bassin Kneipp»
 - `osm_aircraft` «Aéronef» → «Avion historique»
 - `osm_station` «Station» → «Gare»
+
+**2026-12-29 — the medium findings of the review against the corrected comments, no speaker involved.** Each was judged a second time by AI, and these held up. All `unconfirmed`.
+- `osm_garage` «Garage» → «Garage privé»
+- `osm_barracks` «Caserne» → «Caserne militaire»
+- `osm_danger_area` «Zone dangereuse» → «Zone de danger militaire»
+- `osm_kindergarten` «Maternelle» → «Prématernelle»
+- `osm_sewing` «Mercerie» → «Magasin d'articles de couture»
+- `osm_wine` «Cave à vin» → «Magasin de vins»
+- `osm_football` «Soccer» → «Soccer ou football»

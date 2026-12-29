@@ -137,7 +137,7 @@
     "severity": "medium",
     "category": "terminology",
     "reason": "\"Pot\" is also the app's word for Routes, which the comment rules out; \"pešpot\" is the everyday word for a footpath.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_parking_entrance",
@@ -147,7 +147,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Parkirišče\" is an open-air car park; this is the entrance to an underground or multi-storey one.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_cycle_barrier",
@@ -177,7 +177,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Antenski\" says it carries aerials, but the comment says not only aerials; it may carry lights or other equipment.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_waste_disposal",
@@ -237,7 +237,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Počitniška hišica\" is a holiday cottage, which is osm_chalet; this is any small, simple wooden house.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_chalet",
@@ -297,7 +297,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Antikvariat\" is mostly understood as a second-hand bookshop.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_coffee",
@@ -317,7 +317,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Igralna dvorana\" suggests gambling and is close to osm_adult_gaming_centre \"Igralni salon\"; the comment says it is not a gambling hall.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_clinic",
@@ -327,7 +327,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Klinika\" is usually a department of a university hospital; an outpatient centre with several doctors is \"zdravstveni dom\".",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_rc_car",
@@ -357,7 +357,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "This is the office or shop of a phone or internet company, not a shop selling telecommunications equipment.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_diving",
@@ -407,7 +407,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Domača dela\" is understood as household chores; this is a shop for home improvement.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_rigger",
@@ -507,7 +507,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Neurejen\" means untidy or badly kept; the comment means a crossing without traffic lights.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_swing_gate",

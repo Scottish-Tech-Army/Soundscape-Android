@@ -695,7 +695,7 @@ Continue a comunicar quaisquer problemas, por pequenos que sejam, através de «
     <string name="osm_static_caravan">Caravana estacionária</string>
     <string name="osm_bollard">Bolardo</string>
     <string name="osm_block">Bloco de betão</string>
-    <string name="osm_waste_disposal">Eliminação de resíduos</string>
+    <string name="osm_waste_disposal">Contentores de lixo</string>
     <string name="osm_photo_booth">Cabine fotográfica</string>
     <string name="osm_bbq">Churrasqueira</string>
     <string name="osm_shop">Loja</string>
@@ -729,7 +729,7 @@ Continue a comunicar quaisquer problemas, por pequenos que sejam, através de «
     <string name="osm_metal_construction">Oficina de construção metálica</string>
     <string name="osm_handicraft">Oficina de artesanato</string>
     <string name="osm_cowshed">Estábulo de vacas</string>
-    <string name="osm_cabin">Choupana</string>
+    <string name="osm_cabin">Casa de madeira</string>
     <string name="osm_barn">Celeiro</string>
     <string name="osm_warehouse">Armazém</string>
     <string name="osm_houseboat">Casa flutuante</string>
@@ -870,12 +870,12 @@ Continue a comunicar quaisquer problemas, por pequenos que sejam, através de «
     <string name="osm_fishing">Pesca</string>
     <string name="osm_optician">Ótica</string>
     <string name="osm_confectionery">Loja de doces</string>
-    <string name="osm_bunker">Abrigo subterrâneo</string>
+    <string name="osm_bunker">Bunker militar</string>
     <string name="osm_sleeping_pods">Cápsulas para dormir</string>
     <string name="osm_motel">Motel</string>
     <string name="osm_guest_house">Casa de hóspedes</string>
     <string name="osm_wrestling">Luta livre</string>
-    <string name="osm_toboggan">Pista de tobogã</string>
+    <string name="osm_toboggan">Pista de trenós</string>
     <string name="osm_skiing">Esqui</string>
     <string name="osm_rc_car">Pista de carros telecomandados</string>
     <string name="osm_paddle_tennis">Padel</string>
@@ -1034,7 +1034,7 @@ Continue a comunicar quaisquer problemas, por pequenos que sejam, através de «
     <string name="osm_rigger">Oficina de cabos e mastros para veleiros</string>
     <string name="osm_parquet_layer">Instalador de parquete</string>
     <string name="osm_gardener">Jardineiro</string>
-    <string name="osm_stable">Estábulo</string>
+    <string name="osm_stable">Cavalariça</string>
     <string name="osm_garage">Garagem</string>
     <string name="osm_transportation">Instalação de transportes</string>
     <string name="osm_house">Casa</string>
@@ -1108,7 +1108,7 @@ Continue a comunicar quaisquer problemas, por pequenos que sejam, através de «
     <string name="osm_golf_course">Campo de golfe</string>
     <string name="osm_ses_station">Posto da proteção civil</string>
     <string name="osm_lifeguard_place">Posto de nadadores-salvadores</string>
-    <string name="osm_stonemason">Canteiro</string>
+    <string name="osm_stonemason">Oficina de cantaria</string>
     <string name="osm_scaffolder">Andaimeiro</string>
     <string name="osm_sailmaker">Fabricante de velas de barco</string>
     <string name="osm_photographic_laboratory">Laboratório fotográfico</string>
@@ -1140,7 +1140,7 @@ Continue a comunicar quaisquer problemas, por pequenos que sejam, através de «
     <string name="osm_telescope">Telescópio</string>
     <string name="osm_pier">Cais</string>
     <string name="osm_observatory">Observatório</string>
-    <string name="osm_reservoir">Reservatório</string>
+    <string name="osm_reservoir">Albufeira</string>
     <string name="osm_monument">Monumento</string>
     <string name="osm_battlefield">Campo de batalha</string>
     <string name="osm_planetarium">Planetário</string>
@@ -1224,7 +1224,7 @@ Continue a comunicar quaisquer problemas, por pequenos que sejam, através de «
     <string name="osm_gasometer">Gasómetro</string>
     <string name="osm_water_park">Parque aquático</string>
     <string name="osm_bandstand">Coreto</string>
-    <string name="osm_wreck">Destroços</string>
+    <string name="osm_wreck">Navio naufragado</string>
     <string name="osm_pillory">Pelourinho</string>
     <string name="osm_monastery">Mosteiro</string>
     <string name="osm_locomotive">Locomotiva</string>

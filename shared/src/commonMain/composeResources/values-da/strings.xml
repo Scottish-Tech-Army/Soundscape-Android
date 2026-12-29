@@ -678,9 +678,9 @@ Bliv endelig ved med at rapportere eventuelle problemer, uanset hvor små de er,
     <string name="osm_shed">Skur</string>
     <string name="osm_traffic_cones">Trafikkegler</string>
     <string name="osm_firepit">Bålplads</string>
-    <string name="osm_stone">Bautasten</string>
+    <string name="osm_stone">Kampesten</string>
     <string name="osm_surveillance">Overvågningskamera</string>
-    <string name="osm_monitoring_station">Overvågningsstation</string>
+    <string name="osm_monitoring_station">Målestation</string>
     <string name="osm_wayside_shrine">Vejsidekapel</string>
     <string name="osm_wayside_cross">Vejsidekors</string>
     <string name="osm_tomb">Gravmæle</string>
@@ -691,7 +691,7 @@ Bliv endelig ved med at rapportere eventuelle problemer, uanset hvor små de er,
     <string name="osm_block">Betonblok</string>
     <string name="osm_waste_disposal">Affaldscontainer</string>
     <string name="osm_photo_booth">Fotoautomat</string>
-    <string name="osm_bbq">Grill</string>
+    <string name="osm_bbq">Grillplads</string>
     <string name="osm_shop">Butik</string>
     <string name="osm_newsagent">Aviskiosk</string>
     <string name="osm_anime">Animebutik</string>
@@ -737,7 +737,7 @@ Bliv endelig ved med at rapportere eventuelle problemer, uanset hvor små de er,
     <string name="osm_blood_donation">Bloddonation</string>
     <string name="osm_nursing_home">Plejehjem</string>
     <string name="osm_dentist">Tandlæge</string>
-    <string name="osm_baby_hatch">Babyklap</string>
+    <string name="osm_baby_hatch">Babyluge</string>
     <string name="osm_language_school">Sprogskole</string>
     <string name="osm_public_bookcase">Offentlig bogreol</string>
     <string name="osm_biergarten">Ølhave</string>
@@ -885,7 +885,7 @@ Bliv endelig ved med at rapportere eventuelle problemer, uanset hvor små de er,
     <string name="osm_childcare">Vuggestue</string>
     <string name="osm_sports_hall">Idrætshal</string>
     <string name="osm_prep_school">Lektiecenter</string>
-    <string name="osm_public_bath">Badehus</string>
+    <string name="osm_public_bath">Offentligt badehus</string>
     <string name="osm_fashion_accessories">Accessoriesbutik</string>
     <string name="osm_mine">Mine</string>
     <string name="osm_pet_grooming">Dyrefrisør</string>
@@ -908,7 +908,7 @@ Bliv endelig ved med at rapportere eventuelle problemer, uanset hvor små de er,
     <string name="osm_indoor_play">Legeland</string>
     <string name="osm_escape_game">Escape room</string>
     <string name="osm_resort">Feriested</string>
-    <string name="osm_folly">Folly</string>
+    <string name="osm_folly">Prydbygning</string>
     <string name="osm_agrarian">Landbrugsbutik</string>
     <string name="osm_hairdresser_supply">Frisørgrossist</string>
     <string name="osm_doors">Dørbutik</string>
@@ -1003,7 +1003,7 @@ Bliv endelig ved med at rapportere eventuelle problemer, uanset hvor små de er,
     <string name="osm_electronics">Elektronikbutik</string>
     <string name="osm_computer">Computerbutik</string>
     <string name="osm_furniture">Møbelforretning</string>
-    <string name="osm_candles">Lysbutik</string>
+    <string name="osm_candles">Stearinlysbutik</string>
     <string name="osm_hardware">Jernvarehandel</string>
     <string name="osm_gas">Gasflaskebutik</string>
     <string name="osm_energy">Butik med energiudstyr</string>
@@ -1219,7 +1219,7 @@ Bliv endelig ved med at rapportere eventuelle problemer, uanset hvor små de er,
     <string name="osm_water_park">Vandland</string>
     <string name="osm_bandstand">Musikpavillon</string>
     <string name="osm_wreck">Vrag</string>
-    <string name="osm_pillory">Skamstol</string>
+    <string name="osm_pillory">Gabestok</string>
     <string name="osm_monastery">Kloster</string>
     <string name="osm_locomotive">Lokomotiv</string>
     <string name="osm_fort">Fæstning</string>

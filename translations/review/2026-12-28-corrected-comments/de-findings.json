@@ -137,7 +137,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Naturkostladen» means the same as «Bioladen» (osm_organic); a shop for health food, vitamins and supplements is a Reformhaus.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_parking_entrance",
@@ -147,7 +147,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Parkplatz» is an open-air car park; this is the entrance to an underground or multi-storey one.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_platform",
@@ -167,7 +167,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "The tag is railway=station; «Station» alone does not say what kind (it is also a hospital ward).",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_transit",
@@ -197,7 +197,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Sternwarte» is only for stars; the tag also covers weather observatories.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_chalet",
@@ -217,7 +217,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Hochschule» is degree-level higher education and includes universities, which the comment rules out.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_surveillance",

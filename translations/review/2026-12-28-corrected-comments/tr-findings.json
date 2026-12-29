@@ -147,7 +147,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Adult game centre' doesn't say that it is for gambling and may suggest adult entertainment.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_marketplace",
@@ -157,7 +157,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Çarşı' is a shopping district of permanent shops; an open area with stalls is 'pazar yeri'.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_chalet",
@@ -217,7 +217,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "It is an official term for the process of disposing of waste, not the place with large bins.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_fireplace",
@@ -247,7 +247,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Balıkçılık' is the fishing trade or industry, not a place to fish.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_cycling",
@@ -257,7 +257,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Heard alone it is just 'bicycle', the object, not the sport.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_bowls",
@@ -267,7 +267,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Grass ball' isn't a known name for the game, and it doesn't match osm_pitch_bowls 'Çim Bovling Sahası'.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_ice_stock",
@@ -297,7 +297,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Model' is also heard as a fashion model or a product model; scale models are 'maket'.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_trophy",
@@ -307,7 +307,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Kupa' also means mug, so it can be heard as a mug shop.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_insulation",
@@ -327,7 +327,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "It says tax adviser, but the comment says that the data doesn't tell an adviser from the government office.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_energy",

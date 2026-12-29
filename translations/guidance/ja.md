@@ -186,3 +186,21 @@ Words made consistent: main menu «トップメニュー» (its label), phone «
 - `osm_water_tap` «水栓» → «蛇口»
 - `osm_works` «工場・製造所» → «工場»
 - `osm_public` «公共施設» → «公共建築物»
+
+**2026-12-29 — the medium findings of the review against the corrected comments, no speaker involved.** Each was judged a second time by AI, and these held up. All `unconfirmed`.
+- `osm_raceway` «競走路» → «サーキット»
+- `osm_assembly_point` «集合場所» → «避難場所»
+- `osm_information` «案内所» → «観光案内»
+- `osm_snow_net` «雪よけネット» → «雪崩防止ネット»
+- `osm_mast` «アンテナ塔» → «大型ポール»
+- `osm_water_tank` «貯水槽» → «防火水槽»
+- `osm_football` «サッカー場» → «フットボール場»
+- `osm_pasta` «パスタ店» → «パスタ販売店»
+- `osm_commercial` «商業施設» → «商業ビル»
+- `osm_kitchen` «キッチン用品・設備店» → «システムキッチン販売店»
+- `osm_tax` «税理士事務所» → «税務事務所»
+- `osm_caravan_site` «キャラバンサイト» → «オートキャンプ場»
+- `osm_water_works` «水処理・給水施設» → «浄水場»
+- `osm_shrine` «祠» → «神社»
+- `osm_register_office` «登録事務所» → «戸籍役場»
+- `osm_lock_gate` «閘門» → «水門»

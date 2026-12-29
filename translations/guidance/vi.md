@@ -156,3 +156,17 @@ Words made consistent: `menu_manage_callouts` is now «Quản lý thông báo â
 - `osm_paddle_tennis` «Quần vợt Paddle» → «Padel»
 - `osm_works` «Nhà máy công nghiệp» → «Nhà máy»
 - `osm_public` «Công trình công cộng» → «Tòa nhà công cộng»
+
+**2026-12-29 — the medium findings of the review against the corrected comments, no speaker involved.** Each was judged a second time by AI, and these held up. All `unconfirmed`.
+- `osm_rock` «Đá» → «Mỏm đá»
+- `osm_stone` «Đá» → «Tảng đá»
+- `osm_milestone` «Cột mốc» → «Cột cây số»
+- `osm_shoemaker` «Thợ đóng giày» → «Tiệm đóng và sửa giày»
+- `osm_watchmaker` «Cửa hàng đồng hồ» → «Tiệm sửa đồng hồ»
+- `osm_model_aerodrome` «Sân bay mô hình» → «Sân bay cho máy bay mô hình»
+- `osm_toboggan` «Trượt máng» → «Trượt tuyết bằng xe trượt»
+- `osm_studio` «Studio» → «Phòng thu»
+
+Left for a speaker:
+- `osm_ice_stock` «Ném đá trên băng»: «Ném đá» does sound like pelting with stones, but the suggested «bi đá trên băng» is the Vietnamese name of curling, a different sport with its own string, so a speaker should choose.
+- `osm_platform` «Sân ga»: «Sân ga» is railway only, but the suggestion is an unusual phrase that loses the platform itself; a speaker should say whether one word can cover bus platforms too.

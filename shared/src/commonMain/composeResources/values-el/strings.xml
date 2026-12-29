@@ -710,7 +710,7 @@
     <string name="osm_bag">Κατάστημα τσαντών</string>
     <string name="osm_pastry">Ζαχαροπλαστείο</string>
     <string name="osm_deli">Ντελικατέσεν</string>
-    <string name="osm_beverages">Κατάστημα ποτών</string>
+    <string name="osm_beverages">Κατάστημα αναψυκτικών και ποτών</string>
     <string name="osm_alcohol">Κατάστημα αλκοολούχων ποτών</string>
     <string name="osm_substation">Υποσταθμός</string>
     <string name="osm_travel_agent">Γραφείο ταξιδιών</string>
@@ -855,7 +855,7 @@
     <string name="osm_brothel">Οίκος ανοχής</string>
     <string name="osm_veterinary">Κτηνιατρείο</string>
     <string name="osm_social_facility">Κοινωνική δομή</string>
-    <string name="osm_clinic">Κλινική</string>
+    <string name="osm_clinic">Πολυϊατρείο</string>
     <string name="osm_charging_station">Σταθμός φόρτισης ηλεκτρικών οχημάτων</string>
     <string name="osm_kindergarten">Νηπιαγωγείο</string>
     <string name="osm_ice_cream">Παγωτατζίδικο</string>
@@ -866,7 +866,7 @@
     <string name="osm_fishing">Ψάρεμα</string>
     <string name="osm_optician">Οπτικός</string>
     <string name="osm_confectionery">Κατάστημα γλυκισμάτων</string>
-    <string name="osm_bunker">Καταφύγιο</string>
+    <string name="osm_bunker">Στρατιωτικό καταφύγιο</string>
     <string name="osm_sleeping_pods">Κάψουλες ύπνου</string>
     <string name="osm_motel">Μοτέλ</string>
     <string name="osm_guest_house">Ξενώνας</string>
@@ -895,7 +895,7 @@
     <string name="osm_reception_desk">Υποδοχή</string>
     <string name="osm_love_hotel">Ξενοδοχείο ζευγαριών</string>
     <string name="osm_appliance">Κατάστημα ηλεκτρικών συσκευών</string>
-    <string name="osm_repair">Συνεργείο επισκευών</string>
+    <string name="osm_repair">Κατάστημα επισκευών</string>
     <string name="osm_sewing">Κατάστημα ειδών ραπτικής</string>
     <string name="osm_post_depot">Κέντρο διαλογής αλληλογραφίας</string>
     <string name="osm_payment_centre">Κέντρο πληρωμών</string>
@@ -1009,7 +1009,7 @@
     <string name="osm_hardware">Κατάστημα εργαλείων και υλικών</string>
     <string name="osm_gas">Κατάστημα φιαλών υγραερίου</string>
     <string name="osm_energy">Κατάστημα ενεργειακών συστημάτων</string>
-    <string name="osm_doityourself">Κατάστημα ειδών για το σπίτι (DIY)</string>
+    <string name="osm_doityourself">Κατάστημα ειδών μαστορέματος</string>
     <string name="osm_bathroom_furnishing">Κατάστημα ειδών μπάνιου</string>
     <string name="osm_medical_supply">Κατάστημα ιατρικών ειδών</string>
     <string name="osm_variety_store">Κατάστημα ποικίλων ειδών</string>
@@ -1023,7 +1023,7 @@
     <string name="osm_realtor">Μεσιτικό γραφείο</string>
     <string name="osm_company">Εταιρεία</string>
     <string name="osm_accountant">Λογιστής</string>
-    <string name="osm_bunker_silo">Σιλό αποθήκευσης (bunker)</string>
+    <string name="osm_bunker_silo">Οριζόντιο σιλό ζωοτροφών</string>
     <string name="osm_hackerspace">Hackerspace (κοινόχρηστος τεχνολογικός χώρος)</string>
     <string name="osm_lifeguard_base">Σταθμός ναυαγοσωστών</string>
     <string name="osm_roofer">Τεχνίτης στέγης</string>

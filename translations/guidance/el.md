@@ -188,3 +188,11 @@ Left for a speaker: `osm_dock` «Δεξαμενή» is also a tank («Προβλ
 **2026-12-29 — two more vague English map names, no speaker involved.** `osm_nuclear_explosion_site` is now "Nuclear Test Site" (a weapon was tested there, it is not an accident) and `osm_apartments` "Apartment Building" (one building, not flats to rent). All `unconfirmed`.
 - `osm_nuclear_explosion_site` «Τοποθεσία πυρηνικής έκρηξης» → «Τοποθεσία πυρηνικών δοκιμών»
 - `osm_apartments` «Διαμερίσματα» → «Πολυκατοικία»
+
+**2026-12-29 — the medium findings of the review against the corrected comments, no speaker involved.** Each was judged a second time by AI, and these held up. All `unconfirmed`.
+- `osm_beverages` «Κατάστημα ποτών» → «Κατάστημα αναψυκτικών και ποτών»
+- `osm_clinic` «Κλινική» → «Πολυϊατρείο»
+- `osm_bunker` «Καταφύγιο» → «Στρατιωτικό καταφύγιο»
+- `osm_repair` «Συνεργείο επισκευών» → «Κατάστημα επισκευών»
+- `osm_doityourself` «Κατάστημα ειδών για το σπίτι (DIY)» → «Κατάστημα ειδών μαστορέματος»
+- `osm_bunker_silo` «Σιλό αποθήκευσης (bunker)» → «Οριζόντιο σιλό ζωοτροφών»

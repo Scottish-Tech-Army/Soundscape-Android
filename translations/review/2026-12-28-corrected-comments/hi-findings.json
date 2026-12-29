@@ -197,7 +197,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Likely to be heard as a surveillance centre (osm_surveillance is «निगरानी»); this station measures things such as air quality or water level.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_mast",
@@ -207,7 +207,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Says antenna mast, but the comment says it is not only for aerials, and «मस्तूल» is a ship's mast.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_transit",
@@ -227,7 +227,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«फव्वारा» is a spraying decorative fountain; the everyday phrase, also used by iD, is «पीने का पानी».",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_pitch_climbing",
@@ -237,7 +237,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«चढ़ाई» alone is likely to be heard as an uphill slope, not the sport of climbing.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_climbing",
@@ -247,7 +247,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«चढ़ाई» alone is likely to be heard as an uphill slope, not the sport of climbing.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_climbing_adventure",
@@ -267,7 +267,7 @@
     "severity": "medium",
     "category": "formatting",
     "reason": "The place, the entrance and the street run together when spoken; the comment asks for a comma or reordering.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_entrance_with_destination",
@@ -277,7 +277,7 @@
     "severity": "medium",
     "category": "formatting",
     "reason": "The place and the entrance run together when spoken; the comment asks for a comma or reordering.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_cattle_grid",
@@ -297,7 +297,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«सूचना» spoken alone sounds like the start of a notice or announcement, not information for visitors.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_turntable",
@@ -317,7 +317,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«अग्निकुंड» is a ritual fire pit for religious ceremonies, not a place for a campfire.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_deli",
@@ -327,7 +327,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«डेली» is the common loanword for daily, so it is heard as a daily shop.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_cheese",
@@ -337,7 +337,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«चीज़» is also the everyday word for thing, so alone this can be heard as a shop of some thing.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_sun_protection",
@@ -357,7 +357,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Infant safety centre doesn't say that a baby can be left here; «पालना» is the word used for this in India.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_multi",
@@ -387,7 +387,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Heard as a stock of ice; nothing says that it is a sport.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_sailing",
@@ -407,7 +407,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«झिलमिली» is a rare word for blinds and is likely to be heard as shimmering.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_rc_car",
@@ -427,7 +427,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "The bare loanword is little known and doesn't say that this is a slope for sledging.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_public",
@@ -467,7 +467,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "The spelled-out English abbreviation DIY isn't widely understood in Hindi.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_bunker_silo",
@@ -477,7 +477,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«बंकर» is heard as a military bunker, which the comment rules out; this stores silage.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_rigger",
@@ -497,7 +497,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«एप्रन» is known in Hindi as the kitchen garment; this is where aircraft are parked.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_insulation",
@@ -517,7 +517,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Heard as a round house, which the comment rules out; «लोको शेड» is the known word for a locomotive shed.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_airfield",
@@ -547,7 +547,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«गैस टंकी» is commonly a household cooking gas cylinder, not a very large gas holder.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_pillory",
@@ -557,7 +557,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«काठ का कुंदा» is a block of wood; nothing says that it was used for punishment.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_services",
@@ -567,7 +567,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "A word-for-word copy that sounds like an area of service coverage, not a motorway stop with fuel, food and toilets.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_offshore_platform",
@@ -577,7 +577,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«मंच» is a stage or forum, so this isn't understood as an oil or gas platform.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_sally_port",
@@ -607,7 +607,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«कार किराया» is the fare or rent for a car, not a place that rents cars out; osm_tool_hire already uses «किराया केंद्र».",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_bicycle_rental",
@@ -617,7 +617,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«साइकिल किराया» is the rent paid for a bicycle, not a place that rents them out; osm_tool_hire already uses «किराया केंद्र».",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_water_point",
@@ -627,7 +627,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Place of water is vague and could be a pond; this is where containers are filled.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_hampshire_gate",
@@ -687,7 +687,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "The transliteration is little known, and can be heard as the hole of a sink.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_ridge",
@@ -707,7 +707,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Differs from osm_parking_lot («पार्किंग स्थल») only by a synonym, so one bay sounds like a whole car park.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_convenience_store",

@@ -17,11 +17,14 @@ Each `<code>-findings.json` is a list of
 | Severity | Open | Changed |
 |---|---|---|
 | high | 0 | 586 |
-| medium | 591 | 877 |
-| low | 268 | 53 |
+| medium | 52 | 1416 |
+| low | 266 | 55 |
 
 What was changed, and why, is in each `translations/guidance/<code>.md` under
 2026-12-29. `source` is the English at review time: 49 names were changed afterwards.
+
+The 52 medium findings still open were judged a second time on 2026-12-29. They were either
+rejected or left as questions for a speaker, so don't apply them without new evidence.
 
 Before applying an open finding:
 

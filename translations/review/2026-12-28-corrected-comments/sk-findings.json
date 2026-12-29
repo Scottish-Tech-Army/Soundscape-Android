@@ -97,7 +97,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Keramická pec' covers only pottery and can be heard as a stove made of ceramic; many mapped kilns burned lime or bricks.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_water_tank",
@@ -107,7 +107,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "This is a firefighting tank, and 'Nádrž na vodu' is easily confused by ear with 'Vodná nádrž', the name for a reservoir.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_navigationaid",
@@ -147,7 +147,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Miesto na likvidáciu odpadu' sounds like a waste destruction plant or dump, not bins for household rubbish.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_fireplace",
@@ -207,7 +207,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Bob' alone is the sled (or a man's name), not a bobsleigh track.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_coffee",
@@ -247,7 +247,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Klinika' usually means a specialised hospital department with beds; an outpatient centre with several doctors is a 'poliklinika'.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_painter",
@@ -257,7 +257,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Maliar' alone is also an artist, which the comment rules out.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_diving",
@@ -297,7 +297,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Trofeje' in a shop name suggests hunting trophies rather than cups and medals.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_music",
@@ -337,7 +337,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Dopravné zariadenie' is the official term for road equipment such as cones and barriers, not a public transport building.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_gambling",
@@ -397,7 +397,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Vysoká škola' is a university-level institution, and the comment says this isn't a university.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_swing_gate",

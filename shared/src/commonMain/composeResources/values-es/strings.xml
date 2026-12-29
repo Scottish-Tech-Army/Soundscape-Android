@@ -329,7 +329,7 @@
     <string name="help_routes_edit_heading">Cambiar una ruta</string>
     <string name="help_routes_share_heading">Compartir una ruta</string>
     <string name="osm_crossing">Paso de peatones</string>
-    <string name="osm_construction">Construcción</string>
+    <string name="osm_construction">Obra en construcción</string>
     <string name="osm_dangerous_area">Área peligrosa</string>
     <string name="osm_townhall">Ayuntamiento</string>
     <string name="osm_steps">Escaleras</string>
@@ -726,7 +726,7 @@ Sigue informándonos de cualquier problema, por pequeño que sea, a través de �
     <string name="osm_tinsmith">Hojalatería</string>
     <string name="osm_sun_protection">Tienda de toldos</string>
     <string name="osm_sculptor">Taller de escultura</string>
-    <string name="osm_metal_construction">Construcción metálica</string>
+    <string name="osm_metal_construction">Taller de carpintería metálica</string>
     <string name="osm_handicraft">Taller de artesanía</string>
     <string name="osm_cowshed">Establo para vacas</string>
     <string name="osm_cabin">Cabaña</string>
@@ -743,7 +743,7 @@ Sigue informándonos de cualquier problema, por pequeño que sea, a través de �
     <string name="osm_blood_donation">Donación de sangre</string>
     <string name="osm_nursing_home">Residencia de ancianos</string>
     <string name="osm_dentist">Dentista</string>
-    <string name="osm_baby_hatch">Ventana segura para bebés</string>
+    <string name="osm_baby_hatch">Buzón para bebés</string>
     <string name="osm_language_school">Academia de idiomas</string>
     <string name="osm_public_bookcase">Biblioteca de intercambio de libros</string>
     <string name="osm_biergarten">Jardín cervecero</string>
@@ -828,7 +828,7 @@ Sigue informándonos de cualquier problema, por pequeño que sea, a través de �
     <string name="osm_advertising_agency">Agencia de publicidad</string>
     <string name="osm_summer_camp">Campamento de verano</string>
     <string name="osm_dance">Estudio de danza</string>
-    <string name="osm_amusement_arcade">Sala de juegos</string>
+    <string name="osm_amusement_arcade">Sala de videojuegos</string>
     <string name="osm_adult_gaming_centre">Salón de juegos de azar</string>
     <string name="osm_window_construction">Fabricación de ventanas</string>
     <string name="osm_upholsterer">Taller de tapicería</string>
@@ -980,7 +980,7 @@ Sigue informándonos de cualquier problema, por pequeño que sea, a través de �
     <string name="osm_soccer">Fútbol</string>
     <string name="osm_shooting">Tiro</string>
     <string name="osm_rugby_union">Rugby</string>
-    <string name="osm_orienteering">Orientación</string>
+    <string name="osm_orienteering">Carreras de orientación</string>
     <string name="osm_netball">Netball</string>
     <string name="osm_motor">Automovilismo</string>
     <string name="osm_kitesurfing">Kitesurf</string>
@@ -1046,7 +1046,7 @@ Sigue informándonos de cualquier problema, por pequeño que sea, a través de �
     <string name="osm_sauna">Sauna</string>
     <string name="osm_gym">Gimnasio</string>
     <string name="osm_crematorium">Crematorio</string>
-    <string name="osm_gambling">Local de apuestas</string>
+    <string name="osm_gambling">Local de juegos de azar</string>
     <string name="osm_music_school">Escuela de música</string>
     <string name="osm_bar">Bar</string>
     <string name="osm_farm">Granja</string>
@@ -1097,7 +1097,7 @@ Sigue informándonos de cualquier problema, por pequeño que sea, a través de �
     <string name="osm_seafood">Pescadería</string>
     <string name="osm_organic">Tienda de productos ecológicos</string>
     <string name="osm_greengrocer">Frutería</string>
-    <string name="osm_chocolate">Chocolatería</string>
+    <string name="osm_chocolate">Tienda de chocolates</string>
     <string name="osm_brewing_supplies">Tienda de suministros para elaboración casera de cerveza</string>
     <string name="osm_tax_advisor">Asesor fiscal</string>
     <string name="osm_private_investigator">Detective privado</string>
@@ -1108,7 +1108,7 @@ Sigue informándonos de cualquier problema, por pequeño que sea, a través de �
     <string name="osm_golf_course">Campo de golf</string>
     <string name="osm_ses_station">Puesto de protección civil</string>
     <string name="osm_lifeguard_place">Puesto de socorrista</string>
-    <string name="osm_stonemason">Cantero</string>
+    <string name="osm_stonemason">Taller de cantería</string>
     <string name="osm_scaffolder">Montador de andamios</string>
     <string name="osm_sailmaker">Fabricante de velas para barcos</string>
     <string name="osm_photographic_laboratory">Laboratorio fotográfico</string>
@@ -1285,7 +1285,7 @@ Sigue informándonos de cualquier problema, por pequeño que sea, a través de �
     <string name="osm_car_rental">Alquiler de coches</string>
     <string name="osm_pedestrianised_area">Zona peatonal</string>
     <string name="osm_escalator">Escalera mecánica</string>
-    <string name="osm_shelter">Refugio</string>
+    <string name="osm_shelter">Refugio contra la lluvia</string>
     <string name="osm_water_point">Punto de agua</string>
     <string name="osm_subway_entrance">Entrada al metro</string>
     <string name="osm_cave_entrance">Entrada a la cueva</string>

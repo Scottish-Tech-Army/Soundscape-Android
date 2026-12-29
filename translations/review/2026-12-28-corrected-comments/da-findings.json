@@ -117,7 +117,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Bautasten\" is a stone raised by people as a monument, but this is any large single stone or boulder.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_monitoring_station",
@@ -127,7 +127,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Overvågningsstation\" is heard as security surveillance, but this station measures air, weather or water.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_surveillance",
@@ -157,7 +157,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Grill\" alone is also the everyday name for a fast-food grill bar; this is a public barbecue in a park.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_handicraft",
@@ -177,7 +177,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Babyklap\" copies German \"Babyklappe\" and is heard as a pat; \"luge\" is the word for a hatch.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_retail",
@@ -217,7 +217,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Badehus\" is heard in Danish as a beach hut, not a public bathhouse.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_folly",
@@ -227,7 +227,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Folly\" is an English word that most Danish listeners won't understand.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_energy",
@@ -247,7 +247,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Lys\" also means light, so \"Lysbutik\" is heard as a lighting shop.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_music",
@@ -337,7 +337,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Skamstol\" (shame chair) is not the word for a pillory; Danes say \"gabestok\".",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_sally_port",

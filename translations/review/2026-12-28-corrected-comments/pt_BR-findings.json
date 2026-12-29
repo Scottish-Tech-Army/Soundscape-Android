@@ -107,7 +107,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "The English term is not widely understood; the everyday Brazilian word is «motel». Apply only together with the osm_motel change, or the two will share a name.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_toboggan",
@@ -247,7 +247,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Practically the same name as osm_reservoir «Reservatório», an artificial lake, and doesn't say that the tank is for firefighting.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_navigationaid",
@@ -277,7 +277,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "A «galpão» is usually a large industrial or storage building, while this is a small outbuilding.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_surveillance",
@@ -337,7 +337,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Heard alone, «Vela» is easily taken as a candle.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_bowls",
@@ -347,7 +347,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "The English word is unknown in Brazil and is heard as food bowls; osm_pitch_bowls already uses «Bocha na Grama».",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_educational_institution",
@@ -407,7 +407,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "A «brechó» mainly sells used clothes, while this shop sells used goods of any kind.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_roofer",
@@ -437,7 +437,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Says bedroom furniture and leaves out mattresses; the shop sells beds and mattresses.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_food",
@@ -487,7 +487,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Destroços» means wreckage or rubble of any kind and is close to osm_debris; the feature is a shipwreck.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_services",
@@ -497,7 +497,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "In Brazil «área de serviço» is the laundry area of a home; this is a motorway stop with fuel, food and toilets.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_bus_station",
@@ -507,7 +507,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "A «rodoviária» is for intercity coaches only, while this feature also covers local bus terminals.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_swing_gate",
@@ -557,7 +557,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "In Brazil «área perigosa» suggests a high-crime area; this is closed because of military danger.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_shelter",
@@ -567,7 +567,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Abrigo» alone commonly means a home for homeless people or animals, which the comment rules out.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_town",
@@ -577,6 +577,6 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "In Brazil a «vila» is a small settlement or a neighbourhood; a town is called a «cidade».",
-    "status": "open"
+    "status": "changed"
   }
 ]

@@ -332,7 +332,7 @@
     <string name="osm_public_bookcase">Avalik raamaturiiul</string>
     <string name="osm_biergarten">Õlleaed</string>
     <string name="osm_running">Jooksurada</string>
-    <string name="osm_glaziery">Klaasipood</string>
+    <string name="osm_glaziery">Klaasitöökoda</string>
     <string name="osm_garages">Garaažid</string>
     <string name="osm_retail">Kaubandushoone</string>
     <string name="osm_hotel">Hotell</string>
@@ -366,7 +366,7 @@
     <string name="osm_rowing">Sõudmine</string>
     <string name="osm_model_aerodrome">Mudellennuväli</string>
     <string name="osm_korfball">Korfball</string>
-    <string name="osm_ice_stock">Jääkurling</string>
+    <string name="osm_ice_stock">Jääkeegel</string>
     <string name="osm_gymnastics">Võimlemine</string>
     <string name="osm_football">Jalgpall</string>
     <string name="osm_field_hockey">Rohuhoki</string>
@@ -413,9 +413,9 @@
     <string name="osm_summer_camp">Suvelaager</string>
     <string name="osm_dance">Tantsustuudio</string>
     <string name="osm_amusement_arcade">Videomängusaal</string>
-    <string name="osm_adult_gaming_centre">Mängusaal</string>
+    <string name="osm_adult_gaming_centre">Hasartmängusaal</string>
     <string name="osm_window_construction">Akende tootja</string>
-    <string name="osm_upholsterer">Tapetseerimistöökoda</string>
+    <string name="osm_upholsterer">Polsterdustöökoda</string>
     <string name="osm_shoemaker">Kingsepp</string>
     <string name="osm_sawmill">Saeveski</string>
     <string name="osm_pottery">Keraamikastuudio</string>
@@ -629,7 +629,7 @@ Palun anna edaspidigi kõigist probleemidest teada, olgu need kui tahes väikese
     <string name="osm_pitch_boules">Petanki väljak</string>
     <string name="osm_pitch_athletics">Kergejõustikuväljak</string>
     <string name="osm_pitch_running">Jooksurada</string>
-    <string name="osm_pitch_cycling">Jalgrattarada</string>
+    <string name="osm_pitch_cycling">Jalgrattaspordi rada</string>
     <string name="osm_pitch_motocross">Motokrossirada</string>
     <string name="osm_pitch_karting">Kardirada</string>
     <string name="osm_pitch_bmx">BMX-rada</string>
@@ -834,7 +834,7 @@ Palun anna edaspidigi kõigist probleemidest teada, olgu need kui tahes väikese
     <string name="osm_paddle_tennis">Padel</string>
     <string name="osm_hockey">Hoki</string>
     <string name="osm_fencing">Vehklemine</string>
-    <string name="osm_bowls">Bowls</string>
+    <string name="osm_bowls">Murukeegel</string>
     <string name="osm_badminton">Sulgpall</string>
     <string name="osm_archery">Vibulaskmine</string>
     <string name="osm_american_football">Ameerika jalgpall</string>
@@ -870,7 +870,7 @@ Palun anna edaspidigi kõigist probleemidest teada, olgu need kui tahes väikese
     <string name="osm_folly">Dekoratiivehitis</string>
     <string name="osm_agrarian">Põllumajanduskaupade pood</string>
     <string name="osm_hairdresser_supply">Juuksuritarvete pood</string>
-    <string name="osm_doors">Usteopood</string>
+    <string name="osm_doors">Uksepood</string>
     <string name="osm_collector">Kollektsioneerimiskaupade pood</string>
     <string name="osm_catalogue">Kataloogipood</string>
     <string name="osm_rice">Riisipood</string>
@@ -980,7 +980,7 @@ Palun anna edaspidigi kõigist probleemidest teada, olgu need kui tahes väikese
     <string name="osm_realtor">Kinnisvaramaakler</string>
     <string name="osm_company">Ettevõte</string>
     <string name="osm_accountant">Raamatupidaja</string>
-    <string name="osm_bunker_silo">Punkersiilo</string>
+    <string name="osm_bunker_silo">Silohoidla</string>
     <string name="osm_hackerspace">Häkkerikoda</string>
     <string name="osm_lifeguard_base">Vetelpäästejaam</string>
     <string name="osm_roofer">Katuseehitaja</string>
@@ -1119,7 +1119,7 @@ Palun anna edaspidigi kõigist probleemidest teada, olgu need kui tahes väikese
     <string name="osm_log">Palktõke</string>
     <string name="osm_jersey_barrier">Betoonpiire</string>
     <string name="osm_construction_site">Ehitusplats</string>
-    <string name="osm_ridge">Hari</string>
+    <string name="osm_ridge">Mäehari</string>
     <string name="osm_nuclear_explosion_site">Tuumakatsetuse koht</string>
     <string name="osm_dyke">Vall</string>
     <string name="osm_sump_buster">Läbisõidutakistus</string>
@@ -1173,7 +1173,7 @@ Palun anna edaspidigi kõigist probleemidest teada, olgu need kui tahes väikese
     <string name="osm_path">Rada</string>
     <string name="osm_raceway">Võidusõidurada</string>
     <string name="osm_busway">Bussitee</string>
-    <string name="osm_bus_guideway">Bussijuhttee</string>
+    <string name="osm_bus_guideway">Juhtrööpaga bussitee</string>
     <string name="osm_ferry">Praamiliin</string>
     <string name="osm_transit">Trammi- või metrooliin</string>
     <string name="osm_tunnel">Tunnel</string>
@@ -1187,7 +1187,7 @@ Palun anna edaspidigi kõigist probleemidest teada, olgu need kui tahes väikese
     <string name="osm_parking_space">Parkimiskoht</string>
     <string name="osm_motorcycle_parking">Mootorratta parkla</string>
     <string name="osm_city">Linn</string>
-    <string name="osm_town">Alev</string>
+    <string name="osm_town">Väikelinn</string>
     <string name="osm_neighbourhood">Asum</string>
     <string name="osm_village">Küla</string>
     <string name="osm_hamlet">Väike küla</string>

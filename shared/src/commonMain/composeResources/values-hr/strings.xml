@@ -30,7 +30,7 @@
     <string name="osm_firepit">Ognjište</string>
     <string name="osm_stone">Kamen</string>
     <string name="osm_surveillance">Nadzorna kamera</string>
-    <string name="osm_monitoring_station">Motriteljska stanica</string>
+    <string name="osm_monitoring_station">Mjerna postaja</string>
     <string name="osm_wayside_shrine">Putno svetište</string>
     <string name="osm_wayside_cross">Putni križ</string>
     <string name="osm_tomb">Grobnica</string>
@@ -49,7 +49,7 @@
     <string name="osm_vacuum_cleaner">Usisavač</string>
     <string name="osm_mobile_phone">Trgovina mobitelima</string>
     <string name="osm_carpet">Trgovina tepisima</string>
-    <string name="osm_trade">Obrtnička trgovina</string>
+    <string name="osm_trade">Trgovina za obrtnike</string>
     <string name="osm_garden_centre">Vrtni centar</string>
     <string name="osm_florist">Cvjećarnica</string>
     <string name="osm_fireplace">Trgovina kaminima</string>
@@ -70,7 +70,7 @@
     <string name="osm_tinsmith">Limarska radnja</string>
     <string name="osm_sun_protection">Izrada tendi i sjenila</string>
     <string name="osm_sculptor">Kiparski atelijer</string>
-    <string name="osm_metal_construction">Metalne konstrukcije</string>
+    <string name="osm_metal_construction">Radionica za obradu metala</string>
     <string name="osm_handicraft">Radionica rukotvorina</string>
     <string name="osm_cowshed">Staja za krave</string>
     <string name="osm_cabin">Brvnara</string>
@@ -152,7 +152,7 @@
     <string name="osm_hunting">Lovačka trgovina</string>
     <string name="osm_window_blind">Trgovina roletama</string>
     <string name="osm_curtain">Trgovina zavjesama</string>
-    <string name="osm_antiques">Antikvarijat</string>
+    <string name="osm_antiques">Trgovina antikvitetima</string>
     <string name="osm_paint">Trgovina bojama</string>
     <string name="osm_tattoo">Studio za tetoviranje</string>
     <string name="osm_nutrition_supplements">Trgovina dodacima prehrani</string>
@@ -172,8 +172,8 @@
     <string name="osm_advertising_agency">Agencija za oglašavanje</string>
     <string name="osm_summer_camp">Ljetni kamp</string>
     <string name="osm_dance">Plesni studio</string>
-    <string name="osm_amusement_arcade">Igraonica s automatima</string>
-    <string name="osm_adult_gaming_centre">Salon s automatima</string>
+    <string name="osm_amusement_arcade">Igraonica s videoigrama</string>
+    <string name="osm_adult_gaming_centre">Automat klub</string>
     <string name="osm_window_construction">Izrada prozora</string>
     <string name="osm_upholsterer">Tapetar</string>
     <string name="osm_shoemaker">Postolar</string>
@@ -188,7 +188,7 @@
     <string name="osm_boatbuilder">Brodograditelj</string>
     <string name="osm_brewery">Pivovara</string>
     <string name="osm_blacksmith">Kovač</string>
-    <string name="osm_basket_maker">Košaraš</string>
+    <string name="osm_basket_maker">Izrada košara</string>
     <string name="osm_greenhouse">Staklenik</string>
     <string name="osm_farm_auxiliary">Poljoprivredni objekt</string>
     <string name="osm_civic">Javna zgrada</string>
@@ -203,7 +203,7 @@
     <string name="osm_brothel">Bordel</string>
     <string name="osm_veterinary">Veterinarska klinika</string>
     <string name="osm_social_facility">Socijalna ustanova</string>
-    <string name="osm_clinic">Klinika</string>
+    <string name="osm_clinic">Poliklinika</string>
     <string name="osm_charging_station">Punionica za električna vozila</string>
     <string name="osm_kindergarten">Vrtić</string>
     <string name="osm_ice_cream">Prodavaonica sladoleda</string>
@@ -225,7 +225,7 @@
     <string name="osm_paddle_tennis">Padel tenis</string>
     <string name="osm_hockey">Hokej</string>
     <string name="osm_fencing">Mačevanje</string>
-    <string name="osm_bowls">Kuglanje na travi</string>
+    <string name="osm_bowls">Boćanje na travi</string>
     <string name="osm_badminton">Badminton</string>
     <string name="osm_archery">Streličarstvo</string>
     <string name="osm_american_football">Američki nogomet</string>
@@ -246,7 +246,7 @@
     <string name="osm_repair">Servis za popravke</string>
     <string name="osm_sewing">Trgovina priborom za šivanje</string>
     <string name="osm_post_depot">Poštanski distribucijski centar</string>
-    <string name="osm_payment_centre">Platno mjesto</string>
+    <string name="osm_payment_centre">Uplatno mjesto</string>
     <string name="osm_karaoke_box">Karaoke</string>
     <string name="osm_party">Trgovina potrepštinama za zabave</string>
     <string name="osm_motorcycle_repair">Servis motocikala</string>
@@ -281,8 +281,8 @@
     <string name="osm_dairy">Mljekarnica</string>
     <string name="osm_cheese">Trgovina sirevima</string>
     <string name="osm_bakery">Pekarnica</string>
-    <string name="osm_telecommunication">Trgovina telekomunikacijskom opremom</string>
-    <string name="osm_tax">Ured za porezno savjetovanje</string>
+    <string name="osm_telecommunication">Telekomunikacijska tvrtka</string>
+    <string name="osm_tax">Ured za porezna pitanja</string>
     <string name="osm_real_estate_agent">Agencija za nekretnine</string>
     <string name="osm_notary">Javni bilježnik</string>
     <string name="osm_ngo">Ured nevladine organizacije</string>
@@ -438,7 +438,7 @@
     <string name="osm_shoes">Trgovina obućom</string>
     <string name="osm_leather">Trgovina kožnom galanterijom</string>
     <string name="osm_general">Mješovita trgovina</string>
-    <string name="osm_seafood">Trgovina morskim plodovima</string>
+    <string name="osm_seafood">Ribarnica</string>
     <string name="osm_organic">Trgovina organskom hranom</string>
     <string name="osm_greengrocer">Trgovina voćem i povrćem</string>
     <string name="osm_chocolate">Trgovina čokoladom</string>
@@ -695,7 +695,7 @@
     <string name="osm_railway">Željeznica</string>
     <string name="osm_wood">Šuma</string>
     <string name="osm_pavillion">Paviljon</string>
-    <string name="osm_sport">Sportski teren</string>
+    <string name="osm_sport">Sportski objekt</string>
     <string name="osm_health_food">Trgovina zdravom hranom</string>
     <string name="osm_events_venue">Prostor za događanja</string>
     <string name="tour_welcome">Dobrodošli u vođeni vodič. Ovaj vodič provest će vas kroz glavne značajke aplikacije. Vodič možete zaustaviti u bilo kojem trenutku dodirom na Otkaži vođeni vodič u Glavnom izborniku. Počnimo s opcijom Mjesta u blizini. Omogućuje vam pronalaženje zanimljivih točaka. Gumb Mjesta u blizini nalazi se na Početnom zaslonu, odmah ispod trake za pretraživanje. Dodirnite ga sada kako biste ga isprobali.</string>

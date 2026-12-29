@@ -137,7 +137,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Bæjarbygging» can be heard as a town or municipal building; the everyday word for non-residential farm buildings is «útihús».",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_games",
@@ -157,7 +157,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Leikjavöruverslun» does not say video games and is hardly different from osm_games.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_transformer_tower",
@@ -167,7 +167,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Rafmagnsturn» sounds like a pylon; the everyday word for a small building housing a transformer is «spennistöð».",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_water_works",
@@ -177,7 +177,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Same name as osm_water_utility, the water company office; this is the plant that treats the water.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_surveillance",
@@ -197,7 +197,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Samkomusvæði» sounds like a place for social gatherings or events; this is where people gather in an emergency.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_public",
@@ -217,7 +217,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Pússari» sounds like someone who polishes; the trade that plasters walls is «múrari».",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_orienteering",
@@ -227,7 +227,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "The sport is called «rathlaup» in Icelandic; «rötunarsvæði» is not a familiar word for it.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_forestry",
@@ -257,7 +257,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Sluss» is not an established Icelandic word for a canal lock; the word is «skipastigi».",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_kent_carriage_gap",
@@ -287,7 +287,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Bunkersíló» copies the English and suggests a bunker; the farm word for this silage store is «votheysgryfja».",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_milestone",
@@ -297,7 +297,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Áfangasteinn» suggests a stage or project milestone; the suggestion says that it shows the distance.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_river",

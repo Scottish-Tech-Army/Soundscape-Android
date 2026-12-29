@@ -177,3 +177,15 @@ Left for a speaker:
 
 **2026-12-29 — two more vague English map names, no speaker involved.** `osm_nuclear_explosion_site` is now "Nuclear Test Site" (a weapon was tested there, it is not an accident) and `osm_apartments` "Apartment Building" (one building, not flats to rent). All `unconfirmed`.
 - `osm_nuclear_explosion_site` «Место нуклеарне експлозије» → «Место нуклеарне пробе»
+
+**2026-12-29 — the medium findings of the review against the corrected comments, no speaker involved.** Each was judged a second time by AI, and these held up. All `unconfirmed`.
+- `osm_pitch_golf` «Грин за патовање» → «Вежбалиште за голф»
+- `osm_raceway` «Стаза за трке» → «Стаза за ауто-мото трке»
+- `osm_assembly_point` «Место за окупљање» → «Зборно место»
+- `osm_transformer_tower` «Трансформаторски стуб» → «Торањска трафостаница»
+- `osm_kiln` «Пећ за печење» → «Пећ за циглу или креч»
+- `osm_payment_centre` «Платно место» → «Место за плаћање рачуна»
+- `osm_love_hotel` «Лав хотел» → «Љубавни хотел»
+- `osm_seafood` «Продавница морских плодова» → «Рибарница»
+- `osm_water_works` «Водопривредно постројење» → «Постројење за припрему пијаће воде»
+- `osm_manor` «Властелинско имање» → «Властелинска кућа»

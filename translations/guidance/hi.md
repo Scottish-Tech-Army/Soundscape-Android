@@ -206,3 +206,36 @@ Not changed: `directions_ahead_road…` is still a question on the sheet, but th
 **2026-12-29 — two more vague English map names, no speaker involved.** `osm_nuclear_explosion_site` is now "Nuclear Test Site" (a weapon was tested there, it is not an accident) and `osm_apartments` "Apartment Building" (one building, not flats to rent). All `unconfirmed`.
 - `osm_nuclear_explosion_site` «परमाणु विस्फोट स्थल» → «परमाणु परीक्षण स्थल»
 - `osm_apartments` «अपार्टमेंट» → «अपार्टमेंट भवन»
+
+**2026-12-29 — the medium findings of the review against the corrected comments, no speaker involved.** Each was judged a second time by AI, and these held up. All `unconfirmed`.
+- `osm_monitoring_station` «निगरानी केंद्र» → «पर्यावरण निगरानी केंद्र»
+- `osm_mast` «एंटीना मस्तूल» → «ऊँचा खंभा»
+- `osm_water_fountain` «पेयजल फव्वारा» → «पीने का पानी»
+- `osm_pitch_climbing` «चढ़ाई क्षेत्र» → «रॉक क्लाइंबिंग क्षेत्र»
+- `osm_climbing` «चढ़ाई क्षेत्र» → «रॉक क्लाइंबिंग क्षेत्र»
+- `osm_entrance_named_with_destination` «%1$s %2$s %3$s से» → «%1$s, %2$s, %3$s से»
+- `osm_entrance_with_destination` «%1$s %2$s» → «%1$s, %2$s»
+- `osm_information` «सूचना» → «पर्यटक जानकारी»
+- `osm_firepit` «अग्निकुंड» → «अलाव की जगह»
+- `osm_deli` «डेली की दुकान» → «डेलिकेटेसन की दुकान»
+- `osm_cheese` «चीज़ की दुकान» → «पनीर और चीज़ की दुकान»
+- `osm_baby_hatch` «शिशु सुरक्षा केंद्र» → «आश्रय पालना स्थल»
+- `osm_ice_stock` «आइस स्टॉक» → «आइस स्टॉक खेल»
+- `osm_window_blind` «झिलमिली की दुकान» → «खिड़की के ब्लाइंड की दुकान»
+- `osm_toboggan` «टोबॉगन» → «स्लेजिंग ढलान»
+- `osm_doityourself` «डीआईवाई की दुकान» → «घर की मरम्मत के सामान की दुकान»
+- `osm_bunker_silo` «बंकर साइलो» → «चारा भंडारण साइलो»
+- `osm_apron` «विमान एप्रन» → «विमान पार्किंग क्षेत्र»
+- `osm_roundhouse` «राउंडहाउस» → «लोको शेड»
+- `osm_gasometer` «गैस टंकी» → «विशाल गैस भंडारण टैंक»
+- `osm_pillory` «काठ का कुंदा» → «सज़ा देने का शिकंजा»
+- `osm_services` «सेवा क्षेत्र» → «राजमार्ग विश्राम स्थल»
+- `osm_offshore_platform` «अपतटीय मंच» → «समुद्री औद्योगिक प्लेटफ़ॉर्म»
+- `osm_car_rental` «कार किराया» → «कार किराया केंद्र»
+- `osm_bicycle_rental` «साइकिल किराया» → «साइकिल किराया केंद्र»
+- `osm_water_point` «पानी का स्थान» → «पानी भरने का स्थान»
+- `osm_sinkhole` «सिंकहोल» → «ज़मीन धँसने से बना गड्ढा»
+- `osm_parking_space` «पार्किंग स्थान» → «एक गाड़ी की पार्किंग»
+
+Left for a speaker:
+- `osm_ridge` «कटक»: «कटक» may be heard as the city of Cuttack, but «धार» also means edge or stream, so a speaker should choose.

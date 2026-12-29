@@ -277,7 +277,7 @@
     "severity": "medium",
     "category": "formatting",
     "reason": "Thai puts the entrance before the place; the current order runs the two nouns together, which the comment warns about.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_entrance_named_with_destination",
@@ -287,7 +287,7 @@
     "severity": "medium",
     "category": "formatting",
     "reason": "Thai puts the entrance before the place; the current order runs the two nouns together, which the comment warns about.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_information",
@@ -297,7 +297,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Current text says a sign, but the feature may equally be a map or an office.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_highway_ramp",
@@ -307,7 +307,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Current text uses the word for a sloping ramp, which the comment rules out.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_turntable",
@@ -357,7 +357,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Current text says only 'jumping off a cliff' and leaves out the water, so it can be heard as something alarming.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_antiques",
@@ -367,7 +367,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "ของเก่า is also the everyday word for junk and scrap bought for recycling, so it can be heard as a scrap dealer.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_confectionery",
@@ -377,7 +377,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "ขนมหวาน is heard as desserts, so it suggests a dessert cafe rather than a sweet shop.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_appliance",
@@ -387,7 +387,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Current text means household utensils and is practically the same as osm_houseware; it should say electrical appliances.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_electronics",
@@ -397,7 +397,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Current text means electrical appliances, and by ear is almost the same as osm_electrical (ร้านอุปกรณ์ไฟฟ้า).",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_consumer_electronics_store",
@@ -407,7 +407,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Same meaning and same fault as osm_electronics: the current text means electrical appliances.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_public",
@@ -497,7 +497,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Same name as osm_covered_pavilion, an open shelter, which the comment rules out; this is a building beside a sports ground.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "menu_manage_locale",

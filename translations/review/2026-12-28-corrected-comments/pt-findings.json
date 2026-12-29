@@ -207,7 +207,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "It names the process of eliminating waste; the feature is a place with large bins for household rubbish.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_handicraft",
@@ -227,7 +227,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Choupana» is a poor hut of branches or thatch, not a small wooden house.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_retail",
@@ -257,7 +257,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Abrigo subterrâneo» sounds like an underground shelter for the public, and loses that it is military.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_toboggan",
@@ -267,7 +267,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Tobogã» is commonly understood as a slide, such as a water slide; the feature is a slope for sledging.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_climbing_adventure",
@@ -297,7 +297,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Estábulo» is mainly a cattle shed, and is used for that in osm_cowshed; a building for horses is a «cavalariça».",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_chemist",
@@ -317,7 +317,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Heard alone, «canteiro» is normally a flower bed.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_insulation",
@@ -337,7 +337,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Reservatório» is normally heard as a tank, and is almost the same as osm_water_tank; an artificial lake is an «albufeira».",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_airfield",
@@ -367,7 +367,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "«Destroços» is any wreckage or rubble, close to osm_debris; the feature is a shipwreck.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_swing_gate",

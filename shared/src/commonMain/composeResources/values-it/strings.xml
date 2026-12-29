@@ -695,7 +695,7 @@ Continua a segnalarci eventuali problemi, per quanto piccoli, tramite «Contatta
     <string name="osm_static_caravan">Caravan statico</string>
     <string name="osm_bollard">Paletto</string>
     <string name="osm_block">Blocco di cemento</string>
-    <string name="osm_waste_disposal">Smaltimento rifiuti</string>
+    <string name="osm_waste_disposal">Cassonetti dei rifiuti</string>
     <string name="osm_photo_booth">Cabina fotografica</string>
     <string name="osm_bbq">Area barbecue</string>
     <string name="osm_shop">Negozio</string>
@@ -1035,7 +1035,7 @@ Continua a segnalarci eventuali problemi, per quanto piccoli, tramite «Contatta
     <string name="osm_parquet_layer">Posatore di parquet</string>
     <string name="osm_gardener">Giardiniere</string>
     <string name="osm_stable">Scuderia</string>
-    <string name="osm_garage">Autorimessa</string>
+    <string name="osm_garage">Garage</string>
     <string name="osm_transportation">Struttura di trasporto</string>
     <string name="osm_house">Abitazione</string>
     <string name="osm_helipad">Elisuperficie</string>
@@ -1054,7 +1054,7 @@ Continua a segnalarci eventuali problemi, per quanto piccoli, tramite «Contatta
     <string name="osm_tailor">Sarto</string>
     <string name="osm_locksmith">Serraturiere</string>
     <string name="osm_industrial">Area industriale</string>
-    <string name="osm_wilderness_hut">Rifugio isolato</string>
+    <string name="osm_wilderness_hut">Bivacco</string>
     <string name="osm_hostel">Ostello</string>
     <string name="osm_caravan_site">Area per caravan e camper</string>
     <string name="osm_weightlifting">Sala pesistica</string>
@@ -1131,12 +1131,12 @@ Continua a segnalarci eventuali problemi, per quanto piccoli, tramite «Contatta
     <string name="osm_waterfall">Cascata</string>
     <string name="osm_boatyard">Cantiere navale</string>
     <string name="osm_theme_park">Parco divertimenti</string>
-    <string name="osm_roundhouse">Rotonda ferroviaria</string>
+    <string name="osm_roundhouse">Rimessa per locomotive</string>
     <string name="osm_generator">Generatore</string>
     <string name="osm_beach">Spiaggia</string>
     <string name="osm_naval_base">Base navale</string>
     <string name="osm_works">Fabbrica</string>
-    <string name="osm_water_works">Impianto idrico</string>
+    <string name="osm_water_works">Impianto di potabilizzazione</string>
     <string name="osm_telescope">Telescopio</string>
     <string name="osm_pier">Molo</string>
     <string name="osm_observatory">Osservatorio</string>
@@ -1213,7 +1213,7 @@ Continua a segnalarci eventuali problemi, per quanto piccoli, tramite «Contatta
     <string name="osm_marketplace">Mercato</string>
     <string name="osm_fire_station">Caserma dei vigili del fuoco</string>
     <string name="osm_ruins">Rovine</string>
-    <string name="osm_weir">Sbarramento</string>
+    <string name="osm_weir">Sbarramento fluviale</string>
     <string name="osm_museum">Museo</string>
     <string name="osm_mall">Centro commerciale</string>
     <string name="osm_volcano">Vulcano</string>
@@ -1236,7 +1236,7 @@ Continua a segnalarci eventuali problemi, per quanto piccoli, tramite «Contatta
     <string name="osm_heliport">Eliporto</string>
     <string name="osm_public_park">Parco pubblico</string>
     <string name="osm_department_store">Grande magazzino</string>
-    <string name="osm_studio">Studio</string>
+    <string name="osm_studio">Studio radiotelevisivo o di registrazione</string>
     <string name="osm_public_building">Edificio pubblico</string>
     <string name="osm_clock">Orologio</string>
     <string name="osm_casino">Casinò</string>
@@ -1328,7 +1328,7 @@ Continua a segnalarci eventuali problemi, per quanto piccoli, tramite «Contatta
     <string name="osm_spikes">Strisce chiodate</string>
     <string name="osm_generic_hazard">Pericolo generico</string>
     <string name="osm_contact_line">Linea elettrica aerea</string>
-    <string name="osm_danger_area">Area pericolosa</string>
+    <string name="osm_danger_area">Zona militare pericolosa</string>
     <string name="osm_chain">Barriera a catena</string>
     <string name="osm_parking_space">Posto auto</string>
     <string name="osm_motorcycle_parking">Parcheggio motocicli</string>
@@ -1550,7 +1550,7 @@ Continua a segnalarci eventuali problemi, per quanto piccoli, tramite «Contatta
     <string name="osm_path">Sentiero</string>
     <string name="osm_raceway">Pista di gara</string>
     <string name="osm_busway">Strada riservata agli autobus</string>
-    <string name="osm_bus_guideway">Percorso guidato per autobus</string>
+    <string name="osm_bus_guideway">Corsia per autobus a guida vincolata</string>
     <string name="osm_ferry">Linea traghetto</string>
     <string name="osm_transit">Linea di tram o metropolitana</string>
     <string name="osm_tunnel">Galleria</string>

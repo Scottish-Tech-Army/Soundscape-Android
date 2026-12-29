@@ -187,7 +187,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Tirai jendela\" is heard as window curtains, so it is confused with the curtain shop \"Toko Gorden\"; blinds are \"kerai\".",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_paddle_tennis",
@@ -207,7 +207,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Toko Dapur\" suggests kitchenware; the everyday Indonesian term for fitted kitchens is \"kitchen set\".",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_doityourself",
@@ -257,7 +257,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Layar\" alone is just as likely to be heard as a screen, so it needs the word for boat.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_free_flying",
@@ -317,7 +317,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Titik air\" is also the ordinary phrase for a drop of water, and doesn't say that containers are filled here.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_horse_stile",

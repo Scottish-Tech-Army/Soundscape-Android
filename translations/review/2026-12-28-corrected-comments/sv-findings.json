@@ -137,7 +137,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Kran' alone is most easily heard as a water tap; 'lyftkran' is unambiguous.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_surveillance",
@@ -207,7 +207,7 @@
     "severity": "medium",
     "category": "terminology",
     "reason": "'Idrottsplats' is a whole sports ground and also the name of osm_recreation_ground; this is a single pitch or court.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_assembly_point",
@@ -217,7 +217,7 @@
     "severity": "medium",
     "category": "terminology",
     "reason": "'Samlingsplats' can be any meeting place; the emergency assembly point is signed 'återsamlingsplats' in Sweden.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_full_height_turnstile",
@@ -277,7 +277,7 @@
     "severity": "medium",
     "category": "terminology",
     "reason": "'Socialt centrum' is a calque that suggests social services and is almost identical by ear to osm_social_facility 'Socialt center'; this is a community space.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_folly",
@@ -287,7 +287,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "The English word 'Folly' means nothing to most Swedish listeners; this is a purely ornamental building.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_transportation",
@@ -297,7 +297,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Transportanläggning' suggests freight and haulage; this is a public transport building.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_farm",
@@ -307,7 +307,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "'Gård' alone also means a courtyard; 'bondgård' is clearly a farm.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_forestry",

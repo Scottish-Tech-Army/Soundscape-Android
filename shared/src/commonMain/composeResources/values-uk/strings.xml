@@ -662,7 +662,7 @@
     <string name="osm_transformer_tower">Трансформаторна вежа</string>
     <string name="osm_generic_object">Загальний об'єкт</string>
     <string name="osm_signal">Залізничний світлофор</string>
-    <string name="osm_rock">Валун</string>
+    <string name="osm_rock">Скеля</string>
     <string name="osm_kiln">Піч для випалу</string>
     <string name="osm_crane">Підіймальний кран</string>
     <string name="osm_rune_stone">Рунічний камінь</string>
@@ -873,7 +873,7 @@
     <string name="osm_scuba_diving">Дайвінг</string>
     <string name="osm_fishing">Риболовля</string>
     <string name="osm_optician">Оптика</string>
-    <string name="osm_confectionery">Кондитерський магазин</string>
+    <string name="osm_confectionery">Магазин солодощів</string>
     <string name="osm_bunker">Бункер</string>
     <string name="osm_sleeping_pods">Спальні капсули</string>
     <string name="osm_motel">Мотель</string>
@@ -1084,8 +1084,8 @@
     <string name="osm_ticket">Квиткова каса</string>
     <string name="osm_stationery">Магазин канцтоварів</string>
     <string name="osm_video_games">Магазин відеоігор</string>
-    <string name="osm_model">Магазин моделей</string>
-    <string name="osm_frame">Магазин рам</string>
+    <string name="osm_model">Магазин масштабних моделей</string>
+    <string name="osm_frame">Багетна майстерня</string>
     <string name="osm_art">Магазин творів мистецтва</string>
     <string name="osm_car_parts">Магазин автозапчастин</string>
     <string name="osm_radiotechnics">Магазин радіотехніки</string>
@@ -1228,7 +1228,7 @@
     <string name="osm_gasometer">Газгольдер</string>
     <string name="osm_water_park">Аквапарк</string>
     <string name="osm_bandstand">Музична альтанка</string>
-    <string name="osm_wreck">Уламки</string>
+    <string name="osm_wreck">Затонуле судно</string>
     <string name="osm_pillory">Стовп ганьби</string>
     <string name="osm_monastery">Монастир</string>
     <string name="osm_locomotive">Локомотив</string>

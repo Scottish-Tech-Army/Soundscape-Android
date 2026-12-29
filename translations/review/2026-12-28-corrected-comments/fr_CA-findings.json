@@ -127,7 +127,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Garage alone is commonly heard as a car repair garage, which the comment rules out.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_studio",
@@ -177,7 +177,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Caserne alone is heard in Quebec as a fire station (osm_fire_station is Caserne de pompiers).",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_range",
@@ -207,7 +207,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Nothing says that this is a closed military area, and it has the same name as osm_dangerous_area.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_airfield",
@@ -227,7 +227,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "In Quebec maternelle is the first year of school; this is for children too young for school.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_brewery",
@@ -247,7 +247,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "In Quebec mercerie traditionally means a menswear shop, so it can be misheard.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_wine",
@@ -257,7 +257,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Cave à vin is a wine cellar rather than a shop.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_music",
@@ -277,7 +277,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Soccer states one kind of football, but the comment says the data doesn't say which.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_surveillance",

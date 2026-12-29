@@ -247,3 +247,15 @@ Words made consistent: «основно меню», «мултимедийни �
 
 **2026-12-29 — two more vague English map names, no speaker involved.** `osm_nuclear_explosion_site` is now "Nuclear Test Site" (a weapon was tested there, it is not an accident) and `osm_apartments` "Apartment Building" (one building, not flats to rent). All `unconfirmed`.
 - `osm_nuclear_explosion_site` «Място на ядрен взрив» → «Ядрен полигон»
+
+**2026-12-29 — the medium findings of the review against the corrected comments, no speaker involved.** Each was judged a second time by AI, and these held up. All `unconfirmed`.
+- `osm_watchmaker` «Часовникарски магазин» → «Часовникарско ателие»
+- `osm_crane` «Кран» → «Подемен кран»
+- `osm_milestone` «Пътен камък» → «Километричен камък»
+- `osm_fire_flapper` «Уред за гасене на пожари» → «Тупалка за гасене на пожари»
+- `osm_confectionery` «Магазин за сладкарски изделия» → «Магазин за захарни изделия»
+- `osm_model` «Магазин за модели» → «Магазин за моделизъм»
+- `osm_sailmaker` «Майстор на платна» → «Майстор на корабни платна»
+- `osm_orienteering` «Ориентиране» → «Спортно ориентиране»
+- `osm_bunker_silo` «Силозен бункер» → «Силажна яма»
+- `osm_studio` «Студио» → «Звукозаписно или телевизионно студио»

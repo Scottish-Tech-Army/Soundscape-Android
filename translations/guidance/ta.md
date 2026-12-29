@@ -188,3 +188,24 @@ Left for a speaker:
 
 **2026-12-29 — two more vague English map names, no speaker involved.** `osm_nuclear_explosion_site` is now "Nuclear Test Site" (a weapon was tested there, it is not an accident) and `osm_apartments` "Apartment Building" (one building, not flats to rent). All `unconfirmed`.
 - `osm_nuclear_explosion_site` «அணுகுண்டு வெடிப்பு தளம்» → «அணுகுண்டு சோதனை தளம்»
+
+**2026-12-29 — the medium findings of the review against the corrected comments, no speaker involved.** Each was judged a second time by AI, and these held up. All `unconfirmed`.
+- `osm_hotel` «ஹோட்டல்» → «தங்கும் விடுதி»
+- `osm_convenience_store` «வசதிக் கடை» → «சிறு மளிகைக் கடை»
+- `osm_water_fountain` «குடிநீர் ஊற்று» → «குடிநீர்க் குழாய்»
+- `osm_pitch_badminton` «பூப்பந்து மைதானம்» → «இறகுப்பந்து மைதானம்»
+- `osm_badminton` «பூப்பந்து» → «இறகுப்பந்து»
+- `osm_pitch_climbing` «மலையேற்றப் பகுதி» → «பாறை ஏறும் பகுதி»
+- `osm_climbing` «மலையேற்றப் பகுதி» → «பாறை ஏறும் பகுதி»
+- `osm_pylon` «மின்கம்பம்» → «உயர்மின் கோபுரம்»
+- `osm_pub` «மதுக்கடை (பப்)» → «பப்»
+- `osm_game_feeding` «வேட்டை விலங்கு உணவளிப்பு» → «வனவிலங்குகளுக்கு உணவளிக்கும் இடம்»
+- `osm_crypt` «நிலவறை» → «நிலத்தடிக் கல்லறை»
+- `osm_10pin` «டென்பின் பந்துவீச்சு» → «டென்பின் பௌலிங்»
+- `osm_bungalow` «பங்களா» → «ஒற்றைத் தள வீடு»
+- `osm_toboggan` «பனிச்சறுக்கு பாதை» → «பனிச்சறுக்கு வண்டிப் பாதை»
+- `osm_ice_skating` «பனிச் சறுக்கு மைதானம்» → «ஐஸ் ஸ்கேட்டிங் மைதானம்»
+- `osm_tiler` «ஓடு பதிப்பவர்» → «டைல்ஸ் பதிப்பவர்»
+- `osm_dormitory` «பொது உறைவிடம்» → «மாணவர் விடுதி»
+- `osm_variety_store` «பல்பொருள் அங்காடி» → «மலிவு விலைப் பொருட்கள் கடை»
+- `osm_model` «மாதிரி பொருட்கள் கடை» → «மினியேச்சர் மாடல் கடை»

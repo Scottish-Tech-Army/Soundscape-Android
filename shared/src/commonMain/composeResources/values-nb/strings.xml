@@ -682,7 +682,7 @@ Fortsett gjerne å rapportere eventuelle problemer, uansett hvor små de er, via
     <string name="osm_firepit">Bålplass</string>
     <string name="osm_stone">Stein</string>
     <string name="osm_surveillance">Overvåkningskamera</string>
-    <string name="osm_monitoring_station">Overvåkningsstasjon</string>
+    <string name="osm_monitoring_station">Målestasjon</string>
     <string name="osm_wayside_shrine">Helligdom ved veien</string>
     <string name="osm_wayside_cross">Kors ved veien</string>
     <string name="osm_tomb">Gravkammer</string>
@@ -1005,7 +1005,7 @@ Fortsett gjerne å rapportere eventuelle problemer, uansett hvor små de er, via
     <string name="osm_electronics">Elektronikkbutikk</string>
     <string name="osm_computer">Databutikk</string>
     <string name="osm_furniture">Møbelbutikk</string>
-    <string name="osm_candles">Lysbutikk</string>
+    <string name="osm_candles">Stearinlysbutikk</string>
     <string name="osm_hardware">Jernvarehandel</string>
     <string name="osm_gas">Gassflaskebutikk</string>
     <string name="osm_energy">Energiutstyrsbutikk</string>

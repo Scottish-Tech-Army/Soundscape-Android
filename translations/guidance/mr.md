@@ -179,3 +179,20 @@ Left for a speaker:
 
 **2026-12-29 — two more vague English map names, no speaker involved.** `osm_nuclear_explosion_site` is now "Nuclear Test Site" (a weapon was tested there, it is not an accident) and `osm_apartments` "Apartment Building" (one building, not flats to rent). All `unconfirmed`.
 - `osm_nuclear_explosion_site` «अणुस्फोट स्थळ» → «अणुचाचणी स्थळ»
+
+**2026-12-29 — the medium findings of the review against the corrected comments, no speaker involved.** Each was judged a second time by AI, and these held up. All `unconfirmed`.
+- `osm_entrance_named_with_destination` «%3$s पासून %1$s चे %2$s» → «%1$s चे %2$s, %3$s च्या बाजूने»
+- `osm_playground` «खेळाचे मैदान» → «मुलांचे खेळाचे मैदान»
+- `osm_fire_flapper` «अग्निशमन फडके» → «आग विझवण्याचा झाडू»
+- `osm_substation` «उपकेंद्र» → «वीज उपकेंद्र»
+- `osm_deli` «डेली दुकान» → «तयार खाद्यपदार्थांचे दुकान»
+- `osm_baby_hatch` «बाल सुरक्षा पेटी» → «नवजात बाळ सुरक्षितपणे सोपवण्याचा पाळणा»
+- `osm_camp_site` «शिबिर स्थळ» → «कॅम्पिंग स्थळ»
+- `osm_model_aerodrome` «मॉडेल विमानतळ» → «मॉडेल विमान उड्डाण मैदान»
+- `osm_pitch_climbing` «गिर्यारोहण क्षेत्र» → «क्लाइंबिंग क्षेत्र»
+- `osm_climbing` «गिर्यारोहण क्षेत्र» → «क्लाइंबिंग क्षेत्र»
+- `osm_apron` «विमान एप्रन» → «विमाने उभी करण्याची जागा»
+- `osm_attraction` «आकर्षण» → «पर्यटन स्थळ»
+- `osm_services` «सेवा क्षेत्र» → «महामार्गावरील सुविधा केंद्र»
+- `osm_ridge` «डोंगररांग» → «डोंगराची धार»
+- `osm_sinkhole` «सिंकहोल» → «जमीन खचून पडलेला खड्डा»

@@ -77,7 +77,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "پانی alone is heard as the substance or water to drink; the feature is a body of water.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_fire_flapper",
@@ -87,7 +87,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Transliterated English that an Urdu listener can't decode.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_access_point",
@@ -117,7 +117,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Antenna tower\" is wrong for masts that carry lights or other equipment; the comment says not only for aerials.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_rune_stone",
@@ -157,7 +157,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "پائلن is not a word Urdu speakers use for a power line tower.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_surveillance",
@@ -177,7 +177,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "نگرانی means watching over or surveillance, so it sounds like a surveillance post; it measures air, weather or water level.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_wayside_shrine",
@@ -187,7 +187,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "مزار is the tomb of a Muslim saint; this is any small roadside shrine, and osm_shrine already uses زیارت گاہ.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_bollard",
@@ -217,7 +217,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "باربی کیو alone is heard as a barbecue restaurant or the food; it is a fixed grill for public use.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_fireplace",
@@ -237,7 +237,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "عطار is also a perfumer, and the name is almost identical by ear to عطر کی دکان (osm_perfumery).",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_deli",
@@ -247,7 +247,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "ڈیلی is heard as English \"daily\" and is easily confused with ڈیری کی دکان (osm_dairy).",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_substation",
@@ -257,7 +257,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Nothing says electricity, so it can be heard as a small station, which the comment rules out.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_wildlife_hide",
@@ -287,7 +287,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Means \"metal buildings\"; it is a metalworking workshop.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_baby_hatch",
@@ -297,7 +297,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Transliterated English that an Urdu listener can't understand.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_retail",
@@ -367,7 +367,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "کھیلوں means sports and آرکیڈ is a shopping arcade, so it is heard as a sports mall.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_rc_car",
@@ -437,7 +437,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "چڑھائی is an uphill slope, so a pedestrian hears \"a place where the ground climbs\"; it is for the sport.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_climbing",
@@ -447,7 +447,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "چڑھائی is an uphill slope, so a pedestrian hears \"a place where the ground climbs\"; it is for the sport.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_diving",
@@ -497,7 +497,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Transliterated, and بنکر is heard as a military bunker, which the comment rules out; it is an open farm store for silage.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_rigger",
@@ -517,7 +517,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "\"Courtyard of aeroplanes\" is not a term anyone uses for where aircraft are parked.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_bed",
@@ -537,7 +537,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "ماڈل alone doesn't say scale models and can be heard as a fashion model.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_forestry",
@@ -587,7 +587,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "جہاز alone is commonly heard as an aeroplane in Urdu.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_wreck",
@@ -637,7 +637,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "سب وے alone is also a pedestrian underpass; naming the station, as osm_subway does, avoids that.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_swing_gate",

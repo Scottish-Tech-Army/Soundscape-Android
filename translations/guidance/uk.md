@@ -324,3 +324,10 @@ Also changed: `callouts_streets_and_junctions_description` (now covers vehicles)
 
 **2026-12-29 — two more vague English map names, no speaker involved.** `osm_nuclear_explosion_site` is now "Nuclear Test Site" (a weapon was tested there, it is not an accident) and `osm_apartments` "Apartment Building" (one building, not flats to rent). All `unconfirmed`.
 - `osm_nuclear_explosion_site` «Місце ядерного вибуху» → «Місце ядерного випробування»
+
+**2026-12-29 — the medium findings of the review against the corrected comments, no speaker involved.** Each was judged a second time by AI, and these held up. All `unconfirmed`.
+- `osm_rock` «Валун» → «Скеля»
+- `osm_confectionery` «Кондитерський магазин» → «Магазин солодощів»
+- `osm_frame` «Магазин рам» → «Багетна майстерня»
+- `osm_model` «Магазин моделей» → «Магазин масштабних моделей»
+- `osm_wreck` «Уламки» → «Затонуле судно»

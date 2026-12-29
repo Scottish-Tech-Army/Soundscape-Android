@@ -71,7 +71,7 @@
     <string name="osm_houseboat">منزل عائم</string>
     <string name="osm_book_store">متجر كتب</string>
     <string name="osm_generic_place">مكان</string>
-    <string name="osm_hunting_stand">منصة صيد</string>
+    <string name="osm_hunting_stand">منصة صيد بري</string>
     <string name="osm_game_feeding">نقطة تغذية الحيوانات البرية</string>
     <string name="osm_crypt">سرداب</string>
     <string name="osm_animal_shelter">ملجأ حيوانات</string>
@@ -321,7 +321,7 @@
     <string name="osm_photo">متجر تصوير</string>
     <string name="osm_craft">متجر مستلزمات الحرف اليدوية</string>
     <string name="osm_motorcycle">متجر دراجات نارية</string>
-    <string name="osm_hunting">متجر معدات صيد</string>
+    <string name="osm_hunting">متجر معدات الصيد البري</string>
     <string name="osm_window_blind">متجر ستائر النوافذ</string>
     <string name="osm_curtain">متجر ستائر</string>
     <string name="osm_antiques">متجر تحف</string>
@@ -473,7 +473,7 @@
     <string name="osm_paddle_tennis">تنس البادل</string>
     <string name="osm_hockey">الهوكي</string>
     <string name="osm_fencing">المبارزة</string>
-    <string name="osm_bowls">البولز</string>
+    <string name="osm_bowls">البولينج على العشب</string>
     <string name="osm_badminton">الريشة الطائرة</string>
     <string name="osm_archery">الرماية بالقوس</string>
     <string name="osm_american_football">كرة القدم الأمريكية</string>
@@ -810,7 +810,7 @@
     <string name="directions_transit_stop_near_poi">%1$s بالقرب من %2$s</string>
     <string name="directions_transit_stop_street_locality">%1$s، %2$s</string>
     <string name="osm_bandstand">منصة موسيقية</string>
-    <string name="osm_wreck">حطام</string>
+    <string name="osm_wreck">حطام سفينة</string>
     <string name="osm_pillory">خشبة العقاب</string>
     <string name="osm_monastery">دير</string>
     <string name="osm_locomotive">قاطرة</string>
@@ -831,7 +831,7 @@
     <string name="osm_stadium">استاد</string>
     <string name="osm_dam">سد</string>
     <string name="osm_dock">رصيف ميناء</string>
-    <string name="osm_geyser">غيزر</string>
+    <string name="osm_geyser">نبع ساخن فوّار</string>
     <string name="osm_bay">خليج</string>
     <string name="osm_barracks">ثكنة عسكرية</string>
     <string name="osm_windmill">طاحونة هواء</string>

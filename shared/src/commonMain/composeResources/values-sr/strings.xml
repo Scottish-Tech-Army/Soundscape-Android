@@ -3,7 +3,7 @@
     <string name="osm_generic_object">Општи објекат</string>
     <string name="osm_signal">Железнички сигнал</string>
     <string name="osm_rock">Стена</string>
-    <string name="osm_kiln">Пећ за печење</string>
+    <string name="osm_kiln">Пећ за циглу или креч</string>
     <string name="osm_crane">Кран</string>
     <string name="osm_rune_stone">Рунски камен</string>
     <string name="osm_milestone">Миљоказ</string>
@@ -241,12 +241,12 @@
     <string name="osm_pet_grooming">Салон за кућне љубимце</string>
     <string name="osm_vehicle_inspection">Станица техничког прегледа</string>
     <string name="osm_reception_desk">Рецепција</string>
-    <string name="osm_love_hotel">Лав хотел</string>
+    <string name="osm_love_hotel">Љубавни хотел</string>
     <string name="osm_appliance">Продавница кућних апарата</string>
     <string name="osm_repair">Сервис за поправке</string>
     <string name="osm_sewing">Продавница прибора за шивење</string>
     <string name="osm_post_depot">Поштански дистрибутивни центар</string>
-    <string name="osm_payment_centre">Платно место</string>
+    <string name="osm_payment_centre">Место за плаћање рачуна</string>
     <string name="osm_karaoke_box">Караоке</string>
     <string name="osm_party">Продавница опреме за журке</string>
     <string name="osm_motorcycle_repair">Сервис мотоцикала</string>
@@ -878,7 +878,7 @@
     <string name="osm_shoes">Продавница обуће</string>
     <string name="osm_leather">Продавница кожне галантерије</string>
     <string name="osm_general">Мешовита продавница</string>
-    <string name="osm_seafood">Продавница морских плодова</string>
+    <string name="osm_seafood">Рибарница</string>
     <string name="osm_organic">Продавница органске хране</string>
     <string name="osm_greengrocer">Продавница воћа и поврћа</string>
     <string name="osm_chocolate">Продавница чоколаде</string>
@@ -920,7 +920,7 @@
     <string name="osm_beach">Плажа</string>
     <string name="osm_naval_base">Морнаричка база</string>
     <string name="osm_works">Фабрика</string>
-    <string name="osm_water_works">Водопривредно постројење</string>
+    <string name="osm_water_works">Постројење за припрему пијаће воде</string>
     <string name="osm_telescope">Телескоп</string>
     <string name="osm_pier">Пристан</string>
     <string name="osm_observatory">Звездарница</string>
@@ -1043,7 +1043,7 @@
     <string name="osm_nature_reserve">Природни резерват</string>
     <string name="osm_marina">Марина</string>
     <string name="osm_ice_rink">Клизалиште</string>
-    <string name="osm_manor">Властелинско имање</string>
+    <string name="osm_manor">Властелинска кућа</string>
     <string name="osm_city_gate">Градска капија</string>
     <string name="osm_castle">Дворац</string>
     <string name="osm_aircraft">Авион</string>
@@ -1470,7 +1470,7 @@
     <string name="osm_pitch_cricket">Терен за крикет</string>
     <string name="osm_pitch_rugby">Рагби терен</string>
     <string name="osm_pitch_field_hockey">Терен за хокеј на трави</string>
-    <string name="osm_pitch_golf">Грин за патовање</string>
+    <string name="osm_pitch_golf">Вежбалиште за голф</string>
     <string name="osm_pitch_bowls">Терен за боулс</string>
     <string name="osm_pitch_tennis">Тениски терен</string>
     <string name="osm_pitch_basketball">Кошаркашки терен</string>
@@ -1528,7 +1528,7 @@
     <string name="osm_motorway">Аутопут</string>
     <string name="osm_trunk">Магистрални пут</string>
     <string name="osm_path">Стаза</string>
-    <string name="osm_raceway">Стаза за трке</string>
+    <string name="osm_raceway">Стаза за ауто-мото трке</string>
     <string name="osm_busway">Пут само за аутобусе</string>
     <string name="osm_bus_guideway">Вођена аутобуска трака</string>
     <string name="osm_ferry">Трајектна линија</string>
@@ -1541,7 +1541,7 @@
     <string name="osm_office">Канцеларија</string>
     <string name="osm_school">Школа</string>
     <string name="osm_entrance">Улаз</string>
-    <string name="osm_assembly_point">Место за окупљање</string>
+    <string name="osm_assembly_point">Зборно место</string>
     <string name="osm_cycle_barrier">Баријера за бицикле</string>
     <string name="osm_turnstile">Турникет</string>
     <string name="osm_cattle_grid">Решетка за стоку</string>
@@ -1590,7 +1590,7 @@
     <string name="osm_silo">Силос</string>
     <string name="osm_mast">Стуб</string>
     <string name="osm_bird_hide">Заклон за посматрање птица</string>
-    <string name="osm_transformer_tower">Трансформаторски стуб</string>
+    <string name="osm_transformer_tower">Торањска трафостаница</string>
     <string name="callouts_audio_beacon_distance">Бакен је тренутно удаљен %1$s</string>
     <string name="directions_street_settlement">%1$s, %2$s</string>
     <string name="confect_name_next_to">%1$s поред %2$s</string>

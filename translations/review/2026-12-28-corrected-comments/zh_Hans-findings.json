@@ -147,7 +147,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "The current text is the standard term for a bus lane on an ordinary road, which the comment rules out.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_playground",
@@ -157,7 +157,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "The current text alone often means an amusement park with rides; this is a children's play area.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_information_point",
@@ -167,7 +167,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "This is a staffed or dedicated information desk, but it has the same vague name as osm_information.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_mast",
@@ -187,7 +187,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "A single syllable with many homophones is hard to recognise when heard alone.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_kiln",
@@ -197,7 +197,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "A single syllable with many homophones is hard to recognise when heard alone.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_weir",
@@ -207,7 +207,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "A single uncommon syllable with many homophones is hard to recognise when heard alone.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_waste_disposal",
@@ -217,7 +217,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "The current text suggests a waste treatment plant; this is a place with large bins for household rubbish.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_fireplace",
@@ -237,7 +237,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "This is a workshop that makes and repairs watches, but it has the same name as the watch shop (osm_watches).",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_handicraft",
@@ -257,7 +257,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "The current text is commonly heard as a bubble tea or freshly made drinks outlet; this store sells bottled drinks.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_pasta",
@@ -267,7 +267,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "The current text is commonly heard as a pasta restaurant; this is a food shop that sells pasta.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_apartment",
@@ -287,7 +287,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "The current text names the sled; this is a slope or track for sledging.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_bobsleigh",
@@ -297,7 +297,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "The current text names the sled or the sport; this is a bobsleigh track.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_hockey",
@@ -307,7 +307,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "The current text means only field hockey; the data doesn't say whether it is field or ice hockey.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_free_flying",
@@ -327,7 +327,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "The current text means a furniture decorator; an upholsterer re-covers sofas and chairs.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_energy",
@@ -347,7 +347,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "In mainland China the current word for electric vehicle is mostly heard as an electric bike or scooter; this is for cars.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_gambling",
@@ -357,7 +357,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "Same name as Casino, and the comment says this isn't a casino.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_forestry",
@@ -377,7 +377,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "The current text means a commemorative site; this is a structure, often a small one such as a plaque or statue.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_studio",
@@ -387,7 +387,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "The current text is heard as an artist's or design workspace; this is a radio, television or recording studio.",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_sally_port",
@@ -457,7 +457,7 @@
     "severity": "medium",
     "category": "meaning",
     "reason": "The current text means an indoor sports arena; this is a changing-room building beside a sports ground (rarely heard).",
-    "status": "open"
+    "status": "changed"
   },
   {
     "context": "osm_cycle_barrier",

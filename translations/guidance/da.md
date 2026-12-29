@@ -192,3 +192,13 @@ Left for a speaker: `sleep_wake_up_now` «Aktivér nu» (Microsoft's, "activate 
 **2026-12-29 — two more vague English map names, no speaker involved.** `osm_nuclear_explosion_site` is now "Nuclear Test Site" (a weapon was tested there, it is not an accident) and `osm_apartments` "Apartment Building" (one building, not flats to rent). All `unconfirmed`.
 - `osm_nuclear_explosion_site` «Sted for nuklear eksplosion» → «Sted for atomprøvesprængning»
 - `osm_apartments` «Lejligheder» → «Etageejendom»
+
+**2026-12-29 — the medium findings of the review against the corrected comments, no speaker involved.** Each was judged a second time by AI, and these held up. All `unconfirmed`.
+- `osm_stone` «Bautasten» → «Kampesten»
+- `osm_monitoring_station` «Overvågningsstation» → «Målestation»
+- `osm_bbq` «Grill» → «Grillplads»
+- `osm_baby_hatch` «Babyklap» → «Babyluge»
+- `osm_public_bath` «Badehus» → «Offentligt badehus»
+- `osm_folly` «Folly» → «Prydbygning»
+- `osm_candles` «Lysbutik» → «Stearinlysbutik»
+- `osm_pillory` «Skamstol» → «Gabestok»
