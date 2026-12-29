@@ -6,6 +6,7 @@ import android.media.AudioFormat
 import android.os.Build
 import android.os.Bundle
 import android.os.ParcelFileDescriptor
+import android.os.SystemClock
 import android.speech.tts.TextToSpeech
 import android.speech.tts.UtteranceProgressListener
 import android.speech.tts.Voice
@@ -50,6 +51,7 @@ class TtsEngine(
     // True while the last call queued on binderExecutor is a stop(), so that callouts repeatedly
     // clearing the queue while the service is wedged don't pile up redundant stops behind it
     private var lastQueuedIsStop = false
+    private val speechRequester = SpeechRequester(SystemClock::elapsedRealtime, Thread::sleep)
 
     fun getCurrentLabelAndName(): String? {
         return engineLabelAndName
@@ -471,22 +473,7 @@ class TtsEngine(
             } else {
                 lastQueuedIsStop = false
                 binderExecutor.execute {
-                    // Skip it if a stop() has already closed its socket while it was queued. The
-                    // service is handed a duplicate, because a stop() can still close the socket
-                    // at any point from here on and passing a closed one to the service throws.
-                    val socket = synchronized(ttsSockets) {
-                        try {
-                            if (ttsSockets.containsKey(utteranceId)) ttsSocket.dup() else null
-                        } catch (e: IOException) {
-                            logger.e { "Couldn't duplicate socket for $utteranceId: $e" }
-                            null
-                        }
-                    }
-                    socket?.use { textToSpeech.synthesizeToFile(text, params, it, utteranceId) }
-                    // The service has its own copy now, and closes that at the end of the speech.
-                    // Close ours, so that the native source sees the socket close and knows that
-                    // it has all of the speech, rather than having to guess from a pause.
-                    synchronized(ttsSockets) { ttsSocket.close() }
+                    requestSpeech(text, params, utteranceId, ttsSocket)
                 }
                 true
             }
@@ -495,6 +482,49 @@ class TtsEngine(
         // the native source's wait for audio, as it does in stop().
         if (!queued) clearOutUtteranceSockets(utteranceId)
         return ttsHandle
+    }
+
+    /** Has the TTS service speak into [ttsSocket]. Only called on [binderExecutor]. */
+    private fun requestSpeech(
+        text: String,
+        params: Bundle,
+        utteranceId: String,
+        ttsSocket: ParcelFileDescriptor
+    ) {
+        var attempts = 0
+        val result = speechRequester.request {
+            // Skip it if a stop() has already closed its socket while it was queued. The service is
+            // handed a duplicate, because a stop() can still close the socket at any point from
+            // here on and passing a closed one to the service throws.
+            val socket = synchronized(ttsSockets) {
+                try {
+                    if (ttsSockets.containsKey(utteranceId)) ttsSocket.dup() else null
+                } catch (e: IOException) {
+                    logger.e { "Couldn't duplicate socket for $utteranceId: $e" }
+                    null
+                }
+            }
+            attempts++
+            socket?.use {
+                textToSpeech.synthesizeToFile(text, params, it, utteranceId) ==
+                    TextToSpeech.SUCCESS
+            }
+        }
+        if (result == SpeechRequester.Result.REFUSED) {
+            logger.w { "Speech dropped: the TTS service refused $utteranceId ($attempts attempts)" }
+            // The audio engine is still waiting for this to begin. With its socket closed, saying
+            // that it has makes it end straight away, and the audio queued after it can play.
+            clearOutUtteranceSockets(utteranceId)
+            audioEngine.textToSpeechAudioConfigCallback(utteranceId, 24000, 1, 1)
+            return
+        }
+        if (result == SpeechRequester.Result.ACCEPTED && attempts > 1) {
+            logger.w { "The TTS service accepted $utteranceId after $attempts attempts" }
+        }
+        // The service has its own copy now, and closes that at the end of the speech. Close ours,
+        // so that the native source sees the socket close and knows that it has all of the speech,
+        // rather than having to guess from a pause.
+        synchronized(ttsSockets) { ttsSocket.close() }
     }
 
     companion object {
