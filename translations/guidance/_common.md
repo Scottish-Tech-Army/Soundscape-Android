@@ -219,6 +219,11 @@ before translations start using it. If you rename a way type or a linking word i
 el, mr, pa or en_GB, `GrammarMarkerStringsTest` fails until the word lists in the code match. Anything shared rather than shown or
 spoken (the share-location message) is left as written.
 
+Names are protected while markers are resolved, because a real one can contain
+`{`, `}` or `|` («Craobh {Kroov}»). `LocalizedStrings` does that itself. Code
+that calls `resolveGrammarMarkers(stringResource(…))` must pass each name
+through `protectName()`.
+
 ## C10 — `confect_name_to` means "a path that leads to", not "from … to"
 
 `confect_name_to` («%1$s to %2$s») and `confect_name_to_via` put a **way

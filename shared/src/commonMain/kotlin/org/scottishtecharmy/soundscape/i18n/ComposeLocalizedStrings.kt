@@ -251,9 +251,10 @@ private val singularFractionLanguages = setOf("bn", "fa", "fr", "hi", "mr", "pt"
 class ComposeLocalizedStrings : LocalizedStrings {
     override fun get(key: StringKey, vararg args: Any?): String =
         runBlocking {
+            val names = protectNames(args)
             resolveGrammarMarkersWithTowns(
-                getString(resId(key), *args.map { it ?: "" }.toTypedArray()),
-                towns = args.filterIsInstance<TownName>()
+                getString(resId(key), *names),
+                towns = names.filterIsInstance<TownName>()
             )
         }
 
@@ -263,7 +264,7 @@ class ComposeLocalizedStrings : LocalizedStrings {
     override fun getPlural(key: PluralKey, quantity: Int, vararg args: Any?): String =
         runBlocking {
             resolveGrammarMarkers(
-                getPluralString(pluralResId(key), quantity, *args.map { it ?: "" }.toTypedArray())
+                getPluralString(pluralResId(key), quantity, *protectNames(args))
             )
         }
 

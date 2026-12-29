@@ -3,6 +3,7 @@ package org.scottishtecharmy.soundscape
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
 import org.junit.Test
+import org.scottishtecharmy.soundscape.i18n.protectName
 import org.scottishtecharmy.soundscape.i18n.resolveGrammarMarkers
 import java.io.File
 import javax.xml.parsers.DocumentBuilderFactory
@@ -181,6 +182,26 @@ class GrammarMarkerStringsTest {
                 if (!template.contains(Regex("\\{((fr|es|it|pt|ca|sv|da|nb|nl|el|ta|mr|pa|en|en-over):|(sl|sr)-|kuni |[Tt]eel |[Tt]änaval |[Tt]iellä |[Kk]adulla )"))) continue
                 val spoken = resolveGrammarMarkers(fill(template, "Aa", "Bb", "Cc", "Dd"))
                 assertEquals("$language $key: $spoken", false, spoken.contains('{') || spoken.contains('}'))
+            }
+        }
+    }
+
+    @Test
+    fun namesWithMarkerCharactersDoNotLeaveAMarker() {
+        val names = listOf("Craobh {Kroov}", "BMW | Kymco", "}", "{")
+        val folders = File("../shared/src/commonMain/composeResources").listFiles { file ->
+            file.name.startsWith("values-") && File(file, "strings.xml").exists()
+        }!!
+        assertTrue(folders.size > 40)
+        for (folder in folders) {
+            for ((key, template) in strings(folder.name.removePrefix("values-"))) {
+                if (!template.contains('{') || !template.contains("\$s")) continue
+                for (name in names) {
+                    val protected = protectName(name)
+                    val spoken = resolveGrammarMarkers(fill(template, protected, protected, protected, protected))
+                    val rest = spoken.replace(name, "")
+                    assertEquals("${folder.name} $key: $spoken", false, rest.contains(Regex("[{}|\uE000-\uE002]")))
+                }
             }
         }
     }

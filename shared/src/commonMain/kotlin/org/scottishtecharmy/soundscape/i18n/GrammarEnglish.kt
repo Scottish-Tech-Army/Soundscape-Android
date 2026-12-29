@@ -22,14 +22,35 @@ private val englishWays = listOf("Road", "Path", "Track", "Steps", "Motorway", "
 /** The words that the confect_name_* templates put after a way */
 private val englishConnectors = setOf("to", "via", "that", "next")
 
-private val englishRoadNumber = Regex("^[A-Z]{1,3}(?:[- ]?\\d{1,4}[A-Za-z]{0,2})(?:\\([A-Z]\\))?(?=$|,| [(a-z])")
+// Only the letters that road and cycle route numbers use, and only the words that can follow one:
+// «A90 towards Forfar», but not the businesses «DJ55», «AB2T» and «G1 dental».
+private val englishRoadNumber = Regex(
+    "^(?:[A-FIK-NPR-V]|AP|BR|EN|IC|IP|NCN|RCN|SP|SS)[- ]?[1-9]\\d{0,3}[a-zM]?(?:\\([A-Z]\\))?" +
+        "(?=$|,| \\(| (?:to|towards|via|that joins|next to|(?:north|south|east|west)[a-z]*)(?: |$))"
+)
 
 // Names that take the article wherever they are. Not "Way", "Bridge" or "River", which are as often
 // part of a street name.
 private val englishDefinite = Regex(
     "^(?:.+ (?:Line|Railway|Chord|Tramway|Canal|Towpath|Tunnel|Bypass|Motorway))(?=$|,| (?:to|via|that joins|next to) )")
 
-private val englishWaterway = Regex("^(?:River .+|.+ (?:River|Water|Burn|Brook|Beck|Stream|Navigation|Cut|Drain|Dyke))$")
+private val englishWaterway = Regex("^.+ (?:River|Water|Burn|Brook|Beck|Stream|Navigation|Cut|Drain|Dyke)$")
+
+/** «River Clyde», but not the streets «River Street» and «River Leven Drive» */
+private fun isEnglishWaterway(name: String): Boolean =
+    englishWaterway.matches(name) || (name.startsWith("River ") && !hasEnglishStreetWord(name))
+
+private val englishStreetWords = setOf("Road", "Street", "Lane", "Drive", "Crescent", "Terrace", "Gardens",
+    "Grove", "Mews", "Loan")
+// These can also be something else, unless they come last
+private val englishLastStreetWords = setOf("Avenue", "Place", "Court", "Square", "Way", "Close", "View", "Walk",
+    "Path", "Row", "Hill", "Bridge")
+
+/** Whether a word after the first shows that [name] is an English street's */
+internal fun hasEnglishStreetWord(name: String): Boolean {
+    val words = name.split(' ').drop(1).map { it.trimEnd(',') }
+    return words.any { it in englishStreetWords } || words.lastOrNull() in englishLastStreetWords
+}
 
 internal fun resolveEnglishArticles(text: String): String {
     if ('{' !in text) return text
@@ -48,7 +69,7 @@ internal fun resolveEnglishArticles(text: String): String {
                 else -> "a "
             } + way.lowercase() + rest
         }
-        val definite = (kind == "en-over" && englishWaterway.matches(name)) || englishRoadNumber.containsMatchIn(name) ||
+        val definite = (kind == "en-over" && isEnglishWaterway(name)) || englishRoadNumber.containsMatchIn(name) ||
             englishDefinite.containsMatchIn(name)
         if (definite) "the $name" else name
     }
