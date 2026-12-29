@@ -243,3 +243,5 @@ Left for a speaker: `osm_cycle_barrier` «Versmalde doorgang fietspad» is Micro
 Left for a speaker, or for code:
 - `directions_along_traveling_*` «U rijdt naar het noorden langs %1$s» is Microsoft's wording, but was heard as driving beside the road. «op» or «over»?
 - `osm_path` and `osm_road` after «Op»: «Op Pad» and «Op Weg» were heard as the idioms "out and about" and "on my way". Needs code («een pad») or another word.
+
+**2026-12-29 — articles before roads are chosen in code (C18), no speaker involved.** An unnamed way takes its article: «Op een weg tussen…», «Op een pad…».

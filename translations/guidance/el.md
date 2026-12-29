@@ -205,3 +205,5 @@ Left for a speaker: `osm_dock` «Δεξαμενή» is also a tank («Προβλ
 
 Left for a speaker, or for code:
 - Not a wording fault: «Στην Μονοπάτι» and «Στην Δρόμος» have the wrong gender when the way has no name. It needs a marker in code (C18).
+
+**2026-12-29 — articles before roads are chosen in code (C18), no speaker involved.** The article agrees with the road word: «Στον δρόμο που…», «Στο μονοπάτι προς…», «Στο τραμ». This closes the «Στην Μονοπάτι» point above.

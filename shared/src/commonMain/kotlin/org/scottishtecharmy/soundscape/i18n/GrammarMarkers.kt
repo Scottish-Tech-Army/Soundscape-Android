@@ -3,8 +3,8 @@ package org.scottishtecharmy.soundscape.i18n
 /**
  * Resolves the "either form" markers that translators write when a word's form depends on the
  * text a placeholder is replaced with, e.g. Hungarian «a(z) %1$s», Korean «%1$s을(를)»,
- * Turkish «%1$s'{DA}», Finnish «{Tiellä %1$s}», Estonian «{Tänaval %1$s}», or the Romance
- * «le long {fr:de %1$s}».
+ * Turkish «%1$s'{DA}», Finnish «{Tiellä %1$s}», Estonian «{Tänaval %1$s}», the Romance
+ * «le long {fr:de %1$s}», the Germanic «{sv:På %1$s}» or the Greek «{el:Στην %1$s}».
  *
  * A translation can't pick the right form because it doesn't know the street or place name that
  * will be filled in, so it writes both. On screen that's merely awkward, but a screen reader
@@ -17,7 +17,8 @@ package org.scottishtecharmy.soundscape.i18n
 fun resolveGrammarMarkers(text: String): String {
     if ('(' !in text && '{' !in text) return text
     val hungarian = resolveHungarianArticles(resolveHungarianTerminative(resolveHungarianRoadCase(text)))
-    val finnic = resolveEstonianRoadCase(resolveFinnishRoadCase(resolveRomanceArticles(hungarian)))
+    val articles = resolveGreekArticles(resolveGermanicArticles(resolveRomanceArticles(hungarian)))
+    val finnic = resolveEstonianRoadCase(resolveFinnishRoadCase(articles))
     return resolveTurkishSuffixes(resolveKoreanParticles(finnic))
 }
 
@@ -551,7 +552,7 @@ private fun estonianAdessive(name: String): String? {
 }
 
 // ---------------------------------------------------------------------------------------------
-// French, Spanish, Italian, Portuguese: articles and contractions around a map name.
+// French, Spanish, Italian, Portuguese, Catalan: articles and contractions around a map name.
 // ---------------------------------------------------------------------------------------------
 
 // A template can't know the map name it will get, so it can't pick the article or contract it
@@ -560,7 +561,7 @@ private fun estonianAdessive(name: String): String? {
 // «entre» exist in several of them: «le long {fr:de %1$s}», «{es:por %1$s}», «{it:a %1$s}»,
 // «{pt:na %1$s}». Only a placeholder that holds a place or street name is wrapped, never a
 // distance or a count.
-private val romanceMarker = Regex("\\{(fr|es|it|pt):(\\S+) ([^{}]+)\\}")
+private val romanceMarker = Regex("\\{(fr|es|it|pt|ca):(\\S+) ([^{}]+)\\}")
 
 internal fun resolveRomanceArticles(text: String): String {
     if ('{' !in text) return text
@@ -570,6 +571,7 @@ internal fun resolveRomanceArticles(text: String): String {
             "fr" -> frenchPhrase(preposition, name)
             "es" -> spanishPhrase(preposition, name)
             "it" -> italianPhrase(preposition, name)
+            "ca" -> catalanPhrase(preposition, name)
             else -> portuguesePhrase(preposition, name)
         }
     }
@@ -590,6 +592,14 @@ private fun MutableMap<String, NounType>.words(type: NounType, vararg words: Str
 
 private fun capitaliseLike(model: String, text: String) =
     if (model[0].isUpperCase()) text.replaceFirstChar { it.uppercaseChar() } else text
+
+// A road known only by its number: «M80», «A-7», «BR-101», «EN 10», «N-II», on its own, with its name
+// in brackets («B762 (Barrhead Road)») or described further («M80 sin salida»). A longer name that
+// merely starts like one («M6 Boutique») is not a road number.
+private val roadNumber = Regex("^([A-Z]{1,3})(?:[- ]?\\d{1,4}[A-Za-z]{0,2}|-[IVX]{1,5})(?=$|[,;]| [(a-z])")
+
+/** The letters of the road number that [name] opens with («AP» for «AP-7»), or null if it doesn't. */
+private fun roadNumberLetters(name: String): String? = roadNumber.find(name)?.groupValues?.get(1)
 
 // --- French ------------------------------------------------------------------------------------
 
@@ -642,6 +652,10 @@ private fun frenchPhrase(preposition: String, name: String): String {
             else -> "la "
         }
         return withArticle(article) + (if (type.lowercase) first.lowercase() else first) + rest
+    }
+    // «la M80», «la N7», but «l’A7» and «l’E40», for (auto)route
+    roadNumberLetters(name)?.let { letters ->
+        return withArticle(if (letters[0] in FRENCH_VOWELS) "l’" else "la ") + name
     }
     // A name that brings its own «Le» / «Les» contracts it («du Bon Marché», «aux Halles»); with
     // any other preposition the article stays as the name writes it («vers Le Havre»).
@@ -699,6 +713,8 @@ private fun spanishPhrase(preposition: String, name: String): String {
         val word = if (type.lowercase && !first.endsWith('.')) first.lowercase() else first
         return withArticle(article) + word + rest
     }
+    // «la A-7», «la M-30», for autovía or carretera
+    if (roadNumberLetters(name) != null) return withArticle("la ") + name
     // An ordinal such as «2a Calle Poniente» takes the article of the word it numbers.
     if (spanishFeminineOrdinal.matches(first)) return withArticle("la ") + name
     if (spanishMasculineOrdinal.matches(first)) return withArticle("el ") + name
@@ -713,7 +729,8 @@ private fun spanishPhrase(preposition: String, name: String): String {
 
 // Italian leaves the article out before via, piazza and corso («su via Roma»), so nothing is
 // added there. What it can't do in a template is fuse a preposition with a name's own article:
-// «a La Scala» is «alla Scala», «di Il Vittoriano» is «del Vittoriano».
+// «a La Scala» is «alla Scala», «di Il Vittoriano» is «del Vittoriano». A road number is the
+// exception, and does take the article: «sulla SS1», «lungo l’A1».
 private val italianArticulated = mapOf(
     "a" to listOf("al", "allo", "alla", "all’", "ai", "agli", "alle"),
     "di" to listOf("del", "dello", "della", "dell’", "dei", "degli", "delle"),
@@ -724,6 +741,12 @@ private val italianArticulated = mapOf(
 private val italianArticles = listOf("Il", "Lo", "La", "L’", "I", "Gli", "Le")
 
 private fun italianPhrase(preposition: String, name: String): String {
+    roadNumberLetters(name)?.let { letters ->
+        val elides = letters[0] in "AEIOU"
+        val fused = italianArticulated[preposition.lowercase()]?.get(if (elides) 3 else 2)
+        val opening = if (fused != null) capitaliseLike(preposition, fused) else "$preposition ${if (elides) "l’" else "la"}"
+        return opening + (if (elides) "" else " ") + name
+    }
     val forms = italianArticulated[preposition.lowercase()] ?: return "$preposition $name"
     val normalised = name.replace("L'", "L’")
     if (normalised.startsWith("L’") && normalised.length > 2) {
@@ -803,8 +826,225 @@ private fun portuguesePhrase(preposition: String, name: String): String {
     portugueseTypes[first.lowercase()]?.let { type ->
         return phrase((if (type.gender == Gender.M) 0 else 1) + (if (type.plural) 2 else 0), name)
     }
+    // Road numbers are feminine («na A1», «da BR-101») except the itinerários («no IC19», «no IP3»)
+    roadNumberLetters(name)?.let { return phrase(if (it == "IC" || it == "IP") 0 else 1, name) }
     // A name's own article («O Mosteiro», «A Brasileira») fuses the same way.
     val ownArticle = listOf("O", "A", "Os", "As").indexOf(first)
     if (ownArticle >= 0 && rest.isNotEmpty()) return phrase(ownArticle, rest.trimStart())
     return "$preposition $name"
+}
+
+// --- Catalan -----------------------------------------------------------------------------------
+
+// Catalan contracts «el» and «els» with a, de and per («al carrer Major», «pel passeig de Gràcia»),
+// and elides el, la and de before a vowel («l'avinguda Diagonal», «d'Olot»). Road words and the
+// app's own words go lowercase after the article; place words keep the name's capital.
+private val catalanTypes: Map<String, NounType> = buildMap {
+    words(NounType(Gender.M, lowercase = true), "carrer", "passeig", "passatge", "camí", "carreró",
+        "pont", "túnel", "sender", "moll", "torrent", "viaducte", "circuit", "ferrocarril", "pas",
+        "contenidor", "carril", "c/", "pg.", "ptge.")
+    words(NounType(Gender.F, lowercase = true), "plaça", "ronda", "rambla", "travessera", "travessia",
+        "via", "carretera", "baixada", "pujada", "rotonda", "pista", "placeta", "riera", "vorera",
+        "ruta", "bústia", "zona", "pl.", "ctra.")
+    words(NounType(Gender.F, elides = true, lowercase = true), "avinguda", "autopista", "autovia",
+        "entrada", "andana", "av.", "avda.")
+    words(NounType(Gender.M, elides = true, lowercase = true), "aparcament")
+    words(NounType(Gender.F, lowercase = true, plural = true), "escales")
+    words(NounType(Gender.F), "biblioteca", "universitat", "farmàcia", "parada", "piscina",
+        "parròquia", "platja", "casa", "torre")
+    words(NounType(Gender.F, elides = true), "estació", "escola", "església", "ermita")
+    words(NounType(Gender.M), "parc", "mercat", "museu", "teatre", "restaurant", "centre", "jardí",
+        "cementiri", "poliesportiu", "banc", "castell", "monestir", "camp", "palau", "col·legi")
+    words(NounType(Gender.M, elides = true), "hospital", "hotel", "institut", "ajuntament", "estadi",
+        "aeroport")
+    words(NounType(Gender.M, plural = true), "jardins")
+}
+
+private const val CATALAN_VOWELS = "aeiouàèéíïòóúüAEIOUÀÈÉÍÏÒÓÚÜ"
+
+// Letters whose Catalan names start with a vowel sound (efa, hac, ela, ema, ena, erra, essa), which
+// is how a road number is read: «l'N-340», «l'M80», but «la C-32».
+private const val CATALAN_VOWEL_LETTER_NAMES = "AEFHILMNORS"
+
+private fun catalanPhrase(preposition: String, name: String): String {
+    val first = name.substringBefore(' ')
+    val rest = name.substring(first.length)
+    val lower = preposition.lowercase()
+
+    // «a» + el = al, «de» + el = del, «per» + el = pel, and the same with els
+    fun withArticle(article: String): String {
+        val stem = when (lower) {
+            "a" -> "a"
+            "de" -> "de"
+            "per" -> "pe"
+            else -> null
+        }
+        return if (stem != null && (article == "el " || article == "els ")) {
+            capitaliseLike(preposition, stem + article.drop(1))
+        } else {
+            "$preposition $article"
+        }
+    }
+
+    catalanTypes[first.lowercase()]?.let { type ->
+        val article = when {
+            type.elides -> "l'"
+            type.gender == Gender.M -> if (type.plural) "els " else "el "
+            else -> if (type.plural) "les " else "la "
+        }
+        return withArticle(article) + (if (type.lowercase) first.lowercase() else first) + rest
+    }
+    roadNumberLetters(name)?.let { letters ->
+        return withArticle(if (letters[0] in CATALAN_VOWEL_LETTER_NAMES) "l'" else "la ") + name
+    }
+    // A name's own article is written small in a sentence: «al Prat», «de la Garriga», «a l'Hospitalet»
+    if (first in listOf("El", "Els", "La", "Les") && rest.isNotEmpty()) {
+        return withArticle(first.lowercase() + " ") + rest.trimStart()
+    }
+    if ((name.startsWith("L'") || name.startsWith("L’")) && name.length > 2) {
+        return withArticle("l'") + name.substring(2)
+    }
+    val silentH = name.length > 1 && name[0] in "Hh" && name[1] in CATALAN_VOWELS
+    if (lower == "de" && name.isNotEmpty() && (name[0] in CATALAN_VOWELS || silentH)) {
+        return capitaliseLike(preposition, "d'") + name
+    }
+    return "$preposition $name"
+}
+
+// ---------------------------------------------------------------------------------------------
+// Swedish, Danish, Norwegian, Dutch: an article before a way that has no name.
+// ---------------------------------------------------------------------------------------------
+
+// A street name takes no article («På Storgatan»), but the app describes a way without a name by its
+// type, and then a missing article changes the meaning: «På Väg som går mellan…» and «Op Weg
+// tussen…» are heard as "on the way". «{sv:På %1$s}» gives «På en väg som går mellan…».
+private val germanicMarker = Regex("\\{(sv|da|nb|nl):(\\S+) ([^{}]+)\\}")
+
+/**
+ * The names of the app's own way types, lowercase, by article, and the words that its confect_name_*
+ * templates put straight after one. Only those words show that a name is a description: «Stig till
+ * Moor Road» is one, but «Stig Bergmans väg» and «Väg 40» are names. GrammarMarkerStringsTest checks
+ * these against the translations.
+ */
+private class GermanicWays(val articles: Map<String, List<String>>, val connectors: Set<String>) {
+    val articleByType: List<Pair<String, String>> =
+        articles.flatMap { (article, types) -> types.map { it to article } }
+            .sortedByDescending { it.first.length }
+}
+
+private val germanicWays = mapOf(
+    "sv" to GermanicWays(
+        mapOf(
+            "en" to listOf("väg", "gångväg", "stig", "trappa", "motorväg", "stamväg", "cykelbana", "gågata",
+                "trottoar", "tävlingsbana", "bussgata", "spårbussbana", "färjerutt", "perrong",
+                "brygga", "byggarbetsplats"),
+            "ett" to listOf("övergångsställe"),
+        ),
+        setOf("till", "via", "som", "intill"),
+    ),
+    "da" to GermanicWays(
+        mapOf(
+            "en" to listOf("vej", "sti", "trappe", "motorvej", "hovedvej", "cykelsti", "gågade", "gangsti", "racerbane",
+                "busvej", "guidet busbane", "færgerute", "perron", "pier", "fodgængerovergang",
+                "byggeplads"),
+            "et" to listOf("spor", "fortov"),
+        ),
+        setOf("til", "via", "langs"),
+    ),
+    "nb" to GermanicWays(
+        mapOf(
+            "en" to listOf("bilvei", "vei", "sti", "trapp", "motorvei", "hovedvei", "gangvei", "gågate",
+                "sykkelsti", "racerbane", "bussvei", "guidet bussvei", "fergerute", "perrong",
+                "brygge", "byggeplass"),
+            "et" to listOf("fortau", "gangfelt"),
+        ),
+        setOf("til", "via", "som", "ved", "langs"),
+    ),
+    "nl" to GermanicWays(
+        mapOf(
+            "een" to listOf("weg", "pad", "baan", "trap", "autosnelweg", "hoofdweg", "fietspad", "voetpad",
+                "voetgangersgebied",
+                "stoep", "racebaan", "busbaan", "geleide busbaan", "veerroute", "perron", "pier",
+                "oversteekplaats", "bouwplaats"),
+        ),
+        setOf("naar", "via", "tussen", "langs", "naast"),
+    ),
+)
+
+internal fun resolveGermanicArticles(text: String): String {
+    if ('{' !in text) return text
+    return germanicMarker.replace(text) { match ->
+        val (language, preposition, name) = match.destructured
+        val ways = germanicWays.getValue(language)
+        val lower = name.lowercase()
+        val way = ways.articleByType.firstOrNull { (type, _) ->
+            lower.startsWith(type) && isDescription(name.substring(type.length), ways.connectors)
+        }
+        if (way == null) {
+            "$preposition $name"
+        } else {
+            "$preposition ${way.second} ${name.replaceFirstChar { it.lowercaseChar() }}"
+        }
+    }
+}
+
+private fun isDescription(rest: String, connectors: Set<String>): Boolean =
+    rest.isEmpty() || rest[0] == ',' ||
+        (rest[0] == ' ' && rest.substring(1).takeWhile { it.isLetter() } in connectors)
+
+// ---------------------------------------------------------------------------------------------
+// Greek: the article agrees with the road word, which takes the accusative or the genitive.
+// ---------------------------------------------------------------------------------------------
+
+// The templates write the feminine «Στην %1$s» and «κατά μήκος της %1$s», which is right for a street
+// name (οδός is feminine) and for a road number, but not for the app's own «Δρόμος» and «Μονοπάτι».
+// «{el:Στην %1$s}» becomes «Στον δρόμο που…», «{el:της %1$s}» «του μονοπατιού προς…». Any other name
+// keeps the template's wording.
+private val greekMarker = Regex("\\{el:([Σσ]την|της) ([^{}]+)\\}")
+
+/** A road word's article after σε and in the genitive, with the matching forms of the word. */
+private class GreekWord(val at: String, val accusative: String, val of: String, val genitive: String)
+
+private val greekWords: Map<String, GreekWord> = buildMap {
+    fun masculine(stem: String) = put(stem + "ος", GreekWord("στον", stem + "ο", "του", stem + "ου"))
+    listOf("δρόμ", "χωματόδρομ", "αυτοκινητόδρομ", "λεωφορειόδρομ", "ποδηλατόδρομ", "πεζόδρομ",
+        "σιδηρόδρομ").forEach { masculine(it) }
+    put("καθοδηγούμενος λεωφορειόδρομος",
+        GreekWord("στον", "καθοδηγούμενο λεωφορειόδρομο", "του", "καθοδηγούμενου λεωφορειόδρομου"))
+    put("μονοπάτι", GreekWord("στο", "μονοπάτι", "του", "μονοπατιού"))
+    put("πεζοδρόμιο", GreekWord("στο", "πεζοδρόμιο", "του", "πεζοδρομίου"))
+    put("εργοτάξιο", GreekWord("στο", "εργοτάξιο", "του", "εργοταξίου"))
+    put("τραμ", GreekWord("στο", "τραμ", "του", "τραμ"))
+    put("τρένο", GreekWord("στο", "τρένο", "του", "τρένου"))
+    put("σκαλιά", GreekWord("στα", "σκαλιά", "των", "σκαλιών"))
+    put("εθνική οδός", GreekWord("στην", "εθνική οδό", "της", "εθνικής οδού"))
+    put("οδός", GreekWord("στην", "οδό", "της", "οδού"))
+    put("λεωφόρος", GreekWord("στη", "λεωφόρο", "της", "λεωφόρου"))
+    put("πλατεία", GreekWord("στην", "πλατεία", "της", "πλατείας"))
+    put("πίστα", GreekWord("στην", "πίστα", "της", "πίστας"))
+    put("αποβάθρα", GreekWord("στην", "αποβάθρα", "της", "αποβάθρας"))
+    put("προβλήτα", GreekWord("στην", "προβλήτα", "της", "προβλήτας"))
+    put("διάβαση", GreekWord("στη", "διάβαση", "της", "διάβασης"))
+}
+private val greekWordsLongestFirst = greekWords.keys.sortedByDescending { it.length }
+
+internal fun resolveGreekArticles(text: String): String {
+    if ('{' !in text) return text
+    return greekMarker.replace(text) { match ->
+        val (article, name) = match.destructured
+        val lower = name.lowercase()
+        val key = greekWordsLongestFirst.firstOrNull {
+            lower.startsWith(it) && name.getOrNull(it.length)?.isLetter() != true
+        } ?: return@replace "$article $name"
+        val word = greekWords.getValue(key)
+        val rest = name.substring(key.length)
+        // «λεωφόρος Αλεξάνδρας» is a name and keeps its capital; «μονοπάτι προς…» is not
+        val isName = name[0].isUpperCase() && rest.length > 1 && rest[1].isUpperCase()
+        fun written(form: String) = if (isName) form.replaceFirstChar { it.uppercaseChar() } else form
+        if (article == "της") {
+            word.of + " " + written(word.genitive) + rest
+        } else {
+            capitaliseLike(article, word.at) + " " + written(word.accusative) + rest
+        }
+    }
 }

@@ -629,4 +629,116 @@ class GrammarMarkersTest {
         assertEquals("Na Marquês de Pombal", pt("{pt:Na Marquês de Pombal}"))
         assertEquals("Em Lisboa", pt("{pt:Em Lisboa}"))
     }
+
+    // ---- Road numbers ----
+
+    @Test
+    fun romanceRoadNumbersTakeTheirArticle() {
+        assertEquals("vers le nord le long de la M80", fr("vers le nord le long {fr:de M80}"))
+        assertEquals("Sur l’A 13", fr("{fr:Sur A 13}"))
+        assertEquals("Sur l’A7", fr("{fr:Sur A7}"))
+        assertEquals("Passage au-dessus de la B762 (Barrhead Road)", fr("Passage au-dessus {fr:de B762 (Barrhead Road)}"))
+        assertEquals("Viajando al norte por la A-7", es("Viajando al norte {es:por A-7}"))
+        assertEquals("En la N-II en la salida 17", es("{es:En N-II} {es:en la salida 17}"))
+        assertEquals("Sulla SS1", it("{it:Su SS1}"))
+        assertEquals("Sull’A1, 50 m", it("{it:Su A1}, 50 m"))
+        assertEquals("verso nord lungo la M80", it("verso nord {it:lungo M80}"))
+        assertEquals("lungo l’A1", it("{it:lungo A1}"))
+        assertEquals("ao longo da BR-101", pt("ao longo {pt:da BR-101}"))
+        assertEquals("A passar por cima da B769 (Haggs Road)", pt("A passar por cima {pt:de B769 (Haggs Road)}"))
+        assertEquals("No IC19", pt("{pt:Na IC19}"))
+        assertEquals("Na EN 10", pt("{pt:Na EN 10}"))
+    }
+
+    @Test
+    fun namesThatOnlyStartLikeARoadNumberAreLeftAlone() {
+        assertEquals("près de M6 Boutique", fr("près {fr:de M6 Boutique}"))
+        assertEquals("cerca de BBVA", es("cerca {es:de BBVA}"))
+        assertEquals("vicino a Main Street", it("vicino {it:a Main Street}"))
+        assertEquals("lungo Via Roma", it("{it:lungo Via Roma}"))
+    }
+
+    // ---- Catalan ----
+
+    private fun ca(text: String) = resolveGrammarMarkers(text)
+
+    @Test
+    fun catalanRoadWordsContractAndElide() {
+        assertEquals("Al carrer Major", ca("{ca:A Carrer Major}"))
+        assertEquals("cap al nord pel passeig de Gràcia", ca("cap al nord {ca:per Passeig de Gràcia}"))
+        assertEquals("per l'avinguda Diagonal", ca("{ca:per Avinguda Diagonal}"))
+        assertEquals("al costat de la plaça de Sants", ca("al costat {ca:de Plaça de Sants}"))
+        assertEquals("entre el carrer Major i la rambla Nova", ca("{ca:entre Carrer Major} {ca:i Rambla Nova}"))
+        assertEquals("Camí a l'andana", ca("Camí {ca:a Andana}"))
+        assertEquals("Camí per les escales", ca("Camí {ca:per Escales}"))
+        assertEquals("Al camí entre New pathway i Station Road", ca("{ca:A Camí entre New pathway i Station Road}"))
+        assertEquals("prop de l'Hospital Clínic", ca("prop {ca:de Hospital Clínic}"))
+    }
+
+    @Test
+    fun catalanRoadNumbersElideByLetterName() {
+        assertEquals("cap al nord per l'M80", ca("cap al nord {ca:per M80}"))
+        assertEquals("per l'AP-7", ca("{ca:per AP-7}"))
+        assertEquals("A la C-32", ca("{ca:A C-32}"))
+        assertEquals("per sobre de la B762 (Barrhead Road)", ca("per sobre {ca:de B762 (Barrhead Road)}"))
+    }
+
+    @Test
+    fun catalanTownsAndOtherNames() {
+        assertEquals("a prop d'Olot", ca("a prop {ca:de Olot}"))
+        assertEquals("a prop d'Hostafrancs", ca("a prop {ca:de Hostafrancs}"))
+        assertEquals("a prop de Girona", ca("a prop {ca:de Girona}"))
+        assertEquals("cap al Prat, a 2 km", ca("cap {ca:a El Prat}, a 2 km"))
+        assertEquals("prop de la Garriga", ca("prop {ca:de La Garriga}"))
+        assertEquals("cap a l'Hospitalet", ca("cap {ca:a L'Hospitalet}"))
+        assertEquals("A Main Street", ca("{ca:A Main Street}"))
+    }
+
+    // ---- Swedish, Danish, Norwegian, Dutch ----
+
+    private fun germanic(text: String) = resolveGrammarMarkers(text)
+
+    @Test
+    fun unnamedWaysTakeAnArticle() {
+        assertEquals("På en väg som går mellan A och B", germanic("{sv:På Väg som går mellan A och B}"))
+        assertEquals("precis efter en gångväg till New pathway", germanic("precis {sv:efter Gångväg till New pathway}"))
+        assertEquals("På en gångväg, återvändsgata", germanic("{sv:På Gångväg, återvändsgata}"))
+        assertEquals("På en vej, der forbinder A og B", germanic("{da:På Vej, der forbinder A og B}"))
+        assertEquals("På et spor til A", germanic("{da:På Spor til A}"))
+        assertEquals("På en bilvei", germanic("{nb:På Bilvei}"))
+        assertEquals("Op een weg tussen A en B", germanic("{nl:Op Weg tussen A en B}"))
+        assertEquals("U staat stil op een pad", germanic("U staat stil {nl:op Pad}"))
+    }
+
+    @Test
+    fun namedStreetsTakeNoArticle() {
+        assertEquals("På Main Street", germanic("{sv:På Main Street}"))
+        assertEquals("På Stig Bergmans väg", germanic("{sv:På Stig Bergmans väg}"))
+        assertEquals("På Väg 40", germanic("{sv:På Väg 40}"))
+        assertEquals("På Vejlevej", germanic("{da:På Vejlevej}"))
+        assertEquals("Op Weg der Verenigde Naties", germanic("{nl:Op Weg der Verenigde Naties}"))
+        assertEquals("Op M8 bij Afslag 17", germanic("{nl:Op M8} bij Afslag 17"))
+        assertEquals("På spårvägen", germanic("{sv:På spårvägen}"))
+    }
+
+    // ---- Greek ----
+
+    private fun el(text: String) = resolveGrammarMarkers(text)
+
+    @Test
+    fun greekArticleAgreesWithTheRoadWord() {
+        assertEquals("Στον δρόμο που ενώνει Α και Β", el("{el:Στην Δρόμος που ενώνει Α και Β}"))
+        assertEquals("Στο μονοπάτι προς New pathway", el("{el:Στην Μονοπάτι προς New pathway}"))
+        assertEquals("κατά μήκος του μονοπατιού", el("κατά μήκος {el:της Μονοπάτι}"))
+        assertEquals("Στέκεστε στα σκαλιά", el("Στέκεστε {el:στην Σκαλιά}"))
+        assertEquals("Στο τραμ και κοντά σε West End", el("{el:Στην τραμ} και κοντά σε West End"))
+        assertEquals("κατά μήκος της Λεωφόρου Αλεξάνδρας", el("κατά μήκος {el:της Λεωφόρος Αλεξάνδρας}"))
+        assertEquals("Στη Λεωφόρο Αλεξάνδρας", el("{el:Στην Λεωφόρος Αλεξάνδρας}"))
+    }
+
+    @Test
+    fun greekStreetNamesKeepTheTemplateWording() {
+        assertEquals("Στην Ερμού", el("{el:Στην Ερμού}"))
+        assertEquals("κατά μήκος της M80", el("κατά μήκος {el:της M80}"))
+    }
 }
