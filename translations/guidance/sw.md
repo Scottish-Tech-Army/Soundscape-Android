@@ -104,3 +104,23 @@ Left for a speaker: `menu_media_controls` «Vidhibiti vya Sauti» reads as volum
 - `osm_terminal` «Kituo cha Usafiri» → «Jengo la Abiria la Uwanja wa Ndege»
 - `osm_motocross` «Uwanja wa Mbio za Motokrosi» → «Njia ya Motocross»
 - `osm_pitch_athletics` «Njia ya Riadha» → «Uwanja wa Riadha»
+
+**2026-12-29 — map names whose English was misleading, no speaker involved.** Nineteen English names were changed to say what the feature is, and the comment of `osm_beach_resort` was corrected: it is a managed bathing beach, not a holiday resort. All `unconfirmed`.
+- `osm_access_point` «Njia ya Kuingilia» → «Kibao cha Mahali pa Dharura»
+- `osm_sun_protection` «Duka la Vifaa vya Kujikinga na Jua» → «Fundi wa Turubai na Blaindi»
+- `osm_diving` «Kupiga Mbizi» → «Mahali pa Kurukia Majini»
+- `osm_fireplace` «Jiko la Moto» → «Duka la Majiko»
+- `osm_craft` «Duka la Kazi za Mikono» → «Duka la Vifaa vya Kazi za Mikono»
+- `osm_chemist` «Duka la Dawa» → «Duka la Vipodozi na Vifaa vya Usafi»
+- `osm_rigger` «Fundi wa Kamba na Mifumo ya Kunyanyua» → «Fundi wa Kamba za Mashua za Tanga»
+- `osm_rc_car` «Magari ya Rimoti» → «Uwanja wa Magari ya Rimoti»
+- `osm_beauty` «Duka la Urembo» → «Saluni ya Urembo»
+- `osm_food` «Kituo cha Chakula» → «Duka la Vyakula»
+- `osm_insulation` «Vifaa vya Kuhami Joto» → «Fundi wa Kuhami Joto»
+- `osm_airfield` «Uwanja wa Ndege Mdogo» → «Uwanja wa Ndege wa Kijeshi»
+- `osm_transit` «Njia ya Usafiri wa Umma» → «Njia ya Tramu au Metro»
+- `osm_navigationaid` «Kifaa cha Urambazaji» → «Kifaa cha Kuongozea Ndege»
+- `osm_training_area` «Eneo la Mafunzo» → «Eneo la Mafunzo ya Kijeshi»
+- `osm_signal` «Ishara» → «Ishara ya Reli»
+- `osm_energy` «Kampuni ya Nishati» → «Duka la Vifaa vya Nishati»
+- `osm_beach_resort` «Mapumziko ya Ufukweni» → «Ufuo wenye Huduma»

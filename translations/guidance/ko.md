@@ -103,3 +103,21 @@ Held for a person: `help_config_voices_content_ios` (reviewer: on a device).
 - `osm_boatbuilder` «보트 제작소» and `osm_boatyard` «보트 정비소» were both «조선소», a shipyard for large ships.
 
 Words made consistent: service road «서비스 도로», details «세부 정보», holding the phone flat «수평으로». Also changed: `osm_turnstile` «회전식 출입구», and sports, toy shop and shoe shop names that differed for the same English. Particles written as «을(를)» or «(으)로» are resolved by the app, so they are not faults. Nothing new left for a speaker.
+
+**2026-12-29 — map names whose English was misleading, no speaker involved.** Nineteen English names were changed to say what the feature is, and the comment of `osm_beach_resort` was corrected: it is a managed bathing beach, not a holiday resort. All `unconfirmed`.
+- `osm_access_point` «출입 지점» → «구조 위치 표지판»
+- `osm_sun_protection` «햇빛 차단용품점» → «차양 시공업체»
+- `osm_coffee` «커피숍» → «커피 원두 판매점»
+- `osm_fireplace` «벽난로» → «벽난로 판매점»
+- `osm_craft` «공예품점» → «공예 재료점»
+- `osm_rigger` «리깅 작업자» → «요트 밧줄 작업소»
+- `osm_rc_car` «무선 조종 자동차» → «무선 조종 자동차 트랙»
+- `osm_beauty` «미용용품점» → «뷰티 숍»
+- `osm_airfield` «비행장» → «군용 비행장»
+- `osm_tea` «찻집» → «찻잎 판매점»
+- `osm_transit` «대중교통 노선» → «트램·지하철 노선»
+- `osm_navigationaid` «항해 보조 시설» → «항공 유도 시설»
+- `osm_training_area` «훈련장» → «군사 훈련장»
+- `osm_signal` «신호기» → «철도 신호기»
+- `osm_energy` «에너지 기업» → «에너지 설비 판매점»
+- `osm_beach_resort` «해변 리조트» → «해수욕장»

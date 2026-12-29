@@ -132,3 +132,22 @@ Kept as Microsoft's: `osm_telephone`.
 Left for a speaker: `relative_left_right_direction_ahead` and its left and right forms «avanti» (Microsoft's): would «davanti» be clearer? Media controls are «controlli di riproduzione» in `help_remote_page_title` (Microsoft's) and «controlli multimediali» in Settings: which one everywhere?
 
 **2026-12-28 — motorway exits, no speaker involved.** `directions_junction_with_ref` and `directions_junction_with_ref_and_name` always follow a preposition, and had no article: «a Uscita 12» → «L’uscita …», giving «all’uscita 12». Keep the capital «L’»: the grammar code only joins a capitalised article to the preposition. AI choice, `unconfirmed`.
+
+**2026-12-29 — map names whose English was misleading, no speaker involved.** Nineteen English names were changed to say what the feature is, and the comment of `osm_beach_resort` was corrected: it is a managed bathing beach, not a holiday resort. All `unconfirmed`.
+- `osm_access_point` «Punto di accesso» → «Punto di riferimento per i soccorsi»
+- `osm_sun_protection` «Negozio di prodotti solari» → «Negozio di tende da sole»
+- `osm_coffee` «Caffetteria» → «Negozio di caffè»
+- `osm_diving` «Immersione» → «Tuffi»
+- `osm_fireplace` «Caminetto» → «Negozio di caminetti e stufe»
+- `osm_craft` «Negozio di artigianato» → «Negozio di materiale per hobby creativi»
+- `osm_chemist` «Parafarmacia» → «Negozio di prodotti per l'igiene e la casa»
+- `osm_rigger` «Addetto al montaggio di impianti di sollevamento» → «Attrezzatore di barche a vela»
+- `osm_food` «Punto ristoro» → «Negozio di alimentari»
+- `osm_insulation` «Isolamento» → «Impresa di isolamento termico»
+- `osm_airfield` «Aviosuperficie» → «Aeroporto militare»
+- `osm_transit` «Linea di trasporto pubblico» → «Linea di tram o metropolitana»
+- `osm_navigationaid` «Aiuto alla navigazione» → «Aiuto alla navigazione aerea»
+- `osm_training_area` «Area di addestramento» → «Area di addestramento militare»
+- `osm_signal` «Segnale» → «Segnale ferroviario»
+- `osm_energy` «Fornitore di energia» → «Negozio di impianti per l'energia»
+- `osm_beach_resort` «Località balneare» → «Stabilimento balneare»

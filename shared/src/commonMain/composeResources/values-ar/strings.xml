@@ -2,7 +2,7 @@
 <resources>
     <string name="osm_water_tank">خزان مياه</string>
     <string name="osm_sty">حظيرة خنازير</string>
-    <string name="osm_navigationaid">وسيلة ملاحية</string>
+    <string name="osm_navigationaid">جهاز ملاحة جوية</string>
     <string name="osm_terminal">مبنى الركاب</string>
     <string name="osm_water_tap">صنبور مياه</string>
     <string name="osm_water_well">بئر مياه</string>
@@ -44,7 +44,7 @@
     <string name="osm_trade">متجر مواد بناء</string>
     <string name="osm_garden_centre">مركز حدائق</string>
     <string name="osm_florist">محل زهور</string>
-    <string name="osm_fireplace">موقد</string>
+    <string name="osm_fireplace">متجر مواقد</string>
     <string name="osm_massage">تدليك</string>
     <string name="osm_herbalist">متجر أعشاب</string>
     <string name="osm_bag">متجر حقائب</string>
@@ -60,7 +60,7 @@
     <string name="osm_wildlife_hide">مخبأ لمراقبة الحياة البرية</string>
     <string name="osm_watchmaker">متجر ساعاتي</string>
     <string name="osm_tinsmith">ورشة أعمال الصفيح</string>
-    <string name="osm_sun_protection">متجر وقاية من الشمس</string>
+    <string name="osm_sun_protection">ورشة مظلات وستائر</string>
     <string name="osm_sculptor">استوديو نحت</string>
     <string name="osm_metal_construction">ورشة إنشاءات معدنية</string>
     <string name="osm_handicraft">متجر حرف يدوية</string>
@@ -140,7 +140,7 @@
     <string name="osm_handball">ملعب كرة اليد</string>
     <string name="osm_golf">الغولف</string>
     <string name="osm_gaelic_games">الألعاب الغيلية</string>
-    <string name="osm_diving">موقع الغوص</string>
+    <string name="osm_diving">منصة غطس</string>
     <string name="osm_darts">مكان لعبة السهام</string>
     <string name="osm_climbing_adventure">مغامرات التسلق</string>
     <string name="osm_basketball">ملعب كرة السلة</string>
@@ -162,7 +162,7 @@
     <string name="osm_candles">محل شموع</string>
     <string name="osm_hardware">محل أدوات ومعدات</string>
     <string name="osm_gas">متجر أسطوانات الغاز</string>
-    <string name="osm_energy">شركة طاقة</string>
+    <string name="osm_energy">متجر معدات الطاقة</string>
     <string name="osm_doityourself">محل مستلزمات الإصلاح والتحسين المنزلي</string>
     <string name="osm_bathroom_furnishing">محل تجهيزات حمامات</string>
     <string name="osm_medical_supply">محل مستلزمات طبية</string>
@@ -211,7 +211,7 @@
     <string name="osm_ice_stock">آيس ستوك</string>
     <string name="osm_gymnastics">الجمباز</string>
     <string name="osm_roofer">عامل أسطح</string>
-    <string name="osm_rigger">فني تجهيز الحبال</string>
+    <string name="osm_rigger">فني حبال وأشرعة القوارب</string>
     <string name="osm_parquet_layer">عامل تركيب الباركيه</string>
     <string name="osm_gardener">بستاني</string>
     <string name="osm_stable">إسطبل</string>
@@ -319,7 +319,7 @@
     <string name="osm_books">متجر كتب</string>
     <string name="osm_bookmaker">مكتب مراهنات</string>
     <string name="osm_photo">متجر تصوير</string>
-    <string name="osm_craft">متجر مشغولات يدوية</string>
+    <string name="osm_craft">متجر مستلزمات الحرف اليدوية</string>
     <string name="osm_motorcycle">متجر دراجات نارية</string>
     <string name="osm_hunting">متجر معدات صيد</string>
     <string name="osm_window_blind">متجر ستائر النوافذ</string>
@@ -337,7 +337,7 @@
     <string name="osm_religion">منظمة دينية</string>
     <string name="osm_kiosk">كشك</string>
     <string name="osm_residential">منطقة سكنية</string>
-    <string name="osm_food">منفذ طعام</string>
+    <string name="osm_food">متجر مواد غذائية</string>
     <string name="osm_waterfall">شلال</string>
     <string name="osm_boatyard">حوض بناء قوارب</string>
     <string name="osm_theme_park">مدينة ملاهي</string>
@@ -384,14 +384,14 @@
     <string name="osm_alpine_hut">كوخ جبلي</string>
     <string name="osm_plant">محطة توليد كهرباء</string>
     <string name="osm_insurance">مكتب تأمين</string>
-    <string name="osm_airfield">مهبط طائرات</string>
+    <string name="osm_airfield">مطار عسكري</string>
     <string name="osm_water_tower">برج مياه</string>
     <string name="osm_pumping_station">محطة ضخ</string>
     <string name="osm_hot_water_tank">خزان مياه ساخنة</string>
     <string name="osm_campanile">برج أجراس</string>
     <string name="osm_sports_centre">مركز رياضي</string>
     <string name="osm_fitness_centre">مركز لياقة بدنية</string>
-    <string name="osm_beach_resort">منتجع شاطئي</string>
+    <string name="osm_beach_resort">شاطئ مجهز بالخدمات</string>
     <string name="osm_village_green">ساحة القرية الخضراء</string>
     <string name="osm_ship">سفينة</string>
     <string name="osm_memorial">معلم تذكاري</string>
@@ -412,7 +412,7 @@
     <string name="osm_baby_goods">متجر مستلزمات أطفال</string>
     <string name="osm_tea">متجر شاي</string>
     <string name="osm_pasta">متجر معكرونة</string>
-    <string name="osm_coffee">مقهى</string>
+    <string name="osm_coffee">متجر قهوة</string>
     <string name="osm_quango">هيئة عامة</string>
     <string name="osm_political_party">مقر حزب سياسي</string>
     <string name="osm_association">جمعية</string>
@@ -469,7 +469,7 @@
     <string name="osm_wrestling">المصارعة</string>
     <string name="osm_toboggan">مضمار زلاجات</string>
     <string name="osm_skiing">التزلج</string>
-    <string name="osm_rc_car">سيارة تحكم عن بعد</string>
+    <string name="osm_rc_car">حلبة سيارات تحكم عن بعد</string>
     <string name="osm_paddle_tennis">تنس البادل</string>
     <string name="osm_hockey">الهوكي</string>
     <string name="osm_fencing">المبارزة</string>
@@ -524,7 +524,7 @@
     <string name="osm_interior_decoration">متجر ديكور داخلي</string>
     <string name="osm_houseware">متجر أدوات منزلية</string>
     <string name="osm_erotic">متجر منتجات جنسية</string>
-    <string name="osm_beauty">متجر تجميل</string>
+    <string name="osm_beauty">صالون تجميل</string>
     <string name="osm_wine">متجر نبيذ</string>
     <string name="osm_dairy">متجر ألبان</string>
     <string name="osm_cheese">متجر أجبان</string>
@@ -907,7 +907,7 @@
     <string name="osm_pharmacy">صيدلية</string>
     <string name="osm_kneipp_water_cure">علاج كنايب المائي</string>
     <string name="osm_food_court">ساحة مطاعم</string>
-    <string name="osm_chemist">صيدلية</string>
+    <string name="osm_chemist">متجر أدوات النظافة الشخصية</string>
     <string name="osm_checkpoint">نقطة تفتيش</string>
     <string name="osm_dog_park">حديقة كلاب</string>
     <string name="directions_transit_stop_street_locality_bound">%1$s، %2$s %3$s</string>
@@ -981,7 +981,7 @@
     <string name="osm_kent_carriage_gap">فجوة كنت للعربات</string>
     <string name="osm_shared_space">مساحة مشتركة</string>
     <string name="osm_cliff">جرف</string>
-    <string name="osm_training_area">منطقة تدريب</string>
+    <string name="osm_training_area">منطقة تدريب عسكري</string>
     <string name="osm_log">جذع شجرة</string>
     <string name="osm_jersey_barrier">حاجز خرساني</string>
     <string name="osm_construction_site">موقع بناء</string>
@@ -1218,7 +1218,7 @@
     <string name="osm_busway">طريق حافلات مخصص</string>
     <string name="osm_bus_guideway">مسار حافلات موجّه</string>
     <string name="osm_ferry">خط عبّارة</string>
-    <string name="osm_transit">خط نقل عام</string>
+    <string name="osm_transit">خط ترام أو مترو</string>
     <string name="osm_highway">طريق عام</string>
     <string name="osm_intersection">تقاطع</string>
     <string name="osm_roundabout">دوار</string>
@@ -1267,7 +1267,7 @@
     <string name="osm_information_point">نقطة معلومات</string>
     <string name="osm_wetland">أرض رطبة</string>
     <string name="osm_mud">طين</string>
-    <string name="osm_access_point">نقطة وصول</string>
+    <string name="osm_access_point">نقطة وصول للطوارئ</string>
     <string name="osm_life_ring">طوق نجاة</string>
     <string name="osm_generic_info">معلومات عامة</string>
     <string name="osm_turntable">منصة دوارة</string>
@@ -1278,7 +1278,7 @@
     <string name="osm_bird_hide">مخبأ مراقبة الطيور</string>
     <string name="osm_transformer_tower">برج محولات</string>
     <string name="osm_generic_object">عنصر عام</string>
-    <string name="osm_signal">إشارة</string>
+    <string name="osm_signal">إشارة سكة حديد</string>
     <string name="osm_rock">صخرة</string>
     <string name="osm_kiln">فرن حرق</string>
     <string name="osm_crane">رافعة</string>

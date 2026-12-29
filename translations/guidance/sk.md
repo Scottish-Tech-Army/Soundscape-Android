@@ -158,3 +158,20 @@ Not changed: «do» with the app's own place words («do Poštová schránka»),
 
 **2026-12-28 — findings of `scripts/check-translations.py`, no speaker involved.** Names that two different features shared, or that differed for the same English, compared with the names in OpenStreetMap's editor where it has them. All `unconfirmed`.
 - `osm_airfield` «Letisko» → «Vojenské letisko»
+
+**2026-12-29 — map names whose English was misleading, no speaker involved.** Nineteen English names were changed to say what the feature is, and the comment of `osm_beach_resort` was corrected: it is a managed bathing beach, not a holiday resort. All `unconfirmed`.
+- `osm_access_point` «Prístupový bod» → «Bod záchrany»
+- `osm_sun_protection` «Obchod s produktmi na ochranu pred slnkom» → «Tieniaca technika»
+- `osm_coffee` «Kaviareň» → «Obchod s kávou»
+- `osm_diving` «Potápanie» → «Skoky do vody»
+- `osm_fireplace` «Krb» → «Obchod s krbmi»
+- `osm_craft` «Obchod s remeselníckymi potrebami» → «Obchod s výtvarnými potrebami»
+- `osm_rigger` «Viazač bremien» → «Dielňa lodného lanovia»
+- `osm_food` «Predajňa jedla» → «Potraviny»
+- `osm_insulation` «Izolácie» → «Firma na izolácie»
+- `osm_transit` «Trasa verejnej dopravy» → «Trať električky alebo metra»
+- `osm_navigationaid` «Navigačná pomôcka» → «Letecké navigačné zariadenie»
+- `osm_training_area` «Cvičný priestor» → «Vojenský výcvikový priestor»
+- `osm_signal` «Signalizačné zariadenie» → «Železničné návestidlo»
+- `osm_energy` «Energetická spoločnosť» → «Obchod s energetickými zariadeniami»
+- `osm_beach_resort` «Plážový rezort» → «Pláž s vybavením»

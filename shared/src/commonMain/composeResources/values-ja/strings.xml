@@ -638,7 +638,7 @@
     <string name="osm_information_point">案内カウンター</string>
     <string name="osm_wetland">湿地</string>
     <string name="osm_mud">ぬかるみ</string>
-    <string name="osm_access_point">アクセスポイント</string>
+    <string name="osm_access_point">緊急通報ポイント</string>
     <string name="osm_life_ring">救命輪</string>
     <string name="osm_generic_info">一般情報</string>
     <string name="osm_turntable">旋回台</string>
@@ -649,7 +649,7 @@
     <string name="osm_bird_hide">野鳥観察小屋</string>
     <string name="osm_transformer_tower">変圧器塔</string>
     <string name="osm_generic_object">汎用オブジェクト</string>
-    <string name="osm_signal">信号</string>
+    <string name="osm_signal">鉄道信号機</string>
     <string name="osm_rock">岩</string>
     <string name="osm_kiln">窯</string>
     <string name="osm_crane">クレーン</string>
@@ -658,7 +658,7 @@
     <string name="osm_lifeguard_platform">監視台</string>
     <string name="osm_water_tank">貯水槽</string>
     <string name="osm_sty">豚小屋</string>
-    <string name="osm_navigationaid">航行補助標識</string>
+    <string name="osm_navigationaid">航空標識</string>
     <string name="osm_terminal">ターミナル</string>
     <string name="osm_water_tap">水栓</string>
     <string name="osm_water_well">井戸</string>
@@ -700,7 +700,7 @@
     <string name="osm_trade">建材・工具店</string>
     <string name="osm_garden_centre">園芸店</string>
     <string name="osm_florist">花屋</string>
-    <string name="osm_fireplace">暖炉</string>
+    <string name="osm_fireplace">暖炉・ストーブ店</string>
     <string name="osm_massage">マッサージ店</string>
     <string name="osm_herbalist">ハーブ専門店</string>
     <string name="osm_bag">鞄店</string>
@@ -812,7 +812,7 @@
     <string name="osm_baby_goods">ベビー用品店</string>
     <string name="osm_tea">茶専門店</string>
     <string name="osm_pasta">パスタ店</string>
-    <string name="osm_coffee">喫茶店</string>
+    <string name="osm_coffee">コーヒー豆専門店</string>
     <string name="osm_quango">公的機関</string>
     <string name="osm_political_party">政党事務所</string>
     <string name="osm_association">協会</string>
@@ -869,7 +869,7 @@
     <string name="osm_wrestling">レスリング場</string>
     <string name="osm_toboggan">そりコース</string>
     <string name="osm_skiing">スキー場</string>
-    <string name="osm_rc_car">ラジコンカー</string>
+    <string name="osm_rc_car">ラジコンカーコース</string>
     <string name="osm_paddle_tennis">パデルコート</string>
     <string name="osm_hockey">ホッケー場</string>
     <string name="osm_fencing">フェンシング場</string>
@@ -924,7 +924,7 @@
     <string name="osm_interior_decoration">インテリア用品店</string>
     <string name="osm_houseware">家庭用品店</string>
     <string name="osm_erotic">アダルトショップ</string>
-    <string name="osm_beauty">美容店</string>
+    <string name="osm_beauty">美容サロン</string>
     <string name="osm_wine">ワイン専門店</string>
     <string name="osm_dairy">乳製品店</string>
     <string name="osm_cheese">チーズ専門店</string>
@@ -982,7 +982,7 @@
     <string name="osm_handball">ハンドボールコート</string>
     <string name="osm_golf">ゴルフ場</string>
     <string name="osm_gaelic_games">ゲーリックゲーム場</string>
-    <string name="osm_diving">ダイビングスポット</string>
+    <string name="osm_diving">飛び込み台</string>
     <string name="osm_darts">ダーツ場</string>
     <string name="osm_climbing_adventure">クライミング施設</string>
     <string name="osm_basketball">バスケットボールコート</string>
@@ -1004,7 +1004,7 @@
     <string name="osm_candles">キャンドル店</string>
     <string name="osm_hardware">金物店</string>
     <string name="osm_gas">ガスボンベ店</string>
-    <string name="osm_energy">エネルギー会社</string>
+    <string name="osm_energy">エネルギー機器店</string>
     <string name="osm_doityourself">ホームセンター</string>
     <string name="osm_bathroom_furnishing">浴室設備店</string>
     <string name="osm_medical_supply">医療用品店</string>
@@ -1023,7 +1023,7 @@
     <string name="osm_hackerspace">ハッカースペース</string>
     <string name="osm_lifeguard_base">ライフガード詰所</string>
     <string name="osm_roofer">屋根職人</string>
-    <string name="osm_rigger">リガー</string>
+    <string name="osm_rigger">帆船の索具工房</string>
     <string name="osm_parquet_layer">パーケット張り職人</string>
     <string name="osm_gardener">庭師</string>
     <string name="osm_stable">馬小屋</string>
@@ -1105,7 +1105,7 @@
     <string name="osm_sailmaker">帆製作・修理店</string>
     <string name="osm_photographic_laboratory">写真現像所</string>
     <string name="osm_photographer">写真家・写真館</string>
-    <string name="osm_insulation">断熱材・防音材</string>
+    <string name="osm_insulation">断熱工事業者</string>
     <string name="osm_electrician">電気工事士</string>
     <string name="osm_dressmaker">洋裁店</string>
     <string name="osm_caterer">ケータリング業者</string>
@@ -1119,7 +1119,7 @@
     <string name="osm_religion">宗教団体</string>
     <string name="osm_kiosk">売店</string>
     <string name="osm_residential">住宅地</string>
-    <string name="osm_food">飲食店・食品店</string>
+    <string name="osm_food">食料品店</string>
     <string name="osm_waterfall">滝</string>
     <string name="osm_boatyard">造船・船舶修理場</string>
     <string name="osm_theme_park">テーマパーク</string>
@@ -1165,14 +1165,14 @@
     <string name="osm_alpine_hut">山小屋</string>
     <string name="osm_plant">発電所</string>
     <string name="osm_insurance">保険事務所</string>
-    <string name="osm_airfield">飛行場</string>
+    <string name="osm_airfield">軍用飛行場</string>
     <string name="osm_water_tower">給水塔</string>
     <string name="osm_pumping_station">ポンプ場</string>
     <string name="osm_hot_water_tank">温水タンク</string>
     <string name="osm_campanile">鐘楼</string>
     <string name="osm_sports_centre">スポーツセンター</string>
     <string name="osm_fitness_centre">フィットネスセンター</string>
-    <string name="osm_beach_resort">ビーチリゾート</string>
+    <string name="osm_beach_resort">海水浴場</string>
     <string name="osm_village_green">村の共有緑地</string>
     <string name="osm_ship">船</string>
     <string name="osm_memorial">メモリアル</string>
@@ -1302,7 +1302,7 @@
     <string name="osm_kent_carriage_gap">ケント・キャリッジギャップ</string>
     <string name="osm_shared_space">歩車共存道路</string>
     <string name="osm_cliff">崖</string>
-    <string name="osm_training_area">訓練場</string>
+    <string name="osm_training_area">軍事演習場</string>
     <string name="osm_log">丸太</string>
     <string name="osm_jersey_barrier">コンクリート防護柵</string>
     <string name="osm_construction_site">工事現場</string>
@@ -1520,7 +1520,7 @@
     <string name="osm_busway">バス専用道</string>
     <string name="osm_bus_guideway">ガイドウェイ式バス路線</string>
     <string name="osm_ferry">フェリー航路</string>
-    <string name="osm_transit">公共交通路線</string>
+    <string name="osm_transit">路面電車・地下鉄の路線</string>
     <string name="osm_tunnel">トンネル</string>
     <string name="directions_transit_stop_near_settlement">%1$s、%2$s</string>
     <string name="directions_transit_stop_near_poi">%2$s 付近の %1$s</string>

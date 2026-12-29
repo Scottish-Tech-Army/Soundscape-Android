@@ -142,3 +142,18 @@ Also changed: `menu_manage_locale` «Sprache und Region», `voice_engine` «Text
 
 **2026-12-28 — findings of `scripts/check-translations.py`, no speaker involved.** Names that two different features shared, or that differed for the same English, compared with the names in OpenStreetMap's editor where it has them. All `unconfirmed`.
 - `osm_fountain` «Brunnen» → «Springbrunnen»
+
+**2026-12-29 — map names whose English was misleading, no speaker involved.** Nineteen English names were changed to say what the feature is, and the comment of `osm_beach_resort` was corrected: it is a managed bathing beach, not a holiday resort. All `unconfirmed`.
+- `osm_access_point` «Zugangspunkt» → «Rettungspunkt»
+- `osm_diving` «Tauchplatz» → «Wasserspringen»
+- `osm_fireplace` «Kamin» → «Kaminstudio»
+- `osm_rigger` «Rigger» → «Bootsrigger»
+- `osm_food` «Lebensmittelbetrieb» → «Lebensmittelgeschäft»
+- `osm_insulation` «Dämmung» → «Fachbetrieb für Dämmung»
+- `osm_airfield` «Flugplatz» → «Militärflugplatz»
+- `osm_transit` «ÖPNV‑Route» → «Straßen- oder U-Bahn-Strecke»
+- `osm_navigationaid` «Navigationshilfe» → «Flugnavigationsanlage»
+- `osm_training_area` «Übungsplatz» → «Truppenübungsplatz»
+- `osm_signal` «Signal» → «Eisenbahnsignal»
+- `osm_energy` «Energieversorger» → «Geschäft für Energietechnik»
+- `osm_beach_resort` «Strandresort» → «Strandbad»

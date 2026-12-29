@@ -225,3 +225,20 @@ Left for a speaker: `osm_digester` «Rotþró» is a septic tank; is there a usu
 
 **2026-12-28 — findings of `scripts/check-translations.py`, no speaker involved.** Names that two different features shared, or that differed for the same English, compared with the names in OpenStreetMap's editor where it has them. All `unconfirmed`.
 - `osm_airfield` «Flugvöllur» → «Herflugvöllur»
+
+**2026-12-29 — map names whose English was misleading, no speaker involved.** Nineteen English names were changed to say what the feature is, and the comment of `osm_beach_resort` was corrected: it is a managed bathing beach, not a holiday resort. All `unconfirmed`.
+- `osm_access_point` «Aðgangsstaður» → «Skilti með neyðarstaðsetningu»
+- `osm_sun_protection` «Sólarvarnaverslun» → «Markísu- og gardínugerð»
+- `osm_coffee` «Kaffihús» → «Kaffibúð»
+- `osm_diving` «Köfunarsvæði» → «Dýfingasvæði»
+- `osm_fireplace` «Arinn» → «Arinverslun»
+- `osm_craft` «Handverksbúð» → «Föndurbúð»
+- `osm_chemist` «Lyfjabúð» → «Hreinlætisvöruverslun»
+- `osm_food` «Matstaður» → «Matarbúð»
+- `osm_insulation` «Einangrun» → «Einangrunarþjónusta»
+- `osm_transit` «Almenningssamgönguleið» → «Sporvagna- eða neðanjarðarlestarlína»
+- `osm_navigationaid` «Siglingaleiðsögutæki» → «Flugleiðsögubúnaður»
+- `osm_training_area` «Æfingasvæði» → «Heræfingasvæði»
+- `osm_signal` «Merkjaljós» → «Járnbrautarmerki»
+- `osm_energy` «Orkufyrirtæki» → «Orkubúnaðarverslun»
+- `osm_beach_resort` «Orlofsstaður við strönd» → «Baðströnd»

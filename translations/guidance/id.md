@@ -99,3 +99,24 @@ Words made consistent: to call out «memberitahukan» (not «mengumumkan»), hom
 **2026-12-28 — findings of `scripts/check-translations.py`, no speaker involved.** Names that two different features shared, or that differed for the same English, compared with the names in OpenStreetMap's editor where it has them. All `unconfirmed`.
 - `osm_variety_store` «Toko Serba Ada» → «Toko Serba Murah»
 - `osm_general` «Toko Serba Ada» → «Toko Kelontong»
+
+**2026-12-29 — map names whose English was misleading, no speaker involved.** Nineteen English names were changed to say what the feature is, and the comment of `osm_beach_resort` was corrected: it is a managed bathing beach, not a holiday resort. All `unconfirmed`.
+- `osm_access_point` «Titik Akses» → «Papan Lokasi Darurat»
+- `osm_sun_protection` «Toko Pelindung Matahari» → «Toko Awning dan Kerai»
+- `osm_coffee` «Kedai Kopi» → «Toko Biji Kopi»
+- `osm_diving` «Menyelam» → «Loncat Indah»
+- `osm_fireplace` «Perapian» → «Toko Perapian»
+- `osm_craft` «Toko Kerajinan» → «Toko Bahan Kerajinan»
+- `osm_chemist` «Toko Obat» → «Toko Perawatan Diri»
+- `osm_rigger` «Teknisi Rigging» → «Bengkel Tali Kapal Layar»
+- `osm_rc_car` «Mobil Kendali Jarak Jauh» → «Sirkuit Mobil Remote Control»
+- `osm_beauty` «Toko Kecantikan» → «Salon Kecantikan»
+- `osm_food` «Gerai Makanan» → «Toko Makanan»
+- `osm_insulation` «Insulasi» → «Kontraktor Insulasi»
+- `osm_airfield` «Lapangan Terbang» → «Lapangan Terbang Militer»
+- `osm_transit` «Rute Transit» → «Jalur Trem atau MRT»
+- `osm_navigationaid` «Alat Bantu Navigasi» → «Alat Bantu Navigasi Udara»
+- `osm_training_area` «Area Latihan» → «Area Latihan Militer»
+- `osm_signal` «Sinyal» → «Sinyal Kereta Api»
+- `osm_energy` «Perusahaan Energi» → «Toko Peralatan Energi»
+- `osm_beach_resort` «Resor Pantai» → «Pantai dengan Fasilitas»

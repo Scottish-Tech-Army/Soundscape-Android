@@ -653,7 +653,7 @@ Meld eventuele problemen, hoe klein ook, via “Contact opnemen met ondersteunin
     <string name="osm_bird_hide">Vogelkijkhut</string>
     <string name="osm_transformer_tower">Transformatormast</string>
     <string name="osm_generic_object">Algemeen object</string>
-    <string name="osm_signal">Signaal</string>
+    <string name="osm_signal">Spoorwegsein</string>
     <string name="osm_rock">Rots</string>
     <string name="osm_kiln">Keramiekoven</string>
     <string name="osm_crane">Hijskraan</string>
@@ -662,7 +662,7 @@ Meld eventuele problemen, hoe klein ook, via “Contact opnemen met ondersteunin
     <string name="osm_lifeguard_platform">Reddersplatform</string>
     <string name="osm_water_tank">Watertank</string>
     <string name="osm_sty">Varkensstal</string>
-    <string name="osm_navigationaid">Navigatiehulpmiddel</string>
+    <string name="osm_navigationaid">Luchtvaartnavigatiemiddel</string>
     <string name="osm_terminal">Terminal</string>
     <string name="osm_water_tap">Waterkraan</string>
     <string name="osm_water_well">Waterput</string>
@@ -720,7 +720,7 @@ Meld eventuele problemen, hoe klein ook, via “Contact opnemen met ondersteunin
     <string name="osm_wildlife_hide">Observatiehut</string>
     <string name="osm_watchmaker">Horlogemaker</string>
     <string name="osm_tinsmith">Blikslagerij</string>
-    <string name="osm_sun_protection">Zonnebeschermingswinkel</string>
+    <string name="osm_sun_protection">Zonweringsbedrijf</string>
     <string name="osm_sculptor">Beeldhouwatelier</string>
     <string name="osm_metal_construction">Metaalconstructiebedrijf</string>
     <string name="osm_handicraft">Ambachtelijke winkel</string>
@@ -986,7 +986,7 @@ Meld eventuele problemen, hoe klein ook, via “Contact opnemen met ondersteunin
     <string name="osm_handball">Handbalveld</string>
     <string name="osm_golf">Golfbaan</string>
     <string name="osm_gaelic_games">Gaelic-sportveld</string>
-    <string name="osm_diving">Duiklocatie</string>
+    <string name="osm_diving">Schoonspringlocatie</string>
     <string name="osm_darts">Dartlocatie</string>
     <string name="osm_climbing_adventure">Klimpark</string>
     <string name="osm_basketball">Basketbalveld</string>
@@ -1008,7 +1008,7 @@ Meld eventuele problemen, hoe klein ook, via “Contact opnemen met ondersteunin
     <string name="osm_candles">Kaarsenwinkel</string>
     <string name="osm_hardware">IJzerwarenwinkel</string>
     <string name="osm_gas">Gasflessenwinkel</string>
-    <string name="osm_energy">Energiebedrijf</string>
+    <string name="osm_energy">Winkel voor energieapparatuur</string>
     <string name="osm_doityourself">Doe-het-zelfzaak</string>
     <string name="osm_bathroom_furnishing">Badkamerwinkel</string>
     <string name="osm_medical_supply">Winkel voor medische hulpmiddelen</string>
@@ -1109,7 +1109,7 @@ Meld eventuele problemen, hoe klein ook, via “Contact opnemen met ondersteunin
     <string name="osm_sailmaker">Zeilmaker</string>
     <string name="osm_photographic_laboratory">Fotolab</string>
     <string name="osm_photographer">Fotograaf</string>
-    <string name="osm_insulation">Isolatie</string>
+    <string name="osm_insulation">Isolatiebedrijf</string>
     <string name="osm_electrician">Elektricien</string>
     <string name="osm_dressmaker">Naaiatelier</string>
     <string name="osm_caterer">Cateraar</string>
@@ -1123,7 +1123,7 @@ Meld eventuele problemen, hoe klein ook, via “Contact opnemen met ondersteunin
     <string name="osm_religion">Religieuze organisatie</string>
     <string name="osm_kiosk">Kiosk</string>
     <string name="osm_residential">Woongebied</string>
-    <string name="osm_food">Voedselwinkel</string>
+    <string name="osm_food">Levensmiddelenwinkel</string>
     <string name="osm_waterfall">Waterval</string>
     <string name="osm_boatyard">Scheepswerf</string>
     <string name="osm_theme_park">Pretpark</string>
@@ -1169,14 +1169,14 @@ Meld eventuele problemen, hoe klein ook, via “Contact opnemen met ondersteunin
     <string name="osm_alpine_hut">Alpenhut</string>
     <string name="osm_plant">Elektriciteitscentrale</string>
     <string name="osm_insurance">Verzekeringskantoor</string>
-    <string name="osm_airfield">Vliegveld</string>
+    <string name="osm_airfield">Militair vliegveld</string>
     <string name="osm_water_tower">Watertoren</string>
     <string name="osm_pumping_station">Pompstation</string>
     <string name="osm_hot_water_tank">Warmwatertank</string>
     <string name="osm_campanile">Klokkentoren</string>
     <string name="osm_sports_centre">Sportcentrum</string>
     <string name="osm_fitness_centre">Fitnesscentrum</string>
-    <string name="osm_beach_resort">Strandresort</string>
+    <string name="osm_beach_resort">Strandbad</string>
     <string name="osm_village_green">Dorpsgroen</string>
     <string name="osm_ship">Schip</string>
     <string name="osm_memorial">Gedenkteken</string>
@@ -1306,7 +1306,7 @@ Meld eventuele problemen, hoe klein ook, via “Contact opnemen met ondersteunin
     <string name="osm_kent_carriage_gap">Kent-doorgang voor koetsen</string>
     <string name="osm_shared_space">Gedeelde ruimte</string>
     <string name="osm_cliff">Klif</string>
-    <string name="osm_training_area">Oefenterrein</string>
+    <string name="osm_training_area">Militair oefenterrein</string>
     <string name="osm_log">Boomstam</string>
     <string name="osm_jersey_barrier">Betonnen wegafscheiding</string>
     <string name="osm_construction_site">Bouwplaats</string>
@@ -1536,7 +1536,7 @@ Meld eventuele problemen, hoe klein ook, via “Contact opnemen met ondersteunin
     <string name="osm_busway">Busbaan</string>
     <string name="osm_bus_guideway">Geleide busbaan</string>
     <string name="osm_ferry">Veerroute</string>
-    <string name="osm_transit">Route openbaar vervoer</string>
+    <string name="osm_transit">Tram- of metrolijn</string>
     <string name="osm_tunnel">Tunnel</string>
     <string name="directions_transit_stop_near_settlement">%1$s, %2$s</string>
     <string name="directions_transit_stop_near_poi">%1$s bij %2$s</string>

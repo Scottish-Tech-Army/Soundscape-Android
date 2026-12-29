@@ -215,7 +215,8 @@ même temps que pour la France.
 exemple dans la liste des lieux à proximité.
 
 **En anglais :** « Pharmacy », « Drugstore » (médicaments, produits de toilette
-et articles courants), « Chemist Shop » (médicaments et produits de santé).
+et articles courants), « Toiletries Shop » (produits de toilette,
+cosmétiques et produits ménagers, sans médicaments sur ordonnance).
 
 **Ce que dit l'application :** « Pharmacie » pour *pharmacy* et pour
 *drugstore*, « Parapharmacie » pour *chemist*.

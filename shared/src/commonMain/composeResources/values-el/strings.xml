@@ -642,7 +642,7 @@
     <string name="osm_information_point">Πληροφοριακό σημείο</string>
     <string name="osm_wetland">Υγρότοπος</string>
     <string name="osm_mud">Λάσπη</string>
-    <string name="osm_access_point">Σημείο πρόσβασης</string>
+    <string name="osm_access_point">Σημείο αναφοράς έκτακτης ανάγκης</string>
     <string name="osm_life_ring">Σωσίβιο</string>
     <string name="osm_generic_info">Γενική πληροφορία</string>
     <string name="osm_turntable">Περιστρεφόμενη πλατφόρμα</string>
@@ -653,7 +653,7 @@
     <string name="osm_bird_hide">Καταφύγιο παρατήρησης πουλιών</string>
     <string name="osm_transformer_tower">Πύργος μετασχηματιστή</string>
     <string name="osm_generic_object">Γενικό αντικείμενο</string>
-    <string name="osm_signal">Σηματοδότης</string>
+    <string name="osm_signal">Σιδηροδρομικός σηματοδότης</string>
     <string name="osm_rock">Βράχος</string>
     <string name="osm_kiln">Κλίβανος</string>
     <string name="osm_crane">Γερανός</string>
@@ -662,7 +662,7 @@
     <string name="osm_lifeguard_platform">Πλατφόρμα ναυαγοσώστη</string>
     <string name="osm_water_tank">Δεξαμενή νερού</string>
     <string name="osm_sty">Χοιροστάσιο</string>
-    <string name="osm_navigationaid">Βοήθημα ναυσιπλοΐας</string>
+    <string name="osm_navigationaid">Βοήθημα αεροναυτιλίας</string>
     <string name="osm_terminal">Τερματικός σταθμός</string>
     <string name="osm_water_tap">Βρύση νερού</string>
     <string name="osm_water_well">Πηγάδι</string>
@@ -704,7 +704,7 @@
     <string name="osm_trade">Κατάστημα οικοδομικών υλικών</string>
     <string name="osm_garden_centre">Κέντρο κηπουρικών ειδών</string>
     <string name="osm_florist">Ανθοπωλείο</string>
-    <string name="osm_fireplace">Τζάκι</string>
+    <string name="osm_fireplace">Κατάστημα τζακιών</string>
     <string name="osm_massage">Κέντρο μασάζ</string>
     <string name="osm_herbalist">Βοτανοπωλείο</string>
     <string name="osm_bag">Κατάστημα τσαντών</string>
@@ -720,7 +720,7 @@
     <string name="osm_wildlife_hide">Παρατηρητήριο άγριας ζωής</string>
     <string name="osm_watchmaker">Κατάστημα ωρολογοποιού</string>
     <string name="osm_tinsmith">Εργαστήριο τενεκετζή</string>
-    <string name="osm_sun_protection">Κατάστημα αντηλιακών</string>
+    <string name="osm_sun_protection">Κατάστημα τεντών</string>
     <string name="osm_sculptor">Εργαστήριο γλύπτη</string>
     <string name="osm_metal_construction">Εργαστήριο μεταλλικών κατασκευών</string>
     <string name="osm_handicraft">Κατάστημα χειροτεχνίας</string>
@@ -799,7 +799,7 @@
     <string name="osm_books">Βιβλιοπωλείο</string>
     <string name="osm_bookmaker">Πρακτορείο στοιχημάτων</string>
     <string name="osm_photo">Φωτογραφείο</string>
-    <string name="osm_craft">Κατάστημα χειροτεχνίας</string>
+    <string name="osm_craft">Κατάστημα υλικών χειροτεχνίας</string>
     <string name="osm_motorcycle">Κατάστημα μοτοσικλετών</string>
     <string name="osm_hunting">Κατάστημα ειδών κυνηγιού</string>
     <string name="osm_window_blind">Κατάστημα περσίδων</string>
@@ -816,7 +816,7 @@
     <string name="osm_baby_goods">Κατάστημα βρεφικών ειδών</string>
     <string name="osm_tea">Κατάστημα τσαγιού</string>
     <string name="osm_pasta">Κατάστημα ζυμαρικών</string>
-    <string name="osm_coffee">Καφετέρια</string>
+    <string name="osm_coffee">Καφεκοπτείο</string>
     <string name="osm_quango">Δημόσιος φορέας</string>
     <string name="osm_political_party">Πολιτικό κόμμα</string>
     <string name="osm_association">Σύλλογος</string>
@@ -986,7 +986,7 @@
     <string name="osm_handball">Χάντμπολ</string>
     <string name="osm_golf">Γκολφ</string>
     <string name="osm_gaelic_games">Γαελικά παιχνίδια</string>
-    <string name="osm_diving">Καταδύσεις</string>
+    <string name="osm_diving">Καταδύσεις από βατήρα</string>
     <string name="osm_darts">Βελάκια</string>
     <string name="osm_climbing_adventure">Πάρκο αναρρίχησης</string>
     <string name="osm_basketball">Μπάσκετ</string>
@@ -1008,7 +1008,7 @@
     <string name="osm_candles">Κατάστημα κεριών</string>
     <string name="osm_hardware">Κατάστημα εργαλείων και υλικών</string>
     <string name="osm_gas">Κατάστημα φιαλών υγραερίου</string>
-    <string name="osm_energy">Εταιρεία ενέργειας</string>
+    <string name="osm_energy">Κατάστημα ενεργειακών συστημάτων</string>
     <string name="osm_doityourself">Κατάστημα ειδών για το σπίτι (DIY)</string>
     <string name="osm_bathroom_furnishing">Κατάστημα ειδών μπάνιου</string>
     <string name="osm_medical_supply">Κατάστημα ιατρικών ειδών</string>
@@ -1027,7 +1027,7 @@
     <string name="osm_hackerspace">Hackerspace (κοινόχρηστος τεχνολογικός χώρος)</string>
     <string name="osm_lifeguard_base">Σταθμός ναυαγοσωστών</string>
     <string name="osm_roofer">Τεχνίτης στέγης</string>
-    <string name="osm_rigger">Τεχνικός ανάρτησης εξοπλισμού</string>
+    <string name="osm_rigger">Τεχνίτης ξαρτιών ιστιοφόρων</string>
     <string name="osm_parquet_layer">Τεχνίτης τοποθέτησης παρκέ</string>
     <string name="osm_gardener">Κηπουρός</string>
     <string name="osm_stable">Στάβλος</string>
@@ -1109,7 +1109,7 @@
     <string name="osm_sailmaker">Κατασκευαστής ιστίων</string>
     <string name="osm_photographic_laboratory">Φωτογραφικό εργαστήριο</string>
     <string name="osm_photographer">Φωτογράφος</string>
-    <string name="osm_insulation">Μόνωση</string>
+    <string name="osm_insulation">Εταιρεία μονώσεων</string>
     <string name="osm_electrician">Ηλεκτρολόγος</string>
     <string name="osm_dressmaker">Μοδίστρα</string>
     <string name="osm_caterer">Υπηρεσία τροφοδοσίας</string>
@@ -1169,14 +1169,14 @@
     <string name="osm_alpine_hut">Ορεινό καταφύγιο</string>
     <string name="osm_plant">Σταθμός παραγωγής ηλεκτρικής ενέργειας</string>
     <string name="osm_insurance">Γραφείο ασφάλισης</string>
-    <string name="osm_airfield">Μικρό αεροδρόμιο</string>
+    <string name="osm_airfield">Στρατιωτικό αεροδρόμιο</string>
     <string name="osm_water_tower">Υδατόπυργος</string>
     <string name="osm_pumping_station">Αντλιοστάσιο</string>
     <string name="osm_hot_water_tank">Δεξαμενή ζεστού νερού</string>
     <string name="osm_campanile">Καμπαναριό</string>
     <string name="osm_sports_centre">Αθλητικό κέντρο</string>
     <string name="osm_fitness_centre">Γυμναστήριο</string>
-    <string name="osm_beach_resort">Παραθαλάσσιο θέρετρο</string>
+    <string name="osm_beach_resort">Οργανωμένη παραλία</string>
     <string name="osm_village_green">Πλατεία χωριού</string>
     <string name="osm_ship">Πλοίο</string>
     <string name="osm_memorial">Μνημείο</string>
@@ -1274,7 +1274,7 @@
     <string name="osm_pharmacy">Φαρμακείο</string>
     <string name="osm_kneipp_water_cure">Θεραπεία Kneipp με νερό</string>
     <string name="osm_food_court">Χώρος εστίασης</string>
-    <string name="osm_chemist">Φαρμακείο</string>
+    <string name="osm_chemist">Κατάστημα ειδών περιποίησης</string>
     <string name="osm_checkpoint">Σημείο ελέγχου</string>
     <string name="osm_dog_park">Πάρκο σκύλων</string>
     <string name="osm_kissing_gate">Μικρή πύλη (μόνο πεζοί)</string>
@@ -1306,7 +1306,7 @@
     <string name="osm_kent_carriage_gap">Άνοιγμα Kent για άμαξες</string>
     <string name="osm_shared_space">Κοινός χώρος οδικής κυκλοφορίας</string>
     <string name="osm_cliff">Γκρεμός</string>
-    <string name="osm_training_area">Περιοχή εκπαίδευσης</string>
+    <string name="osm_training_area">Πεδίο στρατιωτικών ασκήσεων</string>
     <string name="osm_log">Κορμός δέντρου</string>
     <string name="osm_jersey_barrier">Διαχωριστικό τύπου Jersey</string>
     <string name="osm_construction_site">Εργοτάξιο</string>
@@ -1536,7 +1536,7 @@
     <string name="osm_busway">Λεωφορειόδρομος</string>
     <string name="osm_bus_guideway">Καθοδηγούμενος λεωφορειόδρομος</string>
     <string name="osm_ferry">Δρομολόγιο πορθμείου</string>
-    <string name="osm_transit">Διαδρομή συγκοινωνίας</string>
+    <string name="osm_transit">Γραμμή τραμ ή μετρό</string>
     <string name="osm_tunnel">Σήραγγα</string>
     <string name="directions_transit_stop_near_settlement">%1$s, %2$s</string>
     <string name="directions_transit_stop_near_poi">%1$s κοντά σε %2$s</string>

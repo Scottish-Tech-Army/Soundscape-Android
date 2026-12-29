@@ -119,3 +119,21 @@ Words made consistent: service road «βοηθητικός δρόμος», holdi
 Kept as Microsoft's: `osm_telephone`.
 
 Left for a speaker: `osm_dock` «Δεξαμενή» is also a tank («Προβλήτα»?); `osm_pavillion` «Κιόσκι» is a kiosk, but a sports pavilion is meant; `osm_chemist` is «Φαρμακείο», the same as the pharmacy.
+
+**2026-12-29 — map names whose English was misleading, no speaker involved.** Nineteen English names were changed to say what the feature is, and the comment of `osm_beach_resort` was corrected: it is a managed bathing beach, not a holiday resort. All `unconfirmed`.
+- `osm_access_point` «Σημείο πρόσβασης» → «Σημείο αναφοράς έκτακτης ανάγκης»
+- `osm_sun_protection` «Κατάστημα αντηλιακών» → «Κατάστημα τεντών»
+- `osm_coffee` «Καφετέρια» → «Καφεκοπτείο»
+- `osm_diving` «Καταδύσεις» → «Καταδύσεις από βατήρα»
+- `osm_fireplace` «Τζάκι» → «Κατάστημα τζακιών»
+- `osm_craft` «Κατάστημα χειροτεχνίας» → «Κατάστημα υλικών χειροτεχνίας»
+- `osm_chemist` «Φαρμακείο» → «Κατάστημα ειδών περιποίησης»
+- `osm_rigger` «Τεχνικός ανάρτησης εξοπλισμού» → «Τεχνίτης ξαρτιών ιστιοφόρων»
+- `osm_insulation` «Μόνωση» → «Εταιρεία μονώσεων»
+- `osm_airfield` «Μικρό αεροδρόμιο» → «Στρατιωτικό αεροδρόμιο»
+- `osm_transit` «Διαδρομή συγκοινωνίας» → «Γραμμή τραμ ή μετρό»
+- `osm_navigationaid` «Βοήθημα ναυσιπλοΐας» → «Βοήθημα αεροναυτιλίας»
+- `osm_training_area` «Περιοχή εκπαίδευσης» → «Πεδίο στρατιωτικών ασκήσεων»
+- `osm_signal` «Σηματοδότης» → «Σιδηροδρομικός σηματοδότης»
+- `osm_energy` «Εταιρεία ενέργειας» → «Κατάστημα ενεργειακών συστημάτων»
+- `osm_beach_resort` «Παραθαλάσσιο θέρετρο» → «Οργανωμένη παραλία»

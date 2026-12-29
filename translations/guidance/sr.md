@@ -118,3 +118,20 @@ Left for a speaker:
 - `menu_audio_tutorial` «Вођени водич» is a tautology ("guided guide"), as in Croatian. «Вођено упутство»? It is also quoted in the help and the tour.
 
 **2026-12-28 — changes from the full review undone after checking the map data, no speaker involved.** `osm_paddle_tennis` is «Падел тенис» again. The English note says padel, and in OpenStreetMap most courts tagged `sport=paddle_tennis` are padel courts: about 91% of the 1,180 are outside the US and Canada, where real paddle tennis is rare. Don't change it to paddle tennis. `osm_mast` is «Стуб» again. «Антенски стуб» was too narrow: in OpenStreetMap about 60% of masts are for communications, but 30% carry lights.
+
+**2026-12-29 — map names whose English was misleading, no speaker involved.** Nineteen English names were changed to say what the feature is, and the comment of `osm_beach_resort` was corrected: it is a managed bathing beach, not a holiday resort. All `unconfirmed`.
+- `osm_access_point` «Приступна тачка» → «Ознака локације за хитне службе»
+- `osm_sun_protection` «Продавница заштите од сунца» → «Радња за тенде и ролетне»
+- `osm_diving` «Роњење» → «Скокови у воду»
+- `osm_fireplace` «Камин» → «Продавница камина»
+- `osm_craft` «Продавница рукотворина» → «Продавница материјала за ручни рад»
+- `osm_rigger` «Ригер» → «Радионица за опрему једрилица»
+- `osm_rc_car` «Аутомобил на даљинско управљање» → «Стаза за аутомобиле на даљинско управљање»
+- `osm_insulation` «Изолација» → «Изолатерска фирма»
+- `osm_airfield` «Летилиште» → «Војни аеродром»
+- `osm_transit` «Линија јавног превоза» → «Трамвајска или метро линија»
+- `osm_navigationaid` «Навигационо помагало» → «Ваздухопловно навигационо средство»
+- `osm_training_area` «Подручје за обуку» → «Војни полигон»
+- `osm_signal` «Сигнал» → «Железнички сигнал»
+- `osm_energy` «Енергетска компанија» → «Продавница соларне и енергетске опреме»
+- `osm_beach_resort` «Плажно одмаралиште» → «Уређена плажа»

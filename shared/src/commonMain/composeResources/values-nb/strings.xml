@@ -642,7 +642,7 @@ Fortsett gjerne å rapportere eventuelle problemer, uansett hvor små de er, via
     <string name="osm_information_point">Informasjonspunkt</string>
     <string name="osm_wetland">Våtmark</string>
     <string name="osm_mud">Gjørme</string>
-    <string name="osm_access_point">Tilgangspunkt</string>
+    <string name="osm_access_point">Redningspunkt</string>
     <string name="osm_life_ring">Livbøye</string>
     <string name="osm_generic_info">Generell informasjon</string>
     <string name="osm_turntable">Dreieskive</string>
@@ -653,7 +653,7 @@ Fortsett gjerne å rapportere eventuelle problemer, uansett hvor små de er, via
     <string name="osm_bird_hide">Fugleskjul</string>
     <string name="osm_transformer_tower">Transformatortårn</string>
     <string name="osm_generic_object">Generelt objekt</string>
-    <string name="osm_signal">Signal</string>
+    <string name="osm_signal">Jernbanesignal</string>
     <string name="osm_rock">Stein</string>
     <string name="osm_kiln">Brenneovn</string>
     <string name="osm_crane">Kran</string>
@@ -662,7 +662,7 @@ Fortsett gjerne å rapportere eventuelle problemer, uansett hvor små de er, via
     <string name="osm_lifeguard_platform">Livreddertårn</string>
     <string name="osm_water_tank">Vanntank</string>
     <string name="osm_sty">Grisebinge</string>
-    <string name="osm_navigationaid">Navigasjonsmerke</string>
+    <string name="osm_navigationaid">Flynavigasjonsanlegg</string>
     <string name="osm_terminal">Terminal</string>
     <string name="osm_water_tap">Vannkran</string>
     <string name="osm_water_well">Brønn</string>
@@ -704,7 +704,7 @@ Fortsett gjerne å rapportere eventuelle problemer, uansett hvor små de er, via
     <string name="osm_trade">Byggevarehandel</string>
     <string name="osm_garden_centre">Hagesenter</string>
     <string name="osm_florist">Blomsterbutikk</string>
-    <string name="osm_fireplace">Peis</string>
+    <string name="osm_fireplace">Peisbutikk</string>
     <string name="osm_massage">Massasje</string>
     <string name="osm_herbalist">Urtebutikk</string>
     <string name="osm_bag">Veskebutikk</string>
@@ -720,7 +720,7 @@ Fortsett gjerne å rapportere eventuelle problemer, uansett hvor små de er, via
     <string name="osm_wildlife_hide">Viltobservasjonsskjul</string>
     <string name="osm_watchmaker">Urmaker</string>
     <string name="osm_tinsmith">Blikkenslagerverksted</string>
-    <string name="osm_sun_protection">Butikk for solbeskyttelse</string>
+    <string name="osm_sun_protection">Butikk for solskjerming</string>
     <string name="osm_sculptor">Skulptørverksted</string>
     <string name="osm_metal_construction">Metallverksted</string>
     <string name="osm_handicraft">Håndverksbutikk</string>
@@ -799,7 +799,7 @@ Fortsett gjerne å rapportere eventuelle problemer, uansett hvor små de er, via
     <string name="osm_books">Bokhandel</string>
     <string name="osm_bookmaker">Bookmakerbutikk</string>
     <string name="osm_photo">Fotobutikk</string>
-    <string name="osm_craft">Hobby- og håndverksbutikk</string>
+    <string name="osm_craft">Hobbybutikk</string>
     <string name="osm_motorcycle">Motorsykkelbutikk</string>
     <string name="osm_hunting">Jaktbutikk</string>
     <string name="osm_window_blind">Persiennebutikk</string>
@@ -816,7 +816,7 @@ Fortsett gjerne å rapportere eventuelle problemer, uansett hvor små de er, via
     <string name="osm_baby_goods">Babyutstyrsbutikk</string>
     <string name="osm_tea">Tebutikk</string>
     <string name="osm_pasta">Pastabutikk</string>
-    <string name="osm_coffee">Kafé</string>
+    <string name="osm_coffee">Kaffebutikk</string>
     <string name="osm_quango">Offentlig organ</string>
     <string name="osm_political_party">Politisk parti</string>
     <string name="osm_association">Forening</string>
@@ -928,7 +928,7 @@ Fortsett gjerne å rapportere eventuelle problemer, uansett hvor små de er, via
     <string name="osm_interior_decoration">Interiørbutikk</string>
     <string name="osm_houseware">Husholdningsbutikk</string>
     <string name="osm_erotic">Erotikkbutikk</string>
-    <string name="osm_beauty">Skjønnhetsbutikk</string>
+    <string name="osm_beauty">Skjønnhetssalong</string>
     <string name="osm_wine">Vinbutikk</string>
     <string name="osm_dairy">Meieributikk</string>
     <string name="osm_cheese">Ostebutikk</string>
@@ -986,7 +986,7 @@ Fortsett gjerne å rapportere eventuelle problemer, uansett hvor små de er, via
     <string name="osm_handball">Håndballbane</string>
     <string name="osm_golf">Golfbane</string>
     <string name="osm_gaelic_games">Gælisk idrettsbane</string>
-    <string name="osm_diving">Dykking</string>
+    <string name="osm_diving">Stuping</string>
     <string name="osm_darts">Dart</string>
     <string name="osm_climbing_adventure">Klatrepark</string>
     <string name="osm_basketball">Basketballbane</string>
@@ -1008,7 +1008,7 @@ Fortsett gjerne å rapportere eventuelle problemer, uansett hvor små de er, via
     <string name="osm_candles">Lysbutikk</string>
     <string name="osm_hardware">Jernvarehandel</string>
     <string name="osm_gas">Gassflaskebutikk</string>
-    <string name="osm_energy">Energiselskap</string>
+    <string name="osm_energy">Energiutstyrsbutikk</string>
     <string name="osm_doityourself">Gjør-det-selv-butikk</string>
     <string name="osm_bathroom_furnishing">Baderomsbutikk</string>
     <string name="osm_medical_supply">Medisinsk utstyrsbutikk</string>
@@ -1027,7 +1027,7 @@ Fortsett gjerne å rapportere eventuelle problemer, uansett hvor små de er, via
     <string name="osm_hackerspace">Hackerspace</string>
     <string name="osm_lifeguard_base">Livredderstasjon</string>
     <string name="osm_roofer">Taktekker</string>
-    <string name="osm_rigger">Riggarbeider</string>
+    <string name="osm_rigger">Riggverksted for seilbåter</string>
     <string name="osm_parquet_layer">Parkettlegger</string>
     <string name="osm_gardener">Gartner</string>
     <string name="osm_stable">Stall</string>
@@ -1109,7 +1109,7 @@ Fortsett gjerne å rapportere eventuelle problemer, uansett hvor små de er, via
     <string name="osm_sailmaker">Seilmaker</string>
     <string name="osm_photographic_laboratory">Fotolaboratorium</string>
     <string name="osm_photographer">Fotograf</string>
-    <string name="osm_insulation">Isolasjon</string>
+    <string name="osm_insulation">Isolasjonsfirma</string>
     <string name="osm_electrician">Elektriker</string>
     <string name="osm_dressmaker">Syerske</string>
     <string name="osm_caterer">Cateringtjeneste</string>
@@ -1123,7 +1123,7 @@ Fortsett gjerne å rapportere eventuelle problemer, uansett hvor små de er, via
     <string name="osm_religion">Religiøs organisasjon</string>
     <string name="osm_kiosk">Kiosk</string>
     <string name="osm_residential">Boligområde</string>
-    <string name="osm_food">Matutsalg</string>
+    <string name="osm_food">Matbutikk</string>
     <string name="osm_waterfall">Foss</string>
     <string name="osm_boatyard">Båtverft</string>
     <string name="osm_theme_park">Fornøyelsespark</string>
@@ -1169,14 +1169,14 @@ Fortsett gjerne å rapportere eventuelle problemer, uansett hvor små de er, via
     <string name="osm_alpine_hut">Fjellhytte</string>
     <string name="osm_plant">Kraftverk</string>
     <string name="osm_insurance">Forsikringskontor</string>
-    <string name="osm_airfield">Flyfelt</string>
+    <string name="osm_airfield">Militær flyplass</string>
     <string name="osm_water_tower">Vanntårn</string>
     <string name="osm_pumping_station">Pumpestasjon</string>
     <string name="osm_hot_water_tank">Varmtvannstank</string>
     <string name="osm_campanile">Klokketårn</string>
     <string name="osm_sports_centre">Idrettssenter</string>
     <string name="osm_fitness_centre">Treningssenter</string>
-    <string name="osm_beach_resort">Strandresort</string>
+    <string name="osm_beach_resort">Badestrand med fasiliteter</string>
     <string name="osm_village_green">Felles grøntområde</string>
     <string name="osm_ship">Skip</string>
     <string name="osm_memorial">Minnesmerke</string>
@@ -1274,7 +1274,7 @@ Fortsett gjerne å rapportere eventuelle problemer, uansett hvor små de er, via
     <string name="osm_pharmacy">Apotek</string>
     <string name="osm_kneipp_water_cure">Kneipp-vannkur</string>
     <string name="osm_food_court">Felles spiseområde</string>
-    <string name="osm_chemist">Apotek</string>
+    <string name="osm_chemist">Helse- og skjønnhetsbutikk</string>
     <string name="osm_checkpoint">Kontrollpunkt</string>
     <string name="osm_dog_park">Hundepark</string>
     <string name="osm_kissing_gate">Passasjegrind</string>
@@ -1306,7 +1306,7 @@ Fortsett gjerne å rapportere eventuelle problemer, uansett hvor små de er, via
     <string name="osm_kent_carriage_gap">Kent-vognspalte</string>
     <string name="osm_shared_space">Delt trafikkareal</string>
     <string name="osm_cliff">Klippe</string>
-    <string name="osm_training_area">Øvingsområde</string>
+    <string name="osm_training_area">Militært øvingsområde</string>
     <string name="osm_log">Tømmerstokk</string>
     <string name="osm_jersey_barrier">Betongbarriere</string>
     <string name="osm_construction_site">Byggeplass</string>
@@ -1536,7 +1536,7 @@ Fortsett gjerne å rapportere eventuelle problemer, uansett hvor små de er, via
     <string name="osm_busway">Bussvei</string>
     <string name="osm_bus_guideway">Guidet bussvei</string>
     <string name="osm_ferry">Fergerute</string>
-    <string name="osm_transit">Kollektivrute</string>
+    <string name="osm_transit">Trikk- eller T-banelinje</string>
     <string name="osm_tunnel">Tunnel</string>
     <string name="directions_transit_stop_near_settlement">%1$s, %2$s</string>
     <string name="directions_transit_stop_near_poi">%1$s nær %2$s</string>

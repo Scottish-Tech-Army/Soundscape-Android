@@ -119,3 +119,22 @@ Left for a speaker:
 
 **2026-12-28 — findings of `scripts/check-translations.py`, no speaker involved.** Names that two different features shared, or that differed for the same English, compared with the names in OpenStreetMap's editor where it has them. All `unconfirmed`.
 - `osm_newsagent` «Trafika» → «Prodajalna časopisov»
+
+**2026-12-29 — map names whose English was misleading, no speaker involved.** Nineteen English names were changed to say what the feature is, and the comment of `osm_beach_resort` was corrected: it is a managed bathing beach, not a holiday resort. All `unconfirmed`.
+- `osm_access_point` «Dostopna točka» → «Reševalna točka»
+- `osm_sun_protection` «Trgovina z zaščito pred soncem» → «Izdelava senčil»
+- `osm_coffee` «Kavarna» → «Trgovina s kavo»
+- `osm_diving` «Potapljanje» → «Skoki v vodo»
+- `osm_fireplace` «Kamin» → «Trgovina s kamini»
+- `osm_craft` «Trgovina z ročnimi izdelki» → «Trgovina z ustvarjalnim materialom»
+- `osm_rigger` «Riger» → «Izdelovalec ladijskega vrvja»
+- `osm_rc_car` «Radijsko vodeni avtomobil» → «Proga za radijsko vodene avtomobile»
+- `osm_food` «Ponudnik hrane» → «Živilska trgovina»
+- `osm_insulation` «Izolacija» → «Izolacijska dela»
+- `osm_airfield` «Vzletišče» → «Vojaško letališče»
+- `osm_transit` «Linija javnega prevoza» → «Proga tramvaja ali podzemne železnice»
+- `osm_navigationaid` «Navigacijska oznaka» → «Navigacijska naprava za letala»
+- `osm_training_area` «Vadbeno območje» → «Vojaško vadbišče»
+- `osm_signal` «Signal» → «Železniški signal»
+- `osm_energy` «Energetsko podjetje» → «Trgovina z energetsko opremo»
+- `osm_beach_resort` «Plažno letovišče» → «Urejena plaža»

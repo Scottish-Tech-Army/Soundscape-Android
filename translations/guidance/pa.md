@@ -115,3 +115,24 @@ Left for a speaker:
 - `osm_pitch_free_flying` «ਪੈਰਾਗਲਾਈਡਿੰਗ ਥਾਂ» → «ਪੈਰਾਗਲਾਈਡਿੰਗ ਦੀ ਥਾਂ»
 - `osm_water_tank` «ਪਾਣੀ ਦੀ ਟੈਂਕੀ» → «ਅੱਗ ਬੁਝਾਊ ਪਾਣੀ ਦੀ ਟੈਂਕੀ»
 - `osm_swimming_area` «ਤੈਰਾਕੀ ਖੇਤਰ» → «ਤੈਰਾਕੀ ਵਾਲੀ ਥਾਂ»
+
+**2026-12-29 — map names whose English was misleading, no speaker involved.** Nineteen English names were changed to say what the feature is, and the comment of `osm_beach_resort` was corrected: it is a managed bathing beach, not a holiday resort. All `unconfirmed`.
+- `osm_access_point` «ਪਹੁੰਚ ਬਿੰਦੂ» → «ਐਮਰਜੈਂਸੀ ਟਿਕਾਣਾ ਬੋਰਡ»
+- `osm_sun_protection` «ਧੁੱਪ ਤੋਂ ਬਚਾਅ ਦੇ ਸਮਾਨ ਦੀ ਦੁਕਾਨ» → «ਧੁੱਪ ਰੋਕਣ ਵਾਲੇ ਪਰਦਿਆਂ ਦੀ ਦੁਕਾਨ»
+- `osm_coffee` «ਕੌਫ਼ੀ ਦੀ ਦੁਕਾਨ» → «ਕੌਫ਼ੀ ਬੀਨਜ਼ ਦੀ ਦੁਕਾਨ»
+- `osm_diving` «ਗੋਤਾਖੋਰੀ» → «ਡਾਈਵਿੰਗ ਬੋਰਡ»
+- `osm_fireplace` «ਅੰਗੀਠੀ» → «ਅੰਗੀਠੀਆਂ ਦੀ ਦੁਕਾਨ»
+- `osm_craft` «ਦਸਤਕਾਰੀ ਸਮਾਨ ਦੀ ਦੁਕਾਨ» → «ਕਲਾ ਅਤੇ ਸ਼ਿਲਪ ਸਮੱਗਰੀ ਦੀ ਦੁਕਾਨ»
+- `osm_chemist` «ਕੈਮਿਸਟ ਦੀ ਦੁਕਾਨ» → «ਸਾਬਣ ਅਤੇ ਸਫ਼ਾਈ ਸਮਾਨ ਦੀ ਦੁਕਾਨ»
+- `osm_rigger` «ਰਿਗਰ» → «ਬਾਦਬਾਨੀ ਰੱਸਿਆਂ ਦਾ ਕਾਰੀਗਰ»
+- `osm_rc_car` «ਰਿਮੋਟ ਕੰਟਰੋਲ ਕਾਰ» → «ਰਿਮੋਟ ਕੰਟਰੋਲ ਕਾਰ ਟਰੈਕ»
+- `osm_food` «ਖਾਣ-ਪੀਣ ਦੀ ਦੁਕਾਨ» → «ਖਾਣ ਵਾਲੇ ਸਮਾਨ ਦੀ ਦੁਕਾਨ»
+- `osm_insulation` «ਇਨਸੂਲੇਸ਼ਨ» → «ਇਨਸੂਲੇਸ਼ਨ ਕਰਨ ਵਾਲੇ»
+- `osm_airfield` «ਹਵਾਈ ਪੱਟੀ» → «ਫ਼ੌਜੀ ਹਵਾਈ ਪੱਟੀ»
+- `osm_tea` «ਚਾਹ ਦੀ ਦੁਕਾਨ» → «ਚਾਹ ਪੱਤੀ ਦੀ ਦੁਕਾਨ»
+- `osm_transit` «ਆਵਾਜਾਈ ਰੂਟ» → «ਟਰਾਮ ਜਾਂ ਮੈਟਰੋ ਲਾਈਨ»
+- `osm_navigationaid` «ਨੇਵੀਗੇਸ਼ਨ ਸਹਾਇਕ» → «ਹਵਾਈ ਜਹਾਜ਼ਾਂ ਲਈ ਮਾਰਗ ਸੰਕੇਤ»
+- `osm_training_area` «ਸਿਖਲਾਈ ਖੇਤਰ» → «ਫ਼ੌਜੀ ਸਿਖਲਾਈ ਖੇਤਰ»
+- `osm_signal` «ਸਿਗਨਲ» → «ਰੇਲਵੇ ਸਿਗਨਲ»
+- `osm_energy` «ਊਰਜਾ ਕੰਪਨੀ» → «ਊਰਜਾ ਉਪਕਰਣਾਂ ਦੀ ਦੁਕਾਨ»
+- `osm_beach_resort` «ਬੀਚ ਰਿਜ਼ੌਰਟ» → «ਸਹੂਲਤਾਂ ਵਾਲਾ ਸਮੁੰਦਰੀ ਕੰਢਾ»

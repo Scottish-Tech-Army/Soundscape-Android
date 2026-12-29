@@ -102,3 +102,25 @@ Words made consistent: tunnel «সুড়ঙ্গ» (not «টানেল»
 Left for a speaker:
 - `osm_pillory` «কাষ্ঠদণ্ড» is just a wooden rod. Is there a word for a pillory?
 - `osm_geyser` has the same words as `osm_hot_spring`, «উষ্ণ প্রস্রবণ». Is there a word that keeps the eruption?
+
+**2026-12-29 — map names whose English was misleading, no speaker involved.** Nineteen English names were changed to say what the feature is, and the comment of `osm_beach_resort` was corrected: it is a managed bathing beach, not a holiday resort. All `unconfirmed`.
+- `osm_access_point` «প্রবেশ বিন্দু» → «জরুরি অবস্থান ফলক»
+- `osm_sun_protection` «রোদ থেকে সুরক্ষার দোকান» → «সানশেড ও ব্লাইন্ডের দোকান»
+- `osm_coffee` «কফির দোকান» → «কফি বীজ ও গুঁড়োর দোকান»
+- `osm_diving` «ডাইভিং» → «ডাইভিং বোর্ড»
+- `osm_fireplace` «ফায়ারপ্লেস» → «ফায়ারপ্লেসের দোকান»
+- `osm_craft` «কারুশিল্পের দোকান» → «কারুশিল্পের উপকরণের দোকান»
+- `osm_chemist` «কেমিস্টের দোকান» → «টয়লেট্রিজের দোকান»
+- `osm_rigger` «রিগিং কর্মী» → «পালতোলা নৌকার দড়ির কারিগর»
+- `osm_rc_car` «রিমোট-কন্ট্রোল গাড়ি» → «রিমোট-কন্ট্রোল গাড়ির ট্র্যাক»
+- `osm_beauty` «সৌন্দর্য পণ্যের দোকান» → «বিউটি পার্লার»
+- `osm_food` «খাবারের দোকান» → «খাদ্যসামগ্রীর দোকান»
+- `osm_insulation` «নিরোধক» → «তাপ নিরোধক বসানোর কারিগর»
+- `osm_airfield` «বিমানক্ষেত্র» → «সামরিক বিমানঘাঁটি»
+- `osm_tea` «চায়ের দোকান» → «চা পাতার দোকান»
+- `osm_transit` «ট্রানজিট রুট» → «ট্রাম বা মেট্রো লাইন»
+- `osm_navigationaid` «নেভিগেশন সহায়ক» → «বিমানের দিকনির্দেশক»
+- `osm_training_area` «প্রশিক্ষণ এলাকা» → «সামরিক প্রশিক্ষণ এলাকা»
+- `osm_signal` «সিগন্যাল» → «রেল সিগন্যাল»
+- `osm_energy` «জ্বালানি সংস্থা» → «বিদ্যুৎ উৎপাদন সরঞ্জামের দোকান»
+- `osm_beach_resort` «সৈকত রিসোর্ট» → «সুবিধাযুক্ত স্নানের সৈকত»

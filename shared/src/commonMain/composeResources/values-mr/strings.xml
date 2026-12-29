@@ -37,7 +37,7 @@
     <string name="osm_wrestling">कुस्ती</string>
     <string name="osm_toboggan">टोबोगन</string>
     <string name="osm_skiing">स्कीइंग</string>
-    <string name="osm_rc_car">रिमोट-कंट्रोल कार</string>
+    <string name="osm_rc_car">रिमोट-कंट्रोल कार ट्रॅक</string>
     <string name="osm_paddle_tennis">पॅडल टेनिस</string>
     <string name="osm_hockey">हॉकी</string>
     <string name="osm_fencing">तलवारबाजी</string>
@@ -92,7 +92,7 @@
     <string name="osm_interior_decoration">गृहसजावट दुकान</string>
     <string name="osm_houseware">घरगुती वस्तूंचे दुकान</string>
     <string name="osm_erotic">प्रौढ वस्तूंचे दुकान</string>
-    <string name="osm_beauty">सौंदर्य दुकान</string>
+    <string name="osm_beauty">ब्युटी पार्लर</string>
     <string name="osm_wine">वाइन दुकान</string>
     <string name="osm_dairy">दुधाचे दुकान</string>
     <string name="osm_cheese">चीज दुकान</string>
@@ -150,7 +150,7 @@
     <string name="osm_handball">हँडबॉल</string>
     <string name="osm_golf">गोल्फ</string>
     <string name="osm_gaelic_games">गेलिक खेळ</string>
-    <string name="osm_diving">डायव्हिंग</string>
+    <string name="osm_diving">डायव्हिंग बोर्ड</string>
     <string name="osm_darts">डार्ट्स</string>
     <string name="osm_climbing_adventure">साहसी गिर्यारोहण</string>
     <string name="osm_basketball">बास्केटबॉल</string>
@@ -172,7 +172,7 @@
     <string name="osm_candles">मेणबत्ती दुकान</string>
     <string name="osm_hardware">हार्डवेअर दुकान</string>
     <string name="osm_gas">गॅस सिलिंडर दुकान</string>
-    <string name="osm_energy">ऊर्जा कंपनी</string>
+    <string name="osm_energy">ऊर्जा उपकरणांचे दुकान</string>
     <string name="osm_doityourself">गृह सुधारणा दुकान</string>
     <string name="osm_bathroom_furnishing">बाथरूम साहित्य दुकान</string>
     <string name="osm_medical_supply">वैद्यकीय साहित्य दुकान</string>
@@ -191,7 +191,7 @@
     <string name="osm_hackerspace">हॅकरस्पेस</string>
     <string name="osm_lifeguard_base">जीवरक्षक तळ</string>
     <string name="osm_roofer">छप्पर कारागीर</string>
-    <string name="osm_rigger">रिगिंग कारागीर</string>
+    <string name="osm_rigger">शिडाच्या बोटींच्या दोऱ्यांचा कारागीर</string>
     <string name="osm_parquet_layer">पारकेट फ्लोअरिंग कारागीर</string>
     <string name="osm_gardener">माळी</string>
     <string name="osm_stable">तबेला</string>
@@ -273,7 +273,7 @@
     <string name="osm_sailmaker">शीड बनवणारा</string>
     <string name="osm_photographic_laboratory">छायाचित्र प्रयोगशाळा</string>
     <string name="osm_photographer">छायाचित्रकार</string>
-    <string name="osm_insulation">इन्सुलेशन</string>
+    <string name="osm_insulation">इन्सुलेशन सेवा</string>
     <string name="osm_electrician">इलेक्ट्रिशियन</string>
     <string name="osm_dressmaker">पोशाख शिवणारा</string>
     <string name="osm_caterer">खानपान सेवा</string>
@@ -287,7 +287,7 @@
     <string name="osm_religion">धार्मिक संस्था</string>
     <string name="osm_kiosk">कियॉस्क</string>
     <string name="osm_residential">निवासी क्षेत्र</string>
-    <string name="osm_food">खाद्यपदार्थ विक्री ठिकाण</string>
+    <string name="osm_food">खाद्यपदार्थांचे दुकान</string>
     <string name="osm_waterfall">धबधबा</string>
     <string name="osm_boatyard">बोट यार्ड</string>
     <string name="osm_theme_park">थीम पार्क</string>
@@ -334,7 +334,7 @@
     <string name="osm_alpine_hut">पर्वतीय निवारा</string>
     <string name="osm_wetland">पाणथळ जागा</string>
     <string name="osm_mud">चिखल</string>
-    <string name="osm_access_point">प्रवेश बिंदू</string>
+    <string name="osm_access_point">आपत्कालीन स्थान फलक</string>
     <string name="osm_life_ring">जीवरक्षक रिंग</string>
     <string name="osm_generic_info">सर्वसाधारण माहिती</string>
     <string name="osm_turntable">फिरता प्लॅटफॉर्म</string>
@@ -345,7 +345,7 @@
     <string name="osm_bird_hide">पक्षी निरीक्षण कक्ष</string>
     <string name="osm_transformer_tower">रोहित्र मनोरा</string>
     <string name="osm_generic_object">सर्वसाधारण वस्तू</string>
-    <string name="osm_signal">सिग्नल</string>
+    <string name="osm_signal">रेल्वे सिग्नल</string>
     <string name="osm_rock">खडक</string>
     <string name="osm_kiln">भट्टी</string>
     <string name="osm_crane">क्रेन</string>
@@ -354,7 +354,7 @@
     <string name="osm_lifeguard_platform">जीवरक्षक मचाण</string>
     <string name="osm_water_tank">पाण्याची टाकी</string>
     <string name="osm_sty">डुकरांचा गोठा</string>
-    <string name="osm_navigationaid">नौवहन साधन</string>
+    <string name="osm_navigationaid">विमान दिशादर्शक उपकरण</string>
     <string name="osm_terminal">टर्मिनल</string>
     <string name="osm_water_tap">पाण्याचा नळ</string>
     <string name="osm_water_well">विहीर</string>
@@ -396,7 +396,7 @@
     <string name="osm_trade">बांधकाम साहित्य दुकान</string>
     <string name="osm_garden_centre">बागकाम केंद्र</string>
     <string name="osm_florist">फुलांचे दुकान</string>
-    <string name="osm_fireplace">शेगडी</string>
+    <string name="osm_fireplace">फायरप्लेसचे दुकान</string>
     <string name="osm_massage">मसाज</string>
     <string name="osm_herbalist">औषधी वनस्पती दुकान</string>
     <string name="osm_bag">बॅग दुकान</string>
@@ -412,7 +412,7 @@
     <string name="osm_wildlife_hide">वन्यजीव निरीक्षण कक्ष</string>
     <string name="osm_watchmaker">घड्याळ दुरुस्ती दुकान</string>
     <string name="osm_tinsmith">पत्रा कारागीर दुकान</string>
-    <string name="osm_sun_protection">सूर्यसंरक्षण दुकान</string>
+    <string name="osm_sun_protection">ऑनिंग आणि ब्लाइंड्स कारागीर</string>
     <string name="osm_sculptor">शिल्पकार स्टुडिओ</string>
     <string name="osm_metal_construction">धातू बांधकाम कार्यशाळा</string>
     <string name="osm_handicraft">हस्तकला दुकान</string>
@@ -491,7 +491,7 @@
     <string name="osm_books">पुस्तक दुकान</string>
     <string name="osm_bookmaker">सट्टा दुकान</string>
     <string name="osm_photo">फोटो दुकान</string>
-    <string name="osm_craft">कारागिरी दुकान</string>
+    <string name="osm_craft">हस्तकला साहित्य दुकान</string>
     <string name="osm_motorcycle">मोटरसायकल दुकान</string>
     <string name="osm_hunting">शिकार साहित्य दुकान</string>
     <string name="osm_window_blind">ब्लाइंड्सचे दुकान</string>
@@ -506,9 +506,9 @@
     <string name="osm_jewelry">दागिन्यांचे दुकान</string>
     <string name="osm_boutique">बुटीक दुकान</string>
     <string name="osm_baby_goods">बाळांच्या वस्तूंचे दुकान</string>
-    <string name="osm_tea">चहा दुकान</string>
+    <string name="osm_tea">चहा पावडरचे दुकान</string>
     <string name="osm_pasta">पास्ता दुकान</string>
-    <string name="osm_coffee">कॉफी शॉप</string>
+    <string name="osm_coffee">कॉफी पावडरचे दुकान</string>
     <string name="osm_quango">सार्वजनिक संस्था</string>
     <string name="osm_political_party">राजकीय पक्ष</string>
     <string name="osm_association">संघटना</string>
@@ -558,14 +558,14 @@
     <string name="osm_fishing">मासेमारी</string>
     <string name="osm_plant">वीज केंद्र</string>
     <string name="osm_insurance">विमा कार्यालय</string>
-    <string name="osm_airfield">हवाई पट्टी</string>
+    <string name="osm_airfield">लष्करी हवाई पट्टी</string>
     <string name="osm_water_tower">जलमनोरा</string>
     <string name="osm_pumping_station">पंपिंग स्टेशन</string>
     <string name="osm_hot_water_tank">गरम पाण्याची टाकी</string>
     <string name="osm_campanile">घंटाघर</string>
     <string name="osm_sports_centre">क्रीडा केंद्र</string>
     <string name="osm_fitness_centre">फिटनेस सेंटर</string>
-    <string name="osm_beach_resort">बीच रिसॉर्ट</string>
+    <string name="osm_beach_resort">सुविधा असलेला समुद्रकिनारा</string>
     <string name="osm_village_green">गावातील हिरवळ</string>
     <string name="osm_ship">जहाज</string>
     <string name="osm_memorial">स्मारक</string>
@@ -667,7 +667,7 @@
     <string name="osm_pharmacy">फार्मसी</string>
     <string name="osm_kneipp_water_cure">नाइप जलोपचार</string>
     <string name="osm_food_court">फूड कोर्ट</string>
-    <string name="osm_chemist">केमिस्ट दुकान</string>
+    <string name="osm_chemist">प्रसाधन व स्वच्छता साहित्य दुकान</string>
     <string name="osm_checkpoint">तपासणी नाका</string>
     <string name="osm_dog_park">कुत्र्यांसाठी उद्यान</string>
     <string name="osm_kissing_gate">किसिंग गेट</string>
@@ -703,7 +703,7 @@
     <string name="osm_kent_carriage_gap">केंट कॅरेज गॅप</string>
     <string name="osm_shared_space">सामायिक क्षेत्र</string>
     <string name="osm_cliff">कडा</string>
-    <string name="osm_training_area">प्रशिक्षण क्षेत्र</string>
+    <string name="osm_training_area">लष्करी प्रशिक्षण क्षेत्र</string>
     <string name="osm_log">ओंडका</string>
     <string name="osm_jersey_barrier">जर्सी बॅरियर</string>
     <string name="osm_construction_site">बांधकाम स्थळ</string>
@@ -1015,7 +1015,7 @@
     <string name="osm_busway">बस रस्ता</string>
     <string name="osm_bus_guideway">मार्गदर्शित बस मार्ग</string>
     <string name="osm_ferry">फेरी मार्ग</string>
-    <string name="osm_transit">सार्वजनिक वाहतूक मार्ग</string>
+    <string name="osm_transit">ट्राम किंवा मेट्रो मार्ग</string>
     <string name="osm_highway">महामार्ग</string>
     <string name="osm_intersection">चौक</string>
     <string name="osm_roundabout">गोल चक्कर</string>

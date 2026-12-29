@@ -120,3 +120,21 @@ Most serious fixed:
 Words made consistent: «häälkäsklus»/«käsklus» (not «häälkäsk»/«käsk»), «avakuva» (not «avaleht»), «Wi-Fi». Also changed: `menu_manage_locale` «Keel ja piirkond», `universal_links_marker_share_message` (stray space), `osm_beauty` «Ilusalong», `osm_surveillance` «Valvesüsteem», `osm_water` «Veekogu», `osm_block`, `osm_religion`, `osm_sport`, `osm_rc_car`, `osm_climbing_adventure` «Seikluspark», `osm_multi`, `osm_pavillion`, and athletics and paragliding names that differed for the same English.
 
 Left for a speaker: `osm_chemist` is «Apteek», the same as the pharmacy; is there a word for a shop without prescriptions? `osm_fire_flapper` «Tulelöök» names no tool: «Tuleluud»?
+
+**2026-12-29 — map names whose English was misleading, no speaker involved.** Nineteen English names were changed to say what the feature is, and the comment of `osm_beach_resort` was corrected: it is a managed bathing beach, not a holiday resort. All `unconfirmed`.
+- `osm_access_point` «Ligipääsupunkt» → «Hädaabi asukohatähis»
+- `osm_sun_protection` «Päikesekaitsevahendite pood» → «Markiiside ja ruloode valmistaja»
+- `osm_coffee` «Kohvik» → «Kohvipood»
+- `osm_diving` «Sukeldumine» → «Vettehüpped»
+- `osm_fireplace` «Kamin» → «Kaminapood»
+- `osm_chemist` «Apteek» → «Drogerii»
+- `osm_rigger` «Rigger» → «Taglasemeister»
+- `osm_food` «Toidukoht» → «Toidupood»
+- `osm_insulation` «Soojustus» → «Soojustusettevõte»
+- `osm_airfield` «Lennuväli» → «Sõjaväelennuväli»
+- `osm_transit` «Ühistranspordimarsruut» → «Trammi- või metrooliin»
+- `osm_navigationaid` «Navigatsioonimärk» → «Lennunavigatsiooniseade»
+- `osm_training_area` «Väljaõppeala» → «Sõjaväe harjutusväli»
+- `osm_signal` «Signaal» → «Raudteesignaal»
+- `osm_energy` «Energiaettevõte» → «Energiaseadmete pood»
+- `osm_beach_resort` «Rannakuurort» → «Supelrand»

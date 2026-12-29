@@ -146,3 +146,19 @@ Left for a speaker: `directions_name_goes_left` «поворачивает на�
 Two strings by Yurt Page were changed as well, on Dave's decision. `directions_near_name` «Рядом с %1$s» → «Возле %1$s»: our own change of the junctions to the genitive had made «Рядом с съезда 5», and «возле» takes that case. `directions_along_facing_*` «На север вдоль …» → «Лицом на север вдоль …», to match `directions_facing_*`.
 
 Held for a speaker, because the wording is Yurt Page's: `directions_traveling_*` and `directions_along_traveling_*` (Q2), `directions_name_goes_left`/`_right` (Q9), the `confect_*_via` strings (Q10) and `callouts_nothing_to_call_out_now` (Q11).
+
+**2026-12-29 — map names whose English was misleading, no speaker involved.** Nineteen English names were changed to say what the feature is, and the comment of `osm_beach_resort` was corrected: it is a managed bathing beach, not a holiday resort. All `unconfirmed`.
+- `osm_access_point` «Точка доступа» → «Табличка для вызова спасателей»
+- `osm_sun_protection` «Магазин солнцезащитных средств» → «Установка маркиз и жалюзи»
+- `osm_coffee` «Кофейня» → «Магазин кофе»
+- `osm_diving` «Место для дайвинга» → «Место для прыжков в воду»
+- `osm_fireplace` «Камин» → «Магазин каминов»
+- `osm_rigger` «Такелажник» → «Мастер по парусному такелажу»
+- `osm_food` «Точка продажи еды» → «Продуктовый магазин»
+- `osm_airfield` «Аэродром» → «Военный аэродром»
+- `osm_transit` «Маршрут общественного транспорта» → «Линия трамвая или метро»
+- `osm_navigationaid` «Навигационный знак» → «Аэронавигационный знак»
+- `osm_training_area` «Учебный полигон» → «Военный полигон»
+- `osm_signal` «Сигнальное устройство» → «Железнодорожный сигнал»
+- `osm_energy` «Энергетическая компания» → «Магазин энергетического оборудования»
+- `osm_beach_resort` «Пляжный курорт» → «Оборудованный пляж»

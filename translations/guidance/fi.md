@@ -148,3 +148,21 @@ Held for a person: `terms_of_use_message` (legal text); `terms_of_use_service_ag
 Words made consistent: voice command «puhekomento» (was also «äänikomento»), «sijaintipalvelut» in lower case. Also changed: `offline_map_details_name` «Kartan nimi», `osm_water`, `osm_block`, `osm_religion`, `osm_jersey_barrier` «Betonikaide», `osm_unmanaged_crossing` «Suojatie ilman liikennevaloja», `osm_climbing_adventure`, `osm_rc_car`, `osm_field_hockey` and `osm_netball` (to match their fields), and athletics, climbing and estate agent names that differed for the same English.
 
 Not changed: the comma in «Herää kun poistut» (see 2026-12-07).
+
+**2026-12-29 — map names whose English was misleading, no speaker involved.** Nineteen English names were changed to say what the feature is, and the comment of `osm_beach_resort` was corrected: it is a managed bathing beach, not a holiday resort. All `unconfirmed`.
+- `osm_access_point` «Sisäänpääsykohta» → «Hätäpaikannuspiste»
+- `osm_sun_protection` «Aurinkosuojatuotteiden kauppa» → «Markiisiliike»
+- `osm_coffee` «Kahvila» → «Kahvikauppa»
+- `osm_diving` «Sukellus» → «Uimahypyt»
+- `osm_fireplace` «Takka» → «Takkakauppa»
+- `osm_craft` «Käsityökauppa» → «Askartelukauppa»
+- `osm_rigger` «Riggaaja» → «Purjeveneiden riggaaja»
+- `osm_food` «Ruokapaikka» → «Ruokakauppa»
+- `osm_insulation` «Eristys» → «Eristysliike»
+- `osm_airfield` «Pienlentokenttä» → «Sotilaslentokenttä»
+- `osm_transit` «Joukkoliikennereitti» → «Raitiotie tai metrorata»
+- `osm_navigationaid` «Navigointimerkki» → «Lentosuunnistuslaite»
+- `osm_training_area` «Harjoitusalue» → «Sotilasharjoitusalue»
+- `osm_signal` «Opastin» → «Rautatieopastin»
+- `osm_energy` «Energiayhtiö» → «Energialaitekauppa»
+- `osm_beach_resort` «Rantalomakeskus» → «Uimaranta palveluineen»

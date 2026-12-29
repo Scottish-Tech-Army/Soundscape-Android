@@ -134,3 +134,22 @@ Held for a person: `terms_of_use_medical_safety_disclaimer` (legal text).
 Restored to Microsoft's: `callouts_audio_beacon_description` (its key there is `callouts.audio_beacon.info`). Also changed: `callouts_streets_and_junctions_description` (now covers vehicles), `menu_manage_locale` «Språk och region», `offline_map_wifi_only` «wifi», `relative_left_right_direction_left`/`_right` «till vänster»/«till höger», `osm_busway` «Bussgata», `osm_fire_flapper` «Branddaska», `osm_water`, `osm_block`, `osm_religion`, `osm_sport`, `osm_health_food`, `osm_climbing_adventure`, `osm_jersey_barrier`, `osm_pavillion` «Klubbhus», and beach volleyball and paragliding names that differed for the same English.
 
 Left for a speaker: `osm_chemist` is «Apotek», the same as the pharmacy. The last clause of `terms_of_use_medical_safety_disclaimer` «hur exakt den informationen presenteras» is ungrammatical, but it is legal text; suggested «hur exakt den presenterade informationen är».
+
+**2026-12-29 — map names whose English was misleading, no speaker involved.** Nineteen English names were changed to say what the feature is, and the comment of `osm_beach_resort` was corrected: it is a managed bathing beach, not a holiday resort. All `unconfirmed`.
+- `osm_access_point` «Åtkomstpunkt» → «Räddningspunkt»
+- `osm_sun_protection` «Solskyddsbutik» → «Markisfirma»
+- `osm_diving` «Dykning» → «Simhopp»
+- `osm_fireplace` «Eldstad» → «Kaminbutik»
+- `osm_craft` «Hantverksbutik» → «Hobbybutik»
+- `osm_chemist` «Apotek» → «Drogeri»
+- `osm_rigger` «Riggare» → «Båtriggare»
+- `osm_beauty` «Skönhetsbutik» → «Skönhetssalong»
+- `osm_food` «Matställe» → «Livsmedelsbutik»
+- `osm_insulation` «Isolering» → «Isoleringsfirma»
+- `osm_airfield` «Flygfält» → «Militärt flygfält»
+- `osm_transit` «Kollektivtrafikrutt» → «Spårvägs- eller tunnelbanelinje»
+- `osm_navigationaid` «Navigationsmärke» → «Flygnavigeringshjälpmedel»
+- `osm_training_area` «Övningsområde» → «Militärt övningsområde»
+- `osm_signal` «Signal» → «Järnvägssignal»
+- `osm_energy` «Energibolag» → «Butik för energiutrustning»
+- `osm_beach_resort` «Strandresort» → «Badstrand med service»

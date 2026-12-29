@@ -144,3 +144,23 @@ Left for a speaker: `beacon_styles_drop` «Queda» (Microsoft's, "a fall"): «Go
 - `osm_climbing` «Área de escalada» → «Área de Escalada»
 - `osm_beachvolleyball` «Quadra de vôlei de praia» → «Quadra de Vôlei de Praia»
 - `osm_athletics` «Pista de atletismo» → «Pista de Atletismo»
+
+**2026-12-29 — map names whose English was misleading, no speaker involved.** Nineteen English names were changed to say what the feature is, and the comment of `osm_beach_resort` was corrected: it is a managed bathing beach, not a holiday resort. All `unconfirmed`.
+- `osm_access_point` «Ponto de acesso» → «Ponto de localização de emergência»
+- `osm_sun_protection` «Loja de proteção solar» → «Loja de toldos»
+- `osm_coffee` «Cafeteria» → «Loja de café»
+- `osm_diving` «Mergulho» → «Saltos ornamentais»
+- `osm_fireplace` «Lareira» → «Loja de lareiras»
+- `osm_craft` «Loja de Artesanato» → «Loja de Materiais para Artesanato»
+- `osm_chemist` «Drogaria» → «Loja de Produtos de Higiene»
+- `osm_rigger` «Especialista em Montagem de Equipamentos» → «Oficina de Cabos para Veleiros»
+- `osm_beauty` «Loja de beleza» → «Salão de beleza»
+- `osm_food` «Estabelecimento Alimentício» → «Loja de Alimentos»
+- `osm_insulation` «Isolamento» → «Empresa de isolamento térmico»
+- `osm_airfield` «Aeródromo» → «Aeródromo Militar»
+- `osm_transit` «Rota de Transporte Público» → «Linha de bonde ou metrô»
+- `osm_navigationaid` «Auxílio à navegação» → «Auxílio à navegação aérea»
+- `osm_training_area` «Área de Treinamento» → «Área de Treinamento Militar»
+- `osm_signal` «Sinal» → «Sinal ferroviário»
+- `osm_energy` «Empresa de Energia» → «Loja de Equipamentos de Energia»
+- `osm_beach_resort` «Resort de Praia» → «Praia com estrutura»

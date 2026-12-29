@@ -125,3 +125,24 @@ Left for a speaker:
 **2026-12-28 — changes from the full review undone after checking the map data, no speaker involved.** `osm_mast` is «கம்பம்» again. «ஆண்டெனா கம்பம்» was too narrow: in OpenStreetMap about 60% of masts are for communications, but 30% carry lights.
 
 **2026-12-28 — "from path to" corrected, no speaker involved.** `confect_name_to` no longer read as a journey starting at the path (TA-G1, C10). Earlier notes that hold `confect_name_to` for a person are out of date; the question sheet now asks about the new wording.
+
+**2026-12-29 — map names whose English was misleading, no speaker involved.** Nineteen English names were changed to say what the feature is, and the comment of `osm_beach_resort` was corrected: it is a managed bathing beach, not a holiday resort. All `unconfirmed`.
+- `osm_access_point` «அணுகல் புள்ளி» → «அவசரகால இட அடையாளப் பலகை»
+- `osm_sun_protection` «சூரிய பாதுகாப்பு கடை» → «வெயில் மறைப்புக் கடை»
+- `osm_coffee` «காபி கடை» → «காபித் தூள் கடை»
+- `osm_diving` «நீர்மூழ்கல்» → «நீரில் குதிக்கும் இடம்»
+- `osm_fireplace` «நெருப்பிடம்» → «கணப்பு அடுப்புக் கடை»
+- `osm_craft` «கைவினைப் பொருட்கள் கடை» → «கைவினை மூலப்பொருட்கள் கடை»
+- `osm_chemist` «மருந்தகம்» → «சுகாதாரப் பொருட்கள் கடை»
+- `osm_rigger` «ரிக்கிங் நிபுணர்» → «படகுக் கயிறு அமைப்பவர்»
+- `osm_rc_car` «தொலைநிலைக் கட்டுப்பாட்டு கார்» → «ரிமோட் கார் பந்தயப் பாதை»
+- `osm_food` «உணவகம்» → «உணவுப் பொருட்கள் கடை»
+- `osm_insulation` «வெப்பக் காப்பு» → «வெப்பக் காப்பு நிறுவனம்»
+- `osm_airfield` «விமான தளம்» → «இராணுவ விமானதளம்»
+- `osm_tea` «தேநீர் கடை» → «தேயிலைக் கடை»
+- `osm_transit` «போக்குவரத்துப் பாதை» → «டிராம் அல்லது மெட்ரோ பாதை»
+- `osm_navigationaid` «வழிசெலுத்தல் உதவி» → «விமான வழிகாட்டிக் கருவி»
+- `osm_training_area` «பயிற்சி பகுதி» → «இராணுவப் பயிற்சிப் பகுதி»
+- `osm_signal` «சமிக்ஞை» → «ரயில் சமிக்ஞை»
+- `osm_energy` «எரிசக்தி நிறுவனம்» → «எரிசக்தி உபகரணக் கடை»
+- `osm_beach_resort` «கடற்கரை ஓய்வு விடுதி» → «வசதிகளுள்ள கடற்கரை»

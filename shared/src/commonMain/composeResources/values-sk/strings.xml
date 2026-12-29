@@ -65,7 +65,7 @@
     <string name="osm_sailmaker">Plachtárstvo</string>
     <string name="osm_photographic_laboratory">Fotolaboratórium</string>
     <string name="osm_photographer">Fotograf</string>
-    <string name="osm_insulation">Izolácie</string>
+    <string name="osm_insulation">Firma na izolácie</string>
     <string name="osm_electrician">Elektrikár</string>
     <string name="osm_dressmaker">Krajčírka</string>
     <string name="osm_caterer">Catering</string>
@@ -79,7 +79,7 @@
     <string name="osm_religion">Náboženská organizácia</string>
     <string name="osm_kiosk">Stánok</string>
     <string name="osm_residential">Obytná zóna</string>
-    <string name="osm_food">Predajňa jedla</string>
+    <string name="osm_food">Potraviny</string>
     <string name="osm_waterfall">Vodopád</string>
     <string name="osm_boatyard">Lodenica</string>
     <string name="osm_theme_park">Zábavný park</string>
@@ -133,7 +133,7 @@
     <string name="osm_campanile">Zvonica</string>
     <string name="osm_sports_centre">Športové centrum</string>
     <string name="osm_fitness_centre">Fitnescentrum</string>
-    <string name="osm_beach_resort">Plážový rezort</string>
+    <string name="osm_beach_resort">Pláž s vybavením</string>
     <string name="osm_village_green">Obecná náves</string>
     <string name="osm_ship">Loď</string>
     <string name="osm_memorial">Pamätné miesto</string>
@@ -271,7 +271,7 @@
     <string name="osm_kent_carriage_gap">Kentská medzera</string>
     <string name="osm_shared_space">Zdieľaný priestor</string>
     <string name="osm_cliff">Útes</string>
-    <string name="osm_training_area">Cvičný priestor</string>
+    <string name="osm_training_area">Vojenský výcvikový priestor</string>
     <string name="osm_log">Prekážka z kmeňa</string>
     <string name="osm_jersey_barrier">Betónová zábrana</string>
     <string name="osm_construction_site">Stavenisko</string>
@@ -346,7 +346,7 @@
     <string name="menu_exit_app">Ukončiť Soundscape</string>
     <string name="offline_map_details_update">Aktualizovať offline mapu</string>
     <string name="osm_generic_object">Všeobecný objekt</string>
-    <string name="osm_signal">Signalizačné zariadenie</string>
+    <string name="osm_signal">Železničné návestidlo</string>
     <string name="osm_rock">Skala</string>
     <string name="osm_kiln">Keramická pec</string>
     <string name="osm_crane">Žeriav</string>
@@ -355,7 +355,7 @@
     <string name="osm_lifeguard_platform">Plošina plavčíka</string>
     <string name="osm_water_tank">Nádrž na vodu</string>
     <string name="osm_sty">Chliev pre ošípané</string>
-    <string name="osm_navigationaid">Navigačná pomôcka</string>
+    <string name="osm_navigationaid">Letecké navigačné zariadenie</string>
     <string name="osm_terminal">Dopravný terminál</string>
     <string name="osm_water_tap">Vodovodný kohútik</string>
     <string name="osm_water_well">Studňa</string>
@@ -397,7 +397,7 @@
     <string name="osm_trade">Stavebniny</string>
     <string name="osm_garden_centre">Záhradné centrum</string>
     <string name="osm_florist">Kvetinárstvo</string>
-    <string name="osm_fireplace">Krb</string>
+    <string name="osm_fireplace">Obchod s krbmi</string>
     <string name="osm_massage">Masážny salón</string>
     <string name="osm_herbalist">Bylinkárstvo</string>
     <string name="osm_bag">Obchod s taškami</string>
@@ -413,7 +413,7 @@
     <string name="osm_wildlife_hide">Pozorovateľňa divej zveri</string>
     <string name="osm_watchmaker">Hodinárstvo</string>
     <string name="osm_tinsmith">Klampiarstvo</string>
-    <string name="osm_sun_protection">Obchod s produktmi na ochranu pred slnkom</string>
+    <string name="osm_sun_protection">Tieniaca technika</string>
     <string name="osm_sculptor">Sochárske štúdio</string>
     <string name="osm_metal_construction">Kovovýroba</string>
     <string name="osm_handicraft">Obchod s remeselníckymi výrobkami</string>
@@ -492,7 +492,7 @@
     <string name="osm_books">Kníhkupectvo</string>
     <string name="osm_bookmaker">Stávková kancelária</string>
     <string name="osm_photo">Fotoobchod</string>
-    <string name="osm_craft">Obchod s remeselníckymi potrebami</string>
+    <string name="osm_craft">Obchod s výtvarnými potrebami</string>
     <string name="osm_motorcycle">Obchod s motocyklami</string>
     <string name="osm_hunting">Poľovnícke potreby</string>
     <string name="osm_window_blind">Obchod so žalúziami</string>
@@ -509,7 +509,7 @@
     <string name="osm_baby_goods">Obchod s detským tovarom</string>
     <string name="osm_tea">Obchod s čajom</string>
     <string name="osm_pasta">Obchod s cestovinami</string>
-    <string name="osm_coffee">Kaviareň</string>
+    <string name="osm_coffee">Obchod s kávou</string>
     <string name="osm_quango">Verejná inštitúcia</string>
     <string name="osm_political_party">Politická strana</string>
     <string name="osm_association">Združenie</string>
@@ -679,7 +679,7 @@
     <string name="osm_handball">Hádzaná</string>
     <string name="osm_golf">Golf</string>
     <string name="osm_gaelic_games">Gaelské športy</string>
-    <string name="osm_diving">Potápanie</string>
+    <string name="osm_diving">Skoky do vody</string>
     <string name="osm_darts">Šípky</string>
     <string name="osm_climbing_adventure">Lezecký park</string>
     <string name="osm_basketball">Basketbal</string>
@@ -701,7 +701,7 @@
     <string name="osm_candles">Obchod so sviečkami</string>
     <string name="osm_hardware">Železiarstvo</string>
     <string name="osm_gas">Obchod s plynovými fľašami</string>
-    <string name="osm_energy">Energetická spoločnosť</string>
+    <string name="osm_energy">Obchod s energetickými zariadeniami</string>
     <string name="osm_doityourself">Obchod s potrebami pre kutilov</string>
     <string name="osm_bathroom_furnishing">Obchod s kúpeľňovým vybavením</string>
     <string name="osm_medical_supply">Obchod so zdravotníckymi potrebami</string>
@@ -720,7 +720,7 @@
     <string name="osm_hackerspace">Hackerspace</string>
     <string name="osm_lifeguard_base">Základňa plavčíkov</string>
     <string name="osm_roofer">Pokrývač</string>
-    <string name="osm_rigger">Viazač bremien</string>
+    <string name="osm_rigger">Dielňa lodného lanovia</string>
     <string name="osm_parquet_layer">Pokladač parkiet</string>
     <string name="osm_gardener">Záhradník</string>
     <string name="osm_stable">Stajňa</string>
@@ -1548,7 +1548,7 @@ Ak narazíte na akýkoľvek problém, aj keď sa zdá byť malý, dajte nám o �
     <string name="osm_busway">Autobusový pruh</string>
     <string name="osm_bus_guideway">Riadená autobusová dráha</string>
     <string name="osm_ferry">Trajektová trasa</string>
-    <string name="osm_transit">Trasa verejnej dopravy</string>
+    <string name="osm_transit">Trať električky alebo metra</string>
     <string name="osm_highway">Hlavná cesta</string>
     <string name="osm_intersection">Križovatka</string>
     <string name="osm_roundabout">Kruhový objazd</string>
@@ -1597,7 +1597,7 @@ Ak narazíte na akýkoľvek problém, aj keď sa zdá byť malý, dajte nám o �
     <string name="osm_information_point">Informačný bod</string>
     <string name="osm_wetland">Mokraď</string>
     <string name="osm_mud">Bahno</string>
-    <string name="osm_access_point">Prístupový bod</string>
+    <string name="osm_access_point">Bod záchrany</string>
     <string name="osm_life_ring">Záchranný kruh</string>
     <string name="osm_generic_info">Všeobecné informácie</string>
     <string name="osm_turntable">Točňa</string>

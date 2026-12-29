@@ -497,3 +497,17 @@ Not changed: the app's own place words stay in the nominative after «do» and �
 - `osm_coffee` «Kawiarnia» is a cafe, and was also the name of `osm_cafe` → «Sklep z kawą»
 - `osm_diving` «Miejsce do nurkowania» is underwater diving → «Miejsce do skoków do wody»
 - `osm_access_point` «Punkt dostępu» is a Wi-Fi access point → «Ratunkowy punkt lokalizacyjny»
+
+**2026-12-29 — map names whose English was misleading, no speaker involved.** Nineteen English names were changed to say what the feature is, and the comment of `osm_beach_resort` was corrected: it is a managed bathing beach, not a holiday resort. All `unconfirmed`.
+- `osm_sun_protection` «Sklep z produktami przeciwsłonecznymi» → «Zakład montażu markiz i rolet»
+- `osm_fireplace` «Kominek» → «Sklep z kominkami»
+- `osm_rigger` «Monter lin i urządzeń» → «Zakład takielarski»
+- `osm_food` «Punkt z żywnością» → «Sklep spożywczy»
+- `osm_insulation` «Izolacja» → «Firma ociepleniowa»
+- `osm_airfield` «Lądowisko» → «Lotnisko wojskowe»
+- `osm_transit` «Trasa transportu publicznego» → «Linia tramwajowa lub metra»
+- `osm_navigationaid` «Pomoc nawigacyjna» → «Pomoc nawigacyjna dla samolotów»
+- `osm_training_area` «Teren szkoleniowy» → «Poligon wojskowy»
+- `osm_signal` «Sygnalizacja» → «Semafor kolejowy»
+- `osm_energy` «Firma energetyczna» → «Sklep z urządzeniami energetycznymi»
+- `osm_beach_resort` «Kurort plażowy» → «Plaża z zapleczem»

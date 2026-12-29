@@ -149,3 +149,21 @@ Words made consistent: permission «dozvola», note «bilješka», details «Poj
 - `directions_along_facing_*` «duž ceste»; `directions_away_from_settlement` «dalje od»; `callouts_nothing_to_call_out_now` «nema ničega za najavu».
 
 Not changed: «preko» in the `_via` strings has the wrong case with the app's own words, and is heard as "over" a tunnel. «uključuje» was suggested, but it may sound like a list of contents, so ask a speaker.
+
+**2026-12-29 — map names whose English was misleading, no speaker involved.** Nineteen English names were changed to say what the feature is, and the comment of `osm_beach_resort` was corrected: it is a managed bathing beach, not a holiday resort. All `unconfirmed`.
+- `osm_access_point` «Pristupna točka» → «Oznaka lokacije za hitne službe»
+- `osm_sun_protection` «Trgovina za zaštitu od sunca» → «Izrada tendi i sjenila»
+- `osm_diving` «Ronjenje» → «Skokovi u vodu»
+- `osm_fireplace` «Kamin» → «Trgovina kaminima»
+- `osm_rigger` «Montažer» → «Radionica brodske opute»
+- `osm_rc_car` «Automobil na daljinsko upravljanje» → «Staza za RC automobile»
+- `osm_beauty` «Trgovina proizvodima za ljepotu» → «Kozmetički salon»
+- `osm_food` «Prodajno mjesto hrane» → «Trgovina hranom»
+- `osm_insulation` «Izolacija» → «Izolater»
+- `osm_airfield` «Uzletište» → «Vojno uzletište»
+- `osm_transit` «Linija javnog prijevoza» → «Tramvajska ili metro linija»
+- `osm_navigationaid` «Navigacijsko pomagalo» → «Navigacijska oznaka za zrakoplove»
+- `osm_training_area` «Poligon za obuku» → «Vojni poligon»
+- `osm_signal` «Signal» → «Željeznički signal»
+- `osm_energy` «Energetska tvrtka» → «Trgovina energetskom opremom»
+- `osm_beach_resort` «Plažno ljetovalište» → «Uređena plaža»

@@ -168,3 +168,22 @@ Not changed: «5. Kavşak» is still a question on the sheet, but the blind read
 
 **2026-12-28 — findings of `scripts/check-translations.py`, no speaker involved.** Names that two different features shared, or that differed for the same English, compared with the names in OpenStreetMap's editor where it has them. All `unconfirmed`.
 - `osm_wilderness_hut` «Dağ Kulübesi» → «Dağ Sığınağı»
+
+**2026-12-29 — map names whose English was misleading, no speaker involved.** Nineteen English names were changed to say what the feature is, and the comment of `osm_beach_resort` was corrected: it is a managed bathing beach, not a holiday resort. All `unconfirmed`.
+- `osm_access_point` «Erişim Noktası» → «Acil Durum Konum Tabelası»
+- `osm_sun_protection` «Güneş Koruma Dükkanı» → «Tenteci»
+- `osm_coffee` «Kahve Dükkanı» → «Kahve Çekirdeği Dükkanı»
+- `osm_diving` «Dalış» → «Suya Atlama»
+- `osm_fireplace` «Şömine» → «Şömine Mağazası»
+- `osm_craft` «El Sanatları Dükkanı» → «Hobi Malzemeleri Dükkanı»
+- `osm_rigger` «Rigger» → «Yelkenli Arma Ustası»
+- `osm_rc_car` «Uzaktan Kumandalı Araba» → «Model Araba Pisti»
+- `osm_food` «Yiyecek Satış Noktası» → «Gıda Mağazası»
+- `osm_insulation` «Yalıtım» → «Yalıtım Firması»
+- `osm_airfield` «Küçük Havaalanı» → «Askeri Havaalanı»
+- `osm_transit` «Toplu Taşıma Rotası» → «Tramvay veya Metro Hattı»
+- `osm_navigationaid` «Seyir Yardımcısı» → «Uçak Seyrüsefer Yardımcısı»
+- `osm_training_area` «Eğitim Alanı» → «Askeri Eğitim Alanı»
+- `osm_signal` «Sinyal» → «Demiryolu Sinyali»
+- `osm_energy` «Enerji Şirketi» → «Enerji Ekipmanları Mağazası»
+- `osm_beach_resort` «Sahil Tatil Köyü» → «Plaj Tesisi»

@@ -108,3 +108,21 @@ Words made consistent: download «descarregar» (not «baixar»), «pantalla pri
 Left for a speaker:
 - `osm_road` «Via» is also the railway track («la via del tren»). Would «Carrer» or «Carretera» be clearer for an unnamed road?
 - «Al davant, Carrer Major»: natural by ear?
+
+**2026-12-29 — map names whose English was misleading, no speaker involved.** Nineteen English names were changed to say what the feature is, and the comment of `osm_beach_resort` was corrected: it is a managed bathing beach, not a holiday resort. All `unconfirmed`.
+- `osm_access_point` «Punt d'accés» → «Punt de localització d'emergència»
+- `osm_sun_protection` «Botiga de protecció solar» → «Botiga de tendals»
+- `osm_coffee` «Cafeteria» → «Botiga de cafè»
+- `osm_diving` «Busseig» → «Salts de trampolí»
+- `osm_fireplace` «Llar de foc» → «Botiga de llars de foc»
+- `osm_craft` «Botiga d'artesania» → «Botiga de manualitats»
+- `osm_rigger` «Muntador d'estructures» → «Taller d'eixàrcies»
+- `osm_rc_car` «Cotxe teledirigit» → «Circuit de cotxes teledirigits»
+- `osm_insulation` «Aïllament» → «Empresa d'aïllaments»
+- `osm_airfield` «Camp d'aviació» → «Aeròdrom militar»
+- `osm_transit` «Ruta de transport públic» → «Via de tramvia o metro»
+- `osm_navigationaid` «Ajuda a la navegació» → «Ajuda a la navegació aèria»
+- `osm_training_area` «Zona d'entrenament» → «Zona d'entrenament militar»
+- `osm_signal` «Senyal» → «Senyal ferroviari»
+- `osm_energy` «Companyia energètica» → «Botiga d'equips energètics»
+- `osm_beach_resort` «Complex turístic de platja» → «Platja amb serveis»

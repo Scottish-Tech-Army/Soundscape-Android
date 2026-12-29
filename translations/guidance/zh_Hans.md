@@ -121,3 +121,20 @@ Left for a speaker:
 
 **2026-12-28 — findings of `scripts/check-translations.py`, no speaker involved.** Names that two different features shared, or that differed for the same English, compared with the names in OpenStreetMap's editor where it has them. All `unconfirmed`.
 - `osm_music` «乐器店» → «唱片店»
+
+**2026-12-29 — map names whose English was misleading, no speaker involved.** Nineteen English names were changed to say what the feature is, and the comment of `osm_beach_resort` was corrected: it is a managed bathing beach, not a holiday resort. All `unconfirmed`.
+- `osm_access_point` «出入口» → «救援定位牌»
+- `osm_sun_protection` «防晒用品店» → «遮阳篷店»
+- `osm_coffee` «咖啡店» → «咖啡豆店»
+- `osm_diving` «潜水场» → «跳水池»
+- `osm_fireplace` «壁炉» → «壁炉店»
+- `osm_craft` «手工艺品店» → «手工材料店»
+- `osm_rigger` «索具工» → «帆船索具工»
+- `osm_insulation` «隔热材料» → «隔热工程公司»
+- `osm_airfield` «飞机场» → «军用机场»
+- `osm_transit` «公共交通线路» → «有轨电车或地铁线路»
+- `osm_navigationaid` «助航标志» → «航空助航标志»
+- `osm_training_area` «训练场» → «军事训练场»
+- `osm_signal` «信号灯» → «铁路信号机»
+- `osm_energy` «能源公司» → «能源设备店»
+- `osm_beach_resort` «海滨度假村» → «海滨浴场»

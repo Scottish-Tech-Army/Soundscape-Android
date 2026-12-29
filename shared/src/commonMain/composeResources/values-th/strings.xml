@@ -65,7 +65,7 @@
     <string name="osm_sailmaker">ช่างทำใบเรือ</string>
     <string name="osm_photographic_laboratory">ห้องแล็บล้างฟิล์ม</string>
     <string name="osm_photographer">ช่างภาพ</string>
-    <string name="osm_insulation">ฉนวนกันความร้อน</string>
+    <string name="osm_insulation">ช่างติดตั้งฉนวนกันความร้อน</string>
     <string name="osm_electrician">ช่างไฟฟ้า</string>
     <string name="osm_dressmaker">ช่างตัดเย็บเสื้อผ้า</string>
     <string name="osm_caterer">ผู้ให้บริการจัดเลี้ยง</string>
@@ -79,7 +79,7 @@
     <string name="osm_religion">องค์กรศาสนา</string>
     <string name="osm_kiosk">ซุ้มขายของ</string>
     <string name="osm_residential">พื้นที่ที่อยู่อาศัย</string>
-    <string name="osm_food">ร้านจำหน่ายอาหาร</string>
+    <string name="osm_food">ร้านขายอาหารและของชำ</string>
     <string name="osm_waterfall">น้ำตก</string>
     <string name="osm_boatyard">อู่ต่อเรือ</string>
     <string name="osm_theme_park">สวนสนุก</string>
@@ -126,14 +126,14 @@
     <string name="osm_alpine_hut">กระท่อมบนเขา</string>
     <string name="osm_plant">โรงไฟฟ้า</string>
     <string name="osm_insurance">สำนักงานประกันภัย</string>
-    <string name="osm_airfield">สนามบินขนาดเล็ก</string>
+    <string name="osm_airfield">สนามบินทหาร</string>
     <string name="osm_water_tower">หอถังน้ำ</string>
     <string name="osm_pumping_station">สถานีสูบน้ำ</string>
     <string name="osm_hot_water_tank">ถังเก็บน้ำร้อน</string>
     <string name="osm_campanile">หอระฆัง</string>
     <string name="osm_sports_centre">ศูนย์กีฬา</string>
     <string name="osm_fitness_centre">ศูนย์ออกกำลังกาย</string>
-    <string name="osm_beach_resort">รีสอร์ตชายหาด</string>
+    <string name="osm_beach_resort">ชายหาดที่มีสิ่งอำนวยความสะดวก</string>
     <string name="osm_village_green">ลานหญ้าประจำหมู่บ้าน</string>
     <string name="osm_ship">เรือ</string>
     <string name="osm_memorial">อนุสรณ์สถาน</string>
@@ -374,7 +374,7 @@
     <string name="directions_near_name">ใกล้ %1$s</string>
     <string name="directions_transit_stop_near_settlement">%1$s, %2$s</string>
     <string name="osm_generic_object">วัตถุทั่วไป</string>
-    <string name="osm_signal">สัญญาณ</string>
+    <string name="osm_signal">สัญญาณรถไฟ</string>
     <string name="osm_rock">โขดหิน</string>
     <string name="osm_kiln">เตาเผา</string>
     <string name="osm_crane">ปั้นจั่น</string>
@@ -383,7 +383,7 @@
     <string name="osm_lifeguard_platform">แท่นเฝ้าระวังของไลฟ์การ์ด</string>
     <string name="osm_water_tank">ถังเก็บน้ำ</string>
     <string name="osm_sty">เล้าหมู</string>
-    <string name="osm_navigationaid">เครื่องช่วยเดินเรือ</string>
+    <string name="osm_navigationaid">เครื่องช่วยเดินอากาศ</string>
     <string name="osm_terminal">อาคารผู้โดยสาร</string>
     <string name="osm_water_tap">ก๊อกน้ำ</string>
     <string name="osm_water_well">บ่อน้ำ</string>
@@ -425,7 +425,7 @@
     <string name="osm_trade">ร้านวัสดุก่อสร้าง</string>
     <string name="osm_garden_centre">ร้านต้นไม้และสวน</string>
     <string name="osm_florist">ร้านดอกไม้</string>
-    <string name="osm_fireplace">เตาผิง</string>
+    <string name="osm_fireplace">ร้านเตาผิง</string>
     <string name="osm_massage">ร้านนวด</string>
     <string name="osm_herbalist">ร้านสมุนไพร</string>
     <string name="osm_bag">ร้านกระเป๋า</string>
@@ -441,7 +441,7 @@
     <string name="osm_wildlife_hide">ที่ซ่อนดูสัตว์ป่า</string>
     <string name="osm_watchmaker">ร้านซ่อมนาฬิกา</string>
     <string name="osm_tinsmith">ร้านช่างทำเครื่องดีบุก</string>
-    <string name="osm_sun_protection">ร้านอุปกรณ์กันแดด</string>
+    <string name="osm_sun_protection">ร้านกันสาดและมู่ลี่</string>
     <string name="osm_sculptor">สตูดิโอช่างแกะสลัก</string>
     <string name="osm_metal_construction">ร้านงานโครงสร้างโลหะ</string>
     <string name="osm_handicraft">ร้านหัตถกรรม</string>
@@ -520,7 +520,7 @@
     <string name="osm_books">ร้านหนังสือ</string>
     <string name="osm_bookmaker">ร้านรับพนัน</string>
     <string name="osm_photo">ร้านถ่ายภาพ</string>
-    <string name="osm_craft">ร้านงานฝีมือ</string>
+    <string name="osm_craft">ร้านอุปกรณ์งานฝีมือ</string>
     <string name="osm_motorcycle">ร้านรถจักรยานยนต์</string>
     <string name="osm_hunting">ร้านอุปกรณ์ล่าสัตว์</string>
     <string name="osm_window_blind">ร้านม่านบังตา</string>
@@ -535,9 +535,9 @@
     <string name="osm_jewelry">ร้านเครื่องประดับ</string>
     <string name="osm_boutique">ร้านบูติก</string>
     <string name="osm_baby_goods">ร้านสินค้าเด็กอ่อน</string>
-    <string name="osm_tea">ร้านชา</string>
+    <string name="osm_tea">ร้านขายใบชา</string>
     <string name="osm_pasta">ร้านพาสต้า</string>
-    <string name="osm_coffee">ร้านกาแฟ</string>
+    <string name="osm_coffee">ร้านขายเมล็ดกาแฟ</string>
     <string name="osm_quango">องค์กรกึ่งรัฐ</string>
     <string name="osm_political_party">พรรคการเมือง</string>
     <string name="osm_association">สมาคม</string>
@@ -959,7 +959,7 @@
     <string name="osm_busway">ทางเฉพาะรถบัส</string>
     <string name="osm_bus_guideway">ทางนำร่องรถบัส</string>
     <string name="osm_ferry">เส้นทางเรือเฟอร์รี่</string>
-    <string name="osm_transit">เส้นทางขนส่งสาธารณะ</string>
+    <string name="osm_transit">ทางรถรางหรือรถไฟฟ้าใต้ดิน</string>
     <string name="osm_highway">ทางหลวง</string>
     <string name="osm_intersection">ทางแยก</string>
     <string name="osm_roundabout">วงเวียน</string>
@@ -1008,7 +1008,7 @@
     <string name="osm_information_point">จุดบริการข้อมูล</string>
     <string name="osm_wetland">พื้นที่ชุ่มน้ำ</string>
     <string name="osm_mud">โคลน</string>
-    <string name="osm_access_point">จุดเข้าถึง</string>
+    <string name="osm_access_point">ป้ายระบุตำแหน่งฉุกเฉิน</string>
     <string name="osm_life_ring">ห่วงชูชีพ</string>
     <string name="osm_generic_info">ข้อมูลทั่วไป</string>
     <string name="osm_turntable">แท่นหมุน</string>
@@ -1061,7 +1061,7 @@
     <string name="osm_wrestling">มวยปล้ำ</string>
     <string name="osm_toboggan">ลานเลื่อนหิมะ</string>
     <string name="osm_skiing">สกี</string>
-    <string name="osm_rc_car">รถบังคับวิทยุ</string>
+    <string name="osm_rc_car">สนามรถบังคับวิทยุ</string>
     <string name="osm_paddle_tennis">พาเดิลเทนนิส</string>
     <string name="osm_hockey">ฮอกกี้</string>
     <string name="osm_fencing">ฟันดาบ</string>
@@ -1116,7 +1116,7 @@
     <string name="osm_interior_decoration">ร้านตกแต่งภายใน</string>
     <string name="osm_houseware">ร้านเครื่องใช้ในบ้าน</string>
     <string name="osm_erotic">ร้านสินค้าผู้ใหญ่</string>
-    <string name="osm_beauty">ร้านความงาม</string>
+    <string name="osm_beauty">ร้านเสริมสวย</string>
     <string name="osm_wine">ร้านไวน์</string>
     <string name="osm_dairy">ร้านผลิตภัณฑ์นม</string>
     <string name="osm_cheese">ร้านชีส</string>
@@ -1174,7 +1174,7 @@
     <string name="osm_handball">แฮนด์บอล</string>
     <string name="osm_golf">กอล์ฟ</string>
     <string name="osm_gaelic_games">กีฬาเกลิก</string>
-    <string name="osm_diving">ดำน้ำ</string>
+    <string name="osm_diving">กระโดดน้ำ</string>
     <string name="osm_darts">ปาเป้า</string>
     <string name="osm_climbing_adventure">กิจกรรมปีนผา</string>
     <string name="osm_basketball">บาสเกตบอล</string>
@@ -1196,7 +1196,7 @@
     <string name="osm_candles">ร้านเทียน</string>
     <string name="osm_hardware">ร้านขายเครื่องมือช่าง</string>
     <string name="osm_gas">ร้านแก๊สหุงต้ม</string>
-    <string name="osm_energy">บริษัทพลังงาน</string>
+    <string name="osm_energy">ร้านอุปกรณ์พลังงาน</string>
     <string name="osm_doityourself">ร้านอุปกรณ์ทำเอง (DIY)</string>
     <string name="osm_bathroom_furnishing">ร้านเครื่องสุขภัณฑ์</string>
     <string name="osm_medical_supply">ร้านเวชภัณฑ์</string>
@@ -1215,7 +1215,7 @@
     <string name="osm_hackerspace">แฮกเกอร์สเปซ</string>
     <string name="osm_lifeguard_base">ฐานหน่วยกู้ภัยทางน้ำ</string>
     <string name="osm_roofer">ช่างมุงหลังคา</string>
-    <string name="osm_rigger">ช่างติดตั้งอุปกรณ์ยก</string>
+    <string name="osm_rigger">ช่างติดตั้งเสาและเชือกเรือใบ</string>
     <string name="osm_parquet_layer">ช่างปูพื้นปาร์เก้</string>
     <string name="osm_gardener">คนสวน</string>
     <string name="osm_stable">คอกม้า</string>
@@ -1273,7 +1273,7 @@
     <string name="osm_pharmacy">ร้านขายยา</string>
     <string name="osm_kneipp_water_cure">สถานบำบัดด้วยน้ำแบบไนพ์</string>
     <string name="osm_food_court">ศูนย์อาหาร</string>
-    <string name="osm_chemist">ร้านเภสัชกรรม</string>
+    <string name="osm_chemist">ร้านขายของใช้ส่วนตัว</string>
     <string name="osm_checkpoint">จุดตรวจ</string>
     <string name="osm_dog_park">สวนสำหรับสุนัข</string>
     <string name="osm_kissing_gate">ประตูแคบสำหรับคนเดินผ่าน</string>
@@ -1309,7 +1309,7 @@
     <string name="osm_kent_carriage_gap">ช่องแคบผ่านรถม้า</string>
     <string name="osm_shared_space">พื้นที่ใช้ร่วมกัน</string>
     <string name="osm_cliff">หน้าผา</string>
-    <string name="osm_training_area">พื้นที่ฝึกซ้อม</string>
+    <string name="osm_training_area">พื้นที่ฝึกทหาร</string>
     <string name="osm_log">ท่อนไม้</string>
     <string name="osm_jersey_barrier">แผงกั้นคอนกรีต</string>
     <string name="osm_construction_site">พื้นที่ก่อสร้าง</string>

@@ -128,3 +128,21 @@ Words made consistent: main menu «トップメニュー» (its label), phone «
 
 **2026-12-28 — findings of `scripts/check-translations.py`, no speaker involved.** Names that two different features shared, or that differed for the same English, compared with the names in OpenStreetMap's editor where it has them. All `unconfirmed`.
 - `osm_games` «ゲームショップ» → «ボードゲームショップ»
+
+**2026-12-29 — map names whose English was misleading, no speaker involved.** Nineteen English names were changed to say what the feature is, and the comment of `osm_beach_resort` was corrected: it is a managed bathing beach, not a holiday resort. All `unconfirmed`.
+- `osm_access_point` «アクセスポイント» → «緊急通報ポイント»
+- `osm_coffee` «喫茶店» → «コーヒー豆専門店»
+- `osm_diving` «ダイビングスポット» → «飛び込み台»
+- `osm_fireplace` «暖炉» → «暖炉・ストーブ店»
+- `osm_rigger` «リガー» → «帆船の索具工房»
+- `osm_rc_car` «ラジコンカー» → «ラジコンカーコース»
+- `osm_beauty` «美容店» → «美容サロン»
+- `osm_food` «飲食店・食品店» → «食料品店»
+- `osm_insulation` «断熱材・防音材» → «断熱工事業者»
+- `osm_airfield` «飛行場» → «軍用飛行場»
+- `osm_transit` «公共交通路線» → «路面電車・地下鉄の路線»
+- `osm_navigationaid` «航行補助標識» → «航空標識»
+- `osm_training_area` «訓練場» → «軍事演習場»
+- `osm_signal` «信号» → «鉄道信号機»
+- `osm_energy` «エネルギー会社» → «エネルギー機器店»
+- `osm_beach_resort` «ビーチリゾート» → «海水浴場»

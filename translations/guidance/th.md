@@ -108,3 +108,25 @@ Words made consistent: marking a place is «ปักหมุด» (not «ท�
 - `osm_pitch_climbing` «ลานปีนผา» → «พื้นที่ปีนผา»
 - `osm_dock` «ท่าเทียบเรือ» → «อู่เรือ»
 - `first_launch_callouts_example_1` «คาเฟ่» → «ร้านกาแฟ»
+
+**2026-12-29 — map names whose English was misleading, no speaker involved.** Nineteen English names were changed to say what the feature is, and the comment of `osm_beach_resort` was corrected: it is a managed bathing beach, not a holiday resort. All `unconfirmed`.
+- `osm_access_point` «จุดเข้าถึง» → «ป้ายระบุตำแหน่งฉุกเฉิน»
+- `osm_sun_protection` «ร้านอุปกรณ์กันแดด» → «ร้านกันสาดและมู่ลี่»
+- `osm_coffee` «ร้านกาแฟ» → «ร้านขายเมล็ดกาแฟ»
+- `osm_diving` «ดำน้ำ» → «กระโดดน้ำ»
+- `osm_fireplace` «เตาผิง» → «ร้านเตาผิง»
+- `osm_craft` «ร้านงานฝีมือ» → «ร้านอุปกรณ์งานฝีมือ»
+- `osm_chemist` «ร้านเภสัชกรรม» → «ร้านขายของใช้ส่วนตัว»
+- `osm_rigger` «ช่างติดตั้งอุปกรณ์ยก» → «ช่างติดตั้งเสาและเชือกเรือใบ»
+- `osm_rc_car` «รถบังคับวิทยุ» → «สนามรถบังคับวิทยุ»
+- `osm_beauty` «ร้านความงาม» → «ร้านเสริมสวย»
+- `osm_food` «ร้านจำหน่ายอาหาร» → «ร้านขายอาหารและของชำ»
+- `osm_insulation` «ฉนวนกันความร้อน» → «ช่างติดตั้งฉนวนกันความร้อน»
+- `osm_airfield` «สนามบินขนาดเล็ก» → «สนามบินทหาร»
+- `osm_tea` «ร้านชา» → «ร้านขายใบชา»
+- `osm_transit` «เส้นทางขนส่งสาธารณะ» → «ทางรถรางหรือรถไฟฟ้าใต้ดิน»
+- `osm_navigationaid` «เครื่องช่วยเดินเรือ» → «เครื่องช่วยเดินอากาศ»
+- `osm_training_area` «พื้นที่ฝึกซ้อม» → «พื้นที่ฝึกทหาร»
+- `osm_signal` «สัญญาณ» → «สัญญาณรถไฟ»
+- `osm_energy` «บริษัทพลังงาน» → «ร้านอุปกรณ์พลังงาน»
+- `osm_beach_resort` «รีสอร์ตชายหาด» → «ชายหาดที่มีสิ่งอำนวยความสะดวก»
