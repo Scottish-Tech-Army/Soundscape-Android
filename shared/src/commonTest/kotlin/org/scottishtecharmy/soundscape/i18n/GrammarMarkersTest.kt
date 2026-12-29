@@ -410,6 +410,7 @@ class GrammarMarkersTest {
         assertEquals("Tiellä kohteiden Pysäköintialue ja Station Road välillä",
             fi("{Tiellä Tie kohteiden Pysäköintialue ja Station Road välillä}"))
         assertEquals("Polulla kohteeseen Kauppatie", fi("{Kadulla Polku kohteeseen Kauppatie}"))
+        assertEquals("Polulla, Portaat reitillä", fi("{Tiellä Polku, Portaat reitillä}"))
         assertEquals("Olet paikallasi polulla, umpikuja, Portaat reitillä",
             fi("Olet paikallasi {tiellä Polku, umpikuja, Portaat reitillä}"))
         assertEquals("Jalkakäytävällä tien Mannerheimintie vieressä",
@@ -496,6 +497,8 @@ class GrammarMarkersTest {
         assertEquals("Na pešpoti, ki povezuje cesto in Main Street",
             f("Na {sl-loc:Pešpot, ki povezuje cesto in Main Street}"))
         assertEquals("Na cesti do Moor Road tik za pešpotjo", f("Na {sl-loc:Cesta do Moor Road} tik za {sl-ins:Pešpot}"))
+        assertEquals("Na pešpoti brez izhoda", f("Na {sl-loc:Pešpot brez izhoda}"))
+        assertEquals("Pešpot do zavetja pred dežjem", f("Pešpot do {sl-gen:Zavetje pred dežjem}"))
         assertEquals("Pešpot do poštnega nabiralnika", f("Pešpot do {sl-gen:Poštni nabiralnik}"))
         assertEquals("Vožnja proti severu po hitri cesti", f("Vožnja proti severu po {sl-loc:Hitra cesta}"))
         assertEquals("Pešpot do športnega centra", f("Pešpot do {sl-gen:Športni center}"))

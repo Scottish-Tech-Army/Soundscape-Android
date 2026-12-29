@@ -496,8 +496,8 @@ internal fun resolveFinnishRoadCase(text: String): String {
 // What the confect_name_* templates put after a way: «Polku kohteeseen Moor Road», «Tie, umpikuja»,
 // «Jalkakäytävä tien Mannerheimintie vieressä». The way takes the ending, not the last word of that.
 private val finnishDescription = Regex(
-    "^(.+?)( (?:kohteeseen|kohteiden|kohteen|kulkien kohteen) .*|, umpikuja.*| tien .* vieressä" +
-        "| lukitulle portille.*| portille(?:,| kulkien) .*)$"
+    "^(.+?)( (?:kohteeseen|kohteiden|kohteen) .*|, umpikuja.*|, .* reitillä| tien .* vieressä" +
+        "| lukitulle portille.*| portille, .*)$"
 )
 
 private fun finnishAdessive(name: String): String? {
@@ -1067,7 +1067,7 @@ private val germanicWays = mapOf(
                 "brygga", "byggarbetsplats"),
             "ett" to listOf("övergångsställe"),
         ),
-        setOf("till", "via", "som", "intill"),
+        setOf("till", "via", "som", "intill", "längs"),
     ),
     "da" to GermanicWays(
         mapOf(

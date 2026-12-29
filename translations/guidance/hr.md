@@ -229,3 +229,6 @@ Not changed: «preko» in the `_via` strings has the wrong case with the app's o
 - `osm_tax` «Ured za porezno savjetovanje» → «Ured za porezna pitanja»
 - `osm_seafood` «Trgovina morskim plodovima» → «Ribarnica»
 - `osm_sport` «Sportski teren» → «Sportski objekt»
+
+**2026-12-29 — medium-confidence findings of the blind callout review, no speaker involved.** Checked a second time, then changed. All `unconfirmed`.
+- `osm_clock`: «Sat» → «Javni sat». Heard as: A clock, or an hour.

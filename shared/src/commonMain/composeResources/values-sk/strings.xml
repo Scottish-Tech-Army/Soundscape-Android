@@ -946,10 +946,10 @@
     <string name="directions_near_settlement_inline">blízko %1$s</string>
     <string name="directions_close_to_settlement_inline">neďaleko %1$s</string>
     <string name="directions_generic_train">železničnej trati</string>
-    <string name="directions_crossing_waterway">Prechod nad %1$s</string>
-    <string name="directions_crossing_railway_generic">Prechod nad železnicou</string>
-    <string name="directions_going_under_railway">Prechod pod %1$s</string>
-    <string name="directions_going_under_railway_generic">Prechod pod železnicou</string>
+    <string name="directions_crossing_waterway">Prechádzate ponad %1$s</string>
+    <string name="directions_crossing_railway_generic">Prechádzate ponad železnicu</string>
+    <string name="directions_going_under_railway">Prechádzate popod %1$s</string>
+    <string name="directions_going_under_railway_generic">Prechádzate popod železnicu</string>
     <string name="directions_traveling_n">Cestujete na sever</string>
     <string name="directions_traveling_ne">Cestujete na severovýchod</string>
     <string name="directions_traveling_e">Cestujete na východ</string>
@@ -1022,7 +1022,7 @@
     <string name="directions_cardinal_south_west_bound">Smer juhozápad</string>
     <string name="directions_cardinal_west_bound">Smer západ</string>
     <string name="directions_cardinal_north_west_bound">Smer severozápad</string>
-    <string name="stationary_on_way">Bez pohybu na %1$s</string>
+    <string name="stationary_on_way">Stojíte na %1$s</string>
     <plurals name="distance_format_meters">
         <item quantity="one">%1$s meter</item>
         <item quantity="few">%1$s metre</item>
@@ -1366,7 +1366,7 @@
     <string name="settings_debug_heading">Možnosti ladenia</string>
     <string name="settings_search_results_language">Jazyk vyhľadávania</string>
     <string name="settings_search_results_language_description">Online vyhľadávaniu môžete povoliť používať miestny jazyk výsledku, alebo ho prinútiť vracať výsledky v angličtine, francúzštine alebo nemčine.</string>
-    <string name="confect_name_to_via">%1$s do %2$s cez %3$s</string>
+    <string name="confect_name_to_via">%1$s do %2$s, cez %3$s</string>
     <string name="confect_name_to">%1$s do %2$s</string>
     <string name="confect_name_joins">%1$s medzi %2$s a %3$s</string>
     <string name="confect_name_via">%1$s cez %2$s</string>
@@ -1694,7 +1694,7 @@ Ak narazíte na akýkoľvek problém, aj keď sa zdá byť malý, dajte nám o �
     <string name="callouts_verbosity_level_quiet">Základný</string>
     <string name="callouts_verbosity_level_balanced">Zjednodušený</string>
     <string name="callouts_verbosity_level_detailed">Podrobný</string>
-    <string name="callouts_verbosity_set">Podrobnosť oznámení: %1$s</string>
+    <string name="callouts_verbosity_set">Podrobnosť oznámení: režim %1$s</string>
     <string name="callouts_streets_and_junctions">Ulice a križovatky</string>
     <string name="callouts_streets_and_junctions_description">Križovatky pred vami a ulica, po ktorej idete</string>
     <string name="callouts_places_to_call_out">Miesta na ohlasovanie</string>
@@ -1703,7 +1703,7 @@ Ak narazíte na akýkoľvek problém, aj keď sa zdá byť malý, dajte nám o �
     <string name="callouts_places_landmarks">Orientačné body</string>
     <string name="callouts_places_nothing">Žiadne miesta</string>
     <string name="new_version_info_release_notes">Úplné poznámky k verzii</string>
-    <string name="action_no_such_callout_detail">Úroveň podrobnosti s názvom %1$s neexistuje. Vyberte Bez zvuku, Základný, Zjednodušený alebo Podrobný.</string>
+    <string name="action_no_such_callout_detail">Úroveň podrobnosti s názvom %1$s neexistuje. Vyberte režim Bez zvuku, Základný, Zjednodušený alebo Podrobný.</string>
     <string name="siri_short_detail">Podrobnosť</string>
     <string name="siri_param_level">Úroveň</string>
     <string name="siri_desc_callout_detail">Nastaví, koľko toho Soundscape hovorí, keď kráčate.</string>

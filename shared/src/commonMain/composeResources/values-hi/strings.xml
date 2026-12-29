@@ -459,8 +459,8 @@
     <string name="settings_debug_heading">डीबग विकल्प</string>
     <string name="settings_search_results_language">खोज भाषा</string>
     <string name="settings_search_results_language_description">आप ऑनलाइन खोज को परिणाम की स्थानीय भाषा का उपयोग करने दे सकते हैं, या उसे अंग्रेज़ी, फ़्रेंच या जर्मन में परिणाम देने के लिए बाध्य कर सकते हैं।</string>
-    <string name="confect_name_to_via">%1$s, वाया %3$s, %2$s तक</string>
-    <string name="confect_name_to">%1$s, %2$s तक</string>
+    <string name="confect_name_to_via">वाया %3$s, %2$s तक %1$s</string>
+    <string name="confect_name_to">%2$s तक %1$s</string>
     <string name="confect_name_joins">%2$s और %3$s के बीच %1$s</string>
     <string name="confect_name_via">%1$s, वाया %2$s</string>
     <string name="confect_name_pavement_next_to">%1$s के बगल में फुटपाथ</string>
@@ -531,7 +531,7 @@
     <string name="street_description_since">%1$s पर, %3$s से %2$s</string>
     <string name="street_description_relative_before">%1$s पर, %2$s से ठीक पहले</string>
     <string name="street_description_relative_after">%1$s पर, %2$s के ठीक बाद</string>
-    <string name="street_description_intersection">%1$s के चौराहे के पास</string>
+    <string name="street_description_intersection">पास में चौराहा: %1$s</string>
     <string name="new_version_info_text">नई रिलीज़ की जानकारी</string>
     <string name="new_version_info_completed">नई रिलीज़ डायलॉग बंद करें</string>
     <string name="menu_open_source_licenses">ओपन सोर्स लाइसेंस</string>
@@ -563,8 +563,8 @@
     <string name="osm_bus_stop_named">बस स्टॉप: %1$s</string>
     <string name="osm_recycling_bin">रीसाइक्लिंग बिन</string>
     <string name="osm_water_fountain">पीने का पानी</string>
-    <string name="osm_sports_field">खेल का मैदान</string>
-    <string name="osm_pitch_soccer">फ़ुटबॉल का मैदान</string>
+    <string name="osm_sports_field">खेल मैदान</string>
+    <string name="osm_pitch_soccer">फ़ुटबॉल मैदान</string>
     <string name="osm_pitch_american_football">अमेरिकी फ़ुटबॉल का मैदान</string>
     <string name="osm_pitch_baseball">बेसबॉल का मैदान</string>
     <string name="osm_pitch_softball">सॉफ़्टबॉल का मैदान</string>
@@ -659,7 +659,7 @@
     <string name="osm_place_of_worship">पूजा स्थल</string>
     <string name="osm_car_wash">कार वॉश</string>
     <string name="osm_vending_machine">वेंडिंग मशीन</string>
-    <string name="osm_playground">बच्चों का खेल का मैदान</string>
+    <string name="osm_playground">चिल्ड्रन पार्क</string>
     <string name="osm_swimming_pool">स्विमिंग पूल</string>
     <string name="osm_garden">बगीचा</string>
     <string name="osm_park">पार्क</string>
@@ -1190,7 +1190,7 @@
     <string name="osm_artwork_installation">कला इंस्टॉलेशन</string>
     <string name="osm_information_guidepost">दिशासूचक खंभा</string>
     <string name="osm_information_board">सूचना पट्ट</string>
-    <string name="osm_information_map">मानचित्र पट्ट</string>
+    <string name="osm_information_map">मानचित्र बोर्ड</string>
     <string name="osm_information_route_marker">मार्ग चिह्न</string>
     <string name="osm_information_trail_blaze">पगडंडी चिह्न</string>
     <string name="osm_information_office">पर्यटन सूचना कार्यालय</string>
@@ -1551,8 +1551,8 @@
     <string name="directions_on_road_at_junction">%1$s पर, %2$s पर</string>
     <string name="directions_at_junction_inline">%1$s पर</string>
     <string name="directions_on_road_and_settlement_since">%1$s पर और %2$s के नज़दीक, %4$s से %3$s</string>
-    <string name="directions_towards_settlement">%1$s की ओर, %2$s दूर</string>
-    <string name="directions_away_from_settlement">%1$s से दूर, %2$s आपके पीछे</string>
+    <string name="directions_towards_settlement">%1$s %2$s आगे</string>
+    <string name="directions_away_from_settlement">%1$s %2$s पीछे</string>
     <string name="directions_near_settlement_inline">%1$s के पास</string>
     <string name="directions_close_to_settlement_inline">%1$s के नज़दीक</string>
     <string name="directions_generic_train">रेल लाइन</string>
@@ -1595,7 +1595,7 @@
     <string name="help_text_assistant_commands_ios">*“Soundscape surroundings”* — फिर *मेरा स्थान*, *मेरे आसपास*, *मेरे आगे*, *पास के मार्कर*, *बीकन का कॉलआउट करें* या *बीकन की जानकारी*।\n\n*“Soundscape route”* — फिर *अगला मार्ग बिंदु*, *पिछला मार्ग बिंदु*, *बीकन म्यूट करें* या *रोकें*।\n\n*“Soundscape start route”* — फिर आपके किसी मार्ग का नाम।\n\n*“Soundscape beacon”* — फिर आपके किसी मार्कर का नाम।\n\n*“Soundscape stop beacon”*।\n\n*“Soundscape detail”* — फिर *मौन*, *आवश्यक*, *सरलीकृत* या *विस्तृत*। *मौन* स्वचालित कॉलआउट बंद कर देता है।\n\n*“Soundscape list”* — फिर *मार्ग*, *मार्कर* या *आदेश*। *आदेश* यह सूची आपको पढ़कर सुनाता है।</string>
     <string name="help_text_assistant_notes_ios">ये आदेश Shortcuts ऐप में और iOS की Settings ऐप में *Siri* के नीचे भी दिखते हैं। वहाँ आप पूरी सूची देख सकते हैं और किसी भी आदेश के लिए अपने शब्द जोड़ सकते हैं।</string>
     <string name="action_route_started">%1$s शुरू किया जा रहा है</string>
-    <string name="action_route_stopped">मार्ग रोक दिया गया</string>
+    <string name="action_route_stopped">मार्गदर्शन बंद कर दिया गया</string>
     <string name="action_beacon_started">बीकन %1$s पर सेट किया गया</string>
     <string name="action_beacon_stopped">बीकन रोक दिया गया</string>
     <string name="action_no_such_route">मुझे %1$s नाम का कोई मार्ग नहीं मिला</string>
@@ -1625,7 +1625,7 @@
     <string name="siri_desc_list">आपके सहेजे गए मार्ग, सहेजे गए मार्कर, या वे आदेश पढ़कर सुनाता है जो आप कह सकते हैं।</string>
     <string name="siri_error_needs_app">इसे पूरा करने के लिए Soundscape खोलें।</string>
     <string name="siri_error_generic">Soundscape यह नहीं कर सका।</string>
-    <string name="action_at_route_start">आप पहले से ही पहले मार्ग बिंदु पर हैं</string>
+    <string name="action_at_route_start">आप अभी पहले मार्ग बिंदु पर ही हैं</string>
     <string name="action_at_route_end">आप पहले से ही अंतिम मार्ग बिंदु पर हैं</string>
     <string name="action_no_other_waypoints">कोई और मार्ग बिंदु नहीं है</string>
     <string name="action_service_not_running">पहले Soundscape खोलें</string>
@@ -1747,9 +1747,9 @@
     <string name="confect_name_to_locked_gate">%1$s, ताला लगे गेट तक</string>
     <string name="confect_name_to_locked_gate_via">%1$s, वाया %2$s, ताला लगे गेट तक</string>
     <string name="confect_name_locked_gate">ताला लगा गेट</string>
-    <string name="confect_name_to_no_access_gate">%1$s, प्रवेश वर्जित गेट तक</string>
-    <string name="confect_name_to_no_access_gate_via">%1$s, वाया %2$s, प्रवेश वर्जित गेट तक</string>
-    <string name="confect_name_no_access_gate">प्रवेश वर्जित गेट</string>
+    <string name="confect_name_to_no_access_gate">%1$s, प्रवेश वर्जित वाले गेट तक</string>
+    <string name="confect_name_to_no_access_gate_via">%1$s, वाया %2$s, प्रवेश वर्जित वाले गेट तक</string>
+    <string name="confect_name_no_access_gate">प्रवेश वर्जित वाला गेट</string>
     <string name="relative_clock_hour_1">1</string>
     <string name="relative_clock_hour_2">2</string>
     <string name="relative_clock_hour_3">3</string>

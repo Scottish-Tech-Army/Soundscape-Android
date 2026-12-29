@@ -207,3 +207,15 @@ Left for a speaker, or for code:
 - Not a wording fault: «Στην Μονοπάτι» and «Στην Δρόμος» have the wrong gender when the way has no name. It needs a marker in code (C18).
 
 **2026-12-29 — articles before roads are chosen in code (C18), no speaker involved.** The article agrees with the road word: «Στον δρόμο που…», «Στο μονοπάτι προς…», «Στο τραμ». This closes the «Στην Μονοπάτι» point above.
+
+**2026-12-29 — medium-confidence findings of the blind callout review, no speaker involved.** Checked a second time, then changed. All `unconfirmed`.
+- `directions_generic_tram` (and 9 like it): «τραμ» → «γραμμή του τραμ». Heard as: on the (wrong gender) tram: aboard it, or on a street called "tram".
+- `directions_away_from_settlement`: «μακριά από %1$s, %2$s πίσω σας» → «απομακρύνεστε από %1$s, %2$s πίσω σας». Heard as: travelling far from Cumbernauld, 1.3 km behind you.
+- `directions_entering_tunnel` (and 3 like it): «Είσοδος σε σήραγγα» → «Μπαίνετε σε σήραγγα». Heard as: entry into a tunnel, or: a tunnel entrance is here.
+- `street_description_since` (and 1 like it): «{el:Στην %1$s}, %2$s από %3$s» → «{el:Στην %1$s}, %2$s μετά από %3$s». Heard as: 630 metres from the park, not whether it is ahead or behind.
+- `osm_laundry`: «Πλυντήριο ρούχων» → «Κατάστημα πλυσίματος ρούχων». Heard as: a washing machine, 0.6 km away.
+- `confect_name_via`: «%1$s περνώντας από %2$s» → «%1$s με διέλευση από %2$s». Heard as: path while (I am?) passing by steps, goes right.
+- `callouts_nothing_to_call_out_now`: «Δεν υπάρχει τίποτα για επεξήγηση αυτή τη στιγμή» → «Δεν υπάρχει τίποτα να ανακοινωθεί αυτή τη στιγμή». Heard as: there is nothing to explain at the moment.
+- `callouts_verbosity_set`: «Λεπτομέρεια επεξηγήσεων: %1$s» → «Επίπεδο λεπτομέρειας: %1$s». Heard as: detail of explanations: silent.
+- `action_no_route_active`: «Δεν εκτελείται καμία διαδρομή» → «Δεν υπάρχει ενεργή διαδρομή». Heard as: no route is being executed, or: no bus service is running.
+- `directions_at_poi`: «Σε %1$s» → «Βρίσκεστε σε %1$s». Heard as: in, at or to Giffnock: a cut-off sentence.

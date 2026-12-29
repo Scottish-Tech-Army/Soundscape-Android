@@ -204,3 +204,11 @@ Left for a speaker:
 - `directions_facing_n` (and 15 like it): «Окренути ка северу» → «Окренути сте ка северу». Heard as: Turn towards the north (an instruction), or a fragment "turned towards the north".
 - `confect_name_to_dead_end` (and 1 like it): «%1$s до ћорсокака» → «%1$s, без излаза». Heard as: Haymarket as far as some cul-de-sac; a path that leads to another street which is a dead end.
 - `intersection_approaching_intersection` (and 1 like it): «Прилазите раскрсници» → «Приближавате се раскрсници». Heard as: Either "you are approaching the intersection" or the instruction "approach the intersection"; on a train, "you are walking up to Thornliebank".
+
+**2026-12-29 — medium-confidence findings of the blind callout review, no speaker involved.** Checked a second time, then changed. All `unconfirmed`.
+- `street_description_since` (and 1 like it): «На {sr-loc:%1$s}, %2$s од {sr-gen:%3$s}» → «На {sr-loc:%1$s}, %2$s после {sr-gen:%3$s}». Heard as: On the M80, 630 metres from Cumbernauld Community Park, with no hint whether it is ahead or behind.
+- `directions_towards_settlement`: «према %1$s, удаљено %2$s» → «према %1$s, удаљеност %2$s». Heard as: A journey towards Cumbernauld, and the journey is 1.6 km away.
+- `directions_heading_n` (and 15 like it): «Ходање ка северу» → «Идете ка северу». Heard as: (The act of) walking towards south-west; on a bus, walking on foot although I am sitting down.
+- `directions_traveling_n` (and 15 like it): «Путовање ка северу» → «Крећете се ка северу». Heard as: A journey towards the north-east, like a title.
+- `directions_junction_with_ref` (and 1 like it): «чвора %1$s» → «петље %1$s». Heard as: Near knot (or node) 5.
+- `action_no_route_active`: «Ниједна рута се не репродукује» → «Ниједна рута није активна». Heard as: No route is being played back, like a recording.

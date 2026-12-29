@@ -125,10 +125,10 @@
     <string name="intersection_approaching_intersection">Nálgast gatnamót</string>
     <string name="directions_at_poi">Við %1$s</string>
     <string name="directions_my_location">Mín staðsetning</string>
-    <string name="directions_near_name">Nærri %1$s</string>
-    <string name="directions_name_goes_left">%1$s til vinstri</string>
-    <string name="directions_name_goes_right">%1$s til hægri</string>
-    <string name="directions_name_continues_ahead">%1$s beint áfram</string>
+    <string name="directions_near_name">Í grennd við %1$s</string>
+    <string name="directions_name_goes_left">%1$s, til vinstri</string>
+    <string name="directions_name_goes_right">%1$s, til hægri</string>
+    <string name="directions_name_continues_ahead">%1$s, beint áfram</string>
     <string name="directions_ahead_road">Framundan %1$s</string>
     <string name="directions_ahead_road_heading_n">Framundan %1$s, þú stefnir í norður</string>
     <string name="directions_ahead_road_heading_ne">Framundan %1$s, þú stefnir í norðaustur</string>
@@ -412,7 +412,7 @@
     <string name="osm_pitch_free_flying">Svifvængjasvæði</string>
     <string name="osm_swimming_pool">Sundlaug</string>
     <string name="osm_garden">Garður</string>
-    <string name="osm_park">Grænt svæði</string>
+    <string name="osm_park">Almenningsgarður</string>
     <string name="osm_picnic_table">Bekkur með borði</string>
     <string name="osm_picnic_area">Svæði fyrir lautarferðir</string>
     <string name="share_title">Deila</string>
@@ -938,7 +938,7 @@ Vinsamlegast haltu áfram að láta okkur vita af öllum vandamálum, sama hvers
     <string name="osm_real_estate_agent">Fasteignasali</string>
     <string name="osm_notary">Lögbókandi</string>
     <string name="osm_ngo">Skrifstofa frjálsra félagasamtaka</string>
-    <string name="osm_lawyer">Lögmaður</string>
+    <string name="osm_lawyer">Lögmannsstofa</string>
     <string name="osm_it">Upplýsingatækniþjónusta</string>
     <string name="osm_foundation">Góðgerðarsjóður</string>
     <string name="osm_employment_agency">Vinnumiðlun</string>
@@ -1389,7 +1389,7 @@ Vinsamlegast haltu áfram að láta okkur vita af öllum vandamálum, sama hvers
     <string name="tour_continue_hint">loka sprettiglugga og halda áfram með leiðsögunámskeiðið</string>
     <string name="location_detail_action_beacon_from_markers">Kveikja á hljóðvita á þessu merki</string>
     <string name="location_detail_full_screen_for_edit_hint">Opna kortið á fullum skjá og breyta staðsetningu merkisins</string>
-    <string name="street_description_relative_before">Á %1$s rétt fyrir %2$s</string>
+    <string name="street_description_relative_before">Á %1$s, rétt áður en komið er að %2$s</string>
     <string name="street_description_relative_after">Á %1$s rétt eftir %2$s</string>
     <string name="street_description_intersection">Nálægt gatnamótum %1$s</string>
     <string name="general_error_add_marker_duplicate">Það er þegar merki í leiðinni á þessari staðsetningu. Þú getur ekki bætt því við aftur.</string>
@@ -1439,8 +1439,8 @@ Vinsamlegast haltu áfram að láta okkur vita af öllum vandamálum, sama hvers
     <string name="callout_settings_position_description">Sjálfgefið innihalda tilkynningar um áhugaverða staði hvorki fjarlægð né átt. Þessi stilling bætir þeim við.</string>
     <string name="relative_clock_direction">klukkan %1$s</string>
     <plurals name="relative_degrees_direction">
-        <item quantity="one">á %1$s gráðum</item>
-        <item quantity="other">á %1$s gráðum</item>
+        <item quantity="one">stefna %1$s gráða</item>
+        <item quantity="other">stefna %1$s gráður</item>
     </plurals>
     <string name="relative_left_right_direction_ahead">Fyrir framan</string>
     <string name="relative_left_right_direction_ahead_left">Fyrir framan til vinstri</string>
@@ -1604,7 +1604,7 @@ Vinsamlegast haltu áfram að láta okkur vita af öllum vandamálum, sama hvers
     <string name="action_no_markers_saved">Engin merki vistuð</string>
     <string name="action_no_location">Soundscape veit ekki enn hvar þú ert</string>
     <string name="action_no_map_data">Soundscape er enn að hlaða kortinu fyrir svæðið þitt</string>
-    <string name="action_no_route_active">Engin leið er í spilun</string>
+    <string name="action_no_route_active">Engin leið er í gangi</string>
     <string name="siri_type_callout">Tilkynning</string>
     <string name="siri_type_route_command">Leiðarskipun</string>
     <string name="siri_type_list">Listi</string>
@@ -1690,8 +1690,8 @@ Vinsamlegast haltu áfram að láta okkur vita af öllum vandamálum, sama hvers
     <string name="menu_beacon_info">Upplýsingar um hljóðvita</string>
     <string name="markers_action_add_to_markers">Bæta við merki</string>
     <string name="callouts_no_beacon_active">Enginn hljóðviti virkur</string>
-    <string name="directions_name_is_currently_street_address">%1$s er núna %2$s. Heimilisfangið er %3$s.</string>
-    <string name="directions_name_is_currently">%1$s er núna %2$s.</string>
+    <string name="directions_name_is_currently_street_address">%1$s: fjarlægðin er núna %2$s. Heimilisfangið er %3$s.</string>
+    <string name="directions_name_is_currently">%1$s: fjarlægðin er núna %2$s.</string>
     <string name="search_synonyms_pharmacy">apótek, lyfjaverslun</string>
     <string name="search_synonyms_cafe">kaffihús, kaffi</string>
     <string name="search_synonyms_restaurant">veitingastaður, matsölustaður</string>

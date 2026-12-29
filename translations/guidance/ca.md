@@ -185,3 +185,9 @@ Left for a speaker:
 - `confect_name_joins`: «%1$s que uneix %2$s i %3$s» → «%1$s entre %2$s i %3$s». Heard as: At 'Path' that joins New pathway and the towpath: as if Path were a proper name.
 
 **2026-12-29 — articles before roads are chosen in code (C18), no speaker involved.** Prepositions before a name are now written «{ca:a %1$s}», «{ca:de %1$s}», «{ca:per %1$s}»: «al carrer Major», «per l'M80», «d'Olot», «Camí a l'andana». For a speaker: are «l'M80» and «l'N-340» right, or «la»?
+
+**2026-12-29 — medium-confidence findings of the blind callout review, no speaker involved.** Checked a second time, then changed. All `unconfirmed`.
+- `stationary_on_way`: «Sense moure't {ca:a %1$s}» → «Ets {ca:a %1$s}, sense moure't». Heard as: Without moving (yourself) to Main Street; or a dangling 'without you moving, at Main Street'.
+- `osm_road`: «Via» → «Carretera». Heard as: A railway track, or some unspecified way, that is a dead end and goes left.
+- `street_description_intersection`: «A prop de la cruïlla {ca:de %1$s}» → «A prop de la cruïlla: %1$s». Heard as: Near the junction of Main Street, and then an unrelated Station Road.
+- `street_description_since` (and 1 like it): «{ca:A %1$s}, %2$s des {ca:de %3$s}» → «{ca:A %1$s}, %2$s després {ca:de %3$s}». Heard as: 630 metres starting from the park: a measurement, not that the park has been passed.

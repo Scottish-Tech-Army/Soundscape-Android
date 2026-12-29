@@ -348,6 +348,21 @@
         "osm_tag_ferry_terminal": "Waiting for a speaker, see the guidance file",
         "osm_tag_ferry_terminal_named": "Waiting for a speaker, see the guidance file"
       }
+    },
+    "bg": {
+      "shared": {
+        "osm_covered_pavilion": "Both are a small roof to stand under; the other words for a shelter were misheard"
+      }
+    },
+    "lt": {
+      "shared": {
+        "osm_covered_pavilion": "Both are a small roof to stand under; the other words for a shelter were misheard"
+      }
+    },
+    "uk": {
+      "shared": {
+        "osm_sport": "The everyday word for both; «поле» was heard as a grass field"
+      }
     }
   },
   "synonyms": [

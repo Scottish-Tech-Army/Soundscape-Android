@@ -121,7 +121,7 @@
     <string name="directions_near_name">Nær %1$s</string>
     <string name="directions_name_goes_left">%1$s, går til venstre</string>
     <string name="directions_name_goes_right">%1$s, går til højre</string>
-    <string name="directions_name_continues_ahead">%1$s, fortsætter fremad</string>
+    <string name="directions_name_continues_ahead">%1$s, fortsætter ligeud</string>
     <string name="directions_ahead_road">Forude %1$s</string>
     <string name="directions_ahead_road_heading_n">Forude %1$s, på vej nord</string>
     <string name="directions_ahead_road_heading_ne">Forude %1$s, på vej nordøst</string>
@@ -1391,7 +1391,7 @@ Bliv endelig ved med at rapportere eventuelle problemer, uanset hvor små de er,
     <string name="location_detail_full_screen_for_edit_hint">Vis kortet i fuld skærm, og rediger mærkets placering</string>
     <string name="street_description_relative_before">{da:På %1$s} lige {da:før %2$s}</string>
     <string name="street_description_relative_after">{da:På %1$s} lige {da:efter %2$s}</string>
-    <string name="street_description_intersection">Nær krydset ved %1$s</string>
+    <string name="street_description_intersection">Nær krydset %1$s</string>
     <string name="general_error_add_marker_duplicate">Der er allerede et mærke på denne placering i ruten. Du kan ikke tilføje det igen.</string>
     <string name="settings_explanation">Appindstillingerne er grupperet nedenfor. Tryk på en gruppe for at udvide den og se de tilgængelige indstillinger.</string>
     <string name="settings_section_units_description">Vælg de måleenheder, der skal bruges til afstand</string>
@@ -1428,7 +1428,7 @@ Bliv endelig ved med at rapportere eventuelle problemer, uanset hvor små de er,
     <string name="route_reverse_name">%1$s i omvendt rækkefølge</string>
     <string name="route_detail_edit_no_waypoints">Tilføj vejpunkter, før du starter ruten.</string>
     <string name="callouts_no_nearby_markers">Der er ingen mærker i nærheden</string>
-    <string name="stationary_on_way">Ikke i bevægelse {da:på %1$s}</string>
+    <string name="stationary_on_way">Du står stille {da:på %1$s}</string>
     <string name="settings_direction_mode_text">Tilstand for retninger</string>
     <string name="settings_direction_mode_description">Ændr, hvordan retningen til et sted beskrives. Den retning, du bevæger dig i, angives altid som et verdenshjørne.</string>
     <string name="settings_direction_mode_compass">Verdenshjørner</string>
@@ -1447,9 +1447,9 @@ Bliv endelig ved med at rapportere eventuelle problemer, uanset hvor små de er,
     <string name="relative_left_right_direction_ahead_right">forude til højre</string>
     <string name="relative_left_right_direction_left">til venstre</string>
     <string name="relative_left_right_direction_right">til højre</string>
-    <string name="relative_left_right_direction_behind_left">bagved til venstre</string>
-    <string name="relative_left_right_direction_behind_right">bagved til højre</string>
-    <string name="relative_left_right_direction_behind">bagved</string>
+    <string name="relative_left_right_direction_behind_left">bag dig til venstre</string>
+    <string name="relative_left_right_direction_behind_right">bag dig til højre</string>
+    <string name="relative_left_right_direction_behind">bag dig</string>
     <string name="settings_collapse_section">skjule sektionen</string>
     <string name="settings_expand_section">udvide sektionen</string>
     <string name="settings_collapsed">Skjult</string>
@@ -1604,7 +1604,7 @@ Bliv endelig ved med at rapportere eventuelle problemer, uanset hvor små de er,
     <string name="action_no_markers_saved">Ingen mærker gemt</string>
     <string name="action_no_location">Soundscape kender ikke din placering endnu</string>
     <string name="action_no_map_data">Soundscape indlæser stadig kortet over dit område</string>
-    <string name="action_no_route_active">Der afspilles ingen rute</string>
+    <string name="action_no_route_active">Der er ingen rute i gang</string>
     <string name="siri_type_callout">Lydbesked</string>
     <string name="siri_type_route_command">Rutekommando</string>
     <string name="siri_type_list">Liste</string>
@@ -1690,8 +1690,8 @@ Bliv endelig ved med at rapportere eventuelle problemer, uanset hvor små de er,
     <string name="menu_beacon_info">Oplysninger om lydfyr</string>
     <string name="markers_action_add_to_markers">Føj til mærker</string>
     <string name="callouts_no_beacon_active">Intet lydfyr aktivt</string>
-    <string name="directions_name_is_currently_street_address">%1$s er i øjeblikket i en afstand af %2$s. Adressen er %3$s.</string>
-    <string name="directions_name_is_currently">%1$s er i øjeblikket i en afstand af %2$s.</string>
+    <string name="directions_name_is_currently_street_address">Afstanden til %1$s er lige nu %2$s. Adressen er %3$s.</string>
+    <string name="directions_name_is_currently">Afstanden til %1$s er lige nu %2$s.</string>
     <string name="search_synonyms_pharmacy">apotek, apoteket</string>
     <string name="search_synonyms_cafe">café, cafe, kaffebar, kaffe</string>
     <string name="search_synonyms_restaurant">restaurant, spisested</string>

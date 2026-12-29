@@ -585,7 +585,7 @@
     <string name="osm_department_store">Robna kuća</string>
     <string name="osm_studio">Studio</string>
     <string name="osm_public_building">Javna zgrada</string>
-    <string name="osm_clock">Sat</string>
+    <string name="osm_clock">Javni sat</string>
     <string name="osm_casino">Kasino</string>
     <string name="osm_ferry_terminal">Trajektni terminal</string>
     <string name="osm_ferry_terminal_named">Trajektni terminal %1$s</string>

@@ -439,10 +439,10 @@
     <string name="location_item_move_down">তালিকায় নিচে সরান</string>
     <string name="street_description_between">%1$s-এ, %2$s এবং %3$s-এর মধ্যে</string>
     <string name="street_description_until">%1$s-এ, %3$s পর্যন্ত %2$s</string>
-    <string name="street_description_since">%1$s-এ, %3$s থেকে %2$s</string>
+    <string name="street_description_since">%1$s-এ, %3$s পেরিয়ে %2$s</string>
     <string name="street_description_relative_before">%1$s-এ, %2$s-এর ঠিক আগে</string>
     <string name="street_description_relative_after">%1$s-এ, %2$s-এর ঠিক পরে</string>
-    <string name="street_description_intersection">%1$s-এর মোড়ের কাছে</string>
+    <string name="street_description_intersection">মোড়ের কাছে: %1$s</string>
     <string name="new_version_info_text">নতুন সংস্করণের তথ্য</string>
     <string name="new_version_info_completed">নতুন সংস্করণ ডায়ালগ বন্ধ করুন</string>
     <string name="menu_open_source_licenses">ওপেন সোর্স লাইসেন্স</string>
@@ -477,7 +477,7 @@
     <string name="osm_bike_parking">সাইকেল পার্কিং</string>
     <string name="osm_gas_station">পেট্রোল পাম্প</string>
     <string name="osm_bus_stop_named">বাস স্টপ: %1$s</string>
-    <string name="osm_recycling_bin">পুনর্ব্যবহার বিন</string>
+    <string name="osm_recycling_bin">রিসাইক্লিং বিন</string>
     <string name="osm_water_fountain">পানীয় জলের ফোয়ারা</string>
     <string name="osm_sports_field">খেলার মাঠ</string>
     <string name="osm_pitch_soccer">ফুটবল মাঠ</string>
@@ -626,11 +626,11 @@
     <string name="directions_ahead_road_heading_w">%1$s সামনে, পশ্চিম দিকে এগোচ্ছেন</string>
     <string name="directions_ahead_road_heading_nw">%1$s সামনে, উত্তর-পশ্চিম দিকে এগোচ্ছেন</string>
     <string name="directions_near_road_and_settlement">%1$s-এর কাছে এবং %2$s-এর নিকটে</string>
-    <string name="directions_junction_with_ref">জংশন %1$s</string>
-    <string name="directions_junction_with_ref_and_name">জংশন %1$s, %2$s</string>
+    <string name="directions_junction_with_ref">%1$s নম্বর ইন্টারচেঞ্জ</string>
+    <string name="directions_junction_with_ref_and_name">%1$s নম্বর ইন্টারচেঞ্জ, %2$s</string>
     <string name="directions_on_road">%1$s-এ</string>
     <string name="directions_on_road_and_settlement">%1$s ধরে, %2$s-এর কাছে</string>
-    <string name="directions_on_road_at_junction">%1$s-এ, %2$s-তে</string>
+    <string name="directions_on_road_at_junction">%1$s-এ, %2$s-এর কাছে</string>
     <string name="directions_at_junction_inline">%1$s-এর কাছ দিয়ে</string>
     <string name="directions_on_road_and_settlement_since">%1$s ধরে, %2$s-এর কাছে, %4$s পেরিয়ে %3$s</string>
     <string name="directions_towards_settlement">%1$s-এর দিকে, %2$s দূরে</string>
@@ -1242,7 +1242,7 @@
     <string name="sleep_sleep_acc_hint">Soundscape-কে ঘুম পাড়াতে</string>
     <string name="sleep_wake_up_now">এখনই জাগান</string>
     <string name="sleep_wake_on_leave">চলে গেলে জাগান</string>
-    <string name="intersection_approaching_intersection">মোড় এগিয়ে আসছে</string>
+    <string name="intersection_approaching_intersection">মোড়ের কাছাকাছি পৌঁছাচ্ছেন</string>
     <string name="directions_at_poi">%1$s-এ</string>
     <string name="directions_my_location">আমার অবস্থান</string>
     <string name="directions_near_name">%1$s-এর কাছে</string>
@@ -1572,8 +1572,8 @@
     <string name="settings_search_results_language_description">আপনি অনলাইন সার্চকে ফলাফলের স্থানীয় ভাষা ব্যবহার করতে দিতে পারেন, অথবা ইংরেজি, ফরাসি বা জার্মান ফেরত দিতে বাধ্য করতে পারেন।</string>
     <string name="confect_name_to_via">%3$s হয়ে %2$s পর্যন্ত %1$s</string>
     <string name="confect_name_to">%2$s পর্যন্ত %1$s</string>
-    <string name="confect_name_joins">%2$s এবং %3$s সংযুক্তকারী %1$s</string>
-    <string name="confect_name_via">%2$s হয়ে %1$s</string>
+    <string name="confect_name_joins">%2$s এবং %3$s সংযোগকারী %1$s</string>
+    <string name="confect_name_via">%2$s দিয়ে যাওয়া %1$s</string>
     <string name="confect_name_pavement_next_to">%1$s-এর পাশের ফুটপাত</string>
     <string name="callouts_audio_beacon_distance">বীকন এখন %1$s দূরে</string>
     <string name="directions_street_settlement">%1$s, %2$s</string>
@@ -1638,7 +1638,7 @@
     <string name="legacy_migration_not_now">এখন নয়</string>
     <string name="legacy_migration_failed">আপনার ডেটা ইম্পোর্ট করা যায়নি। Soundscape-এর আগের সংস্করণে এটি এখনও রয়েছে — অনুগ্রহ করে সেটিংস, সহায়তা থেকে সহায়তার সাথে যোগাযোগ করুন।</string>
     <string name="legacy_migration_continue">চালিয়ে যান</string>
-    <string name="directions_approaching_name">%1$s এগিয়ে আসছে</string>
+    <string name="directions_approaching_name">%1$s-এর কাছাকাছি পৌঁছাচ্ছেন</string>
     <string name="directions_generic_tram">ট্রামলাইন</string>
     <string name="ios_permission_location_when_in_use">অডিও নেভিগেশন প্রদান করতে এবং আপনার চারপাশের পরিবেশ বর্ণনা করতে Soundscape-এর আপনার অবস্থান প্রয়োজন।</string>
     <string name="ios_permission_location_always">অ্যাপ ব্যাকগ্রাউন্ডে থাকা অবস্থাতেও অডিও নেভিগেশন প্রদান করতে Soundscape-এর আপনার অবস্থান প্রয়োজন।</string>

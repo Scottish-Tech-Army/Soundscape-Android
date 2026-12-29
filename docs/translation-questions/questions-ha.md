@@ -43,7 +43,7 @@ Wasu kalmomi da ke cikin tambayoyin:
 *Some terms used in the questions:*
 
 - **Sanarwa** *(callout)*: gajeren saƙon murya game da abin da kuke wucewa,
-  misali "Gidan shayi", "Titin ƙafa kusa da Titin Zaria" ko "Ana nufar arewa
+  misali "Gidan shayi", "Titin ƙafa a gefen Titin Zaria" ko "Ana nufar arewa
   a kan Titin Zaria". Ana jin ta daga inda abin yake.
   *A short spoken message about something you pass, heard from its direction.*
 - **Siginar Sauti** *(audio beacon)*: idan kun zaɓi wurin da za ku je, sauti mai

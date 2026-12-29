@@ -155,13 +155,13 @@ membantu orientasi.
 
 **Pertanyaannya:** Apakah keempat tingkat mudah dibedakan dan dipahami saat didengar? Apakah Anda akan memberi nama lain untuk dua yang di tengah?
 
-### Q8 — "Jalan Sudirman di depan" *(Ahead callout)*
+### Q8 — "Di depan ada Jalan Sudirman" *(Ahead callout)*
 
 **Kapan terdengar:** saat Anda menekan tombol yang memberi tahu apa yang ada di depan.
 
 **Dalam bahasa Inggris:** "Ahead Jalan Sudirman".
 
-**Bunyinya sekarang:** "Jalan Sudirman di depan". Sebelumnya "Lurus Jalan Sudirman", yang terdengar seperti "lurus" sebagai sifat jalan itu.
+**Bunyinya sekarang:** "Di depan ada Jalan Sudirman". Sebelumnya "Jalan Sudirman di depan".
 
 **Yang membuat kami ragu:** susunan baru ini kami yang memilih, bukan penutur asli bahasa Indonesia.
 

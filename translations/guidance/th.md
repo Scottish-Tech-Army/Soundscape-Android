@@ -187,3 +187,10 @@ Words made consistent: marking a place is «ปักหมุด» (not «ท�
 - `directions_facing_n` (and 15 like it): «หันหน้าไปทางทิศเหนือ» → «คุณกำลังหันหน้าไปทางทิศเหนือ». Heard as: Turn and face north (an order).
 - `osm_lawyer`: «ทนายความ» → «สำนักงานทนายความ». Heard as: A lawyer (a person) is 20 metres away.
 - `directions_on_road_and_settlement` (and 2 like it): «บน %1$s และใกล้ %2$s» → «บน %1$s ใกล้ %2$s». Heard as: On the road linking a car park and Station Road and (a third thing) near Orchardhill; in the longer string, near Orchard Park for 0.3 km.
+
+**2026-12-29 — medium-confidence findings of the blind callout review, no speaker involved.** Checked a second time, then changed. All `unconfirmed`.
+- `street_description_relative_after`: «บน %1$s หลังจาก %2$s» → «บน %1$s เพิ่งผ่าน %2$s». Heard as: On the path…, after (at a later time than) the path to New pathway.
+- `stationary_on_way`: «ไม่เคลื่อนที่บน %1$s» → «คุณหยุดอยู่บน %1$s». Heard as: Not moving on Main Street: a technical status, and it isn't clear what isn't moving.
+- `directions_generic_train` (and 1 like it): «ทางรถไฟ» → «เส้นทางรถไฟ». Heard as: On the tram track, as if standing on it.
+- `confect_name_to_dead_end` (and 1 like it): «%1$s ไปยังทางตัน» → «%1$s ซึ่งเป็นทางตัน». Heard as: A road that goes to some dead end, as if that were a destination.
+- `osm_shelter`: «ที่พักคอย» → «ที่หลบแดดหลบฝน». Heard as: A place to stay and wait; also the name of the Covid isolation centres.

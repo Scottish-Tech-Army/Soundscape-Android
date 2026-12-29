@@ -217,3 +217,11 @@ Left for a speaker: `relative_left_right_direction_ahead` and its left and right
 - `relative_left_right_direction_left` (and 1 like it): «sinistra» → «a sinistra». Heard as: the bare word "left" or "right": a label or a command to turn.
 
 **2026-12-29 — articles before roads are chosen in code (C18), no speaker involved.** A road number takes its article: «lungo la M80», «sull’A1». For a speaker: is «sull’A1» or «sulla A1» more natural?
+
+**2026-12-29 — medium-confidence findings of the blind callout review, no speaker involved.** Checked a second time, then changed. All `unconfirmed`.
+- `relative_left_right_direction_ahead` (and 2 like it): «avanti» → «davanti». Heard as: "forward": straight ahead, or an order to walk on.
+- `street_description_since` (and 2 like it): «{it:Su %1$s}, %2$s {it:da %3$s}» → «{it:Su %1$s}, %2$s dopo %3$s». Heard as: 630 metres from the park, with no sign that it has been passed.
+- `directions_crossing_waterway` (and 3 like it): «Passaggio {it:sopra %1$s}» → «Stai passando {it:sopra %1$s}». Heard as: there is an overpass or underpass here.
+- `directions_entering_tunnel` (and 3 like it): «Ingresso in una galleria» → «Stai entrando in un tunnel». Heard as: an entrance to a tunnel is here, or we are going in.
+- `osm_tunnel`: «Galleria» → «Tunnel». Heard as: a shopping arcade or gallery.
+- `street_description_intersection`: «Nei pressi dell'incrocio {it:tra %1$s}» → «Nei pressi dell'incrocio: %1$s». Heard as: near the junction between Main Street, Station Road ... (sounds cut off).

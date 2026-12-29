@@ -224,3 +224,9 @@ Not changed: «do» with the app's own place words («do Poštová schránka»),
 - `osm_trophy` «Obchod s trofejami» → «Obchod s pohármi a medailami»
 - `osm_transportation` «Dopravné zariadenie» → «Budova verejnej dopravy»
 - `osm_college` «Vysoká škola» → «Vyššia odborná škola»
+
+**2026-12-29 — medium-confidence findings of the blind callout review, no speaker involved.** Checked a second time, then changed. All `unconfirmed`.
+- `directions_crossing_waterway` (and 3 like it): «Prechod nad %1$s» → «Prechádzate ponad %1$s». Heard as: there is a footbridge or a pedestrian underpass here, not that I am passing over or under now.
+- `confect_name_to_via`: «%1$s do %2$s cez %3$s» → «%1$s do %2$s, cez %3$s». Heard as: a path going inside the postbox or recycling bin, in broken Slovak; or a main entrance reached through the tunnel.
+- `stationary_on_way`: «Bez pohybu na %1$s» → «Stojíte na %1$s». Heard as: no movement on Main Street, perhaps traffic at a standstill.
+- `callouts_verbosity_set` (and 1 like it): «Podrobnosť oznámení: %1$s» → «Podrobnosť oznámení: režim %1$s». Heard as: level of detail: basic, with an ending that matches nothing heard.

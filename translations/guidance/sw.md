@@ -186,3 +186,14 @@ Left for a speaker: `menu_media_controls` «Vidhibiti vya Sauti» reads as volum
 - `street_description_relative_before` (and 1 like it): «Kwenye %1$s kabla kidogo ya %2$s» → «Kwenye %1$s, kidogo kabla ya %2$s». Heard as: On Rupert Street "before a little of" St John's Bridge.
 
 For a speaker, before anything else: clock directions «katika saa 3» can be heard as a time of day, or as the opposite side, because Swahili hours are counted from sunrise (question 6).
+
+**2026-12-29 — medium-confidence findings of the blind callout review, no speaker involved.** Checked a second time, then changed. All `unconfirmed`.
+- `confect_name_to_dead_end` (and 1 like it): «%1$s hadi mwisho wa barabara» → «%1$s bila njia ya kutokea». Heard as: A road to the end of the road; Haymarket as far as the end of the road.
+- `confect_name_pavement_next_to` (and 2 like it): «Njia ya miguu karibu na %1$s» → «Njia ya miguu kando ya %1$s». Heard as: A footpath somewhere near Main Street; a path near the river.
+- `directions_name_is_currently` (and 1 like it): «%1$s kwa sasa iko %2$s.» → «%1$s kwa sasa iko umbali wa %2$s.». Heard as: The library is at present 40 metres; the address of the road is 12 Main Street.
+- `directions_on_road_and_settlement` (and 2 like it): «Kwenye %1$s na si mbali na %2$s» → «Kwenye %1$s, si mbali na %2$s». Heard as: A link between a parking area and Station Road and not far from Orchardhill, with the three places run together.
+- `relative_degrees_direction`: «one: katika digrii %1$s | other: katika digrii %1$s» → «one: mwelekeo wa digrii %1$s | other: mwelekeo wa digrii %1$s». Heard as: In degrees 30, perhaps a temperature.
+- `directions_at_poi`: «Kwenye %1$s» → «Uko %1$s». Heard as: On Giffnock, as if on a road or surface.
+- `osm_car_wash`: «Kuosha Magari» → «Sehemu ya Kuosha Magari». Heard as: Washing cars, an activity.
+- `osm_clock`: «Saa» → «Saa ya Umma». Heard as: Hour, time or watch, as if the time is about to be told.
+- `osm_shelter`: «Banda la Kujikinga» → «Banda la Kujikinga na Mvua». Heard as: A shed for protecting yourself, from what is unclear.

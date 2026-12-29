@@ -537,3 +537,8 @@ Left for a person: `terms_of_use_message` lacks the English emphasis (asterisks)
 
 Left for a speaker, or for code:
 - Not a wording fault: road numbers get no article («le long de M80»). It needs a rule in `GrammarMarkers.kt`.
+
+**2026-12-29 — medium-confidence findings of the blind callout review, no speaker involved.** Checked a second time, then changed. All `unconfirmed`.
+- `confect_name_joins`: «%1$s qui relie %2$s et %3$s» → «%1$s {fr:entre %2$s} {fr:et %3$s}». Heard as: the road that links "Parking" and Station Road.
+- `action_beacon_started` (and 3 like it): «Balise sonore définie sur %1$s» → «Balise sonore placée sur %1$s». Heard as: audio beacon "defined on" the library.
+- `confect_name_no_access_gate` (and 1 like it): «Barrière à accès interdit» → «Barrière, accès interdit». Heard as: a barrier "with forbidden access".

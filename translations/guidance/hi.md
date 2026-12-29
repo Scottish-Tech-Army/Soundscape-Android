@@ -239,3 +239,15 @@ Not changed: `directions_ahead_road…` is still a question on the sheet, but th
 
 Left for a speaker:
 - `osm_ridge` «कटक»: «कटक» may be heard as the city of Cuttack, but «धार» also means edge or stream, so a speaker should choose.
+
+**2026-12-29 — medium-confidence findings of the blind callout review, no speaker involved.** Checked a second time, then changed. All `unconfirmed`.
+- `street_description_intersection`: «%1$s के चौराहे के पास» → «पास में चौराहा: %1$s». Heard as: Main Street; near the Station Road crossroads.
+- `confect_name_to` (and 1 like it): «%1$s, %2$s तक» → «%2$s तक %1$s». Heard as: On the path between the two, path, just after "up to New pathway" (does not parse).
+- `action_route_stopped`: «मार्ग रोक दिया गया» → «मार्गदर्शन बंद कर दिया गया». Heard as: The road has been blocked.
+- `directions_away_from_settlement` (and 1 like it): «%1$s से दूर, %2$s आपके पीछे» → «%1$s %2$s पीछे». Heard as: Far from Cumbernauld, 1.3 km behind you; and, for the other, "travelling towards the northeast, towards Cumbernauld".
+- `osm_information_map`: «मानचित्र पट्ट» → «मानचित्र बोर्ड». Heard as: Some kind of map plaque, guessed at.
+- `osm_playground` (and 2 like it): «बच्चों का खेल का मैदान» → «चिल्ड्रन पार्क». Heard as: A clumsy "children's game's ground", ungrammatical before «तक».
+- `confect_name_no_access_gate` (and 2 like it): «प्रवेश वर्जित गेट» → «प्रवेश वर्जित वाला गेट». Heard as: Path by the stairs, entry forbidden, up to the gate.
+- `action_at_route_start`: «आप पहले से ही पहले मार्ग बिंदु पर हैं» → «आप अभी पहले मार्ग बिंदु पर ही हैं». Heard as: You are already-first at the first route point (a stumble).
+
+`confect_name_to` puts the place first so that «के ठीक बाद» and «से» can follow the way (HI-G1).

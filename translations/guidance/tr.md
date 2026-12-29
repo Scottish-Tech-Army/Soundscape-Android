@@ -258,3 +258,11 @@ Not changed: «5. Kavşak» is still a question on the sheet, but the blind read
 
 Left for a speaker:
 - `osm_shelter` «Barınak»: It can be heard as an animal shelter, but no replacement is certain and tr.md records this as a question for a speaker.
+
+**2026-12-29 — medium-confidence findings of the blind callout review, no speaker involved.** Checked a second time, then changed. All `unconfirmed`.
+- `directions_ahead_road_heading_n` (and 23 like it): «İleride %1$s, kuzeye yöneliniyor» → «İleride %1$s, kuzeye ilerliyorsunuz». Heard as: a turn towards the west is being made, by nobody in particular (me? the road?).
+- `directions_crossing_waterway`: «%1$s üzerinden geçiliyor» → «%1$s üstünden geçiliyor». Heard as: we are going by way of the B762 (instead of over it).
+- `street_description_intersection`: «%1$s kavşağı yakınında» → «%1$s yollarının kavşağı yakınında». Heard as: Main Street, near the Station Road junction (I am on Main Street).
+- `osm_clock`: «Saat» → «Meydan Saati». Heard as: time/hour: a time announcement that was cut off.
+- `callouts_audio_beacon_distance` (and 1 like it): «İşaret şu anda %1$s uzaklıkta» → «Sesli işaret şu anda %1$s uzaklıkta». Heard as: some sign, signal or mark is 1.2 km away.
+- `stationary_on_way`: «%1$s üzerinde hareketsiz» → «%1$s üzerinde duruyorsunuz». Heard as: something motionless on Main Street, like an object or an unconscious person.

@@ -257,3 +257,9 @@ Left for a person: `terms_of_use_message` lacks the English emphasis (asterisks)
 - `confect_name_joins`: «%1$s qui rejoint %2$s et %3$s» → «%1$s {fr:entre %2$s} {fr:et %3$s}». Heard as: the road that meets up with "Parking area" and Station Road.
 - `osm_lawyer`: «Avocat» → «Cabinet d'avocats». Heard as: a lawyer (a person), or an avocado.
 - `osm_car_wash`: «Station de lavage automobile» → «Lave-auto». Heard as: a technical or European name for a car wash.
+
+**2026-12-29 — medium-confidence findings of the blind callout review, no speaker involved.** Checked a second time, then changed. All `unconfirmed`.
+- `directions_away_from_settlement`: «en s’éloignant {fr:de %1$s}, à %2$s derrière vous» → «en vous éloignant {fr:de %1$s}, à %2$s derrière vous». Heard as: someone moving away from Cumbernauld, 1.3 km behind me.
+- `osm_laundry`: «Laverie» → «Buanderie». Heard as: a laundromat, in European French.
+- `confect_name_no_access_gate` (and 1 like it): «Barrière à accès interdit» → «Barrière, accès interdit». Heard as: a gate "with forbidden access".
+- `action_beacon_started` (and 3 like it): «Balise sonore définie sur %1$s» → «Balise sonore placée sur %1$s». Heard as: sound beacon "defined on" the library.

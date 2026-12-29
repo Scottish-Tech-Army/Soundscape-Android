@@ -34,7 +34,7 @@ private class SlavicWords(val words: Map<String, Declined>, val connectors: Set<
 }
 
 private val slovenianWords = SlavicWords(
-    connectors = setOf("do", "ki", "ob"),
+    connectors = setOf("do", "ki", "ob", "brez"),
     words = buildMap {
         // Each helper takes the stem, then any adjective stems, then words that never change
         fun name(adjectives: List<String>, ending: String, noun: String, tail: String) =
@@ -98,7 +98,9 @@ private val slovenianWords = SlavicWords(
         masculine("center", "športn", stem = "centr")
         masculine("zabojnik", tail = " za recikliranje")
         masculine("koš", tail = " za smeti", ins = "em")
-        listOf("parkirišče", "pokopališče", "zavetje").forEach { neuter(it) }
+        listOf("parkirišče", "pokopališče").forEach { neuter(it) }
+        put("zavetje pred dežjem", Declined("zavetju pred dežjem", "zavetja pred dežjem", "zavetje pred dežjem",
+            "zavetjem pred dežjem"))
         put("dvigalo", Declined("dvigalu", "dvigala", "dvigalo", "dvigalom"))
         neuter("igrišče", "otrošk")
         neuter("igrišče", "športn")

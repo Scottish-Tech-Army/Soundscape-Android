@@ -580,7 +580,7 @@
     <string name="directions_away_from_settlement">ออกห่างจาก %1$s ซึ่งอยู่ด้านหลังคุณ %2$s</string>
     <string name="directions_near_settlement_inline">ใกล้ %1$s</string>
     <string name="directions_close_to_settlement_inline">ใกล้กับ %1$s</string>
-    <string name="directions_generic_train">ทางรถไฟ</string>
+    <string name="directions_generic_train">เส้นทางรถไฟ</string>
     <string name="directions_crossing_waterway">กำลังผ่านด้านบนของ %1$s</string>
     <string name="directions_crossing_railway_generic">กำลังผ่านด้านบนของทางรถไฟ</string>
     <string name="directions_going_under_railway">กำลังลอดใต้ %1$s</string>
@@ -657,7 +657,7 @@
     <string name="directions_cardinal_south_west_bound">มุ่งหน้าทิศตะวันตกเฉียงใต้</string>
     <string name="directions_cardinal_west_bound">มุ่งหน้าทิศตะวันตก</string>
     <string name="directions_cardinal_north_west_bound">มุ่งหน้าทิศตะวันตกเฉียงเหนือ</string>
-    <string name="stationary_on_way">ไม่เคลื่อนที่บน %1$s</string>
+    <string name="stationary_on_way">คุณหยุดอยู่บน %1$s</string>
     <plurals name="distance_format_meters">
         <item quantity="other">%1$s เมตร</item>
     </plurals>
@@ -851,7 +851,7 @@
     <string name="street_description_until">บน %1$s อีก %2$s ถึง %3$s</string>
     <string name="street_description_since">บน %1$s มาแล้ว %2$s นับจาก %3$s</string>
     <string name="street_description_relative_before">บน %1$s ก่อนถึง %2$s</string>
-    <string name="street_description_relative_after">บน %1$s หลังจาก %2$s</string>
+    <string name="street_description_relative_after">บน %1$s เพิ่งผ่าน %2$s</string>
     <string name="street_description_intersection">ใกล้ทางแยกของ %1$s</string>
     <string name="new_version_info_text">ข้อมูลเวอร์ชันใหม่</string>
     <string name="new_version_info_completed">ปิดหน้าต่างข้อมูลเวอร์ชันใหม่</string>
@@ -1280,7 +1280,7 @@
     <string name="osm_car_rental">รถเช่า</string>
     <string name="osm_pedestrianised_area">เขตคนเดินเท้า</string>
     <string name="osm_escalator">บันไดเลื่อน</string>
-    <string name="osm_shelter">ที่พักคอย</string>
+    <string name="osm_shelter">ที่หลบแดดหลบฝน</string>
     <string name="osm_water_point">จุดจ่ายน้ำ</string>
     <string name="osm_subway_entrance">ทางเข้ารถไฟใต้ดิน</string>
     <string name="osm_cave_entrance">ปากถ้ำ</string>
@@ -1623,7 +1623,7 @@
     <string name="legacy_migration_failed">ไม่สามารถนำเข้าข้อมูลของคุณได้ Soundscape เวอร์ชันก่อนหน้ายังคงมีข้อมูลอยู่ — กรุณาติดต่อฝ่ายสนับสนุนจากการตั้งค่า ความช่วยเหลือ</string>
     <string name="legacy_migration_continue">ดำเนินการต่อ</string>
     <string name="directions_approaching_name">กำลังใกล้ถึง %1$s</string>
-    <string name="directions_generic_tram">ทางรถราง</string>
+    <string name="directions_generic_tram">เส้นทางรถราง</string>
     <string name="ios_permission_location_when_in_use">Soundscape ต้องการตำแหน่งที่ตั้งของคุณเพื่อให้บริการนำทางด้วยเสียงและอธิบายสภาพแวดล้อมรอบตัวคุณ</string>
     <string name="ios_permission_location_always">Soundscape ต้องการตำแหน่งที่ตั้งของคุณเพื่อให้บริการนำทางด้วยเสียงแม้ในขณะที่แอปทำงานอยู่เบื้องหลัง</string>
     <string name="ios_permission_motion">Soundscape ใช้ข้อมูลการเคลื่อนไหวเพื่อตรวจจับทิศทางที่คุณหันหน้าไป รู้ว่าคุณกำลังเดินอยู่หรือไม่ และจัดวางการแจ้งเตือนด้วยเสียงให้สอดคล้องกับสภาพแวดล้อมรอบตัวคุณ</string>
@@ -1726,8 +1726,8 @@
     <string name="open_in_app_dialog_title">เลือกแอปที่จะใช้เปิด</string>
     <string name="open_in_app_remember">ใช้แอปนี้ทุกครั้ง</string>
     <string name="open_in_app_change">เลือกแอปอื่น</string>
-    <string name="confect_name_to_dead_end">%1$s ไปยังทางตัน</string>
-    <string name="confect_name_to_dead_end_via">%1$s ไปยังทางตัน ผ่าน %2$s</string>
+    <string name="confect_name_to_dead_end">%1$s ซึ่งเป็นทางตัน</string>
+    <string name="confect_name_to_dead_end_via">%1$s ซึ่งเป็นทางตัน ผ่าน %2$s</string>
     <string name="confect_name_to_locked_gate">%1$s ไปยังประตูที่ล็อกอยู่</string>
     <string name="confect_name_to_locked_gate_via">%1$s ไปยังประตูที่ล็อกอยู่ ผ่าน %2$s</string>
     <string name="confect_name_locked_gate">ประตูที่ล็อกอยู่</string>

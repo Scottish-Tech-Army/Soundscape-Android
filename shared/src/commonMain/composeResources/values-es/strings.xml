@@ -115,7 +115,7 @@
     <string name="sleep_sleeping_message">Soundscape se encuentra actualmente en el modo de suspensión. El modo de suspensión evita que Soundscape use los servicios de localización o descargue datos. Esto ahorra batería cuando no usas Soundscape. Pulsa el botón siguiente para reactivar Soundscape.</string>
     <string name="sleep_sleep_acc_hint">poner Soundscape en suspensión</string>
     <string name="sleep_wake_up_now">Reactivar ahora</string>
-    <string name="intersection_approaching_intersection">Acercándose al cruce</string>
+    <string name="intersection_approaching_intersection">Acercándote al cruce</string>
     <string name="directions_at_poi">{es:En %1$s}</string>
     <string name="directions_my_location">Mi ubicación</string>
     <string name="directions_near_name">Cerca {es:de %1$s}</string>
@@ -482,7 +482,7 @@
     <string name="last_entry_in_list"> y %1$s</string>
     <string name="location_detail_full_screen_hint">Poner el mapa en pantalla completa</string>
     <string name="location_detail_exit_full_screen_hint">Salir del mapa en pantalla completa</string>
-    <string name="directions_near_road_and_settlement">Cerca {es:de %1$s} y próximo {es:a %2$s}</string>
+    <string name="directions_near_road_and_settlement">Cerca {es:de %1$s} y {es:de %2$s}</string>
     <string name="directions_cardinal_north">Norte</string>
     <string name="directions_cardinal_north_east">Nordeste</string>
     <string name="directions_cardinal_east">Este</string>
@@ -1571,7 +1571,7 @@ Sigue informándonos de cualquier problema, por pequeño que sea, a través de �
     <string name="directions_away_from_settlement">alejándote {es:de %1$s}, a %2$s detrás de ti</string>
     <string name="directions_near_settlement_inline">cerca {es:de %1$s}</string>
     <string name="directions_close_to_settlement_inline">cerca {es:de %1$s}</string>
-    <string name="directions_generic_train">vía férrea</string>
+    <string name="directions_generic_train">la línea de tren</string>
     <string name="directions_crossing_waterway">Pasando por encima {es:de %1$s}</string>
     <string name="directions_crossing_railway_generic">Pasando por encima del ferrocarril</string>
     <string name="directions_going_under_railway">Pasando por debajo {es:de %1$s}</string>
@@ -1591,7 +1591,7 @@ Sigue informándonos de cualquier problema, por pequeño que sea, a través de �
     <string name="first_launch_permissions_location_denied">No está configurado en «Siempre». Toca para abrir Ajustes y, a continuación, elige «Ubicación», selecciona «Siempre» y activa «Ubicación exacta».</string>
     <string name="talkback_double_tap_template">Pulsa dos veces para %1$s</string>
     <string name="menu_manage_locale">Idioma y región</string>
-    <string name="callouts_audio_beacon_distance">La señal está actualmente a %1$s</string>
+    <string name="callouts_audio_beacon_distance">La señal de audio está actualmente a %1$s</string>
     <string name="directions_street_settlement">%1$s, %2$s</string>
     <string name="confect_name_next_to">%1$s junto {es:a %2$s}</string>
     <string name="street_description_relative_near">{es:En %1$s} cerca {es:de %2$s}</string>
@@ -1612,8 +1612,8 @@ Sigue informándonos de cualquier problema, por pequeño que sea, a través de �
     <string name="help_text_assistant_notes_ios">Los comandos también aparecen en la app Atajos y en la app Ajustes de iOS, en *Siri*. Allí puedes ver la lista completa y añadir tus propias expresiones para cualquier comando.</string>
     <string name="action_route_started">Iniciando %1$s</string>
     <string name="action_route_stopped">Ruta detenida</string>
-    <string name="action_beacon_started">Señal establecida en %1$s</string>
-    <string name="action_beacon_stopped">Señal detenida</string>
+    <string name="action_beacon_started">Señal de audio establecida en %1$s</string>
+    <string name="action_beacon_stopped">Señal de audio detenida</string>
     <string name="action_no_such_route">No encuentro ninguna ruta llamada %1$s</string>
     <string name="action_no_such_marker">No encuentro ningún marcador llamado %1$s</string>
     <string name="action_item_not_found">Eso ya no está guardado en Soundscape</string>
@@ -1655,7 +1655,7 @@ Sigue informándonos de cualquier problema, por pequeño que sea, a través de �
     <string name="legacy_migration_failed">No se han podido importar tus datos. Tu versión anterior de Soundscape todavía los tiene — ponte en contacto con soporte desde Ajustes, Ayuda.</string>
     <string name="legacy_migration_continue">Continuar</string>
     <string name="directions_approaching_name">A punto de llegar {es:a %1$s}</string>
-    <string name="directions_generic_tram">vía del tranvía</string>
+    <string name="directions_generic_tram">la línea del tranvía</string>
     <string name="ios_permission_location_when_in_use">Soundscape necesita tu ubicación para proporcionar navegación por audio y describir tu entorno.</string>
     <string name="ios_permission_location_always">Soundscape necesita tu ubicación para proporcionar navegación por audio incluso cuando la aplicación está en segundo plano.</string>
     <string name="ios_permission_motion">Soundscape usa datos de movimiento para detectar la dirección hacia la que miras, saber cuándo estás caminando y orientar los avisos de audio respecto a tu entorno.</string>
@@ -1705,7 +1705,7 @@ Sigue informándonos de cualquier problema, por pequeño que sea, a través de �
     <string name="callouts_action_more_info">Más información</string>
     <string name="menu_beacon_info">Información de la señal</string>
     <string name="markers_action_add_to_markers">Agregar a marcadores</string>
-    <string name="callouts_no_beacon_active">No hay ninguna señal activa</string>
+    <string name="callouts_no_beacon_active">No hay ninguna señal de audio activa</string>
     <string name="directions_name_is_currently_street_address">%1$s se encuentra ahora a %2$s. La dirección es %3$s.</string>
     <string name="directions_name_is_currently">%1$s se encuentra ahora a %2$s.</string>
     <string name="search_synonyms_pharmacy">farmacia, farmacias, botica, droguería</string>

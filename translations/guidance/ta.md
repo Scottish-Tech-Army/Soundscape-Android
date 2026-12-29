@@ -225,3 +225,11 @@ Left for a speaker:
 - `directions_facing_n` (and 15 like it): «வடக்கு நோக்கி முகம்» → «வடக்கு நோக்கி நிற்கிறீர்கள்». Heard as: face towards the north (whose face is not said).
 - `confect_name_via` (and 3 like it): «%2$s வழியாக %1$s» → «%2$s வழியாகச் செல்லும் %1$s». Heard as: by stairs, a path goes to the right; a path that ends, by stairs, in a dead end.
 - `confect_name_joins` (and 3 like it): «%2$s மற்றும் %3$s ஐ இணைக்கும் %1$s» → «%2$s, %3$s இரண்டையும் இணைக்கும் %1$s». Heard as: connects X and Y (ending detached); a little after the path (broken ending).
+
+**2026-12-29 — medium-confidence findings of the blind callout review, no speaker involved.** Checked a second time, then changed. All `unconfirmed`.
+- `directions_towards_settlement` (and 4 like it): «%1$s நோக்கி, %2$s தொலைவில்» → «%1$s இன்னும் %2$s தொலைவில் உள்ளது». Heard as: you are travelling northeast via the M80 ... towards X, 1.6 km away (left hanging).
+- `osm_path`: «ஒற்றையடிப் பாதை» → «நடைவழி». Heard as: a narrow single-file trail worn through fields or woods.
+- `stationary_on_way`: «{ta:%1$s இல்} நகரவில்லை» → «{ta:%1$s இல்} நிற்கிறீர்கள்». Heard as: on Main Street, (something) did not move.
+- `directions_on_road_at_junction`: «{ta:%1$s இல்}, %2$s இடத்தில்» → «{ta:%1$s இல்}, %2$s அருகில்». Heard as: on the M8, in the junction 17 place.
+- `directions_near_road_and_settlement`: «%1$s அருகில் மற்றும் {ta:%2$s-க்கு} அருகாமையில்» → «%1$s மற்றும் %2$s அருகில்». Heard as: near Main Street and in the vicinity of Milngavie.
+- `osm_laundry` (and 1 like it): «சலவை» → «சலவைக் கடை». Heard as: washing of clothes.

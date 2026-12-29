@@ -208,3 +208,11 @@ Left for a speaker:
 - `directions_ahead_road` (and 8 like it): «Înainte %1$s» → «În față, %1$s». Heard as: Forward, footpath as far as the recycling bin (an order), or 'before X'.
 - `confect_name_joins`: «%1$s care leagă %2$s și %3$s» → «%1$s între %2$s și %3$s». Heard as: On the way that links parking and Station Road and near Orchardhill.
 - `action_route_started`: «Pornesc %1$s» → «Pornesc ruta %1$s». Heard as: I am setting off, To the library.
+
+**2026-12-29 — medium-confidence findings of the blind callout review, no speaker involved.** Checked a second time, then changed. All `unconfirmed`.
+- `directions_approaching_name` (and 1 like it): «Apropiere de %1$s» → «Te apropii de %1$s». Heard as: Closeness to Thornliebank.
+- `street_description_since` (and 1 like it): «Pe %1$s, %2$s de la %3$s» → «Pe %1$s, la %2$s după %3$s». Heard as: On the tram line and near West End, 250 metres starting from West End.
+- `directions_on_road_and_settlement` (and 1 like it): «Pe %1$s și aproape de %2$s» → «Pe %1$s, aproape de %2$s». Heard as: …links parking and Station Road and near Orchardhill.
+- `directions_away_from_settlement`: «îndepărtându-te de %1$s, la %2$s în urma ta» → «cu %1$s la %2$s în urma ta». Heard as: Movement north-east on the M80, you moving away from Cumbernauld, 1.3 km behind you.
+- `directions_facing_n` (and 15 like it): «Orientare spre nord» → «Ești cu fața spre nord». Heard as: Orientation towards the north on Main Street: me, or the street itself.
+- `osm_pier`: «Ponton» → «Debarcader». Heard as: A floating pontoon.

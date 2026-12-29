@@ -567,3 +567,10 @@ Not changed: the app's own place words stay in the nominative after «do» and �
 - `osm_aerodrome` «Aerodrom» → «Małe lotnisko»
 - `osm_gambling` «Miejsce hazardowe» → «Lokal z grami hazardowymi»
 - `osm_watchmaker` «Sklep zegarmistrzowski» → «Zakład zegarmistrzowski»
+
+**2026-12-29 — medium-confidence findings of the blind callout review, no speaker involved.** Checked a second time, then changed. All `unconfirmed`.
+- `directions_towards_settlement`: «w kierunku %1$s, za %2$s» → «w kierunku %1$s, %2$s stąd». Heard as: Towards Cumbernauld, in 1.6 km (something happens then).
+- `stationary_on_way`: «Nie poruszasz się na %1$s» → «Stoisz na %1$s». Heard as: Either standing still on Main Street, or moving but not on Main Street.
+- `osm_pier`: «Molo» → «Pomost». Heard as: A long seaside promenade pier, here beside a canal.
+- `action_item_not_found`: «Tego nie ma już zapisanego w Soundscape» → «To nie jest już zapisane w Soundscape». Heard as: This thing is no longer there saved in Soundscape.
+- `callouts_verbosity_set`: «Szczegółowość powiadomień: %1$s» → «Poziom szczegółowości powiadomień: %1$s». Heard as: Notification detail: muted, with an adjective that does not match.

@@ -210,3 +210,9 @@ Held for a speaker, because the wording is Yurt Page's: `directions_traveling_*`
 - `osm_terrace` «Дома рядовой застройки» → «Таунхаусы»
 - `osm_wreck` «Обломки» → «Остов корабля»
 - `osm_dock` «Пристань» → «Корабельный док»
+
+**2026-12-29 — medium-confidence findings of the blind callout review, no speaker involved.** Checked a second time, then changed. All `unconfirmed`.
+- `directions_at_poi`: «В %1$s» → «Вы здесь: %1$s». Heard as: In Giffnock.
+- `confect_name_to_dead_end` (and 1 like it): «%1$s к тупику» → «%1$s, тупик». Heard as: Ahead is Haymarket towards a dead end; you are walking west.
+- `directions_transit_stop_with_landmark`: «%1$s рядом с %2$s» → «%1$s, рядом с %2$s». Heard as: Bus stop: Haymarket Station, Haymarket, to the west next to Roseberry Crescent.
+- `directions_cardinal_*_bound`: «На север» → «направление на север»; `directions_name_is_currently*` now says «расстояние»; «близко к» → «недалеко от», and "past" a place is «после». For a speaker: `directions_heading_*` «На север» and the train and tram stand-ins «поезд», «трамвай».

@@ -235,3 +235,9 @@ Left for a speaker: `beacon_styles_drop` «Queda» (Microsoft's, "a fall"): «Go
 - `confect_name_to_dead_end` (and 1 like it): «%1$s {pt:para sem saída}» → «%1$s sem saída». Heard as: Street to without exit.
 - `directions_cardinal_north_bound` (and 9 like it): «Indo para norte» → «sentido norte». Heard as: Bus stop X, going north: I, the bus or the stop is going north.
 - `street_description_relative_after` (and 5 like it): «{pt:Em %1$s}, logo {pt:após %2$s}» → «{pt:Na %1$s}, logo {pt:após %2$s}». Heard as: In Rupert Street / In M80, as if it were a town.
+
+**2026-12-29 — medium-confidence findings of the blind callout review, no speaker involved.** Checked a second time, then changed. All `unconfirmed`.
+- `directions_on_road_and_settlement_since`: «{pt:Na %1$s} e perto {pt:de %2$s}, %3$s {pt:desde %4$s}» → «{pt:Na %1$s} e perto {pt:de %2$s}, %3$s depois {pt:de %4$s}». Heard as: 630 metres since / starting from X.
+- `osm_steps`: «Degraus» → «Escada». Heard as: Path by way of stair treads.
+- `directions_facing_n` (and 15 like it): «Voltado para norte» → «De frente para o norte». Heard as: Facing north lengthwise along the street; the speaker is a man.
+- `street_description_intersection`: «Perto do cruzamento de %1$s» → «Perto do cruzamento {pt:de %1$s}». Heard as: Near the junction of Main Street, Station Road.

@@ -41,7 +41,7 @@ Maneno machache yanayojitokeza kwenye maswali:
 *Some terms used in the questions:*
 
 - **Tangazo la sauti** *(callout)*: ujumbe mfupi wa sauti kuhusu kitu unachopita,
-  kwa mfano "Mkahawa", "Njia ya miguu karibu na Barabara ya Moi" au "Unatembea
+  kwa mfano "Mkahawa", "Njia ya miguu kando ya Barabara ya Moi" au "Unatembea
   kuelekea kaskazini kwenye Barabara ya Moi". Unasikika kutoka upande kilipo.
   *A short spoken message about something you pass, heard from its direction.*
 - **Beacon ya Sauti** *(audio beacon)*: ukichagua unakoenda, sauti inayojirudia

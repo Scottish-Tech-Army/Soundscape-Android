@@ -188,3 +188,12 @@ Also changed: `osm_running` «پیست دویدن» («مسیر» is the Routes 
 - `stationary_on_way`: «در %1$s حرکت نمی‌کنید» → «در %1$s هستید و حرکت نمی‌کنید». Heard as: "You are not travelling on Main Street": may deny being on that street, or even sound like "do not travel on it".
 - `relative_clock_direction`: «در ساعت %1$s» → «در جهت ساعت %1$s». Heard as: A time of day: "15 metres, at five o'clock".
 - `confect_name_joins`: «%1$s که %2$s و %3$s را به هم متصل می‌کند» → «%1$s بین %2$s و %3$s». Heard as: On the path which connects A and B, but with a clear grammar error.
+
+**2026-12-29 — medium-confidence findings of the blind callout review, no speaker involved.** Checked a second time, then changed. All `unconfirmed`.
+- `relative_degrees_direction`: «one: در %1$s درجه | other: در %1$s درجه» → «one: در زاویهٔ %1$s درجه | other: در زاویهٔ %1$s درجه». Heard as: A temperature: "a park, 20 metres, at 30 degrees".
+- `callouts_audio_beacon_distance`: «جهت‌نما در حال حاضر %1$s فاصله دارد» → «فاصلهٔ شما تا محل جهت‌نمای صوتی اکنون %1$s است». Heard as: "The compass / pointer is currently 1.2 km away".
+- `directions_on_road_and_settlement_since`: «در %1$s و نزدیک %2$s، %3$s از %4$s» → «در %1$s و نزدیک %2$s، %3$s از %4$s گذشته». Heard as: "On Busby Railway and near Orchard Park, 0.3 km from Giffnock": a distance, not that Giffnock has been passed.
+- `relative_left_right_direction_ahead_left` (and 4 like it): «جلو-چپ» → «جلو، سمت چپ». Heard as: "Back-right", as two loose words.
+- `intersection_approaching_intersection_distance`: «تقاطع در %1$s» → «%1$s تا تقاطع». Heard as: "Junction, within 10 metres".
+- `action_item_not_found`: «آن دیگر در ساند‌اسکیپ ذخیره نشده است» → «این مورد از ساند‌اسکیپ حذف شده است». Heard as: "That other one has not been saved in Soundscape".
+- `action_route_started`: «شروع %1$s» → «مسیر %1$s شروع شد». Heard as: "Beginning of To the library": not clear that a route has started.
