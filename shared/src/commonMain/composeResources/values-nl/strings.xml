@@ -349,11 +349,11 @@
     <string name="osm_assembly_point">Verzamelpunt</string>
     <string name="osm_cycle_barrier">Versmalde doorgang fietspad</string>
     <string name="osm_turnstile">Tourniquet</string>
-    <string name="osm_cattle_grid">Koeienrooster</string>
+    <string name="osm_cattle_grid">Veerooster</string>
     <string name="osm_gate">Hek</string>
     <string name="osm_restroom">Toilet</string>
     <string name="osm_parking_lot">Parkeerterrein</string>
-    <string name="osm_parking_entrance">Ingang parkeerterrein</string>
+    <string name="osm_parking_entrance">Ingang parkeergarage</string>
     <string name="osm_bench">Bankje</string>
     <string name="osm_taxi_waiting_area">Taxistandplaats</string>
     <string name="osm_post_office">Postkantoor</string>
@@ -651,14 +651,14 @@ Meld eventuele problemen, hoe klein ook, via “Contact opnemen met ondersteunin
     <string name="osm_silo">Silo</string>
     <string name="osm_mast">Mast</string>
     <string name="osm_bird_hide">Vogelkijkhut</string>
-    <string name="osm_transformer_tower">Transformatormast</string>
+    <string name="osm_transformer_tower">Transformatortoren</string>
     <string name="osm_generic_object">Algemeen object</string>
     <string name="osm_signal">Spoorwegsein</string>
     <string name="osm_rock">Rots</string>
     <string name="osm_kiln">Keramiekoven</string>
     <string name="osm_crane">Hijskraan</string>
     <string name="osm_rune_stone">Runensteen</string>
-    <string name="osm_milestone">Mijlpaal</string>
+    <string name="osm_milestone">Kilometerpaal</string>
     <string name="osm_lifeguard_platform">Reddersplatform</string>
     <string name="osm_water_tank">Watertank</string>
     <string name="osm_sty">Varkensstal</string>
@@ -669,7 +669,7 @@ Meld eventuele problemen, hoe klein ook, via “Contact opnemen met ondersteunin
     <string name="osm_petroleum_well">Olieput</string>
     <string name="osm_cross">Kruis</string>
     <string name="osm_gallows">Galg</string>
-    <string name="osm_speed_camera">Snelheidscamera</string>
+    <string name="osm_speed_camera">Flitspaal</string>
     <string name="osm_siren">Sirene</string>
     <string name="osm_pylon">Hoogspanningsmast</string>
     <string name="osm_mineshaft">Mijnschacht</string>
@@ -710,7 +710,7 @@ Meld eventuele problemen, hoe klein ook, via “Contact opnemen met ondersteunin
     <string name="osm_bag">Tassenwinkel</string>
     <string name="osm_pastry">Banketbakkerij</string>
     <string name="osm_deli">Delicatessenwinkel</string>
-    <string name="osm_beverages">Drankwinkel</string>
+    <string name="osm_beverages">Drankenwinkel</string>
     <string name="osm_alcohol">Slijterij</string>
     <string name="osm_substation">Transformatorstation</string>
     <string name="osm_travel_agent">Reisbureau</string>
@@ -731,7 +731,7 @@ Meld eventuele problemen, hoe klein ook, via “Contact opnemen met ondersteunin
     <string name="osm_houseboat">Woonboot</string>
     <string name="osm_book_store">Boekwinkel</string>
     <string name="osm_generic_place">Plaats</string>
-    <string name="osm_hunting_stand">Jachtuitkijkpost</string>
+    <string name="osm_hunting_stand">Hoogzit</string>
     <string name="osm_game_feeding">Wildvoederplaats</string>
     <string name="osm_crypt">Crypte</string>
     <string name="osm_animal_shelter">Dierenasiel</string>
@@ -853,9 +853,9 @@ Meld eventuele problemen, hoe klein ook, via “Contact opnemen met ondersteunin
     <string name="osm_nightclub">Nachtclub</string>
     <string name="osm_community_centre">Buurtcentrum</string>
     <string name="osm_brothel">Bordeel</string>
-    <string name="osm_veterinary">Dierenkliniek</string>
+    <string name="osm_veterinary">Dierenarts</string>
     <string name="osm_social_facility">Sociale voorziening</string>
-    <string name="osm_clinic">Kliniek</string>
+    <string name="osm_clinic">Medisch centrum</string>
     <string name="osm_charging_station">Laadstation</string>
     <string name="osm_kindergarten">Kleuterschool</string>
     <string name="osm_ice_cream">IJssalon</string>
@@ -953,7 +953,7 @@ Meld eventuele problemen, hoe klein ook, via “Contact opnemen met ondersteunin
     <string name="osm_saddler">Zadelmaker</string>
     <string name="osm_plumber">Loodgieter</string>
     <string name="osm_plasterer">Stucadoor</string>
-    <string name="osm_painter">Schilder</string>
+    <string name="osm_painter">Huisschilder</string>
     <string name="osm_jeweller">Goudsmederij</string>
     <string name="osm_floorer">Vloerlegger</string>
     <string name="osm_distillery">Distilleerderij</string>
@@ -992,7 +992,7 @@ Meld eventuele problemen, hoe klein ook, via “Contact opnemen met ondersteunin
     <string name="osm_basketball">Basketbalveld</string>
     <string name="osm_bandy">Bandyveld</string>
     <string name="osm_australian_football">Australisch voetbalveld</string>
-    <string name="osm_9pin">9-pinsbaan</string>
+    <string name="osm_9pin">Kegelbaan</string>
     <string name="osm_vacant">Leegstaande winkel</string>
     <string name="osm_lottery">Loterijwinkel</string>
     <string name="osm_trophy">Trofeeënwinkel</string>
@@ -1012,7 +1012,7 @@ Meld eventuele problemen, hoe klein ook, via “Contact opnemen met ondersteunin
     <string name="osm_doityourself">Doe-het-zelfzaak</string>
     <string name="osm_bathroom_furnishing">Badkamerwinkel</string>
     <string name="osm_medical_supply">Winkel voor medische hulpmiddelen</string>
-    <string name="osm_variety_store">Winkel met diverse artikelen</string>
+    <string name="osm_variety_store">Discountwinkel</string>
     <string name="osm_second_hand">Tweedehandswinkel</string>
     <string name="osm_charity">Winkel van een goed doel</string>
     <string name="osm_fashion">Modewinkel</string>
@@ -1030,9 +1030,9 @@ Meld eventuele problemen, hoe klein ook, via “Contact opnemen met ondersteunin
     <string name="osm_rigger">Scheepstuiger</string>
     <string name="osm_parquet_layer">Parketlegger</string>
     <string name="osm_gardener">Hovenier</string>
-    <string name="osm_stable">Stal</string>
+    <string name="osm_stable">Paardenstal</string>
     <string name="osm_garage">Garage</string>
-    <string name="osm_transportation">Vervoersvoorziening</string>
+    <string name="osm_transportation">Gebouw voor openbaar vervoer</string>
     <string name="osm_house">Huis</string>
     <string name="osm_helipad">Helikopterlandingsplaats</string>
     <string name="osm_apron">Vliegtuigplatform</string>
@@ -1052,7 +1052,7 @@ Meld eventuele problemen, hoe klein ook, via “Contact opnemen met ondersteunin
     <string name="osm_industrial">Industriegebied</string>
     <string name="osm_wilderness_hut">Wildernishut</string>
     <string name="osm_hostel">Hostel</string>
-    <string name="osm_caravan_site">Caravanplaats</string>
+    <string name="osm_caravan_site">Caravan- en camperterrein</string>
     <string name="osm_weightlifting">Gewichthefzaal</string>
     <string name="osm_taekwondo">Taekwondoclub</string>
     <string name="osm_swimming">Zwembad</string>
@@ -1136,7 +1136,7 @@ Meld eventuele problemen, hoe klein ook, via “Contact opnemen met ondersteunin
     <string name="osm_telescope">Telescoop</string>
     <string name="osm_pier">Pier</string>
     <string name="osm_observatory">Observatorium</string>
-    <string name="osm_reservoir">Waterreservoir</string>
+    <string name="osm_reservoir">Spaarbekken</string>
     <string name="osm_monument">Monument</string>
     <string name="osm_battlefield">Slagveld</string>
     <string name="osm_planetarium">Planetarium</string>
@@ -1246,7 +1246,7 @@ Meld eventuele problemen, hoe klein ook, via “Contact opnemen met ondersteunin
     <string name="osm_watermill">Watermolen</string>
     <string name="osm_communications_tower">Zendmast</string>
     <string name="osm_swimming_area">Zwemplek</string>
-    <string name="osm_slipway">Boothelling</string>
+    <string name="osm_slipway">Trailerhelling</string>
     <string name="osm_nature_reserve">Natuurreservaat</string>
     <string name="osm_marina">Jachthaven</string>
     <string name="osm_ice_rink">IJsbaan</string>
@@ -1272,7 +1272,7 @@ Meld eventuele problemen, hoe klein ook, via “Contact opnemen met ondersteunin
     <string name="osm_lift">Lift</string>
     <string name="osm_unmanaged_crossing">Oversteekplaats zonder verkeerslichten</string>
     <string name="osm_pharmacy">Apotheek</string>
-    <string name="osm_kneipp_water_cure">Kneipp-Waterkuur</string>
+    <string name="osm_kneipp_water_cure">Kneippbad</string>
     <string name="osm_food_court">Eetplein</string>
     <string name="osm_chemist">Drogist</string>
     <string name="osm_checkpoint">Controlepost</string>
@@ -1303,7 +1303,7 @@ Meld eventuele problemen, hoe klein ook, via “Contact opnemen met ondersteunin
     <string name="osm_spending_area">Gebied voor kort verblijf</string>
     <string name="osm_bicycle_repair_station">Fietsreparatiepunt</string>
     <string name="osm_motorcycle_barrier">Motorbarrière</string>
-    <string name="osm_kent_carriage_gap">Kent-doorgang voor koetsen</string>
+    <string name="osm_kent_carriage_gap">Doorgang voor koetsen</string>
     <string name="osm_shared_space">Gedeelde ruimte</string>
     <string name="osm_cliff">Klif</string>
     <string name="osm_training_area">Militair oefenterrein</string>
@@ -1428,7 +1428,7 @@ Meld eventuele problemen, hoe klein ook, via “Contact opnemen met ondersteunin
     <string name="route_reverse_name">%1$s in omgekeerde volgorde</string>
     <string name="route_detail_edit_no_waypoints">Voeg routepunten toe voordat u de route start.</string>
     <string name="callouts_no_nearby_markers">Er zijn geen markeringen in de buurt</string>
-    <string name="stationary_on_way">U beweegt niet op %1$s</string>
+    <string name="stationary_on_way">U staat stil op %1$s</string>
     <string name="settings_direction_mode_text">Modus voor richtingen</string>
     <string name="settings_direction_mode_description">Wijzig hoe de richting naar een plek wordt beschreven. De richting waarin u zich verplaatst, wordt altijd als windrichting gegeven.</string>
     <string name="settings_direction_mode_compass">Windrichtingen</string>

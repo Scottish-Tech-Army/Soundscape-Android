@@ -210,3 +210,27 @@ Also changed: `relative_left_right_direction_ahead_left`, `relative_left_right_d
 **2026-12-29 — two more vague English map names, no speaker involved.** `osm_nuclear_explosion_site` is now "Nuclear Test Site" (a weapon was tested there, it is not an accident) and `osm_apartments` "Apartment Building" (one building, not flats to rent). All `unconfirmed`.
 - `osm_nuclear_explosion_site` «Locatie van een kernexplosie» → «Locatie van een kernproef»
 - `osm_apartments` «Appartementen» → «Appartementengebouw»
+
+**2026-12-29 — changed strings reviewed against the corrected English comments, no speaker involved.** Names that meant something other than their comment, or could be heard as something else, and some that weren't the usual word. All `unconfirmed`.
+- `stationary_on_way` «U beweegt niet op %1$s» → «U staat stil op %1$s»
+- `osm_clinic` «Kliniek» → «Medisch centrum»
+- `osm_milestone` «Mijlpaal» → «Kilometerpaal»
+- `osm_transformer_tower` «Transformatormast» → «Transformatortoren»
+- `osm_parking_entrance` «Ingang parkeerterrein» → «Ingang parkeergarage»
+- `osm_painter` «Schilder» → «Huisschilder»
+- `osm_reservoir` «Waterreservoir» → «Spaarbekken»
+- `osm_9pin` «9-pinsbaan» → «Kegelbaan»
+- `osm_kneipp_water_cure` «Kneipp-Waterkuur» → «Kneippbad»
+- `osm_transportation` «Vervoersvoorziening» → «Gebouw voor openbaar vervoer»
+- `osm_cattle_grid` «Koeienrooster» → «Veerooster»
+- `osm_hunting_stand` «Jachtuitkijkpost» → «Hoogzit»
+- `osm_speed_camera` «Snelheidscamera» → «Flitspaal»
+- `osm_veterinary` «Dierenkliniek» → «Dierenarts»
+- `osm_variety_store` «Winkel met diverse artikelen» → «Discountwinkel»
+- `osm_caravan_site` «Caravanplaats» → «Caravan- en camperterrein»
+- `osm_beverages` «Drankwinkel» → «Drankenwinkel»
+- `osm_slipway` «Boothelling» → «Trailerhelling»
+- `osm_stable` «Stal» → «Paardenstal»
+- `osm_kent_carriage_gap` «Kent-doorgang voor koetsen» → «Doorgang voor koetsen»
+
+Left for a speaker: `osm_cycle_barrier` «Versmalde doorgang fietspad» is Microsoft's wording. Is «Fietssluis» what people say?

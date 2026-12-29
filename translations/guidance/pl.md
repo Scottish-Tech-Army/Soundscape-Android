@@ -541,3 +541,29 @@ Not changed: the app's own place words stay in the nominative after «do» and �
 - `osm_works` «Zakłady przemysłowe» → «Fabryka»
 - `osm_stand_builder` «Firma budująca stoiska» → «Firma budująca stoiska targowe»
 - `osm_public` «Obiekt publiczny» → «Budynek publiczny»
+
+**2026-12-29 — changed strings reviewed against the corrected English comments, no speaker involved.** Names that meant something other than their comment, or could be heard as something else, and some that weren't the usual word. All `unconfirmed`.
+- `callouts_streets_and_junctions_description` «Skrzyżowania przed tobą i ulica, którą idziesz» → «Skrzyżowania przed tobą i ulica, na której jesteś»
+- `osm_monitoring_station` «Stacja monitoringu» → «Stacja pomiarowa»
+- `osm_waste_disposal` «Punkt utylizacji odpadów» → «Śmietnik»
+- `osm_hut` «Szałas» → «Chata»
+- `osm_painter` «Malarz» → «Malarz pokojowy»
+- `osm_dormitory` «Internat» → «Dom studencki»
+- `osm_generator` «Agregat prądotwórczy» → «Generator prądu»
+- `osm_sally_port` «Brama obronna» → «Śluza bezpieczeństwa»
+- `osm_horse_stile` «Przejście dla koni» → «Niska bariera przepuszczająca konie»
+- `osm_apartments` «Budynek mieszkalny» → «Blok mieszkalny»
+- `osm_observatory` «Obserwatorium astronomiczne» → «Obserwatorium»
+- `osm_veterinary` «Klinika weterynaryjna» → «Gabinet weterynaryjny»
+- `osm_milestone` «Słup milowy» → «Słupek kilometrowy»
+- `osm_castle` «Zamek» → «Zamek lub pałac»
+- `osm_spikes` «Pasy kolcowe» → «Kolczatka drogowa»
+- `osm_transportation` «Obiekt transportowy» → «Budynek transportu publicznego»
+- `osm_estate_agent` «Agent nieruchomości» → «Biuro nieruchomości»
+- `osm_kent_carriage_gap` «Przejście dla powozów typu Kent» → «Przejazd dla powozów»
+- `osm_pitch_bowls` «Boisko do kręgli na trawie» → «Boisko do bowls»
+- `osm_bird_hide` «Szałas do obserwacji ptaków» → «Czatownia ornitologiczna»
+- `osm_wildlife_hide` «Szałas do obserwacji przyrody» → «Czatownia do obserwacji zwierząt»
+- `osm_aerodrome` «Aerodrom» → «Małe lotnisko»
+- `osm_gambling` «Miejsce hazardowe» → «Lokal z grami hazardowymi»
+- `osm_watchmaker` «Sklep zegarmistrzowski» → «Zakład zegarmistrzowski»
