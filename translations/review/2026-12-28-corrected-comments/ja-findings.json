@@ -1,0 +1,592 @@
+[
+  {
+    "context": "menu_manage_locale",
+    "source": "Locale",
+    "current": "ロケール",
+    "suggested": "言語と地域",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "The comment rules out the computing term \"locale\", which most listeners won't know.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_access_point",
+    "source": "Access Point",
+    "current": "アクセスポイント",
+    "suggested": "緊急通報ポイント",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "In Japanese this means a Wi-Fi access point, which the comment rules out; the feature is a sign for giving your location to emergency services.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_signal",
+    "source": "Signal",
+    "current": "信号",
+    "suggested": "鉄道信号機",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "On its own this is the everyday word for traffic lights, so a pedestrian would expect a road crossing; the feature is a railway signal.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_waste_disposal",
+    "source": "Waste Disposal",
+    "current": "廃棄物処理施設",
+    "suggested": "ごみ集積所",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Says a waste treatment plant, but the feature is a place with large bins for household rubbish.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_apartment",
+    "source": "Apartment",
+    "current": "アパート",
+    "suggested": "民泊",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Means an ordinary residential rental block, but the feature is a single flat let to holidaymakers.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_rc_car",
+    "source": "Remote-Control Car",
+    "current": "ラジコンカー",
+    "suggested": "ラジコンカーコース",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Names the model car itself; the comment says it is the track, not the car.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_coffee",
+    "source": "Coffee Shop",
+    "current": "喫茶店",
+    "suggested": "コーヒー豆専門店",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Says a cafe where you sit and drink, but this shop sells beans or ground coffee to take home.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_diving",
+    "source": "Diving",
+    "current": "ダイビングスポット",
+    "suggested": "飛び込み台",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Says a scuba diving spot and is identical to osm_scuba_diving; this is diving from a board or tower.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_climbing_adventure",
+    "source": "Climbing Adventure",
+    "current": "クライミング施設",
+    "suggested": "アスレチック施設",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Says a climbing facility, but the feature is an adventure park with rope walks and wires.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_music",
+    "source": "Music Shop",
+    "current": "楽器・音楽ショップ",
+    "suggested": "CD・レコード店",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Names musical instruments first, but the shop sells recorded music and instruments are a separate feature.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_insulation",
+    "source": "Insulation",
+    "current": "断熱材・防音材",
+    "suggested": "断熱工事業者",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Names insulation and soundproofing materials; the comment says it is a business, not the material.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_food",
+    "source": "Food Outlet",
+    "current": "飲食店・食品店",
+    "suggested": "食料品店",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Starts with the word for restaurants, which the comment rules out; this is a shop that sells food.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_horse_stile",
+    "source": "Horse Stile",
+    "current": "馬用通路",
+    "suggested": "馬用またぎ柵",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Says a passage for horses, but it is a low barrier to step over, so a walker is not warned of an obstacle.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_covered_pavilion",
+    "source": "Covered Pavilion",
+    "current": "屋根付きパビリオン",
+    "suggested": "屋根付きスペース",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "The loanword for pavilion suggests an exhibition hall; the feature is just a roof on posts.",
+    "status": "open"
+  },
+  {
+    "context": "osm_raceway",
+    "source": "Raceway",
+    "current": "競走路",
+    "suggested": "サーキット",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "This word suggests a running, horse or cycle racing track, but the feature is for cars, motorbikes or karts.",
+    "status": "open"
+  },
+  {
+    "context": "osm_assembly_point",
+    "source": "Assembly Point",
+    "current": "集合場所",
+    "suggested": "避難場所",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Says any meeting place, with nothing about emergencies or evacuation.",
+    "status": "open"
+  },
+  {
+    "context": "osm_cycle_barrier",
+    "source": "Cycle Barrier",
+    "current": "歩行者自転車用柵",
+    "suggested": "自転車止め",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "This is the term for railings that protect pedestrians and cyclists, not a barrier that restricts bicycles.",
+    "status": "open"
+  },
+  {
+    "context": "osm_information",
+    "source": "Information",
+    "current": "案内所",
+    "suggested": "観光案内",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Says a staffed information office, but the feature may be only a sign, board or map.",
+    "status": "open"
+  },
+  {
+    "context": "osm_turntable",
+    "source": "Turntable",
+    "current": "旋回台",
+    "suggested": "転車台",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Means a generic swivelling platform, as on a crane; the railway turntable has its own word.",
+    "status": "open"
+  },
+  {
+    "context": "osm_snow_net",
+    "source": "Snow Net",
+    "current": "雪よけネット",
+    "suggested": "雪崩防止ネット",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Says a net that keeps snow off, but the feature prevents avalanches.",
+    "status": "open"
+  },
+  {
+    "context": "osm_mast",
+    "source": "Mast",
+    "current": "アンテナ塔",
+    "suggested": "大型ポール",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Says an antenna tower, but the comment says a mast is not only for aerials and may carry lights or other equipment.",
+    "status": "open"
+  },
+  {
+    "context": "osm_water_tank",
+    "source": "Water Tank",
+    "current": "貯水槽",
+    "suggested": "防火水槽",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Usually a building's drinking water tank; the tank for firefighting has its own everyday name.",
+    "status": "open"
+  },
+  {
+    "context": "osm_navigationaid",
+    "source": "Navigation Aid",
+    "current": "航行補助標識",
+    "suggested": "航空標識",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Suggests shipping and is close to the name for a ships' beacon (osm_beacon); this one guides aircraft.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_terminal",
+    "source": "Terminal",
+    "current": "ターミナル",
+    "suggested": "空港ターミナル",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "On its own it usually suggests a bus or railway terminal, not an airport building.",
+    "status": "open"
+  },
+  {
+    "context": "osm_water_tap",
+    "source": "Water Tap",
+    "current": "水栓",
+    "suggested": "蛇口",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "A technical word that sounds like other common words such as \"flushing\" and \"daffodil\"; the everyday word for a tap is clear by ear.",
+    "status": "open"
+  },
+  {
+    "context": "osm_surveillance",
+    "source": "Surveillance",
+    "current": "監視",
+    "suggested": "監視カメラ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Says only \"surveillance\", an activity, not the camera that is there.",
+    "status": "open"
+  },
+  {
+    "context": "osm_block",
+    "source": "Block",
+    "current": "ブロック",
+    "suggested": "車止めブロック",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "On its own it is easily taken for tactile paving or a city block; the feature is a large block that stops vehicles.",
+    "status": "open"
+  },
+  {
+    "context": "osm_fireplace",
+    "source": "Fireplace",
+    "current": "暖炉",
+    "suggested": "暖炉・ストーブ店",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Names a fireplace, not the shop that sells fireplaces and stoves.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_chalet",
+    "source": "Chalet",
+    "current": "シャレー",
+    "suggested": "貸別荘",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "An unfamiliar loanword that is easily misheard; the everyday word for a rented holiday cottage is clear.",
+    "status": "open"
+  },
+  {
+    "context": "osm_football",
+    "source": "Football",
+    "current": "サッカー場",
+    "suggested": "フットボール場",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Says a soccer ground, but the data doesn't say which kind of football it is.",
+    "status": "open"
+  },
+  {
+    "context": "osm_pasta",
+    "source": "Pasta Shop",
+    "current": "パスタ店",
+    "suggested": "パスタ販売店",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Normally understood as a pasta restaurant, but this is a shop that sells pasta.",
+    "status": "open"
+  },
+  {
+    "context": "osm_commercial",
+    "source": "Commercial Building",
+    "current": "商業施設",
+    "suggested": "商業ビル",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Usually means a shopping complex, but the feature is any building used for business.",
+    "status": "open"
+  },
+  {
+    "context": "osm_kitchen",
+    "source": "Kitchen Shop",
+    "current": "キッチン用品・設備店",
+    "suggested": "システムキッチン販売店",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Says a kitchenware shop as well, but the shop plans and sells fitted kitchens.",
+    "status": "open"
+  },
+  {
+    "context": "osm_beauty",
+    "source": "Beauty Shop",
+    "current": "美容店",
+    "suggested": "美容サロン",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Not a usual word, and easily misheard as the hairdresser's name (osm_hairdresser); a treatment salon is meant.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_tax",
+    "source": "Tax Office",
+    "current": "税理士事務所",
+    "suggested": "税務事務所",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Says a tax accountant's office, but it may be the government tax office and the data doesn't say which.",
+    "status": "open"
+  },
+  {
+    "context": "osm_educational_institution",
+    "source": "Educational Institution",
+    "current": "教育機関",
+    "suggested": "教育機関事務所",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Reads as a school or college itself, which the comment rules out; it is the organisation's office.",
+    "status": "open"
+  },
+  {
+    "context": "osm_energy",
+    "source": "Energy Company",
+    "current": "エネルギー会社",
+    "suggested": "エネルギー機器店",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: the English says a company, like a power supplier, but the comment describes a shop selling equipment such as solar panels.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_rigger",
+    "source": "Rigger",
+    "current": "リガー",
+    "suggested": "帆船の索具工房",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "A bare loanword that few listeners will understand; the feature is a workshop for the ropes and rigging of sailing boats.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_caravan_site",
+    "source": "Caravan Site",
+    "current": "キャラバンサイト",
+    "suggested": "オートキャンプ場",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "A calque that suggests a desert caravan; Japanese has an everyday word for a site for camper vans.",
+    "status": "open"
+  },
+  {
+    "context": "osm_forestry",
+    "source": "Forestry",
+    "current": "林業",
+    "suggested": "林業事務所",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Names the forestry industry, not the office that is there.",
+    "status": "open"
+  },
+  {
+    "context": "osm_free_flying",
+    "source": "Free Flight",
+    "current": "無動力飛行",
+    "suggested": "パラグライダー場",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Says \"unpowered flight\", which doesn't name a place; use the same words as osm_pitch_free_flying.",
+    "status": "open"
+  },
+  {
+    "context": "osm_water_works",
+    "source": "Water Works",
+    "current": "水処理・給水施設",
+    "suggested": "浄水場",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Water treatment\" suggests wastewater; the plant that makes drinking water has a common everyday name.",
+    "status": "open"
+  },
+  {
+    "context": "osm_airfield",
+    "source": "Airfield",
+    "current": "飛行場",
+    "suggested": "軍用飛行場",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Identical to the civil aerodrome (osm_aerodrome), but this one is military.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_shrine",
+    "source": "Shrine",
+    "current": "祠",
+    "suggested": "神社",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Means a tiny wayside shrine, which misdescribes a shrine building; in Japan this is normally a Shinto shrine.",
+    "status": "open"
+  },
+  {
+    "context": "osm_register_office",
+    "source": "Registry Office",
+    "current": "登録事務所",
+    "suggested": "戸籍役場",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Says only \"registration office\", with no hint that it is for births, deaths and marriages.",
+    "status": "open"
+  },
+  {
+    "context": "osm_sally_port",
+    "source": "Sally Port",
+    "current": "サリーポート",
+    "suggested": "保安ゲート",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "A bare loanword that listeners won't understand; the feature is a secure, controlled entrance.",
+    "status": "open"
+  },
+  {
+    "context": "osm_kissing_gate",
+    "source": "Kissing Gate",
+    "current": "キッシングゲート",
+    "suggested": "家畜よけゲート",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "A transliteration that is heard as \"kissing\", which the comment rules out, and doesn't say what the gate is.",
+    "status": "open"
+  },
+  {
+    "context": "osm_hampshire_gate",
+    "source": "Hampshire Gate",
+    "current": "ハンプシャーゲート",
+    "suggested": "ワイヤーゲート",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "A transliterated English place name that says nothing about a wire fence that opens as a gate.",
+    "status": "open"
+  },
+  {
+    "context": "osm_kent_carriage_gap",
+    "source": "Kent Carriage Gap",
+    "current": "ケント・キャリッジギャップ",
+    "suggested": "車止め柱の列",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "A transliteration that listeners won't understand; the feature is a row of posts that stops cars.",
+    "status": "open"
+  },
+  {
+    "context": "osm_sump_buster",
+    "source": "Sump Buster",
+    "current": "サンプバスター",
+    "suggested": "一般車進入防止ブロック",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "A transliteration that listeners won't understand; the feature is a block in the road that stops ordinary cars.",
+    "status": "open"
+  },
+  {
+    "context": "osm_lock_gate",
+    "source": "Lock Gate",
+    "current": "閘門",
+    "suggested": "水門",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Sounds the same as the word for a school gate (and \"anus\"), so it will be misheard when spoken.",
+    "status": "open"
+  },
+  {
+    "context": "osm_training_area",
+    "source": "Training Area",
+    "current": "訓練場",
+    "suggested": "軍事演習場",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Says any training ground, with nothing to show that it is military land.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_range",
+    "source": "Firing Range",
+    "current": "射撃場",
+    "suggested": "軍用射撃場",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Identical to the sport shooting range (osm_shooting), but this one is a military firing range.",
+    "status": "open"
+  },
+  {
+    "context": "osm_building_entrance",
+    "source": "Building Entrance",
+    "current": "建造物入口",
+    "suggested": "建物入口",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "Uses a formal word for \"structure\"; people say the everyday word for building, as osm_building does.",
+    "status": "open"
+  },
+  {
+    "context": "osm_townhall",
+    "source": "Town Hall",
+    "current": "市庁舎",
+    "suggested": "役所",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "Says a city hall only, but the feature is the council building of any town or village.",
+    "status": "open"
+  },
+  {
+    "context": "osm_life_ring",
+    "source": "Life Ring",
+    "current": "救命輪",
+    "suggested": "救命浮き輪",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "An unusual word; the everyday name for a life ring is clearer by ear.",
+    "status": "open"
+  },
+  {
+    "context": "osm_multi",
+    "source": "Multi-use",
+    "current": "多目的施設",
+    "suggested": "多目的スポーツ施設",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "Says a multi-purpose facility, with nothing to show that it is for sport.",
+    "status": "open"
+  },
+  {
+    "context": "osm_equestrian",
+    "source": "Horse Riding",
+    "current": "乗馬",
+    "suggested": "乗馬場",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "Names the activity, not a place, unlike osm_pitch_equestrian and most other sports.",
+    "status": "open"
+  },
+  {
+    "context": "osm_terrace",
+    "source": "Terraced Houses",
+    "current": "連続住宅",
+    "suggested": "テラスハウス",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "A word-for-word phrase; the housing trade and the public use the loanword for terraced houses.",
+    "status": "open"
+  }
+]

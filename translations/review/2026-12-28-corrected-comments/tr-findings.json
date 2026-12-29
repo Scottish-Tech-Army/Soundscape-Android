@@ -1,0 +1,542 @@
+[
+  {
+    "context": "osm_kent_carriage_gap",
+    "source": "Kent Carriage Gap",
+    "current": "Kent Araba Geçidi",
+    "suggested": "At Arabası Geçidi",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "'Kent' means city and 'araba' means car in Turkish, so it is heard as 'city car passage', the opposite of a gap that stops cars.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_horse_stile",
+    "source": "Horse Stile",
+    "current": "At Geçidi",
+    "suggested": "Atlı Geçiş Bariyeri",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "It says 'horse crossing', which the comment rules out; it is a low barrier to step over.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_access_point",
+    "source": "Access Point",
+    "current": "Erişim Noktası",
+    "suggested": "Acil Durum Konum Tabelası",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "'Erişim Noktası' is the standard Turkish term for a Wi-Fi access point, which the comment rules out; this is an emergency location sign.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_social_facility",
+    "source": "Social Facility",
+    "current": "Sosyal Tesis",
+    "suggested": "Sosyal Hizmet Merkezi",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "In Turkish a 'sosyal tesis' is a leisure facility or restaurant run by a council or institution, not a provider of social services.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_sun_protection",
+    "source": "Sun Protection Shop",
+    "current": "Güneş Koruma Dükkanı",
+    "suggested": "Tenteci",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "It is heard as a shop for sun cream, which the comment rules out; the business makes and fits awnings and blinds.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_craft",
+    "source": "Craft Shop",
+    "current": "El Sanatları Dükkanı",
+    "suggested": "Hobi Malzemeleri Dükkanı",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "It means a shop selling handicrafts, which the comment rules out, and is the same name as osm_handicraft; this shop sells materials.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_vacant",
+    "source": "Vacant Property",
+    "current": "Boş Alan",
+    "suggested": "Boş Dükkan",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "It means 'empty area' or 'open space', not a shop that is empty and closed.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_rc_car",
+    "source": "Remote-Control Car",
+    "current": "Uzaktan Kumandalı Araba",
+    "suggested": "Model Araba Pisti",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "It names the car; the comment says it is the track.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_diving",
+    "source": "Diving",
+    "current": "Dalış",
+    "suggested": "Suya Atlama",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "'Dalış' is normally underwater or scuba diving in Turkish; diving from a board or tower is 'atlama'.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_airfield",
+    "source": "Airfield",
+    "current": "Küçük Havaalanı",
+    "suggested": "Askeri Havaalanı",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "It says 'small airport' and loses that this is a military airfield.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_reservoir",
+    "source": "Reservoir",
+    "current": "Rezervuar",
+    "suggested": "Baraj Gölü",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "In everyday Turkish 'rezervuar' is a toilet cistern.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_transit",
+    "source": "Transit Route",
+    "current": "Toplu Taşıma Rotası",
+    "suggested": "Raylı Sistem Hattı",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "It says 'public transport route', a service, but the comment says it is the rail line itself.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_rigger",
+    "source": "Rigger",
+    "current": "Rigger",
+    "suggested": "Yelkenli Arma Ustası",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "It is still the English word and means nothing to a Turkish listener; 'arma' is the rigging of a sailing boat.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_training_area",
+    "source": "Training Area",
+    "current": "Eğitim Alanı",
+    "suggested": "Askeri Eğitim Alanı",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Without 'military' it is heard as an educational area.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_adult_gaming_centre",
+    "source": "Gambling Arcade",
+    "current": "Yetişkin Oyun Merkezi",
+    "suggested": "Kumar Makineleri Salonu",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Adult game centre' doesn't say that it is for gambling and may suggest adult entertainment.",
+    "status": "open"
+  },
+  {
+    "context": "osm_marketplace",
+    "source": "Marketplace",
+    "current": "Çarşı",
+    "suggested": "Pazar Yeri",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Çarşı' is a shopping district of permanent shops; an open area with stalls is 'pazar yeri'.",
+    "status": "open"
+  },
+  {
+    "context": "osm_chalet",
+    "source": "Chalet",
+    "current": "Dağ Evi",
+    "suggested": "Tatil Evi",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "It says 'mountain house', but this is any rented holiday cottage, and it is close to osm_alpine_hut 'Dağ Kulübesi'.",
+    "status": "open"
+  },
+  {
+    "context": "osm_apartment",
+    "source": "Apartment",
+    "current": "Daire",
+    "suggested": "Tatil Dairesi",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Daire' alone also means circle or office department and doesn't say that it is a holiday let.",
+    "status": "open"
+  },
+  {
+    "context": "osm_ses_station",
+    "source": "Emergency Service Station",
+    "current": "Acil Yardım İstasyonu",
+    "suggested": "Afet ve Acil Durum İstasyonu",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Acil yardım' is heard as first aid or ambulance care, not a state rescue and emergency service.",
+    "status": "open"
+  },
+  {
+    "context": "osm_surveillance",
+    "source": "Surveillance",
+    "current": "Gözetleme",
+    "suggested": "Güvenlik Kamerası",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "It names the act of watching or spying, not the CCTV camera.",
+    "status": "open"
+  },
+  {
+    "context": "osm_signal",
+    "source": "Signal",
+    "current": "Sinyal",
+    "suggested": "Demiryolu Sinyali",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Heard alone, 'signal' could be a phone or sound signal; it is a railway signal.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_waste_disposal",
+    "source": "Waste Disposal",
+    "current": "Atık Bertarafı",
+    "suggested": "Çöp Konteyneri",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "It is an official term for the process of disposing of waste, not the place with large bins.",
+    "status": "open"
+  },
+  {
+    "context": "osm_fireplace",
+    "source": "Fireplace",
+    "current": "Şömine",
+    "suggested": "Şömine Mağazası",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "It names a fireplace, not the shop that sells them.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_handicraft",
+    "source": "Handicraft Shop",
+    "current": "El Sanatları Dükkanı",
+    "suggested": "El Sanatları Atölyesi",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "It says a shop, but the comment describes a workshop, and it shares its name with osm_craft.",
+    "status": "open"
+  },
+  {
+    "context": "osm_fishing",
+    "source": "Fishing",
+    "current": "Balıkçılık",
+    "suggested": "Balık Tutma Yeri",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Balıkçılık' is the fishing trade or industry, not a place to fish.",
+    "status": "open"
+  },
+  {
+    "context": "osm_cycling",
+    "source": "Cycling",
+    "current": "Bisiklet",
+    "suggested": "Bisiklet Sporu",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Heard alone it is just 'bicycle', the object, not the sport.",
+    "status": "open"
+  },
+  {
+    "context": "osm_bowls",
+    "source": "Bowls",
+    "current": "Çim Topu",
+    "suggested": "Çim Bovlingi",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Grass ball' isn't a known name for the game, and it doesn't match osm_pitch_bowls 'Çim Bovling Sahası'.",
+    "status": "open"
+  },
+  {
+    "context": "osm_ice_stock",
+    "source": "Ice Stock",
+    "current": "Buz Topu Sporu",
+    "suggested": "Eisstock Buz Oyunu",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "It says 'ice ball sport', but the game has no ball; Turkish has no settled name, so a speaker should check the suggestion.",
+    "status": "open"
+  },
+  {
+    "context": "osm_climbing_adventure",
+    "source": "Climbing Adventure",
+    "current": "Macera Tırmanışı",
+    "suggested": "Macera Parkı",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "It says 'adventure climbing'; a place with rope walks between trees is a 'macera parkı'.",
+    "status": "open"
+  },
+  {
+    "context": "osm_model",
+    "source": "Model Shop",
+    "current": "Model Dükkanı",
+    "suggested": "Maket Dükkanı",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Model' is also heard as a fashion model or a product model; scale models are 'maket'.",
+    "status": "open"
+  },
+  {
+    "context": "osm_trophy",
+    "source": "Trophy Shop",
+    "current": "Kupa Dükkanı",
+    "suggested": "Kupa ve Madalya Dükkanı",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Kupa' also means mug, so it can be heard as a mug shop.",
+    "status": "open"
+  },
+  {
+    "context": "osm_insulation",
+    "source": "Insulation",
+    "current": "Yalıtım",
+    "suggested": "Yalıtım Firması",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "It names insulation itself, not the business, which the comment rules out.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_tax",
+    "source": "Tax Office",
+    "current": "Vergi Danışmanlık Bürosu",
+    "suggested": "Vergi Bürosu",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "It says tax adviser, but the comment says that the data doesn't tell an adviser from the government office.",
+    "status": "open"
+  },
+  {
+    "context": "osm_energy",
+    "source": "Energy Company",
+    "current": "Enerji Şirketi",
+    "suggested": "Enerji Ekipmanları Mağazası",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: the English 'Energy Company' suggests an electricity supplier, but the comment describes a shop selling equipment such as solar panels.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_kissing_gate",
+    "source": "Kissing Gate",
+    "current": "Turnike Kapı",
+    "suggested": "Yaya Çit Kapısı",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Turnstile gate' names a different barrier and is easily confused with osm_turnstile 'Turnike'.",
+    "status": "open"
+  },
+  {
+    "context": "osm_swing_gate",
+    "source": "Swing Gate",
+    "current": "Menteşeli Kapı",
+    "suggested": "Yana Açılan Bariyer",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Hinged door' describes almost any door; this is a bar that turns sideways to let vehicles through.",
+    "status": "open"
+  },
+  {
+    "context": "osm_sally_port",
+    "source": "Sally Port",
+    "current": "Kale Çıkış Kapısı",
+    "suggested": "Çift Kapılı Güvenlik Girişi",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "It says 'castle exit gate', but it is a secure entrance that may also be at a prison.",
+    "status": "open"
+  },
+  {
+    "context": "osm_hampshire_gate",
+    "source": "Hampshire Gate",
+    "current": "Hampshire Kapısı",
+    "suggested": "Tel Çit Kapısı",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "The English place name tells a Turkish listener nothing; it is a gate made from a piece of wire fence.",
+    "status": "open"
+  },
+  {
+    "context": "osm_cattle_grid",
+    "source": "Cattle Guard",
+    "current": "Hayvan Izgarası",
+    "suggested": "Hayvan Engelleme Izgarası",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Izgara' is also a grill, so it can be heard as an animal grill, and it doesn't say that the grid stops animals.",
+    "status": "open"
+  },
+  {
+    "context": "osm_shelter",
+    "source": "Shelter",
+    "current": "Barınak",
+    "suggested": "Barınak",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "It is heard as an animal shelter, which the comment rules out; no sure replacement, so ask a speaker.",
+    "status": "open"
+  },
+  {
+    "context": "directions_name_is_currently",
+    "source": "%1$s is currently %2$s.",
+    "current": "%1$s şu anda %2$s.",
+    "suggested": "%1$s, şu anki uzaklık: %2$s.",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'X is currently 700 metres' doesn't say that this is how far away it is, as the comment asks.",
+    "status": "open"
+  },
+  {
+    "context": "directions_name_is_currently_street_address",
+    "source": "%1$s is currently %2$s. Street address is %3$s.",
+    "current": "%1$s şu anda %2$s. Sokak adresi: %3$s.",
+    "suggested": "%1$s, şu anki uzaklık: %2$s. Sokak adresi: %3$s.",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Same fault as directions_name_is_currently: the distance isn't said to be a distance away.",
+    "status": "open"
+  },
+  {
+    "context": "confect_name_via",
+    "source": "%1$s via %2$s",
+    "current": "%2$s üzerinden %1$s",
+    "suggested": "%2$s içeren %1$s",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Üzerinden' also means 'over the top of', which the comment rules out, so 'Tünel üzerinden' puts the path above the tunnel.",
+    "status": "open"
+  },
+  {
+    "context": "confect_name_to_via",
+    "source": "%1$s to %2$s via %3$s",
+    "current": "%3$s üzerinden %2$s'{A} giden %1$s",
+    "suggested": "%2$s'{A} giden, %3$s içeren %1$s",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Üzerinden' also means 'over the top of', which the comment rules out, so 'Tünel üzerinden' puts the path above the tunnel.",
+    "status": "open"
+  },
+  {
+    "context": "confect_name_to_dead_end_via",
+    "source": "%1$s to dead end via %2$s",
+    "current": "%2$s üzerinden çıkmaza giden %1$s",
+    "suggested": "Çıkmaza giden, %2$s içeren %1$s",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Üzerinden' also means 'over the top of', which the comment rules out, so 'Tünel üzerinden' puts the path above the tunnel.",
+    "status": "open"
+  },
+  {
+    "context": "confect_name_to_locked_gate_via",
+    "source": "%1$s to locked gate via %2$s",
+    "current": "%2$s üzerinden kilitli kapıya giden %1$s",
+    "suggested": "Kilitli kapıya giden, %2$s içeren %1$s",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Üzerinden' also means 'over the top of', which the comment rules out, so 'Tünel üzerinden' puts the path above the tunnel.",
+    "status": "open"
+  },
+  {
+    "context": "confect_name_to_no_access_gate_via",
+    "source": "%1$s to no-access gate via %2$s",
+    "current": "%2$s üzerinden girişi yasak kapıya giden %1$s",
+    "suggested": "Girişi yasak kapıya giden, %2$s içeren %1$s",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Üzerinden' also means 'over the top of', which the comment rules out, so 'Tünel üzerinden' puts the path above the tunnel.",
+    "status": "open"
+  },
+  {
+    "context": "osm_doityourself",
+    "source": "DIY Shop",
+    "current": "Kendin Yap Mağazası",
+    "suggested": "Yapı Market",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "It is a word-for-word copy of 'do it yourself'; the everyday Turkish word is 'yapı market'.",
+    "status": "open"
+  },
+  {
+    "context": "osm_variety_store",
+    "source": "Variety Store",
+    "current": "Çeşit Mağazası",
+    "suggested": "Ucuzluk Mağazası",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "It is a word-for-word copy of the English and isn't used in Turkish for a low-cost household shop.",
+    "status": "open"
+  },
+  {
+    "context": "osm_fire_flapper",
+    "source": "Fire Flapper",
+    "current": "Yangın Söndürme Çırpması",
+    "suggested": "Yangın Şaplağı",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "'Çırpma' is the action of flapping; the firefighting tool is called 'şaplak'.",
+    "status": "open"
+  },
+  {
+    "context": "osm_forestry",
+    "source": "Forestry",
+    "current": "Ormancılık",
+    "suggested": "Ormancılık Ofisi",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "It names the activity, not the office.",
+    "status": "open"
+  },
+  {
+    "context": "osm_game_feeding",
+    "source": "Game Feeding",
+    "current": "Av Besleme Noktası",
+    "suggested": "Yaban Hayvanı Besleme Noktası",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "'Av' is hunting or prey, so 'av besleme' is an unnatural copy of 'game feeding'.",
+    "status": "open"
+  },
+  {
+    "context": "osm_boules",
+    "source": "Boules",
+    "current": "Boule Oyunu",
+    "suggested": "Petank",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "'Boule' is a foreign word that a Turkish voice misreads; osm_pitch_boules already uses 'Petank'.",
+    "status": "open"
+  },
+  {
+    "context": "osm_contact_line",
+    "source": "Contact Line",
+    "current": "Kontak Hattı",
+    "suggested": "Katener Hattı",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "It is a word-for-word copy that suggests a contact phone line, which the comment rules out.",
+    "status": "open"
+  }
+]

@@ -1,0 +1,472 @@
+[
+  {
+    "context": "directions_name_is_currently_street_address",
+    "source": "%1$s is currently %2$s. Street address is %3$s.",
+    "current": "%1$s je momentálne %2$s. Adresa je %3$s.",
+    "suggested": "%1$s, momentálna vzdialenosť %2$s. Adresa je %3$s.",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Je momentálne 700 metrov' never says 'away', so with a distance alone it sounds like a size; the label form matches the app's other distance callouts.",
+    "status": "open"
+  },
+  {
+    "context": "directions_name_is_currently",
+    "source": "%1$s is currently %2$s.",
+    "current": "%1$s je momentálne %2$s.",
+    "suggested": "%1$s, momentálna vzdialenosť %2$s.",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Je momentálne 700 metrov' never says 'away', so with a distance alone it sounds like a size; same fix as the version with an address.",
+    "status": "open"
+  },
+  {
+    "context": "osm_covered_pavilion",
+    "source": "Covered Pavilion",
+    "current": "Krytý altánok",
+    "suggested": "Zastrešená plocha",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "An 'altánok' is a garden gazebo, not a canopy over a market, square or petrol station.",
+    "status": "open"
+  },
+  {
+    "context": "osm_busway",
+    "source": "Busway",
+    "current": "Autobusový pruh",
+    "suggested": "Cesta pre autobusy",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "'Autobusový pruh' is a bus lane on an ordinary road, which the comment rules out.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_transit",
+    "source": "Transit Route",
+    "current": "Trasa verejnej dopravy",
+    "suggested": "Mestská koľajová trať",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Trasa verejnej dopravy' is any public transport route, including a bus service, not a light rail or tram track.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_access_point",
+    "source": "Access Point",
+    "current": "Prístupový bod",
+    "suggested": "Bod záchrany",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "'Prístupový bod' is the standard term for a Wi-Fi access point; this is a numbered sign for telling emergency services where you are.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_turntable",
+    "source": "Turntable",
+    "current": "Točňa",
+    "suggested": "Železničná točňa",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Točňa' alone usually means the loop where buses or trams turn round, not a railway turntable.",
+    "status": "open"
+  },
+  {
+    "context": "osm_snow_net",
+    "source": "Snow Net",
+    "current": "Snehová zábrana",
+    "suggested": "Protilavínová zábrana",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "'Snehová zábrana' suggests a snow fence by a road or a snow guard on a roof; this one prevents avalanches.",
+    "status": "open"
+  },
+  {
+    "context": "osm_signal",
+    "source": "Signal",
+    "current": "Signalizačné zariadenie",
+    "suggested": "Železničné návestidlo",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Signalizačné zariadenie' is any signalling or alarm device; a railway signal is a 'návestidlo'.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_kiln",
+    "source": "Kiln",
+    "current": "Keramická pec",
+    "suggested": "Vypaľovacia pec",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Keramická pec' covers only pottery and can be heard as a stove made of ceramic; many mapped kilns burned lime or bricks.",
+    "status": "open"
+  },
+  {
+    "context": "osm_water_tank",
+    "source": "Water Tank",
+    "current": "Nádrž na vodu",
+    "suggested": "Požiarna nádrž",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "This is a firefighting tank, and 'Nádrž na vodu' is easily confused by ear with 'Vodná nádrž', the name for a reservoir.",
+    "status": "open"
+  },
+  {
+    "context": "osm_navigationaid",
+    "source": "Navigation Aid",
+    "current": "Navigačná pomôcka",
+    "suggested": "Letecké navigačné zariadenie",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Navigačná pomôcka' could be heard as an aid for the blind listener; this one guides aircraft.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_terminal",
+    "source": "Terminal",
+    "current": "Dopravný terminál",
+    "suggested": "Letiskový terminál",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "'Dopravný terminál' in Slovak is a bus and rail interchange, not an airport terminal.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_surveillance",
+    "source": "Surveillance",
+    "current": "Monitorovacie zariadenie",
+    "suggested": "Bezpečnostná kamera",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Monitorovacie zariadenie' doesn't say it is a camera and sounds like the separate 'Monitorovacia stanica'.",
+    "status": "open"
+  },
+  {
+    "context": "osm_waste_disposal",
+    "source": "Waste Disposal",
+    "current": "Miesto na likvidáciu odpadu",
+    "suggested": "Kontajnery na odpad",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Miesto na likvidáciu odpadu' sounds like a waste destruction plant or dump, not bins for household rubbish.",
+    "status": "open"
+  },
+  {
+    "context": "osm_fireplace",
+    "source": "Fireplace",
+    "current": "Krb",
+    "suggested": "Obchod s krbmi",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "'Krb' is a fireplace itself; this is a shop that sells them.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_sun_protection",
+    "source": "Sun Protection Shop",
+    "current": "Obchod s produktmi na ochranu pred slnkom",
+    "suggested": "Tieniaca technika",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "The current name sounds like a shop for sun cream, which the comment rules out; 'tieniaca technika' is the trade's usual name for awnings and blinds.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_handicraft",
+    "source": "Handicraft Shop",
+    "current": "Obchod s remeselníckymi výrobkami",
+    "suggested": "Remeselná dielňa",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "This is a workshop where things are made by hand, not a shop selling craft products.",
+    "status": "open"
+  },
+  {
+    "context": "osm_craft",
+    "source": "Craft Shop",
+    "current": "Obchod s remeselníckymi potrebami",
+    "suggested": "Obchod s výtvarnými potrebami",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Remeselnícke potreby' are supplies for tradesmen; this shop sells arts and crafts materials.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_apartment",
+    "source": "Apartment",
+    "current": "Byt",
+    "suggested": "Apartmán",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Byt' is an ordinary private home; a holiday flat for rent is an 'apartmán'.",
+    "status": "open"
+  },
+  {
+    "context": "osm_bobsleigh",
+    "source": "Bobsleigh",
+    "current": "Bob",
+    "suggested": "Bobová dráha",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Bob' alone is the sled (or a man's name), not a bobsleigh track.",
+    "status": "open"
+  },
+  {
+    "context": "osm_coffee",
+    "source": "Coffee Shop",
+    "current": "Kaviareň",
+    "suggested": "Obchod s kávou",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "'Kaviareň' is a place to drink coffee, which the comment rules out; this shop sells coffee to take home.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_amusement_arcade",
+    "source": "Amusement Arcade",
+    "current": "Herňa s hracími automatmi",
+    "suggested": "Herňa s videohrami",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "'Hracie automaty' are slot machines, so this names a gambling hall, which the comment rules out.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_social_facility",
+    "source": "Social Facility",
+    "current": "Sociálne zariadenie",
+    "suggested": "Zariadenie sociálnych služieb",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "'Sociálne zariadenie' is a common Slovak expression for toilets, so a listener would expect a WC.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_clinic",
+    "source": "Clinic",
+    "current": "Klinika",
+    "suggested": "Poliklinika",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Klinika' usually means a specialised hospital department with beds; an outpatient centre with several doctors is a 'poliklinika'.",
+    "status": "open"
+  },
+  {
+    "context": "osm_painter",
+    "source": "Painter",
+    "current": "Maliar",
+    "suggested": "Maliar a natierač",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Maliar' alone is also an artist, which the comment rules out.",
+    "status": "open"
+  },
+  {
+    "context": "osm_diving",
+    "source": "Diving",
+    "current": "Potápanie",
+    "suggested": "Skoky do vody",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "'Potápanie' is underwater or scuba diving; this is diving from a board or tower.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_climbing_adventure",
+    "source": "Climbing Adventure",
+    "current": "Lezecký park",
+    "suggested": "Lanový park",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "A park with rope walks between trees is a 'lanový park'; 'lezecký park' suggests a climbing area.",
+    "status": "open"
+  },
+  {
+    "context": "osm_lottery",
+    "source": "Lottery Shop",
+    "current": "Predajňa lotérie",
+    "suggested": "Predajňa žrebov",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "'Predajňa lotérie' says a shop selling the lottery itself; what is sold is 'žreby' (tickets).",
+    "status": "open"
+  },
+  {
+    "context": "osm_trophy",
+    "source": "Trophy Shop",
+    "current": "Obchod s trofejami",
+    "suggested": "Obchod s pohármi a medailami",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Trofeje' in a shop name suggests hunting trophies rather than cups and medals.",
+    "status": "open"
+  },
+  {
+    "context": "osm_music",
+    "source": "Music Shop",
+    "current": "Hudobniny",
+    "suggested": "Obchod s hudbou",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "'Hudobniny' are sheet music and instruments; this shop sells records and CDs, and instruments have their own name.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_energy",
+    "source": "Energy Company",
+    "current": "Energetická spoločnosť",
+    "suggested": "Obchod s energetickými zariadeniami",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: the English 'Energy Company' names a supplier, but the comment describes a shop selling equipment such as solar panels.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_rigger",
+    "source": "Rigger",
+    "current": "Viazač bremien",
+    "suggested": "Lodné lanovie",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "'Viazač bremien' is the worker who attaches loads to a crane; this workshop makes and fits ropes and rigging for sailing boats.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_transportation",
+    "source": "Transportation Facility",
+    "current": "Dopravné zariadenie",
+    "suggested": "Budova verejnej dopravy",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Dopravné zariadenie' is the official term for road equipment such as cones and barriers, not a public transport building.",
+    "status": "open"
+  },
+  {
+    "context": "osm_gambling",
+    "source": "Gambling Venue",
+    "current": "Hazardné zariadenie",
+    "suggested": "Herňa s hazardnými hrami",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "'Hazardné zariadenie' literally says a risky device or facility; Slovak talks of 'hazardné hry'.",
+    "status": "open"
+  },
+  {
+    "context": "osm_ses_station",
+    "source": "Emergency Service Station",
+    "current": "Stanica záchrannej služby",
+    "suggested": "Stanica civilnej ochrany",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Stanica záchrannej služby' sounds like an ambulance station, which is almost the same name; this service handles floods, storms and rescue.",
+    "status": "open"
+  },
+  {
+    "context": "osm_free_flying",
+    "source": "Free Flight",
+    "current": "Bezmotorové lietanie",
+    "suggested": "Miesto na paragliding",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Bezmotorové lietanie' is mainly gliding in sailplanes; the same sport is already 'Miesto na paragliding' in osm_pitch_free_flying.",
+    "status": "open"
+  },
+  {
+    "context": "osm_food",
+    "source": "Food Outlet",
+    "current": "Predajňa jedla",
+    "suggested": "Potraviny",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Predajňa jedla' sounds like a place selling ready meals; a food shop is 'Potraviny'.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_pumping_station",
+    "source": "Pumping Station",
+    "current": "Vodárenská čerpacia stanica",
+    "suggested": "Prečerpávacia stanica",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Vodárenská' limits it to the drinking water supply, but it may also pump sewage.",
+    "status": "open"
+  },
+  {
+    "context": "osm_college",
+    "source": "College",
+    "current": "Vysoká škola",
+    "suggested": "Vyššia odborná škola",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Vysoká škola' is a university-level institution, and the comment says this isn't a university.",
+    "status": "open"
+  },
+  {
+    "context": "osm_swing_gate",
+    "source": "Swing Gate",
+    "current": "Otváracia bránka",
+    "suggested": "Otočná závora",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "'Otváracia bránka' is a small gate for people; this is a bar that turns sideways to let vehicles through.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_hampshire_gate",
+    "source": "Hampshire Gate",
+    "current": "Hampshirská bránka",
+    "suggested": "Drôtená bránka",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "'Hampshirská bránka' means nothing to a Slovak listener; this is an unhookable piece of wire fence.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_kent_carriage_gap",
+    "source": "Kent Carriage Gap",
+    "current": "Kentská medzera",
+    "suggested": "Stĺpiky proti autám",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "'Kentská medzera' ('Kentish gap') means nothing to a Slovak listener; it is a row of posts that stops cars.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_wilderness_hut",
+    "source": "Wilderness Hut",
+    "current": "Chata v divočine",
+    "suggested": "Útulňa",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "'Chata v divočine' is a word-for-word copy; Slovak hikers call a simple shelter in the mountains an 'útulňa'.",
+    "status": "open"
+  },
+  {
+    "context": "osm_cliff",
+    "source": "Cliff",
+    "current": "Útes",
+    "suggested": "Skalný zráz",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Útes' is mainly a sea cliff or reef; an inland rock face with a steep drop is a 'skalný zráz'.",
+    "status": "open"
+  },
+  {
+    "context": "osm_training_area",
+    "source": "Training Area",
+    "current": "Cvičný priestor",
+    "suggested": "Vojenský výcvikový priestor",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "'Cvičný priestor' sounds like a place to exercise or practise and hides that this is a military area.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_range",
+    "source": "Firing Range",
+    "current": "Strelnica",
+    "suggested": "Vojenská strelnica",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "It has the same name as a sport shooting range, and a listener needs to know that this one is military.",
+    "status": "open"
+  }
+]

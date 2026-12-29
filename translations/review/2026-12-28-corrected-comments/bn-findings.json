@@ -1,0 +1,802 @@
+[
+  {
+    "context": "menu_manage_locale",
+    "source": "Locale",
+    "current": "লোকেল",
+    "suggested": "ভাষা ও অঞ্চল",
+    "severity": "high",
+    "category": "terminology",
+    "reason": "Transliterates the computing term \"locale\", which the comment rules out and most users would not understand.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_access_point",
+    "source": "Access Point",
+    "current": "প্রবেশ বিন্দু",
+    "suggested": "জরুরি অবস্থান ফলক",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Says \"entry point\", so a listener expects a way in; it is a numbered sign for telling emergency services where you are.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_nursing_home",
+    "source": "Nursing Home",
+    "current": "নার্সিং হোম",
+    "suggested": "বয়স্ক পরিচর্যা কেন্দ্র",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "In Bengali «নার্সিং হোম» is a private hospital, not residential care for elderly or disabled people.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_craft",
+    "source": "Craft Shop",
+    "current": "কারুশিল্পের দোকান",
+    "suggested": "কারুশিল্পের উপকরণের দোকান",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Says a shop of finished handicrafts, which the comment rules out (and nearly the same as osm_handicraft); it sells craft materials.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_tea",
+    "source": "Tea Shop",
+    "current": "চায়ের দোকান",
+    "suggested": "চা পাতার দোকান",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«চায়ের দোকান» is the everyday word for a tea stall where you drink tea; this shop sells tea to take home.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_coffee",
+    "source": "Coffee Shop",
+    "current": "কফির দোকান",
+    "suggested": "কফি বীজ ও গুঁড়োর দোকান",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Like «চায়ের দোকান», it sounds like a place to drink coffee; this shop sells beans or ground coffee.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_beauty",
+    "source": "Beauty Shop",
+    "current": "সৌন্দর্য পণ্যের দোকান",
+    "suggested": "বিউটি পার্লার",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Says a shop of beauty products, which the comment rules out; it is a salon, everyday «বিউটি পার্লার».",
+    "status": "changed"
+  },
+  {
+    "context": "osm_rigger",
+    "source": "Rigger",
+    "current": "রিগিং কর্মী",
+    "suggested": "পালতোলা নৌকার দড়ির কারিগর",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«রিগিং» in Bengali is known as election rigging; this is a workshop for the ropes of sailing boats.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_art",
+    "source": "Art Shop",
+    "current": "শিল্পসামগ্রীর দোকান",
+    "suggested": "শিল্পকর্মের দোকান",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«শিল্পসামগ্রী» sounds like art supplies or even industrial goods; the shop sells works of art.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_food",
+    "source": "Food Outlet",
+    "current": "খাবারের দোকান",
+    "suggested": "খাদ্যসামগ্রীর দোকান",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«খাবারের দোকান» is commonly an eatery, and the comment says it is not a restaurant.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_insulation",
+    "source": "Insulation",
+    "current": "নিরোধক",
+    "suggested": "তাপ নিরোধক বসানোর কারিগর",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Names only the material (or anything that prevents something), which the comment rules out; it is a business that insulates buildings.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_artwork_installation",
+    "source": "Art Installation",
+    "current": "শিল্প স্থাপনা",
+    "suggested": "ইনস্টলেশন শিল্পকর্ম",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«শিল্প স্থাপনা» is heard as an industrial facility, since «শিল্প» also means industry.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_chemist",
+    "source": "Chemist Shop",
+    "current": "কেমিস্টের দোকান",
+    "suggested": "টয়লেট্রিজের দোকান",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«কেমিস্টের দোকান» is a pharmacy in Bengali; this shop sells toiletries and no prescription medicines.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_kissing_gate",
+    "source": "Kissing Gate",
+    "current": "কিসিং গেট",
+    "suggested": "একজন করে যাওয়ার গেট",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Transliterates \"kissing\", which the comment says it has nothing to do with, and does not tell the listener what the gate is.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_horse_stile",
+    "source": "Horse Stile",
+    "current": "ঘোড়া পারাপারের স্থান",
+    "suggested": "ঘোড়া ডিঙানোর নিচু বাধা",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Says \"place where horses cross\", which the comment rules out; it is a low barrier to step over.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_pillory",
+    "source": "Pillory",
+    "current": "কাষ্ঠদণ্ড",
+    "suggested": "প্রকাশ্য শাস্তির খুঁটি",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«কাষ্ঠদণ্ড» is just a wooden rod and does not suggest a punishment device; the replacement needs a speaker to confirm it.",
+    "status": "changed"
+  },
+  {
+    "context": "directions_crossing_waterway",
+    "source": "Passing over %1$s",
+    "current": "%1$s-এর উপর দিয়ে যাচ্ছে",
+    "suggested": "%1$s-এর উপর দিয়ে যাচ্ছেন",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«যাচ্ছে» says something else is passing over; the traveller is «যাচ্ছেন», like «এগোচ্ছেন» and «থেমে আছেন» in other callouts.",
+    "status": "open"
+  },
+  {
+    "context": "directions_crossing_railway_generic",
+    "source": "Passing over the railway",
+    "current": "রেলপথের উপর দিয়ে যাচ্ছে",
+    "suggested": "রেলপথের উপর দিয়ে যাচ্ছেন",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«যাচ্ছে» says something else, such as a train, is passing over the railway; the traveller needs «যাচ্ছেন».",
+    "status": "open"
+  },
+  {
+    "context": "directions_going_under_railway",
+    "source": "Passing under %1$s",
+    "current": "%1$s-এর নিচ দিয়ে যাচ্ছে",
+    "suggested": "%1$s-এর নিচ দিয়ে যাচ্ছেন",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«যাচ্ছে» says something else is passing under; the traveller needs «যাচ্ছেন».",
+    "status": "open"
+  },
+  {
+    "context": "directions_going_under_railway_generic",
+    "source": "Passing under the railway",
+    "current": "রেলপথের নিচ দিয়ে যাচ্ছে",
+    "suggested": "রেলপথের নিচ দিয়ে যাচ্ছেন",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«যাচ্ছে» says something else is passing under the railway; the traveller needs «যাচ্ছেন».",
+    "status": "open"
+  },
+  {
+    "context": "osm_covered_pavilion",
+    "source": "Covered Pavilion",
+    "current": "আচ্ছাদিত প্যাভিলিয়ন",
+    "suggested": "ছাদঢাকা খোলা জায়গা",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«প্যাভিলিয়ন» is mainly a cricket pavilion in Bengali, which the comment rules out; this is an open-sided roof on posts.",
+    "status": "open"
+  },
+  {
+    "context": "osm_shelter",
+    "source": "Shelter",
+    "current": "আশ্রয়স্থল",
+    "suggested": "ছাউনি",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«আশ্রয়স্থল» suggests a refuge or home for people, which the comment rules out; a weather shelter is «ছাউনি», as in iD.",
+    "status": "open"
+  },
+  {
+    "context": "osm_transit",
+    "source": "Transit Route",
+    "current": "ট্রানজিট রুট",
+    "suggested": "ট্রাম বা মেট্রো লাইন",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«ট্রানজিট রুট» suggests transit of goods or passengers; the feature is a tram, light rail or underground track.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_assembly_point",
+    "source": "Assembly Point",
+    "current": "সমাবেশ স্থল",
+    "suggested": "জরুরি সমাবেশ স্থল",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«সমাবেশ স্থল» alone is a venue for a rally or public meeting; the emergency sense is missing.",
+    "status": "open"
+  },
+  {
+    "context": "osm_cattle_grid",
+    "source": "Cattle Guard",
+    "current": "গবাদি পশু বাধা",
+    "suggested": "গবাদি পশু আটকানোর গ্রিড",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Livestock obstacle\" does not tell a walker that there is a grid of bars in the ground.",
+    "status": "open"
+  },
+  {
+    "context": "osm_fire_flapper",
+    "source": "Fire Flapper",
+    "current": "ফায়ার ফ্ল্যাপার",
+    "suggested": "আগুন নেভানোর ঝাড়ু",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "The transliteration means nothing to a Bengali listener; it is a broom-like tool for beating out fires.",
+    "status": "open"
+  },
+  {
+    "context": "osm_turntable",
+    "source": "Turntable",
+    "current": "টার্নটেবিল",
+    "suggested": "রেল টার্নটেবিল",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Alone it is heard as a record player, which the comment rules out.",
+    "status": "open"
+  },
+  {
+    "context": "osm_mast",
+    "source": "Mast",
+    "current": "মাস্ট",
+    "suggested": "উঁচু খুঁটি",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«মাস্ট» is not an everyday word and sounds like English \"must\".",
+    "status": "open"
+  },
+  {
+    "context": "osm_signal",
+    "source": "Signal",
+    "current": "সিগন্যাল",
+    "suggested": "রেল সিগন্যাল",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«সিগন্যাল» alone is the everyday word for traffic lights, a different feature that a pedestrian needs to tell apart.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_kiln",
+    "source": "Kiln",
+    "current": "ভাটা",
+    "suggested": "ভাটার চুল্লি",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«ভাটা» alone also means ebb tide, and nothing in a one-word callout settles which.",
+    "status": "open"
+  },
+  {
+    "context": "osm_navigationaid",
+    "source": "Navigation Aid",
+    "current": "নেভিগেশন সহায়ক",
+    "suggested": "বিমানের দিকনির্দেশক",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Navigation assistant\" sounds like something for the user; it is a light or sign that guides aircraft.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_terminal",
+    "source": "Terminal",
+    "current": "টার্মিনাল",
+    "suggested": "বিমানবন্দর টার্মিনাল",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«টার্মিনাল» alone is commonly a bus terminal in Bengali; this is an airport building.",
+    "status": "open"
+  },
+  {
+    "context": "osm_pylon",
+    "source": "Pylon",
+    "current": "পাইলন",
+    "suggested": "বিদ্যুতের টাওয়ার",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«পাইলন» is not understood in everyday Bengali; people say «বিদ্যুতের টাওয়ার».",
+    "status": "open"
+  },
+  {
+    "context": "osm_surveillance",
+    "source": "Surveillance",
+    "current": "নজরদারি",
+    "suggested": "সিসিটিভি ক্যামেরা",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Names the activity of surveillance, not the camera.",
+    "status": "open"
+  },
+  {
+    "context": "osm_wayside_shrine",
+    "source": "Wayside Shrine",
+    "current": "পথপার্শ্বের মন্দির",
+    "suggested": "পথপার্শ্বের ছোট উপাসনাস্থল",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«মন্দির» is specifically a Hindu temple; a wayside shrine can be of any religion.",
+    "status": "open"
+  },
+  {
+    "context": "osm_block",
+    "source": "Block",
+    "current": "ব্লক",
+    "suggested": "পথ আটকানোর ব্লক",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«ব্লক» alone is usually a city or administrative block, which the comment rules out.",
+    "status": "open"
+  },
+  {
+    "context": "osm_waste_disposal",
+    "source": "Waste Disposal",
+    "current": "বর্জ্য নিষ্কাশন",
+    "suggested": "আবর্জনা ফেলার স্থান",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Names the process of waste disposal or drainage, not a place with bins.",
+    "status": "open"
+  },
+  {
+    "context": "osm_garden_centre",
+    "source": "Garden Centre Shop",
+    "current": "বাগান কেন্দ্র",
+    "suggested": "বাগান সামগ্রীর দোকান",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Garden centre\" word for word sounds like a garden, not a shop that sells plants and supplies.",
+    "status": "open"
+  },
+  {
+    "context": "osm_fireplace",
+    "source": "Fireplace",
+    "current": "ফায়ারপ্লেস",
+    "suggested": "ফায়ারপ্লেসের দোকান",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Says there is a fireplace here; the feature is a shop that sells them.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_deli",
+    "source": "Deli Shop",
+    "current": "ডেলি দোকান",
+    "suggested": "প্রস্তুত খাবারের দোকান",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«ডেলি» is not known in Bengali and is heard as \"daily\".",
+    "status": "open"
+  },
+  {
+    "context": "osm_sun_protection",
+    "source": "Sun Protection Shop",
+    "current": "রোদ থেকে সুরক্ষার দোকান",
+    "suggested": "সানশেড ও ব্লাইন্ডের দোকান",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Shop for protection from the sun\" could sell sun cream, which the comment rules out; it makes awnings and blinds.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_cabin",
+    "source": "Cabin",
+    "current": "কেবিন",
+    "suggested": "কাঠের ছোট ঘর",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«কেবিন» is usually a private hospital room or a restaurant booth; this is a small wooden house.",
+    "status": "open"
+  },
+  {
+    "context": "osm_garages",
+    "source": "Garages",
+    "current": "গ্যারেজ",
+    "suggested": "গাড়ি রাখার গ্যারেজ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«গ্যারেজ» alone is commonly a car repair workshop, which the comment rules out.",
+    "status": "open"
+  },
+  {
+    "context": "osm_garage",
+    "source": "Garage",
+    "current": "গ্যারেজ",
+    "suggested": "গাড়ি রাখার গ্যারেজ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«গ্যারেজ» alone is commonly a car repair workshop, which the comment rules out.",
+    "status": "open"
+  },
+  {
+    "context": "osm_multi",
+    "source": "Multi-use",
+    "current": "বহুমুখী ব্যবহার",
+    "suggested": "বহুমুখী ক্রীড়াস্থল",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Multi-purpose use\" on its own does not say that it is a place for sport.",
+    "status": "open"
+  },
+  {
+    "context": "osm_chalet",
+    "source": "Chalet",
+    "current": "শ্যালে",
+    "suggested": "ছুটি কাটানোর কটেজ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«শ্যালে» is not understood in Bengali; it is a holiday cottage to rent.",
+    "status": "open"
+  },
+  {
+    "context": "osm_apartment",
+    "source": "Apartment",
+    "current": "অ্যাপার্টমেন্ট",
+    "suggested": "ছুটি কাটানোর ফ্ল্যাট",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Same name as osm_apartments (a block of flats); this is a single holiday flat.",
+    "status": "open"
+  },
+  {
+    "context": "osm_shoemaker",
+    "source": "Shoemaker",
+    "current": "জুতা প্রস্তুতকারক",
+    "suggested": "জুতা তৈরি ও মেরামতের দোকান",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Shoe manufacturer\" hides that shoes are repaired here, which is what the tag mostly marks.",
+    "status": "open"
+  },
+  {
+    "context": "osm_rc_car",
+    "source": "Remote-Control Car",
+    "current": "রিমোট-কন্ট্রোল গাড়ি",
+    "suggested": "রিমোট-কন্ট্রোল গাড়ির ট্র্যাক",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Names the car; the comment says it is the track, not the car.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_kitchen",
+    "source": "Kitchen Shop",
+    "current": "রান্নাঘরের সরঞ্জামের দোকান",
+    "suggested": "মডুলার কিচেনের দোকান",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Says kitchen equipment, close to the houseware shop; this one plans and sells fitted kitchens.",
+    "status": "open"
+  },
+  {
+    "context": "osm_educational_institution",
+    "source": "Educational Institution",
+    "current": "শিক্ষা প্রতিষ্ঠান",
+    "suggested": "শিক্ষা সংস্থার কার্যালয়",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«শিক্ষা প্রতিষ্ঠান» is a school or college, which the comment rules out; it is an organisation's office.",
+    "status": "open"
+  },
+  {
+    "context": "osm_energy",
+    "source": "Energy Company",
+    "current": "জ্বালানি সংস্থা",
+    "suggested": "বিদ্যুৎ উৎপাদন সরঞ্জামের দোকান",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: the English says \"Energy Company\" but the comment describes a shop for equipment such as solar panels; the Bengali sounds like a fuel company.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_climbing_adventure",
+    "source": "Climbing Adventure",
+    "current": "রোমাঞ্চকর আরোহণ",
+    "suggested": "দড়িপথের অ্যাডভেঞ্চার পার্ক",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Thrilling ascent\" does not name a place; it is an adventure park with rope walks.",
+    "status": "open"
+  },
+  {
+    "context": "osm_vacant",
+    "source": "Vacant Property",
+    "current": "খালি সম্পত্তি",
+    "suggested": "খালি দোকানঘর",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Vacant property\" could be empty land or a house; it is an empty, closed shop.",
+    "status": "open"
+  },
+  {
+    "context": "osm_games",
+    "source": "Games Shop",
+    "current": "গেমসের দোকান",
+    "suggested": "বোর্ড গেমের দোকান",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«গেমস» is heard as video games, which are a different feature (osm_video_games).",
+    "status": "open"
+  },
+  {
+    "context": "osm_bunker_silo",
+    "source": "Bunker Silo",
+    "current": "বাংকার সাইলো",
+    "suggested": "পশুখাদ্যের খোলা সাইলো",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«বাংকার» suggests a military bunker, which the comment rules out; it is an open farm store for silage.",
+    "status": "open"
+  },
+  {
+    "context": "osm_model",
+    "source": "Model Shop",
+    "current": "মডেলের দোকান",
+    "suggested": "স্কেল মডেলের দোকান",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«মডেল» alone can be a fashion model or a phone or car model; the shop sells scale models.",
+    "status": "open"
+  },
+  {
+    "context": "osm_frame",
+    "source": "Frame Shop",
+    "current": "ফ্রেমের দোকান",
+    "suggested": "ছবি বাঁধাইয়ের দোকান",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«ফ্রেমের দোকান» can be a shop for spectacle frames; the everyday name for picture framing is «ছবি বাঁধাই».",
+    "status": "open"
+  },
+  {
+    "context": "osm_seafood",
+    "source": "Seafood Shop",
+    "current": "সামুদ্রিক খাবারের দোকান",
+    "suggested": "মাছের দোকান",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Sounds like a seafood eatery; a fishmonger is «মাছের দোকান».",
+    "status": "open"
+  },
+  {
+    "context": "osm_dressmaker",
+    "source": "Dressmaker",
+    "current": "পোশাক প্রস্তুতকারক",
+    "suggested": "মেয়েদের পোশাকের দর্জি",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Sounds like a garment manufacturer; it makes women's clothes to order.",
+    "status": "open"
+  },
+  {
+    "context": "osm_scaffolder",
+    "source": "Scaffolder",
+    "current": "স্ক্যাফোল্ডার",
+    "suggested": "ভারা বাঁধার মিস্ত্রি",
+    "severity": "medium",
+    "category": "terminology",
+    "reason": "The transliteration is not understood; scaffolding is «ভারা» in everyday Bengali.",
+    "status": "open"
+  },
+  {
+    "context": "osm_free_flying",
+    "source": "Free Flight",
+    "current": "মুক্ত উড্ডয়ন",
+    "suggested": "প্যারাগ্লাইডিং স্থান",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Free flight\" word for word does not name a place or the sport; osm_pitch_free_flying already uses this name for the same thing.",
+    "status": "open"
+  },
+  {
+    "context": "osm_roundhouse",
+    "source": "Roundhouse",
+    "current": "রাউন্ডহাউস",
+    "suggested": "গোলাকার লোকো শেড",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "The transliteration is just \"round house\", which the comment rules out; the railway word is «লোকো শেড».",
+    "status": "open"
+  },
+  {
+    "context": "osm_wreck",
+    "source": "Wreck",
+    "current": "ভগ্নাবশেষ",
+    "suggested": "জাহাজের ধ্বংসাবশেষ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Remains\" is nearly the same as osm_ruins and does not say that it is a shipwreck.",
+    "status": "open"
+  },
+  {
+    "context": "osm_services",
+    "source": "Service Area",
+    "current": "সার্ভিস এলাকা",
+    "suggested": "মহাসড়কের বিশ্রাম এলাকা",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«সার্ভিস» suggests vehicle servicing or a service road; it is a motorway stop with food, fuel and toilets.",
+    "status": "open"
+  },
+  {
+    "context": "osm_geyser",
+    "source": "Geyser",
+    "current": "উষ্ণ প্রস্রবণ",
+    "suggested": "প্রাকৃতিক উষ্ণ ফোয়ারা",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Same name as osm_hot_spring, so the eruption of hot water is lost; the replacement needs a speaker to confirm it.",
+    "status": "open"
+  },
+  {
+    "context": "osm_digester",
+    "source": "Sewage Digester",
+    "current": "পয়ঃডাইজেস্টার",
+    "suggested": "বায়োগ্যাস ট্যাংক",
+    "severity": "medium",
+    "category": "terminology",
+    "reason": "Joins a formal word for sewage to an unknown loanword; people know the thing as a biogas tank.",
+    "status": "open"
+  },
+  {
+    "context": "osm_sally_port",
+    "source": "Sally Port",
+    "current": "স্যালি পোর্ট",
+    "suggested": "সুরক্ষিত প্রবেশদ্বার",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "The transliteration sounds like a port named Sally; it is a secure entrance.",
+    "status": "open"
+  },
+  {
+    "context": "osm_water_point",
+    "source": "Water Point",
+    "current": "পানির কল",
+    "suggested": "জল ভরার স্থান",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Says \"water tap\", the same name as osm_water_tap apart from «পানি» for «জল»; it is a place to fill large containers.",
+    "status": "open"
+  },
+  {
+    "context": "osm_watermill",
+    "source": "Watermill",
+    "current": "জলকল",
+    "suggested": "জলচালিত কল",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«জলকল» is easily heard as «জলের কল», the name of osm_water_tap.",
+    "status": "open"
+  },
+  {
+    "context": "osm_hampshire_gate",
+    "source": "Hampshire Gate",
+    "current": "হ্যাম্পশায়ার গেট",
+    "suggested": "তারের বেড়ার গেট",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "The English place name tells a Bengali listener nothing; it is a piece of wire fence used as a gate.",
+    "status": "open"
+  },
+  {
+    "context": "osm_kent_carriage_gap",
+    "source": "Kent Carriage Gap",
+    "current": "কেন্ট ক্যারেজ গ্যাপ",
+    "suggested": "ঘোড়ার গাড়ি যাওয়ার ফাঁক",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "The transliteration is not understandable; it is a gap between posts that lets horse-drawn carriages through.",
+    "status": "open"
+  },
+  {
+    "context": "osm_training_area",
+    "source": "Training Area",
+    "current": "প্রশিক্ষণ এলাকা",
+    "suggested": "সামরিক প্রশিক্ষণ এলাকা",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Without \"military\" it sounds like osm_training, a place for courses.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_range",
+    "source": "Firing Range",
+    "current": "শুটিং রেঞ্জ",
+    "suggested": "সামরিক ফায়ারিং রেঞ্জ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Same name as the sport shooting range (osm_pitch_shooting); this one is military.",
+    "status": "open"
+  },
+  {
+    "context": "osm_sump_buster",
+    "source": "Sump Buster",
+    "current": "সাম্প বাস্টার",
+    "suggested": "গাড়ি আটকানোর উঁচু ব্লক",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "The transliteration is not understandable; it is a raised block that stops ordinary cars.",
+    "status": "open"
+  },
+  {
+    "context": "osm_jersey_barrier",
+    "source": "Jersey Barrier",
+    "current": "জার্সি ব্যারিয়ার",
+    "suggested": "রাস্তার ভারী ব্যারিয়ার",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«জার্সি» is heard as a sports shirt, which the comment rules out.",
+    "status": "open"
+  },
+  {
+    "context": "osm_cycle_barrier",
+    "source": "Cycle Barrier",
+    "current": "সাইকেল বাধা",
+    "suggested": "সাইকেল আটকানোর ব্যারিয়ার",
+    "severity": "low",
+    "category": "tone",
+    "reason": "\"Bicycle obstacle\" is word for word and could mean that a bicycle is in the way.",
+    "status": "open"
+  },
+  {
+    "context": "osm_motorcycle_barrier",
+    "source": "Motorcycle Barrier",
+    "current": "মোটরসাইকেল বাধা",
+    "suggested": "মোটরসাইকেল আটকানোর ব্যারিয়ার",
+    "severity": "low",
+    "category": "tone",
+    "reason": "\"Motorcycle obstacle\" is word for word and could mean that a motorcycle is in the way.",
+    "status": "open"
+  },
+  {
+    "context": "osm_antiques",
+    "source": "Antique Shop",
+    "current": "পুরাকীর্তির দোকান",
+    "suggested": "অ্যান্টিকের দোকান",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "«পুরাকীর্তি» means ancient monuments and heritage; shops use «অ্যান্টিক».",
+    "status": "open"
+  },
+  {
+    "context": "osm_obstacle_course",
+    "source": "Obstacle Course",
+    "current": "বাধা কোর্স",
+    "suggested": "বাধা পেরোনোর কোর্স",
+    "severity": "low",
+    "category": "tone",
+    "reason": "Word-for-word \"obstacle course\" that is not idiomatic; it could mean a course that is blocked.",
+    "status": "open"
+  }
+]

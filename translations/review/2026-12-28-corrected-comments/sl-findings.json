@@ -1,0 +1,592 @@
+[
+  {
+    "context": "directions_name_is_currently_street_address",
+    "source": "%1$s is currently %2$s. Street address is %3$s.",
+    "current": "%1$s je trenutno %2$s. Naslov je %3$s.",
+    "suggested": "%1$s: trenutna oddaljenost %2$s. Naslov je %3$s.",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"X is currently 700 metres\" sounds like the size of the place; the comment asks for a word such as \"distance\".",
+    "status": "open"
+  },
+  {
+    "context": "directions_name_is_currently",
+    "source": "%1$s is currently %2$s.",
+    "current": "%1$s je trenutno %2$s.",
+    "suggested": "%1$s: trenutna oddaljenost %2$s.",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Same as directions_name_is_currently_street_address: it sounds like a size, not how far away the place is.",
+    "status": "open"
+  },
+  {
+    "context": "directions_crossing_waterway",
+    "source": "Passing over %1$s",
+    "current": "Nadvoz nad %1$s",
+    "suggested": "Zdaj ste nad %1$s",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Nadvoz\" is a road flyover, so it is wrong over a river or on foot, and it names a structure instead of saying where the user is.",
+    "status": "open"
+  },
+  {
+    "context": "directions_crossing_railway_generic",
+    "source": "Passing over the railway",
+    "current": "Nadvoz nad železnico",
+    "suggested": "Zdaj ste nad železnico",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Nadvoz\" is a road flyover, wrong for someone on a footbridge; keep it in step with directions_crossing_waterway.",
+    "status": "open"
+  },
+  {
+    "context": "directions_going_under_railway",
+    "source": "Passing under %1$s",
+    "current": "Podvoz pod %1$s",
+    "suggested": "Zdaj ste pod %1$s",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Podvoz\" is a road underpass, which doesn't suit a train passenger or walker; keep it symmetrical with directions_crossing_waterway.",
+    "status": "open"
+  },
+  {
+    "context": "directions_going_under_railway_generic",
+    "source": "Passing under the railway",
+    "current": "Podvoz pod železnico",
+    "suggested": "Zdaj ste pod železnico",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Podvoz\" names a road underpass instead of saying where the user is; keep it symmetrical with directions_crossing_railway_generic.",
+    "status": "open"
+  },
+  {
+    "context": "menu_manage_locale",
+    "source": "Locale",
+    "current": "Območne nastavitve",
+    "suggested": "Jezik in regija",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "\"Območne nastavitve\" is the computing term; the comment asks for everyday words such as \"Language and region\".",
+    "status": "open"
+  },
+  {
+    "context": "confect_name_to_via",
+    "source": "%1$s to %2$s via %3$s",
+    "current": "%1$s do %2$s prek %3$s",
+    "suggested": "%1$s do %2$s, vmes %3$s",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Prek\" needs a genitive, so the unchanged words give \"prek stopnice\", \"prek most\", and it can also mean \"over the top of\".",
+    "status": "open"
+  },
+  {
+    "context": "confect_name_via",
+    "source": "%1$s via %2$s",
+    "current": "%1$s prek %2$s",
+    "suggested": "%1$s, vmes %2$s",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Prek\" needs a genitive, so the unchanged words give \"prek stopnice\", \"prek predor\".",
+    "status": "open"
+  },
+  {
+    "context": "confect_name_to_dead_end_via",
+    "source": "%1$s to dead end via %2$s",
+    "current": "%1$s do slepe ulice prek %2$s",
+    "suggested": "%1$s do slepe ulice, vmes %2$s",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Prek\" needs a genitive that the unchanged word can't take (\"prek stopnice\").",
+    "status": "open"
+  },
+  {
+    "context": "confect_name_to_locked_gate_via",
+    "source": "%1$s to locked gate via %2$s",
+    "current": "%1$s do zaklenjenih vrat prek %2$s",
+    "suggested": "%1$s do zaklenjenih vrat, vmes %2$s",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Prek\" needs a genitive that the unchanged word can't take (\"prek most\").",
+    "status": "open"
+  },
+  {
+    "context": "confect_name_to_no_access_gate_via",
+    "source": "%1$s to no-access gate via %2$s",
+    "current": "%1$s do vrat s prepovedjo prehoda prek %2$s",
+    "suggested": "%1$s do vrat s prepovedjo prehoda, vmes %2$s",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Prek\" needs a genitive that the unchanged word can't take (\"prek most\").",
+    "status": "open"
+  },
+  {
+    "context": "osm_covered_pavilion",
+    "source": "Covered Pavilion",
+    "current": "Pokrit paviljon",
+    "suggested": "Nadstrešek",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "This is an open canopy on posts; \"paviljon\" is a pavilion building, and a covered one is a word-for-word copy.",
+    "status": "open"
+  },
+  {
+    "context": "osm_path",
+    "source": "Path",
+    "current": "Pot",
+    "suggested": "Pešpot",
+    "severity": "medium",
+    "category": "terminology",
+    "reason": "\"Pot\" is also the app's word for Routes, which the comment rules out; \"pešpot\" is the everyday word for a footpath.",
+    "status": "open"
+  },
+  {
+    "context": "osm_parking_entrance",
+    "source": "Parking Entrance",
+    "current": "Vhod na parkirišče",
+    "suggested": "Vhod v parkirno hišo",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Parkirišče\" is an open-air car park; this is the entrance to an underground or multi-storey one.",
+    "status": "open"
+  },
+  {
+    "context": "osm_cycle_barrier",
+    "source": "Cycle Barrier",
+    "current": "Kolesarska zapora",
+    "suggested": "Ovira za kolesarje",
+    "severity": "low",
+    "category": "meaning",
+    "reason": "\"Kolesarska zapora\" suggests a closure for a cycling event; this matches the pattern of osm_motorcycle_barrier.",
+    "status": "open"
+  },
+  {
+    "context": "osm_access_point",
+    "source": "Access Point",
+    "current": "Dostopna točka",
+    "suggested": "Reševalna točka",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "\"Dostopna točka\" is the usual Slovenian term for a Wi-Fi access point, which the comment rules out; this is a location sign for emergency calls.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_mast",
+    "source": "Mast",
+    "current": "Antenski drog",
+    "suggested": "Drog",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Antenski\" says it carries aerials, but the comment says not only aerials; it may carry lights or other equipment.",
+    "status": "open"
+  },
+  {
+    "context": "osm_waste_disposal",
+    "source": "Waste Disposal",
+    "current": "Odlagališče odpadkov",
+    "suggested": "Zabojniki za odpadke",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "\"Odlagališče odpadkov\" is a landfill site; this is a place with large bins for household rubbish.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_fireplace",
+    "source": "Fireplace",
+    "current": "Kamin",
+    "suggested": "Trgovina s kamini",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Kamin\" is a fireplace itself; this is a shop that sells fireplaces and stoves.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_sun_protection",
+    "source": "Sun Protection Shop",
+    "current": "Trgovina z zaščito pred soncem",
+    "suggested": "Izdelava senčil",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "\"Zaščita pred soncem\" is understood as sun cream, which the comment rules out; this business makes and fits awnings and blinds.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_handicraft",
+    "source": "Handicraft Shop",
+    "current": "Trgovina z ročnimi izdelki",
+    "suggested": "Rokodelska delavnica",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "This is a workshop where things are made by hand, not a shop, and it has the same name as osm_craft.",
+    "status": "open"
+  },
+  {
+    "context": "osm_craft",
+    "source": "Craft Shop",
+    "current": "Trgovina z ročnimi izdelki",
+    "suggested": "Trgovina z ustvarjalnim materialom",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "The current text is a shop selling finished handmade things, which the comment rules out; it sells materials for arts and crafts.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_cabin",
+    "source": "Cabin",
+    "current": "Počitniška hišica",
+    "suggested": "Lesena hišica",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Počitniška hišica\" is a holiday cottage, which is osm_chalet; this is any small, simple wooden house.",
+    "status": "open"
+  },
+  {
+    "context": "osm_chalet",
+    "source": "Chalet",
+    "current": "Brunarica",
+    "suggested": "Počitniška hiša",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Brunarica\" is a log cabin; this is any holiday cottage for rent. Change osm_cabin with it so that the two stay distinct.",
+    "status": "open"
+  },
+  {
+    "context": "osm_retail",
+    "source": "Retail Shop",
+    "current": "Trgovina na drobno",
+    "suggested": "Trgovska stavba",
+    "severity": "low",
+    "category": "meaning",
+    "reason": "\"Trgovina na drobno\" is the retail trade as an activity; this is a building that contains shops.",
+    "status": "open"
+  },
+  {
+    "context": "osm_multi",
+    "source": "Multi-use",
+    "current": "Večnamensko",
+    "suggested": "Večnamenski športni prostor",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "A bare neuter adjective (\"multi-purpose\") heard alone doesn't say what is there.",
+    "status": "open"
+  },
+  {
+    "context": "osm_apartment",
+    "source": "Apartment",
+    "current": "Stanovanje",
+    "suggested": "Apartma",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "\"Stanovanje\" is somebody's home; a flat rented by holidaymakers is \"apartma\".",
+    "status": "changed"
+  },
+  {
+    "context": "osm_ice_stock",
+    "source": "Ice Stock",
+    "current": "Ledeno kegljanje",
+    "suggested": "Kegljanje na ledu",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "\"Ledeno kegljanje\" means bowling made of ice; the sport is called \"kegljanje na ledu\".",
+    "status": "open"
+  },
+  {
+    "context": "osm_antiques",
+    "source": "Antique Shop",
+    "current": "Antikvariat",
+    "suggested": "Starinarnica",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Antikvariat\" is mostly understood as a second-hand bookshop.",
+    "status": "open"
+  },
+  {
+    "context": "osm_coffee",
+    "source": "Coffee Shop",
+    "current": "Kavarna",
+    "suggested": "Trgovina s kavo",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "\"Kavarna\" is a café, the same name as osm_cafe; this shop sells coffee to take home.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_amusement_arcade",
+    "source": "Amusement Arcade",
+    "current": "Igralna dvorana",
+    "suggested": "Dvorana z arkadnimi igrami",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Igralna dvorana\" suggests gambling and is close to osm_adult_gaming_centre \"Igralni salon\"; the comment says it is not a gambling hall.",
+    "status": "open"
+  },
+  {
+    "context": "osm_clinic",
+    "source": "Clinic",
+    "current": "Klinika",
+    "suggested": "Zdravstveni dom",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Klinika\" is usually a department of a university hospital; an outpatient centre with several doctors is \"zdravstveni dom\".",
+    "status": "open"
+  },
+  {
+    "context": "osm_rc_car",
+    "source": "Remote-Control Car",
+    "current": "Radijsko vodeni avtomobil",
+    "suggested": "Proga za radijsko vodene avtomobile",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "The current text names the toy car; the comment says it is the track, not the car.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_party",
+    "source": "Party Supply Shop",
+    "current": "Trgovina z zabavnimi potrebščinami",
+    "suggested": "Trgovina z izdelki za zabave",
+    "severity": "low",
+    "category": "meaning",
+    "reason": "\"Zabavne potrebščine\" are amusing supplies, not supplies for parties.",
+    "status": "open"
+  },
+  {
+    "context": "osm_telecommunication",
+    "source": "Telecommunication Shop",
+    "current": "Trgovina s telekomunikacijsko opremo",
+    "suggested": "Telekomunikacijsko podjetje",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "This is the office or shop of a phone or internet company, not a shop selling telecommunications equipment.",
+    "status": "open"
+  },
+  {
+    "context": "osm_diving",
+    "source": "Diving",
+    "current": "Potapljanje",
+    "suggested": "Skoki v vodo",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "\"Potapljanje\" is underwater diving, the same name as osm_scuba_diving; this is diving from a board or tower.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_climbing_adventure",
+    "source": "Climbing Adventure",
+    "current": "Pustolovsko plezanje",
+    "suggested": "Pustolovski park",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Adventurous climbing\" doesn't name the place; a park with rope walks between trees is a \"pustolovski park\".",
+    "status": "open"
+  },
+  {
+    "context": "osm_9pin",
+    "source": "9-Pin",
+    "current": "Kegljanje (9 kegljev)",
+    "suggested": "Kegljanje",
+    "severity": "low",
+    "category": "formatting",
+    "reason": "\"Kegljanje\" already means nine-pin bowling, so the bracketed \"9 kegljev\" is needless when heard.",
+    "status": "open"
+  },
+  {
+    "context": "osm_energy",
+    "source": "Energy Company",
+    "current": "Energetsko podjetje",
+    "suggested": "Trgovina z energetsko opremo",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: the English \"Energy Company\" suggests a power supplier, but the comment describes a shop selling equipment such as solar panels.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_doityourself",
+    "source": "DIY Shop",
+    "current": "Trgovina za domača dela",
+    "suggested": "Trgovina za domače mojstre",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Domača dela\" is understood as household chores; this is a shop for home improvement.",
+    "status": "open"
+  },
+  {
+    "context": "osm_rigger",
+    "source": "Rigger",
+    "current": "Riger",
+    "suggested": "Izdelovalec ladijskega vrvja",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Riger\" is an English word that a Slovenian listener won't understand.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_frame",
+    "source": "Frame Shop",
+    "current": "Trgovina z okvirji",
+    "suggested": "Okvirjanje slik",
+    "severity": "low",
+    "category": "meaning",
+    "reason": "This shop frames pictures; the current text is a shop that sells frames.",
+    "status": "open"
+  },
+  {
+    "context": "osm_art",
+    "source": "Art Shop",
+    "current": "Umetniška trgovina",
+    "suggested": "Trgovina z umetninami",
+    "severity": "low",
+    "category": "meaning",
+    "reason": "\"Umetniška trgovina\" is an \"artistic shop\" and can be heard as art supplies; this shop sells works of art.",
+    "status": "open"
+  },
+  {
+    "context": "osm_greengrocer",
+    "source": "Greengrocer",
+    "current": "Zelenjadnica",
+    "suggested": "Sadje in zelenjava",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "\"Zelenjadnica\" is a vegetable plant, not a shop; greengrocers are signed \"Sadje in zelenjava\".",
+    "status": "changed"
+  },
+  {
+    "context": "osm_insulation",
+    "source": "Insulation",
+    "current": "Izolacija",
+    "suggested": "Izolacijska dela",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Izolacija\" is the material (or isolation); the comment says this is a business that insulates buildings.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_food",
+    "source": "Food Outlet",
+    "current": "Ponudnik hrane",
+    "suggested": "Živilska trgovina",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Ponudnik hrane\" (food provider) suggests catering or a restaurant; this is a shop that sells food.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_courthouse",
+    "source": "Courthouse",
+    "current": "Sodna palača",
+    "suggested": "Sodišče",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "\"Sodna palača\" is a grand court building; the everyday word for any courthouse is \"sodišče\".",
+    "status": "open"
+  },
+  {
+    "context": "osm_airfield",
+    "source": "Airfield",
+    "current": "Vzletišče",
+    "suggested": "Vojaško letališče",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "This is a military airfield; \"vzletišče\" is a small airstrip and doesn't say military.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_sally_port",
+    "source": "Sally Port",
+    "current": "Izpadna vrata",
+    "suggested": "Varovan vhod",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Izpadna vrata\" is not understandable, and sounds like a door that falls out; this is a secure, controlled entrance.",
+    "status": "open"
+  },
+  {
+    "context": "osm_unmanaged_crossing",
+    "source": "Unmanaged Crosswalk",
+    "current": "Neurejen prehod za pešce",
+    "suggested": "Prehod za pešce brez semaforja",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Neurejen\" means untidy or badly kept; the comment means a crossing without traffic lights.",
+    "status": "open"
+  },
+  {
+    "context": "osm_swing_gate",
+    "source": "Swing Gate",
+    "current": "Krilna vrata",
+    "suggested": "Vrtljiva zapora",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Krilna vrata\" is a hinged door with leaves; this is a bar that turns sideways to let vehicles through.",
+    "status": "open"
+  },
+  {
+    "context": "osm_stile",
+    "source": "Stile",
+    "current": "Prestopnica",
+    "suggested": "Prelaz čez ograjo",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "\"Prestopnica\" is a female offender, so it isn't understood as a stile.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_horse_stile",
+    "source": "Horse Stile",
+    "current": "Prehod za konje",
+    "suggested": "Prestopna ovira za konje",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "\"Prehod za konje\" sounds like a horse crossing on a road, which the comment rules out; this is a low barrier to step over.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_hampshire_gate",
+    "source": "Hampshire Gate",
+    "current": "Hampshirska vrata",
+    "suggested": "Vrata v žični ograji",
+    "severity": "low",
+    "category": "meaning",
+    "reason": "\"Hampshirska vrata\" is a word-for-word copy that means nothing in Slovenian; it is a piece of wire fence used as a gate.",
+    "status": "open"
+  },
+  {
+    "context": "osm_kent_carriage_gap",
+    "source": "Kent Carriage Gap",
+    "current": "Kentska vrzel za vozičke",
+    "suggested": "Stebrički s prehodom za kočije",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "\"Vozički\" are prams, trolleys or wheelchairs; these posts let horse-drawn carriages through.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_training_area",
+    "source": "Training Area",
+    "current": "Vadbeno območje",
+    "suggested": "Vojaško vadbišče",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Vadbeno območje\" sounds like an exercise area for the public; this is a military training area.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_debris",
+    "source": "Debris",
+    "current": "Drobir",
+    "suggested": "Razsut material",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Drobir\" heard alone is small change (coins); this is loose rubble blocking the way.",
+    "status": "open"
+  },
+  {
+    "context": "osm_range",
+    "source": "Firing Range",
+    "current": "Strelišče",
+    "suggested": "Vojaško strelišče",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "It has the same name as the sports shooting ranges, and a listener needs to know that this one is military.",
+    "status": "open"
+  }
+]

@@ -1,0 +1,432 @@
+[
+  {
+    "context": "osm_diving",
+    "source": "Diving",
+    "current": "Plongée",
+    "suggested": "Plongeon",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Plongée means underwater diving, which is osm_scuba_diving; diving from a board is plongeon.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_fireplace",
+    "source": "Fireplace",
+    "current": "Cheminée",
+    "suggested": "Magasin de foyers",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Cheminée names a chimney or a fireplace, not a shop; in Quebec a fireplace or stove is a foyer.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_coffee",
+    "source": "Coffee Shop",
+    "current": "Café",
+    "suggested": "Boutique de café",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Café is heard as a place to drink coffee (osm_cafe), which the comment rules out.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_craft",
+    "source": "Craft Shop",
+    "current": "Magasin d'artisanat",
+    "suggested": "Magasin de loisirs créatifs",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Magasin d'artisanat sells finished handmade goods, which the comment rules out.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_sun_protection",
+    "source": "Sun Protection Shop",
+    "current": "Magasin de protection solaire",
+    "suggested": "Installateur de stores et d'auvents",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Protection solaire is heard as sun cream, which the comment rules out.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_dormitory",
+    "source": "Dormitory",
+    "current": "Dortoir",
+    "suggested": "Résidence étudiante",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Dortoir is a single room with many beds, which the comment rules out.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_sally_port",
+    "source": "Sally Port",
+    "current": "Porte de sortie sécurisée",
+    "suggested": "Entrée sécurisée",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Porte de sortie says exit, but this is a controlled entrance.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_horse_stile",
+    "source": "Horse Stile",
+    "current": "Passage pour chevaux",
+    "suggested": "Barrière basse pour chevaux",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Passage pour chevaux is heard as a horse crossing, which the comment rules out, and hides that there is a barrier to step over.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_monitoring_station",
+    "source": "Monitoring Station",
+    "current": "Station de surveillance",
+    "suggested": "Station de mesure",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Station de surveillance is heard as a security post; this station measures air, weather or water.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_transformer_tower",
+    "source": "Transformer Tower",
+    "current": "Pylône transformateur",
+    "suggested": "Tour de transformateur",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Pylône is a power-line pylon (osm_pylon); this is a small tall building housing a transformer.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_sport",
+    "source": "Sport",
+    "current": "Équipement sportif",
+    "suggested": "Installation sportive",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Équipement sportif is heard in Quebec as sports gear, not a sports venue.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_painter",
+    "source": "Painter",
+    "current": "Peintre",
+    "suggested": "Peintre en bâtiment",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Peintre alone can be an artist, which the comment rules out.",
+    "status": "open"
+  },
+  {
+    "context": "osm_garage",
+    "source": "Garage",
+    "current": "Garage",
+    "suggested": "Garage privé",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Garage alone is commonly heard as a car repair garage, which the comment rules out.",
+    "status": "open"
+  },
+  {
+    "context": "osm_studio",
+    "source": "Studio",
+    "current": "Studio",
+    "suggested": "Studio d'enregistrement",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Studio alone is also a one-room flat, which the comment rules out.",
+    "status": "open"
+  },
+  {
+    "context": "osm_educational_institution",
+    "source": "Educational Institution",
+    "current": "Établissement d'enseignement",
+    "suggested": "Bureau d'un organisme d'enseignement",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: the name, like the English, says a school itself, which the comment rules out; this is an organisation's office.",
+    "status": "open"
+  },
+  {
+    "context": "osm_energy",
+    "source": "Energy Company",
+    "current": "Compagnie d'énergie",
+    "suggested": "Magasin d'équipement énergétique",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: like the English, it sounds like the power utility, but this is a shop selling equipment such as solar panels.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_public",
+    "source": "Public Facility",
+    "current": "Équipement public",
+    "suggested": "Bâtiment public",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "In Quebec équipement is heard as gear; this is a building open to the public, the same thing as osm_public_building.",
+    "status": "open"
+  },
+  {
+    "context": "osm_barracks",
+    "source": "Barracks",
+    "current": "Caserne",
+    "suggested": "Caserne militaire",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Caserne alone is heard in Quebec as a fire station (osm_fire_station is Caserne de pompiers).",
+    "status": "open"
+  },
+  {
+    "context": "osm_range",
+    "source": "Firing Range",
+    "current": "Champ de tir",
+    "suggested": "Champ de tir militaire",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Same name as the sport shooting range osm_pitch_shooting; the military one is a danger to know about.",
+    "status": "open"
+  },
+  {
+    "context": "osm_training_area",
+    "source": "Training Area",
+    "current": "Zone d'entraînement",
+    "suggested": "Zone d'entraînement militaire",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Heard alone it sounds like a sports training area; nothing says it is military.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_danger_area",
+    "source": "Danger Area",
+    "current": "Zone dangereuse",
+    "suggested": "Zone de danger militaire",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Nothing says that this is a closed military area, and it has the same name as osm_dangerous_area.",
+    "status": "open"
+  },
+  {
+    "context": "osm_airfield",
+    "source": "Airfield",
+    "current": "Aérodrome",
+    "suggested": "Aérodrome militaire",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Same name as the civil osm_aerodrome; the comment says it is military.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_kindergarten",
+    "source": "Kindergarten",
+    "current": "Maternelle",
+    "suggested": "Prématernelle",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "In Quebec maternelle is the first year of school; this is for children too young for school.",
+    "status": "open"
+  },
+  {
+    "context": "osm_brewery",
+    "source": "Brewery",
+    "current": "Brasserie",
+    "suggested": "Brasserie artisanale",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "In Quebec a brasserie is commonly a tavern or restaurant, not a place that brews beer.",
+    "status": "open"
+  },
+  {
+    "context": "osm_sewing",
+    "source": "Sewing Shop",
+    "current": "Mercerie",
+    "suggested": "Magasin d'articles de couture",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "In Quebec mercerie traditionally means a menswear shop, so it can be misheard.",
+    "status": "open"
+  },
+  {
+    "context": "osm_wine",
+    "source": "Wine Shop",
+    "current": "Cave à vin",
+    "suggested": "Magasin de vins",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Cave à vin is a wine cellar rather than a shop.",
+    "status": "open"
+  },
+  {
+    "context": "osm_music",
+    "source": "Music Shop",
+    "current": "Magasin de musique",
+    "suggested": "Disquaire",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Magasin de musique is easily heard as an instrument shop, which is osm_musical_instrument; this one sells records and CDs.",
+    "status": "open"
+  },
+  {
+    "context": "osm_football",
+    "source": "Football",
+    "current": "Soccer",
+    "suggested": "Soccer ou football",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Soccer states one kind of football, but the comment says the data doesn't say which.",
+    "status": "open"
+  },
+  {
+    "context": "osm_surveillance",
+    "source": "Surveillance",
+    "current": "Surveillance",
+    "suggested": "Caméra de surveillance",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Surveillance alone doesn't say that the object is a camera.",
+    "status": "open"
+  },
+  {
+    "context": "osm_access_point",
+    "source": "Access Point",
+    "current": "Point d'accès",
+    "suggested": "Point d'accès pour les secours",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Point d'accès alone suggests an entrance or Wi-Fi; the emergency purpose is lost.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_swing_gate",
+    "source": "Swing Gate",
+    "current": "Portail battant",
+    "suggested": "Barrière pivotante",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Portail battant is a full hinged gate; this is a bar or pole that turns sideways.",
+    "status": "open"
+  },
+  {
+    "context": "osm_hampshire_gate",
+    "source": "Hampshire Gate",
+    "current": "Portillon de type Hampshire",
+    "suggested": "Barrière en fil de fer",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Type Hampshire means nothing to a listener; it is an unhookable piece of wire fence.",
+    "status": "open"
+  },
+  {
+    "context": "osm_bollard",
+    "source": "Bollard",
+    "current": "Borne",
+    "suggested": "Bollard",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Borne is also a milestone, charging point or information terminal; bollard is the Quebec word for this obstacle.",
+    "status": "open"
+  },
+  {
+    "context": "osm_pitch_cycling",
+    "source": "Cycling Track",
+    "current": "Piste cycliste",
+    "suggested": "Piste de course cycliste",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Piste cycliste is almost identical by ear to piste cyclable, an ordinary cycle path.",
+    "status": "open"
+  },
+  {
+    "context": "osm_works",
+    "source": "Industrial Works",
+    "current": "Site industriel",
+    "suggested": "Usine",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "The comment says a factory; Site industriel is vague and close to Zone industrielle (osm_industrial).",
+    "status": "open"
+  },
+  {
+    "context": "osm_insulation",
+    "source": "Insulation",
+    "current": "Isolation",
+    "suggested": "Entreprise d'isolation",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Isolation alone names the material or process, not the business, which the comment rules out.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_apartments",
+    "source": "Apartments",
+    "current": "Appartements",
+    "suggested": "Immeuble d'appartements",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Appartements sounds identical to Appartement (osm_apartment, a holiday let); this is a whole block.",
+    "status": "open"
+  },
+  {
+    "context": "osm_apartment",
+    "source": "Apartment",
+    "current": "Appartement",
+    "suggested": "Appartement de vacances",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Sounds identical to osm_apartments and doesn't say that it is a holiday let.",
+    "status": "open"
+  },
+  {
+    "context": "osm_static_caravan",
+    "source": "Static Caravan",
+    "current": "Caravane statique",
+    "suggested": "Maison mobile",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "Caravane statique is a word-for-word copy; Quebec says maison mobile.",
+    "status": "open"
+  },
+  {
+    "context": "osm_kneipp_water_cure",
+    "source": "Kneipp Water Cure",
+    "current": "Cure Kneipp",
+    "suggested": "Bassin Kneipp",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "Cure names the treatment, not the pool that the user passes.",
+    "status": "open"
+  },
+  {
+    "context": "osm_upholsterer",
+    "source": "Upholsterer",
+    "current": "Tapissier",
+    "suggested": "Rembourreur",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "The everyday Quebec word for a furniture upholsterer is rembourreur.",
+    "status": "open"
+  },
+  {
+    "context": "osm_builder",
+    "source": "Builder",
+    "current": "Constructeur",
+    "suggested": "Entrepreneur en construction",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "Constructeur alone is unnatural for a building company and can mean a car or boat maker.",
+    "status": "open"
+  },
+  {
+    "context": "osm_forestry",
+    "source": "Forestry",
+    "current": "Foresterie",
+    "suggested": "Bureau forestier",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "Foresterie names the discipline; this is an office.",
+    "status": "open"
+  }
+]

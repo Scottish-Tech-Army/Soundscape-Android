@@ -1,0 +1,502 @@
+[
+  {
+    "context": "stationary_on_way",
+    "source": "Not moving on %1$s",
+    "current": "Нема кретања на %1$s",
+    "suggested": "Стојите на %1$s",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Says there is no movement on the street, which sounds like stopped traffic; it is the user who is standing still.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_diving",
+    "source": "Diving",
+    "current": "Роњење",
+    "suggested": "Скокови у воду",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Роњење» is underwater diving; this is diving into water from a board or tower, which is «скокови у воду».",
+    "status": "changed"
+  },
+  {
+    "context": "osm_access_point",
+    "source": "Access Point",
+    "current": "Приступна тачка",
+    "suggested": "Ознака локације за хитне службе",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Приступна тачка» is the term for a Wi-Fi access point or a way in, which the comment rules out; nothing says it is an emergency location sign.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_craft",
+    "source": "Craft Shop",
+    "current": "Продавница рукотворина",
+    "suggested": "Продавница материјала за ручни рад",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Рукотворине» are finished handmade things, which the comment rules out; the shop sells materials for making them.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_sun_protection",
+    "source": "Sun Protection Shop",
+    "current": "Продавница заштите од сунца",
+    "suggested": "Радња за тенде и ролетне",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: the English sounds like a sun cream shop and so does the Serbian; the business makes and fits awnings and blinds.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_fireplace",
+    "source": "Fireplace",
+    "current": "Камин",
+    "suggested": "Продавница камина",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: the English names only a fireplace, but it is a shop that sells fireplaces and stoves.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_rc_car",
+    "source": "Remote-Control Car",
+    "current": "Аутомобил на даљинско управљање",
+    "suggested": "Стаза за аутомобиле на даљинско управљање",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: the English names the car, but the feature is the track for racing model cars.",
+    "status": "changed"
+  },
+  {
+    "context": "directions_name_is_currently",
+    "source": "%1$s is currently %2$s.",
+    "current": "%1$s је тренутно %2$s.",
+    "suggested": "%1$s: тренутна удаљеност %2$s.",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«је тренутно 700 метара» sounds like the size of the place; Serbian needs a word for distance.",
+    "status": "open"
+  },
+  {
+    "context": "directions_name_is_currently_street_address",
+    "source": "%1$s is currently %2$s. Street address is %3$s.",
+    "current": "%1$s је тренутно %2$s. Адреса је %3$s.",
+    "suggested": "%1$s: тренутна удаљеност %2$s. Адреса је %3$s.",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«је тренутно 700 метара» sounds like the size of the place; same wording as directions_name_is_currently.",
+    "status": "open"
+  },
+  {
+    "context": "confect_name_to_via",
+    "source": "%1$s to %2$s via %3$s",
+    "current": "%1$s до %2$s преко %3$s",
+    "suggested": "%1$s до %2$s, успут %3$s",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Преко» means over the top of, wrong for a tunnel, and needs a genitive that the filled-in word («Степенице», «Тунел») never has; «успут» (along the way) takes the nominative.",
+    "status": "open"
+  },
+  {
+    "context": "confect_name_via",
+    "source": "%1$s via %2$s",
+    "current": "%1$s преко %2$s",
+    "suggested": "%1$s, успут %2$s",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Преко» means over the top of, wrong for a tunnel, and needs a genitive that the filled-in word («Степенице», «Тунел») never has; «успут» (along the way) takes the nominative.",
+    "status": "open"
+  },
+  {
+    "context": "confect_name_to_dead_end_via",
+    "source": "%1$s to dead end via %2$s",
+    "current": "%1$s до ћорсокака преко %2$s",
+    "suggested": "%1$s до ћорсокака, успут %2$s",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Преко» means over the top of, wrong for a tunnel, and needs a genitive that the filled-in word («Степенице», «Тунел») never has; «успут» (along the way) takes the nominative.",
+    "status": "open"
+  },
+  {
+    "context": "confect_name_to_locked_gate_via",
+    "source": "%1$s to locked gate via %2$s",
+    "current": "%1$s до закључане капије преко %2$s",
+    "suggested": "%1$s до закључане капије, успут %2$s",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Преко» means over the top of, wrong for a tunnel, and needs a genitive that the filled-in word («Степенице», «Тунел») never has; «успут» (along the way) takes the nominative.",
+    "status": "open"
+  },
+  {
+    "context": "confect_name_to_no_access_gate_via",
+    "source": "%1$s to no-access gate via %2$s",
+    "current": "%1$s до капије са забраном пролаза преко %2$s",
+    "suggested": "%1$s до капије са забраном пролаза, успут %2$s",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Преко» means over the top of, wrong for a tunnel, and needs a genitive that the filled-in word («Степенице», «Тунел») never has; «успут» (along the way) takes the nominative.",
+    "status": "open"
+  },
+  {
+    "context": "osm_pitch_golf",
+    "source": "Putting Green",
+    "current": "Грин за патовање",
+    "suggested": "Вежбалиште за голф",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Патовање» is not an everyday word and is easily misheard as «путовање» (journey) or as suffering.",
+    "status": "open"
+  },
+  {
+    "context": "osm_raceway",
+    "source": "Raceway",
+    "current": "Стаза за трке",
+    "suggested": "Стаза за ауто-мото трке",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Стаза за трке» can be heard as a running track; this one is for cars, motorbikes or karts.",
+    "status": "open"
+  },
+  {
+    "context": "osm_transit",
+    "source": "Transit Route",
+    "current": "Линија јавног превоза",
+    "suggested": "Пруга градске железнице",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Линија јавног превоза» is a service and could be a bus line; the feature is the light rail, tram or metro track itself.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_assembly_point",
+    "source": "Assembly Point",
+    "current": "Место за окупљање",
+    "suggested": "Зборно место",
+    "severity": "medium",
+    "category": "terminology",
+    "reason": "«Место за окупљање» sounds like a social meeting place; the evacuation point is signed «зборно место».",
+    "status": "open"
+  },
+  {
+    "context": "osm_turntable",
+    "source": "Turntable",
+    "current": "Окретница",
+    "suggested": "Железничка окретница",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Окретница» alone is the place where buses and trams turn round at the end of a line.",
+    "status": "open"
+  },
+  {
+    "context": "osm_transformer_tower",
+    "source": "Transformer Tower",
+    "current": "Трансформаторски стуб",
+    "suggested": "Торањска трафостаница",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Трансформаторски стуб» is a pole with a transformer on it; this is a small, tall building.",
+    "status": "open"
+  },
+  {
+    "context": "osm_signal",
+    "source": "Signal",
+    "current": "Сигнал",
+    "suggested": "Железнички сигнал",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Сигнал» alone is normally heard as phone signal; it needs the word for railway.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_kiln",
+    "source": "Kiln",
+    "current": "Пећ за печење",
+    "suggested": "Пећ за циглу или креч",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Пећ за печење» sounds like a baking oven, which the comment rules out.",
+    "status": "open"
+  },
+  {
+    "context": "osm_handicraft",
+    "source": "Handicraft Shop",
+    "current": "Продавница ручних радова",
+    "suggested": "Радионица ручних радова",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: the English says shop, but it is a workshop where things are made by hand.",
+    "status": "open"
+  },
+  {
+    "context": "osm_multi",
+    "source": "Multi-use",
+    "current": "Вишенаменско",
+    "suggested": "Вишенаменски спортски објекат",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: a bare adjective («multi-use») doesn't say what the place is when heard alone.",
+    "status": "open"
+  },
+  {
+    "context": "osm_chalet",
+    "source": "Chalet",
+    "current": "Планинска кућица",
+    "suggested": "Кућа за одмор",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Планинска кућица» means a small mountain house; this is any rented holiday cottage.",
+    "status": "open"
+  },
+  {
+    "context": "osm_apartment",
+    "source": "Apartment",
+    "current": "Стан",
+    "suggested": "Апартман",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Стан» is somebody's home; a flat rented to holidaymakers is «апартман».",
+    "status": "open"
+  },
+  {
+    "context": "osm_payment_centre",
+    "source": "Payment Center",
+    "current": "Платно место",
+    "suggested": "Место за плаћање рачуна",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Платно место» is not an everyday phrase and «платно» is heard as canvas or cloth.",
+    "status": "open"
+  },
+  {
+    "context": "osm_love_hotel",
+    "source": "Love Hotel",
+    "current": "Лав хотел",
+    "suggested": "Љубавни хотел",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Spoken Serbian «лав» means lion, so this is heard as Lion Hotel.",
+    "status": "open"
+  },
+  {
+    "context": "osm_vacant",
+    "source": "Vacant Property",
+    "current": "Празан простор",
+    "suggested": "Празан локал",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Празан простор» sounds like an empty open space; it is an empty, closed shop.",
+    "status": "open"
+  },
+  {
+    "context": "osm_energy",
+    "source": "Energy Company",
+    "current": "Енергетска компанија",
+    "suggested": "Продавница соларне и енергетске опреме",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: the English says a company, but it is a shop that sells equipment such as solar panels.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_rigger",
+    "source": "Rigger",
+    "current": "Ригер",
+    "suggested": "Радионица за опрему једрилица",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Ригер» is not understandable to most listeners; it is a workshop for sailing boat ropes and rigging.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_seafood",
+    "source": "Seafood Shop",
+    "current": "Продавница морских плодова",
+    "suggested": "Рибарница",
+    "severity": "medium",
+    "category": "terminology",
+    "reason": "«Морски плодови» are mainly shellfish and squid; the everyday word for a fishmonger is «рибарница».",
+    "status": "open"
+  },
+  {
+    "context": "osm_forestry",
+    "source": "Forestry",
+    "current": "Шумарство",
+    "suggested": "Шумска управа",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: names the field of forestry, not the office.",
+    "status": "open"
+  },
+  {
+    "context": "osm_insulation",
+    "source": "Insulation",
+    "current": "Изолација",
+    "suggested": "Изолатерска фирма",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: names the material or the work, not the business, which the comment rules out.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_water_works",
+    "source": "Water Works",
+    "current": "Водопривредно постројење",
+    "suggested": "Постројење за пијаћу воду",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Водопривредно» covers all water management, such as dams and flood control; this plant makes water safe to drink.",
+    "status": "open"
+  },
+  {
+    "context": "osm_airfield",
+    "source": "Airfield",
+    "current": "Летилиште",
+    "suggested": "Војни аеродром",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: nothing says it is military, and «летилиште» is a small civil or sports airfield.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_training_area",
+    "source": "Training Area",
+    "current": "Подручје за обуку",
+    "suggested": "Војни полигон",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: nothing says it is military, so it sounds like a place for courses or sports training.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_range",
+    "source": "Firing Range",
+    "current": "Стрелиште",
+    "suggested": "Војно стрелиште",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Same name as the sports shooting range (osm_pitch_shooting); a listener needs to know that this one is military.",
+    "status": "open"
+  },
+  {
+    "context": "osm_manor",
+    "source": "Manor",
+    "current": "Властелинско имање",
+    "suggested": "Властелинска кућа",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Имање» is the estate and its land; the feature is the house.",
+    "status": "open"
+  },
+  {
+    "context": "osm_sally_port",
+    "source": "Sally Port",
+    "current": "Излазна капија тврђаве",
+    "suggested": "Сигурносна капија",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Says exit gate of a fortress, but it is a secure, controlled entrance, also of a prison.",
+    "status": "open"
+  },
+  {
+    "context": "osm_swing_gate",
+    "source": "Swing Gate",
+    "current": "Капија на шарке",
+    "suggested": "Окретна рампа",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Капија на шарке» (gate on hinges) describes almost any gate; this is a bar that turns sideways to let vehicles through.",
+    "status": "open"
+  },
+  {
+    "context": "osm_hampshire_gate",
+    "source": "Hampshire Gate",
+    "current": "Хемпшир капија",
+    "suggested": "Жичана капија",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Хемпшир» means nothing to a Serbian listener; it is a piece of wire fence used as a gate.",
+    "status": "open"
+  },
+  {
+    "context": "osm_hvac",
+    "source": "Heating and Cooling Contractor",
+    "current": "Извођач грејања и хлађења",
+    "suggested": "Сервис за грејање и климатизацију",
+    "severity": "low",
+    "category": "tone",
+    "reason": "«Извођач грејања и хлађења» is a word-for-word copy of the English contractor.",
+    "status": "open"
+  },
+  {
+    "context": "osm_charging_station",
+    "source": "Charging Station",
+    "current": "Пуњачка станица",
+    "suggested": "Станица за пуњење електричних возила",
+    "severity": "low",
+    "category": "tone",
+    "reason": "«Пуњачка станица» is a calque and doesn't say that it is for electric vehicles.",
+    "status": "open"
+  },
+  {
+    "context": "osm_canoe",
+    "source": "Canoeing",
+    "current": "Кануинг",
+    "suggested": "Кајак и кану",
+    "severity": "low",
+    "category": "tone",
+    "reason": "«Кануинг» is a transliteration of the English; Serbian calls the sport «кајак и кану».",
+    "status": "open"
+  },
+  {
+    "context": "osm_safety_training",
+    "source": "Safety Training",
+    "current": "Обука безбедности",
+    "suggested": "Обука о безбедности",
+    "severity": "low",
+    "category": "tone",
+    "reason": "«Обука безбедности» copies the English noun pair; Serbian needs a preposition.",
+    "status": "open"
+  },
+  {
+    "context": "osm_model",
+    "source": "Model Shop",
+    "current": "Продавница модела",
+    "suggested": "Продавница макета",
+    "severity": "low",
+    "category": "meaning",
+    "reason": "«Модел» also means a fashion model or a design; «макета» is the word for a scale model.",
+    "status": "open"
+  },
+  {
+    "context": "osm_jersey_barrier",
+    "source": "Jersey Barrier",
+    "current": "Џерси баријера",
+    "suggested": "Њу Џерзи баријера",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "«Џерси» is the knitted fabric; the barrier is named after New Jersey.",
+    "status": "open"
+  },
+  {
+    "context": "osm_town",
+    "source": "Town",
+    "current": "Варош",
+    "suggested": "Градић",
+    "severity": "low",
+    "category": "tone",
+    "reason": "«Варош» is old-fashioned; the everyday word for a small town is «градић».",
+    "status": "open"
+  },
+  {
+    "context": "osm_sport",
+    "source": "Sport",
+    "current": "Спорт",
+    "suggested": "Спортски објекат",
+    "severity": "low",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: the bare word for sport doesn't say that it is a venue.",
+    "status": "open"
+  }
+]

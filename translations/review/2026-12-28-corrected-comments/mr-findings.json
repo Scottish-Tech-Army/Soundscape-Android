@@ -1,0 +1,622 @@
+[
+  {
+    "context": "stationary_on_way",
+    "source": "Not moving on %1$s",
+    "current": "%1$s वर हालचाल नाही",
+    "suggested": "%1$s वर थांबलेले आहात",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Says 'there is no movement on Main Street', which sounds like the traffic; it is the user who is standing still.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_access_point",
+    "source": "Access Point",
+    "current": "प्रवेश बिंदू",
+    "suggested": "आपत्कालीन स्थान फलक",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "'Entry point' sounds like a way in; it is a numbered sign that tells emergency services where you are.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_navigationaid",
+    "source": "Navigation Aid",
+    "current": "नौवहन साधन",
+    "suggested": "विमान दिशादर्शक उपकरण",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "नौवहन is navigation of ships; this guides aircraft at an airfield.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_mast",
+    "source": "Mast",
+    "current": "अँटेना टॉवर",
+    "suggested": "उंच खांब",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Says 'antenna tower', but the comment says a thin mast or pole that may carry lights or other equipment, not only aerials.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_fireplace",
+    "source": "Fireplace",
+    "current": "शेगडी",
+    "suggested": "फायरप्लेसचे दुकान",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "शेगडी is a cooking stove or brazier; this is a shop that sells fireplaces and stoves.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_sun_protection",
+    "source": "Sun Protection Shop",
+    "current": "सूर्यसंरक्षण दुकान",
+    "suggested": "ऑनिंग आणि ब्लाइंड्स कारागीर",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "'Sun protection shop' suggests sun cream, which the comment rules out; the business makes awnings and blinds.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_craft",
+    "source": "Craft Shop",
+    "current": "कारागिरी दुकान",
+    "suggested": "हस्तकला साहित्य दुकान",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "'Craftsmanship shop' suggests finished handmade goods, which the comment rules out; it sells craft materials.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_tea",
+    "source": "Tea Shop",
+    "current": "चहा दुकान",
+    "suggested": "चहा पावडरचे दुकान",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "A 'tea shop' in Marathi is where you drink tea; this shop sells tea to take home.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_coffee",
+    "source": "Coffee Shop",
+    "current": "कॉफी शॉप",
+    "suggested": "कॉफी पावडरचे दुकान",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "'Coffee shop' is a cafe, which the comment rules out; this shop sells coffee to take home.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_kitchen",
+    "source": "Kitchen Shop",
+    "current": "स्वयंपाकघर साहित्य दुकान",
+    "suggested": "मॉड्युलर किचन शोरूम",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Says 'kitchen supplies shop', heard as pots and utensils; it plans and sells fitted kitchens.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_beauty",
+    "source": "Beauty Shop",
+    "current": "सौंदर्य दुकान",
+    "suggested": "ब्युटी पार्लर",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "'Beauty shop' sounds like a cosmetics shop, which the comment rules out; ब्युटी पार्लर is the everyday word for the salon.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_garage",
+    "source": "Garage",
+    "current": "गॅरेज",
+    "suggested": "गाडी ठेवण्याचे गॅरेज",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "गॅरेज alone in Marathi usually means a car repair workshop, which the comment rules out.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_garages",
+    "source": "Garages",
+    "current": "गॅरेजची रांग",
+    "suggested": "गाड्या ठेवण्याच्या गॅरेजची रांग",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "गॅरेज alone in Marathi usually means a repair workshop, so this sounds like a row of workshops.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_climbing_adventure",
+    "source": "Climbing Adventure",
+    "current": "साहसी गिर्यारोहण",
+    "suggested": "ॲडव्हेंचर पार्क",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Says 'adventurous mountaineering'; it is an adventure park with rope walks between trees or poles.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_forestry",
+    "source": "Forestry",
+    "current": "वनक्षेत्र",
+    "suggested": "वन कार्यालय",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "वनक्षेत्र is the forest area itself, which the comment rules out; this is a forestry office.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_beacon",
+    "source": "Beacon",
+    "current": "बीकन",
+    "suggested": "जहाजांसाठी दिशादर्शक दिवा",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "The app uses बीकन for its own audio beacon, and the comment says this ship's light must not share that name.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_chemist",
+    "source": "Chemist Shop",
+    "current": "केमिस्ट दुकान",
+    "suggested": "प्रसाधन व स्वच्छता साहित्य दुकान",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "केमिस्ट in India is a pharmacy; this shop sells toiletries and cleaning products and no prescription medicines.",
+    "status": "changed"
+  },
+  {
+    "context": "directions_name_is_currently_street_address",
+    "source": "%1$s is currently %2$s. Street address is %3$s.",
+    "current": "%1$s सध्या %2$s आहे. रस्त्याचा पत्ता %3$s आहे.",
+    "suggested": "%1$s पर्यंतचे सध्याचे अंतर: %2$s. पत्ता %3$s आहे.",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "रस्त्याचा पत्ता means 'the address of the road', and '%1$s is 700 metres' doesn't say that it is a distance away.",
+    "status": "open"
+  },
+  {
+    "context": "directions_name_is_currently",
+    "source": "%1$s is currently %2$s.",
+    "current": "%1$s सध्या %2$s आहे.",
+    "suggested": "%1$s पर्यंतचे सध्याचे अंतर: %2$s.",
+    "severity": "low",
+    "category": "meaning",
+    "reason": "'%1$s is currently 700 metres' doesn't say that it is a distance away; keep it the same as the version with an address.",
+    "status": "open"
+  },
+  {
+    "context": "menu_manage_locale",
+    "source": "Locale",
+    "current": "भाषा",
+    "suggested": "भाषा आणि प्रदेश",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Language' alone hides that the region and distance units are in this group.",
+    "status": "open"
+  },
+  {
+    "context": "confect_name_to_via",
+    "source": "%1$s to %2$s via %3$s",
+    "current": "%3$s मार्गे %2$s कडे जाणारा %1$s",
+    "suggested": "%1$s, %3$s मार्गे %2$s कडे",
+    "severity": "medium",
+    "category": "gender",
+    "reason": "जाणारा is masculine but वाट (Path) is feminine, giving the ungrammatical «जाणारा वाट»; this form matches the dead-end strings (confect_name_to has the same fault).",
+    "status": "open"
+  },
+  {
+    "context": "osm_entrance_named_with_destination",
+    "source": "%1$s %2$s from %3$s",
+    "current": "%3$s पासून %1$s चे %2$s",
+    "suggested": "%1$s चे %2$s, %3$s च्या बाजूने",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "पासून means 'starting from' or 'since', so it doesn't say that the entrance is on the Hills Road side.",
+    "status": "open"
+  },
+  {
+    "context": "osm_transit",
+    "source": "Transit Route",
+    "current": "सार्वजनिक वाहतूक मार्ग",
+    "suggested": "शहरी रेल्वे मार्ग",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Public transport route' sounds like a bus route or service; it is a light rail, tram or metro line.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_playground",
+    "source": "Playground",
+    "current": "खेळाचे मैदान",
+    "suggested": "मुलांचे खेळाचे मैदान",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "खेळाचे मैदान is commonly a sports ground, so it isn't told apart from क्रीडांगण; this is a children's play area.",
+    "status": "open"
+  },
+  {
+    "context": "osm_fire_flapper",
+    "source": "Fire Flapper",
+    "current": "अग्निशमन फडके",
+    "suggested": "आग विझवण्याचा झाडू",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "फडके is a cloth or rag; the tool is like a broom, for beating out grass fires.",
+    "status": "open"
+  },
+  {
+    "context": "osm_turntable",
+    "source": "Turntable",
+    "current": "फिरता प्लॅटफॉर्म",
+    "suggested": "इंजिन फिरवण्याची चकती",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Rotating platform' can be heard as a station platform; it is a turning piece of track for locomotives.",
+    "status": "open"
+  },
+  {
+    "context": "osm_signal",
+    "source": "Signal",
+    "current": "सिग्नल",
+    "suggested": "रेल्वे सिग्नल",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "सिग्नल alone is the everyday word for traffic lights; this is a railway signal.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_surveillance",
+    "source": "Surveillance",
+    "current": "निगराणी",
+    "suggested": "सीसीटीव्ही कॅमेरा",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "The abstract word 'surveillance' doesn't tell a listener that this is a camera.",
+    "status": "open"
+  },
+  {
+    "context": "osm_substation",
+    "source": "Substation",
+    "current": "उपकेंद्र",
+    "suggested": "वीज उपकेंद्र",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "उपकेंद्र alone is any sub-centre, often a health one; this is an electricity substation.",
+    "status": "open"
+  },
+  {
+    "context": "osm_deli",
+    "source": "Deli Shop",
+    "current": "डेली दुकान",
+    "suggested": "तयार खाद्यपदार्थांचे दुकान",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "डेली is heard as the English 'daily' and isn't known as a word for delicatessen.",
+    "status": "open"
+  },
+  {
+    "context": "osm_baby_hatch",
+    "source": "Baby Hatch",
+    "current": "बाल सुरक्षा पेटी",
+    "suggested": "नवजात बाळ सोडण्याचा पाळणा",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Child safety box' doesn't convey a place to leave a newborn baby safely.",
+    "status": "open"
+  },
+  {
+    "context": "osm_retail",
+    "source": "Retail Shop",
+    "current": "किरकोळ दुकान",
+    "suggested": "दुकानांची इमारत",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "It is a building that contains shops, not one retail shop, and किरकोळ alone also means 'minor'.",
+    "status": "open"
+  },
+  {
+    "context": "osm_camp_site",
+    "source": "Campsite",
+    "current": "शिबिर स्थळ",
+    "suggested": "कॅम्पिंग स्थळ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "शिबिर is an organised camp, the word used for Summer Camp; this is a place to stay in tents or caravans.",
+    "status": "open"
+  },
+  {
+    "context": "osm_multi",
+    "source": "Multi-use",
+    "current": "बहुउद्देशीय",
+    "suggested": "बहुउद्देशीय क्रीडांगण",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Multi-purpose' alone is an adjective and doesn't say that it is a sports ground.",
+    "status": "open"
+  },
+  {
+    "context": "osm_chalet",
+    "source": "Chalet",
+    "current": "डोंगरी निवासस्थान",
+    "suggested": "हॉलिडे कॉटेज",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Says 'hill residence'; it is a holiday cottage that people rent, anywhere.",
+    "status": "open"
+  },
+  {
+    "context": "osm_model_aerodrome",
+    "source": "Model Airfield",
+    "current": "मॉडेल विमानतळ",
+    "suggested": "मॉडेल विमान उड्डाण मैदान",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Model airport' sounds like an airport; it is a field for flying model aircraft.",
+    "status": "open"
+  },
+  {
+    "context": "osm_rc_car",
+    "source": "Remote-Control Car",
+    "current": "रिमोट-कंट्रोल कार",
+    "suggested": "रिमोट-कंट्रोल कार ट्रॅक",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Names the car, but the comment says that it is the track.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_pitch_climbing",
+    "source": "Climbing Area",
+    "current": "गिर्यारोहण क्षेत्र",
+    "suggested": "क्लाइंबिंग क्षेत्र",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "गिर्यारोहण is mountaineering; this is a climbing or bouldering wall.",
+    "status": "open"
+  },
+  {
+    "context": "osm_climbing",
+    "source": "Climbing Area",
+    "current": "गिर्यारोहण क्षेत्र",
+    "suggested": "क्लाइंबिंग क्षेत्र",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "गिर्यारोहण is mountaineering; this is a crag or a climbing wall.",
+    "status": "open"
+  },
+  {
+    "context": "osm_public",
+    "source": "Public Facility",
+    "current": "सार्वजनिक सुविधा",
+    "suggested": "सार्वजनिक इमारत",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Public facility' can be heard as public toilets; it is a building open to the public.",
+    "status": "open"
+  },
+  {
+    "context": "osm_energy",
+    "source": "Energy Company",
+    "current": "ऊर्जा कंपनी",
+    "suggested": "ऊर्जा उपकरणांचे दुकान",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: the English says 'Energy Company', but it is a shop that sells equipment such as solar panels.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_apron",
+    "source": "Aircraft Apron",
+    "current": "विमान एप्रन",
+    "suggested": "विमाने उभी करण्याची जागा",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "एप्रन is known only as the garment; this is where aircraft are parked.",
+    "status": "open"
+  },
+  {
+    "context": "osm_insulation",
+    "source": "Insulation",
+    "current": "इन्सुलेशन",
+    "suggested": "इन्सुलेशन सेवा",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Names the material, but the comment says that it is a business that insulates buildings.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_free_flying",
+    "source": "Free Flight",
+    "current": "मुक्त उड्डाण",
+    "suggested": "पॅराग्लायडिंग स्थळ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Free flight' is a word-for-word copy that isn't understood; it is a paragliding launch or landing place, as in osm_pitch_free_flying.",
+    "status": "open"
+  },
+  {
+    "context": "osm_attraction",
+    "source": "Attraction",
+    "current": "आकर्षण",
+    "suggested": "पर्यटन स्थळ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "आकर्षण alone is the abstract 'attraction' or 'charm', not a place that tourists visit.",
+    "status": "open"
+  },
+  {
+    "context": "osm_services",
+    "source": "Service Area",
+    "current": "सेवा क्षेत्र",
+    "suggested": "महामार्गावरील सुविधा केंद्र",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "सेवा क्षेत्र means a service sector or coverage area; it is a motorway stop with fuel, food and toilets.",
+    "status": "open"
+  },
+  {
+    "context": "osm_swing_gate",
+    "source": "Swing Gate",
+    "current": "झुलता दरवाजा",
+    "suggested": "बाजूला फिरणारे गेट",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Swinging door' is a door; this is a bar or pole across a road that turns sideways.",
+    "status": "open"
+  },
+  {
+    "context": "osm_horse_stile",
+    "source": "Horse Stile",
+    "current": "अश्व फाटक",
+    "suggested": "घोड्यांनी ओलांडण्याचा कमी उंचीचा अडथळा",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Horse gate' suggests something that opens; it is a low barrier that must be stepped over.",
+    "status": "open"
+  },
+  {
+    "context": "osm_kissing_gate",
+    "source": "Kissing Gate",
+    "current": "किसिंग गेट",
+    "suggested": "एकेक व्यक्तीसाठी गेट",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "The transliteration is heard as 'kissing', which the comment rules out, and doesn't tell what the gate does.",
+    "status": "open"
+  },
+  {
+    "context": "osm_hampshire_gate",
+    "source": "Hampshire Gate",
+    "current": "हॅम्पशायर गेट",
+    "suggested": "तारेचे गेट",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "The English name spelled in Marathi isn't understood; it is a gate made of wire fence.",
+    "status": "open"
+  },
+  {
+    "context": "osm_kent_carriage_gap",
+    "source": "Kent Carriage Gap",
+    "current": "केंट कॅरेज गॅप",
+    "suggested": "गाड्या रोखणारे खांब",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "The English name spelled in Marathi isn't understood; it is a row of posts that stops cars.",
+    "status": "open"
+  },
+  {
+    "context": "osm_sump_buster",
+    "source": "Sump Buster",
+    "current": "सम्प बस्टर",
+    "suggested": "गाड्या रोखणारा उंचवटा",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "The English name spelled in Marathi isn't understood; it is a block or ridge in the road that stops ordinary cars.",
+    "status": "open"
+  },
+  {
+    "context": "osm_jersey_barrier",
+    "source": "Jersey Barrier",
+    "current": "जर्सी बॅरियर",
+    "suggested": "रस्त्यावरील जड अडथळा",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "जर्सी is heard as the garment, and the name doesn't say that it is a heavy road barrier.",
+    "status": "open"
+  },
+  {
+    "context": "osm_ridge",
+    "source": "Ridge",
+    "current": "डोंगररांग",
+    "suggested": "डोंगराची धार",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "डोंगररांग is a mountain range; this is a single narrow crest.",
+    "status": "open"
+  },
+  {
+    "context": "osm_sinkhole",
+    "source": "Sinkhole",
+    "current": "सिंकहोल",
+    "suggested": "जमीन खचून पडलेला खड्डा",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "The English word spelled in Marathi isn't widely understood, and this is a hazard.",
+    "status": "open"
+  },
+  {
+    "context": "osm_range",
+    "source": "Firing Range",
+    "current": "नेमबाजी क्षेत्र",
+    "suggested": "लष्करी गोळीबार क्षेत्र",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "नेमबाजी is sport shooting, nearly the same name as osm_pitch_shooting; this is a military firing range.",
+    "status": "open"
+  },
+  {
+    "context": "osm_training_area",
+    "source": "Training Area",
+    "current": "प्रशिक्षण क्षेत्र",
+    "suggested": "लष्करी प्रशिक्षण क्षेत्र",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Training area' doesn't say military, so it sounds like an ordinary training place.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_water_fountain",
+    "source": "Water Fountain",
+    "current": "पिण्याच्या पाण्याचे कारंजे",
+    "suggested": "पिण्याचे पाणी",
+    "severity": "low",
+    "category": "tone",
+    "reason": "Word-for-word copy: कारंजे is a decorative fountain, and people say पिण्याचे पाणी for a public drinking tap.",
+    "status": "open"
+  },
+  {
+    "context": "osm_waste_disposal",
+    "source": "Waste Disposal",
+    "current": "कचरा विल्हेवाट",
+    "suggested": "कचरा संकलन केंद्र",
+    "severity": "low",
+    "category": "tone",
+    "reason": "Names the activity of disposing of waste, not the place with large bins.",
+    "status": "open"
+  },
+  {
+    "context": "osm_vacant",
+    "source": "Vacant Property",
+    "current": "रिकामी मालमत्ता",
+    "suggested": "रिकामे दुकान",
+    "severity": "low",
+    "category": "meaning",
+    "reason": "It is an empty shop; 'vacant property' sounds like land or a house.",
+    "status": "open"
+  },
+  {
+    "context": "osm_sport",
+    "source": "Sport",
+    "current": "क्रीडा",
+    "suggested": "क्रीडा स्थळ",
+    "severity": "low",
+    "category": "meaning",
+    "reason": "'Sport' alone doesn't say that it is a sports venue.",
+    "status": "open"
+  },
+  {
+    "context": "osm_locksmith",
+    "source": "Locksmith",
+    "current": "कुलूपकार",
+    "suggested": "कुलूप-चावी कारागीर",
+    "severity": "low",
+    "category": "tone",
+    "reason": "कुलूपकार is a coined word that people don't use.",
+    "status": "open"
+  }
+]

@@ -1,0 +1,842 @@
+[
+  {
+    "context": "osm_garages",
+    "source": "Garages",
+    "current": "గ్యారేజీలు",
+    "suggested": "కార్ల షెడ్లు",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "In Telugu గ్యారేజీ is above all a vehicle repair workshop, which the comment rules out.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_garage",
+    "source": "Garage",
+    "current": "గ్యారేజీ",
+    "suggested": "కారు షెడ్",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "In Telugu గ్యారేజీ is above all a vehicle repair workshop, which the comment rules out.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_nursing_home",
+    "source": "Nursing Home",
+    "current": "నర్సింగ్ హోమ్",
+    "suggested": "వృద్ధుల సంరక్షణ గృహం",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "In India a \"nursing home\" is a small private hospital, not a care home for elderly or disabled people.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_subway_entrance",
+    "source": "Subway Entrance",
+    "current": "సబ్‌వే ప్రవేశ ద్వారం",
+    "suggested": "మెట్రో ప్రవేశ ద్వారం",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "In India \"subway\" is a pedestrian underpass, so this sends the listener to a road crossing instead of a metro station.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_subway",
+    "source": "Subway Station",
+    "current": "సబ్‌వే స్టేషన్",
+    "suggested": "మెట్రో స్టేషన్",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Subway\" is a pedestrian underpass in India and the everyday word for this is మెట్రో; osm_subway_named has the same word and should change with it.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_forestry",
+    "source": "Forestry",
+    "current": "అటవీ ప్రాంతం",
+    "suggested": "అటవీ కార్యాలయం",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Says \"forest area\"; the comment says it is the office, not the forest.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_chemist",
+    "source": "Chemist Shop",
+    "current": "కెమిస్ట్ దుకాణం",
+    "suggested": "పరిశుభ్రత వస్తువుల దుకాణం",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "In India a \"chemist\" is a pharmacy, but this shop sells toiletries and cleaning products, not prescription medicines.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_fencing",
+    "source": "Fencing",
+    "current": "ఫెన్సింగ్",
+    "suggested": "కత్తిసాము",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "ఫెన్సింగ్ is the everyday word for a wire fence, which the comment rules out; కత్తిసాము is the sport with swords.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_pylon",
+    "source": "Pylon",
+    "current": "పైలాన్",
+    "suggested": "విద్యుత్ టవర్",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "In Telugu పైలాన్ is a commemorative column unveiled at public ceremonies, not a tower that carries power lines.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_access_point",
+    "source": "Access Point",
+    "current": "యాక్సెస్ పాయింట్",
+    "suggested": "అత్యవసర స్థాన సూచిక",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "The loanword is heard as a Wi-Fi access point, which the comment rules out; this is a sign for telling emergency services where you are.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_block",
+    "source": "Block",
+    "current": "బ్లాక్",
+    "suggested": "అడ్డు దిమ్మె",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "బ్లాక్ is heard as a building block or city block, both ruled out by the comment; this is a concrete or stone obstacle.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_watering_place",
+    "source": "Watering Place",
+    "current": "నీరు తాగే స్థలం",
+    "suggested": "పశువులు నీరు తాగే స్థలం",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Says \"place to drink water\", so a listener would take it as drinking water for people; it is for animals.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_shelter",
+    "source": "Shelter",
+    "current": "ఆశ్రయం",
+    "suggested": "నీడనిచ్చే షెడ్",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "ఆశ్రయం means refuge or a home for the needy, which the comment rules out; this is a small roofed structure.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_beacon",
+    "source": "Beacon",
+    "current": "నావిగేషన్ బీకాన్",
+    "suggested": "ఓడల మార్గదర్శక దీపం",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "బీకాన్ is the app's own word for its audio beacon, so \"navigation beacon\" sounds like that; the comment forbids it.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_saddler",
+    "source": "Saddler",
+    "current": "జీన్ల తయారీదారు",
+    "suggested": "గుర్రపు జీనుల తయారీదారు",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "జీన్ల is heard as \"jeans\"; the word for a saddle is జీను, plural జీనులు.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_tea",
+    "source": "Tea Shop",
+    "current": "టీ దుకాణం",
+    "suggested": "టీ పొడి దుకాణం",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "A టీ దుకాణం is a stall where you drink tea, but this shop sells tea to take home.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_coffee",
+    "source": "Coffee Shop",
+    "current": "కాఫీ దుకాణం",
+    "suggested": "కాఫీ పొడి దుకాణం",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Heard as a place to drink coffee, but this shop sells beans or ground coffee to take home.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_rc_car",
+    "source": "Remote-Control Car",
+    "current": "రిమోట్ కంట్రోల్ కారు",
+    "suggested": "రిమోట్ కంట్రోల్ కార్ల ట్రాక్",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Names the toy car; the comment says it is the track, not the car.",
+    "status": "changed"
+  },
+  {
+    "context": "directions_crossing_waterway",
+    "source": "Passing over %1$s",
+    "current": "%1$s పై నుండి వెళుతోంది",
+    "suggested": "%1$s పై నుండి వెళుతున్నారు",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "The verb says \"it is going\"; the recorded decision is to use the -న్నారు form for what the user is doing.",
+    "status": "open"
+  },
+  {
+    "context": "directions_crossing_railway_generic",
+    "source": "Passing over the railway",
+    "current": "రైల్వే పై నుండి వెళుతోంది",
+    "suggested": "రైల్వే పై నుండి వెళుతున్నారు",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "The verb says \"it is going\", as if the railway or a train were moving; use the -న్నారు form for what the user is doing.",
+    "status": "open"
+  },
+  {
+    "context": "directions_going_under_railway",
+    "source": "Passing under %1$s",
+    "current": "%1$s కింద నుండి వెళుతోంది",
+    "suggested": "%1$s కింద నుండి వెళుతున్నారు",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "The verb says \"it is going\"; the recorded decision is to use the -న్నారు form for what the user is doing.",
+    "status": "open"
+  },
+  {
+    "context": "directions_going_under_railway_generic",
+    "source": "Passing under the railway",
+    "current": "రైల్వే కింద నుండి వెళుతోంది",
+    "suggested": "రైల్వే కింద నుండి వెళుతున్నారు",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "The verb says \"it is going\", as if the railway or a train were moving; use the -న్నారు form for what the user is doing.",
+    "status": "open"
+  },
+  {
+    "context": "stationary_on_way",
+    "source": "Not moving on %1$s",
+    "current": "%1$s పై కదలడం లేదు",
+    "suggested": "మీరు %1$s పై కదలకుండా ఉన్నారు",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "No subject, so it can be heard as the traffic not moving; the comment says it is the user who is standing still.",
+    "status": "open"
+  },
+  {
+    "context": "menu_manage_locale",
+    "source": "Locale",
+    "current": "లొకేల్",
+    "suggested": "భాష మరియు ప్రాంతం",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Transliterates the computing term \"locale\", which the comment says to avoid and most users won't know.",
+    "status": "open"
+  },
+  {
+    "context": "directions_name_is_currently_street_address",
+    "source": "%1$s is currently %2$s. Street address is %3$s.",
+    "current": "%1$s ప్రస్తుతం %2$s. వీధి చిరునామా %3$s.",
+    "suggested": "%1$s ప్రస్తుత దూరం: %2$s. వీధి చిరునామా %3$s.",
+    "severity": "low",
+    "category": "tone",
+    "reason": "Says the place \"is currently 700 metres\", with nothing to say that this is a distance.",
+    "status": "open"
+  },
+  {
+    "context": "directions_name_is_currently",
+    "source": "%1$s is currently %2$s.",
+    "current": "%1$s ప్రస్తుతం %2$s.",
+    "suggested": "%1$s ప్రస్తుత దూరం: %2$s.",
+    "severity": "low",
+    "category": "tone",
+    "reason": "Says the place \"is currently 700 metres\", with nothing to say that this is a distance.",
+    "status": "open"
+  },
+  {
+    "context": "confect_name_to_via",
+    "source": "%1$s to %2$s via %3$s",
+    "current": "%3$s మీదుగా %2$sకు వెళ్ళే %1$s",
+    "suggested": "%3$s ద్వారా %2$sకు వెళ్ళే %1$s",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "మీదుగా literally says \"over the top of\", so with a tunnel it can be heard as going over it; ద్వారా means through or by way of.",
+    "status": "open"
+  },
+  {
+    "context": "confect_name_via",
+    "source": "%1$s via %2$s",
+    "current": "%2$s మీదుగా %1$s",
+    "suggested": "%2$s ద్వారా %1$s",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "మీదుగా literally says \"over the top of\", so with a tunnel it can be heard as going over it; ద్వారా means through or by way of.",
+    "status": "open"
+  },
+  {
+    "context": "confect_name_to_dead_end_via",
+    "source": "%1$s to dead end via %2$s",
+    "current": "%2$s మీదుగా డెడ్ ఎండ్‌కు వెళ్ళే %1$s",
+    "suggested": "%2$s ద్వారా డెడ్ ఎండ్‌కు వెళ్ళే %1$s",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "మీదుగా literally says \"over the top of\", so with a tunnel it can be heard as going over it; ద్వారా means through or by way of.",
+    "status": "open"
+  },
+  {
+    "context": "confect_name_to_locked_gate_via",
+    "source": "%1$s to locked gate via %2$s",
+    "current": "%2$s మీదుగా తాళం వేసిన గేటుకు వెళ్ళే %1$s",
+    "suggested": "%2$s ద్వారా తాళం వేసిన గేటుకు వెళ్ళే %1$s",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "మీదుగా literally says \"over the top of\", so with a tunnel it can be heard as going over it; ద్వారా means through or by way of.",
+    "status": "open"
+  },
+  {
+    "context": "confect_name_to_no_access_gate_via",
+    "source": "%1$s to no-access gate via %2$s",
+    "current": "%2$s మీదుగా ప్రవేశం నిషేధించిన గేటుకు వెళ్ళే %1$s",
+    "suggested": "%2$s ద్వారా ప్రవేశం నిషేధించిన గేటుకు వెళ్ళే %1$s",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "మీదుగా literally says \"over the top of\", so with a tunnel it can be heard as going over it; ద్వారా means through or by way of.",
+    "status": "open"
+  },
+  {
+    "context": "osm_assembly_point",
+    "source": "Assembly Point",
+    "current": "సమావేశ స్థలం",
+    "suggested": "అత్యవసర సమావేశ స్థలం",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Heard as a venue for meetings; nothing says it is the gathering place in an emergency.",
+    "status": "open"
+  },
+  {
+    "context": "osm_fire_flapper",
+    "source": "Fire Flapper",
+    "current": "అగ్నిని ఆర్పే పరికరం",
+    "suggested": "మంటలను ఆర్పే చీపురు",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Says \"device for putting out fire\", which anyone would take as a fire extinguisher, a different feature.",
+    "status": "open"
+  },
+  {
+    "context": "osm_turntable",
+    "source": "Turntable",
+    "current": "టర్న్‌టేబుల్",
+    "suggested": "రైలు ఇంజిన్ టర్న్‌టేబుల్",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "The loanword alone means a record player, which the comment rules out.",
+    "status": "open"
+  },
+  {
+    "context": "osm_signal",
+    "source": "Signal",
+    "current": "సిగ్నల్",
+    "suggested": "రైల్వే సిగ్నల్",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "సిగ్నల్ alone is the everyday word for traffic lights, a different feature that a pedestrian needs to tell apart.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_navigationaid",
+    "source": "Navigation Aid",
+    "current": "నావిగేషన్ సహాయం",
+    "suggested": "విమాన నావిగేషన్ పరికరం",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Says \"navigation help\", which sounds like a feature of the app; it is equipment that guides aircraft.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_surveillance",
+    "source": "Surveillance",
+    "current": "నిఘా",
+    "suggested": "నిఘా కెమెరా",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Only the abstract word \"surveillance\"; the feature is a camera.",
+    "status": "open"
+  },
+  {
+    "context": "osm_fireplace",
+    "source": "Fireplace",
+    "current": "ఫైర్‌ప్లేస్",
+    "suggested": "ఫైర్‌ప్లేస్ దుకాణం",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Heard as a fireplace, but it is a shop that sells them.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_sun_protection",
+    "source": "Sun Protection Shop",
+    "current": "ఎండ నుండి రక్షణ దుకాణం",
+    "suggested": "సన్‌షేడ్‌ల దుకాణం",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Protection from the sun shop\" suggests sun cream, which the comment rules out; it makes awnings and blinds.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_barn",
+    "source": "Barn",
+    "current": "కొట్టం",
+    "suggested": "ధాన్యపు కొట్టు",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "కొట్టం is a shed for cattle or horses (osm_cowshed is పశువుల కొట్టం); this building stores crops.",
+    "status": "open"
+  },
+  {
+    "context": "osm_cabin",
+    "source": "Cabin",
+    "current": "కేబిన్",
+    "suggested": "చెక్క ఇల్లు",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "In Telugu కేబిన్ is a partitioned office room; this is a small wooden house.",
+    "status": "open"
+  },
+  {
+    "context": "osm_hunting_stand",
+    "source": "Hunting Stand",
+    "current": "వేట వేదిక",
+    "suggested": "వేట మంచె",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "వేదిక is a stage or venue, so this sounds like a hunting venue; మంచె is the everyday word for a raised lookout platform.",
+    "status": "open"
+  },
+  {
+    "context": "osm_multi",
+    "source": "Multi-use",
+    "current": "బహుళ వినియోగం",
+    "suggested": "బహుళ క్రీడల ప్రాంగణం",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Only says \"multiple use\", with no hint that it is a sports ground or hall.",
+    "status": "open"
+  },
+  {
+    "context": "osm_apartment",
+    "source": "Apartment",
+    "current": "అపార్ట్‌మెంట్",
+    "suggested": "పర్యాటక అద్దె ఫ్లాట్",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "In Telugu అపార్ట్‌మెంట్ is a whole block of flats, almost the same name as osm_apartments; this is one holiday flat.",
+    "status": "open"
+  },
+  {
+    "context": "osm_paddle_tennis",
+    "source": "Paddle Tennis",
+    "current": "పాడిల్ టెన్నిస్",
+    "suggested": "పాడెల్ కోర్టు",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: the English says paddle tennis, but the comment says most of these are padel courts, as in osm_pitch_padel.",
+    "status": "open"
+  },
+  {
+    "context": "osm_craft",
+    "source": "Craft Shop",
+    "current": "క్రాఫ్ట్ దుకాణం",
+    "suggested": "క్రాఫ్ట్ సామగ్రి దుకాణం",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Heard as a shop for finished handicrafts, which the comment rules out; it sells craft materials.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_bungalow",
+    "source": "Bungalow",
+    "current": "బంగళా",
+    "suggested": "ఒకే అంతస్తు ఇల్లు",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "In Telugu బంగళా is a large mansion, but this is a single-storey house.",
+    "status": "open"
+  },
+  {
+    "context": "osm_houseware",
+    "source": "Houseware Shop",
+    "current": "గృహోపకరణాల దుకాణం",
+    "suggested": "ఇంటి సామాన్ల దుకాణం",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "గృహోపకరణాలు is the usual word for appliances such as fridges, which is osm_appliance; this shop sells utensils and household goods.",
+    "status": "open"
+  },
+  {
+    "context": "osm_kitchen",
+    "source": "Kitchen Shop",
+    "current": "వంటగది వస్తువుల దుకాణం",
+    "suggested": "మాడ్యులర్ కిచెన్ దుకాణం",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Says \"kitchen items shop\", as if for utensils; it plans and sells fitted kitchens, known in India as modular kitchens.",
+    "status": "open"
+  },
+  {
+    "context": "osm_party",
+    "source": "Party Supply Shop",
+    "current": "పార్టీ సామగ్రి దుకాణం",
+    "suggested": "వేడుకల సామగ్రి దుకాణం",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "పార్టీ సామగ్రి can be heard as political party materials, which the comment rules out.",
+    "status": "open"
+  },
+  {
+    "context": "osm_educational_institution",
+    "source": "Educational Institution",
+    "current": "విద్యా సంస్థ",
+    "suggested": "విద్యా సంస్థ కార్యాలయం",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "విద్యా సంస్థ means a school or college itself; the comment says it is the office.",
+    "status": "open"
+  },
+  {
+    "context": "osm_obstacle_course",
+    "source": "Obstacle Course",
+    "current": "అవరోధాల మార్గం",
+    "suggested": "అవరోధాల శిక్షణ మైదానం",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Says \"path with obstacles\", which a blind walker could take as a warning about a path; it is a training or sports course.",
+    "status": "open"
+  },
+  {
+    "context": "osm_vacant",
+    "source": "Vacant Property",
+    "current": "ఖాళీ ఆస్తి",
+    "suggested": "ఖాళీ దుకాణం",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "ఖాళీ ఆస్తి is an unnatural \"empty asset\" and doesn't say that it is a shop; iD has ఖాళీ దుకాణం.",
+    "status": "open"
+  },
+  {
+    "context": "osm_energy",
+    "source": "Energy Company",
+    "current": "ఇంధన సంస్థ",
+    "suggested": "విద్యుత్ ఉత్పత్తి పరికరాల దుకాణం",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: the English says company, but the comment says it is a shop for equipment such as solar panels; the Telugu also sounds like a fuel company.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_bunker_silo",
+    "source": "Bunker Silo",
+    "current": "బంకర్ సైలో",
+    "suggested": "పశువుల మేత నిల్వ స్థలం",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "బంకర్ sounds military, which the comment rules out, and సైలో sounds like a tower; this is an open store for silage.",
+    "status": "open"
+  },
+  {
+    "context": "osm_rigger",
+    "source": "Rigger",
+    "current": "రిగ్గర్",
+    "suggested": "నౌకా తాళ్ల తయారీదారు",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "The bare loanword means nothing to a Telugu listener; this workshop makes ropes and rigging for sailing boats.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_insulation",
+    "source": "Insulation",
+    "current": "ఇన్సులేషన్",
+    "suggested": "ఇన్సులేషన్ సేవలు",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Names the material, which the comment rules out; it is a business that insulates buildings.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_model",
+    "source": "Model Shop",
+    "current": "మోడల్ దుకాణం",
+    "suggested": "స్కేల్ మోడళ్ల దుకాణం",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "మోడల్ దుకాణం is heard as an exemplary shop, like మోడల్ స్కూల్; it sells scale models and kits.",
+    "status": "open"
+  },
+  {
+    "context": "osm_free_flying",
+    "source": "Free Flight",
+    "current": "ఫ్రీ ఫ్లయింగ్ ప్రాంతం",
+    "suggested": "పారాగ్లైడింగ్ స్థలం",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Free flying\" is not understood and ఫ్రీ is heard as \"free of charge\"; osm_pitch_free_flying already has the clear name for the same thing.",
+    "status": "open"
+  },
+  {
+    "context": "osm_roundhouse",
+    "source": "Roundhouse",
+    "current": "రౌండ్‌హౌస్",
+    "suggested": "రైలు ఇంజిన్ల షెడ్",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "The loanword is heard as a round house, which the comment rules out; it is a shed for locomotives.",
+    "status": "open"
+  },
+  {
+    "context": "osm_attraction",
+    "source": "Attraction",
+    "current": "ఆకర్షణ",
+    "suggested": "పర్యాటక ఆకర్షణ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "ఆకర్షణ alone is the abstract \"attraction\" or appeal; it needs the word for tourist.",
+    "status": "open"
+  },
+  {
+    "context": "osm_airfield",
+    "source": "Airfield",
+    "current": "విమానాశ్రయ మైదానం",
+    "suggested": "సైనిక విమాన క్షేత్రం",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Says \"airport ground\", which suggests a passenger airport; this is a military airfield.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_services",
+    "source": "Service Area",
+    "current": "సేవా ప్రాంతం",
+    "suggested": "హైవే విశ్రాంతి కేంద్రం",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "A word-for-word \"service area\" doesn't say that it is a stop beside a motorway with fuel, food and toilets.",
+    "status": "open"
+  },
+  {
+    "context": "osm_sally_port",
+    "source": "Sally Port",
+    "current": "సాలీ పోర్ట్",
+    "suggested": "రెండు తలుపుల భద్రతా ద్వారం",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "The bare loanword is not understood and పోర్ట్ is heard as a harbour; it is a secure entrance to a prison or fortress.",
+    "status": "open"
+  },
+  {
+    "context": "osm_kissing_gate",
+    "source": "Kissing Gate",
+    "current": "కిస్సింగ్ గేట్",
+    "suggested": "ఒక్కొక్కరే వెళ్లే గేటు",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "The transliteration is heard as \"kissing\", which the comment rules out; it is a gate that lets one person through at a time.",
+    "status": "open"
+  },
+  {
+    "context": "osm_hampshire_gate",
+    "source": "Hampshire Gate",
+    "current": "హాంప్‌షైర్ గేట్",
+    "suggested": "తీగ కంచె గేటు",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "The English place name tells a Telugu listener nothing; it is a piece of wire fence used as a gate.",
+    "status": "open"
+  },
+  {
+    "context": "osm_kent_carriage_gap",
+    "source": "Kent Carriage Gap",
+    "current": "కెంట్ క్యారేజ్ గ్యాప్",
+    "suggested": "వాహనాలను ఆపే స్తంభాల వరుస",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "The bare transliteration is not understandable; it is a row of posts that stops cars, an obstacle worth naming clearly.",
+    "status": "open"
+  },
+  {
+    "context": "osm_jersey_barrier",
+    "source": "Jersey Barrier",
+    "current": "జెర్సీ బారియర్",
+    "suggested": "ట్రాఫిక్ అడ్డు గోడ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "జెర్సీ is heard as the garment, which the comment rules out; it is a heavy barrier that separates or blocks traffic.",
+    "status": "open"
+  },
+  {
+    "context": "osm_sump_buster",
+    "source": "Sump Buster",
+    "current": "సంప్ బస్టర్",
+    "suggested": "కార్లను ఆపే రోడ్డు దిమ్మె",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "The bare transliteration is not understandable; it is a block in the road that stops ordinary cars.",
+    "status": "open"
+  },
+  {
+    "context": "osm_training_area",
+    "source": "Training Area",
+    "current": "శిక్షణ ప్రాంతం",
+    "suggested": "సైనిక శిక్షణ ప్రాంతం",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Nothing says it is military, so it is heard as an ordinary training place like osm_training.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_danger_area",
+    "source": "Danger Area",
+    "current": "ప్రమాద ప్రాంతం",
+    "suggested": "సైనిక ప్రమాదకర ప్రాంతం",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "ప్రమాద ప్రాంతం is usually heard as an accident spot; this is an area closed because of military danger.",
+    "status": "open"
+  },
+  {
+    "context": "osm_spikes",
+    "source": "Spikes",
+    "current": "ముళ్ల అవరోధాలు",
+    "suggested": "రోడ్డుపై ఇనుప ముళ్లు",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Thorn barriers\" is heard as a thorn hedge or barbed wire; these are spikes in the road that damage tyres.",
+    "status": "open"
+  },
+  {
+    "context": "osm_neighbourhood",
+    "source": "Neighborhood",
+    "current": "పొరుగు ప్రాంతం",
+    "suggested": "ప్రాంతం",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Means \"the neighbouring area\", not a named part of a town (open question 8 in the guidance).",
+    "status": "open"
+  },
+  {
+    "context": "osm_sport",
+    "source": "Sport",
+    "current": "క్రీడా మైదానం",
+    "suggested": "క్రీడా ప్రాంగణం",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Has the same name as osm_sports_field, \"sports field\", but this is a sports venue that may be a building.",
+    "status": "open"
+  },
+  {
+    "context": "osm_cattle_grid",
+    "source": "Cattle Guard",
+    "current": "పశువుల గ్రిడ్",
+    "suggested": "పశువులను ఆపే గ్రిడ్",
+    "severity": "low",
+    "category": "tone",
+    "reason": "A word-for-word \"cattle's grid\" that doesn't say what it does.",
+    "status": "open"
+  },
+  {
+    "context": "osm_waste_disposal",
+    "source": "Waste Disposal",
+    "current": "వ్యర్థాల పారవేత",
+    "suggested": "చెత్త పారవేసే స్థలం",
+    "severity": "low",
+    "category": "tone",
+    "reason": "A word-for-word abstract \"disposal of wastes\" rather than a place to take rubbish.",
+    "status": "open"
+  },
+  {
+    "context": "osm_copyshop",
+    "source": "Copy Shop",
+    "current": "కాపీ దుకాణం",
+    "suggested": "జిరాక్స్ దుకాణం",
+    "severity": "low",
+    "category": "tone",
+    "reason": "Word for word; the everyday Telugu word for photocopying is జిరాక్స్.",
+    "status": "open"
+  },
+  {
+    "context": "osm_chalet",
+    "source": "Chalet",
+    "current": "చాలెట్",
+    "suggested": "అద్దె కాటేజీ",
+    "severity": "low",
+    "category": "tone",
+    "reason": "The loanword is unknown to most Telugu listeners; it is a holiday cottage for rent.",
+    "status": "open"
+  },
+  {
+    "context": "osm_sailing",
+    "source": "Sailing",
+    "current": "నౌకాయానం",
+    "suggested": "సెయిలింగ్",
+    "severity": "low",
+    "category": "tone",
+    "reason": "నౌకాయానం is travel or shipping by sea, not the sport of sailing.",
+    "status": "open"
+  },
+  {
+    "context": "osm_general",
+    "source": "General Store",
+    "current": "సాధారణ దుకాణం",
+    "suggested": "జనరల్ స్టోర్",
+    "severity": "low",
+    "category": "tone",
+    "reason": "సాధారణ దుకాణం says \"ordinary shop\"; the everyday name is జనరల్ స్టోర్.",
+    "status": "open"
+  },
+  {
+    "context": "osm_charity",
+    "source": "Charity Shop",
+    "current": "దాన దుకాణం",
+    "suggested": "సేవా సంస్థ దుకాణం",
+    "severity": "low",
+    "category": "tone",
+    "reason": "A word-for-word \"donation shop\" that sounds as if goods are given away; it is a shop run by a charity.",
+    "status": "open"
+  },
+  {
+    "context": "osm_electrician",
+    "source": "Electrician",
+    "current": "విద్యుత్ పనివాడు",
+    "suggested": "ఎలక్ట్రీషియన్",
+    "severity": "low",
+    "category": "tone",
+    "reason": "\"Electricity workman\" is masculine and unnatural; everyone says ఎలక్ట్రీషియన్.",
+    "status": "open"
+  },
+  {
+    "context": "osm_locomotive",
+    "source": "Locomotive",
+    "current": "లోకోమోటివ్",
+    "suggested": "రైలు ఇంజిన్",
+    "severity": "low",
+    "category": "tone",
+    "reason": "The everyday word is రైలు ఇంజిన్; లోకోమోటివ్ is technical.",
+    "status": "open"
+  },
+  {
+    "context": "osm_water_point",
+    "source": "Water Point",
+    "current": "నీటి కేంద్రం",
+    "suggested": "నీళ్లు నింపుకునే స్థలం",
+    "severity": "low",
+    "category": "tone",
+    "reason": "A vague \"water centre\" that doesn't say it is a place to fill containers.",
+    "status": "open"
+  }
+]

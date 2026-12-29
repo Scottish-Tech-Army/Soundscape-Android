@@ -1,0 +1,582 @@
+[
+  {
+    "context": "osm_transit",
+    "source": "Transit Route",
+    "current": "Rota de Transporte Público",
+    "suggested": "Linha sobre Trilhos",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Says public transport route, which sounds like a bus route or service; the feature is the tram, light rail or underground track.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_signal",
+    "source": "Signal",
+    "current": "Sinal",
+    "suggested": "Sinal ferroviário",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "In much of Brazil «sinal» alone means a traffic light, so a pedestrian would expect a signalled crossing; this is a railway signal.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_fireplace",
+    "source": "Fireplace",
+    "current": "Lareira",
+    "suggested": "Loja de lareiras",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Names a fireplace itself, but the feature is a shop that sells fireplaces and stoves.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_tinsmith",
+    "source": "Tinsmith Shop",
+    "current": "Oficina de funileiro",
+    "suggested": "Oficina de artigos de lata",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "In Brazil a «funileiro» repairs car bodywork, so this is heard as a car body shop rather than a tinware workshop.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_sun_protection",
+    "source": "Sun Protection Shop",
+    "current": "Loja de proteção solar",
+    "suggested": "Loja de toldos",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Sounds like a shop for sun cream, which the comment rules out; the business makes and fits awnings and blinds.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_craft",
+    "source": "Craft Shop",
+    "current": "Loja de Artesanato",
+    "suggested": "Loja de Materiais para Artesanato",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Means a shop selling finished handmade goods, which the comment rules out, and is the same name as osm_handicraft.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_handicraft",
+    "source": "Handicraft Shop",
+    "current": "Loja de artesanato",
+    "suggested": "Ateliê de artesanato",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Says a shop and shares its name with osm_craft; the feature is a workshop where things are made by hand.",
+    "status": "open"
+  },
+  {
+    "context": "osm_table_soccer",
+    "source": "Table Soccer",
+    "current": "Futebol de Mesa",
+    "suggested": "Pebolim",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "In Brazil «futebol de mesa» is button football, a different game; foosball is «pebolim» (or «totó»).",
+    "status": "changed"
+  },
+  {
+    "context": "osm_coffee",
+    "source": "Coffee Shop",
+    "current": "Cafeteria",
+    "suggested": "Loja de café",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "A «cafeteria» is a place to drink coffee, which the comment rules out; this shop sells coffee to take home.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_motel",
+    "source": "Motel",
+    "current": "Motel",
+    "suggested": "Hotel de estrada",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "In Brazil a «motel» is a short-stay hotel for couples, not roadside lodging for travellers.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_love_hotel",
+    "source": "Love Hotel",
+    "current": "Love hotel",
+    "suggested": "Motel",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "The English term is not widely understood; the everyday Brazilian word is «motel». Apply only together with the osm_motel change, or the two will share a name.",
+    "status": "open"
+  },
+  {
+    "context": "osm_toboggan",
+    "source": "Toboggan",
+    "current": "Tobogã",
+    "suggested": "Pista de trenó",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "In Brazil a «tobogã» is a playground or water slide, not a slope for sledging.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_diving",
+    "source": "Diving",
+    "current": "Mergulho",
+    "suggested": "Saltos ornamentais",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Mergulho» alone is normally understood as scuba diving, which is another string; diving from a board or tower is «saltos ornamentais».",
+    "status": "changed"
+  },
+  {
+    "context": "osm_beauty",
+    "source": "Beauty Shop",
+    "current": "Loja de beleza",
+    "suggested": "Salão de beleza",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Says a beauty shop, heard as a shop selling cosmetics, which the comment rules out; the feature is a salon offering treatments.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_energy",
+    "source": "Energy Company",
+    "current": "Empresa de Energia",
+    "suggested": "Loja de Equipamentos de Energia",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: the English says energy company, heard as the electricity supplier, but the feature is a shop selling equipment such as solar panels.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_rigger",
+    "source": "Rigger",
+    "current": "Especialista em Montagem de Equipamentos",
+    "suggested": "Oficina de Cabos para Veleiros",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Says a specialist in assembling equipment, with nothing about the ropes and rigging of sailing boats.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_gambling",
+    "source": "Gambling Venue",
+    "current": "Local de Jogos",
+    "suggested": "Local de Jogos de Azar",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Says only a place for games and is easily confused with the amusement arcade «Salão de jogos»; nothing says gambling.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_insulation",
+    "source": "Insulation",
+    "current": "Isolamento",
+    "suggested": "Empresa de isolamento térmico",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Isolamento» alone is heard as isolation or quarantine; the feature is a business that insulates buildings.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_sailmaker",
+    "source": "Sailmaker",
+    "current": "Confeccionador de Velas",
+    "suggested": "Fabricante de Velas Náuticas",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Velas» also means candles, so this is heard as a candle maker.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_college",
+    "source": "College",
+    "current": "Faculdade",
+    "suggested": "Escola Técnica",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Faculdade» is university-level education in Brazil, which the comment rules out; OpenStreetMap's editor also uses «Escola técnica».",
+    "status": "changed"
+  },
+  {
+    "context": "osm_chemist",
+    "source": "Chemist Shop",
+    "current": "Drogaria",
+    "suggested": "Loja de Produtos de Higiene",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "In Brazil a «drogaria» is a pharmacy that sells prescription medicines, which the comment rules out.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_hamlet",
+    "source": "Hamlet",
+    "current": "Aldeia",
+    "suggested": "Lugarejo",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "In Brazil «aldeia» is mainly understood as an indigenous village; the everyday word for a tiny settlement is «lugarejo».",
+    "status": "changed"
+  },
+  {
+    "context": "osm_covered_pavilion",
+    "source": "Covered Pavilion",
+    "current": "Pavilhão Coberto",
+    "suggested": "Área Coberta",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Pavilhão» suggests a large hall or exhibition building, not a roof on posts with open sides.",
+    "status": "open"
+  },
+  {
+    "context": "osm_access_point",
+    "source": "Access Point",
+    "current": "Ponto de acesso",
+    "suggested": "Ponto de localização de emergência",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Sounds like an entrance or a Wi-Fi access point; it is a numbered sign for telling emergency services where you are.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_water_tank",
+    "source": "Water Tank",
+    "current": "Reservatório de água",
+    "suggested": "Reservatório de água para incêndio",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Practically the same name as osm_reservoir «Reservatório», an artificial lake, and doesn't say that the tank is for firefighting.",
+    "status": "open"
+  },
+  {
+    "context": "osm_navigationaid",
+    "source": "Navigation Aid",
+    "current": "Auxílio à navegação",
+    "suggested": "Auxílio à navegação aérea",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Without «aérea» it could be taken as an aid for the user or for boats; it is airfield equipment guiding aircraft.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_terminal",
+    "source": "Terminal",
+    "current": "Terminal",
+    "suggested": "Terminal de aeroporto",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Terminal» alone is normally heard as a bus terminal in Brazil; this is an airport building.",
+    "status": "open"
+  },
+  {
+    "context": "osm_shed",
+    "source": "Shed",
+    "current": "Galpão",
+    "suggested": "Pequeno depósito",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "A «galpão» is usually a large industrial or storage building, while this is a small outbuilding.",
+    "status": "open"
+  },
+  {
+    "context": "osm_surveillance",
+    "source": "Surveillance",
+    "current": "Vigilância",
+    "suggested": "Câmera de vigilância",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Vigilância» alone suggests security guards or an abstract activity; the feature is a camera.",
+    "status": "open"
+  },
+  {
+    "context": "osm_gallows",
+    "source": "Gallows",
+    "current": "Patíbulo",
+    "suggested": "Forca",
+    "severity": "low",
+    "category": "tone",
+    "reason": "«Patíbulo» is a rare literary word for any execution scaffold; the plain word for gallows is «forca».",
+    "status": "open"
+  },
+  {
+    "context": "osm_retail",
+    "source": "Retail Shop",
+    "current": "Loja de varejo",
+    "suggested": "Prédio de lojas",
+    "severity": "low",
+    "category": "tone",
+    "reason": "«Loja de varejo» is a copy of the English and names one shop; the feature is a building containing shops.",
+    "status": "open"
+  },
+  {
+    "context": "osm_multi",
+    "source": "Multi-use",
+    "current": "Uso múltiplo",
+    "suggested": "Espaço poliesportivo",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Uso múltiplo» heard alone doesn't say that this is a place for sport.",
+    "status": "open"
+  },
+  {
+    "context": "osm_apartment",
+    "source": "Apartment",
+    "current": "Apartamento",
+    "suggested": "Apartamento de temporada",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Differs from osm_apartments «Apartamentos» only by a final s, and doesn't say that it is a holiday rental.",
+    "status": "open"
+  },
+  {
+    "context": "osm_sailing",
+    "source": "Sailing",
+    "current": "Vela",
+    "suggested": "Iatismo",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Heard alone, «Vela» is easily taken as a candle.",
+    "status": "open"
+  },
+  {
+    "context": "osm_bowls",
+    "source": "Bowls",
+    "current": "Bowls",
+    "suggested": "Bocha na grama",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "The English word is unknown in Brazil and is heard as food bowls; osm_pitch_bowls already uses «Bocha na Grama».",
+    "status": "open"
+  },
+  {
+    "context": "osm_educational_institution",
+    "source": "Educational Institution",
+    "current": "Instituição de ensino",
+    "suggested": "Escritório de instituição de ensino",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: heard as a school or college itself, which the comment rules out; the feature is the organisation's office.",
+    "status": "open"
+  },
+  {
+    "context": "osm_range",
+    "source": "Firing Range",
+    "current": "Campo de tiro",
+    "suggested": "Campo de tiro militar",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Same name as osm_shooting, a sports shooting range; this one is military.",
+    "status": "open"
+  },
+  {
+    "context": "osm_climbing_adventure",
+    "source": "Climbing Adventure",
+    "current": "Parque de escalada",
+    "suggested": "Parque de arvorismo",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Suggests climbing walls; rope walks between trees or poles are called «arvorismo» in Brazil.",
+    "status": "open"
+  },
+  {
+    "context": "osm_music",
+    "source": "Music Shop",
+    "current": "Loja de música",
+    "suggested": "Loja de discos",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "In Brazil «loja de música» commonly means an instrument shop, which is another string; this one sells records and CDs.",
+    "status": "open"
+  },
+  {
+    "context": "osm_games",
+    "source": "Games Shop",
+    "current": "Loja de jogos",
+    "suggested": "Loja de jogos de tabuleiro",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Loja de jogos» is commonly understood as a video game shop, which is another string; this one sells board and card games.",
+    "status": "open"
+  },
+  {
+    "context": "osm_second_hand",
+    "source": "Second Hand Shop",
+    "current": "Brechó",
+    "suggested": "Loja de Usados",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "A «brechó» mainly sells used clothes, while this shop sells used goods of any kind.",
+    "status": "open"
+  },
+  {
+    "context": "osm_roofer",
+    "source": "Roofer",
+    "current": "Profissional de Telhados",
+    "suggested": "Telhadista",
+    "severity": "low",
+    "category": "tone",
+    "reason": "«Profissional de Telhados» is an unnatural paraphrase; the trade is called «telhadista».",
+    "status": "open"
+  },
+  {
+    "context": "osm_art",
+    "source": "Art Shop",
+    "current": "Loja de arte e materiais artísticos",
+    "suggested": "Loja de obras de arte",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Adds art materials, which this shop does not sell; it sells works of art.",
+    "status": "open"
+  },
+  {
+    "context": "osm_bed",
+    "source": "Bed Shop",
+    "current": "Loja de camas e móveis para quarto",
+    "suggested": "Loja de camas e colchões",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Says bedroom furniture and leaves out mattresses; the shop sells beds and mattresses.",
+    "status": "open"
+  },
+  {
+    "context": "osm_food",
+    "source": "Food Outlet",
+    "current": "Estabelecimento Alimentício",
+    "suggested": "Loja de Alimentos",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "A stilted term that also covers restaurants, which the comment rules out; this is a shop selling food.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_works",
+    "source": "Industrial Works",
+    "current": "Complexo Industrial",
+    "suggested": "Fábrica",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Means a whole industrial complex and is close to osm_industrial «Área industrial»; the feature is a factory.",
+    "status": "open"
+  },
+  {
+    "context": "osm_airfield",
+    "source": "Airfield",
+    "current": "Aeródromo",
+    "suggested": "Aeródromo Militar",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Same name as osm_aerodrome, a civil airfield; this one is military.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_beacon",
+    "source": "Beacon",
+    "current": "Baliza",
+    "suggested": "Baliza Náutica",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Heard alone, «baliza» usually suggests parallel parking or a goal in Brazil; this one guides ships.",
+    "status": "open"
+  },
+  {
+    "context": "osm_wreck",
+    "source": "Wreck",
+    "current": "Destroços",
+    "suggested": "Naufrágio",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Destroços» means wreckage or rubble of any kind and is close to osm_debris; the feature is a shipwreck.",
+    "status": "open"
+  },
+  {
+    "context": "osm_services",
+    "source": "Service Area",
+    "current": "Área de Serviço",
+    "suggested": "Parada de Estrada",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "In Brazil «área de serviço» is the laundry area of a home; this is a motorway stop with fuel, food and toilets.",
+    "status": "open"
+  },
+  {
+    "context": "osm_bus_station",
+    "source": "Bus Station",
+    "current": "Rodoviária",
+    "suggested": "Terminal de Ônibus",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "A «rodoviária» is for intercity coaches only, while this feature also covers local bus terminals.",
+    "status": "open"
+  },
+  {
+    "context": "osm_swing_gate",
+    "source": "Swing Gate",
+    "current": "Portão de Abrir",
+    "suggested": "Cancela Giratória",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Portão de Abrir» describes an ordinary hinged gate; this is a bar that turns sideways, as in OpenStreetMap's «Cancela giratória».",
+    "status": "open"
+  },
+  {
+    "context": "osm_horse_stile",
+    "source": "Horse Stile",
+    "current": "Passagem para Cavalos",
+    "suggested": "Passagem com Barreira Baixa para Cavalos",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Sounds like a horse crossing, which the comment rules out, and doesn't warn of the low barrier to step over.",
+    "status": "open"
+  },
+  {
+    "context": "osm_hampshire_gate",
+    "source": "Hampshire Gate",
+    "current": "Portão estilo Hampshire",
+    "suggested": "Portão de arame",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Estilo Hampshire» means nothing to a Brazilian listener; it is a wire gate, as OpenStreetMap's editor says.",
+    "status": "open"
+  },
+  {
+    "context": "osm_training_area",
+    "source": "Training Area",
+    "current": "Área de Treinamento",
+    "suggested": "Área de Treinamento Militar",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Heard as a place for sports training or courses; the feature is military.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_danger_area",
+    "source": "Danger Area",
+    "current": "Área perigosa",
+    "suggested": "Área de perigo militar",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "In Brazil «área perigosa» suggests a high-crime area; this is closed because of military danger.",
+    "status": "open"
+  },
+  {
+    "context": "osm_shelter",
+    "source": "Shelter",
+    "current": "Abrigo",
+    "suggested": "Abrigo contra Chuva",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Abrigo» alone commonly means a home for homeless people or animals, which the comment rules out.",
+    "status": "open"
+  },
+  {
+    "context": "osm_town",
+    "source": "Town",
+    "current": "Vila",
+    "suggested": "Cidade Pequena",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "In Brazil a «vila» is a small settlement or a neighbourhood; a town is called a «cidade».",
+    "status": "open"
+  }
+]

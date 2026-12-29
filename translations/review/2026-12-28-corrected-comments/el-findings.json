@@ -1,0 +1,562 @@
+[
+  {
+    "context": "stationary_on_way",
+    "source": "Not moving on %1$s",
+    "current": "Χωρίς κίνηση στην %1$s",
+    "suggested": "Στέκεστε στην %1$s",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Χωρίς κίνηση» is the everyday phrase for \"no traffic\", so it describes the road, not the user standing still.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_signal",
+    "source": "Signal",
+    "current": "Σηματοδότης",
+    "suggested": "Σιδηροδρομικός σηματοδότης",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Σηματοδότης» alone is a road traffic light; this is a railway signal.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_navigationaid",
+    "source": "Navigation Aid",
+    "current": "Βοήθημα ναυσιπλοΐας",
+    "suggested": "Βοήθημα αεροναυτιλίας",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Ναυσιπλοΐας» is navigation of ships; this guides aircraft.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_covered_pavilion",
+    "source": "Covered Pavilion",
+    "current": "Σκεπαστό περίπτερο",
+    "suggested": "Σκεπαστός χώρος",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Περίπτερο» is heard as a street kiosk that sells things; this is only a roof on posts.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_access_point",
+    "source": "Access Point",
+    "current": "Σημείο πρόσβασης",
+    "suggested": "Σημείο αναφοράς έκτακτης ανάγκης",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Σημείο πρόσβασης» is heard as an entry point or a Wi-Fi access point, which the comment rules out; nothing says it is for emergencies.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_fireplace",
+    "source": "Fireplace",
+    "current": "Τζάκι",
+    "suggested": "Κατάστημα τζακιών",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Says \"fireplace\", the object, but this is a shop that sells fireplaces.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_sun_protection",
+    "source": "Sun Protection Shop",
+    "current": "Κατάστημα αντηλιακών",
+    "suggested": "Κατάστημα τεντών",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Αντηλιακών» means sun creams, which the comment rules out; this business fits awnings and blinds.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_coffee",
+    "source": "Coffee Shop",
+    "current": "Καφετέρια",
+    "suggested": "Καφεκοπτείο",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Καφετέρια» is a place to sit and drink coffee; this shop sells coffee to take home.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_games",
+    "source": "Games Shop",
+    "current": "Κατάστημα επιτραπέζιων και βιντεοπαιχνιδιών",
+    "suggested": "Κατάστημα επιτραπέζιων παιχνιδιών",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Adds video games, which the comment rules out and which have their own name.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_rigger",
+    "source": "Rigger",
+    "current": "Τεχνικός ανάρτησης εξοπλισμού",
+    "suggested": "Τεχνίτης ξαρτιών ιστιοφόρων",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Means a technician who hangs equipment; this workshop makes and fits the rigging of sailing boats.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_airfield",
+    "source": "Airfield",
+    "current": "Μικρό αεροδρόμιο",
+    "suggested": "Στρατιωτικό αεροδρόμιο",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Says \"small airport\", but this is a military airfield.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_chemist",
+    "source": "Chemist Shop",
+    "current": "Φαρμακείο",
+    "suggested": "Κατάστημα ειδών περιποίησης και καθαριότητας",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Φαρμακείο» is a pharmacy, and this shop sells no prescription medicines.",
+    "status": "changed"
+  },
+  {
+    "context": "confect_name_to_via",
+    "source": "%1$s to %2$s via %3$s",
+    "current": "%1$s προς %2$s μέσω %3$s",
+    "suggested": "%1$s με %3$s προς %2$s",
+    "severity": "medium",
+    "category": "gender",
+    "reason": "«Μέσω» needs the genitive but the word is filled in unchanged («μέσω Σκαλιά»); «με» fits the unchanged form.",
+    "status": "open"
+  },
+  {
+    "context": "confect_name_via",
+    "source": "%1$s via %2$s",
+    "current": "%1$s μέσω %2$s",
+    "suggested": "%1$s με %2$s",
+    "severity": "medium",
+    "category": "gender",
+    "reason": "«Μέσω» needs the genitive but the word is filled in unchanged («μέσω Σκαλιά»); «με» fits the unchanged form.",
+    "status": "open"
+  },
+  {
+    "context": "confect_name_to_dead_end_via",
+    "source": "%1$s to dead end via %2$s",
+    "current": "%1$s προς αδιέξοδο μέσω %2$s",
+    "suggested": "%1$s με %2$s προς αδιέξοδο",
+    "severity": "medium",
+    "category": "gender",
+    "reason": "«Μέσω» needs the genitive but the word is filled in unchanged («μέσω Γέφυρα»); «με» fits the unchanged form.",
+    "status": "open"
+  },
+  {
+    "context": "confect_name_to_locked_gate_via",
+    "source": "%1$s to locked gate via %2$s",
+    "current": "%1$s προς κλειδωμένη πύλη μέσω %2$s",
+    "suggested": "%1$s με %2$s προς κλειδωμένη πύλη",
+    "severity": "medium",
+    "category": "gender",
+    "reason": "«Μέσω» needs the genitive but the word is filled in unchanged («μέσω Γέφυρα»); «με» fits the unchanged form.",
+    "status": "open"
+  },
+  {
+    "context": "confect_name_to_no_access_gate_via",
+    "source": "%1$s to no-access gate via %2$s",
+    "current": "%1$s προς πύλη με απαγόρευση εισόδου μέσω %2$s",
+    "suggested": "%1$s με %2$s προς πύλη με απαγόρευση εισόδου",
+    "severity": "medium",
+    "category": "gender",
+    "reason": "«Μέσω» needs the genitive but the word is filled in unchanged («μέσω Γέφυρα»); «με» fits the unchanged form.",
+    "status": "open"
+  },
+  {
+    "context": "osm_transit",
+    "source": "Transit Route",
+    "current": "Διαδρομή συγκοινωνίας",
+    "suggested": "Γραμμή ελαφρού σιδηροδρόμου",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Sounds like a public transport service or itinerary; this is the light rail track itself.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_cattle_grid",
+    "source": "Cattle Guard",
+    "current": "Πλέγμα για αγελάδες",
+    "suggested": "Σχάρα παρεμπόδισης ζώων",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Mesh for cows\" sounds like a fence, not a grid of bars in the ground that is uneven to walk on.",
+    "status": "open"
+  },
+  {
+    "context": "osm_terminal",
+    "source": "Terminal",
+    "current": "Τερματικός σταθμός",
+    "suggested": "Τερματικός σταθμός αεροδρομίου",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Alone it is heard as the last station of a train or bus line; this is an airport terminal.",
+    "status": "open"
+  },
+  {
+    "context": "osm_beverages",
+    "source": "Beverages Shop",
+    "current": "Κατάστημα ποτών",
+    "suggested": "Κατάστημα αναψυκτικών και ποτών",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Κατάστημα ποτών» is heard as a liquor shop, so it can't be told apart from osm_alcohol.",
+    "status": "open"
+  },
+  {
+    "context": "osm_handicraft",
+    "source": "Handicraft Shop",
+    "current": "Κατάστημα χειροτεχνίας",
+    "suggested": "Εργαστήριο χειροτεχνίας",
+    "severity": "medium",
+    "category": "terminology",
+    "reason": "Same name as osm_craft, and this is a workshop where things are made, not a shop.",
+    "status": "open"
+  },
+  {
+    "context": "osm_craft",
+    "source": "Craft Shop",
+    "current": "Κατάστημα χειροτεχνίας",
+    "suggested": "Κατάστημα υλικών χειροτεχνίας",
+    "severity": "medium",
+    "category": "terminology",
+    "reason": "Same name as osm_handicraft, and it sounds like a shop for finished handmade things; it sells materials.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_laundry",
+    "source": "Laundry",
+    "current": "Πλυντήριο ρούχων",
+    "suggested": "Κατάστημα πλύσης ρούχων",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Πλυντήριο ρούχων» is the everyday name of a washing machine, not of a laundry business.",
+    "status": "open"
+  },
+  {
+    "context": "osm_chalet",
+    "source": "Chalet",
+    "current": "Σαλέ",
+    "suggested": "Εξοχικό σπίτι",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Σαλέ» is an alpine or ski lodge; this is any holiday cottage for rent.",
+    "status": "open"
+  },
+  {
+    "context": "osm_apartments",
+    "source": "Apartments",
+    "current": "Διαμερίσματα",
+    "suggested": "Πολυκατοικία",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Διαμερίσματα» sounds like flats to rent and is close to osm_apartment; the everyday word for a block of flats is «πολυκατοικία».",
+    "status": "open"
+  },
+  {
+    "context": "osm_scuba_diving",
+    "source": "Scuba Diving",
+    "current": "Κατάδυση",
+    "suggested": "Αυτόνομη κατάδυση",
+    "severity": "medium",
+    "category": "terminology",
+    "reason": "Only singular against plural separates it from osm_diving («Καταδύσεις»), which is a different sport.",
+    "status": "open"
+  },
+  {
+    "context": "osm_diving",
+    "source": "Diving",
+    "current": "Καταδύσεις",
+    "suggested": "Καταδύσεις από βατήρα",
+    "severity": "medium",
+    "category": "terminology",
+    "reason": "«Καταδύσεις» alone is usually heard as scuba diving; this is diving from a board or tower.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_clinic",
+    "source": "Clinic",
+    "current": "Κλινική",
+    "suggested": "Πολυϊατρείο",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "In Greece «κλινική» is usually a private hospital where patients stay; this is a medical centre without overnight stays.",
+    "status": "open"
+  },
+  {
+    "context": "osm_bunker",
+    "source": "Bunker",
+    "current": "Καταφύγιο",
+    "suggested": "Στρατιωτικό καταφύγιο",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Καταφύγιο» alone is also a mountain hut or an animal shelter; this one is military.",
+    "status": "open"
+  },
+  {
+    "context": "osm_repair",
+    "source": "Repair Shop",
+    "current": "Συνεργείο επισκευών",
+    "suggested": "Κατάστημα επισκευών",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Συνεργείο» is heard as a vehicle garage; this shop repairs electronics and household goods.",
+    "status": "open"
+  },
+  {
+    "context": "osm_music",
+    "source": "Music Shop",
+    "current": "Μουσικό κατάστημα",
+    "suggested": "Δισκοπωλείο",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Μουσικό κατάστημα» is easily heard as an instrument shop; this one sells records and CDs.",
+    "status": "open"
+  },
+  {
+    "context": "osm_energy",
+    "source": "Energy Company",
+    "current": "Εταιρεία ενέργειας",
+    "suggested": "Κατάστημα ενεργειακών συστημάτων",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: the English \"Energy Company\" sounds like an electricity supplier, but the comment describes a shop selling equipment such as solar panels.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_doityourself",
+    "source": "DIY Shop",
+    "current": "Κατάστημα ειδών για το σπίτι (DIY)",
+    "suggested": "Κατάστημα υλικών για μαστορέματα",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Shop of things for the home\" is heard as a houseware shop (osm_houseware), and the English «DIY» doesn't help a listener.",
+    "status": "open"
+  },
+  {
+    "context": "osm_bunker_silo",
+    "source": "Bunker Silo",
+    "current": "Σιλό αποθήκευσης (bunker)",
+    "suggested": "Οριζόντιο σιλό ζωοτροφών",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "The English «bunker» in brackets is read aloud and suggests a military bunker, which the comment rules out.",
+    "status": "open"
+  },
+  {
+    "context": "osm_forestry",
+    "source": "Forestry",
+    "current": "Δασοπονία",
+    "suggested": "Δασαρχείο",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Δασοπονία» is forestry as a science or activity; this is a forestry office.",
+    "status": "open"
+  },
+  {
+    "context": "osm_insulation",
+    "source": "Insulation",
+    "current": "Μόνωση",
+    "suggested": "Εταιρεία μονώσεων",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Names the insulation itself; this is a business that insulates buildings.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_dock",
+    "source": "Dock",
+    "current": "Δεξαμενή",
+    "suggested": "Δεξαμενή πλοίων",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Δεξαμενή» alone is heard as a storage tank; this is a dock for ships.",
+    "status": "open"
+  },
+  {
+    "context": "osm_swing_gate",
+    "source": "Swing Gate",
+    "current": "Ανοιγόμενη πύλη",
+    "suggested": "Περιστρεφόμενη μπάρα",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Opening gate\" describes any gate; this is a bar or pole that turns sideways.",
+    "status": "open"
+  },
+  {
+    "context": "osm_horse_stile",
+    "source": "Horse Stile",
+    "current": "Σκάλα σε φράχτη για άλογα",
+    "suggested": "Χαμηλό εμπόδιο που περνούν τα άλογα",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Ladder in a fence for horses\" is misleading; it is a low barrier that horses and walkers step over.",
+    "status": "open"
+  },
+  {
+    "context": "osm_hampshire_gate",
+    "source": "Hampshire Gate",
+    "current": "Πύλη τύπου Hampshire",
+    "suggested": "Πρόχειρη συρμάτινη πύλη",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Hampshire-type gate\" means nothing to a Greek listener; it is an opening piece of wire fence.",
+    "status": "open"
+  },
+  {
+    "context": "osm_training_area",
+    "source": "Training Area",
+    "current": "Περιοχή εκπαίδευσης",
+    "suggested": "Πεδίο στρατιωτικών ασκήσεων",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Education area\" doesn't say that it is military and sounds like a place for courses.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_watering_place",
+    "source": "Watering Place",
+    "current": "Σημείο ποτίσματος",
+    "suggested": "Ποτίστρα ζώων",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Σημείο ποτίσματος» can be heard as a place for watering plants; animals drink here.",
+    "status": "open"
+  },
+  {
+    "context": "osm_pavillion",
+    "source": "Pavilion",
+    "current": "Κιόσκι",
+    "suggested": "Αποδυτήρια γηπέδου",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Κιόσκι» is a gazebo or kiosk; this is a sports ground building with changing rooms (rarely if ever heard).",
+    "status": "open"
+  },
+  {
+    "context": "menu_manage_locale",
+    "source": "Locale",
+    "current": "Τοπικές ρυθμίσεις",
+    "suggested": "Γλώσσα και περιοχή",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "«Τοπικές ρυθμίσεις» is the computing term for \"locale\", which the comment asks to avoid.",
+    "status": "open"
+  },
+  {
+    "context": "osm_ferry",
+    "source": "Ferry Route",
+    "current": "Δρομολόγιο πορθμείου",
+    "suggested": "Γραμμή φέρι",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "«Δρομολόγιο πορθμείου» is an official phrase that suggests a timetable; the terminals already say «φέρι».",
+    "status": "open"
+  },
+  {
+    "context": "osm_information_point",
+    "source": "Information Point",
+    "current": "Πληροφοριακό σημείο",
+    "suggested": "Σημείο πληροφοριών",
+    "severity": "low",
+    "category": "tone",
+    "reason": "Word-for-word copy of the English; Greek says «σημείο πληροφοριών».",
+    "status": "open"
+  },
+  {
+    "context": "osm_houseboat",
+    "source": "Houseboat",
+    "current": "Σπίτι-σκάφος",
+    "suggested": "Πλωτό σπίτι",
+    "severity": "low",
+    "category": "tone",
+    "reason": "«Σπίτι-σκάφος» is a word-for-word copy of the English.",
+    "status": "open"
+  },
+  {
+    "context": "osm_biergarten",
+    "source": "Beer Garden",
+    "current": "Κήπος μπύρας",
+    "suggested": "Μπιραρία με κήπο",
+    "severity": "low",
+    "category": "tone",
+    "reason": "\"Garden of beer\" is a word-for-word copy of the English.",
+    "status": "open"
+  },
+  {
+    "context": "osm_crypt",
+    "source": "Crypt",
+    "current": "Κρύπτη (υπόγειος τάφος)",
+    "suggested": "Υπόγεια κρύπτη",
+    "severity": "low",
+    "category": "formatting",
+    "reason": "The explanation in brackets is read aloud as part of the name.",
+    "status": "open"
+  },
+  {
+    "context": "osm_horseshoes",
+    "source": "Horseshoes",
+    "current": "Παιχνίδι ρίψης πετάλων (horseshoes)",
+    "suggested": "Παιχνίδι ρίψης πετάλων",
+    "severity": "low",
+    "category": "formatting",
+    "reason": "The English word in brackets is read aloud and adds nothing.",
+    "status": "open"
+  },
+  {
+    "context": "osm_coworking_space",
+    "source": "Coworking Space",
+    "current": "Συνεργατικός χώρος (coworking)",
+    "suggested": "Συνεργατικός χώρος εργασίας",
+    "severity": "low",
+    "category": "formatting",
+    "reason": "The English word in brackets is read aloud; adding «εργασίας» makes the meaning clear without it.",
+    "status": "open"
+  },
+  {
+    "context": "osm_indoor_play",
+    "source": "Indoor Playground",
+    "current": "Εσωτερικός παιδότοπος",
+    "suggested": "Κλειστός παιδότοπος",
+    "severity": "low",
+    "category": "tone",
+    "reason": "«Εσωτερικός» copies \"indoor\"; Greek says «κλειστός» for an indoor venue.",
+    "status": "open"
+  },
+  {
+    "context": "osm_kitchen",
+    "source": "Kitchen Shop",
+    "current": "Κατάστημα κουζίνας",
+    "suggested": "Κατάστημα επίπλων κουζίνας",
+    "severity": "low",
+    "category": "meaning",
+    "reason": "\"Shop of kitchen\" is unnatural and doesn't say that it sells fitted kitchens.",
+    "status": "open"
+  },
+  {
+    "context": "osm_climbing_adventure",
+    "source": "Climbing Adventure",
+    "current": "Πάρκο αναρρίχησης",
+    "suggested": "Πάρκο περιπέτειας",
+    "severity": "low",
+    "category": "meaning",
+    "reason": "\"Climbing park\" sounds like rock climbing; an adventure park with rope walks is a «πάρκο περιπέτειας».",
+    "status": "open"
+  },
+  {
+    "context": "osm_crematorium",
+    "source": "Crematorium",
+    "current": "Κρεματόριο",
+    "suggested": "Αποτεφρωτήριο",
+    "severity": "low",
+    "category": "tone",
+    "reason": "«Κρεματόριο» strongly recalls the Nazi camps; the current word for the facility is «αποτεφρωτήριο».",
+    "status": "open"
+  }
+]

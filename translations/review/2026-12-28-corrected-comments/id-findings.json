@@ -1,0 +1,382 @@
+[
+  {
+    "context": "osm_access_point",
+    "source": "Access Point",
+    "current": "Titik Akses",
+    "suggested": "Titik Akses Darurat",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "\"Titik Akses\" is the usual term for a Wi-Fi access point, which the comment rules out; this is an emergency location sign.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_sun_protection",
+    "source": "Sun Protection Shop",
+    "current": "Toko Pelindung Matahari",
+    "suggested": "Toko Awning dan Kerai",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "\"Pelindung matahari\" is commonly understood as sunscreen, which the comment rules out; the business fits awnings and blinds.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_diving",
+    "source": "Diving",
+    "current": "Menyelam",
+    "suggested": "Loncat Indah",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "\"Menyelam\" is underwater diving; diving into water from a board is \"loncat indah\".",
+    "status": "changed"
+  },
+  {
+    "context": "osm_craft",
+    "source": "Craft Shop",
+    "current": "Toko Kerajinan",
+    "suggested": "Toko Bahan Kerajinan",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "\"Toko Kerajinan\" sells finished handicrafts, which the comment rules out; this shop sells the materials.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_coffee",
+    "source": "Coffee Shop",
+    "current": "Kedai Kopi",
+    "suggested": "Toko Biji Kopi",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "\"Kedai Kopi\" is a place to sit and drink coffee; this shop sells coffee to take home.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_beauty",
+    "source": "Beauty Shop",
+    "current": "Toko Kecantikan",
+    "suggested": "Salon Kecantikan",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "\"Toko Kecantikan\" is a shop that sells beauty products, which the comment rules out; this is a salon that gives treatments.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_chemist",
+    "source": "Chemist Shop",
+    "current": "Toko Obat",
+    "suggested": "Toko Perawatan Diri",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "\"Toko Obat\" is a shop that sells medicines; this one sells toiletries, cosmetics and cleaning products.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_rc_car",
+    "source": "Remote-Control Car",
+    "current": "Mobil Kendali Jarak Jauh",
+    "suggested": "Sirkuit Mobil Remote Control",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "The current text names the model car itself, but the feature is the track.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_insulation",
+    "source": "Insulation",
+    "current": "Insulasi",
+    "suggested": "Kontraktor Insulasi",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "\"Insulasi\" alone is the material, which the comment rules out; this is a business that insulates buildings.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_sally_port",
+    "source": "Sally Port",
+    "current": "Pintu Keluar Benteng",
+    "suggested": "Gerbang Keamanan",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "The current text says \"fortress exit\", but this is a secure, controlled entrance, often to a prison.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_covered_pavilion",
+    "source": "Covered Pavilion",
+    "current": "Paviliun Beratap",
+    "suggested": "Kanopi",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Paviliun\" is usually an annexe or a separate hospital or house building, not an open roof on posts.",
+    "status": "open"
+  },
+  {
+    "context": "osm_transit",
+    "source": "Transit Route",
+    "current": "Rute Transit",
+    "suggested": "Jalur LRT",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Rute Transit\" sounds like a transit service or itinerary; the feature is the light rail track itself.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_turntable",
+    "source": "Turntable",
+    "current": "Meja Putar",
+    "suggested": "Meja Putar Lokomotif",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Meja Putar\" alone is heard as a revolving table or a record turntable; it needs the locomotive.",
+    "status": "open"
+  },
+  {
+    "context": "osm_signal",
+    "source": "Signal",
+    "current": "Sinyal",
+    "suggested": "Sinyal Kereta Api",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Sinyal\" alone is heard as phone signal; this is a railway signal.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_terminal",
+    "source": "Terminal",
+    "current": "Terminal",
+    "suggested": "Terminal Bandara",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Terminal\" alone normally means a bus terminal in Indonesia; this is an airport terminal building.",
+    "status": "open"
+  },
+  {
+    "context": "osm_surveillance",
+    "source": "Surveillance",
+    "current": "Pengawasan",
+    "suggested": "Kamera CCTV",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Pengawasan\" is the abstract \"supervision\"; the feature is a surveillance camera.",
+    "status": "open"
+  },
+  {
+    "context": "osm_fireplace",
+    "source": "Fireplace",
+    "current": "Perapian",
+    "suggested": "Toko Perapian",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: The English and the translation name a fireplace, but the feature is a shop that sells them.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_multi",
+    "source": "Multi-use",
+    "current": "Multiguna",
+    "suggested": "Arena Olahraga Serbaguna",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Multiguna\" alone is a bare adjective with nothing to say it is a sports venue.",
+    "status": "open"
+  },
+  {
+    "context": "osm_window_blind",
+    "source": "Window Blind Shop",
+    "current": "Toko Tirai Jendela",
+    "suggested": "Toko Kerai",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Tirai jendela\" is heard as window curtains, so it is confused with the curtain shop \"Toko Gorden\"; blinds are \"kerai\".",
+    "status": "open"
+  },
+  {
+    "context": "osm_paddle_tennis",
+    "source": "Paddle Tennis",
+    "current": "Tenis Paddle",
+    "suggested": "Padel",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: The comment says these are padel courts, but the English and the translation name a different game.",
+    "status": "open"
+  },
+  {
+    "context": "osm_kitchen",
+    "source": "Kitchen Shop",
+    "current": "Toko Dapur",
+    "suggested": "Toko Kitchen Set",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Toko Dapur\" suggests kitchenware; the everyday Indonesian term for fitted kitchens is \"kitchen set\".",
+    "status": "open"
+  },
+  {
+    "context": "osm_doityourself",
+    "source": "DIY Shop",
+    "current": "Toko DIY",
+    "suggested": "Toko Alat Pertukangan",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"DIY\" is widely known in Indonesia as the abbreviation of the Yogyakarta Special Region, so it is unclear when heard.",
+    "status": "open"
+  },
+  {
+    "context": "osm_energy",
+    "source": "Energy Company",
+    "current": "Perusahaan Energi",
+    "suggested": "Toko Peralatan Energi",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: The text says an energy company, but the feature is a shop selling equipment such as solar panels.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_rigger",
+    "source": "Rigger",
+    "current": "Teknisi Rigging",
+    "suggested": "Bengkel Tali Kapal Layar",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Teknisi Rigging\" is heard as a crane or stage rigger; this workshop makes sailing boat rigging.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_forestry",
+    "source": "Forestry",
+    "current": "Kehutanan",
+    "suggested": "Kantor Kehutanan",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Kehutanan\" alone is the field of forestry; the feature is an office.",
+    "status": "open"
+  },
+  {
+    "context": "osm_sailmaker",
+    "source": "Sailmaker",
+    "current": "Pembuat Layar",
+    "suggested": "Pembuat Layar Kapal",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Layar\" alone is just as likely to be heard as a screen, so it needs the word for boat.",
+    "status": "open"
+  },
+  {
+    "context": "osm_free_flying",
+    "source": "Free Flight",
+    "current": "Terbang Bebas",
+    "suggested": "Lokasi Paralayang",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Terbang Bebas\" (\"flying freely\") doesn't tell a listener that this is a paragliding site; osm_pitch_free_flying already uses the suggested name for the same sport.",
+    "status": "open"
+  },
+  {
+    "context": "osm_food",
+    "source": "Food Outlet",
+    "current": "Gerai Makanan",
+    "suggested": "Toko Makanan",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Gerai Makanan\" is heard as a stall or outlet serving meals; this is a shop that sells food, not a restaurant.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_airfield",
+    "source": "Airfield",
+    "current": "Lapangan Terbang",
+    "suggested": "Lapangan Terbang Militer",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "This is a military airfield but has the same name as the civilian osm_aerodrome.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_range",
+    "source": "Firing Range",
+    "current": "Lapangan Tembak",
+    "suggested": "Lapangan Tembak Militer",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "This is a military firing range but has the same name as the sport shooting range osm_pitch_shooting.",
+    "status": "open"
+  },
+  {
+    "context": "osm_training_area",
+    "source": "Training Area",
+    "current": "Area Latihan",
+    "suggested": "Area Latihan Militer",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Area Latihan\" alone is heard as a sports or exercise area; this one is military.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_water_point",
+    "source": "Water Point",
+    "current": "Titik Air",
+    "suggested": "Tempat Pengisian Air",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Titik air\" is also the ordinary phrase for a drop of water, and doesn't say that containers are filled here.",
+    "status": "open"
+  },
+  {
+    "context": "osm_horse_stile",
+    "source": "Horse Stile",
+    "current": "Tangga Pagar Kuda",
+    "suggested": "Palang Rendah Jalur Kuda",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Tangga\" promises steps or a ladder, but this is a low barrier to step over.",
+    "status": "open"
+  },
+  {
+    "context": "osm_kent_carriage_gap",
+    "source": "Kent Carriage Gap",
+    "current": "Celah Kereta Kent",
+    "suggested": "Celah Kereta Kuda",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Kereta\" alone is heard as a train; the gap is for horse-drawn carriages.",
+    "status": "open"
+  },
+  {
+    "context": "osm_hampshire_gate",
+    "source": "Hampshire Gate",
+    "current": "Gerbang Hampshire",
+    "suggested": "Gerbang Kawat",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "A copy of the English that means nothing to an Indonesian listener; it is a gate made of wire fence.",
+    "status": "open"
+  },
+  {
+    "context": "osm_dry_cleaning",
+    "source": "Dry Cleaning",
+    "current": "Cuci Kering",
+    "suggested": "Dry Cleaning",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "In Indonesian laundries \"cuci kering\" often means washed and dried without ironing; the service is known as \"dry cleaning\".",
+    "status": "open"
+  },
+  {
+    "context": "osm_chalet",
+    "source": "Chalet",
+    "current": "Chalet",
+    "suggested": "Vila",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "\"Chalet\" is copied from the English; the everyday word for a rented holiday cottage is \"vila\".",
+    "status": "open"
+  },
+  {
+    "context": "osm_works",
+    "source": "Industrial Works",
+    "current": "Pabrik Industri",
+    "suggested": "Pabrik",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "\"Pabrik Industri\" (\"industrial factory\") is redundant; \"Pabrik\" is the everyday word.",
+    "status": "open"
+  }
+]

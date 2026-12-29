@@ -1,0 +1,592 @@
+[
+  {
+    "context": "directions_name_is_currently_street_address",
+    "source": "%1$s is currently %2$s. Street address is %3$s.",
+    "current": "%1$s je trenutačno %2$s. Adresa je %3$s.",
+    "suggested": "%1$s, trenutačna udaljenost: %2$s. Adresa je %3$s.",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"X je trenutačno 700 metara\" states a measurement of the place, not how far away it is.",
+    "status": "open"
+  },
+  {
+    "context": "directions_name_is_currently",
+    "source": "%1$s is currently %2$s.",
+    "current": "%1$s je trenutačno %2$s.",
+    "suggested": "%1$s, trenutačna udaljenost: %2$s.",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"X je trenutačno 700 metara\" states a measurement of the place, not how far away it is.",
+    "status": "open"
+  },
+  {
+    "context": "confect_name_to_via",
+    "source": "%1$s to %2$s via %3$s",
+    "current": "%1$s do %2$s preko %3$s",
+    "suggested": "%1$s do %2$s, usput %3$s",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"preko\" says \"over the top of\" (wrong for a tunnel) and needs a genitive that the filled-in word lacks; hr.md holds this for a speaker.",
+    "status": "open"
+  },
+  {
+    "context": "confect_name_via",
+    "source": "%1$s via %2$s",
+    "current": "%1$s preko %2$s",
+    "suggested": "%1$s, usput %2$s",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"preko\" says \"over the top of\" (wrong for a tunnel) and needs a genitive that the filled-in word lacks; hr.md holds this for a speaker.",
+    "status": "open"
+  },
+  {
+    "context": "confect_name_to_dead_end_via",
+    "source": "%1$s to dead end via %2$s",
+    "current": "%1$s bez izlaza preko %2$s",
+    "suggested": "%1$s bez izlaza, usput %2$s",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"preko\" says \"over the top of\" (wrong for a tunnel) and needs a genitive that the filled-in word lacks; hr.md holds this for a speaker.",
+    "status": "open"
+  },
+  {
+    "context": "confect_name_to_locked_gate_via",
+    "source": "%1$s to locked gate via %2$s",
+    "current": "%1$s do zaključanih vrata preko %2$s",
+    "suggested": "%1$s do zaključanih vrata, usput %2$s",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"preko\" says \"over the top of\" (wrong for a tunnel) and needs a genitive that the filled-in word lacks; hr.md holds this for a speaker.",
+    "status": "open"
+  },
+  {
+    "context": "confect_name_to_no_access_gate_via",
+    "source": "%1$s to no-access gate via %2$s",
+    "current": "%1$s do vrata sa zabranom prolaza preko %2$s",
+    "suggested": "%1$s do vrata sa zabranom prolaza, usput %2$s",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"preko\" says \"over the top of\" (wrong for a tunnel) and needs a genitive that the filled-in word lacks; hr.md holds this for a speaker.",
+    "status": "open"
+  },
+  {
+    "context": "osm_covered_pavilion",
+    "source": "Covered Pavilion",
+    "current": "Natkriveni paviljon",
+    "suggested": "Natkriveni prostor",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "A \"paviljon\" is a building or garden pavilion, not a canopy on posts over a market or forecourt.",
+    "status": "open"
+  },
+  {
+    "context": "osm_transit",
+    "source": "Transit Route",
+    "current": "Linija javnog prijevoza",
+    "suggested": "Gradska željeznička pruga",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "\"Linija javnog prijevoza\" is a public transport service, such as a bus line, while this is the rail track itself.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_access_point",
+    "source": "Access Point",
+    "current": "Pristupna točka",
+    "suggested": "Oznaka lokacije za hitne službe",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "\"Pristupna točka\" is a Wi-Fi access point or a way in, which the comment rules out; this is a location sign for emergency calls.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_turntable",
+    "source": "Turntable",
+    "current": "Okretna platforma",
+    "suggested": "Željeznička okretnica",
+    "severity": "medium",
+    "category": "terminology",
+    "reason": "\"Okretna platforma\" is any revolving platform, with nothing to say it turns locomotives.",
+    "status": "open"
+  },
+  {
+    "context": "osm_signal",
+    "source": "Signal",
+    "current": "Signal",
+    "suggested": "Željeznički signal",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Signal\" alone is heard as phone or radio reception, not a railway signal.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_kiln",
+    "source": "Kiln",
+    "current": "Peć za pečenje",
+    "suggested": "Peć za opeku i vapno",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "\"Peć za pečenje\" is an oven for baking or roasting food, which the comment rules out.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_navigationaid",
+    "source": "Navigation Aid",
+    "current": "Navigacijsko pomagalo",
+    "suggested": "Navigacijska oznaka za zrakoplove",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Pomagalo\" is the usual word for an assistive device, so blind listeners may take this for a navigation aid for themselves.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_monitoring_station",
+    "source": "Monitoring Station",
+    "current": "Motriteljska stanica",
+    "suggested": "Mjerna postaja",
+    "severity": "medium",
+    "category": "terminology",
+    "reason": "\"Motriteljska\" suggests a post for human observers; a station that measures air or water is a \"mjerna postaja\".",
+    "status": "open"
+  },
+  {
+    "context": "osm_wayside_shrine",
+    "source": "Wayside Shrine",
+    "current": "Putno svetište",
+    "suggested": "Svetište uz put",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "\"Putno\" means \"for travel\", so this is a word-for-word copy that does not say roadside.",
+    "status": "open"
+  },
+  {
+    "context": "osm_wayside_cross",
+    "source": "Wayside Cross",
+    "current": "Putni križ",
+    "suggested": "Križ uz put",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "\"Putni\" means \"for travel\", so this is a word-for-word copy that does not say roadside.",
+    "status": "open"
+  },
+  {
+    "context": "osm_waste_disposal",
+    "source": "Waste Disposal",
+    "current": "Odlagalište otpada",
+    "suggested": "Kontejneri za otpad",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "\"Odlagalište otpada\" is a landfill, not the bins where people bring household rubbish.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_fireplace",
+    "source": "Fireplace",
+    "current": "Kamin",
+    "suggested": "Trgovina kaminima",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: the English names only the object, so this says there is a fireplace here instead of a shop that sells them.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_trade",
+    "source": "Trade Shop",
+    "current": "Obrtnička trgovina",
+    "suggested": "Trgovina za obrtnike",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Obrtnička trgovina\" sounds like a shop run by craftspeople, not a supplier that sells to them.",
+    "status": "open"
+  },
+  {
+    "context": "osm_wildlife_hide",
+    "source": "Wildlife Hide",
+    "current": "Promatračnica za divljač",
+    "suggested": "Promatračnica za divlje životinje",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "\"Divljač\" is game for hunting, not wildlife in general.",
+    "status": "open"
+  },
+  {
+    "context": "osm_sun_protection",
+    "source": "Sun Protection Shop",
+    "current": "Trgovina za zaštitu od sunca",
+    "suggested": "Izrada tendi i sjenila",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "This sounds like a shop for sun cream, which the comment rules out; it is a maker and fitter of awnings and blinds.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_metal_construction",
+    "source": "Metal Construction",
+    "current": "Metalne konstrukcije",
+    "suggested": "Radionica za obradu metala",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Metalne konstrukcije\" is heard as metal structures standing there, not a metalwork business.",
+    "status": "open"
+  },
+  {
+    "context": "osm_handicraft",
+    "source": "Handicraft Shop",
+    "current": "Trgovina ručnim radovima",
+    "suggested": "Radionica rukotvorina",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "This names a shop that sells handmade things, but it is a workshop where they are made.",
+    "status": "open"
+  },
+  {
+    "context": "osm_multi",
+    "source": "Multi-use",
+    "current": "Višenamjensko",
+    "suggested": "Višenamjenski sportski prostor",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Višenamjensko\" alone is an adjective with no noun, so a listener cannot tell what is there.",
+    "status": "open"
+  },
+  {
+    "context": "osm_chalet",
+    "source": "Chalet",
+    "current": "Planinska kućica",
+    "suggested": "Kuća za odmor",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Planinska kućica\" is a mountain hut, while this is any rented holiday cottage, including on the coast.",
+    "status": "open"
+  },
+  {
+    "context": "osm_apartment",
+    "source": "Apartment",
+    "current": "Stan",
+    "suggested": "Apartman",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "\"Stan\" is a private home; the corrected comment describes a holiday let, which is exactly what \"apartman\" means in Croatian.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_antiques",
+    "source": "Antique Shop",
+    "current": "Antikvarijat",
+    "suggested": "Trgovina antikvitetima",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Antikvarijat\" is mostly understood as a second-hand bookshop.",
+    "status": "open"
+  },
+  {
+    "context": "osm_amusement_arcade",
+    "source": "Amusement Arcade",
+    "current": "Igraonica s automatima",
+    "suggested": "Igraonica s videoigrama",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Automati\" suggests slot machines, and the name is easily confused with \"Salon s automatima\", the gambling arcade.",
+    "status": "open"
+  },
+  {
+    "context": "osm_adult_gaming_centre",
+    "source": "Gambling Arcade",
+    "current": "Salon s automatima",
+    "suggested": "Automat klub",
+    "severity": "medium",
+    "category": "terminology",
+    "reason": "\"Salon s automatima\" doesn't say gambling and is close to the children's arcade; \"automat klub\" is the everyday name.",
+    "status": "open"
+  },
+  {
+    "context": "osm_basket_maker",
+    "source": "Basket Maker",
+    "current": "Košaraš",
+    "suggested": "Izrada košara",
+    "severity": "medium",
+    "category": "terminology",
+    "reason": "\"Košaraš\" is easily misheard as \"košarkaš\", a basketball player.",
+    "status": "open"
+  },
+  {
+    "context": "osm_clinic",
+    "source": "Clinic",
+    "current": "Klinika",
+    "suggested": "Poliklinika",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "In Croatia \"klinika\" usually means a teaching hospital with inpatients; an outpatient centre with several doctors is a \"poliklinika\".",
+    "status": "open"
+  },
+  {
+    "context": "osm_rc_car",
+    "source": "Remote-Control Car",
+    "current": "Automobil na daljinsko upravljanje",
+    "suggested": "Staza za RC automobile",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: the English names the car, so this says there is a remote-control car here instead of a track for racing them.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_bowls",
+    "source": "Bowls",
+    "current": "Kuglanje na travi",
+    "suggested": "Boćanje na travi",
+    "severity": "medium",
+    "category": "terminology",
+    "reason": "\"Kuglanje\" is skittles or tenpin bowling; osm_pitch_bowls already uses \"boćanje na travi\".",
+    "status": "open"
+  },
+  {
+    "context": "osm_payment_centre",
+    "source": "Payment Center",
+    "current": "Platno mjesto",
+    "suggested": "Uplatno mjesto",
+    "severity": "medium",
+    "category": "terminology",
+    "reason": "\"Platno\" is heard as \"canvas\"; the everyday term for a place to pay bills is \"uplatno mjesto\".",
+    "status": "open"
+  },
+  {
+    "context": "osm_escape_game",
+    "source": "Escape Room",
+    "current": "Soba za bijeg",
+    "suggested": "Escape room",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "\"Soba za bijeg\" is a word-for-word copy; Croatian speakers and venues say \"escape room\".",
+    "status": "open"
+  },
+  {
+    "context": "osm_beauty",
+    "source": "Beauty Shop",
+    "current": "Trgovina proizvodima za ljepotu",
+    "suggested": "Kozmetički salon",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "This is a shop that sells beauty products, which the comment rules out; it is a salon that gives treatments.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_telecommunication",
+    "source": "Telecommunication Shop",
+    "current": "Trgovina telekomunikacijskom opremom",
+    "suggested": "Telekomunikacijska tvrtka",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "This is a shop that sells telecom equipment, not the office or shop of a phone or internet company.",
+    "status": "open"
+  },
+  {
+    "context": "osm_tax",
+    "source": "Tax Office",
+    "current": "Ured za porezno savjetovanje",
+    "suggested": "Porezni ured",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "This says it is a tax adviser, but the data doesn't say whether it is an adviser or the government office.",
+    "status": "open"
+  },
+  {
+    "context": "osm_educational_institution",
+    "source": "Educational Institution",
+    "current": "Obrazovna ustanova",
+    "suggested": "Ured obrazovne ustanove",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Obrazovna ustanova\" is heard as a school, but this is only the organisation's office.",
+    "status": "open"
+  },
+  {
+    "context": "osm_climbing_adventure",
+    "source": "Climbing Adventure",
+    "current": "Pustolovno penjanje",
+    "suggested": "Adrenalinski park",
+    "severity": "medium",
+    "category": "terminology",
+    "reason": "\"Pustolovno penjanje\" is a word-for-word copy that does not suggest a park with rope walks between trees.",
+    "status": "open"
+  },
+  {
+    "context": "osm_diving",
+    "source": "Diving",
+    "current": "Ronjenje",
+    "suggested": "Skokovi u vodu",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "\"Ronjenje\" is underwater diving; diving from a board or tower is \"skokovi u vodu\".",
+    "status": "changed"
+  },
+  {
+    "context": "osm_vacant",
+    "source": "Vacant Property",
+    "current": "Prazan prostor",
+    "suggested": "Prazan poslovni prostor",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Prazan prostor\" is just an empty space, not an empty shop.",
+    "status": "open"
+  },
+  {
+    "context": "osm_energy",
+    "source": "Energy Company",
+    "current": "Energetska tvrtka",
+    "suggested": "Trgovina energetskom opremom",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: the English says company, so this sounds like an electricity supplier, but it is a shop that sells equipment such as solar panels.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_rigger",
+    "source": "Rigger",
+    "current": "Montažer",
+    "suggested": "Radionica brodske opute",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "\"Montažer\" is an assembler or film editor, with no link to the rigging of sailing boats.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_wilderness_hut",
+    "source": "Wilderness Hut",
+    "current": "Koliba u divljini",
+    "suggested": "Planinarsko sklonište",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "\"Koliba u divljini\" is a word-for-word copy; the usual name for an unstaffed hikers' shelter is \"planinarsko sklonište\".",
+    "status": "open"
+  },
+  {
+    "context": "osm_seafood",
+    "source": "Seafood Shop",
+    "current": "Trgovina morskim plodovima",
+    "suggested": "Ribarnica",
+    "severity": "medium",
+    "category": "terminology",
+    "reason": "\"Morski plodovi\" means shellfish and squid, not fish; a fishmonger is a \"ribarnica\".",
+    "status": "open"
+  },
+  {
+    "context": "osm_organic",
+    "source": "Organic Shop",
+    "current": "Trgovina organskom hranom",
+    "suggested": "Trgovina ekološkom hranom",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "\"Organska hrana\" copies the English; the established Croatian term is \"ekološka hrana\".",
+    "status": "open"
+  },
+  {
+    "context": "osm_forestry",
+    "source": "Forestry",
+    "current": "Šumarstvo",
+    "suggested": "Šumarija",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Šumarstvo\" is the forestry sector; the local forestry office is a \"šumarija\".",
+    "status": "open"
+  },
+  {
+    "context": "osm_ses_station",
+    "source": "Emergency Service Station",
+    "current": "Postaja hitne službe",
+    "suggested": "Postaja civilne zaštite",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Hitna služba\" is heard as the ambulance service or casualty department, and is close to osm_ambulance_station.",
+    "status": "open"
+  },
+  {
+    "context": "osm_insulation",
+    "source": "Insulation",
+    "current": "Izolacija",
+    "suggested": "Izolater",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Izolacija\" is the material, or isolation, which the comment rules out; the tradesperson is an \"izolater\".",
+    "status": "changed"
+  },
+  {
+    "context": "osm_food",
+    "source": "Food Outlet",
+    "current": "Prodajno mjesto hrane",
+    "suggested": "Trgovina hranom",
+    "severity": "low",
+    "category": "tone",
+    "reason": "\"Prodajno mjesto hrane\" is officialese that nobody says for a food shop.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_sally_port",
+    "source": "Sally Port",
+    "current": "Obrambeni prolaz",
+    "suggested": "Osigurani ulaz",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Obrambeni prolaz\" (\"defensive passage\") does not convey a secure, controlled entrance to a prison or fortress.",
+    "status": "open"
+  },
+  {
+    "context": "osm_swing_gate",
+    "source": "Swing Gate",
+    "current": "Vrata na otvaranje",
+    "suggested": "Zakretna rampa",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "\"Vrata na otvaranje\" means a door that opens, but this is a bar across the road that turns sideways.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_horse_stile",
+    "source": "Horse Stile",
+    "current": "Prijelaz za konje",
+    "suggested": "Niska prepreka na stazi za konje",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "\"Prijelaz za konje\" is a road crossing for horses, which the comment rules out; it is a low barrier to step over.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_hampshire_gate",
+    "source": "Hampshire Gate",
+    "current": "Hampshire vrata",
+    "suggested": "Žičana vrata",
+    "severity": "medium",
+    "category": "terminology",
+    "reason": "\"Hampshire vrata\" means nothing to a Croatian listener; it is a gate made of wire fence.",
+    "status": "open"
+  },
+  {
+    "context": "osm_training_area",
+    "source": "Training Area",
+    "current": "Poligon za obuku",
+    "suggested": "Vojni poligon",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Poligon za obuku\" can be a driving or dog training ground; this is a military area.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_range",
+    "source": "Firing Range",
+    "current": "Streljana",
+    "suggested": "Vojno strelište",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Streljana\" is also the name of the sports shooting range, so a listener cannot tell that this is military.",
+    "status": "open"
+  },
+  {
+    "context": "osm_sport",
+    "source": "Sport",
+    "current": "Sportski teren",
+    "suggested": "Sportski objekt",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Sportski teren\" is a pitch or court, but this is a sports venue or centre.",
+    "status": "open"
+  }
+]

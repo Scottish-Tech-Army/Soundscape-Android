@@ -1,0 +1,352 @@
+[
+  {
+    "context": "osm_cattle_grid",
+    "source": "Cattle Guard",
+    "current": "شبكة عبور الماشية",
+    "suggested": "شبكة أرضية لمنع الماشية",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Says a grid for livestock to cross, the opposite of a grid that cattle can't cross.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_access_point",
+    "source": "Access Point",
+    "current": "نقطة وصول",
+    "suggested": "نقطة وصول للطوارئ",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«نقطة وصول» is the usual term for a Wi-Fi access point, which the comment rules out; nothing says emergency.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_signal",
+    "source": "Signal",
+    "current": "إشارة",
+    "suggested": "إشارة سكة حديد",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«إشارة» alone is the everyday word for a traffic light, so a railway signal is misheard as a road crossing point.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_fireplace",
+    "source": "Fireplace",
+    "current": "موقد",
+    "suggested": "متجر مواقد",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Names a stove or hearth, not the shop that sells them.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_sun_protection",
+    "source": "Sun Protection Shop",
+    "current": "متجر وقاية من الشمس",
+    "suggested": "ورشة مظلات وستائر",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Sounds like a shop for sun cream, which the comment rules out; this business makes awnings and blinds.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_barn",
+    "source": "Barn",
+    "current": "حظيرة مزرعة",
+    "suggested": "مخزن مزرعة",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«حظيرة» is a pen for livestock; this building stores crops, hay or machinery.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_craft",
+    "source": "Craft Shop",
+    "current": "متجر مشغولات يدوية",
+    "suggested": "متجر مستلزمات الحرف اليدوية",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Says a shop of finished handmade items, which the comment rules out; it sells craft materials.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_coffee",
+    "source": "Coffee Shop",
+    "current": "مقهى",
+    "suggested": "متجر قهوة",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«مقهى» is a cafe, the same name as osm_cafe; this shop sells coffee to take home.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_beauty",
+    "source": "Beauty Shop",
+    "current": "متجر تجميل",
+    "suggested": "صالون تجميل",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«متجر تجميل» is heard as a cosmetics shop, which the comment rules out; this is a beauty salon.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_chemist",
+    "source": "Chemist Shop",
+    "current": "صيدلية",
+    "suggested": "متجر أدوات النظافة الشخصية",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Same name as osm_pharmacy, but this shop doesn't sell prescription medicines.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_diving",
+    "source": "Diving",
+    "current": "موقع الغوص",
+    "suggested": "منصة غطس",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«الغوص» is scuba diving, the name of osm_scuba_diving; this is diving from a board or tower.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_rc_car",
+    "source": "Remote-Control Car",
+    "current": "سيارة تحكم عن بعد",
+    "suggested": "حلبة سيارات تحكم عن بعد",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Names one remote-control car; the comment says it is the track, not the car.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_public_bath",
+    "source": "Public Bath",
+    "current": "حمام عام",
+    "suggested": "حمام عام للاستحمام",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«حمام عام» is the everyday phrase for a public toilet, so a listener would expect a toilet.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_bunker_silo",
+    "source": "Bunker Silo",
+    "current": "صومعة تخزين",
+    "suggested": "مخزن أعلاف",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«صومعة» is a tower silo, which the comment rules out; this is an open, walled store for silage.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_sally_port",
+    "source": "Sally Port",
+    "current": "بوابة سرية",
+    "suggested": "مدخل محصّن",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Says a secret gate; it is a secure, controlled entrance.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_horse_stile",
+    "source": "Horse Stile",
+    "current": "ممر عبور الخيول",
+    "suggested": "حاجز منخفض تعبره الخيول",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Sounds like a horse crossing on a road, which the comment rules out, and doesn't warn of the low barrier.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_shelter",
+    "source": "Shelter",
+    "current": "مأوى",
+    "suggested": "مظلة",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«مأوى» is a home for homeless people or animals, which the comment rules out; «مظلة» is the everyday word for a bus or rain shelter.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_highway_ramp",
+    "source": "Highway Ramp",
+    "current": "منحدر طريق سريع",
+    "suggested": "وصلة طريق سريع",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«منحدر» is a slope, which the comment rules out; this is a slip road (string not currently used).",
+    "status": "changed"
+  },
+  {
+    "context": "osm_covered_pavilion",
+    "source": "Covered Pavilion",
+    "current": "جناح مغطى",
+    "suggested": "مظلة كبيرة",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«جناح» is a wing, a hotel suite or an exhibition stand, so an open roof on posts isn't understood.",
+    "status": "open"
+  },
+  {
+    "context": "osm_transit",
+    "source": "Transit Route",
+    "current": "خط نقل عام",
+    "suggested": "خط قطار خفيف",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«خط نقل عام» sounds like a bus route or service; this is the light rail track itself.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_surveillance",
+    "source": "Surveillance",
+    "current": "مراقبة",
+    "suggested": "كاميرا مراقبة",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "The bare word means supervision or monitoring; the feature is a surveillance camera.",
+    "status": "open"
+  },
+  {
+    "context": "osm_block",
+    "source": "Block",
+    "current": "كتلة",
+    "suggested": "كتلة خرسانية",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«كتلة» alone is just a mass or bloc, so it isn't recognised as a concrete block in the way.",
+    "status": "open"
+  },
+  {
+    "context": "osm_hunting",
+    "source": "Hunting Shop",
+    "current": "متجر معدات صيد",
+    "suggested": "متجر معدات الصيد البري",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«صيد» alone also means fishing, so this is easily heard as a fishing tackle shop.",
+    "status": "open"
+  },
+  {
+    "context": "osm_hunting_stand",
+    "source": "Hunting Stand",
+    "current": "منصة صيد",
+    "suggested": "منصة صيد بري",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«صيد» alone also means fishing, so this is easily heard as a fishing platform.",
+    "status": "open"
+  },
+  {
+    "context": "osm_multi",
+    "source": "Multi-use",
+    "current": "متعدد الاستخدامات",
+    "suggested": "ملعب متعدد الاستخدامات",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "A bare adjective with no noun, so alone it doesn't say what is multi-use; matches osm_pitch_multi.",
+    "status": "open"
+  },
+  {
+    "context": "osm_bowls",
+    "source": "Bowls",
+    "current": "البولز",
+    "suggested": "البولينج على العشب",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«البولز» is an unknown transliteration that sounds like the word for urine; use the name in osm_pitch_bowls.",
+    "status": "open"
+  },
+  {
+    "context": "osm_games",
+    "source": "Games Shop",
+    "current": "محل ألعاب",
+    "suggested": "محل ألعاب الطاولة",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Means a toy shop, the same as osm_toys «متجر ألعاب»; this shop sells board and card games.",
+    "status": "open"
+  },
+  {
+    "context": "osm_energy",
+    "source": "Energy Company",
+    "current": "شركة طاقة",
+    "suggested": "متجر معدات الطاقة",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: the English says company, but the comment describes a shop that sells energy equipment such as solar panels.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_food",
+    "source": "Food Outlet",
+    "current": "منفذ طعام",
+    "suggested": "متجر مواد غذائية",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«منفذ طعام» is a copy of the English and suggests a place serving meals; this is a food shop, not a restaurant.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_wreck",
+    "source": "Wreck",
+    "current": "حطام",
+    "suggested": "حطام سفينة",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«حطام» alone is any wreckage or debris; the feature is a shipwreck.",
+    "status": "open"
+  },
+  {
+    "context": "osm_geyser",
+    "source": "Geyser",
+    "current": "غيزر",
+    "suggested": "ينبوع فوّار",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«غيزر» is also a word for a water heater in some Arabic dialects, which the comment rules out.",
+    "status": "open"
+  },
+  {
+    "context": "osm_hampshire_gate",
+    "source": "Hampshire Gate",
+    "current": "بوابة هامبشير",
+    "suggested": "بوابة أسلاك",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "The transliterated English place name tells a listener nothing; it is a gate made of wire fence.",
+    "status": "open"
+  },
+  {
+    "context": "osm_kent_carriage_gap",
+    "source": "Kent Carriage Gap",
+    "current": "فجوة كنت للعربات",
+    "suggested": "أعمدة لمنع مرور السيارات",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«كنت» is read as the Arabic word for “I was”, so the phrase makes no sense; it is a row of posts that stops cars.",
+    "status": "open"
+  },
+  {
+    "context": "osm_variety_store",
+    "source": "Variety Store",
+    "current": "متجر متنوع",
+    "suggested": "متجر منوعات",
+    "severity": "low",
+    "category": "tone",
+    "reason": "«متجر متنوع» is word for word, a shop that is itself varied; «منوعات» is the normal word for assorted goods.",
+    "status": "open"
+  },
+  {
+    "context": "osm_rugby_league",
+    "source": "Rugby League",
+    "current": "رجبي الدوري",
+    "suggested": "رجبي الدوري",
+    "severity": "low",
+    "category": "tone",
+    "reason": "Word-for-word copy that means rugby of the league competition, not the 13-a-side sport; no good replacement known.",
+    "status": "open"
+  }
+]

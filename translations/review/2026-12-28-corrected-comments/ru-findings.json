@@ -1,0 +1,522 @@
+[
+  {
+    "context": "osm_access_point",
+    "source": "Access Point",
+    "current": "Точка доступа",
+    "suggested": "Табличка для вызова спасателей",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Точка доступа» is the everyday term for a Wi-Fi access point, which the comment rules out; this is a numbered sign for emergency calls.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_fireplace",
+    "source": "Fireplace",
+    "current": "Камин",
+    "suggested": "Магазин каминов",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Камин» is a fireplace itself; the feature is a shop that sells them.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_coffee",
+    "source": "Coffee Shop",
+    "current": "Кофейня",
+    "suggested": "Магазин кофе",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Кофейня» is a cafe where you drink coffee; this shop sells beans or ground coffee to take home.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_sun_protection",
+    "source": "Sun Protection Shop",
+    "current": "Магазин солнцезащитных средств",
+    "suggested": "Установка маркиз и жалюзи",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Солнцезащитные средства» means sun cream, which the comment rules out; the business makes and fits awnings and blinds.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_diving",
+    "source": "Diving",
+    "current": "Место для дайвинга",
+    "suggested": "Место для прыжков в воду",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Дайвинг» in Russian means only scuba diving, which is a different feature (osm_scuba_diving).",
+    "status": "changed"
+  },
+  {
+    "context": "osm_art",
+    "source": "Art Shop",
+    "current": "Художественный магазин",
+    "suggested": "Магазин произведений искусства",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Художественный магазин» is understood as a shop for artists' materials, not one that sells works of art.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_rigger",
+    "source": "Rigger",
+    "current": "Такелажник",
+    "suggested": "Мастер по парусному такелажу",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Такелажник» is normally a worker who moves heavy loads, not someone who rigs sailing boats.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_marina",
+    "source": "Marina",
+    "current": "Марина",
+    "suggested": "Яхтенная стоянка",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Heard alone, «Марина» is a woman's first name; few listeners would take it as a yacht harbour.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_transit",
+    "source": "Transit Route",
+    "current": "Маршрут общественного транспорта",
+    "suggested": "Рельсовая линия",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "The current text says a public transport route (a service, including buses); the comment says it is the tram, light rail or underground track itself.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_covered_pavilion",
+    "source": "Covered Pavilion",
+    "current": "Крытый павильон",
+    "suggested": "Навес на опорах",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Павильон» suggests an enclosed building or stall; this is a roof on posts, such as a petrol station canopy.",
+    "status": "open"
+  },
+  {
+    "context": "osm_path",
+    "source": "Path",
+    "current": "Тропа",
+    "suggested": "Дорожка",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Тропа» is a trodden, unpaved trail, but this is spoken for any unnamed footpath, paved ones included; «дорожка» is the everyday word for both.",
+    "status": "open"
+  },
+  {
+    "context": "osm_signal",
+    "source": "Signal",
+    "current": "Сигнальное устройство",
+    "suggested": "Железнодорожный сигнал",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Сигнальное устройство» sounds like an alarm device and gives no hint of the railway.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_navigationaid",
+    "source": "Navigation Aid",
+    "current": "Навигационный знак",
+    "suggested": "Аэронавигационный знак",
+    "severity": "medium",
+    "category": "terminology",
+    "reason": "Same name as osm_beacon, which guides ships; this one guides aircraft at an airfield.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_terminal",
+    "source": "Terminal",
+    "current": "Терминал",
+    "suggested": "Терминал аэропорта",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Терминал» alone is commonly a payment terminal; this is an airport terminal building.",
+    "status": "open"
+  },
+  {
+    "context": "osm_handicraft",
+    "source": "Handicraft Shop",
+    "current": "Магазин изделий ручной работы",
+    "suggested": "Ремесленная мастерская",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "The current text says a shop selling handmade goods; it is a workshop where things are made.",
+    "status": "open"
+  },
+  {
+    "context": "osm_retail",
+    "source": "Retail Shop",
+    "current": "Розничный магазин",
+    "suggested": "Торговое здание",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "This is a building that contains shops, not one retail shop.",
+    "status": "open"
+  },
+  {
+    "context": "osm_apartment",
+    "source": "Apartment",
+    "current": "Квартира",
+    "suggested": "Апартаменты",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Квартира» is heard as an ordinary private flat; this is a holiday let.",
+    "status": "open"
+  },
+  {
+    "context": "osm_chalet",
+    "source": "Chalet",
+    "current": "Шале",
+    "suggested": "Коттедж для отдыха",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Шале» is an Alpine-style house; the feature is any self-catering holiday cottage.",
+    "status": "open"
+  },
+  {
+    "context": "osm_music",
+    "source": "Music Shop",
+    "current": "Музыкальный магазин",
+    "suggested": "Магазин музыкальных записей",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Музыкальный магазин» usually means a musical instrument shop, which is a separate feature.",
+    "status": "open"
+  },
+  {
+    "context": "osm_games",
+    "source": "Games Shop",
+    "current": "Магазин игр",
+    "suggested": "Магазин настольных игр",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Магазин игр» is easily taken as video games, which are a separate feature.",
+    "status": "open"
+  },
+  {
+    "context": "osm_tax",
+    "source": "Tax Office",
+    "current": "Налоговый консультант",
+    "suggested": "Офис по налоговым вопросам",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "The current text says tax adviser, but the data may equally mean the government tax office.",
+    "status": "open"
+  },
+  {
+    "context": "osm_educational_institution",
+    "source": "Educational Institution",
+    "current": "Учебное заведение",
+    "suggested": "Офис образовательной организации",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Учебное заведение» means the school or college itself, which the comment rules out.",
+    "status": "open"
+  },
+  {
+    "context": "osm_jeweller",
+    "source": "Jewellery Shop",
+    "current": "Ювелирный магазин",
+    "suggested": "Ювелирная мастерская",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "This is a workshop, but it has the same name as the jewellery shop (osm_jewelry).",
+    "status": "open"
+  },
+  {
+    "context": "osm_distillery",
+    "source": "Distillery",
+    "current": "Винокурня",
+    "suggested": "Производство крепкого алкоголя",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Винокурня» is a dated word easily misheard as a winery («Винодельня»).",
+    "status": "open"
+  },
+  {
+    "context": "osm_orienteering",
+    "source": "Orienteering",
+    "current": "Место для ориентирования",
+    "suggested": "Место для спортивного ориентирования",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Without «спортивного» it sounds like a place for getting your bearings, which is confusing in a navigation app.",
+    "status": "open"
+  },
+  {
+    "context": "osm_energy",
+    "source": "Energy Company",
+    "current": "Энергетическая компания",
+    "suggested": "Магазин энергетического оборудования",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: the English says \"Energy Company\" but the comment describes a shop selling equipment such as solar panels, so the translation sounds like an electricity supplier.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_general",
+    "source": "General Store",
+    "current": "Универсальный магазин",
+    "suggested": "Магазин смешанных товаров",
+    "severity": "medium",
+    "category": "terminology",
+    "reason": "«Универсальный магазин» is the full form of «универмаг», the name used for osm_department_store.",
+    "status": "open"
+  },
+  {
+    "context": "osm_forestry",
+    "source": "Forestry",
+    "current": "Лесное хозяйство",
+    "suggested": "Лесничество",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Лесное хозяйство» is the forestry industry; «лесничество» is the everyday word for a forestry office.",
+    "status": "open"
+  },
+  {
+    "context": "osm_stonemason",
+    "source": "Stonemason",
+    "current": "Каменщик",
+    "suggested": "Мастер по камню",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Каменщик» is usually understood as a bricklayer, not someone who works and carves stone.",
+    "status": "open"
+  },
+  {
+    "context": "osm_terrace",
+    "source": "Terraced Houses",
+    "current": "Дома рядовой застройки",
+    "suggested": "Таунхаусы",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Рядовая застройка» is planning jargon that usually means ordinary, unremarkable buildings, not houses joined in a row.",
+    "status": "open"
+  },
+  {
+    "context": "osm_food",
+    "source": "Food Outlet",
+    "current": "Точка продажи еды",
+    "suggested": "Продуктовый магазин",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Точка продажи еды» suggests a stall selling ready-to-eat food; this is a food shop.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_wreck",
+    "source": "Wreck",
+    "current": "Обломки",
+    "suggested": "Остов корабля",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Обломки» alone means debris; nothing says that it is a shipwreck.",
+    "status": "open"
+  },
+  {
+    "context": "osm_dock",
+    "source": "Dock",
+    "current": "Пристань",
+    "suggested": "Док",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Пристань» is a landing stage where boats call, not a dock where ships are also loaded and repaired.",
+    "status": "open"
+  },
+  {
+    "context": "osm_airfield",
+    "source": "Airfield",
+    "current": "Аэродром",
+    "suggested": "Военный аэродром",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "This is a military airfield, but it has the same name as the civil osm_aerodrome.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_range",
+    "source": "Firing Range",
+    "current": "Стрельбище",
+    "suggested": "Военное стрельбище",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "A military firing range has the same name as the sport shooting range (osm_pitch_shooting).",
+    "status": "open"
+  },
+  {
+    "context": "osm_toll_booth",
+    "source": "Toll Booth",
+    "current": "Пункт оплаты",
+    "suggested": "Пункт оплаты проезда",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Пункт оплаты» does not mention a road toll and is easily confused with the bill payment office («Пункт приёма платежей»).",
+    "status": "open"
+  },
+  {
+    "context": "osm_swing_gate",
+    "source": "Swing Gate",
+    "current": "Распашные ворота",
+    "suggested": "Поворотный шлагбаум",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Распашные ворота» are gates with hinged leaves; this is a bar that swings sideways.",
+    "status": "open"
+  },
+  {
+    "context": "osm_horse_stile",
+    "source": "Horse Stile",
+    "current": "Проход для лошадей",
+    "suggested": "Перелаз для лошадей",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Проход» promises a clear way through, but there is a low barrier to step over.",
+    "status": "open"
+  },
+  {
+    "context": "osm_hampshire_gate",
+    "source": "Hampshire Gate",
+    "current": "Хэмпширские ворота",
+    "suggested": "Проволочные ворота",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Хэмпширские ворота» is a word-for-word copy that means nothing in Russian; it is a piece of wire fence used as a gate.",
+    "status": "open"
+  },
+  {
+    "context": "osm_sump_buster",
+    "source": "Sump Buster",
+    "current": "Барьер для низко расположенных автомобилей",
+    "suggested": "Препятствие для легковых автомобилей",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Низко расположенных автомобилей» means cars located low down; the feature stops ordinary cars.",
+    "status": "open"
+  },
+  {
+    "context": "osm_pitch_four_square",
+    "source": "Four Square Court",
+    "current": "Площадка для фор-сквер",
+    "suggested": "Площадка для игры в квадрат",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "«Фор-сквер» is an unfamiliar, undeclined transliteration; the playground game is called «квадрат».",
+    "status": "open"
+  },
+  {
+    "context": "osm_turntable",
+    "source": "Turntable",
+    "current": "Поворотная платформа",
+    "suggested": "Поворотный круг",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "The Russian name for a locomotive turntable is «поворотный круг»; «поворотная платформа» is any rotating platform.",
+    "status": "open"
+  },
+  {
+    "context": "osm_milestone",
+    "source": "Milestone",
+    "current": "Путевой столб",
+    "suggested": "Километровый столб",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "«Километровый столб» is the everyday name; «путевой столб» is unusual and shares a word with Waypoint («путевая точка»).",
+    "status": "open"
+  },
+  {
+    "context": "osm_stone",
+    "source": "Stone",
+    "current": "Стоящий камень",
+    "suggested": "Большой камень",
+    "severity": "low",
+    "category": "tone",
+    "reason": "«Стоящий камень» is a word-for-word copy of \"standing stone\" and is odd for a boulder.",
+    "status": "open"
+  },
+  {
+    "context": "osm_surveillance",
+    "source": "Surveillance",
+    "current": "Система наблюдения",
+    "suggested": "Камера видеонаблюдения",
+    "severity": "low",
+    "category": "meaning",
+    "reason": "This is a single CCTV camera, not a surveillance system.",
+    "status": "open"
+  },
+  {
+    "context": "osm_amusement_arcade",
+    "source": "Amusement Arcade",
+    "current": "Игровая аркада",
+    "suggested": "Зал аркадных автоматов",
+    "severity": "low",
+    "category": "tone",
+    "reason": "«Игровая аркада» is a word-for-word copy; «аркада» for a place means a row of arches.",
+    "status": "open"
+  },
+  {
+    "context": "osm_saddler",
+    "source": "Saddler",
+    "current": "Мастер по седлам",
+    "suggested": "Мастер по сёдлам",
+    "severity": "low",
+    "category": "formatting",
+    "reason": "Without «ё», speech engines can stress and pronounce «седлам» wrongly.",
+    "status": "open"
+  },
+  {
+    "context": "osm_model",
+    "source": "Model Shop",
+    "current": "Магазин моделей",
+    "suggested": "Магазин масштабных моделей",
+    "severity": "low",
+    "category": "meaning",
+    "reason": "«Магазин моделей» does not say what kind of models; these are scale models and kits.",
+    "status": "open"
+  },
+  {
+    "context": "osm_chocolate",
+    "source": "Chocolate Shop",
+    "current": "Шоколадный магазин",
+    "suggested": "Магазин шоколада",
+    "severity": "low",
+    "category": "tone",
+    "reason": "«Шоколадный магазин» literally says a shop made of chocolate.",
+    "status": "open"
+  },
+  {
+    "context": "osm_doctors",
+    "source": "Doctors",
+    "current": "Врачебная практика",
+    "suggested": "Кабинет врача",
+    "severity": "low",
+    "category": "tone",
+    "reason": "«Врачебная практика» is a copy of \"medical practice\" and in Russian means the profession, not a place.",
+    "status": "open"
+  },
+  {
+    "context": "osm_village_green",
+    "source": "Village Green",
+    "current": "Деревенская зелёная площадь",
+    "suggested": "Деревенская лужайка",
+    "severity": "low",
+    "category": "tone",
+    "reason": "«Деревенская зелёная площадь» is a word-for-word copy that sounds like a green-coloured square.",
+    "status": "open"
+  },
+  {
+    "context": "osm_kent_carriage_gap",
+    "source": "Kent Carriage Gap",
+    "current": "Кентский проём для экипажей",
+    "suggested": "Проезд для конных повозок",
+    "severity": "low",
+    "category": "tone",
+    "reason": "«Кентский проём для экипажей» is a word-for-word copy, and «экипаж» is also a crew.",
+    "status": "open"
+  }
+]

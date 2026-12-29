@@ -1,0 +1,502 @@
+[
+  {
+    "context": "osm_access_point",
+    "source": "Access Point",
+    "current": "Hozzáférési pont",
+    "suggested": "Mentési pont",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "This is the Wi-Fi/network term; the feature is a numbered sign quoted to emergency services.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_navigationaid",
+    "source": "Navigation Aid",
+    "current": "Hajózási jelzőeszköz",
+    "suggested": "Légi navigációs berendezés",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Hajózási means ship navigation; this is an aid for aircraft at an airfield.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_airfield",
+    "source": "Airfield",
+    "current": "Kisrepülőtér",
+    "suggested": "Katonai repülőtér",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Kisrepülőtér is a small civilian airfield; this is a military one, which the public can't use.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_beverages",
+    "source": "Beverages Shop",
+    "current": "Italbolt",
+    "suggested": "Italkereskedés",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Italbolt is a common Hungarian word for a cheap bar or pub, not a shop selling bottled drinks.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_sun_protection",
+    "source": "Sun Protection Shop",
+    "current": "Napvédő termékek boltja",
+    "suggested": "Árnyékolástechnika",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Sounds like a shop for sun cream, which the comment rules out; this is the trade word for awnings and blinds.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_coffee",
+    "source": "Coffee Shop",
+    "current": "Kávézó",
+    "suggested": "Kávébolt",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Kávézó is a cafe where you drink coffee; this shop sells beans or ground coffee and must differ from osm_cafe.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_diving",
+    "source": "Diving",
+    "current": "Merülés",
+    "suggested": "Műugrás",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Merülés is going underwater (scuba); this is diving into water from a board or tower.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_games",
+    "source": "Games Shop",
+    "current": "Társasjáték- és videojáték-bolt",
+    "suggested": "Társasjátékbolt",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Names video games, which the comment rules out (they are osm_video_games).",
+    "status": "changed"
+  },
+  {
+    "context": "osm_chalet",
+    "source": "Chalet",
+    "current": "Hegyi faház",
+    "suggested": "Nyaralóház",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Says a wooden house in the mountains; the tag is any rented holiday cottage.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_apartment",
+    "source": "Apartment",
+    "current": "Lakás",
+    "suggested": "Apartman",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Lakás is somebody's home; Apartman is the word for a flat rented to holidaymakers.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_horse_stile",
+    "source": "Horse Stile",
+    "current": "Lóátjáró",
+    "suggested": "Átléphető alacsony korlát",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Says a crossing for horses, which the comment rules out; it is a low barrier to step over.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_bowls",
+    "source": "Bowls",
+    "current": "Bowls",
+    "suggested": "Gyepbowling",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "The English word is left untranslated and is easily heard as Bowling, the name of tenpin bowling; osm_pitch_bowls already uses gyepbowling.",
+    "status": "open"
+  },
+  {
+    "context": "osm_entrance_named_with_destination",
+    "source": "%1$s %2$s from %3$s",
+    "current": "%1$s, %2$s, innen: %3$s",
+    "suggested": "%1$s, %2$s a(z) %3$s felől",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Innen means from here, so the entrance's street sounds like a direction away from the listener; felől says from that side.",
+    "status": "open"
+  },
+  {
+    "context": "osm_transit",
+    "source": "Transit Route",
+    "current": "Tömegközlekedési útvonal",
+    "suggested": "Városi vasútvonal",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Says a public transport route, such as a bus service; the feature is the tram, light rail or underground track.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_cycle_barrier",
+    "source": "Cycle Barrier",
+    "current": "Kerékpáros korlát",
+    "suggested": "Kerékpáros akadály",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Korlát is a railing or handrail; the feature is an obstacle that restricts bicycles.",
+    "status": "open"
+  },
+  {
+    "context": "osm_motorcycle_barrier",
+    "source": "Motorcycle Barrier",
+    "current": "Motorkerékpár-korlát",
+    "suggested": "Motorkerékpár-akadály",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Korlát is a railing or handrail; the feature is an obstacle that keeps motorcycles out.",
+    "status": "open"
+  },
+  {
+    "context": "osm_cattle_grid",
+    "source": "Cattle Guard",
+    "current": "Terelőrács",
+    "suggested": "Marharács",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Terelőrács (a diverting grid) doesn't say what it is; the listener needs to know it is a cattle grid underfoot.",
+    "status": "open"
+  },
+  {
+    "context": "osm_fire_flapper",
+    "source": "Fire Flapper",
+    "current": "Tűzcsapó",
+    "suggested": "Szikracsapó",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Differs from tűzcsap (fire hydrant) by one final vowel, so it is likely to be misheard.",
+    "status": "open"
+  },
+  {
+    "context": "osm_survey_point",
+    "source": "Survey Point",
+    "current": "Felmérési pont",
+    "suggested": "Földmérési pont",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Felmérés is an assessment or opinion survey; land surveying is földmérés.",
+    "status": "open"
+  },
+  {
+    "context": "osm_mast",
+    "source": "Mast",
+    "current": "Antennaárboc",
+    "suggested": "Magas tartóoszlop",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Says an aerial mast, but the comment says masts also carry lights and other equipment.",
+    "status": "open"
+  },
+  {
+    "context": "osm_signal",
+    "source": "Signal",
+    "current": "Jelzőberendezés",
+    "suggested": "Vasúti jelző",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Says signalling equipment of any kind; the feature is a railway signal.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_terminal",
+    "source": "Terminal",
+    "current": "Közlekedési terminál",
+    "suggested": "Repülőtéri terminál",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Says a transport terminal of any kind; the feature is an airport terminal building.",
+    "status": "open"
+  },
+  {
+    "context": "osm_surveillance",
+    "source": "Surveillance",
+    "current": "Megfigyelés",
+    "suggested": "Térfigyelő kamera",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Names the abstract activity (observation), not the surveillance camera.",
+    "status": "open"
+  },
+  {
+    "context": "osm_fireplace",
+    "source": "Fireplace",
+    "current": "Kandalló",
+    "suggested": "Kandallóbolt",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Names a fireplace, not the shop that sells them.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_handicraft",
+    "source": "Handicraft Shop",
+    "current": "Kézműves bolt",
+    "suggested": "Kézműves műhely",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Says a shop; the feature is a workshop where things are made by hand.",
+    "status": "open"
+  },
+  {
+    "context": "osm_retail",
+    "source": "Retail Shop",
+    "current": "Kiskereskedés",
+    "suggested": "Üzletház",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Names a retail business, not a building that contains shops.",
+    "status": "open"
+  },
+  {
+    "context": "osm_croquet",
+    "source": "Croquet",
+    "current": "Krokett",
+    "suggested": "Krokettpálya",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Krokett alone is heard first as the potato croquette; adding pálya makes it the game.",
+    "status": "open"
+  },
+  {
+    "context": "osm_clinic",
+    "source": "Clinic",
+    "current": "Klinika",
+    "suggested": "Rendelőintézet",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Klinika usually means a university hospital with beds; this is an outpatient centre with several doctors.",
+    "status": "open"
+  },
+  {
+    "context": "osm_tax",
+    "source": "Tax Office",
+    "current": "Adótanácsadó iroda",
+    "suggested": "Adóügyi iroda",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Always says tax adviser, but it can be the government tax office and the data doesn't say which.",
+    "status": "open"
+  },
+  {
+    "context": "osm_educational_institution",
+    "source": "Educational Institution",
+    "current": "Oktatási intézmény",
+    "suggested": "Oktatási szervezet irodája",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Sounds like a school, which the comment rules out; this is an organisation's office.",
+    "status": "open"
+  },
+  {
+    "context": "osm_painter",
+    "source": "Painter",
+    "current": "Festő",
+    "suggested": "Szobafestő",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Festő alone is also an artist, which the comment rules out.",
+    "status": "open"
+  },
+  {
+    "context": "osm_jeweller",
+    "source": "Jewellery Shop",
+    "current": "Ékszerbolt",
+    "suggested": "Ékszerész",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Same name as the jewellery shop (osm_jewelry), but this is a workshop that makes and repairs jewellery.",
+    "status": "open"
+  },
+  {
+    "context": "osm_vacant",
+    "source": "Vacant Property",
+    "current": "Üres ingatlan",
+    "suggested": "Üres üzlethelyiség",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Says any empty property; the feature is a closed, empty shop.",
+    "status": "open"
+  },
+  {
+    "context": "osm_trophy",
+    "source": "Trophy Shop",
+    "current": "Trófeabolt",
+    "suggested": "Kupák és érmek boltja",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Trófea usually means a hunting trophy; the shop sells cups, medals and awards.",
+    "status": "open"
+  },
+  {
+    "context": "osm_music",
+    "source": "Music Shop",
+    "current": "Zeneműbolt",
+    "suggested": "Lemezbolt",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Zeneműbolt is a sheet music shop; this one sells records and CDs.",
+    "status": "open"
+  },
+  {
+    "context": "osm_energy",
+    "source": "Energy Company",
+    "current": "Energiaszolgáltató",
+    "suggested": "Energetikai szaküzlet",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: the English says Energy Company but the comment describes a shop selling equipment such as solar panels; the Hungarian says a utility supplier.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_bunker_silo",
+    "source": "Bunker Silo",
+    "current": "Takarmánysiló",
+    "suggested": "Falközi siló",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Says any feed silo, including a tower silo, which the comment rules out.",
+    "status": "open"
+  },
+  {
+    "context": "osm_art",
+    "source": "Art Shop",
+    "current": "Művészeti bolt",
+    "suggested": "Műkereskedés",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Can be taken for an art supplies shop; this one sells works of art.",
+    "status": "open"
+  },
+  {
+    "context": "osm_insulation",
+    "source": "Insulation",
+    "current": "Szigetelés",
+    "suggested": "Épületszigetelő",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Names the material or the act, not the business that insulates buildings.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_wreck",
+    "source": "Wreck",
+    "current": "Roncs",
+    "suggested": "Hajóroncs",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Roncs alone is usually a wrecked car; the feature is a shipwreck.",
+    "status": "open"
+  },
+  {
+    "context": "osm_castle",
+    "source": "Castle",
+    "current": "Vár",
+    "suggested": "Vár vagy kastély",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Vár is only a fortified castle; the tag also covers palaces, which Hungarian calls kastély.",
+    "status": "open"
+  },
+  {
+    "context": "osm_swing_gate",
+    "source": "Swing Gate",
+    "current": "Lengőkapu",
+    "suggested": "Elforduló sorompó",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Says a gate that swings to and fro; the feature is a bar that turns sideways to let vehicles through.",
+    "status": "open"
+  },
+  {
+    "context": "osm_hampshire_gate",
+    "source": "Hampshire Gate",
+    "current": "Hampshire-kapu",
+    "suggested": "Nyitható drótkerítés",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "The English regional name means nothing in Hungarian; the feature is a piece of wire fence that opens.",
+    "status": "open"
+  },
+  {
+    "context": "osm_training_area",
+    "source": "Training Area",
+    "current": "Gyakorlóterület",
+    "suggested": "Katonai gyakorlótér",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Doesn't say it is military, so it sounds like a place to practise sport or driving.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_range",
+    "source": "Firing Range",
+    "current": "Lőtér",
+    "suggested": "Katonai lőtér",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Same name as the sport shooting range (osm_pitch_shooting); a listener needs to know it is military.",
+    "status": "open"
+  },
+  {
+    "context": "osm_sinkhole",
+    "source": "Sinkhole",
+    "current": "Víznyelő",
+    "suggested": "Talajbeszakadás",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Víznyelő in everyday use is a street drain; the feature is a collapsed hole in the ground.",
+    "status": "open"
+  },
+  {
+    "context": "osm_milestone",
+    "source": "Milestone",
+    "current": "Mérföldkő",
+    "suggested": "Kilométerkő",
+    "severity": "low",
+    "category": "meaning",
+    "reason": "Mérföldkő is mostly the figurative project milestone; the roadside stone is a kilométerkő.",
+    "status": "open"
+  },
+  {
+    "context": "osm_bobsleigh",
+    "source": "Bobsleigh",
+    "current": "Bob",
+    "suggested": "Bobpálya",
+    "severity": "low",
+    "category": "meaning",
+    "reason": "Bob alone is easily heard as a person's name; the feature is the track.",
+    "status": "open"
+  },
+  {
+    "context": "osm_farm",
+    "source": "Farm",
+    "current": "Gazdaság",
+    "suggested": "Farm",
+    "severity": "low",
+    "category": "meaning",
+    "reason": "Gazdaság heard alone is usually the economy.",
+    "status": "open"
+  },
+  {
+    "context": "osm_slipway",
+    "source": "Boat Ramp",
+    "current": "Hajócsúszda",
+    "suggested": "Sólya",
+    "severity": "low",
+    "category": "meaning",
+    "reason": "Csúszda is a playground or water slide; the boat ramp is a sólya.",
+    "status": "open"
+  }
+]

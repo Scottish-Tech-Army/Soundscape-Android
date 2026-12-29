@@ -1,0 +1,582 @@
+[
+  {
+    "context": "osm_coffee",
+    "source": "Coffee Shop",
+    "current": "Caffetteria",
+    "suggested": "Negozio di caffè",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "A caffetteria is a place to drink coffee, which the comment rules out; this shop sells coffee to take home.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_access_point",
+    "source": "Access Point",
+    "current": "Punto di accesso",
+    "suggested": "Punto di riferimento per i soccorsi",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Heard as a way in or a Wi-Fi access point, not a numbered sign to quote to the emergency services.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_fireplace",
+    "source": "Fireplace",
+    "current": "Caminetto",
+    "suggested": "Negozio di caminetti e stufe",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Names a fireplace, but the feature is a shop that sells fireplaces and stoves.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_sun_protection",
+    "source": "Sun Protection Shop",
+    "current": "Negozio di prodotti solari",
+    "suggested": "Negozio di tende da sole",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Means a shop for sun cream, which the comment rules out; this business makes and fits awnings and blinds.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_craft",
+    "source": "Craft Shop",
+    "current": "Negozio di artigianato",
+    "suggested": "Negozio di materiale per hobby creativi",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Means a shop selling finished handmade goods, which the comment rules out; it sells materials for arts and crafts.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_public_bath",
+    "source": "Public Bath",
+    "current": "Bagno pubblico",
+    "suggested": "Terme pubbliche",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Bagno pubblico is the everyday phrase for a public toilet, not a bathhouse.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_folly",
+    "source": "Folly",
+    "current": "Folly",
+    "suggested": "Edificio ornamentale",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "The English word means nothing to an Italian listener and sounds like folli (mad people).",
+    "status": "changed"
+  },
+  {
+    "context": "osm_dormitory",
+    "source": "Dormitory",
+    "current": "Dormitorio",
+    "suggested": "Residenza per studenti",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Dormitorio is a room with many beds or a night shelter for the homeless, not a student residence.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_diving",
+    "source": "Diving",
+    "current": "Immersione",
+    "suggested": "Tuffi",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Immersione is scuba diving, which the comment rules out; diving from a board or tower is tuffi.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_music",
+    "source": "Music Shop",
+    "current": "Negozio di musica e strumenti",
+    "suggested": "Negozio di dischi",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Says it sells instruments, which the comment gives to osm_musical_instrument; this shop sells records and CDs.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_energy",
+    "source": "Energy Company",
+    "current": "Fornitore di energia",
+    "suggested": "Negozio di impianti per l'energia",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: the English \"Energy Company\" contradicts its comment; this is heard as an energy supplier, not a shop selling equipment such as solar panels.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_rigger",
+    "source": "Rigger",
+    "current": "Addetto al montaggio di impianti di sollevamento",
+    "suggested": "Attrezzatore di barche a vela",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Describes a fitter of lifting equipment; the comment means a workshop for the ropes and rigging of sailing boats.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_insulation",
+    "source": "Insulation",
+    "current": "Isolamento",
+    "suggested": "Impresa di isolamento termico",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Isolamento heard alone means isolation or quarantine, and doesn't name a business that insulates buildings.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_food",
+    "source": "Food Outlet",
+    "current": "Punto ristoro",
+    "suggested": "Negozio di alimentari",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Punto ristoro is a place to eat and drink, but this is a shop that sells food and not a restaurant.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_airfield",
+    "source": "Airfield",
+    "current": "Aviosuperficie",
+    "suggested": "Aeroporto militare",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "In Italy an aviosuperficie is a small civil airstrip; this is a military airfield.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_beach_resort",
+    "source": "Beach Resort",
+    "current": "Località balneare",
+    "suggested": "Stabilimento balneare",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Località balneare is a seaside town, not a single beach facility.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_college",
+    "source": "College",
+    "current": "Istituto universitario",
+    "suggested": "Istituto di formazione post-diploma",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Istituto universitario says it is a university, which the comment rules out.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_horse_stile",
+    "source": "Horse Stile",
+    "current": "Passaggio per cavalli",
+    "suggested": "Barriera scavalcabile dai cavalli",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Heard as a crossing or way through for horses, and hides that there is a low barrier to step over.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_bus_guideway",
+    "source": "Bus Guideway",
+    "current": "Percorso guidato per autobus",
+    "suggested": "Corsia a guida vincolata per autobus",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Percorso guidato is the usual phrase for a guided tour, and percorso is also the app's word for a route.",
+    "status": "open"
+  },
+  {
+    "context": "osm_waste_disposal",
+    "source": "Waste Disposal",
+    "current": "Smaltimento rifiuti",
+    "suggested": "Cassonetti dei rifiuti",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Names the process of waste disposal rather than the large bins where people bring rubbish.",
+    "status": "open"
+  },
+  {
+    "context": "osm_signal",
+    "source": "Signal",
+    "current": "Segnale",
+    "suggested": "Segnale ferroviario",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Segnale alone is any sign or signal; nothing says it is a railway signal.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_surveillance",
+    "source": "Surveillance",
+    "current": "Sorveglianza",
+    "suggested": "Telecamera di sorveglianza",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Names the activity, not the camera, so it is unclear when heard alone.",
+    "status": "open"
+  },
+  {
+    "context": "osm_bollard",
+    "source": "Bollard",
+    "current": "Dissuasore",
+    "suggested": "Paletto",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Dissuasore alone is easily taken for a speed bump (dissuasore di velocità); the obstacle is a post.",
+    "status": "open"
+  },
+  {
+    "context": "osm_handicraft",
+    "source": "Handicraft Shop",
+    "current": "Negozio di prodotti artigianali",
+    "suggested": "Laboratorio artigianale",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "This is a workshop where things are made by hand, not a shop selling handmade products.",
+    "status": "open"
+  },
+  {
+    "context": "osm_retail",
+    "source": "Retail Shop",
+    "current": "Negozio al dettaglio",
+    "suggested": "Edificio con negozi",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Names a single retail shop, but the feature is a building that contains shops.",
+    "status": "open"
+  },
+  {
+    "context": "osm_multi",
+    "source": "Multi-use",
+    "current": "Polifunzionale",
+    "suggested": "Impianto polisportivo",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "An adjective with no noun; heard alone it doesn't say that this is a sports ground or hall.",
+    "status": "open"
+  },
+  {
+    "context": "osm_chalet",
+    "source": "Chalet",
+    "current": "Chalet",
+    "suggested": "Casa vacanze",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "In Italian a chalet is an Alpine wooden house; the feature is any self-catering holiday cottage.",
+    "status": "open"
+  },
+  {
+    "context": "osm_apartment",
+    "source": "Apartment",
+    "current": "Appartamento",
+    "suggested": "Appartamento per vacanze",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Doesn't say it is a holiday let, and differs from osm_apartments (a block of flats) only by its last vowel.",
+    "status": "open"
+  },
+  {
+    "context": "osm_gambling",
+    "source": "Gambling Venue",
+    "current": "Sala da gioco",
+    "suggested": "Locale per il gioco d'azzardo",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Sala da gioco is easily misheard as Sala giochi, the name of the amusement arcade.",
+    "status": "open"
+  },
+  {
+    "context": "osm_range",
+    "source": "Firing Range",
+    "current": "Poligono di tiro",
+    "suggested": "Poligono di tiro militare",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Same name as the sport shooting ranges; a listener needs to know that this one is military.",
+    "status": "open"
+  },
+  {
+    "context": "osm_danger_area",
+    "source": "Danger Area",
+    "current": "Area pericolosa",
+    "suggested": "Zona militare pericolosa",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Doesn't say that the danger is military, and duplicates osm_dangerous_area.",
+    "status": "open"
+  },
+  {
+    "context": "osm_training_area",
+    "source": "Training Area",
+    "current": "Area di addestramento",
+    "suggested": "Area di addestramento militare",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Without militare it can be heard as a dog training area.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_garage",
+    "source": "Garage",
+    "current": "Autorimessa",
+    "suggested": "Garage",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Autorimessa usually suggests a commercial or public garage; a private one is a garage in everyday Italian.",
+    "status": "open"
+  },
+  {
+    "context": "osm_wilderness_hut",
+    "source": "Wilderness Hut",
+    "current": "Rifugio isolato",
+    "suggested": "Bivacco",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Rifugio suggests a staffed mountain hut with food and beds; an unstaffed remote shelter is a bivacco.",
+    "status": "open"
+  },
+  {
+    "context": "osm_roundhouse",
+    "source": "Roundhouse",
+    "current": "Rotonda ferroviaria",
+    "suggested": "Rimessa per locomotive",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Rotonda is the app's word for a roundabout, so this can be heard as a railway roundabout rather than a locomotive shed.",
+    "status": "open"
+  },
+  {
+    "context": "osm_water_works",
+    "source": "Water Works",
+    "current": "Impianto idrico",
+    "suggested": "Impianto di potabilizzazione",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Impianto idrico is a plumbing or water supply system, not a plant that makes water safe to drink.",
+    "status": "open"
+  },
+  {
+    "context": "osm_weir",
+    "source": "Weir",
+    "current": "Sbarramento",
+    "suggested": "Sbarramento fluviale",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Sbarramento alone can be heard as a barrier or roadblock across the way; it needs the river.",
+    "status": "open"
+  },
+  {
+    "context": "osm_studio",
+    "source": "Studio",
+    "current": "Studio",
+    "suggested": "Studio radiotelevisivo",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Studio alone is normally a professional's office in Italian, not a broadcasting studio.",
+    "status": "open"
+  },
+  {
+    "context": "osm_chemist",
+    "source": "Chemist Shop",
+    "current": "Parafarmacia",
+    "suggested": "Negozio di prodotti per l'igiene e la casa",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "A parafarmacia sells over-the-counter medicines with a pharmacist present; this shop sells toiletries, cosmetics and cleaning products.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_swing_gate",
+    "source": "Swing Gate",
+    "current": "Cancello a battente",
+    "suggested": "Sbarra girevole",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Cancello a battente is an ordinary hinged gate; this is a bar or pole that turns sideways.",
+    "status": "open"
+  },
+  {
+    "context": "osm_stile",
+    "source": "Stile",
+    "current": "Scalino per recinzione",
+    "suggested": "Scaletta sulla recinzione",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "A step for a fence is hard to understand and doesn't convey steps for climbing over it.",
+    "status": "open"
+  },
+  {
+    "context": "osm_hampshire_gate",
+    "source": "Hampshire Gate",
+    "current": "Cancello Hampshire",
+    "suggested": "Cancello di filo metallico",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Hampshire means nothing to an Italian listener; it is a gate made of wire fence.",
+    "status": "open"
+  },
+  {
+    "context": "osm_town",
+    "source": "Town",
+    "current": "Paese",
+    "suggested": "Cittadina",
+    "severity": "medium",
+    "category": "terminology",
+    "reason": "Same name as osm_village, so a town and a village can't be told apart in search results (already an open question in it.md).",
+    "status": "open"
+  },
+  {
+    "context": "confect_name_to_locked_gate_via",
+    "source": "%1$s to locked gate via %2$s",
+    "current": "%1$s fino a un cancello chiuso a chiave tramite %2$s",
+    "suggested": "%1$s fino a un cancello chiuso a chiave, passando per %2$s",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Tramite means by means of, so this is heard as a gate locked by means of a bridge or steps.",
+    "status": "open"
+  },
+  {
+    "context": "confect_name_to_no_access_gate_via",
+    "source": "%1$s to no-access gate via %2$s",
+    "current": "%1$s fino a un cancello con divieto di accesso tramite %2$s",
+    "suggested": "%1$s fino a un cancello con divieto di accesso, passando per %2$s",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Tramite means by means of and attaches to the gate or the access, not to what the path passes.",
+    "status": "open"
+  },
+  {
+    "context": "confect_name_to_via",
+    "source": "%1$s to %2$s via %3$s",
+    "current": "%1$s che porta {it:a %2$s} tramite %3$s",
+    "suggested": "%1$s che porta {it:a %2$s} passando per %3$s",
+    "severity": "low",
+    "category": "tone",
+    "reason": "Tramite (by means of) is not used for a way that goes over a bridge or up steps; passando per is.",
+    "status": "open"
+  },
+  {
+    "context": "confect_name_via",
+    "source": "%1$s via %2$s",
+    "current": "%1$s tramite %2$s",
+    "suggested": "%1$s che passa per %2$s",
+    "severity": "low",
+    "category": "tone",
+    "reason": "Tramite (by means of) is not used for a way that goes over a bridge or up steps.",
+    "status": "open"
+  },
+  {
+    "context": "confect_name_to_dead_end_via",
+    "source": "%1$s to dead end via %2$s",
+    "current": "%1$s senza uscita tramite %2$s",
+    "suggested": "%1$s senza uscita che passa per %2$s",
+    "severity": "low",
+    "category": "tone",
+    "reason": "Tramite (by means of) is unnatural here, and can be heard as no way out by the steps or bridge.",
+    "status": "open"
+  },
+  {
+    "context": "osm_cycle_barrier",
+    "source": "Cycle Barrier",
+    "current": "Barriera di accesso al transito di biciclette",
+    "suggested": "Barriera per biciclette",
+    "severity": "low",
+    "category": "tone",
+    "reason": "The current phrase is garbled (barrier of access to the transit of bicycles) and long to hear.",
+    "status": "open"
+  },
+  {
+    "context": "osm_waste_basket",
+    "source": "Waste Basket",
+    "current": "Contenitore per rifiuti",
+    "suggested": "Cestino dei rifiuti",
+    "severity": "low",
+    "category": "tone",
+    "reason": "A litter bin is a cestino; contenitore per rifiuti suggests a large refuse container.",
+    "status": "open"
+  },
+  {
+    "context": "osm_navigationaid",
+    "source": "Navigation Aid",
+    "current": "Aiuto alla navigazione",
+    "suggested": "Aiuto alla navigazione aerea",
+    "severity": "low",
+    "category": "meaning",
+    "reason": "Doesn't say that it is for aircraft, so it suggests ships or a navigation app.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_stone",
+    "source": "Stone",
+    "current": "Pietra eretta",
+    "suggested": "Masso",
+    "severity": "low",
+    "category": "meaning",
+    "reason": "Pietra eretta is only a menhir, while the feature is also any single large boulder.",
+    "status": "open"
+  },
+  {
+    "context": "osm_static_caravan",
+    "source": "Static Caravan",
+    "current": "Caravan statico",
+    "suggested": "Casa mobile",
+    "severity": "low",
+    "category": "tone",
+    "reason": "Word-for-word copy of the English; Italian says casa mobile.",
+    "status": "open"
+  },
+  {
+    "context": "osm_bunker",
+    "source": "Bunker",
+    "current": "Bunker sotterraneo",
+    "suggested": "Bunker militare",
+    "severity": "low",
+    "category": "meaning",
+    "reason": "Adds that it is underground, which the comment doesn't say and is often untrue.",
+    "status": "open"
+  },
+  {
+    "context": "osm_bed",
+    "source": "Bed Shop",
+    "current": "Negozio di letti e arredamento per camere",
+    "suggested": "Negozio di letti e materassi",
+    "severity": "low",
+    "category": "meaning",
+    "reason": "Says bedroom furniture and leaves out mattresses, and is long to hear.",
+    "status": "open"
+  },
+  {
+    "context": "osm_transportation",
+    "source": "Transportation Facility",
+    "current": "Struttura di trasporto",
+    "suggested": "Edificio per il trasporto pubblico",
+    "severity": "low",
+    "category": "tone",
+    "reason": "Struttura di trasporto is a literal copy and doesn't say that this is a public transport building.",
+    "status": "open"
+  },
+  {
+    "context": "osm_forestry",
+    "source": "Forestry",
+    "current": "Gestione forestale",
+    "suggested": "Ufficio forestale",
+    "severity": "low",
+    "category": "meaning",
+    "reason": "Names the activity of forest management rather than the office.",
+    "status": "open"
+  },
+  {
+    "context": "osm_kent_carriage_gap",
+    "source": "Kent Carriage Gap",
+    "current": "Passaggio per carrozze tipo Kent",
+    "suggested": "Paletti con passaggio per carrozze",
+    "severity": "low",
+    "category": "tone",
+    "reason": "Tipo Kent means nothing to an Italian listener, and the posts, which are the obstacle, aren't mentioned.",
+    "status": "open"
+  }
+]

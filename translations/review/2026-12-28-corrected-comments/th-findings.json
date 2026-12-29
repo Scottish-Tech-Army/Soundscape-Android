@@ -1,0 +1,562 @@
+[
+  {
+    "context": "osm_navigationaid",
+    "source": "Navigation Aid",
+    "current": "เครื่องช่วยเดินเรือ",
+    "suggested": "เครื่องช่วยเดินอากาศ",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Current text means an aid for navigating ships; this one guides aircraft at an airfield.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_transit",
+    "source": "Transit Route",
+    "current": "เส้นทางขนส่งสาธารณะ",
+    "suggested": "ทางรถไฟฟ้า",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Current text means a public transport route or service; the comment says it is the track itself.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_access_point",
+    "source": "Access Point",
+    "current": "จุดเข้าถึง",
+    "suggested": "ป้ายระบุตำแหน่งฉุกเฉิน",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Current text is the literal network-style 'access point' and says nothing about a sign for telling emergency services where you are.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_pylon",
+    "source": "Pylon",
+    "current": "เสาไพลอน",
+    "suggested": "เสาไฟฟ้าแรงสูง",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "The loanword suggests a tall advertising sign or a bridge pylon; the everyday name for a power-line tower is the high-voltage pole.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_surveillance",
+    "source": "Surveillance",
+    "current": "จุดเฝ้าระวัง",
+    "suggested": "กล้องวงจรปิด",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Current text means a watch or monitoring point; the feature is a CCTV camera.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_fireplace",
+    "source": "Fireplace",
+    "current": "เตาผิง",
+    "suggested": "ร้านเตาผิง",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Current text names a fireplace itself, but the feature is a shop that sells them.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_sun_protection",
+    "source": "Sun Protection Shop",
+    "current": "ร้านอุปกรณ์กันแดด",
+    "suggested": "ร้านกันสาดและมู่ลี่",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Current text suggests sunscreen and sun gear; the business makes and fits awnings and blinds.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_diving",
+    "source": "Diving",
+    "current": "ดำน้ำ",
+    "suggested": "กระโดดน้ำ",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Current text means going underwater (scuba or snorkelling); this is diving into water from a board or tower.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_craft",
+    "source": "Craft Shop",
+    "current": "ร้านงานฝีมือ",
+    "suggested": "ร้านอุปกรณ์งานฝีมือ",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Current text suggests a shop selling finished handmade things, which the comment rules out; it sells craft materials.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_tea",
+    "source": "Tea Shop",
+    "current": "ร้านชา",
+    "suggested": "ร้านขายใบชา",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Current text is heard as a place to drink tea, which the comment rules out; it sells tea to take home.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_coffee",
+    "source": "Coffee Shop",
+    "current": "ร้านกาแฟ",
+    "suggested": "ร้านขายเมล็ดกาแฟ",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Current text is the same as osm_cafe and means a place to drink coffee; this shop sells coffee to take home.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_adult_gaming_centre",
+    "source": "Gambling Arcade",
+    "current": "ศูนย์เกมสำหรับผู้ใหญ่",
+    "suggested": "ร้านตู้เกมพนัน",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Current text says 'games centre for adults' and gives no hint of gambling machines.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_rc_car",
+    "source": "Remote-Control Car",
+    "current": "รถบังคับวิทยุ",
+    "suggested": "สนามรถบังคับวิทยุ",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Current text names the model car; the comment says it is the track, not the car.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_paddle_tennis",
+    "source": "Paddle Tennis",
+    "current": "พาเดิลเทนนิส",
+    "suggested": "สนามพาเดล",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Current text names North American paddle tennis; the comment says these are padel courts, called สนามพาเดล elsewhere.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_climbing_adventure",
+    "source": "Climbing Adventure",
+    "current": "กิจกรรมปีนผา",
+    "suggested": "สวนผจญภัยไต่เชือก",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Current text means rock-climbing activity; the feature is a rope-walk adventure park.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_vacant",
+    "source": "Vacant Property",
+    "current": "พื้นที่ว่าง",
+    "suggested": "ร้านค้าว่าง",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Current text means empty space or free area; the feature is an empty, closed shop.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_games",
+    "source": "Games Shop",
+    "current": "ร้านเกม",
+    "suggested": "ร้านขายบอร์ดเกม",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Current text is the everyday Thai name for a computer gaming cafe; this shop sells board and card games.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_bunker_silo",
+    "source": "Bunker Silo",
+    "current": "ไซโลเก็บพืชผล",
+    "suggested": "บ่อหมักหญ้าอาหารสัตว์",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Current text is heard as a tower silo for crops, which the comment rules out; this is an open-topped silage store.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_rigger",
+    "source": "Rigger",
+    "current": "ช่างติดตั้งอุปกรณ์ยก",
+    "suggested": "ช่างติดตั้งเสาและเชือกเรือใบ",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Current text means an installer of lifting gear; this trade rigs sailing boats.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_forestry",
+    "source": "Forestry",
+    "current": "พื้นที่ป่าไม้",
+    "suggested": "สำนักงานป่าไม้",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Current text means a forest area; the comment says it is a forestry office, not the forest.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_insulation",
+    "source": "Insulation",
+    "current": "ฉนวนกันความร้อน",
+    "suggested": "ช่างติดตั้งฉนวนกันความร้อน",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Current text names the insulation material; the comment says it is the business that fits it.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_airfield",
+    "source": "Airfield",
+    "current": "สนามบินขนาดเล็ก",
+    "suggested": "สนามบินทหาร",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Current text says a small airfield and omits that it is military.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_wreck",
+    "source": "Wreck",
+    "current": "ซากยานพาหนะ",
+    "suggested": "ซากเรือ",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Current text means a wrecked vehicle; the feature is a shipwreck.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_sally_port",
+    "source": "Sally Port",
+    "current": "ประตูทางออกลับ",
+    "suggested": "ประตูนิรภัยสองชั้น",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Current text means a secret exit door; this is a secure controlled entrance with two sets of doors.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_chemist",
+    "source": "Chemist Shop",
+    "current": "ร้านเภสัชกรรม",
+    "suggested": "ร้านขายของใช้ส่วนตัว",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Current text means a pharmacy, which the comment rules out; the shop sells toiletries and cosmetics.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_training_area",
+    "source": "Training Area",
+    "current": "พื้นที่ฝึกซ้อม",
+    "suggested": "พื้นที่ฝึกทหาร",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Current text sounds like a sports practice area and omits that it is military.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_health_food",
+    "source": "Health Food",
+    "current": "ร้านอาหารเพื่อสุขภาพ",
+    "suggested": "ร้านขายสินค้าเพื่อสุขภาพ",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Current text is heard as a restaurant serving healthy food; it is a shop for health food and supplements.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_entrance_with_destination",
+    "source": "%1$s %2$s",
+    "current": "%1$s %2$s",
+    "suggested": "%2$s %1$s",
+    "severity": "medium",
+    "category": "formatting",
+    "reason": "Thai puts the entrance before the place; the current order runs the two nouns together, which the comment warns about.",
+    "status": "open"
+  },
+  {
+    "context": "osm_entrance_named_with_destination",
+    "source": "%1$s %2$s from %3$s",
+    "current": "%1$s %2$s จาก %3$s",
+    "suggested": "%2$s %1$s จาก %3$s",
+    "severity": "medium",
+    "category": "formatting",
+    "reason": "Thai puts the entrance before the place; the current order runs the two nouns together, which the comment warns about.",
+    "status": "open"
+  },
+  {
+    "context": "osm_information",
+    "source": "Information",
+    "current": "ป้ายข้อมูล",
+    "suggested": "ข้อมูลสำหรับนักท่องเที่ยว",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Current text says a sign, but the feature may equally be a map or an office.",
+    "status": "open"
+  },
+  {
+    "context": "osm_highway_ramp",
+    "source": "Highway Ramp",
+    "current": "ทางลาดเชื่อมทางหลวง",
+    "suggested": "ทางเชื่อมเข้าออกทางหลวง",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Current text uses the word for a sloping ramp, which the comment rules out.",
+    "status": "open"
+  },
+  {
+    "context": "osm_turntable",
+    "source": "Turntable",
+    "current": "แท่นหมุน",
+    "suggested": "วงเวียนกลับรถจักร",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Current text means any rotating platform and does not say it turns locomotives.",
+    "status": "open"
+  },
+  {
+    "context": "osm_signal",
+    "source": "Signal",
+    "current": "สัญญาณ",
+    "suggested": "สัญญาณรถไฟ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Bare 'signal' is easily heard as a phone or traffic signal; it is a railway signal.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_multi",
+    "source": "Multi-use",
+    "current": "อเนกประสงค์",
+    "suggested": "สนามกีฬาอเนกประสงค์",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Current text is only the adjective 'multipurpose' with no noun, so it is meaningless when heard alone.",
+    "status": "open"
+  },
+  {
+    "context": "osm_apartment",
+    "source": "Apartment",
+    "current": "อพาร์ตเมนต์",
+    "suggested": "ห้องพักตากอากาศ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Same name as osm_apartments (a block of flats); this is a single flat rented by holidaymakers.",
+    "status": "open"
+  },
+  {
+    "context": "osm_cliff_diving",
+    "source": "Cliff Diving",
+    "current": "กระโดดหน้าผา",
+    "suggested": "กระโดดน้ำจากหน้าผา",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Current text says only 'jumping off a cliff' and leaves out the water, so it can be heard as something alarming.",
+    "status": "open"
+  },
+  {
+    "context": "osm_antiques",
+    "source": "Antique Shop",
+    "current": "ร้านของเก่า",
+    "suggested": "ร้านขายของโบราณ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "ของเก่า is also the everyday word for junk and scrap bought for recycling, so it can be heard as a scrap dealer.",
+    "status": "open"
+  },
+  {
+    "context": "osm_confectionery",
+    "source": "Confectionery Shop",
+    "current": "ร้านขนมหวาน",
+    "suggested": "ร้านลูกกวาด",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "ขนมหวาน is heard as desserts, so it suggests a dessert cafe rather than a sweet shop.",
+    "status": "open"
+  },
+  {
+    "context": "osm_appliance",
+    "source": "Appliance Shop",
+    "current": "ร้านเครื่องใช้ในครัวเรือน",
+    "suggested": "ร้านเครื่องใช้ไฟฟ้าในบ้าน",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Current text means household utensils and is practically the same as osm_houseware; it should say electrical appliances.",
+    "status": "open"
+  },
+  {
+    "context": "osm_electronics",
+    "source": "Electronics Shop",
+    "current": "ร้านเครื่องใช้ไฟฟ้า",
+    "suggested": "ร้านอุปกรณ์อิเล็กทรอนิกส์",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Current text means electrical appliances, and by ear is almost the same as osm_electrical (ร้านอุปกรณ์ไฟฟ้า).",
+    "status": "open"
+  },
+  {
+    "context": "osm_consumer_electronics_store",
+    "source": "Electronics Shop",
+    "current": "ร้านเครื่องใช้ไฟฟ้า",
+    "suggested": "ร้านอุปกรณ์อิเล็กทรอนิกส์",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Same meaning and same fault as osm_electronics: the current text means electrical appliances.",
+    "status": "open"
+  },
+  {
+    "context": "osm_public",
+    "source": "Public Facility",
+    "current": "สิ่งอำนวยความสะดวกสาธารณะ",
+    "suggested": "อาคารบริการสาธารณะ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Current text means public amenities, such as toilets or benches; the feature is a public building.",
+    "status": "open"
+  },
+  {
+    "context": "osm_educational_institution",
+    "source": "Educational Institution",
+    "current": "สถาบันการศึกษา",
+    "suggested": "สำนักงานองค์กรการศึกษา",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: the English and the current text name a school or college itself, but the comment says it is an educational organisation's office.",
+    "status": "open"
+  },
+  {
+    "context": "osm_energy",
+    "source": "Energy Company",
+    "current": "บริษัทพลังงาน",
+    "suggested": "ร้านอุปกรณ์พลังงาน",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: the English and the current text say an energy company, but the comment describes a shop selling equipment such as solar panels.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_free_flying",
+    "source": "Free Flight",
+    "current": "พื้นที่กีฬาการบินอิสระ",
+    "suggested": "จุดร่มร่อนและเครื่องร่อน",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Current text is a literal 'free flight sport area' that a listener would not connect with paragliding and hang gliding.",
+    "status": "open"
+  },
+  {
+    "context": "osm_food",
+    "source": "Food Outlet",
+    "current": "ร้านจำหน่ายอาหาร",
+    "suggested": "ร้านขายอาหารและของชำ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Current text is also used for eateries, and the comment says it is not a restaurant.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_swing_gate",
+    "source": "Swing Gate",
+    "current": "ประตูบานสวิง",
+    "suggested": "ไม้กั้นแบบเปิดด้านข้าง",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Current text is heard as a swing door; the feature is a bar that turns sideways to let vehicles through.",
+    "status": "open"
+  },
+  {
+    "context": "osm_hampshire_gate",
+    "source": "Hampshire Gate",
+    "current": "ประตูแบบแฮมป์เชียร์",
+    "suggested": "ประตูรั้วลวด",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "The transliterated English county name tells a Thai listener nothing; it is a gate made of wire fence.",
+    "status": "open"
+  },
+  {
+    "context": "osm_range",
+    "source": "Firing Range",
+    "current": "สนามยิงปืน",
+    "suggested": "สนามยิงปืนทหาร",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Same name as the sport shooting range (osm_shooting); this one is military and a listener needs to know.",
+    "status": "open"
+  },
+  {
+    "context": "osm_pavillion",
+    "source": "Pavilion",
+    "current": "ศาลา",
+    "suggested": "อาคารข้างสนามกีฬา",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Same name as osm_covered_pavilion, an open shelter, which the comment rules out; this is a building beside a sports ground.",
+    "status": "open"
+  },
+  {
+    "context": "menu_manage_locale",
+    "source": "Locale",
+    "current": "ภาษาและท้องถิ่น",
+    "suggested": "ภาษาและภูมิภาค",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "ท้องถิ่น means 'local'; phone settings in Thai call this language and region ภาษาและภูมิภาค.",
+    "status": "open"
+  },
+  {
+    "context": "osm_water_fountain",
+    "source": "Water Fountain",
+    "current": "น้ำพุสำหรับดื่มน้ำ",
+    "suggested": "จุดบริการน้ำดื่ม",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "Word-for-word 'fountain for drinking water', which still suggests a decorative fountain.",
+    "status": "open"
+  },
+  {
+    "context": "osm_funeral_directors",
+    "source": "Funeral Home",
+    "current": "ธุรกิจจัดงานศพ",
+    "suggested": "บริการจัดงานศพ",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "Current text says 'funeral-arranging business', an abstract phrase nobody uses for the place.",
+    "status": "open"
+  },
+  {
+    "context": "osm_window_blind",
+    "source": "Window Blind Shop",
+    "current": "ร้านม่านบังตา",
+    "suggested": "ร้านมู่ลี่",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "The everyday Thai word for window blinds is มู่ลี่.",
+    "status": "open"
+  },
+  {
+    "context": "osm_beauty",
+    "source": "Beauty Shop",
+    "current": "ร้านความงาม",
+    "suggested": "ร้านเสริมสวย",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "Current text is a literal 'beauty shop'; the everyday name for a beauty salon is ร้านเสริมสวย.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_doityourself",
+    "source": "DIY Shop",
+    "current": "ร้านอุปกรณ์ทำเอง (DIY)",
+    "suggested": "ร้านอุปกรณ์ซ่อมแซมบ้าน",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "Current text is a literal 'do-it-yourself equipment shop' with an English abbreviation in brackets.",
+    "status": "open"
+  }
+]

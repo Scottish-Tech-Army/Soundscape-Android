@@ -1,0 +1,502 @@
+[
+  {
+    "context": "stationary_on_way",
+    "source": "Not moving on %1$s",
+    "current": "Sense moviment a %1$s",
+    "suggested": "Sense moure't a %1$s",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Sounds like there is no activity or traffic on the road; it should say that the user isn't moving.",
+    "status": "open"
+  },
+  {
+    "context": "menu_manage_locale",
+    "source": "Locale",
+    "current": "Idioma",
+    "suggested": "Idioma i regió",
+    "severity": "low",
+    "category": "meaning",
+    "reason": "Says only \"Language\", but the group also holds region and distance units.",
+    "status": "open"
+  },
+  {
+    "context": "osm_covered_pavilion",
+    "source": "Covered Pavilion",
+    "current": "Pavelló cobert",
+    "suggested": "Porxo",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Pavelló» is the everyday word for a sports hall, which the comment rules out; this is an open roof on posts.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_trunk",
+    "source": "Trunk Road",
+    "current": "Via ràpida",
+    "suggested": "Carretera principal",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Via ràpida» is a specific fast road closed to pedestrians; the tag is any important main road (the only other string with the suggested name, osm_highway, is not in use).",
+    "status": "open"
+  },
+  {
+    "context": "osm_transit",
+    "source": "Transit Route",
+    "current": "Ruta de transport públic",
+    "suggested": "Via de tramvia o metro",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Public transport route\" names a service, but the feature is the tram, light rail or underground track itself.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_highway_ramp",
+    "source": "Highway Ramp",
+    "current": "Rampa d'accés",
+    "suggested": "Ramal d'autopista",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Rampa d'accés» is what a wheelchair access ramp is called, which the comment rules out (rarely if ever heard).",
+    "status": "changed"
+  },
+  {
+    "context": "osm_assembly_point",
+    "source": "Assembly Point",
+    "current": "Punt de trobada",
+    "suggested": "Punt de trobada d'emergència",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Punt de trobada» alone is any meeting point, as in an airport; nothing says it is for emergencies.",
+    "status": "open"
+  },
+  {
+    "context": "osm_fountain",
+    "source": "Fountain",
+    "current": "Font",
+    "suggested": "Font ornamental",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Font» alone is usually understood as a fountain you can drink from, and it must be told apart from osm_water_fountain.",
+    "status": "open"
+  },
+  {
+    "context": "osm_access_point",
+    "source": "Access Point",
+    "current": "Punt d'accés",
+    "suggested": "Punt de localització d'emergència",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "\"Access point\" is heard as an entrance or a Wi-Fi point; it is a numbered sign for telling emergency services where you are.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_mast",
+    "source": "Mast",
+    "current": "Pal d'antena",
+    "suggested": "Pal alt",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Says it is an aerial mast, but the comment says it may carry lights or other equipment.",
+    "status": "open"
+  },
+  {
+    "context": "osm_signal",
+    "source": "Signal",
+    "current": "Senyal",
+    "suggested": "Senyal ferroviari",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Senyal» alone is heard as a road sign; this is a railway signal.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_surveillance",
+    "source": "Surveillance",
+    "current": "Vigilància",
+    "suggested": "Càmera de vigilància",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Names the activity (or a guard service), not the camera.",
+    "status": "open"
+  },
+  {
+    "context": "osm_static_caravan",
+    "source": "Static Caravan",
+    "current": "Caravana estàtica",
+    "suggested": "Caravana fixa",
+    "severity": "low",
+    "category": "tone",
+    "reason": "«Caravana estàtica» is a word-for-word copy of the English.",
+    "status": "open"
+  },
+  {
+    "context": "osm_block",
+    "source": "Block",
+    "current": "Bloc",
+    "suggested": "Bloc de formigó",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Bloc» alone is commonly heard as a block of flats, which the comment rules out.",
+    "status": "open"
+  },
+  {
+    "context": "osm_waste_disposal",
+    "source": "Waste Disposal",
+    "current": "Punt d'eliminació de residus",
+    "suggested": "Contenidors d'escombraries",
+    "severity": "low",
+    "category": "tone",
+    "reason": "Bureaucratic copy of the English that suggests a waste treatment site; these are large bins for household rubbish.",
+    "status": "open"
+  },
+  {
+    "context": "osm_fireplace",
+    "source": "Fireplace",
+    "current": "Llar de foc",
+    "suggested": "Botiga de llars de foc",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Names a fireplace, but this is a shop that sells them.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_sun_protection",
+    "source": "Sun Protection Shop",
+    "current": "Botiga de protecció solar",
+    "suggested": "Botiga de tendals",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Heard as a shop for sun cream, which the comment rules out; the business makes and fits awnings and blinds.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_metal_construction",
+    "source": "Metal Construction",
+    "current": "Construcció metàl·lica",
+    "suggested": "Taller de construccions metàl·liques",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Heard as a metal structure rather than a metalworking business.",
+    "status": "open"
+  },
+  {
+    "context": "osm_handicraft",
+    "source": "Handicraft Shop",
+    "current": "Botiga d'artesania",
+    "suggested": "Taller d'artesania",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "It is a workshop where things are made, not a shop, and it shares its name with osm_craft.",
+    "status": "open"
+  },
+  {
+    "context": "osm_craft",
+    "source": "Craft Shop",
+    "current": "Botiga d'artesania",
+    "suggested": "Botiga de manualitats",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Botiga d'artesania» sells finished handmade things, which the comment rules out; this shop sells craft materials.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_biergarten",
+    "source": "Beer Garden",
+    "current": "Jardí de cervesa",
+    "suggested": "Cerveseria a l'aire lliure",
+    "severity": "low",
+    "category": "tone",
+    "reason": "«Jardí de cervesa» is a word-for-word copy that Catalan speakers don't use.",
+    "status": "open"
+  },
+  {
+    "context": "osm_retail",
+    "source": "Retail Shop",
+    "current": "Botiga de venda al detall",
+    "suggested": "Edifici de botigues",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Names a single retail shop, but this is a building that contains shops.",
+    "status": "open"
+  },
+  {
+    "context": "osm_chalet",
+    "source": "Chalet",
+    "current": "Xalet",
+    "suggested": "Casa de vacances",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Xalet» is heard as a private detached house or villa, not a holiday cottage for rent.",
+    "status": "open"
+  },
+  {
+    "context": "osm_coffee",
+    "source": "Coffee Shop",
+    "current": "Cafeteria",
+    "suggested": "Botiga de cafè",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Cafeteria» is a place to drink coffee and is already osm_cafe; this shop sells coffee to take home.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_key_cutter",
+    "source": "Key Cutter",
+    "current": "Copista de claus",
+    "suggested": "Còpies de claus",
+    "severity": "low",
+    "category": "tone",
+    "reason": "«Copista» is a scribe or manuscript copier; nobody uses it for key cutting.",
+    "status": "open"
+  },
+  {
+    "context": "osm_rc_car",
+    "source": "Remote-Control Car",
+    "current": "Cotxe teledirigit",
+    "suggested": "Circuit de cotxes teledirigits",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Names the car, but the comment says it is the track.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_diving",
+    "source": "Diving",
+    "current": "Busseig",
+    "suggested": "Salts de trampolí",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Busseig» is underwater diving and is already osm_scuba_diving; this is diving from a board or tower.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_climbing_adventure",
+    "source": "Climbing Adventure",
+    "current": "Aventura d'escalada",
+    "suggested": "Parc d'aventura",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Aventura d'escalada» is a word-for-word copy that doesn't tell the listener it is a ropes and treetop adventure park.",
+    "status": "open"
+  },
+  {
+    "context": "osm_music",
+    "source": "Music Shop",
+    "current": "Botiga de música",
+    "suggested": "Botiga de discos",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Botiga de música» is commonly understood as an instrument shop; this one sells records and CDs.",
+    "status": "open"
+  },
+  {
+    "context": "osm_energy",
+    "source": "Energy Company",
+    "current": "Companyia energètica",
+    "suggested": "Botiga d'equips energètics",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: the English label says \"Energy Company\", heard as an electricity supplier, but the comment describes a shop selling equipment such as solar panels.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_rigger",
+    "source": "Rigger",
+    "current": "Muntador d'estructures",
+    "suggested": "Taller d'eixàrcies",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Means someone who assembles structures; this workshop makes and fits rigging for sailing boats.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_forestry",
+    "source": "Forestry",
+    "current": "Explotació forestal",
+    "suggested": "Oficina forestal",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Means a forest worked for timber, but the comment says it is an office and not the forest itself.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_insulation",
+    "source": "Insulation",
+    "current": "Aïllament",
+    "suggested": "Empresa d'aïllaments",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Names the material (or isolation), but this is a business that insulates buildings.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_sailmaker",
+    "source": "Sailmaker",
+    "current": "Veler",
+    "suggested": "Taller de veles de vaixell",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Veler» is the everyday word for a sailing boat, so a listener hears a boat instead of a sail workshop.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_swingerclub",
+    "source": "Swinger Club",
+    "current": "Club liberal",
+    "suggested": "Club d'intercanvi de parelles",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Club liberal» can be heard as a political club by anyone who doesn't know the euphemism.",
+    "status": "open"
+  },
+  {
+    "context": "osm_water_works",
+    "source": "Water Works",
+    "current": "Estació de tractament d'aigua",
+    "suggested": "Planta potabilitzadora",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Doesn't say whether it treats drinking water or sewage, so it is easily confused with the wastewater plant.",
+    "status": "open"
+  },
+  {
+    "context": "osm_gallery",
+    "source": "Gallery",
+    "current": "Galeria",
+    "suggested": "Galeria d'art",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Galeria» alone can be a shopping arcade, a passage or an enclosed balcony.",
+    "status": "open"
+  },
+  {
+    "context": "osm_airfield",
+    "source": "Airfield",
+    "current": "Camp d'aviació",
+    "suggested": "Aeròdrom militar",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Doesn't say it is military, so it sounds the same kind of place as osm_aerodrome.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_college",
+    "source": "College",
+    "current": "Centre d'educació superior",
+    "suggested": "Centre de formació professional",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Higher education centre\" suggests a university, which the comment rules out.",
+    "status": "open"
+  },
+  {
+    "context": "osm_beacon",
+    "source": "Beacon",
+    "current": "Balisa",
+    "suggested": "Balisa marítima",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Balisa» is also the word for Soundscape's audio beacon («balisa sonora»), which the comment says to avoid; this one guides ships.",
+    "status": "open"
+  },
+  {
+    "context": "osm_studio",
+    "source": "Studio",
+    "current": "Estudi",
+    "suggested": "Estudi audiovisual",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Estudi» alone is commonly heard as a studio flat, which the comment rules out.",
+    "status": "open"
+  },
+  {
+    "context": "osm_swing_gate",
+    "source": "Swing Gate",
+    "current": "Porta batent",
+    "suggested": "Barrera giratòria",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Porta batent» is a swing door; this is a bar across a road that turns sideways.",
+    "status": "open"
+  },
+  {
+    "context": "osm_shelter",
+    "source": "Shelter",
+    "current": "Refugi",
+    "suggested": "Aixopluc",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Refugi» alone is heard as a mountain hut or a home for people or animals, which the comment rules out.",
+    "status": "open"
+  },
+  {
+    "context": "osm_horse_stile",
+    "source": "Horse Stile",
+    "current": "Pas per a cavalls",
+    "suggested": "Tanca baixa amb pas per a cavalls",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "\"Crossing for horses\" is heard as a road crossing, which the comment rules out, and hides that there is a low barrier to step over.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_hampshire_gate",
+    "source": "Hampshire Gate",
+    "current": "Porta Hampshire",
+    "suggested": "Porta de filferro",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Hampshire» means nothing to a Catalan listener; it is a piece of wire fence used as a gate.",
+    "status": "open"
+  },
+  {
+    "context": "osm_training_area",
+    "source": "Training Area",
+    "current": "Zona d'entrenament",
+    "suggested": "Zona d'entrenament militar",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Heard as a sports training area; it is a military one.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_range",
+    "source": "Firing Range",
+    "current": "Camp de tir",
+    "suggested": "Camp de tir militar",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Has the same name as the sport shooting range (osm_pitch_shooting), but this one is military.",
+    "status": "open"
+  },
+  {
+    "context": "osm_contact_line",
+    "source": "Contact Line",
+    "current": "Línia de contacte",
+    "suggested": "Catenària",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Word-for-word copy that doesn't say it is an overhead wire; «catenària» is the usual word (rarely if ever heard).",
+    "status": "open"
+  },
+  {
+    "context": "osm_pavillion",
+    "source": "Pavilion",
+    "current": "Pavelló",
+    "suggested": "Vestidors",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Pavelló» is heard as an indoor sports hall; this is a building with changing rooms (rarely if ever heard).",
+    "status": "open"
+  },
+  {
+    "context": "osm_sport",
+    "source": "Sport",
+    "current": "Esport",
+    "suggested": "Instal·lació esportiva",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Names sport in general, not a venue.",
+    "status": "open"
+  }
+]

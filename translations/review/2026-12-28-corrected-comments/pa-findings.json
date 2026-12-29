@@ -1,0 +1,762 @@
+[
+  {
+    "context": "osm_transit",
+    "source": "Transit Route",
+    "current": "ਆਵਾਜਾਈ ਰੂਟ",
+    "suggested": "ਟਰਾਮ ਜਾਂ ਮੈਟਰੋ ਲਾਈਨ",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Heard as a general traffic or transport route, i.e. a service, while the feature is a physical tram, light rail or underground track.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_block",
+    "source": "Block",
+    "current": "ਬਲਾਕ",
+    "suggested": "ਰਾਹ ਰੋਕਣ ਵਾਲਾ ਬਲਾਕ",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "ਬਲਾਕ alone is normally a city, housing or administrative block, which the comment rules out; this is an obstacle that stops vehicles.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_fireplace",
+    "source": "Fireplace",
+    "current": "ਅੰਗੀਠੀ",
+    "suggested": "ਅੰਗੀਠੀਆਂ ਦੀ ਦੁਕਾਨ",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Names a single hearth or brazier, but the feature is a shop that sells fireplaces and stoves.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_sun_protection",
+    "source": "Sun Protection Shop",
+    "current": "ਧੁੱਪ ਤੋਂ ਬਚਾਅ ਦੇ ਸਮਾਨ ਦੀ ਦੁਕਾਨ",
+    "suggested": "ਧੁੱਪ ਰੋਕਣ ਵਾਲੇ ਪਰਦਿਆਂ ਦੀ ਦੁਕਾਨ",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Sun-protection goods sounds like sun cream or hats, which the comment rules out; the business fits awnings and blinds.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_barn",
+    "source": "Barn",
+    "current": "ਕੋਠਾ",
+    "suggested": "ਤੂੜੀ ਵਾਲਾ ਕੋਠਾ",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "ਕੋਠਾ alone means a house, room or flat roof (or a brothel), not a farm store for hay and crops.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_nursing_home",
+    "source": "Nursing Home",
+    "current": "ਨਰਸਿੰਗ ਹੋਮ",
+    "suggested": "ਬਿਰਧ ਆਸ਼ਰਮ",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "In Indian usage ਨਰਸਿੰਗ ਹੋਮ is a small private hospital, not residential care for elderly people.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_craft",
+    "source": "Craft Shop",
+    "current": "ਦਸਤਕਾਰੀ ਸਮਾਨ ਦੀ ਦੁਕਾਨ",
+    "suggested": "ਕਲਾ ਅਤੇ ਸ਼ਿਲਪ ਸਮੱਗਰੀ ਦੀ ਦੁਕਾਨ",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Means a shop of handicraft goods, which the comment rules out, and is almost the same as osm_handicraft; this shop sells materials.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_tea",
+    "source": "Tea Shop",
+    "current": "ਚਾਹ ਦੀ ਦੁਕਾਨ",
+    "suggested": "ਚਾਹ ਪੱਤੀ ਦੀ ਦੁਕਾਨ",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "ਚਾਹ ਦੀ ਦੁਕਾਨ is the everyday name for a tea stall where you drink tea; this shop sells tea leaves to take home.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_coffee",
+    "source": "Coffee Shop",
+    "current": "ਕੌਫ਼ੀ ਦੀ ਦੁਕਾਨ",
+    "suggested": "ਕੌਫ਼ੀ ਬੀਨਜ਼ ਦੀ ਦੁਕਾਨ",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Heard as a place to drink coffee and identical to osm_coffee_shop; this shop sells beans or ground coffee to take home.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_rc_car",
+    "source": "Remote-Control Car",
+    "current": "ਰਿਮੋਟ ਕੰਟਰੋਲ ਕਾਰ",
+    "suggested": "ਰਿਮੋਟ ਕੰਟਰੋਲ ਕਾਰ ਟਰੈਕ",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Names the toy car itself, while the comment says it is the track, not the car.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_kitchen",
+    "source": "Kitchen Shop",
+    "current": "ਰਸੋਈ ਦੇ ਸਮਾਨ ਦੀ ਦੁਕਾਨ",
+    "suggested": "ਮਾਡਿਊਲਰ ਰਸੋਈ ਦੀ ਦੁਕਾਨ",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Means a shop for kitchenware such as pots and utensils; this one plans and sells fitted kitchens.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_chemist",
+    "source": "Chemist Shop",
+    "current": "ਕੈਮਿਸਟ ਦੀ ਦੁਕਾਨ",
+    "suggested": "ਸਾਬਣ ਅਤੇ ਸਫ਼ਾਈ ਸਮਾਨ ਦੀ ਦੁਕਾਨ",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "In Punjab a ਕੈਮਿਸਟ is a pharmacy selling medicines, which the comment rules out; this shop sells toiletries and cleaning products.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_beacon",
+    "source": "Beacon",
+    "current": "ਸਿਗਨਲ ਬੱਤੀ",
+    "suggested": "ਸਮੁੰਦਰੀ ਸੰਕੇਤ ਬੱਤੀ",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "ਸਿਗਨਲ ਬੱਤੀ is heard as a traffic light, while this is a light or signal that guides ships.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_register_office",
+    "source": "Registry Office",
+    "current": "ਰਜਿਸਟਰੀ ਦਫ਼ਤਰ",
+    "suggested": "ਜਨਮ ਅਤੇ ਵਿਆਹ ਰਜਿਸਟ੍ਰੇਸ਼ਨ ਦਫ਼ਤਰ",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "ਰਜਿਸਟਰੀ in Punjabi is the registration of a land or property deed, not of births, deaths and marriages.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_sally_port",
+    "source": "Sally Port",
+    "current": "ਗੁਪਤ ਦਰਵਾਜ਼ਾ",
+    "suggested": "ਸੁਰੱਖਿਆ ਵਾਲਾ ਦੋਹਰਾ ਗੇਟ",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Means a secret door, while the feature is a secure, controlled entrance with two sets of doors.",
+    "status": "changed"
+  },
+  {
+    "context": "directions_name_is_currently_street_address",
+    "source": "%1$s is currently %2$s. Street address is %3$s.",
+    "current": "%1$s ਇਸ ਵੇਲੇ %2$s ਹੈ। ਗਲੀ ਦਾ ਪਤਾ %3$s ਹੈ।",
+    "suggested": "%1$s ਦੀ ਮੌਜੂਦਾ ਦੂਰੀ %2$s ਹੈ। ਗਲੀ ਦਾ ਪਤਾ %3$s ਹੈ।",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Says that the place is 700 metres, with no word for distance, so it can be heard as its size.",
+    "status": "open"
+  },
+  {
+    "context": "directions_name_is_currently",
+    "source": "%1$s is currently %2$s.",
+    "current": "%1$s ਇਸ ਵੇਲੇ %2$s ਹੈ।",
+    "suggested": "%1$s ਦੀ ਮੌਜੂਦਾ ਦੂਰੀ %2$s ਹੈ।",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Says that the place is 700 metres, with no word for distance, so it can be heard as its size.",
+    "status": "open"
+  },
+  {
+    "context": "osm_entrance_named_with_destination",
+    "source": "%1$s %2$s from %3$s",
+    "current": "%3$s ਤੋਂ %1$s %2$s",
+    "suggested": "%1$s, %3$s ਵਾਲਾ %2$s",
+    "severity": "medium",
+    "category": "formatting",
+    "reason": "The place and the entrance run together, and the opening ਤੋਂ sounds like a journey from the street to the place.",
+    "status": "open"
+  },
+  {
+    "context": "osm_entrance_with_destination",
+    "source": "%1$s %2$s",
+    "current": "%1$s %2$s",
+    "suggested": "%1$s, %2$s",
+    "severity": "medium",
+    "category": "formatting",
+    "reason": "The place and the entrance run together with no postposition or pause; the comment asks for a comma or reordering.",
+    "status": "open"
+  },
+  {
+    "context": "osm_path",
+    "source": "Path",
+    "current": "ਰਸਤਾ",
+    "suggested": "ਪੈਦਲ ਰਸਤਾ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "ਰਸਤਾ is any way or route, so before a road name it sounds like the way to that road rather than a footpath; the only clash is osm_walking_path, which means the same and is not used.",
+    "status": "open"
+  },
+  {
+    "context": "osm_assembly_point",
+    "source": "Assembly Point",
+    "current": "ਇਕੱਠ ਦੀ ਥਾਂ",
+    "suggested": "ਐਮਰਜੈਂਸੀ ਇਕੱਠ ਦੀ ਥਾਂ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "ਇਕੱਠ alone sounds like a social gathering or rally; nothing says that it is for emergencies.",
+    "status": "open"
+  },
+  {
+    "context": "osm_water",
+    "source": "Water",
+    "current": "ਪਾਣੀ",
+    "suggested": "ਝੀਲ ਜਾਂ ਛੱਪੜ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "ਪਾਣੀ alone is heard as drinking water, while the comment says it is a place such as a lake or pond.",
+    "status": "open"
+  },
+  {
+    "context": "osm_access_point",
+    "source": "Access Point",
+    "current": "ਪਹੁੰਚ ਬਿੰਦੂ",
+    "suggested": "ਐਮਰਜੈਂਸੀ ਟਿਕਾਣਾ ਬੋਰਡ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "A word-for-word copy that suggests a way in; the feature is a numbered sign to quote to emergency services.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_turntable",
+    "source": "Turntable",
+    "current": "ਟਰਨਟੇਬਲ",
+    "suggested": "ਰੇਲ ਇੰਜਣ ਘੁਮਾਉਣ ਵਾਲਾ ਚੱਕਰ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "The bare loanword is most likely known as a record player, which the comment rules out.",
+    "status": "open"
+  },
+  {
+    "context": "osm_mast",
+    "source": "Mast",
+    "current": "ਐਂਟੀਨਾ ਟਾਵਰ",
+    "suggested": "ਉੱਚਾ ਖੰਭਾ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Says it is an antenna tower, but the comment says a mast may carry lights or other equipment and is not only for aerials.",
+    "status": "open"
+  },
+  {
+    "context": "osm_signal",
+    "source": "Signal",
+    "current": "ਸਿਗਨਲ",
+    "suggested": "ਰੇਲਵੇ ਸਿਗਨਲ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "ਸਿਗਨਲ alone is the everyday word for traffic lights; this is a railway signal.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_navigationaid",
+    "source": "Navigation Aid",
+    "current": "ਨੇਵੀਗੇਸ਼ਨ ਸਹਾਇਕ",
+    "suggested": "ਹਵਾਈ ਜਹਾਜ਼ਾਂ ਲਈ ਮਾਰਗ ਸੰਕੇਤ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "ਸਹਾਇਕ is a person or app that assists, so it sounds like a navigation assistant, not a light or sign for aircraft.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_monitoring_station",
+    "source": "Monitoring Station",
+    "current": "ਨਿਗਰਾਨੀ ਕੇਂਦਰ",
+    "suggested": "ਵਾਤਾਵਰਨ ਨਿਗਰਾਨੀ ਕੇਂਦਰ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Sounds like a security surveillance centre, next to ਨਿਗਰਾਨੀ ਕੈਮਰਾ; it measures air, weather or water.",
+    "status": "open"
+  },
+  {
+    "context": "osm_substation",
+    "source": "Substation",
+    "current": "ਸਬ-ਸਟੇਸ਼ਨ",
+    "suggested": "ਬਿਜਲੀ ਸਬ-ਸਟੇਸ਼ਨ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Without the word for electricity it can be heard as a small station, which the comment rules out.",
+    "status": "open"
+  },
+  {
+    "context": "osm_tinsmith",
+    "source": "Tinsmith Shop",
+    "current": "ਕਲੀਗਰ ਦੀ ਦੁਕਾਨ",
+    "suggested": "ਟੀਨ ਦੇ ਕਾਰੀਗਰ ਦੀ ਦੁਕਾਨ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "A ਕਲੀਗਰ re-coats cooking pots with tin, a different trade from making things out of sheet tin.",
+    "status": "open"
+  },
+  {
+    "context": "osm_animal_boarding",
+    "source": "Animal Boarding",
+    "current": "ਪਸ਼ੂਆਂ ਦਾ ਰਹਿਣ ਘਰ",
+    "suggested": "ਪਾਲਤੂ ਜਾਨਵਰਾਂ ਦਾ ਹੋਸਟਲ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "ਪਸ਼ੂ means cattle and livestock, so this sounds like a cattle house, not a place that looks after pets.",
+    "status": "open"
+  },
+  {
+    "context": "osm_garages",
+    "source": "Garages",
+    "current": "ਗੈਰਾਜ",
+    "suggested": "ਨਿੱਜੀ ਗੈਰਾਜ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "ਗੈਰਾਜ alone commonly means a repair workshop, which the comment rules out; these are lock-ups for people's own cars.",
+    "status": "open"
+  },
+  {
+    "context": "osm_garage",
+    "source": "Garage",
+    "current": "ਗੈਰਾਜ",
+    "suggested": "ਨਿੱਜੀ ਗੈਰਾਜ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "ਗੈਰਾਜ alone commonly means a repair workshop, which the comment rules out; this is where a private car is kept.",
+    "status": "open"
+  },
+  {
+    "context": "osm_retail",
+    "source": "Retail Shop",
+    "current": "ਪ੍ਰਚੂਨ ਦੁਕਾਨ",
+    "suggested": "ਦੁਕਾਨਾਂ ਵਾਲੀ ਇਮਾਰਤ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Names a single retail shop, while the feature is a building that contains shops.",
+    "status": "open"
+  },
+  {
+    "context": "osm_multi",
+    "source": "Multi-use",
+    "current": "ਬਹੁ-ਵਰਤੋਂ",
+    "suggested": "ਕਈ ਖੇਡਾਂ ਵਾਲੀ ਥਾਂ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Multi-use on its own is an incomplete phrase and does not say that this is a sports place.",
+    "status": "open"
+  },
+  {
+    "context": "osm_chalet",
+    "source": "Chalet",
+    "current": "ਸ਼ੈਲੇ",
+    "suggested": "ਛੁੱਟੀਆਂ ਵਾਲਾ ਕਾਟੇਜ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "The transliterated word chalet is not known in Punjabi and would not be understood by ear.",
+    "status": "open"
+  },
+  {
+    "context": "osm_apartment",
+    "source": "Apartment",
+    "current": "ਅਪਾਰਟਮੈਂਟ",
+    "suggested": "ਛੁੱਟੀਆਂ ਲਈ ਅਪਾਰਟਮੈਂਟ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Identical to osm_apartments (a block of flats); this is a single flat rented to holidaymakers.",
+    "status": "open"
+  },
+  {
+    "context": "osm_builder",
+    "source": "Builder",
+    "current": "ਮਿਸਤਰੀ",
+    "suggested": "ਉਸਾਰੀ ਕੰਪਨੀ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "ਮਿਸਤਰੀ is an individual mason, mechanic or carpenter, while the feature is a building company.",
+    "status": "open"
+  },
+  {
+    "context": "osm_bungalow",
+    "source": "Bungalow",
+    "current": "ਬੰਗਲਾ",
+    "suggested": "ਇੱਕ-ਮੰਜ਼ਿਲਾ ਮਕਾਨ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "In Punjabi a ਬੰਗਲਾ is a large, grand house, not a single-storey one.",
+    "status": "open"
+  },
+  {
+    "context": "osm_public",
+    "source": "Public Facility",
+    "current": "ਜਨਤਕ ਸਹੂਲਤ",
+    "suggested": "ਜਨਤਕ ਇਮਾਰਤ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Public facility can be heard as public toilets; the feature is a building open to the public, the same as osm_public_building.",
+    "status": "open"
+  },
+  {
+    "context": "osm_educational_institution",
+    "source": "Educational Institution",
+    "current": "ਵਿੱਦਿਅਕ ਅਦਾਰਾ",
+    "suggested": "ਵਿੱਦਿਅਕ ਸੰਸਥਾ ਦਾ ਦਫ਼ਤਰ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "ਵਿੱਦਿਅਕ ਅਦਾਰਾ is the usual term for a school or college itself, which the comment rules out; this is an office.",
+    "status": "open"
+  },
+  {
+    "context": "osm_stand_builder",
+    "source": "Stand Builder",
+    "current": "ਸਟੈਂਡ ਬਣਾਉਣ ਵਾਲਾ",
+    "suggested": "ਪ੍ਰਦਰਸ਼ਨੀ ਸਟਾਲ ਬਣਾਉਣ ਵਾਲਾ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "ਸਟੈਂਡ alone suggests a bus, taxi or display stand; nothing points to trade fair stalls.",
+    "status": "open"
+  },
+  {
+    "context": "osm_climbing_adventure",
+    "source": "Climbing Adventure",
+    "current": "ਰੋਮਾਂਚਕ ਚੜ੍ਹਾਈ",
+    "suggested": "ਰੱਸੀਆਂ ਵਾਲਾ ਐਡਵੈਂਚਰ ਪਾਰਕ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Means a thrilling uphill climb and does not suggest a park with rope walks between trees.",
+    "status": "open"
+  },
+  {
+    "context": "osm_climbing",
+    "source": "Climbing Area",
+    "current": "ਚੜ੍ਹਾਈ ਖੇਤਰ",
+    "suggested": "ਕਲਾਈਂਬਿੰਗ ਦੀ ਥਾਂ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "ਚੜ੍ਹਾਈ is also an uphill slope, so a walker hears a steep area rather than a place for the sport of climbing.",
+    "status": "open"
+  },
+  {
+    "context": "osm_pitch_climbing",
+    "source": "Climbing Area",
+    "current": "ਚੜ੍ਹਾਈ ਖੇਤਰ",
+    "suggested": "ਕਲਾਈਂਬਿੰਗ ਦੀ ਥਾਂ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "ਚੜ੍ਹਾਈ is also an uphill slope, so a walker hears a steep area rather than a place for the sport of climbing.",
+    "status": "open"
+  },
+  {
+    "context": "osm_vacant",
+    "source": "Vacant Property",
+    "current": "ਖਾਲੀ ਜਾਇਦਾਦ",
+    "suggested": "ਖਾਲੀ ਦੁਕਾਨ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Vacant property could be land or a house; the feature is an empty, closed shop.",
+    "status": "open"
+  },
+  {
+    "context": "osm_games",
+    "source": "Games Shop",
+    "current": "ਗੇਮਾਂ ਦੀ ਦੁਕਾਨ",
+    "suggested": "ਬੋਰਡ ਗੇਮਾਂ ਦੀ ਦੁਕਾਨ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "ਗੇਮਾਂ is normally heard as video games, which are osm_video_games; this shop sells board and card games.",
+    "status": "open"
+  },
+  {
+    "context": "osm_energy",
+    "source": "Energy Company",
+    "current": "ਊਰਜਾ ਕੰਪਨੀ",
+    "suggested": "ਊਰਜਾ ਉਪਕਰਣਾਂ ਦੀ ਦੁਕਾਨ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: the English says company, but the comment describes a shop that sells equipment such as solar panels.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_bunker_silo",
+    "source": "Bunker Silo",
+    "current": "ਬੰਕਰ ਸਾਇਲੋ",
+    "suggested": "ਸਾਈਲੇਜ ਬੰਕਰ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Sounds like a military bunker or a tower silo, both of which the comment rules out; naming the silage makes it clear.",
+    "status": "open"
+  },
+  {
+    "context": "osm_rigger",
+    "source": "Rigger",
+    "current": "ਰਿਗਰ",
+    "suggested": "ਬਾਦਬਾਨੀ ਰੱਸਿਆਂ ਦਾ ਕਾਰੀਗਰ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "The bare loanword would not be understood and does not suggest the ropes of sailing boats.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_apron",
+    "source": "Aircraft Apron",
+    "current": "ਜਹਾਜ਼ਾਂ ਦਾ ਐਪਰਨ",
+    "suggested": "ਹਵਾਈ ਜਹਾਜ਼ਾਂ ਦੀ ਪਾਰਕਿੰਗ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "ਐਪਰਨ is known only as the kitchen garment, and ਜਹਾਜ਼ can also be a ship.",
+    "status": "open"
+  },
+  {
+    "context": "osm_hostel",
+    "source": "Hostel",
+    "current": "ਹੋਸਟਲ",
+    "suggested": "ਸੈਲਾਨੀ ਹੋਸਟਲ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Identical to osm_dormitory, and ਹੋਸਟਲ alone means student housing; this is budget accommodation for travellers.",
+    "status": "open"
+  },
+  {
+    "context": "osm_weightlifting",
+    "source": "Weightlifting Facility",
+    "current": "ਭਾਰ ਚੁੱਕਣ ਦੀ ਥਾਂ",
+    "suggested": "ਵੇਟਲਿਫਟਿੰਗ ਕੇਂਦਰ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Sounds like a place where loads are lifted rather than a venue for the sport.",
+    "status": "open"
+  },
+  {
+    "context": "osm_pawnbroker",
+    "source": "Pawnbroker Shop",
+    "current": "ਗਹਿਣੇ ਰੱਖਣ ਵਾਲੀ ਦੁਕਾਨ",
+    "suggested": "ਗਿਰਵੀ ਰੱਖਣ ਵਾਲੀ ਦੁਕਾਨ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "ਗਹਿਣੇ also means jewellery, so this is easily heard as a jewellery shop.",
+    "status": "open"
+  },
+  {
+    "context": "osm_model",
+    "source": "Model Shop",
+    "current": "ਮਾਡਲਾਂ ਦੀ ਦੁਕਾਨ",
+    "suggested": "ਸਕੇਲ ਮਾਡਲਾਂ ਦੀ ਦੁਕਾਨ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "ਮਾਡਲਾਂ alone can be fashion models, which the comment rules out; the shop sells scale models and kits.",
+    "status": "open"
+  },
+  {
+    "context": "osm_hairdresser",
+    "source": "Hairdresser",
+    "current": "ਨਾਈ",
+    "suggested": "ਹੇਅਰ ਸੈਲੂਨ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "ਨਾਈ is a traditional men's barber, while the feature is a hair salon for anyone; osm_hair_dresser already says ਹੇਅਰ ਸੈਲੂਨ.",
+    "status": "open"
+  },
+  {
+    "context": "osm_forestry",
+    "source": "Forestry",
+    "current": "ਜੰਗਲਾਤ",
+    "suggested": "ਜੰਗਲਾਤ ਦਫ਼ਤਰ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Heard as woodland or forestry in general; the comment says it is the office, not the forest.",
+    "status": "open"
+  },
+  {
+    "context": "osm_insulation",
+    "source": "Insulation",
+    "current": "ਇਨਸੂਲੇਸ਼ਨ",
+    "suggested": "ਇਨਸੂਲੇਸ਼ਨ ਕਰਨ ਵਾਲੇ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Names the material, which the comment rules out; the feature is a business that insulates buildings.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_free_flying",
+    "source": "Free Flight",
+    "current": "ਮੁਕਤ ਉਡਾਣ",
+    "suggested": "ਪੈਰਾਗਲਾਈਡਿੰਗ ਦੀ ਥਾਂ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "A word-for-word copy that does not suggest paragliding; osm_pitch_free_flying already uses this clearer name for the same sport.",
+    "status": "open"
+  },
+  {
+    "context": "osm_food",
+    "source": "Food Outlet",
+    "current": "ਖਾਣ-ਪੀਣ ਦੀ ਦੁਕਾਨ",
+    "suggested": "ਖਾਣ ਵਾਲੇ ਸਮਾਨ ਦੀ ਦੁਕਾਨ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "ਖਾਣ-ਪੀਣ ਦੀ ਦੁਕਾਨ sounds like an eatery, while the comment says it is a food shop and not a restaurant.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_roundhouse",
+    "source": "Roundhouse",
+    "current": "ਰਾਊਂਡਹਾਊਸ",
+    "suggested": "ਰੇਲ ਇੰਜਣਾਂ ਦਾ ਸ਼ੈੱਡ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "The bare loanword sounds like a round house, which the comment rules out; it is where locomotives are kept.",
+    "status": "open"
+  },
+  {
+    "context": "osm_shelter",
+    "source": "Shelter",
+    "current": "ਆਸਰਾ",
+    "suggested": "ਮੀਂਹ ਤੋਂ ਬਚਣ ਵਾਲਾ ਸ਼ੈੱਡ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "ਆਸਰਾ means support or refuge and is used for homes for destitute people or animals, which the comment rules out.",
+    "status": "open"
+  },
+  {
+    "context": "osm_training_area",
+    "source": "Training Area",
+    "current": "ਸਿਖਲਾਈ ਖੇਤਰ",
+    "suggested": "ਫ਼ੌਜੀ ਸਿਖਲਾਈ ਖੇਤਰ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Nothing says it is military, and it is easily confused with osm_training, ਸਿਖਲਾਈ ਕੇਂਦਰ.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_campanile",
+    "source": "Bell Tower",
+    "current": "ਘੰਟਾਘਰ",
+    "suggested": "ਘੰਟੀ ਵਾਲਾ ਟਾਵਰ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "ਘੰਟਾਘਰ is normally a clock tower, while this is a church bell tower; the guidance file leaves the word open.",
+    "status": "open"
+  },
+  {
+    "context": "osm_services",
+    "source": "Service Area",
+    "current": "ਸੇਵਾ ਖੇਤਰ",
+    "suggested": "ਹਾਈਵੇ ਸਰਵਿਸ ਏਰੀਆ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "ਸੇਵਾ is mainly voluntary or religious service, so nothing suggests a motorway stop with fuel and food.",
+    "status": "open"
+  },
+  {
+    "context": "osm_dock",
+    "source": "Dock",
+    "current": "ਗੋਦੀ",
+    "suggested": "ਜਹਾਜ਼ਾਂ ਦੀ ਗੋਦੀ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "ਗੋਦੀ alone is the everyday word for a lap; naming ships makes the dock sense clear.",
+    "status": "open"
+  },
+  {
+    "context": "osm_kissing_gate",
+    "source": "Kissing Gate",
+    "current": "ਕਿਸਿੰਗ ਗੇਟ",
+    "suggested": "ਇੱਕ-ਇੱਕ ਕਰਕੇ ਲੰਘਣ ਵਾਲਾ ਗੇਟ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "The transliteration only suggests kissing, which the comment rules out, and does not tell the listener how the gate works.",
+    "status": "open"
+  },
+  {
+    "context": "osm_kent_carriage_gap",
+    "source": "Kent Carriage Gap",
+    "current": "ਕੈਂਟ ਕੈਰਿਜ ਗੈਪ",
+    "suggested": "ਬੱਘੀਆਂ ਲਈ ਖੰਭਿਆਂ ਵਾਲਾ ਲਾਂਘਾ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "A transliterated English name that no Punjabi listener would understand; it is a row of posts on the path.",
+    "status": "open"
+  },
+  {
+    "context": "osm_sump_buster",
+    "source": "Sump Buster",
+    "current": "ਸੰਪ ਬਸਟਰ",
+    "suggested": "ਕਾਰਾਂ ਰੋਕਣ ਵਾਲਾ ਉਭਾਰ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "A transliterated English name that would not be understood; it is a raised block in the road that stops cars.",
+    "status": "open"
+  },
+  {
+    "context": "osm_health_food",
+    "source": "Health Food",
+    "current": "ਸਿਹਤਮੰਦ ਭੋਜਨ",
+    "suggested": "ਸਿਹਤਮੰਦ ਭੋਜਨ ਦੀ ਦੁਕਾਨ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Says only healthy food, without saying that it is a shop as the other shop names do.",
+    "status": "open"
+  },
+  {
+    "context": "osm_water_fountain",
+    "source": "Water Fountain",
+    "current": "ਪੀਣ ਵਾਲੇ ਪਾਣੀ ਦਾ ਫੁਹਾਰਾ",
+    "suggested": "ਪੀਣ ਵਾਲਾ ਪਾਣੀ",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "ਫੁਹਾਰਾ is a decorative spray of water; public drinking taps are simply called ਪੀਣ ਵਾਲਾ ਪਾਣੀ.",
+    "status": "open"
+  },
+  {
+    "context": "osm_waste_disposal",
+    "source": "Waste Disposal",
+    "current": "ਕੂੜਾ ਨਿਪਟਾਰਾ",
+    "suggested": "ਕੂੜਾ ਸੁੱਟਣ ਦੀ ਥਾਂ",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "Names the abstract activity of waste disposal rather than the place where people bring rubbish.",
+    "status": "open"
+  },
+  {
+    "context": "osm_sailing",
+    "source": "Sailing",
+    "current": "ਕਿਸ਼ਤੀ ਚਲਾਉਣਾ",
+    "suggested": "ਬਾਦਬਾਨੀ ਕਿਸ਼ਤੀ ਚਲਾਉਣਾ",
+    "severity": "low",
+    "category": "meaning",
+    "reason": "Means driving any boat, with nothing to say that it is sailing.",
+    "status": "open"
+  },
+  {
+    "context": "osm_artwork_installation",
+    "source": "Art Installation",
+    "current": "ਕਲਾ ਸਥਾਪਨਾ",
+    "suggested": "ਕਲਾ ਇੰਸਟਾਲੇਸ਼ਨ",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "A word-for-word copy: ਸਥਾਪਨਾ is the founding of an institution, not an artwork.",
+    "status": "open"
+  },
+  {
+    "context": "osm_viewpoint",
+    "source": "Viewpoint",
+    "current": "ਨਜ਼ਾਰਾ ਬਿੰਦੂ",
+    "suggested": "ਨਜ਼ਾਰਾ ਦੇਖਣ ਵਾਲੀ ਥਾਂ",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "A word-for-word copy of viewpoint that nobody says in Punjabi.",
+    "status": "open"
+  },
+  {
+    "context": "osm_sport",
+    "source": "Sport",
+    "current": "ਖੇਡ",
+    "suggested": "ਖੇਡਾਂ ਦੀ ਥਾਂ",
+    "severity": "low",
+    "category": "meaning",
+    "reason": "ਖੇਡ alone means a game, not a sports venue.",
+    "status": "open"
+  }
+]

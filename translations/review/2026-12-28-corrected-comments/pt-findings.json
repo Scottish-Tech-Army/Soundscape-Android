@@ -1,0 +1,572 @@
+[
+  {
+    "context": "osm_covered_pavilion",
+    "source": "Covered Pavilion",
+    "current": "Pavilhão coberto",
+    "suggested": "Telheiro",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Pavilhão» is a sports or exhibition hall, so this sounds like an indoor hall; the feature is an open-sided roof on posts, which is a «telheiro».",
+    "status": "changed"
+  },
+  {
+    "context": "osm_transit",
+    "source": "Transit Route",
+    "current": "Rota de transporte público",
+    "suggested": "Linha de metro ligeiro",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "It says «public transport route», a service, but the feature is the light rail track itself.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_busway",
+    "source": "Busway",
+    "current": "Corredor para Autocarros",
+    "suggested": "Estrada exclusiva para autocarros",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Corredor» for buses is the usual Portuguese term for a bus lane on an ordinary road, which the comment rules out.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_access_point",
+    "source": "Access Point",
+    "current": "Ponto de acesso",
+    "suggested": "Ponto de localização de emergência",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Ponto de acesso» sounds like an entrance or a Wi-Fi access point, not a numbered sign quoted to emergency services.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_signal",
+    "source": "Signal",
+    "current": "Sinal",
+    "suggested": "Sinal ferroviário",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Sinal» alone can be a road sign, and is also this app's word for its audio beacon; it must say that it is a railway signal.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_fireplace",
+    "source": "Fireplace",
+    "current": "Lareira",
+    "suggested": "Loja de lareiras",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "It names a fireplace, but the feature is a shop that sells fireplaces and stoves.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_sun_protection",
+    "source": "Sun Protection Shop",
+    "current": "Loja de proteção solar",
+    "suggested": "Loja de toldos e estores",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Proteção solar» is sunscreen, which the comment rules out; the business fits awnings and blinds.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_craft",
+    "source": "Craft Shop",
+    "current": "Loja de artesanato",
+    "suggested": "Loja de materiais para trabalhos manuais",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Loja de artesanato» sells finished handmade things, which the comment rules out, and is also the name of osm_handicraft.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_coffee",
+    "source": "Coffee Shop",
+    "current": "Café",
+    "suggested": "Loja de café",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Same name as osm_cafe, so a shop selling coffee beans is announced as a place to sit and drink coffee.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_dormitory",
+    "source": "Dormitory",
+    "current": "Dormitório",
+    "suggested": "Residência de estudantes",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Dormitório» is a room with many beds, which the comment rules out; the feature is a residential building, usually for students.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_diving",
+    "source": "Diving",
+    "current": "Mergulho",
+    "suggested": "Saltos para a água",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Mergulho» alone is normally understood as underwater diving; the sport of diving from a board is «saltos para a água».",
+    "status": "changed"
+  },
+  {
+    "context": "osm_rigger",
+    "source": "Rigger",
+    "current": "Montador de equipamentos",
+    "suggested": "Oficina de cabos e mastros para veleiros",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "It says «equipment fitter», with nothing about the ropes and rigging of sailing boats.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_college",
+    "source": "College",
+    "current": "Faculdade",
+    "suggested": "Escola pós-secundária",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Faculdade» is a faculty of a university, and the comment says that this is not a university.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_department_store",
+    "source": "Department Store",
+    "current": "Grande armazém",
+    "suggested": "Grandes armazéns",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "The singular «grande armazém» is heard as a large warehouse; a department store is always the plural «grandes armazéns».",
+    "status": "changed"
+  },
+  {
+    "context": "osm_horse_stile",
+    "source": "Horse Stile",
+    "current": "Passagem para Cavalos",
+    "suggested": "Barreira baixa para passagem de cavalos",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Passagem para cavalos» sounds like a road crossing, as in «passagem para peões», which the comment rules out; it is a low barrier to step over.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_training_area",
+    "source": "Training Area",
+    "current": "Área de treino",
+    "suggested": "Área de treino militar",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Without «militar» it sounds like a sports training area, not a military zone.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_water_fountain",
+    "source": "Water Fountain",
+    "current": "Fonte",
+    "suggested": "Fonte de água potável",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Fonte» alone doesn't say that the water is for drinking, and can be heard as a decorative fountain or a spring.",
+    "status": "open"
+  },
+  {
+    "context": "osm_construction",
+    "source": "Construction",
+    "current": "Construção",
+    "suggested": "Zona em construção",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Construção» alone is also any building or structure; the feature is a building site.",
+    "status": "open"
+  },
+  {
+    "context": "osm_cattle_grid",
+    "source": "Cattle Guard",
+    "current": "Grade para gado",
+    "suggested": "Grelha no chão para gado",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Grade para gado» sounds like a railing or fence for cattle, not a grid of bars in the ground that is uneven to walk on.",
+    "status": "open"
+  },
+  {
+    "context": "osm_surveillance",
+    "source": "Surveillance",
+    "current": "Vigilância",
+    "suggested": "Câmara de vigilância",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Vigilância» names the activity, or a guard service; the feature is a camera.",
+    "status": "open"
+  },
+  {
+    "context": "osm_waste_disposal",
+    "source": "Waste Disposal",
+    "current": "Eliminação de resíduos",
+    "suggested": "Contentores de lixo",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "It names the process of eliminating waste; the feature is a place with large bins for household rubbish.",
+    "status": "open"
+  },
+  {
+    "context": "osm_handicraft",
+    "source": "Handicraft Shop",
+    "current": "Loja de artesanato",
+    "suggested": "Oficina de artesanato",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "The feature is a workshop where things are made, not a shop, and it shares its name with osm_craft.",
+    "status": "open"
+  },
+  {
+    "context": "osm_cabin",
+    "source": "Cabin",
+    "current": "Choupana",
+    "suggested": "Casa de madeira",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Choupana» is a poor hut of branches or thatch, not a small wooden house.",
+    "status": "open"
+  },
+  {
+    "context": "osm_retail",
+    "source": "Retail Shop",
+    "current": "Loja de retalho",
+    "suggested": "Edifício de lojas",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "It says a single retail shop; the feature is a building that contains shops.",
+    "status": "open"
+  },
+  {
+    "context": "osm_multi",
+    "source": "Multi-use",
+    "current": "Multiusos",
+    "suggested": "Polidesportivo",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Multiusos» alone says nothing about sport; «polidesportivo» is the usual word for a ground or hall for several sports.",
+    "status": "open"
+  },
+  {
+    "context": "osm_bunker",
+    "source": "Bunker",
+    "current": "Abrigo subterrâneo",
+    "suggested": "Bunker militar",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Abrigo subterrâneo» sounds like an underground shelter for the public, and loses that it is military.",
+    "status": "open"
+  },
+  {
+    "context": "osm_toboggan",
+    "source": "Toboggan",
+    "current": "Pista de tobogã",
+    "suggested": "Pista de trenós",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Tobogã» is commonly understood as a slide, such as a water slide; the feature is a slope for sledging.",
+    "status": "open"
+  },
+  {
+    "context": "osm_climbing_adventure",
+    "source": "Climbing Adventure",
+    "current": "Parque de escalada",
+    "suggested": "Parque de arborismo",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Parque de escalada» sounds like rock climbing; rope walks between trees are «arborismo».",
+    "status": "open"
+  },
+  {
+    "context": "osm_energy",
+    "source": "Energy Company",
+    "current": "Empresa de energia",
+    "suggested": "Loja de equipamentos de energia",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: the English says a company, so this sounds like an electricity supplier, but the comment describes a shop selling equipment such as solar panels.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_stable",
+    "source": "Stable",
+    "current": "Estábulo",
+    "suggested": "Cavalariça",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Estábulo» is mainly a cattle shed, and is used for that in osm_cowshed; a building for horses is a «cavalariça».",
+    "status": "open"
+  },
+  {
+    "context": "osm_chemist",
+    "source": "Chemist Shop",
+    "current": "Parafarmácia",
+    "suggested": "Drogaria",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "A «parafarmácia» sells non-prescription medicines and health products; a shop for toiletries and cleaning products is a «drogaria» in Portugal.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_stonemason",
+    "source": "Stonemason",
+    "current": "Canteiro",
+    "suggested": "Oficina de cantaria",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Heard alone, «canteiro» is normally a flower bed.",
+    "status": "open"
+  },
+  {
+    "context": "osm_insulation",
+    "source": "Insulation",
+    "current": "Isolamento",
+    "suggested": "Empresa de isolamentos",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Isolamento» alone is the material, or isolation; the feature is a business that insulates buildings.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_reservoir",
+    "source": "Reservoir",
+    "current": "Reservatório",
+    "suggested": "Albufeira",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Reservatório» is normally heard as a tank, and is almost the same as osm_water_tank; an artificial lake is an «albufeira».",
+    "status": "open"
+  },
+  {
+    "context": "osm_airfield",
+    "source": "Airfield",
+    "current": "Aeródromo",
+    "suggested": "Aeródromo militar",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Same name as the civil osm_aerodrome, although this one is military.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_beacon",
+    "source": "Beacon",
+    "current": "Baliza",
+    "suggested": "Baliza de navegação",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Heard alone, «baliza» is most often a football goal; it needs a word that ties it to ships.",
+    "status": "open"
+  },
+  {
+    "context": "osm_wreck",
+    "source": "Wreck",
+    "current": "Destroços",
+    "suggested": "Navio naufragado",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Destroços» is any wreckage or rubble, close to osm_debris; the feature is a shipwreck.",
+    "status": "open"
+  },
+  {
+    "context": "osm_swing_gate",
+    "source": "Swing Gate",
+    "current": "Portão de abrir",
+    "suggested": "Cancela giratória",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Portão de abrir» only says a gate that opens; the feature is a bar that turns sideways to let vehicles through.",
+    "status": "open"
+  },
+  {
+    "context": "osm_stile",
+    "source": "Stile",
+    "current": "Escada de passagem",
+    "suggested": "Passagem na vedação",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Escada de passagem» sounds like an ordinary staircase, with nothing about getting over or through a fence.",
+    "status": "open"
+  },
+  {
+    "context": "osm_hampshire_gate",
+    "source": "Hampshire Gate",
+    "current": "Portão estilo Hampshire",
+    "suggested": "Portão de arame",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Estilo Hampshire» means nothing to a Portuguese listener; the feature is a piece of wire fence used as a gate.",
+    "status": "open"
+  },
+  {
+    "context": "osm_sump_buster",
+    "source": "Sump Buster",
+    "current": "Barreira para veículos rebaixados",
+    "suggested": "Barreira para automóveis ligeiros",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "It says a barrier for lowered vehicles, but it stops all ordinary cars and lets only buses or lorries through.",
+    "status": "open"
+  },
+  {
+    "context": "osm_gallows",
+    "source": "Gallows",
+    "current": "Cadafalso",
+    "suggested": "Forca",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "«Cadafalso» is the execution platform; the everyday word for gallows is «forca».",
+    "status": "open"
+  },
+  {
+    "context": "osm_boundary_stone",
+    "source": "Boundary Stone",
+    "current": "Marco de divisa",
+    "suggested": "Marco divisório",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "«Divisa» for a boundary is Brazilian usage; in Portugal it mainly means foreign currency or a motto.",
+    "status": "open"
+  },
+  {
+    "context": "osm_glaziery",
+    "source": "Glazier Shop",
+    "current": "Loja de vidraçaria",
+    "suggested": "Vidraçaria",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "«Loja de vidraçaria» is redundant, because «vidraçaria» already names the shop.",
+    "status": "open"
+  },
+  {
+    "context": "osm_rugby_league",
+    "source": "Rugby League",
+    "current": "Rugby league",
+    "suggested": "Râguebi de 13",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "Left in English, while the rugby pitch uses «râguebi»; the Portuguese name for this code is «râguebi de 13».",
+    "status": "open"
+  },
+  {
+    "context": "osm_civic",
+    "source": "Civic Building",
+    "current": "Edifício cívico",
+    "suggested": "Edifício público",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "«Edifício cívico» is a word-for-word copy of the English; the usual phrase is «edifício público», which has the same meaning in osm_public_building.",
+    "status": "open"
+  },
+  {
+    "context": "osm_public",
+    "source": "Public Facility",
+    "current": "Instalação pública",
+    "suggested": "Edifício público",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "«Instalação pública» is unnatural for a building, and can suggest public toilets; osm_public_building already says «Edifício público» for the same thing.",
+    "status": "open"
+  },
+  {
+    "context": "osm_it",
+    "source": "IT Services",
+    "current": "Serviços de TI",
+    "suggested": "Empresa de informática",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "The abbreviation «TI» can be spoken as the word «ti» (you); the everyday word is «informática».",
+    "status": "open"
+  },
+  {
+    "context": "osm_escape_game",
+    "source": "Escape Room",
+    "current": "Sala de fuga",
+    "suggested": "Escape room",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "«Sala de fuga» is a word-for-word copy; these venues are called «escape rooms» in Portugal.",
+    "status": "open"
+  },
+  {
+    "context": "osm_shooting",
+    "source": "Shooting",
+    "current": "Tiro",
+    "suggested": "Tiro desportivo",
+    "severity": "low",
+    "category": "meaning",
+    "reason": "«Tiro» heard alone is a gunshot; the sport is «tiro desportivo».",
+    "status": "open"
+  },
+  {
+    "context": "osm_general",
+    "source": "General Store",
+    "current": "Loja geral",
+    "suggested": "Mercearia",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "«Loja geral» is a word-for-word copy of the English that is not used in Portugal.",
+    "status": "open"
+  },
+  {
+    "context": "osm_apron",
+    "source": "Aircraft Apron",
+    "current": "Pátio de aeronaves",
+    "suggested": "Plataforma de estacionamento de aeronaves",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "«Pátio de aeronaves» is the Brazilian term; Portugal uses «plataforma de estacionamento».",
+    "status": "open"
+  },
+  {
+    "context": "osm_forestry",
+    "source": "Forestry",
+    "current": "Gestão florestal",
+    "suggested": "Serviços florestais",
+    "severity": "low",
+    "category": "meaning",
+    "reason": "«Gestão florestal» names an activity, not the office that the comment describes.",
+    "status": "open"
+  },
+  {
+    "context": "osm_food",
+    "source": "Food Outlet",
+    "current": "Estabelecimento alimentar",
+    "suggested": "Loja de produtos alimentares",
+    "severity": "low",
+    "category": "meaning",
+    "reason": "«Estabelecimento alimentar» is officialese that can include restaurants, which the comment rules out.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_alpine_hut",
+    "source": "Alpine Hut",
+    "current": "Abrigo alpino",
+    "suggested": "Refúgio de montanha",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "«Abrigo alpino» is a word-for-word copy; hikers call it a «refúgio de montanha».",
+    "status": "open"
+  },
+  {
+    "context": "osm_watering_place",
+    "source": "Watering Place",
+    "current": "Abrevadouro",
+    "suggested": "Bebedouro para animais",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "«Abrevadouro» is a rare word that many listeners won't know.",
+    "status": "open"
+  },
+  {
+    "context": "osm_ambulance_station",
+    "source": "Ambulance Station",
+    "current": "Estação de ambulância",
+    "suggested": "Estação de ambulâncias",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "The singular «ambulância» is unnatural for a base with several ambulances.",
+    "status": "open"
+  }
+]
