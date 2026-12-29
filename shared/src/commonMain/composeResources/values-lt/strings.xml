@@ -889,7 +889,7 @@ Ir toliau praneškite apie visas, net ir smulkias, problemas per pagrindinio men
     <string name="osm_busway">Autobusų kelias</string>
     <string name="osm_bus_guideway">Kreipiamasis autobusų kelias</string>
     <string name="osm_ferry">Kelto maršrutas</string>
-    <string name="osm_transit">Viešojo transporto maršrutas</string>
+    <string name="osm_transit">Tramvajaus ar metro linija</string>
     <string name="osm_highway">Plentas</string>
     <string name="osm_intersection">Sankryža</string>
     <string name="osm_roundabout">Žiedinė sankryža</string>
@@ -938,7 +938,7 @@ Ir toliau praneškite apie visas, net ir smulkias, problemas per pagrindinio men
     <string name="osm_information_point">Informacijos punktas</string>
     <string name="osm_wetland">Pelkė</string>
     <string name="osm_mud">Purvynas</string>
-    <string name="osm_access_point">Prieigos taškas</string>
+    <string name="osm_access_point">Gelbėjimo taškas</string>
     <string name="osm_life_ring">Gelbėjimo ratas</string>
     <string name="osm_generic_info">Bendroji informacija</string>
     <string name="osm_turntable">Sukamoji platforma</string>
@@ -949,7 +949,7 @@ Ir toliau praneškite apie visas, net ir smulkias, problemas per pagrindinio men
     <string name="osm_bird_hide">Paukščių stebykla</string>
     <string name="osm_transformer_tower">Transformatorių bokštas</string>
     <string name="osm_generic_object">Objektas</string>
-    <string name="osm_signal">Signalinis įrenginys</string>
+    <string name="osm_signal">Geležinkelio signalas</string>
     <string name="osm_rock">Uola</string>
     <string name="osm_kiln">Degimo krosnis</string>
     <string name="osm_crane">Kėlimo kranas</string>
@@ -958,7 +958,7 @@ Ir toliau praneškite apie visas, net ir smulkias, problemas per pagrindinio men
     <string name="osm_lifeguard_platform">Gelbėtojų bokštelis</string>
     <string name="osm_water_tank">Vandens rezervuaras</string>
     <string name="osm_sty">Kiaulidė</string>
-    <string name="osm_navigationaid">Navigacijos ženklas</string>
+    <string name="osm_navigationaid">Aeronavigacijos ženklas</string>
     <string name="osm_terminal">Terminalas</string>
     <string name="osm_water_tap">Vandens čiaupas</string>
     <string name="osm_water_well">Šulinys</string>
@@ -1000,7 +1000,7 @@ Ir toliau praneškite apie visas, net ir smulkias, problemas per pagrindinio men
     <string name="osm_trade">Statybos reikmenų parduotuvė</string>
     <string name="osm_garden_centre">Sodo prekių centras</string>
     <string name="osm_florist">Gėlių parduotuvė</string>
-    <string name="osm_fireplace">Ugniakuras</string>
+    <string name="osm_fireplace">Židinių parduotuvė</string>
     <string name="osm_massage">Masažo salonas</string>
     <string name="osm_herbalist">Vaistažolių parduotuvė</string>
     <string name="osm_bag">Krepšių ir lagaminų parduotuvė</string>
@@ -1016,7 +1016,7 @@ Ir toliau praneškite apie visas, net ir smulkias, problemas per pagrindinio men
     <string name="osm_wildlife_hide">Gyvūnų stebykla</string>
     <string name="osm_watchmaker">Laikrodžių taisykla</string>
     <string name="osm_tinsmith">Skardininko dirbtuvė</string>
-    <string name="osm_sun_protection">Apsaugos nuo saulės priemonių parduotuvė</string>
+    <string name="osm_sun_protection">Markizių ir žaliuzių dirbtuvė</string>
     <string name="osm_sculptor">Skulptoriaus studija</string>
     <string name="osm_metal_construction">Metalo konstrukcijų dirbtuvė</string>
     <string name="osm_handicraft">Rankdarbių parduotuvė</string>
@@ -1282,7 +1282,7 @@ Ir toliau praneškite apie visas, net ir smulkias, problemas per pagrindinio men
     <string name="osm_handball">Rankinis</string>
     <string name="osm_golf">Golfas</string>
     <string name="osm_gaelic_games">Gėlų žaidimai</string>
-    <string name="osm_diving">Nardymas</string>
+    <string name="osm_diving">Šuoliai į vandenį</string>
     <string name="osm_darts">Smiginis</string>
     <string name="osm_climbing_adventure">Nuotykių parkas</string>
     <string name="osm_basketball">Krepšinis</string>
@@ -1304,7 +1304,7 @@ Ir toliau praneškite apie visas, net ir smulkias, problemas per pagrindinio men
     <string name="osm_candles">Žvakių parduotuvė</string>
     <string name="osm_hardware">Ūkinių prekių parduotuvė</string>
     <string name="osm_gas">Dujų balionų parduotuvė</string>
-    <string name="osm_energy">Energetikos įmonė</string>
+    <string name="osm_energy">Energetikos įrangos parduotuvė</string>
     <string name="osm_doityourself">Statybos ir remonto prekių parduotuvė</string>
     <string name="osm_bathroom_furnishing">Vonios kambario įrangos parduotuvė</string>
     <string name="osm_medical_supply">Medicinos prekių parduotuvė</string>
@@ -1323,7 +1323,7 @@ Ir toliau praneškite apie visas, net ir smulkias, problemas per pagrindinio men
     <string name="osm_hackerspace">Technologijų dirbtuvės</string>
     <string name="osm_lifeguard_base">Gelbėtojų stotis</string>
     <string name="osm_roofer">Stogdengys</string>
-    <string name="osm_rigger">Takelažininkas</string>
+    <string name="osm_rigger">Burlaivių takelažo meistras</string>
     <string name="osm_parquet_layer">Parketo klojėjas</string>
     <string name="osm_gardener">Sodininkas</string>
     <string name="osm_stable">Arklidė</string>
@@ -1466,14 +1466,14 @@ Ir toliau praneškite apie visas, net ir smulkias, problemas per pagrindinio men
     <string name="osm_alpine_hut">Kalnų namelis</string>
     <string name="osm_plant">Elektrinė</string>
     <string name="osm_insurance">Draudimo biuras</string>
-    <string name="osm_airfield">Aerodromas</string>
+    <string name="osm_airfield">Karinis aerodromas</string>
     <string name="osm_water_tower">Vandens bokštas</string>
     <string name="osm_pumping_station">Siurblinė</string>
     <string name="osm_hot_water_tank">Karšto vandens rezervuaras</string>
     <string name="osm_campanile">Varpinė</string>
     <string name="osm_sports_centre">Sporto centras</string>
     <string name="osm_fitness_centre">Treniruoklių salė</string>
-    <string name="osm_beach_resort">Paplūdimio poilsiavietė</string>
+    <string name="osm_beach_resort">Įrengtas paplūdimys</string>
     <string name="osm_village_green">Kaimo žalioji aikštė</string>
     <string name="osm_ship">Laivas</string>
     <string name="osm_memorial">Memorialas</string>
@@ -1611,7 +1611,7 @@ Ir toliau praneškite apie visas, net ir smulkias, problemas per pagrindinio men
     <string name="osm_kent_carriage_gap">Siauras pravažiavimas užtvaroje</string>
     <string name="osm_shared_space">Bendra eismo erdvė</string>
     <string name="osm_cliff">Skardis</string>
-    <string name="osm_training_area">Pratybų teritorija</string>
+    <string name="osm_training_area">Karinis poligonas</string>
     <string name="osm_log">Rąstas</string>
     <string name="osm_jersey_barrier">Betoninis atitvaras</string>
     <string name="osm_construction_site">Statybų aikštelė</string>
