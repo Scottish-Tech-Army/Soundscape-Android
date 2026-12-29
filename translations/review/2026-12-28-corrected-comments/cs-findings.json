@@ -1,0 +1,462 @@
+[
+  {
+    "context": "osm_airfield",
+    "source": "Airfield",
+    "current": "Přistávací plocha",
+    "suggested": "Vojenské letiště",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "\"Přistávací plocha\" is only a landing pad or strip (the helipad uses the same words), not a military airfield.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_coffee",
+    "source": "Coffee Shop",
+    "current": "Kavárna",
+    "suggested": "Obchod s kávou",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "\"Kavárna\" is a cafe where you drink coffee, the name of osm_cafe; this shop sells coffee to take home.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_diving",
+    "source": "Diving",
+    "current": "Potápění",
+    "suggested": "Skoky do vody",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "\"Potápění\" is underwater or scuba diving; this is diving from a board or tower.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_rigger",
+    "source": "Rigger",
+    "current": "Vazač břemen",
+    "suggested": "Výroba takeláže",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "\"Vazač břemen\" is a worker who slings crane loads, not a workshop for sailing boat rigging.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_fireplace",
+    "source": "Fireplace",
+    "current": "Krb",
+    "suggested": "Obchod s krby",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "\"Krb\" is a fireplace itself, but this is a shop that sells fireplaces and stoves.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_swing_gate",
+    "source": "Swing Gate",
+    "current": "Otevírací branka",
+    "suggested": "Otočná závora",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "\"Otevírací branka\" is a small gate that opens, for people; this is a pole that turns sideways to let vehicles through.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_access_point",
+    "source": "Access Point",
+    "current": "Přístupový bod",
+    "suggested": "Bod záchrany",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "\"Přístupový bod\" is the usual Czech term for a Wi-Fi access point, which the comment rules out; this is a numbered emergency location sign.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_navigationaid",
+    "source": "Navigation Aid",
+    "current": "Plavební znak",
+    "suggested": "Letecké navigační zařízení",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "\"Plavební znak\" is a sign for boats on a waterway; this guides aircraft at an airfield.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_sun_protection",
+    "source": "Sun Protection Shop",
+    "current": "Obchod s ochranou proti slunci",
+    "suggested": "Stínicí technika",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "\"Ochrana proti slunci\" sounds like sun cream, which the comment rules out; \"stínicí technika\" is the trade name for awnings and blinds.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_rc_car",
+    "source": "Remote-Control Car",
+    "current": "Auto na dálkové ovládání",
+    "suggested": "Dráha pro RC modely aut",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "The current text names a toy car, but the comment says it is the track, not the car.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_music",
+    "source": "Music Shop",
+    "current": "Hudebniny",
+    "suggested": "Obchod s hudbou",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Hudebniny\" is a shop for sheet music and instruments; this one sells records and CDs.",
+    "status": "open"
+  },
+  {
+    "context": "osm_snow_net",
+    "source": "Snow Net",
+    "current": "Protisněhová zábrana",
+    "suggested": "Protilavinová zábrana",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Protisněhová zábrana\" is a fence against drifting snow beside a road; this one prevents avalanches on a steep slope.",
+    "status": "open"
+  },
+  {
+    "context": "osm_surveillance",
+    "source": "Surveillance",
+    "current": "Sledovací systém",
+    "suggested": "Bezpečnostní kamera",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Sledovací systém\" sounds like a tracking system; this is a CCTV camera.",
+    "status": "open"
+  },
+  {
+    "context": "osm_signal",
+    "source": "Signal",
+    "current": "Signalizační zařízení",
+    "suggested": "Železniční návěstidlo",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Signalizační zařízení\" is any signalling device or alarm; a railway signal is \"návěstidlo\".",
+    "status": "changed"
+  },
+  {
+    "context": "osm_covered_pavilion",
+    "source": "Covered Pavilion",
+    "current": "Krytý altán",
+    "suggested": "Zastřešení",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Altán\" is a garden gazebo; this is any roof on posts, such as a petrol station canopy.",
+    "status": "open"
+  },
+  {
+    "context": "osm_transit",
+    "source": "Transit Route",
+    "current": "Linka veřejné dopravy",
+    "suggested": "Kolejová trať",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Linka veřejné dopravy\" is a transport service, also a bus one; the comment says this is the track itself.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_turntable",
+    "source": "Turntable",
+    "current": "Točna",
+    "suggested": "Železniční točna",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Točna\" alone is commonly a turning place for buses, so the railway needs naming.",
+    "status": "open"
+  },
+  {
+    "context": "osm_handicraft",
+    "source": "Handicraft Shop",
+    "current": "Obchod s ručními pracemi",
+    "suggested": "Rukodělná dílna",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Obchod s ručními pracemi\" is a shop, usually for needlework; this is a workshop where things are made by hand.",
+    "status": "open"
+  },
+  {
+    "context": "osm_craft",
+    "source": "Craft Shop",
+    "current": "Řemeslné potřeby",
+    "suggested": "Výtvarné potřeby",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Řemeslné potřeby\" suggests supplies for tradesmen; a shop for arts and crafts materials is \"výtvarné potřeby\".",
+    "status": "changed"
+  },
+  {
+    "context": "osm_apartment",
+    "source": "Apartment",
+    "current": "Byt",
+    "suggested": "Apartmán",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Byt\" is an ordinary private flat; a flat rented to holidaymakers is \"apartmán\".",
+    "status": "open"
+  },
+  {
+    "context": "osm_cheese",
+    "source": "Cheese Shop",
+    "current": "Sýrárna",
+    "suggested": "Obchod se sýry",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Sýrárna\" is mainly a dairy where cheese is made, not a cheese shop.",
+    "status": "open"
+  },
+  {
+    "context": "osm_cosmetics",
+    "source": "Cosmetic Shop",
+    "current": "Kosmetika",
+    "suggested": "Obchod s kosmetikou",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Kosmetika\" alone is commonly the sign of a beauty salon, which is osm_beauty; this is a shop.",
+    "status": "open"
+  },
+  {
+    "context": "osm_stand_builder",
+    "source": "Stand Builder",
+    "current": "Výrobce stánků",
+    "suggested": "Stavba veletržních stánků",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Stánek\" alone is a kiosk or market stall; trade fair stands need the qualifier.",
+    "status": "open"
+  },
+  {
+    "context": "osm_trophy",
+    "source": "Trophy Shop",
+    "current": "Obchod s trofejemi",
+    "suggested": "Obchod s poháry a medailemi",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Trofeje\" on a shop suggests hunting trophies; sports awards are \"poháry a medaile\".",
+    "status": "open"
+  },
+  {
+    "context": "osm_vacant",
+    "source": "Vacant Property",
+    "current": "Volné prostory",
+    "suggested": "Prázdný obchod",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Volné prostory\" sounds like open space or premises to let; this is an empty, closed shop.",
+    "status": "open"
+  },
+  {
+    "context": "osm_transportation",
+    "source": "Transportation Facility",
+    "current": "Dopravní zařízení",
+    "suggested": "Budova veřejné dopravy",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Dopravní zařízení\" is the official term for road equipment such as cones and barriers, not a public transport building.",
+    "status": "open"
+  },
+  {
+    "context": "osm_skating",
+    "source": "Skating Rink",
+    "current": "Kluziště",
+    "suggested": "Bruslařská plocha",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Kluziště\" is only an ice rink, but the comment says it can be for ice or roller skating.",
+    "status": "open"
+  },
+  {
+    "context": "osm_seafood",
+    "source": "Seafood Shop",
+    "current": "Obchod s mořskými plody",
+    "suggested": "Obchod s rybami a mořskými plody",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Mořské plody\" means shellfish and the like, not fish, so a fishmonger is not recognised.",
+    "status": "open"
+  },
+  {
+    "context": "osm_free_flying",
+    "source": "Free Flight",
+    "current": "Bezmotorové létání",
+    "suggested": "Paragliding a závěsné létání",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Bezmotorové létání\" is normally gliding in sailplanes, not paragliders and hang gliders.",
+    "status": "open"
+  },
+  {
+    "context": "osm_pumping_station",
+    "source": "Pumping Station",
+    "current": "Čerpací stanice vody",
+    "suggested": "Přečerpávací stanice",
+    "severity": "medium",
+    "category": "terminology",
+    "reason": "Starts with \"Čerpací stanice\", the name of a petrol station, so it is easily misheard, and it can also pump sewage.",
+    "status": "open"
+  },
+  {
+    "context": "osm_castle",
+    "source": "Castle",
+    "current": "Hrad",
+    "suggested": "Hrad nebo zámek",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Hrad\" is only a fortified medieval castle; Czech calls a palace or chateau \"zámek\", which this tag also covers.",
+    "status": "open"
+  },
+  {
+    "context": "osm_rescue_station",
+    "source": "Rescue Station",
+    "current": "Záchranná stanice",
+    "suggested": "Stanice záchranářů",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Záchranná stanice\" is commonly a rescue centre for wild animals.",
+    "status": "open"
+  },
+  {
+    "context": "osm_training_area",
+    "source": "Training Area",
+    "current": "Cvičná oblast",
+    "suggested": "Vojenský výcvikový prostor",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Cvičná oblast\" does not say that it is military and could be an exercise area.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_range",
+    "source": "Firing Range",
+    "current": "Střelnice",
+    "suggested": "Vojenská střelnice",
+    "severity": "medium",
+    "category": "terminology",
+    "reason": "Same name as the sport shooting range (osm_pitch_shooting); a listener needs to know this one is military.",
+    "status": "open"
+  },
+  {
+    "context": "osm_climbing_adventure",
+    "source": "Climbing Adventure",
+    "current": "Lezecký park",
+    "suggested": "Lanový park",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Lezecký park\" suggests a climbing area; a park with rope walks between trees is \"lanový park\".",
+    "status": "open"
+  },
+  {
+    "context": "osm_insulation",
+    "source": "Insulation",
+    "current": "Izolace",
+    "suggested": "Zateplování budov",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Izolace\" names the material, which the comment rules out; this is a business that insulates buildings.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_hampshire_gate",
+    "source": "Hampshire Gate",
+    "current": "Hampshirská branka",
+    "suggested": "Drátěná branka",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Hampshirská branka\" is copied from the English and tells a Czech listener nothing about a wire gate.",
+    "status": "open"
+  },
+  {
+    "context": "osm_energy",
+    "source": "Energy Company",
+    "current": "Energetická společnost",
+    "suggested": "Obchod s energetickou technikou",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: the English \"Energy Company\" suggests a power supplier, but the comment describes a shop that sells equipment such as solar panels.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_kent_carriage_gap",
+    "source": "Kent Carriage Gap",
+    "current": "Kentská mezera pro kočáry",
+    "suggested": "Průjezd pro kočáry",
+    "severity": "low",
+    "category": "tone",
+    "reason": "\"Kentská mezera\" is a word-for-word copy that means nothing in Czech.",
+    "status": "open"
+  },
+  {
+    "context": "osm_full_height_turnstile",
+    "source": "Full-Height Turnstile",
+    "current": "Turniket v plné výšce",
+    "suggested": "Vysoký turniket",
+    "severity": "low",
+    "category": "tone",
+    "reason": "\"Turniket v plné výšce\" is a word-for-word copy of the English.",
+    "status": "open"
+  },
+  {
+    "context": "osm_telecommunication",
+    "source": "Telecommunication Shop",
+    "current": "Obchod s telekomunikacemi",
+    "suggested": "Telekomunikační společnost",
+    "severity": "low",
+    "category": "tone",
+    "reason": "\"Obchod s telekomunikacemi\" (trade in telecommunications) is unnatural, and it can also be an office.",
+    "status": "open"
+  },
+  {
+    "context": "osm_office_building",
+    "source": "Office Building",
+    "current": "Budova kanceláří",
+    "suggested": "Kancelářská budova",
+    "severity": "low",
+    "category": "tone",
+    "reason": "The everyday term is \"kancelářská budova\"; \"budova kanceláří\" is unnatural.",
+    "status": "open"
+  },
+  {
+    "context": "osm_multi",
+    "source": "Multi-use",
+    "current": "Víceúčelové zařízení",
+    "suggested": "Víceúčelové sportoviště",
+    "severity": "low",
+    "category": "meaning",
+    "reason": "\"Víceúčelové zařízení\" (multi-purpose facility or device) does not say that it is for sports.",
+    "status": "open"
+  },
+  {
+    "context": "osm_attraction",
+    "source": "Attraction",
+    "current": "Atrakce",
+    "suggested": "Turistická zajímavost",
+    "severity": "low",
+    "category": "meaning",
+    "reason": "\"Atrakce\" alone usually suggests a fairground ride.",
+    "status": "open"
+  },
+  {
+    "context": "osm_indoor_play",
+    "source": "Indoor Playground",
+    "current": "Dětský zábavní koutek",
+    "suggested": "Dětská herna",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "A \"dětský koutek\" is a play corner inside a shop or restaurant; an indoor play centre is \"dětská herna\".",
+    "status": "open"
+  },
+  {
+    "context": "osm_water_tap",
+    "source": "Water Tap",
+    "current": "Vodní kohoutek",
+    "suggested": "Vodovodní kohoutek",
+    "severity": "low",
+    "category": "tone",
+    "reason": "The normal Czech term is \"vodovodní kohoutek\".",
+    "status": "open"
+  }
+]

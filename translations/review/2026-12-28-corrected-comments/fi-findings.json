@@ -1,0 +1,532 @@
+[
+  {
+    "context": "stationary_on_way",
+    "source": "Not moving on %1$s",
+    "current": "Ei liikettä {tiellä %1$s}",
+    "suggested": "Olet paikallasi {tiellä %1$s}",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "\"Ei liikettä\" says there is no movement or traffic on the road, not that the user is standing still.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_access_point",
+    "source": "Access Point",
+    "current": "Sisäänpääsykohta",
+    "suggested": "Hätäpaikannuspiste",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "The current text means a place to get in; this is a numbered sign for telling emergency services where you are.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_fireplace",
+    "source": "Fireplace",
+    "current": "Takka",
+    "suggested": "Takkakauppa",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "\"Takka\" is a fireplace itself; this is a shop that sells fireplaces and stoves.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_sun_protection",
+    "source": "Sun Protection Shop",
+    "current": "Aurinkosuojatuotteiden kauppa",
+    "suggested": "Markiisiliike",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "The current text sounds like a shop for sun cream and similar products, which the comment rules out; this business makes and fits awnings.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_craft",
+    "source": "Craft Shop",
+    "current": "Käsityökauppa",
+    "suggested": "Askartelukauppa",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "\"Käsityökauppa\" suggests finished handmade goods, which the comment rules out, and is also the name of osm_handicraft; \"Askartelukauppa\" sells arts and crafts materials.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_coffee",
+    "source": "Coffee Shop",
+    "current": "Kahvila",
+    "suggested": "Kahvikauppa",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "\"Kahvila\" is a cafe where you drink coffee; this shop sells coffee to take home.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_hockey",
+    "source": "Hockey",
+    "current": "Maahockey",
+    "suggested": "Hockey",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "\"Maahockey\" is field hockey only, but the data doesn't say whether it is field or ice hockey.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_educational_institution",
+    "source": "Educational Institution",
+    "current": "Oppilaitos",
+    "suggested": "Koulutusorganisaatio",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "\"Oppilaitos\" is a school or college itself, which the comment rules out; this is an educational organisation's office.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_diving",
+    "source": "Diving",
+    "current": "Sukellus",
+    "suggested": "Uimahypyt",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "\"Sukellus\" is underwater diving and is the name of osm_scuba_diving; diving from a board or tower is \"uimahypyt\".",
+    "status": "changed"
+  },
+  {
+    "context": "osm_food",
+    "source": "Food Outlet",
+    "current": "Ruokapaikka",
+    "suggested": "Ruokakauppa",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "\"Ruokapaikka\" is a place to eat, but this is a shop that sells food and not a restaurant.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_airfield",
+    "source": "Airfield",
+    "current": "Pienlentokenttä",
+    "suggested": "Sotilaslentokenttä",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "\"Pienlentokenttä\" is a small civil airfield for light aircraft; the corrected comment says this is a military airfield.",
+    "status": "changed"
+  },
+  {
+    "context": "directions_name_is_currently",
+    "source": "%1$s is currently %2$s.",
+    "current": "%1$s on tällä hetkellä %2$s.",
+    "suggested": "%1$s, etäisyys tällä hetkellä %2$s.",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"X on tällä hetkellä 700 metriä\" sounds like the size of the place; \"etäisyys\" makes it a distance, as in the other distance callouts.",
+    "status": "open"
+  },
+  {
+    "context": "directions_name_is_currently_street_address",
+    "source": "%1$s is currently %2$s. Street address is %3$s.",
+    "current": "%1$s on tällä hetkellä %2$s. Katuosoite on %3$s.",
+    "suggested": "%1$s, etäisyys tällä hetkellä %2$s. Katuosoite on %3$s.",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"X on tällä hetkellä 700 metriä\" sounds like the size of the place; keep it the same as directions_name_is_currently.",
+    "status": "open"
+  },
+  {
+    "context": "osm_covered_pavilion",
+    "source": "Covered Pavilion",
+    "current": "Katettu paviljonki",
+    "suggested": "Katos",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "A roof on posts, such as a petrol station canopy, is a \"katos\", not a pavilion.",
+    "status": "open"
+  },
+  {
+    "context": "osm_transit",
+    "source": "Transit Route",
+    "current": "Joukkoliikennereitti",
+    "suggested": "Raitiotie tai metrorata",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Joukkoliikennereitti\" is a public transport route or service; this is the tram, light rail or underground track itself.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_parking_entrance",
+    "source": "Parking Entrance",
+    "current": "Pysäköinnin sisäänkäynti",
+    "suggested": "Pysäköintihallin sisäänajo",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Pysäköinnin sisäänkäynti\" is an odd phrase that suggests a door for people; this is the entrance to a multi-storey or underground car park.",
+    "status": "open"
+  },
+  {
+    "context": "osm_surveillance",
+    "source": "Surveillance",
+    "current": "Valvonta",
+    "suggested": "Valvontakamera",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Valvonta\" alone is only the abstract idea of supervision; the feature is a surveillance camera.",
+    "status": "open"
+  },
+  {
+    "context": "osm_monitoring_station",
+    "source": "Monitoring Station",
+    "current": "Valvontasema",
+    "suggested": "Mittausasema",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Valvontasema\" sounds like a guard or control post; this station measures air quality, weather or water level.",
+    "status": "open"
+  },
+  {
+    "context": "osm_tomb",
+    "source": "Tomb",
+    "current": "Hautamuistomerkki",
+    "suggested": "Hauta",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Hautamuistomerkki\" is a gravestone or grave monument; this is the tomb itself.",
+    "status": "open"
+  },
+  {
+    "context": "osm_handicraft",
+    "source": "Handicraft Shop",
+    "current": "Käsityökauppa",
+    "suggested": "Käsityöpaja",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "This is a workshop where things are made, not a shop, and the current name is shared with osm_craft.",
+    "status": "open"
+  },
+  {
+    "context": "osm_multi",
+    "source": "Multi-use",
+    "current": "Monikäyttöinen",
+    "suggested": "Monen lajin liikuntapaikka",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Monikäyttöinen\" is a bare adjective (\"multi-purpose\") that names no place when heard alone.",
+    "status": "open"
+  },
+  {
+    "context": "osm_chalet",
+    "source": "Chalet",
+    "current": "Huvila",
+    "suggested": "Lomamökki",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Huvila\" is a villa; a holiday cottage that people rent is a \"lomamökki\".",
+    "status": "open"
+  },
+  {
+    "context": "osm_apartment",
+    "source": "Apartment",
+    "current": "Asunto",
+    "suggested": "Loma-asunto",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Asunto\" is any home; this is a flat rented to holidaymakers.",
+    "status": "open"
+  },
+  {
+    "context": "osm_repair",
+    "source": "Repair Shop",
+    "current": "Korjaamo",
+    "suggested": "Korjauspalvelu",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Korjaamo\" heard alone is normally a car repair garage; this shop repairs electronics and household goods.",
+    "status": "open"
+  },
+  {
+    "context": "osm_jeweller",
+    "source": "Jewellery Shop",
+    "current": "Koruliike",
+    "suggested": "Kultaseppä",
+    "severity": "medium",
+    "category": "terminology",
+    "reason": "This is a workshop that makes and repairs jewellery, but it has the same name as the jewellery shop osm_jewelry.",
+    "status": "open"
+  },
+  {
+    "context": "osm_public",
+    "source": "Public Facility",
+    "current": "Julkinen tila",
+    "suggested": "Julkinen rakennus",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Julkinen tila\" is a public space such as a square; this is a building, the same thing as osm_public_building.",
+    "status": "open"
+  },
+  {
+    "context": "osm_vacant",
+    "source": "Vacant Property",
+    "current": "Tyhjä tila",
+    "suggested": "Tyhjä liiketila",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Tyhjä tila\" sounds like empty space; this is an empty, closed shop.",
+    "status": "open"
+  },
+  {
+    "context": "osm_games",
+    "source": "Games Shop",
+    "current": "Pelikauppa",
+    "suggested": "Lautapelikauppa",
+    "severity": "medium",
+    "category": "terminology",
+    "reason": "\"Pelikauppa\" and \"Peliliike\" (osm_video_games) mean the same, so board games and video games can't be told apart.",
+    "status": "open"
+  },
+  {
+    "context": "osm_video_games",
+    "source": "Video Game Shop",
+    "current": "Peliliike",
+    "suggested": "Videopelikauppa",
+    "severity": "medium",
+    "category": "terminology",
+    "reason": "\"Peliliike\" and \"Pelikauppa\" (osm_games) mean the same, so video games and board games can't be told apart.",
+    "status": "open"
+  },
+  {
+    "context": "osm_music",
+    "source": "Music Shop",
+    "current": "Musiikkikauppa",
+    "suggested": "Levykauppa",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Musiikkikauppa\" is easily taken for an instrument shop; a shop that sells records and CDs is a \"levykauppa\".",
+    "status": "open"
+  },
+  {
+    "context": "osm_energy",
+    "source": "Energy Company",
+    "current": "Energiayhtiö",
+    "suggested": "Energialaitekauppa",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: the English says \"Energy Company\", but the comment describes a shop that sells equipment such as solar panels; the Finnish follows the English.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_water_works",
+    "source": "Water Works",
+    "current": "Vesilaitos",
+    "suggested": "Vedenkäsittelylaitos",
+    "severity": "medium",
+    "category": "terminology",
+    "reason": "\"Vesilaitos\" is also the water company's office (osm_water_utility); this is the plant that treats the water.",
+    "status": "open"
+  },
+  {
+    "context": "osm_transportation",
+    "source": "Transportation Facility",
+    "current": "Liikennepaikka",
+    "suggested": "Joukkoliikennerakennus",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Liikennepaikka\" is a technical railway term for an operating point; this is a building used for public transport.",
+    "status": "open"
+  },
+  {
+    "context": "osm_forestry",
+    "source": "Forestry",
+    "current": "Metsätalous",
+    "suggested": "Metsätaloustoimisto",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Metsätalous\" is forestry as an industry; this is an office.",
+    "status": "open"
+  },
+  {
+    "context": "osm_insulation",
+    "source": "Insulation",
+    "current": "Eristys",
+    "suggested": "Eristysliike",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Eristys\" is the insulation or the act of insulating; this is a business that insulates buildings.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_information_guidepost",
+    "source": "Signpost",
+    "current": "Viitta",
+    "suggested": "Opasviitta",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Viitta\" heard alone also means a cloak; \"Opasviitta\" is clearly a signpost.",
+    "status": "open"
+  },
+  {
+    "context": "osm_toll_booth",
+    "source": "Toll Booth",
+    "current": "Maksupiste",
+    "suggested": "Tietullipiste",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Maksupiste\" is any place to pay, such as a till; it doesn't say road toll.",
+    "status": "open"
+  },
+  {
+    "context": "osm_swing_gate",
+    "source": "Swing Gate",
+    "current": "Heiluriportti",
+    "suggested": "Kääntöpuomi",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Heiluriportti\" (\"pendulum gate\") is not a known word; this is a bar that turns sideways to let vehicles through.",
+    "status": "open"
+  },
+  {
+    "context": "osm_horse_stile",
+    "source": "Horse Stile",
+    "current": "Hevosportti",
+    "suggested": "Hevosportti",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Hevosportti\" says a gate to go through, but this is a low barrier to step over; no confident short replacement, so the current text is kept.",
+    "status": "open"
+  },
+  {
+    "context": "osm_training_area",
+    "source": "Training Area",
+    "current": "Harjoitusalue",
+    "suggested": "Sotilasharjoitusalue",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Harjoitusalue\" could be any practice area, such as for sport or driving; this one is military.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_pitch_athletics",
+    "source": "Athletics Track",
+    "current": "Yleisurheilurata",
+    "suggested": "Yleisurheilukenttä",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "The usual word for a track and field ground is \"yleisurheilukenttä\"; change it together with osm_athletics.",
+    "status": "open"
+  },
+  {
+    "context": "osm_athletics",
+    "source": "Athletics Track",
+    "current": "Yleisurheilurata",
+    "suggested": "Yleisurheilukenttä",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "The usual word for a track and field ground is \"yleisurheilukenttä\"; change it together with osm_pitch_athletics.",
+    "status": "open"
+  },
+  {
+    "context": "osm_retail",
+    "source": "Retail Shop",
+    "current": "Vähittäiskauppa",
+    "suggested": "Myymälärakennus",
+    "severity": "low",
+    "category": "meaning",
+    "reason": "\"Vähittäiskauppa\" is mainly the retail trade; this is a building that contains shops.",
+    "status": "open"
+  },
+  {
+    "context": "osm_shoemaker",
+    "source": "Shoemaker",
+    "current": "Kengänseppä",
+    "suggested": "Suutari",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "\"Kengänseppä\" is rare; the everyday word for someone who makes or repairs shoes is \"suutari\".",
+    "status": "open"
+  },
+  {
+    "context": "osm_chimney_sweeper",
+    "source": "Chimney Sweeper",
+    "current": "Horminpuhdistaja",
+    "suggested": "Nuohooja",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "\"Horminpuhdistaja\" is a literal \"flue cleaner\"; the everyday word is \"nuohooja\".",
+    "status": "open"
+  },
+  {
+    "context": "osm_bunker_silo",
+    "source": "Bunker Silo",
+    "current": "Bunkkerisiilo",
+    "suggested": "Laakasiilo",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "\"Bunkkerisiilo\" copies the English; the Finnish farming term is \"laakasiilo\".",
+    "status": "open"
+  },
+  {
+    "context": "osm_stonemason",
+    "source": "Stonemason",
+    "current": "Kiviveistäjä",
+    "suggested": "Kivenhakkaaja",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "\"Kiviveistäjä\" is not the normal word for the trade; \"kivenhakkaaja\" is.",
+    "status": "open"
+  },
+  {
+    "context": "osm_driving_school",
+    "source": "Driving School",
+    "current": "Ajokoulu",
+    "suggested": "Autokoulu",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "\"Ajokoulu\" copies the English; everyone says \"autokoulu\".",
+    "status": "open"
+  },
+  {
+    "context": "osm_reservoir",
+    "source": "Reservoir",
+    "current": "Vesivarasto",
+    "suggested": "Tekojärvi",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "\"Vesivarasto\" is a literal \"water store\"; a reservoir in the landscape is a \"tekojärvi\".",
+    "status": "open"
+  },
+  {
+    "context": "osm_offshore_platform",
+    "source": "Offshore Platform",
+    "current": "Merialusta",
+    "suggested": "Öljynporauslautta",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "\"Merialusta\" copies the English and is easily heard as \"merialus\" (a sea vessel); the familiar word is \"öljynporauslautta\".",
+    "status": "open"
+  },
+  {
+    "context": "osm_bandstand",
+    "source": "Bandstand",
+    "current": "Orkesterikatos",
+    "suggested": "Soittolava",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "\"Orkesterikatos\" is a made-up compound; the Finnish word is \"soittolava\".",
+    "status": "open"
+  },
+  {
+    "context": "osm_hampshire_gate",
+    "source": "Hampshire Gate",
+    "current": "Hampshire-portti",
+    "suggested": "Lanka-aidan portti",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "\"Hampshire-portti\" copies the English and means nothing to a Finnish listener; this is a wire fence section used as a gate.",
+    "status": "open"
+  },
+  {
+    "context": "osm_kent_carriage_gap",
+    "source": "Kent Carriage Gap",
+    "current": "Kent-tyylinen vaunuaukko",
+    "suggested": "Hevosvaunujen kulkuaukko",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "\"Kent-tyylinen vaunuaukko\" copies the English and doesn't say that horse-drawn carriages can pass.",
+    "status": "open"
+  }
+]

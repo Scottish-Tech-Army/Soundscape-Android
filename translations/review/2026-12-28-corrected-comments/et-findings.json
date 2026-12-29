@@ -1,0 +1,572 @@
+[
+  {
+    "context": "directions_name_is_currently_street_address",
+    "source": "%1$s is currently %2$s. Street address is %3$s.",
+    "current": "%1$s on praegu %2$s. Aadress on %3$s.",
+    "suggested": "%1$s, kaugus praegu %2$s. Aadress on %3$s.",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«X on praegu 700 meetrit» says the place is 700 metres, not that it is that far away; a distance label also works with the direction added.",
+    "status": "open"
+  },
+  {
+    "context": "directions_name_is_currently",
+    "source": "%1$s is currently %2$s.",
+    "current": "%1$s on praegu %2$s.",
+    "suggested": "%1$s, kaugus praegu %2$s.",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«X on praegu 700 meetrit» says the place is 700 metres, not that it is that far away; keep it the same as the version with an address.",
+    "status": "open"
+  },
+  {
+    "context": "confect_name_to_via",
+    "source": "%1$s to %2$s via %3$s",
+    "current": "%1$s kuni %2$s (%3$s kaudu)",
+    "suggested": "%1$s kuni %2$s, vahepeal %3$s",
+    "severity": "medium",
+    "category": "gender",
+    "reason": "Wrong case, not gender: «kaudu» needs the genitive but the word is filled in unchanged («Trepp kaudu», «Sild kaudu»); «vahepeal» takes the plain form.",
+    "status": "open"
+  },
+  {
+    "context": "confect_name_via",
+    "source": "%1$s via %2$s",
+    "current": "%1$s %2$s kaudu",
+    "suggested": "%1$s, vahepeal %2$s",
+    "severity": "medium",
+    "category": "gender",
+    "reason": "Wrong case, not gender: «kaudu» needs the genitive but the word is filled in unchanged («Rada Sild kaudu»); «vahepeal» takes the plain form.",
+    "status": "open"
+  },
+  {
+    "context": "confect_name_to_dead_end_via",
+    "source": "%1$s to dead end via %2$s",
+    "current": "%1$s kuni ummiktee (%2$s kaudu)",
+    "suggested": "%1$s kuni ummiktee, vahepeal %2$s",
+    "severity": "medium",
+    "category": "gender",
+    "reason": "Wrong case, not gender: «kaudu» needs the genitive but the word is filled in unchanged; «vahepeal» takes the plain form.",
+    "status": "open"
+  },
+  {
+    "context": "confect_name_to_locked_gate_via",
+    "source": "%1$s to locked gate via %2$s",
+    "current": "%1$s lukustatud väravani (%2$s kaudu)",
+    "suggested": "%1$s lukustatud väravani, vahepeal %2$s",
+    "severity": "medium",
+    "category": "gender",
+    "reason": "Wrong case, not gender: «kaudu» needs the genitive but the word is filled in unchanged; «vahepeal» takes the plain form.",
+    "status": "open"
+  },
+  {
+    "context": "confect_name_to_no_access_gate_via",
+    "source": "%1$s to no-access gate via %2$s",
+    "current": "%1$s läbipääsukeeluga väravani (%2$s kaudu)",
+    "suggested": "%1$s läbipääsukeeluga väravani, vahepeal %2$s",
+    "severity": "medium",
+    "category": "gender",
+    "reason": "Wrong case, not gender: «kaudu» needs the genitive but the word is filled in unchanged; «vahepeal» takes the plain form.",
+    "status": "open"
+  },
+  {
+    "context": "osm_covered_pavilion",
+    "source": "Covered Pavilion",
+    "current": "Kaetud paviljon",
+    "suggested": "Varikatus",
+    "severity": "low",
+    "category": "meaning",
+    "reason": "Word for word; «paviljon» suggests a building, while this is an open roof on posts, a «varikatus».",
+    "status": "open"
+  },
+  {
+    "context": "osm_pitch_field_hockey",
+    "source": "Field Hockey Field",
+    "current": "Rohuhokiväljak",
+    "suggested": "Maahokiväljak",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "«Rohuhoki» is a literal 'grass hockey'; the usual name of the sport is «maahoki», as in iD.",
+    "status": "open"
+  },
+  {
+    "context": "osm_field_hockey",
+    "source": "Field Hockey",
+    "current": "Rohuhoki",
+    "suggested": "Maahoki",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "«Rohuhoki» is a literal 'grass hockey'; the usual name of the sport is «maahoki», as in iD.",
+    "status": "open"
+  },
+  {
+    "context": "osm_pitch_cycling",
+    "source": "Cycling Track",
+    "current": "Jalgrattarada",
+    "suggested": "Jalgrattaspordi rada",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Jalgrattarada» is the everyday word for a cycle path or lane, not a track for racing or training.",
+    "status": "open"
+  },
+  {
+    "context": "osm_transit",
+    "source": "Transit Route",
+    "current": "Ühistranspordimarsruut",
+    "suggested": "Kergraudtee",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Ühistranspordimarsruut» is a public transport route, i.e. a service, but this is the light rail track itself.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_bus_guideway",
+    "source": "Bus Guideway",
+    "current": "Bussijuhttee",
+    "suggested": "Juhtrööpaga bussitee",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Bussijuhttee» is heard as «bussijuht» + «tee», 'bus driver road'.",
+    "status": "open"
+  },
+  {
+    "context": "osm_access_point",
+    "source": "Access Point",
+    "current": "Ligipääsupunkt",
+    "suggested": "Hädaabi asukohatähis",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Ligipääsupunkt» means a way in or a network access point, not a numbered sign to quote to the emergency services.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_fire_flapper",
+    "source": "Fire Flapper",
+    "current": "Tulelöök",
+    "suggested": "Tulekustutusluud",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Tulelöök» ('fire strike') names no tool and is not understandable; this is a broom-like beater for grass fires.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_turntable",
+    "source": "Turntable",
+    "current": "Pöördlaud",
+    "suggested": "Raudtee pöördesild",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Pöördlaud» suggests a rotating table; iD uses «pöördesild» for the railway structure.",
+    "status": "open"
+  },
+  {
+    "context": "osm_signal",
+    "source": "Signal",
+    "current": "Signaal",
+    "suggested": "Raudteesignaal",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Signaal» alone sounds like an alert or a sound, not a railway signal.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_navigationaid",
+    "source": "Navigation Aid",
+    "current": "Navigatsioonimärk",
+    "suggested": "Lennunavigatsiooniseade",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Navigatsioonimärk» is the term for a mark that guides ships, but this one guides aircraft at an airfield.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_surveillance",
+    "source": "Surveillance",
+    "current": "Valvesüsteem",
+    "suggested": "Valvekaamera",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Valvesüsteem» is a security or burglar alarm system; the feature is a surveillance camera.",
+    "status": "open"
+  },
+  {
+    "context": "osm_fireplace",
+    "source": "Fireplace",
+    "current": "Kamin",
+    "suggested": "Kaminapood",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Kamin» is a fireplace itself; this is a shop that sells fireplaces and stoves.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_sun_protection",
+    "source": "Sun Protection Shop",
+    "current": "Päikesekaitsevahendite pood",
+    "suggested": "Markiiside ja ruloode valmistaja",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Päikesekaitsevahendid» are sun creams, which the comment rules out; this business makes awnings and blinds.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_handicraft",
+    "source": "Handicraft Shop",
+    "current": "Käsitööpood",
+    "suggested": "Käsitöökoda",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Käsitööpood» is a shop selling handmade goods; this is a workshop where they are made.",
+    "status": "open"
+  },
+  {
+    "context": "osm_glaziery",
+    "source": "Glazier Shop",
+    "current": "Klaasipood",
+    "suggested": "Klaasitöökoda",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Klaasipood» suggests a shop selling glassware; this business cuts, fits and repairs glass.",
+    "status": "open"
+  },
+  {
+    "context": "osm_chalet",
+    "source": "Chalet",
+    "current": "Suvemaja",
+    "suggested": "Puhkemaja",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Suvemaja» is a private summer house; a holiday cottage for rent is a «puhkemaja», as in iD.",
+    "status": "open"
+  },
+  {
+    "context": "osm_apartment",
+    "source": "Apartment",
+    "current": "Korter",
+    "suggested": "Külaliskorter",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Korter» is an ordinary home; this is a flat let to holidaymakers, «külaliskorter» in iD.",
+    "status": "open"
+  },
+  {
+    "context": "osm_ice_stock",
+    "source": "Ice Stock",
+    "current": "Jääkurling",
+    "suggested": "Jääkeegel",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Jääkurling» sounds like ordinary curling; the Estonian name of the ice stock sport is «jääkeegel».",
+    "status": "open"
+  },
+  {
+    "context": "osm_bowls",
+    "source": "Bowls",
+    "current": "Bowls",
+    "suggested": "Murukeegel",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "The English word is not understood and sounds like «Bowling» (osm_10pin); osm_pitch_bowls already uses «murukeegel».",
+    "status": "open"
+  },
+  {
+    "context": "osm_9pin",
+    "source": "9-Pin",
+    "current": "Kägel",
+    "suggested": "Keegel",
+    "severity": "medium",
+    "category": "terminology",
+    "reason": "The game of ninepins is «keegel», not «kägel».",
+    "status": "open"
+  },
+  {
+    "context": "osm_diving",
+    "source": "Diving",
+    "current": "Sukeldumine",
+    "suggested": "Vettehüpped",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Sukeldumine» is underwater diving and the same as osm_scuba_diving; diving from a board or tower is «vettehüpped».",
+    "status": "changed"
+  },
+  {
+    "context": "osm_coffee",
+    "source": "Coffee Shop",
+    "current": "Kohvik",
+    "suggested": "Kohvipood",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Kohvik» is a cafe and the same as osm_cafe; this shop sells coffee to take home.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_amusement_arcade",
+    "source": "Amusement Arcade",
+    "current": "Mänguautomaadisaal",
+    "suggested": "Videomängusaal",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Mänguautomaadid» is the usual word for slot machines, so this sounds like the gambling hall the comment rules out.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_adult_gaming_centre",
+    "source": "Gambling Arcade",
+    "current": "Mängusaal",
+    "suggested": "Hasartmängusaal",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Mängusaal» does not say that this is gambling, and iD uses it for the ordinary amusement arcade.",
+    "status": "open"
+  },
+  {
+    "context": "osm_upholsterer",
+    "source": "Upholsterer",
+    "current": "Tapetseerimistöökoda",
+    "suggested": "Polsterdustöökoda",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Tapetseerimine» is easily heard as wallpapering; furniture upholstery is «polsterdamine».",
+    "status": "open"
+  },
+  {
+    "context": "osm_doors",
+    "source": "Door Shop",
+    "current": "Usteopood",
+    "suggested": "Uksepood",
+    "severity": "medium",
+    "category": "formatting",
+    "reason": "«Usteopood» is a misspelling and not a word.",
+    "status": "open"
+  },
+  {
+    "context": "osm_educational_institution",
+    "source": "Educational Institution",
+    "current": "Haridusasutus",
+    "suggested": "Haridusasutuse kontor",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Haridusasutus» is generally understood as a school, which the comment rules out; this is the office of an educational organisation.",
+    "status": "open"
+  },
+  {
+    "context": "osm_jeweller",
+    "source": "Jewellery Shop",
+    "current": "Juveelipood",
+    "suggested": "Kullassepatöökoda",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Juveelipood» is a shop, the same thing as osm_jewelry; this is a workshop that makes and repairs jewellery.",
+    "status": "open"
+  },
+  {
+    "context": "osm_vacant",
+    "source": "Vacant Property",
+    "current": "Tühi kinnistu",
+    "suggested": "Tühi äripind",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Kinnistu» is a registered plot of land, so this sounds like an empty plot rather than an empty shop.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_energy",
+    "source": "Energy Company",
+    "current": "Energiaettevõte",
+    "suggested": "Energiaseadmete pood",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: the English 'Energy Company' suggests an electricity supplier, but the comment describes a shop selling equipment such as solar panels.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_bunker_silo",
+    "source": "Bunker Silo",
+    "current": "Punkersiilo",
+    "suggested": "Silohoidla",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Punkersiilo» is word for word, combining a military bunker and a tower silo; this is an open store for silage («silo»).",
+    "status": "open"
+  },
+  {
+    "context": "osm_rigger",
+    "source": "Rigger",
+    "current": "Rigger",
+    "suggested": "Taglasemeister",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "An untranslated English word that is not understandable; iD has «Taglasemeister», from «taglas», a boat's rigging.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_horse_racing",
+    "source": "Horse Racing Track",
+    "current": "Hobuste võidusõidurada",
+    "suggested": "Hipodroom",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "A literal description of what is simply called «hipodroom», already used for osm_pitch_horse_racing.",
+    "status": "open"
+  },
+  {
+    "context": "osm_forestry",
+    "source": "Forestry",
+    "current": "Metsandus",
+    "suggested": "Metskond",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Metsandus» is forestry as a field of work, not an office; a local forestry office is a «metskond».",
+    "status": "open"
+  },
+  {
+    "context": "osm_insulation",
+    "source": "Insulation",
+    "current": "Soojustus",
+    "suggested": "Soojustusettevõte",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Soojustus» is the insulation material itself, which the comment rules out; this is a business.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_food",
+    "source": "Food Outlet",
+    "current": "Toidukoht",
+    "suggested": "Toidupood",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Toidukoht» is a place to eat, which the comment rules out; this is a shop that sells food.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_arts_centre",
+    "source": "Arts Centre",
+    "current": "Kunstide keskus",
+    "suggested": "Kunstikeskus",
+    "severity": "low",
+    "category": "tone",
+    "reason": "«Kunstide keskus» is a word-for-word copy of the English plural.",
+    "status": "open"
+  },
+  {
+    "context": "osm_beacon",
+    "source": "Beacon",
+    "current": "Majakas",
+    "suggested": "Tulepaak",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Majakas» is another everyday word for a lighthouse and is also the core of Soundscape's «helimajakas»; a smaller navigation light is a «tulepaak».",
+    "status": "open"
+  },
+  {
+    "context": "osm_chemist",
+    "source": "Chemist Shop",
+    "current": "Apteek",
+    "suggested": "Drogerii",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Apteek» is a pharmacy and the same as osm_pharmacy, but this shop sells no prescription medicines; only the unused osm_drugstore has «Drogerii».",
+    "status": "changed"
+  },
+  {
+    "context": "osm_swing_gate",
+    "source": "Swing Gate",
+    "current": "Hingedega värav",
+    "suggested": "Pööratav tõkkepuu",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Hingedega värav» ('gate with hinges') describes any gate; this is a bar that swings sideways.",
+    "status": "open"
+  },
+  {
+    "context": "osm_stile",
+    "source": "Stile",
+    "current": "Ronimisaste",
+    "suggested": "Taratrepp",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Ronimisaste» sounds like a climbing grade; iD has «taratrepp», steps over a fence.",
+    "status": "open"
+  },
+  {
+    "context": "osm_car_sharing",
+    "source": "Car Sharing",
+    "current": "Autojagamine",
+    "suggested": "Autode lühirent",
+    "severity": "low",
+    "category": "tone",
+    "reason": "«Autojagamine» copies the English; the service is normally called «lühirent».",
+    "status": "open"
+  },
+  {
+    "context": "osm_boat_sharing",
+    "source": "Boat Sharing",
+    "current": "Paadijagamine",
+    "suggested": "Paatide lühirent",
+    "severity": "low",
+    "category": "tone",
+    "reason": "«Paadijagamine» copies the English and sounds like handing out boats; the usual word is «lühirent».",
+    "status": "open"
+  },
+  {
+    "context": "osm_hampshire_gate",
+    "source": "Hampshire Gate",
+    "current": "Hampshire'i värav",
+    "suggested": "Traatvärav",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Hampshire'i värav» tells an Estonian listener nothing; iD has «Traatvärav», 'wire gate'.",
+    "status": "open"
+  },
+  {
+    "context": "osm_kent_carriage_gap",
+    "source": "Kent Carriage Gap",
+    "current": "Kenti vankriava",
+    "suggested": "Postidega vankriläbipääs",
+    "severity": "low",
+    "category": "meaning",
+    "reason": "«Kenti vankriava» copies the English place name and does not say that there are posts on the path.",
+    "status": "open"
+  },
+  {
+    "context": "osm_range",
+    "source": "Firing Range",
+    "current": "Lasketiir",
+    "suggested": "Sõjaväe lasketiir",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "The same name as the sports shooting range (osm_pitch_shooting), but this is a military firing range.",
+    "status": "open"
+  },
+  {
+    "context": "osm_log",
+    "source": "Log",
+    "current": "Palk",
+    "suggested": "Palktõke",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Palk» alone is also the everyday word for wages, and does not say that the path is blocked; compare «Kett-tõke».",
+    "status": "open"
+  },
+  {
+    "context": "osm_ridge",
+    "source": "Ridge",
+    "current": "Hari",
+    "suggested": "Mäehari",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Hari» heard alone is a brush; «mäehari» is clearly a ridge.",
+    "status": "open"
+  },
+  {
+    "context": "osm_town",
+    "source": "Town",
+    "current": "Alev",
+    "suggested": "Väikelinn",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Alev» is a small borough ranked below a town, so it understates the size; iD has «Väikelinn».",
+    "status": "open"
+  }
+]

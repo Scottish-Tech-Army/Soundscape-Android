@@ -1,0 +1,522 @@
+[
+  {
+    "context": "osm_access_point",
+    "source": "Access Point",
+    "current": "Njia ya Kuingilia",
+    "suggested": "Kibao cha Mahali pa Dharura",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Says 'way in' or 'access road', but it is a numbered sign for telling emergency services where you are.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_craft",
+    "source": "Craft Shop",
+    "current": "Duka la Kazi za Mikono",
+    "suggested": "Duka la Vifaa vya Kazi za Mikono",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Says a shop of finished handicrafts, which the comment rules out, and is identical to osm_handicraft; it sells the materials.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_sun_protection",
+    "source": "Sun Protection Shop",
+    "current": "Duka la Vifaa vya Kujikinga na Jua",
+    "suggested": "Fundi wa Turubai na Blaindi",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "'Items for protecting yourself from the sun' suggests sun cream and hats, which the comment rules out; the business fits awnings and blinds.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_beauty",
+    "source": "Beauty Shop",
+    "current": "Duka la Urembo",
+    "suggested": "Saluni ya Urembo",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "'Duka la Urembo' is a shop selling beauty products, which the comment rules out; this is a treatment salon.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_climbing_adventure",
+    "source": "Climbing Adventure",
+    "current": "Matukio ya Kupanda Miamba",
+    "suggested": "Bustani ya Michezo ya Kamba",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Says 'rock climbing events', but it is an adventure park with rope walks between trees or poles.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_forestry",
+    "source": "Forestry",
+    "current": "Misitu",
+    "suggested": "Ofisi ya Misitu",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Says 'forests', but the comment says it is a forestry office and not the forest itself.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_insulation",
+    "source": "Insulation",
+    "current": "Vifaa vya Kuhami Joto",
+    "suggested": "Fundi wa Kuhami Joto",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Says 'insulating materials', which the comment rules out; it is a business that insulates buildings.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_rigger",
+    "source": "Rigger",
+    "current": "Fundi wa Kamba na Mifumo ya Kunyanyua",
+    "suggested": "Fundi wa Kamba za Mashua za Tanga",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Says a craftsman of ropes and lifting systems, but this workshop makes the rigging of sailing boats.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_chemist",
+    "source": "Chemist Shop",
+    "current": "Duka la Dawa",
+    "suggested": "Duka la Vipodozi na Vifaa vya Usafi",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "'Duka la Dawa' is the everyday name for a pharmacy, but this shop sells toiletries and no prescription medicines.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_horse_stile",
+    "source": "Horse Stile",
+    "current": "Njia ya Kuvukia Farasi",
+    "suggested": "Kizuizi cha Kuvukia Farasi",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Sounds like a horse crossing, which the comment rules out; it is a low barrier that horses step over.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_sally_port",
+    "source": "Sally Port",
+    "current": "Mlango wa Siri wa Ngome",
+    "suggested": "Lango la Ulinzi lenye Milango Miwili",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Says 'secret door of a fort', but it is a guarded, controlled entrance to a prison or fortress.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_kent_carriage_gap",
+    "source": "Kent Carriage Gap",
+    "current": "Pengo la Kent",
+    "suggested": "Nguzo za Kupitisha Magari ya Farasi",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "'Gap of Kent' means nothing to a listener; it is a row of posts that lets horse-drawn carriages through.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_entrance_with_destination",
+    "source": "%1$s %2$s",
+    "current": "%1$s %2$s",
+    "suggested": "%2$s wa %1$s",
+    "severity": "medium",
+    "category": "formatting",
+    "reason": "The place and the entrance run together when spoken; both entrance words are 'mlango', so 'mlango mkuu wa X' is grammatical.",
+    "status": "open"
+  },
+  {
+    "context": "osm_entrance_named_with_destination",
+    "source": "%1$s %2$s from %3$s",
+    "current": "%1$s %2$s kutoka %3$s",
+    "suggested": "%2$s wa %1$s kutoka %3$s",
+    "severity": "medium",
+    "category": "formatting",
+    "reason": "The place and the entrance run together when spoken; 'mlango mkuu wa X kutoka Y' is the natural order.",
+    "status": "open"
+  },
+  {
+    "context": "osm_signal",
+    "source": "Signal",
+    "current": "Ishara",
+    "suggested": "Ishara ya Reli",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Ishara' alone is any sign or gesture; this is a railway signal.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_surveillance",
+    "source": "Surveillance",
+    "current": "Ufuatiliaji",
+    "suggested": "Kamera ya Usalama",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Says the activity 'monitoring', but the feature is a surveillance camera.",
+    "status": "open"
+  },
+  {
+    "context": "osm_turntable",
+    "source": "Turntable",
+    "current": "Jukwaa la Kuzungusha",
+    "suggested": "Jukwaa la Kugeuzia Treni",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Platform for rotating' doesn't say what it is; it turns locomotives round.",
+    "status": "open"
+  },
+  {
+    "context": "osm_navigationaid",
+    "source": "Navigation Aid",
+    "current": "Kifaa cha Urambazaji",
+    "suggested": "Kifaa cha Kuongozea Ndege",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Navigation device' suggests a GPS or a ship's aid; this guides aircraft at an airfield.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_pylon",
+    "source": "Pylon",
+    "current": "Nguzo Ndefu",
+    "suggested": "Mnara wa Nyaya za Umeme",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Tall post' could be any pole; this is a tower that carries power lines.",
+    "status": "open"
+  },
+  {
+    "context": "osm_cannon",
+    "source": "Cannon",
+    "current": "Mzinga",
+    "suggested": "Mzinga wa Kivita",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Mzinga' alone is also the everyday word for a beehive.",
+    "status": "open"
+  },
+  {
+    "context": "osm_fireplace",
+    "source": "Fireplace",
+    "current": "Jiko la Moto",
+    "suggested": "Duka la Majiko",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Names a single stove, but it is a shop that sells fireplaces and stoves.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_pastry",
+    "source": "Pastry Shop",
+    "current": "Duka la Keki na Mikate",
+    "suggested": "Duka la Keki",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Adds 'bread' (mikate), so it is confused with the bakery, which the comment keeps separate.",
+    "status": "open"
+  },
+  {
+    "context": "osm_camp_site",
+    "source": "Campsite",
+    "current": "Kambi",
+    "suggested": "Eneo la Kupiga Kambi",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Kambi' alone is any camp, such as a military or refugee camp; this is a place for tents and caravans.",
+    "status": "open"
+  },
+  {
+    "context": "osm_multi",
+    "source": "Multi-use",
+    "current": "Matumizi Mchanganyiko",
+    "suggested": "Uwanja wa Michezo Mbalimbali",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Mixed use' heard alone doesn't say that it is a place for sports.",
+    "status": "open"
+  },
+  {
+    "context": "osm_raceway",
+    "source": "Raceway",
+    "current": "Uwanja wa Mbio",
+    "suggested": "Uwanja wa Mbio za Magari",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Uwanja wa Mbio' sounds like a running track; this is for cars, motorbikes or karts.",
+    "status": "open"
+  },
+  {
+    "context": "osm_toys",
+    "source": "Toy Shop",
+    "current": "Duka la Michezo ya Watoto",
+    "suggested": "Duka la Vitu vya Kuchezea",
+    "severity": "medium",
+    "category": "terminology",
+    "reason": "'Children's games shop' is easily confused with osm_games; osm_toy_shop, with the same meaning, already uses the clear word for toys.",
+    "status": "open"
+  },
+  {
+    "context": "osm_games",
+    "source": "Games Shop",
+    "current": "Duka la Michezo",
+    "suggested": "Duka la Michezo ya Mezani",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Michezo' is also sports, so this sounds like a sports shop; it sells board and card games.",
+    "status": "open"
+  },
+  {
+    "context": "osm_architect",
+    "source": "Architect",
+    "current": "Ofisi ya Mbunifu",
+    "suggested": "Ofisi ya Mbunifu Majengo",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Mbunifu' alone is any designer or creative person; 'majengo' makes it an architect.",
+    "status": "open"
+  },
+  {
+    "context": "osm_upholsterer",
+    "source": "Upholsterer",
+    "current": "Fundi wa Samani",
+    "suggested": "Fundi wa Makochi",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Furniture craftsman' sounds like a furniture maker; an upholsterer covers sofas and chairs.",
+    "status": "open"
+  },
+  {
+    "context": "osm_greenhouse",
+    "source": "Greenhouse",
+    "current": "Chafu",
+    "suggested": "Kitalu Nyumba",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Chafu' heard alone is the everyday word for 'dirty'.",
+    "status": "open"
+  },
+  {
+    "context": "osm_darts",
+    "source": "Darts",
+    "current": "Mchezo wa Mishale",
+    "suggested": "Mchezo wa Vishale",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Game of arrows' sounds like archery; darts are 'vishale'.",
+    "status": "open"
+  },
+  {
+    "context": "osm_vacant",
+    "source": "Vacant Property",
+    "current": "Jengo Lisilokaliwa",
+    "suggested": "Duka Lisilotumika",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Says 'uninhabited building', but it is an empty, closed shop.",
+    "status": "open"
+  },
+  {
+    "context": "osm_lifeguard_base",
+    "source": "Lifeguard Base",
+    "current": "Kituo cha Waokoaji",
+    "suggested": "Kituo cha Waokoaji wa Majini",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "One sound away from osm_rescue_station 'Kituo cha Uokoaji'; this one is for lifeguards at a beach or pool.",
+    "status": "open"
+  },
+  {
+    "context": "osm_paragliding",
+    "source": "Paragliding Site",
+    "current": "Eneo la Kuruka kwa Parasela",
+    "suggested": "Eneo la Paragliding",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Parasela' is not a recognised word; osm_pitch_free_flying already uses 'Eneo la Paragliding' for the same kind of place.",
+    "status": "open"
+  },
+  {
+    "context": "osm_organic",
+    "source": "Organic Shop",
+    "current": "Duka la Vyakula vya Asili",
+    "suggested": "Duka la Vyakula vya Kilimo Hai",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Vyakula vya asili' is usually heard as traditional foods; organic farming is 'kilimo hai'.",
+    "status": "open"
+  },
+  {
+    "context": "osm_food",
+    "source": "Food Outlet",
+    "current": "Kituo cha Chakula",
+    "suggested": "Duka la Vyakula",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Food centre' sounds like a place where meals are served; it is a shop that sells food.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_aircraft",
+    "source": "Aircraft",
+    "current": "Ndege",
+    "suggested": "Ndege ya Kihistoria",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Ndege' heard alone also means a bird; this is an old aircraft on display.",
+    "status": "open"
+  },
+  {
+    "context": "osm_airfield",
+    "source": "Airfield",
+    "current": "Uwanja wa Ndege Mdogo",
+    "suggested": "Uwanja wa Ndege wa Kijeshi",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Says 'small airport', nearly the same as osm_aerodrome, and drops that it is military.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_theatre",
+    "source": "Theatre",
+    "current": "Ukumbi wa Maonyesho",
+    "suggested": "Ukumbi wa Tamthilia",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Maonyesho' is also exhibitions, so it is confused with osm_exhibition_centre 'Kituo cha Maonyesho'.",
+    "status": "open"
+  },
+  {
+    "context": "osm_swing_gate",
+    "source": "Swing Gate",
+    "current": "Lango Linalofunguka",
+    "suggested": "Lango la Kufunguka Pembeni",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Gate that opens' describes any gate; this is a bar that turns sideways.",
+    "status": "open"
+  },
+  {
+    "context": "osm_hampshire_gate",
+    "source": "Hampshire Gate",
+    "current": "Lango la Hampshire",
+    "suggested": "Lango la Waya",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Hampshire' means nothing to a listener; it is a piece of wire fence used as a gate.",
+    "status": "open"
+  },
+  {
+    "context": "osm_cliff",
+    "source": "Cliff",
+    "current": "Genge",
+    "suggested": "Genge la Mwamba",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Genge' alone is commonly heard as a gang or a small food stall, which hides a hazard.",
+    "status": "open"
+  },
+  {
+    "context": "osm_training_area",
+    "source": "Training Area",
+    "current": "Eneo la Mafunzo",
+    "suggested": "Eneo la Mafunzo ya Kijeshi",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Drops that this is a military area, so it sounds like a training centre.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_health_food",
+    "source": "Health Food",
+    "current": "Chakula cha Afya",
+    "suggested": "Duka la Vyakula vya Afya",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Names the food, but the feature is a shop that sells it.",
+    "status": "open"
+  },
+  {
+    "context": "osm_key_cutter",
+    "source": "Key Cutter",
+    "current": "Mkata Funguo",
+    "suggested": "Mchonga Funguo",
+    "severity": "low",
+    "category": "tone",
+    "reason": "Copies English 'cut'; the everyday Swahili verb for making keys is 'kuchonga'.",
+    "status": "open"
+  },
+  {
+    "context": "osm_supermarket",
+    "source": "Supermarket",
+    "current": "Duka Kuu",
+    "suggested": "Supamaketi",
+    "severity": "low",
+    "category": "tone",
+    "reason": "'Main shop' is a coinage; speakers say 'supamaketi'.",
+    "status": "open"
+  },
+  {
+    "context": "osm_department_store",
+    "source": "Department Store",
+    "current": "Duka Kubwa la Idara",
+    "suggested": "Duka Kubwa la Bidhaa Mbalimbali",
+    "severity": "low",
+    "category": "tone",
+    "reason": "'La idara' copies the English 'department' and suggests a government department.",
+    "status": "open"
+  },
+  {
+    "context": "osm_seafood",
+    "source": "Seafood Shop",
+    "current": "Duka la Samaki na Dagaa",
+    "suggested": "Duka la Samaki",
+    "severity": "low",
+    "category": "meaning",
+    "reason": "'Dagaa' are small sardine-like fish, not seafood in general; a fishmonger is 'duka la samaki'.",
+    "status": "open"
+  },
+  {
+    "context": "osm_viewpoint",
+    "source": "Viewpoint",
+    "current": "Sehemu ya Kutazama",
+    "suggested": "Sehemu ya Kutazama Mandhari",
+    "severity": "low",
+    "category": "tone",
+    "reason": "'Place for looking' is incomplete; it needs 'mandhari' (scenery).",
+    "status": "open"
+  },
+  {
+    "context": "osm_full_height_turnstile",
+    "source": "Full-Height Turnstile",
+    "current": "Geti la Kuzungusha Urefu Kamili",
+    "suggested": "Geti la Kuzungusha la Urefu Kamili",
+    "severity": "low",
+    "category": "tone",
+    "reason": "The connector 'la' is missing before 'urefu kamili'.",
+    "status": "open"
+  },
+  {
+    "context": "osm_wreck",
+    "source": "Wreck",
+    "current": "Mabaki ya Chombo",
+    "suggested": "Mabaki ya Meli",
+    "severity": "low",
+    "category": "meaning",
+    "reason": "'Chombo' is any vessel or container; a shipwreck is 'mabaki ya meli'.",
+    "status": "open"
+  },
+  {
+    "context": "osm_estate_agent",
+    "source": "Estate Agent",
+    "current": "Wakala wa Mali",
+    "suggested": "Wakala wa Mali Isiyohamishika",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "'Mali' alone is any property or goods; the two strings with the same meaning say 'mali isiyohamishika'.",
+    "status": "open"
+  }
+]

@@ -1,0 +1,442 @@
+[
+  {
+    "context": "osm_food",
+    "source": "Food Outlet",
+    "current": "Matställe",
+    "suggested": "Livsmedelsbutik",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "'Matställe' is a place to eat, which the comment rules out; this is a shop that sells food.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_barn",
+    "source": "Barn",
+    "current": "Ladugård",
+    "suggested": "Lada",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "'Ladugård' is a building for cattle; a barn for crops, hay or machinery is 'lada'.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_chemist",
+    "source": "Chemist Shop",
+    "current": "Apotek",
+    "suggested": "Drogeri",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "'Apotek' is a pharmacy with prescriptions, which the comment rules out; 'Drogeri' is so far used only by osm_drugstore, which no tag reaches.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_beauty",
+    "source": "Beauty Shop",
+    "current": "Skönhetsbutik",
+    "suggested": "Skönhetssalong",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "'Skönhetsbutik' is a shop that sells beauty products, which the comment rules out; this is a salon giving treatments.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_access_point",
+    "source": "Access Point",
+    "current": "Åtkomstpunkt",
+    "suggested": "Räddningspunkt",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "'Åtkomstpunkt' is the Swedish term for a Wi-Fi access point, which the comment rules out; this is a numbered sign for emergency calls.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_fireplace",
+    "source": "Fireplace",
+    "current": "Eldstad",
+    "suggested": "Kaminbutik",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "'Eldstad' is a fireplace or place to make a fire; this is a shop that sells fireplaces and stoves.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_monitoring_station",
+    "source": "Monitoring Station",
+    "current": "Övervakningsstation",
+    "suggested": "Mätstation",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "'Övervakningsstation' suggests surveillance; this station measures air, weather or water level.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_craft",
+    "source": "Craft Shop",
+    "current": "Hantverksbutik",
+    "suggested": "Hobbybutik",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "'Hantverksbutik' sounds like a shop selling finished handmade things, which the comment rules out, and is also the name of osm_handicraft; this sells craft materials.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_water_utility",
+    "source": "Water Utility",
+    "current": "Vattenverk",
+    "suggested": "Vattenbolag",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "'Vattenverk' is a water treatment plant and already the name of osm_water_works; this is the water company's office.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_diving",
+    "source": "Diving",
+    "current": "Dykning",
+    "suggested": "Simhopp",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "'Dykning' is normally heard as underwater or scuba diving; diving from a board or tower is 'simhopp'.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_insulation",
+    "source": "Insulation",
+    "current": "Isolering",
+    "suggested": "Isoleringsfirma",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "'Isolering' alone is heard as the material (or isolation), which the comment rules out; this is a business.",
+    "status": "changed"
+  },
+  {
+    "context": "stationary_on_way",
+    "source": "Not moving on %1$s",
+    "current": "Ingen rörelse på %1$s",
+    "suggested": "Du står stilla på %1$s",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "'Ingen rörelse på' says there is no movement or activity on the road; it is the user who is standing still.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_transit",
+    "source": "Transit Route",
+    "current": "Kollektivtrafikrutt",
+    "suggested": "Spårväg",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Kollektivtrafikrutt' is a public transport service route; this is the light rail or tram track itself.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_crane",
+    "source": "Crane",
+    "current": "Kran",
+    "suggested": "Lyftkran",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Kran' alone is most easily heard as a water tap; 'lyftkran' is unambiguous.",
+    "status": "open"
+  },
+  {
+    "context": "osm_surveillance",
+    "source": "Surveillance",
+    "current": "Övervakning",
+    "suggested": "Övervakningskamera",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Övervakning' is the abstract activity; the object is a surveillance camera.",
+    "status": "open"
+  },
+  {
+    "context": "osm_handicraft",
+    "source": "Handicraft Shop",
+    "current": "Hantverksbutik",
+    "suggested": "Hantverksverkstad",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "This is a workshop where things are made by hand, not a shop, and it shares its name with osm_craft.",
+    "status": "open"
+  },
+  {
+    "context": "osm_sun_protection",
+    "source": "Sun Protection Shop",
+    "current": "Solskyddsbutik",
+    "suggested": "Markisfirma",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Solskydd' also means sun cream, which the comment rules out; this business makes and fits awnings and blinds.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_apartment",
+    "source": "Apartment",
+    "current": "Lägenhet",
+    "suggested": "Semesterlägenhet",
+    "severity": "medium",
+    "category": "terminology",
+    "reason": "'Lägenhet' is any flat and differs from osm_apartments 'Lägenheter' only by its ending; this is a holiday let.",
+    "status": "open"
+  },
+  {
+    "context": "osm_free_flying",
+    "source": "Free Flight",
+    "current": "Friflygning",
+    "suggested": "Skärmflygningsplats",
+    "severity": "medium",
+    "category": "terminology",
+    "reason": "'Friflygning' is little known and also used for model aircraft; osm_pitch_free_flying and osm_paragliding already use 'Skärmflygningsplats'.",
+    "status": "open"
+  },
+  {
+    "context": "osm_covered_pavilion",
+    "source": "Covered Pavilion",
+    "current": "Övertäckt paviljong",
+    "suggested": "Skärmtak",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Paviljong' suggests a pavilion building; this is an open canopy on posts, for example over a petrol station forecourt.",
+    "status": "open"
+  },
+  {
+    "context": "osm_sports_field",
+    "source": "Sports Field",
+    "current": "Idrottsplats",
+    "suggested": "Idrottsplan",
+    "severity": "medium",
+    "category": "terminology",
+    "reason": "'Idrottsplats' is a whole sports ground and also the name of osm_recreation_ground; this is a single pitch or court.",
+    "status": "open"
+  },
+  {
+    "context": "osm_assembly_point",
+    "source": "Assembly Point",
+    "current": "Samlingsplats",
+    "suggested": "Återsamlingsplats",
+    "severity": "medium",
+    "category": "terminology",
+    "reason": "'Samlingsplats' can be any meeting place; the emergency assembly point is signed 'återsamlingsplats' in Sweden.",
+    "status": "open"
+  },
+  {
+    "context": "osm_full_height_turnstile",
+    "source": "Full-Height Turnstile",
+    "current": "Helhöjdsvridspärr",
+    "suggested": "Rotationsgrind",
+    "severity": "medium",
+    "category": "terminology",
+    "reason": "'Helhöjdsvridspärr' is an invented compound that is hard to catch by ear; the usual term is 'rotationsgrind'.",
+    "status": "open"
+  },
+  {
+    "context": "osm_horse_stile",
+    "source": "Horse Stile",
+    "current": "Hästpassage",
+    "suggested": "Hästpassage",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Hästpassage' sounds like a crossing for horses, which the comment rules out, and hides that there is a low barrier to step over; no good short replacement known.",
+    "status": "open"
+  },
+  {
+    "context": "osm_range",
+    "source": "Firing Range",
+    "current": "Skjutbana",
+    "suggested": "Skjutfält",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Skjutbana' is also the name of the sport shooting range; a military firing range is 'skjutfält'.",
+    "status": "open"
+  },
+  {
+    "context": "osm_training_area",
+    "source": "Training Area",
+    "current": "Övningsområde",
+    "suggested": "Militärt övningsområde",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Övningsområde' doesn't say that the area is military and could be any practice area.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_airfield",
+    "source": "Airfield",
+    "current": "Flygfält",
+    "suggested": "Militärt flygfält",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "This is a military airfield, but it has the same name as the civilian osm_aerodrome.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_social_centre",
+    "source": "Social Centre",
+    "current": "Socialt centrum",
+    "suggested": "Samlingslokal",
+    "severity": "medium",
+    "category": "terminology",
+    "reason": "'Socialt centrum' is a calque that suggests social services and is almost identical by ear to osm_social_facility 'Socialt center'; this is a community space.",
+    "status": "open"
+  },
+  {
+    "context": "osm_folly",
+    "source": "Folly",
+    "current": "Folly",
+    "suggested": "Prydnadsbyggnad",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "The English word 'Folly' means nothing to most Swedish listeners; this is a purely ornamental building.",
+    "status": "open"
+  },
+  {
+    "context": "osm_transportation",
+    "source": "Transportation Facility",
+    "current": "Transportanläggning",
+    "suggested": "Byggnad för kollektivtrafik",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Transportanläggning' suggests freight and haulage; this is a public transport building.",
+    "status": "open"
+  },
+  {
+    "context": "osm_farm",
+    "source": "Farm",
+    "current": "Gård",
+    "suggested": "Bondgård",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Gård' alone also means a courtyard; 'bondgård' is clearly a farm.",
+    "status": "open"
+  },
+  {
+    "context": "osm_forestry",
+    "source": "Forestry",
+    "current": "Skogsbruk",
+    "suggested": "Skogskontor",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Skogsbruk' is the activity of forestry or managed woodland; this is a forestry office.",
+    "status": "open"
+  },
+  {
+    "context": "osm_hampshire_gate",
+    "source": "Hampshire Gate",
+    "current": "Hampshiregrind",
+    "suggested": "Trådgrind",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Hampshiregrind' means nothing to a Swedish listener; 'trådgrind' says that it is a gate made of wire.",
+    "status": "open"
+  },
+  {
+    "context": "osm_energy",
+    "source": "Energy Company",
+    "current": "Energibolag",
+    "suggested": "Energibutik",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: the English 'Energy Company' and the comment (a shop selling solar panels and similar) disagree; 'Energibolag' is an electricity supplier.",
+    "status": "changed"
+  },
+  {
+    "context": "confect_name_to_no_access_gate_via",
+    "source": "%1$s to no-access gate via %2$s",
+    "current": "%1$s till grind med tillträde förbjudet via %2$s",
+    "suggested": "%1$s via %2$s till grind med tillträde förbjudet",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "With 'via' last it can be heard as 'access forbidden via steps'; the steps belong to the path, so 'via' should come before the gate.",
+    "status": "open"
+  },
+  {
+    "context": "osm_stile",
+    "source": "Stile",
+    "current": "Staketstege",
+    "suggested": "Stätta",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "'Staketstege' is a coinage; the Swedish word for a stile is 'stätta'.",
+    "status": "open"
+  },
+  {
+    "context": "osm_static_caravan",
+    "source": "Static Caravan",
+    "current": "Fast husvagn",
+    "suggested": "Villavagn",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "'Fast husvagn' is word for word; the everyday term for a static caravan is 'villavagn'.",
+    "status": "open"
+  },
+  {
+    "context": "osm_doityourself",
+    "source": "DIY Shop",
+    "current": "Gör-det-själv-butik",
+    "suggested": "Byggmarknad",
+    "severity": "low",
+    "category": "tone",
+    "reason": "'Gör-det-själv-butik' is word for word; people say 'byggmarknad'.",
+    "status": "open"
+  },
+  {
+    "context": "osm_multi",
+    "source": "Multi-use",
+    "current": "Flerbruksanläggning",
+    "suggested": "Multisportanläggning",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "'Flerbruksanläggning' is unnatural and doesn't mention sport.",
+    "status": "open"
+  },
+  {
+    "context": "osm_car_sharing",
+    "source": "Car Sharing",
+    "current": "Bildelning",
+    "suggested": "Bilpool",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "'Bildelning' is a calque that looks and starts like 'bildel' (car part); the everyday word is 'bilpool'.",
+    "status": "open"
+  },
+  {
+    "context": "osm_bunker_silo",
+    "source": "Bunker Silo",
+    "current": "Bunkersilo",
+    "suggested": "Plansilo",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "'Bunkersilo' copies the English; the Swedish farming term is 'plansilo'.",
+    "status": "open"
+  },
+  {
+    "context": "osm_food_court",
+    "source": "Food Court",
+    "current": "Matgalleria",
+    "suggested": "Restaurangtorg",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "'Matgalleria' is not the usual term; a food court is 'restaurangtorg'.",
+    "status": "open"
+  },
+  {
+    "context": "osm_water_point",
+    "source": "Water Point",
+    "current": "Vattenpunkt",
+    "suggested": "Vattenpåfyllning",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "'Vattenpunkt' is a word-for-word copy that doesn't say what it is; this is a place to fill water containers.",
+    "status": "open"
+  },
+  {
+    "context": "osm_stripclub",
+    "source": "Strip Club",
+    "current": "Stripklubb",
+    "suggested": "Strippklubb",
+    "severity": "low",
+    "category": "formatting",
+    "reason": "Misspelled: the Swedish spelling is 'strippklubb', and a single p can change how it is spoken.",
+    "status": "open"
+  }
+]

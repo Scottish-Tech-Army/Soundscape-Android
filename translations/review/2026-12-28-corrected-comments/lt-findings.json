@@ -1,0 +1,102 @@
+[
+  {
+    "context": "directions_crossing_railway_generic",
+    "source": "Passing over the railway",
+    "current": "Važiuojate virš geležinkelio",
+    "suggested": "Apačioje – geležinkelis",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Says 'you are driving/riding over', but it is also spoken to people on foot; the suggestion matches the named version «Apačioje – %1$s».",
+    "status": "changed"
+  },
+  {
+    "context": "directions_going_under_railway_generic",
+    "source": "Passing under the railway",
+    "current": "Važiuojate po geležinkeliu",
+    "suggested": "Viršuje – geležinkelis",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Says 'you are driving/riding under', but it is also spoken to people on foot; the suggestion matches the named version «Viršuje – %1$s».",
+    "status": "changed"
+  },
+  {
+    "context": "osm_diving",
+    "source": "Diving",
+    "current": "Nardymas",
+    "suggested": "Šuoliai į vandenį",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Nardymas» is underwater diving, which the comment rules out; diving from a board or tower is «šuoliai į vandenį».",
+    "status": "changed"
+  },
+  {
+    "context": "osm_fireplace",
+    "source": "Fireplace",
+    "current": "Ugniakuras",
+    "suggested": "Židinių parduotuvė",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Ugniakuras» is a hearth or fire place itself, not a shop that sells fireplaces and stoves.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_sun_protection",
+    "source": "Sun Protection Shop",
+    "current": "Apsaugos nuo saulės priemonių parduotuvė",
+    "suggested": "Markizių ir žaliuzių dirbtuvė",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Reads as a shop for sun protection products such as sun cream, which the comment rules out; it is a business that makes and fits awnings and blinds.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_access_point",
+    "source": "Access Point",
+    "current": "Prieigos taškas",
+    "suggested": "Gelbėjimo taškas",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Prieigos taškas» is the standard term for a Wi-Fi access point, which the comment rules out; the suggested 'rescue point' wording needs a speaker's check.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_transit",
+    "source": "Transit Route",
+    "current": "Viešojo transporto maršrutas",
+    "suggested": "Tramvajaus ar metro linija",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Says 'public transport route', which is a service (such as a bus route); the comment says it is the rail track itself, not a service.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_hockey",
+    "source": "Hockey",
+    "current": "Riedulys",
+    "suggested": "Ledo ritulys arba žolės riedulys",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Riedulys» alone means field hockey (or a boulder) and never ice hockey («ledo ritulys»), but the data doesn't say which hockey it is.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_wreck",
+    "source": "Wreck",
+    "current": "Nuolaužos",
+    "suggested": "Laivo nuolaužos",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Nuolaužos» alone is just debris or broken pieces, so a listener would expect rubble in the way, not a historic shipwreck.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_catalogue",
+    "source": "Catalog Showroom",
+    "current": "Katalogų parduotuvė",
+    "suggested": "Prekių pagal katalogą parduotuvė",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Katalogų parduotuvė» sounds like a shop that sells catalogues, not one where goods are chosen from a catalogue.",
+    "status": "open"
+  }
+]

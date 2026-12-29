@@ -1,0 +1,512 @@
+[
+  {
+    "context": "osm_navigationaid",
+    "source": "Navigation Aid",
+    "current": "Thiết bị hỗ trợ hàng hải",
+    "suggested": "Thiết bị dẫn đường hàng không",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«hàng hải» means maritime, but this guides aircraft at an airfield.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_terminal",
+    "source": "Terminal",
+    "current": "Bến",
+    "suggested": "Nhà ga sân bay",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Bến» alone is a bus station or boat landing, not an airport terminal.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_airfield",
+    "source": "Airfield",
+    "current": "Sân bay nhỏ",
+    "suggested": "Sân bay quân sự",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Says 'small airport' (the same as Aerodrome) and hides that it is a military airfield.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_diving",
+    "source": "Diving",
+    "current": "Lặn",
+    "suggested": "Nhảy cầu",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Lặn» is underwater diving; this is diving into water from a board or tower.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_climbing_adventure",
+    "source": "Climbing Adventure",
+    "current": "Leo núi mạo hiểm",
+    "suggested": "Khu vui chơi đu dây mạo hiểm",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Says 'extreme mountaineering', but it is a rope and wire adventure park.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_coffee",
+    "source": "Coffee Shop",
+    "current": "Quán cà phê",
+    "suggested": "Cửa hàng cà phê hạt",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Quán cà phê» is a place to sit and drink coffee, the same as Cafe; this shop sells coffee to take home.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_chemist",
+    "source": "Chemist Shop",
+    "current": "Hiệu thuốc",
+    "suggested": "Cửa hàng hóa mỹ phẩm",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Hiệu thuốc» is a pharmacy, which the comment rules out; this shop sells toiletries, cosmetics and cleaning products.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_craft",
+    "source": "Craft Shop",
+    "current": "Cửa hàng đồ thủ công",
+    "suggested": "Cửa hàng nguyên liệu làm đồ thủ công",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Heard as a shop selling finished handmade goods, which the comment rules out.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_fireplace",
+    "source": "Fireplace",
+    "current": "Lò sưởi",
+    "suggested": "Cửa hàng lò sưởi",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Names a fireplace or heater itself, not a shop that sells them.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_garage",
+    "source": "Garage",
+    "current": "Ga-ra ô tô",
+    "suggested": "Nhà để ô tô",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Ga-ra ô tô» is the everyday word for a car repair workshop, which the comment rules out.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_garages",
+    "source": "Garages",
+    "current": "Ga-ra ô tô",
+    "suggested": "Dãy nhà để ô tô",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Ga-ra ô tô» is the everyday word for a car repair workshop, not a row of lock-up garages.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_waste_disposal",
+    "source": "Waste Disposal",
+    "current": "Nơi xử lý rác thải",
+    "suggested": "Điểm tập kết rác",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Says a place where waste is treated or processed; this is where people bring household rubbish to large bins.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_sun_protection",
+    "source": "Sun Protection Shop",
+    "current": "Cửa hàng chống nắng",
+    "suggested": "Xưởng làm mái hiên và rèm che nắng",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Heard as a shop for sun-protective clothing or sun cream; the business makes and fits awnings and blinds.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_rigger",
+    "source": "Rigger",
+    "current": "Thợ dựng giàn",
+    "suggested": "Xưởng lắp dây buồm",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Heard as someone who puts up scaffolding or frames; this workshop makes and fits sailing boat rigging.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_bunker_silo",
+    "source": "Bunker Silo",
+    "current": "Silo chứa",
+    "suggested": "Hố ủ thức ăn gia súc",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Same name as the tower Silo, which the comment rules out; this is an open-topped store for silage.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_rc_car",
+    "source": "Remote-Control Car",
+    "current": "Xe điều khiển từ xa",
+    "suggested": "Đường đua xe điều khiển từ xa",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Names the remote-control car, but the comment says it is the track, not the car.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_kent_carriage_gap",
+    "source": "Kent Carriage Gap",
+    "current": "Khe chắn xe ngựa Kent",
+    "suggested": "Hàng cọc chắn ô tô",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Says a gap that blocks horse carriages, the opposite: the posts let carriages through and stop cars.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_turnstile",
+    "source": "Turnstile",
+    "current": "Cửa xoay",
+    "suggested": "Cổng xoay",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Cửa xoay» is a revolving door in a building, not a turnstile.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_turntable",
+    "source": "Turntable",
+    "current": "Bàn xoay",
+    "suggested": "Bàn xoay đầu máy xe lửa",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Bàn xoay» alone is a potter's wheel or rotating table top; nothing says it turns locomotives.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_full_height_turnstile",
+    "source": "Full-Height Turnstile",
+    "current": "Cửa xoay toàn thân",
+    "suggested": "Cổng xoay cao toàn thân",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Cửa xoay» is a revolving door; should match the corrected Turnstile.",
+    "status": "open"
+  },
+  {
+    "context": "confect_name_to_no_access_gate_via",
+    "source": "%1$s to no-access gate via %2$s",
+    "current": "%1$s đến cổng cấm vào qua %2$s",
+    "suggested": "%1$s qua %2$s đến cổng cấm vào",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«cấm vào qua cầu» runs together as 'no entry via the bridge'; putting what is passed first avoids it.",
+    "status": "open"
+  },
+  {
+    "context": "osm_transit",
+    "source": "Transit Route",
+    "current": "Tuyến giao thông công cộng",
+    "suggested": "Đường tàu điện",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Says 'public transport route', which suggests a bus service; it is the tram, light rail or underground track itself.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_signal",
+    "source": "Signal",
+    "current": "Tín hiệu",
+    "suggested": "Tín hiệu đường sắt",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Tín hiệu» alone is any signal, such as phone reception; this is a railway signal.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_surveillance",
+    "source": "Surveillance",
+    "current": "Giám sát",
+    "suggested": "Camera giám sát",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Giám sát» is only the act of supervising; the feature is a surveillance camera.",
+    "status": "open"
+  },
+  {
+    "context": "osm_access_point",
+    "source": "Access Point",
+    "current": "Điểm tiếp cận",
+    "suggested": "Điểm tiếp cận cứu hộ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Điểm tiếp cận» alone does not suggest a sign for telling emergency services where you are.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_cattle_grid",
+    "source": "Cattle Guard",
+    "current": "Lưới chắn gia súc",
+    "suggested": "Rãnh song sắt chắn gia súc",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Lưới chắn» sounds like a mesh fence, so a walker isn't told of bars over a pit in the road.",
+    "status": "open"
+  },
+  {
+    "context": "osm_mast",
+    "source": "Mast",
+    "current": "Cột ăng-ten",
+    "suggested": "Cột trụ cao",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Says 'antenna mast', but the comment says it is not only for aerials.",
+    "status": "open"
+  },
+  {
+    "context": "osm_rock",
+    "source": "Rock",
+    "current": "Đá",
+    "suggested": "Mỏm đá",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Đá» alone is unclear (also 'ice' or 'kick') and identical to Stone; this is rock that is part of the ground.",
+    "status": "open"
+  },
+  {
+    "context": "osm_stone",
+    "source": "Stone",
+    "current": "Đá",
+    "suggested": "Tảng đá",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Đá» alone is unclear (also 'ice' or 'kick') and identical to Rock; this is a single large stone.",
+    "status": "open"
+  },
+  {
+    "context": "osm_milestone",
+    "source": "Milestone",
+    "current": "Cột mốc",
+    "suggested": "Cột cây số",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Cột mốc» is any marker post and also a figurative milestone; the everyday word for a roadside distance marker is «cột cây số».",
+    "status": "open"
+  },
+  {
+    "context": "osm_shoemaker",
+    "source": "Shoemaker",
+    "current": "Thợ đóng giày",
+    "suggested": "Tiệm đóng và sửa giày",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Says only a person who makes shoes, but the tag is a shoe repair shop.",
+    "status": "open"
+  },
+  {
+    "context": "osm_handicraft",
+    "source": "Handicraft Shop",
+    "current": "Cửa hàng thủ công mỹ nghệ",
+    "suggested": "Xưởng thủ công mỹ nghệ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Says a shop selling handicrafts; it is a workshop where they are made.",
+    "status": "open"
+  },
+  {
+    "context": "osm_apartment",
+    "source": "Apartment",
+    "current": "Căn hộ",
+    "suggested": "Căn hộ nghỉ dưỡng",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Căn hộ» is any private flat; this one is rented to holidaymakers.",
+    "status": "open"
+  },
+  {
+    "context": "osm_watchmaker",
+    "source": "Watchmaker Shop",
+    "current": "Cửa hàng đồng hồ",
+    "suggested": "Tiệm sửa đồng hồ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Same name as Watch Shop, but this is a workshop that makes and repairs watches.",
+    "status": "open"
+  },
+  {
+    "context": "osm_jeweller",
+    "source": "Jewellery Shop",
+    "current": "Cửa hàng trang sức",
+    "suggested": "Xưởng kim hoàn",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Same name as the jewellery shop, but this is a workshop that makes and repairs jewellery.",
+    "status": "open"
+  },
+  {
+    "context": "osm_window_blind",
+    "source": "Window Blind Shop",
+    "current": "Cửa hàng rèm cửa",
+    "suggested": "Cửa hàng mành cửa",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«rèm cửa» is curtains, almost the same name as Curtain Shop «rèm cửa sổ»; blinds are «mành».",
+    "status": "open"
+  },
+  {
+    "context": "osm_multi",
+    "source": "Multi-use",
+    "current": "Đa năng",
+    "suggested": "Khu thể thao đa năng",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Đa năng» alone means 'multi-purpose' and doesn't say what the place is.",
+    "status": "open"
+  },
+  {
+    "context": "osm_ice_stock",
+    "source": "Ice Stock",
+    "current": "Ném đá trên băng",
+    "suggested": "Bi đá trên băng",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Ném đá» is heard as pelting with stones; ice sports with sliding stones are called «bi đá».",
+    "status": "open"
+  },
+  {
+    "context": "osm_model_aerodrome",
+    "source": "Model Airfield",
+    "current": "Sân bay mô hình",
+    "suggested": "Sân bay cho máy bay mô hình",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Heard as a scale model of an airport, not a site for flying model aircraft.",
+    "status": "open"
+  },
+  {
+    "context": "osm_toboggan",
+    "source": "Toboggan",
+    "current": "Trượt máng",
+    "suggested": "Trượt xe trượt tuyết",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Trượt máng» suggests a chute or water slide, not sledging on snow.",
+    "status": "open"
+  },
+  {
+    "context": "osm_paddle_tennis",
+    "source": "Paddle Tennis",
+    "current": "Quần vợt Paddle",
+    "suggested": "Padel",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "The comment says most of these courts are for padel, not paddle tennis.",
+    "status": "open"
+  },
+  {
+    "context": "osm_forestry",
+    "source": "Forestry",
+    "current": "Lâm nghiệp",
+    "suggested": "Văn phòng lâm nghiệp",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Names the forestry industry, not the office.",
+    "status": "open"
+  },
+  {
+    "context": "osm_insulation",
+    "source": "Insulation",
+    "current": "Cách nhiệt",
+    "suggested": "Nhà thầu cách nhiệt",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Names insulation itself, not the business that insulates buildings.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_studio",
+    "source": "Studio",
+    "current": "Studio",
+    "suggested": "Phòng thu",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "In Vietnamese «studio» is usually a photo studio or a small flat; this is a broadcasting or recording studio.",
+    "status": "open"
+  },
+  {
+    "context": "osm_swing_gate",
+    "source": "Swing Gate",
+    "current": "Cổng bản lề",
+    "suggested": "Thanh chắn xoay ngang",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Says 'hinged gate', an ordinary gate; it is a bar that turns sideways, the partner of Lift Gate «Thanh chắn nâng».",
+    "status": "open"
+  },
+  {
+    "context": "osm_hampshire_gate",
+    "source": "Hampshire Gate",
+    "current": "Cổng Hampshire",
+    "suggested": "Cổng rào dây thép",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "The English place name means nothing to a listener; it is a gate made of wire fence.",
+    "status": "open"
+  },
+  {
+    "context": "osm_platform",
+    "source": "Platform",
+    "current": "Sân ga",
+    "suggested": "Khu chờ lên tàu xe",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Sân ga» is only a railway platform, but this is also used for bus platforms.",
+    "status": "open"
+  },
+  {
+    "context": "osm_training_area",
+    "source": "Training Area",
+    "current": "Khu vực huấn luyện",
+    "suggested": "Khu huấn luyện quân sự",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Doesn't say it is military, so it could be a sports or job training area.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_energy",
+    "source": "Energy Company",
+    "current": "Công ty năng lượng",
+    "suggested": "Cửa hàng thiết bị năng lượng",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: the English says 'Energy Company', but the comment describes a shop selling equipment such as solar panels.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_orienteering",
+    "source": "Orienteering",
+    "current": "Môn định hướng",
+    "suggested": "Chạy định hướng",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "The sport is called «chạy định hướng»; «Môn định hướng» is unclear.",
+    "status": "open"
+  },
+  {
+    "context": "osm_baby_goods",
+    "source": "Baby Goods Shop",
+    "current": "Cửa hàng đồ trẻ em",
+    "suggested": "Cửa hàng đồ sơ sinh",
+    "severity": "low",
+    "category": "meaning",
+    "reason": "«đồ trẻ em» is heard as children's clothes or goods in general, not baby products.",
+    "status": "open"
+  }
+]

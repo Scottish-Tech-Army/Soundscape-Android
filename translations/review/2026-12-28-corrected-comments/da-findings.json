@@ -1,0 +1,482 @@
+[
+  {
+    "context": "osm_pitch_cycling",
+    "source": "Cycling Track",
+    "current": "Cykelbane",
+    "suggested": "Cykelløbsbane",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "\"Cykelbane\" is the Danish term for a painted cycle lane on a road, not a track for racing or training.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_transformer_tower",
+    "source": "Transformer Tower",
+    "current": "Transformatormast",
+    "suggested": "Transformatortårn",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "\"Mast\" is a pole or pylon, but this is a small tall building housing a transformer.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_fireplace",
+    "source": "Fireplace",
+    "current": "Pejs",
+    "suggested": "Brændeovnsbutik",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "\"Pejs\" is the fireplace itself, not a shop that sells fireplaces and stoves (rule DA-T2).",
+    "status": "changed"
+  },
+  {
+    "context": "osm_sun_protection",
+    "source": "Sun Protection Shop",
+    "current": "Butik med solbeskyttelse",
+    "suggested": "Markiseforretning",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "\"Solbeskyttelse\" is heard as sun cream, which the comment rules out; this business makes and fits awnings and blinds.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_diving",
+    "source": "Diving",
+    "current": "Dykning",
+    "suggested": "Udspring",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "\"Dykning\" is underwater diving; diving from a board or tower is \"udspring\" in Danish.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_food",
+    "source": "Food Outlet",
+    "current": "Spisested",
+    "suggested": "Fødevarebutik",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "\"Spisested\" is a place to eat, but this is a food shop and the comment says not a restaurant.",
+    "status": "changed"
+  },
+  {
+    "context": "directions_name_is_currently_street_address",
+    "source": "%1$s is currently %2$s. Street address is %3$s.",
+    "current": "%1$s er i øjeblikket %2$s. Adressen er %3$s.",
+    "suggested": "%1$s er i øjeblikket i en afstand af %2$s. Adressen er %3$s.",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"X er i øjeblikket 700 meter\" doesn't say it is a distance away and can sound like a size when no direction follows.",
+    "status": "open"
+  },
+  {
+    "context": "directions_name_is_currently",
+    "source": "%1$s is currently %2$s.",
+    "current": "%1$s er i øjeblikket %2$s.",
+    "suggested": "%1$s er i øjeblikket i en afstand af %2$s.",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"X er i øjeblikket 700 meter\" doesn't say it is a distance away and can sound like a size when no direction follows.",
+    "status": "open"
+  },
+  {
+    "context": "osm_transit",
+    "source": "Transit Route",
+    "current": "Rute for offentlig transport",
+    "suggested": "Bybane",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "The current text names a public transport route or service, but this is the tram, light rail or underground line itself.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_access_point",
+    "source": "Access Point",
+    "current": "Adgangspunkt",
+    "suggested": "Redningspunkt",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Adgangspunkt\" is heard as a way in or a Wi-Fi access point, not a numbered sign quoted to the emergency services.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_milestone",
+    "source": "Milestone",
+    "current": "Milepæl",
+    "suggested": "Kilometersten",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Milepæl\" is mostly used today for a project milestone, which the comment rules out.",
+    "status": "open"
+  },
+  {
+    "context": "osm_stone",
+    "source": "Stone",
+    "current": "Bautasten",
+    "suggested": "Kampesten",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Bautasten\" is a stone raised by people as a monument, but this is any large single stone or boulder.",
+    "status": "open"
+  },
+  {
+    "context": "osm_monitoring_station",
+    "source": "Monitoring Station",
+    "current": "Overvågningsstation",
+    "suggested": "Målestation",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Overvågningsstation\" is heard as security surveillance, but this station measures air, weather or water.",
+    "status": "open"
+  },
+  {
+    "context": "osm_surveillance",
+    "source": "Surveillance",
+    "current": "Overvågning",
+    "suggested": "Overvågningskamera",
+    "severity": "low",
+    "category": "tone",
+    "reason": "\"Overvågning\" names the activity; the feature is a camera.",
+    "status": "open"
+  },
+  {
+    "context": "osm_tomb",
+    "source": "Tomb",
+    "current": "Gravmæle",
+    "suggested": "Gravkammer",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Gravmæle\" is heard as a gravestone or grave monument, not a tomb.",
+    "status": "open"
+  },
+  {
+    "context": "osm_bbq",
+    "source": "BBQ",
+    "current": "Grill",
+    "suggested": "Grillplads",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Grill\" alone is also the everyday name for a fast-food grill bar; this is a public barbecue in a park.",
+    "status": "open"
+  },
+  {
+    "context": "osm_handicraft",
+    "source": "Handicraft Shop",
+    "current": "Kunsthåndværksbutik",
+    "suggested": "Kunsthåndværker",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "The current text is a shop selling crafts, but this is a workshop where things are made by hand.",
+    "status": "open"
+  },
+  {
+    "context": "osm_baby_hatch",
+    "source": "Baby Hatch",
+    "current": "Babyklap",
+    "suggested": "Babyluge",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Babyklap\" copies German \"Babyklappe\" and is heard as a pat; \"luge\" is the word for a hatch.",
+    "status": "open"
+  },
+  {
+    "context": "osm_retail",
+    "source": "Retail Shop",
+    "current": "Detailhandel",
+    "suggested": "Butiksbygning",
+    "severity": "low",
+    "category": "tone",
+    "reason": "\"Detailhandel\" is the retail trade, not a building that contains shops.",
+    "status": "open"
+  },
+  {
+    "context": "osm_chalet",
+    "source": "Chalet",
+    "current": "Chalet",
+    "suggested": "Feriehus",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Chalet\" is heard as a Swiss-style alpine house, but this is any rented holiday cottage.",
+    "status": "open"
+  },
+  {
+    "context": "osm_apartment",
+    "source": "Apartment",
+    "current": "Lejlighed",
+    "suggested": "Ferielejlighed",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Lejlighed\" is any flat, nearly the same by ear as \"Lejligheder\" for a block of flats; this is a holiday flat.",
+    "status": "open"
+  },
+  {
+    "context": "osm_public_bath",
+    "source": "Public Bath",
+    "current": "Badehus",
+    "suggested": "Offentligt bad",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Badehus\" is heard in Danish as a beach hut, not a public bathhouse.",
+    "status": "open"
+  },
+  {
+    "context": "osm_folly",
+    "source": "Folly",
+    "current": "Folly",
+    "suggested": "Prydbygning",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Folly\" is an English word that most Danish listeners won't understand.",
+    "status": "open"
+  },
+  {
+    "context": "osm_energy",
+    "source": "Energy Company",
+    "current": "Energiselskab",
+    "suggested": "Butik med energiudstyr",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: the English \"Energy Company\" suggests a power supplier, but the comment describes a shop selling equipment such as solar panels.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_candles",
+    "source": "Candle Shop",
+    "current": "Lysbutik",
+    "suggested": "Stearinlysbutik",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Lys\" also means light, so \"Lysbutik\" is heard as a lighting shop.",
+    "status": "open"
+  },
+  {
+    "context": "osm_music",
+    "source": "Music Shop",
+    "current": "Musikforretning",
+    "suggested": "Pladebutik",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Musikforretning\" usually means an instrument shop in Danish, but this one sells records and CDs.",
+    "status": "open"
+  },
+  {
+    "context": "osm_vacant",
+    "source": "Vacant Property",
+    "current": "Tom ejendom",
+    "suggested": "Tom butik",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Tom ejendom\" is an empty property of any kind, including a house; this is an empty, closed shop.",
+    "status": "open"
+  },
+  {
+    "context": "osm_insulation",
+    "source": "Insulation",
+    "current": "Isolering",
+    "suggested": "Isoleringsfirma",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Isolering\" is heard as the material, which the comment rules out; this is a business.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_free_flying",
+    "source": "Free Flight",
+    "current": "Fri flyvning",
+    "suggested": "Paraglidingområde",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Fri flyvning\" is a word-for-word copy that doesn't tell a listener this is a paragliding site; osm_pitch_free_flying already uses the suggested name.",
+    "status": "open"
+  },
+  {
+    "context": "osm_public",
+    "source": "Public Facility",
+    "current": "Offentligt anlæg",
+    "suggested": "Offentlig bygning",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Offentligt anlæg\" is heard as public grounds or public works, but this is a building.",
+    "status": "open"
+  },
+  {
+    "context": "osm_airfield",
+    "source": "Airfield",
+    "current": "Flyveplads",
+    "suggested": "Militær flyveplads",
+    "severity": "medium",
+    "category": "terminology",
+    "reason": "Has the same name as the civil airfield (osm_aerodrome), but this one is military.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_range",
+    "source": "Firing Range",
+    "current": "Skydebane",
+    "suggested": "Militært skydeterræn",
+    "severity": "medium",
+    "category": "terminology",
+    "reason": "Has the same name as a sports shooting range, but this is a military firing range.",
+    "status": "open"
+  },
+  {
+    "context": "osm_training_area",
+    "source": "Training Area",
+    "current": "Træningsområde",
+    "suggested": "Militært øvelsesområde",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Træningsområde\" is heard as a place for fitness training, not a military training area.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_pillory",
+    "source": "Pillory",
+    "current": "Skamstol",
+    "suggested": "Gabestok",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Skamstol\" (shame chair) is not the word for a pillory; Danes say \"gabestok\".",
+    "status": "open"
+  },
+  {
+    "context": "osm_sally_port",
+    "source": "Sally Port",
+    "current": "Udfaldsport",
+    "suggested": "Sikkerhedssluse",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Udfaldsport\" is an obscure fortress term that doesn't convey a secure entrance with two sets of doors.",
+    "status": "open"
+  },
+  {
+    "context": "osm_swing_gate",
+    "source": "Swing Gate",
+    "current": "Svingport",
+    "suggested": "Svingbom",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Port\" suggests a full gate, but this is a bar that turns sideways.",
+    "status": "open"
+  },
+  {
+    "context": "osm_fire_flapper",
+    "source": "Fire Flapper",
+    "current": "Brandsvaber",
+    "suggested": "Branddasker",
+    "severity": "low",
+    "category": "tone",
+    "reason": "\"Svaber\" is a mop; the Danish name for this beating tool is \"branddasker\".",
+    "status": "open"
+  },
+  {
+    "context": "osm_bus_guideway",
+    "source": "Bus Guideway",
+    "current": "Guidet busbane",
+    "suggested": "Sporstyret busbane",
+    "severity": "low",
+    "category": "tone",
+    "reason": "\"Guidet\" means led by a guide, as on a tour, not steered by a track.",
+    "status": "open"
+  },
+  {
+    "context": "osm_tinsmith",
+    "source": "Tinsmith Shop",
+    "current": "Blikslager",
+    "suggested": "Blikkenslager",
+    "severity": "low",
+    "category": "tone",
+    "reason": "\"Blikslager\" is not the normal Danish form of the trade name.",
+    "status": "open"
+  },
+  {
+    "context": "osm_roller_skating",
+    "source": "Roller Skating",
+    "current": "Rulleskøjtning",
+    "suggested": "Rulleskøjteløb",
+    "severity": "low",
+    "category": "tone",
+    "reason": "\"Rulleskøjtning\" is not the normal Danish word for the activity.",
+    "status": "open"
+  },
+  {
+    "context": "osm_10pin",
+    "source": "Tenpin Bowling",
+    "current": "10-keglebowling",
+    "suggested": "Bowlinghal",
+    "severity": "low",
+    "category": "tone",
+    "reason": "\"10-keglebowling\" is a word-for-word copy; Danes say \"bowling\" and \"bowlinghal\".",
+    "status": "open"
+  },
+  {
+    "context": "osm_fishing",
+    "source": "Fishing",
+    "current": "Fiskeri",
+    "suggested": "Fiskeplads",
+    "severity": "low",
+    "category": "tone",
+    "reason": "\"Fiskeri\" is often heard as the fishing industry; this is a fishing spot.",
+    "status": "open"
+  },
+  {
+    "context": "osm_variety_store",
+    "source": "Variety Store",
+    "current": "Diversebutik",
+    "suggested": "Lavprisbutik",
+    "severity": "low",
+    "category": "tone",
+    "reason": "\"Diversebutik\" is a coined word that Danes don't use.",
+    "status": "open"
+  },
+  {
+    "context": "osm_model",
+    "source": "Model Shop",
+    "current": "Modelbutik",
+    "suggested": "Butik med modelbyggesæt",
+    "severity": "low",
+    "category": "tone",
+    "reason": "\"Modelbutik\" doesn't make clear that it sells scale models rather than having to do with fashion models.",
+    "status": "open"
+  },
+  {
+    "context": "osm_alpine_hut",
+    "source": "Alpine Hut",
+    "current": "Alpehytte",
+    "suggested": "Bjerghytte",
+    "severity": "low",
+    "category": "tone",
+    "reason": "\"Alpehytte\" suggests the Alps only; this is a hut in any mountains.",
+    "status": "open"
+  },
+  {
+    "context": "osm_neighbourhood",
+    "source": "Neighborhood",
+    "current": "Nabolag",
+    "suggested": "Kvarter",
+    "severity": "low",
+    "category": "tone",
+    "reason": "\"Nabolag\" means the vicinity of someone's home; a named part of a town is a \"kvarter\".",
+    "status": "open"
+  },
+  {
+    "context": "osm_hampshire_gate",
+    "source": "Hampshire Gate",
+    "current": "Hampshire-låge",
+    "suggested": "Trådhegnsled",
+    "severity": "low",
+    "category": "tone",
+    "reason": "\"Hampshire-låge\" copies an English name that Danes don't know.",
+    "status": "open"
+  },
+  {
+    "context": "osm_events_venue",
+    "source": "Events Venue",
+    "current": "Eventsted",
+    "suggested": "Selskabslokale",
+    "severity": "low",
+    "category": "tone",
+    "reason": "\"Eventsted\" is a half-English coinage; a place hired for parties is a \"selskabslokale\".",
+    "status": "open"
+  }
+]

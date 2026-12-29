@@ -1,0 +1,482 @@
+[
+  {
+    "context": "osm_covered_pavilion",
+    "source": "Covered Pavilion",
+    "current": "Pabellón cubierto",
+    "suggested": "Zona cubierta",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Pabellón cubierto» is heard as an indoor sports hall, which the comment rules out; this is an open-sided roof.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_water_fountain",
+    "source": "Water Fountain",
+    "current": "Fuente de agua",
+    "suggested": "Fuente de agua potable",
+    "severity": "medium",
+    "category": "terminology",
+    "reason": "«Fuente de agua» can't be told from osm_fountain «Fuente» and doesn't say the water is for drinking.",
+    "status": "open"
+  },
+  {
+    "context": "osm_transit",
+    "source": "Transit Route",
+    "current": "Ruta de transporte público",
+    "suggested": "Vía de tren ligero",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Ruta de transporte público» sounds like a bus route or service; the comment says it is the track itself.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_construction",
+    "source": "Construction",
+    "current": "Construcción",
+    "suggested": "Obra en construcción",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Construcción» alone is commonly heard as a finished building or structure, not a building site.",
+    "status": "open"
+  },
+  {
+    "context": "osm_assembly_point",
+    "source": "Assembly Point",
+    "current": "Punto de encuentro",
+    "suggested": "Punto de reunión de emergencia",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Punto de encuentro» is also an ordinary meeting point, as in an airport; nothing says it is for emergencies.",
+    "status": "open"
+  },
+  {
+    "context": "osm_cattle_grid",
+    "source": "Cattle Guard",
+    "current": "Reja para ganado",
+    "suggested": "Guardaganado",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Reja para ganado» sounds like an upright fence or grille, not bars underfoot in the road.",
+    "status": "open"
+  },
+  {
+    "context": "osm_bench",
+    "source": "Bench",
+    "current": "Banco",
+    "suggested": "Banco para sentarse",
+    "severity": "medium",
+    "category": "terminology",
+    "reason": "«Banco» is also the name of osm_bank, so a listener can't tell a seat from a bank.",
+    "status": "open"
+  },
+  {
+    "context": "osm_access_point",
+    "source": "Access Point",
+    "current": "Punto de acceso",
+    "suggested": "Punto de localización para emergencias",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Punto de acceso» means a way in or a Wi-Fi access point, not a numbered emergency location sign.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_snow_net",
+    "source": "Snow Net",
+    "current": "Red para nieve",
+    "suggested": "Red contra avalanchas",
+    "severity": "low",
+    "category": "meaning",
+    "reason": "«Red para nieve» is a word-for-word copy that doesn't say what the net is for.",
+    "status": "open"
+  },
+  {
+    "context": "osm_signal",
+    "source": "Signal",
+    "current": "Señal",
+    "suggested": "Señal ferroviaria",
+    "severity": "medium",
+    "category": "terminology",
+    "reason": "«Señal» alone is this app's word for the audio beacon and also any road sign; the guidance left it open, and the comment now says it is a railway signal.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_stone",
+    "source": "Stone",
+    "current": "Piedra destacada",
+    "suggested": "Piedra grande",
+    "severity": "low",
+    "category": "tone",
+    "reason": "«Piedra destacada» reads as \"featured stone\", which nobody says for a boulder.",
+    "status": "open"
+  },
+  {
+    "context": "osm_navigationaid",
+    "source": "Navigation Aid",
+    "current": "Ayuda a la navegación",
+    "suggested": "Ayuda a la navegación aérea",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "In a navigation app for blind people, «Ayuda a la navegación» sounds like help for the user, not an airfield light or sign.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_terminal",
+    "source": "Terminal",
+    "current": "Terminal",
+    "suggested": "Terminal de aeropuerto",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Terminal» alone is widely heard as a bus terminal, especially in Latin America.",
+    "status": "open"
+  },
+  {
+    "context": "osm_surveillance",
+    "source": "Surveillance",
+    "current": "Vigilancia",
+    "suggested": "Cámara de vigilancia",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Vigilancia» alone sounds like a security guard or service, not a camera.",
+    "status": "open"
+  },
+  {
+    "context": "osm_fireplace",
+    "source": "Fireplace",
+    "current": "Chimenea",
+    "suggested": "Tienda de chimeneas",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Chimenea» names a fireplace or chimney; this is a shop that sells them.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_sun_protection",
+    "source": "Sun Protection Shop",
+    "current": "Tienda de protección solar",
+    "suggested": "Tienda de toldos",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Tienda de protección solar» sounds like a sun cream shop, which the comment rules out; it makes awnings and blinds.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_metal_construction",
+    "source": "Metal Construction",
+    "current": "Construcción metálica",
+    "suggested": "Taller metalúrgico",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Construcción metálica» is heard as a metal structure, not a metalwork business.",
+    "status": "open"
+  },
+  {
+    "context": "osm_handicraft",
+    "source": "Handicraft Shop",
+    "current": "Tienda de artesanía",
+    "suggested": "Taller de artesanía",
+    "severity": "medium",
+    "category": "terminology",
+    "reason": "This is a workshop, and the current name is identical to osm_craft.",
+    "status": "open"
+  },
+  {
+    "context": "osm_craft",
+    "source": "Craft Shop",
+    "current": "Tienda de artesanía",
+    "suggested": "Tienda de manualidades",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Tienda de artesanía» sells finished handmade things, which the comment rules out; this sells craft materials.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_baby_hatch",
+    "source": "Baby Hatch",
+    "current": "Ventana segura para bebés",
+    "suggested": "Buzón para bebés",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Ventana segura para bebés» sounds like a childproof window.",
+    "status": "open"
+  },
+  {
+    "context": "osm_retail",
+    "source": "Retail Shop",
+    "current": "Tienda minorista",
+    "suggested": "Edificio de tiendas",
+    "severity": "low",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: the English says a shop, but the tag is a building that contains shops.",
+    "status": "open"
+  },
+  {
+    "context": "osm_chalet",
+    "source": "Chalet",
+    "current": "Chalet",
+    "suggested": "Casa de vacaciones",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "In Spain «chalet» is an ordinary detached private house, not a holiday rental.",
+    "status": "open"
+  },
+  {
+    "context": "osm_apartment",
+    "source": "Apartment",
+    "current": "Apartamento",
+    "suggested": "Apartamento turístico",
+    "severity": "medium",
+    "category": "terminology",
+    "reason": "«Apartamento» doesn't say it is a holiday let and differs from osm_apartments «Apartamentos» by only one sound.",
+    "status": "open"
+  },
+  {
+    "context": "osm_coffee",
+    "source": "Coffee Shop",
+    "current": "Cafetería",
+    "suggested": "Tienda de café",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Cafetería» is a place to drink coffee (osm_cafe); this shop sells beans or ground coffee.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_amusement_arcade",
+    "source": "Amusement Arcade",
+    "current": "Sala de juegos",
+    "suggested": "Salón recreativo",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Sala de juegos» is easily heard as a gambling hall, which the comment rules out.",
+    "status": "open"
+  },
+  {
+    "context": "osm_gambling",
+    "source": "Gambling Venue",
+    "current": "Local de apuestas",
+    "suggested": "Local de juegos de azar",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Local de apuestas» means a betting shop, which the comment rules out and osm_bookmaker already covers.",
+    "status": "open"
+  },
+  {
+    "context": "osm_beauty",
+    "source": "Beauty Shop",
+    "current": "Tienda de belleza",
+    "suggested": "Salón de belleza",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Tienda de belleza» is a cosmetics shop, which the comment rules out; this is a salon offering treatments.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_educational_institution",
+    "source": "Educational Institution",
+    "current": "Centro educativo",
+    "suggested": "Oficina de institución educativa",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Centro educativo» is the usual term for a school, which the comment rules out; this is an office.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_diving",
+    "source": "Diving",
+    "current": "Buceo",
+    "suggested": "Saltos de trampolín",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Buceo» is scuba diving (osm_scuba_diving); this is diving from a board or tower.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_shooting",
+    "source": "Shooting",
+    "current": "Tiro",
+    "suggested": "Tiro deportivo",
+    "severity": "low",
+    "category": "meaning",
+    "reason": "«Tiro» heard alone sounds like a gunshot rather than a shooting club.",
+    "status": "open"
+  },
+  {
+    "context": "osm_orienteering",
+    "source": "Orienteering",
+    "current": "Orientación",
+    "suggested": "Carreras de orientación",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "In this app «Orientación» alone sounds like the direction the user is facing, not a sport.",
+    "status": "open"
+  },
+  {
+    "context": "osm_energy",
+    "source": "Energy Company",
+    "current": "Empresa energética",
+    "suggested": "Tienda de equipos de energía",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: «Empresa energética» is an energy supplier, but the comment describes a shop selling equipment such as solar panels.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_rigger",
+    "source": "Rigger",
+    "current": "Especialista en rigging",
+    "suggested": "Taller de jarcias",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Especialista en rigging» leaves the English word in, so a listener won't know it is about sailing boat ropes.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_sailmaker",
+    "source": "Sailmaker",
+    "current": "Fabricante de velas",
+    "suggested": "Fabricante de velas para barcos",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Fabricante de velas» is most naturally heard as a candle maker.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_insulation",
+    "source": "Insulation",
+    "current": "Aislamiento",
+    "suggested": "Empresa de aislamientos",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Aislamiento» is the material, or isolation; the comment says it is a business, not the material.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_stonemason",
+    "source": "Stonemason",
+    "current": "Cantero",
+    "suggested": "Taller de cantería",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Cantero» means a flower bed in parts of Latin America, so it can be misheard there.",
+    "status": "open"
+  },
+  {
+    "context": "osm_food",
+    "source": "Food Outlet",
+    "current": "Establecimiento de comida",
+    "suggested": "Tienda de alimentos",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Establecimiento de comida» sounds like a place to eat, which the comment rules out; this is a food shop.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_chocolate",
+    "source": "Chocolate Shop",
+    "current": "Chocolatería",
+    "suggested": "Tienda de chocolates",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "In Spain a «chocolatería» is usually a café serving hot chocolate and churros.",
+    "status": "open"
+  },
+  {
+    "context": "osm_airfield",
+    "source": "Airfield",
+    "current": "Aeródromo",
+    "suggested": "Aeródromo militar",
+    "severity": "medium",
+    "category": "terminology",
+    "reason": "Identical to osm_aerodrome, and nothing says that it is military.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_lifeguard_tower",
+    "source": "Lifeguard Tower",
+    "current": "Torre de salvavidas",
+    "suggested": "Torre de socorristas",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "In Spain «salvavidas» is a life ring or jacket; the other lifeguard names use «socorrista».",
+    "status": "open"
+  },
+  {
+    "context": "osm_studio",
+    "source": "Studio",
+    "current": "Estudio",
+    "suggested": "Estudio de grabación",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Estudio» alone is commonly a small flat, which the comment rules out.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_shelter",
+    "source": "Shelter",
+    "current": "Refugio",
+    "suggested": "Refugio contra la lluvia",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Refugio» alone suggests a mountain hut or a home for people or animals, which the comment rules out.",
+    "status": "open"
+  },
+  {
+    "context": "osm_swing_gate",
+    "source": "Swing Gate",
+    "current": "Puerta batiente",
+    "suggested": "Barrera giratoria",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Puerta batiente» is a swinging door; this is a bar that turns sideways to let vehicles through.",
+    "status": "open"
+  },
+  {
+    "context": "osm_horse_stile",
+    "source": "Horse Stile",
+    "current": "Paso para caballos",
+    "suggested": "Barrera baja con paso para caballos",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Paso para caballos» sounds like a horse crossing, which the comment rules out, and hides a low barrier to step over.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_hampshire_gate",
+    "source": "Hampshire Gate",
+    "current": "Puerta estilo Hampshire",
+    "suggested": "Puerta de alambre",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Estilo Hampshire» means nothing to a Spanish speaker; the useful fact is that the gate is made of wire.",
+    "status": "open"
+  },
+  {
+    "context": "osm_kent_carriage_gap",
+    "source": "Kent Carriage Gap",
+    "current": "Paso para carruajes estilo Kent",
+    "suggested": "Paso para carruajes con postes",
+    "severity": "low",
+    "category": "meaning",
+    "reason": "«Estilo Kent» means nothing to a Spanish speaker, and the posts in the path are not mentioned.",
+    "status": "open"
+  },
+  {
+    "context": "osm_training_area",
+    "source": "Training Area",
+    "current": "Zona de entrenamiento",
+    "suggested": "Zona de entrenamiento militar",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Zona de entrenamiento» sounds like a sports or exercise area; this is military land.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_range",
+    "source": "Firing Range",
+    "current": "Campo de tiro",
+    "suggested": "Campo de tiro militar",
+    "severity": "medium",
+    "category": "terminology",
+    "reason": "Identical to the sport shooting range osm_pitch_shooting; this one is military.",
+    "status": "open"
+  }
+]

@@ -1,0 +1,352 @@
+[
+  {
+    "context": "osm_access_point",
+    "source": "Access Point",
+    "current": "Tilgangspunkt",
+    "suggested": "Redningspunkt",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Tilgangspunkt is a Wi-Fi access point, which the comment rules out; this is a numbered sign for telling rescuers where you are.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_fireplace",
+    "source": "Fireplace",
+    "current": "Peis",
+    "suggested": "Peisbutikk",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Names a fireplace, not the shop that sells them.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_sun_protection",
+    "source": "Sun Protection Shop",
+    "current": "Butikk for solbeskyttelse",
+    "suggested": "Butikk for solskjerming",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Solbeskyttelse means sun cream and the like, which the comment rules out; solskjerming is the word for awnings and blinds.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_coffee",
+    "source": "Coffee Shop",
+    "current": "Kafé",
+    "suggested": "Kaffebutikk",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Says café, but this shop sells coffee to take home and is separate from osm_cafe.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_diving",
+    "source": "Diving",
+    "current": "Dykking",
+    "suggested": "Stuping",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Dykking is underwater diving; diving from a board or tower is stuping.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_beauty",
+    "source": "Beauty Shop",
+    "current": "Skjønnhetsbutikk",
+    "suggested": "Skjønnhetssalong",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Says a beauty shop, but this is a salon giving treatments; the comment rules out a shop.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_insulation",
+    "source": "Insulation",
+    "current": "Isolasjon",
+    "suggested": "Isolasjonsfirma",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Names the material, which the comment rules out; this is a business that insulates buildings.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_chemist",
+    "source": "Chemist Shop",
+    "current": "Apotek",
+    "suggested": "Helse- og skjønnhetsbutikk",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Apotek is a pharmacy with prescription medicines, which the comment rules out, and it is also the name of osm_pharmacy.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_sump_buster",
+    "source": "Sump Buster",
+    "current": "Høydehinder",
+    "suggested": "Bilsperre i veien",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Height obstacle suggests a limit on headroom; this is a block in the road surface that damages ordinary cars.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_folly",
+    "source": "Folly",
+    "current": "Folly",
+    "suggested": "Prydbygning",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "The English word is left untranslated and means nothing to a Norwegian listener; this is a building made only for decoration.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_rigger",
+    "source": "Rigger",
+    "current": "Riggarbeider",
+    "suggested": "Riggverksted for seilbåter",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Riggarbeider suggests a worker on an oil rig; this is a workshop for sailing boat rigging.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_transit",
+    "source": "Transit Route",
+    "current": "Kollektivrute",
+    "suggested": "Banelinje",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Kollektivrute is a public transport service, including buses; this is the rail track itself.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_covered_pavilion",
+    "source": "Covered Pavilion",
+    "current": "Overbygd paviljong",
+    "suggested": "Takoverbygg",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "This is a roof on posts, such as a petrol station canopy, not a pavilion building.",
+    "status": "open"
+  },
+  {
+    "context": "osm_turntable",
+    "source": "Turntable",
+    "current": "Dreieskive",
+    "suggested": "Svingskive",
+    "severity": "medium",
+    "category": "terminology",
+    "reason": "Dreieskive is mainly a potter's wheel; the railway turntable is svingskive.",
+    "status": "open"
+  },
+  {
+    "context": "osm_signal",
+    "source": "Signal",
+    "current": "Signal",
+    "suggested": "Jernbanesignal",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Signal alone doesn't say it is a railway signal and can be confused with the app's own lydsignal.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_surveillance",
+    "source": "Surveillance",
+    "current": "Overvåkning",
+    "suggested": "Overvåkningskamera",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Names the activity of surveillance, not the camera.",
+    "status": "open"
+  },
+  {
+    "context": "osm_monitoring_station",
+    "source": "Monitoring Station",
+    "current": "Overvåkningsstasjon",
+    "suggested": "Målestasjon",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Sounds like a surveillance post; a station measuring air, weather or water is a målestasjon.",
+    "status": "open"
+  },
+  {
+    "context": "osm_handicraft",
+    "source": "Handicraft Shop",
+    "current": "Håndverksbutikk",
+    "suggested": "Håndverksverksted",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Says a craft shop, but this is a workshop where things are made; it also sounds close to osm_craft.",
+    "status": "open"
+  },
+  {
+    "context": "osm_apartment",
+    "source": "Apartment",
+    "current": "Leilighet",
+    "suggested": "Ferieleilighet",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Says just a flat and is easily confused with Leiligheter (osm_apartments); this is a flat rented to holidaymakers.",
+    "status": "open"
+  },
+  {
+    "context": "osm_candles",
+    "source": "Candle Shop",
+    "current": "Lysbutikk",
+    "suggested": "Stearinlysbutikk",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Lys means both light and candle, so this sounds like a lighting shop (osm_lamps).",
+    "status": "open"
+  },
+  {
+    "context": "osm_forestry",
+    "source": "Forestry",
+    "current": "Skogbruk",
+    "suggested": "Skogbrukskontor",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Names the forestry industry, not the office.",
+    "status": "open"
+  },
+  {
+    "context": "osm_energy",
+    "source": "Energy Company",
+    "current": "Energiselskap",
+    "suggested": "Energiutstyrsbutikk",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: the English says Energy Company, which sounds like a power supplier, but the comment describes a shop selling equipment such as solar panels.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_swing_gate",
+    "source": "Swing Gate",
+    "current": "Svingport",
+    "suggested": "Svingbom",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Port suggests a gate leaf; this is a bar that turns sideways, which is a bom.",
+    "status": "open"
+  },
+  {
+    "context": "osm_horse_stile",
+    "source": "Horse Stile",
+    "current": "Hestepassasje",
+    "suggested": "Hestepassasje",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Sounds like a passage or crossing for horses, not a low barrier to step over; no good everyday word known, so the current text is kept.",
+    "status": "open"
+  },
+  {
+    "context": "osm_hampshire_gate",
+    "source": "Hampshire Gate",
+    "current": "Hampshire-grind",
+    "suggested": "Trådgrind",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "The English place name tells a Norwegian listener nothing; this is a gate made of wire fence.",
+    "status": "open"
+  },
+  {
+    "context": "osm_kent_carriage_gap",
+    "source": "Kent Carriage Gap",
+    "current": "Kent-vognspalte",
+    "suggested": "Stolpesperre for biler",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "A word-for-word copy that is not understandable; this is a row of posts that stops cars.",
+    "status": "open"
+  },
+  {
+    "context": "osm_debris",
+    "source": "Debris",
+    "current": "Rusk",
+    "suggested": "Hindringer på bakken",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Rusk means specks or bits of litter; this is rubble or material blocking the way.",
+    "status": "open"
+  },
+  {
+    "context": "osm_speed_camera",
+    "source": "Speed Camera",
+    "current": "Hastighetskamera",
+    "suggested": "Fotoboks",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "Word-for-word copy; the everyday Norwegian word is fotoboks.",
+    "status": "open"
+  },
+  {
+    "context": "osm_fire_flapper",
+    "source": "Fire Flapper",
+    "current": "Håndredskap for å slukke små branner",
+    "suggested": "Brannsmekker",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "A long description that would also fit a fire extinguisher; brannsmekker is the name of the tool.",
+    "status": "open"
+  },
+  {
+    "context": "osm_retail",
+    "source": "Retail Shop",
+    "current": "Detaljhandel",
+    "suggested": "Butikkbygg",
+    "severity": "low",
+    "category": "meaning",
+    "reason": "Names the retail trade, not a building with shops.",
+    "status": "open"
+  },
+  {
+    "context": "osm_craft",
+    "source": "Craft Shop",
+    "current": "Hobby- og håndverksbutikk",
+    "suggested": "Hobbybutikk",
+    "severity": "low",
+    "category": "meaning",
+    "reason": "Håndverksbutikk suggests finished handmade goods, which the comment rules out; hobbybutikk is the everyday word.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_rope",
+    "source": "Rope",
+    "current": "Tau",
+    "suggested": "Tausperre",
+    "severity": "low",
+    "category": "meaning",
+    "reason": "Names only a rope, not a barrier; osm_chain already uses Kjettingsperre.",
+    "status": "open"
+  },
+  {
+    "context": "osm_full_height_turnstile",
+    "source": "Full-Height Turnstile",
+    "current": "Fullhøyde dreiekors",
+    "suggested": "Dreiekors i full høyde",
+    "severity": "low",
+    "category": "tone",
+    "reason": "Fullhøyde is not used as an adjective in Norwegian; word-for-word copy.",
+    "status": "open"
+  },
+  {
+    "context": "directions_name_is_currently",
+    "source": "%1$s is currently %2$s.",
+    "current": "%1$s er nå %2$s.",
+    "suggested": "Avstanden til %1$s er nå %2$s.",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "When only a distance is given, X er nå 700 meter sounds like the size of the place, not how far away it is.",
+    "status": "open"
+  },
+  {
+    "context": "directions_name_is_currently_street_address",
+    "source": "%1$s is currently %2$s. Street address is %3$s.",
+    "current": "%1$s er nå %2$s. Adressen er %3$s.",
+    "suggested": "Avstanden til %1$s er nå %2$s. Adressen er %3$s.",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "When only a distance is given, X er nå 700 meter sounds like the size of the place, not how far away it is.",
+    "status": "open"
+  }
+]

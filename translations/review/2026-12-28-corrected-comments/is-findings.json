@@ -1,0 +1,442 @@
+[
+  {
+    "context": "osm_chemist",
+    "source": "Chemist Shop",
+    "current": "Lyfjabúð",
+    "suggested": "Hreinlætisvöruverslun",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Lyfjabúð» is a pharmacy, which the comment rules out; this shop sells toiletries and cleaning products, not prescription medicines.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_coffee",
+    "source": "Coffee Shop",
+    "current": "Kaffihús",
+    "suggested": "Kaffibúð",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Kaffihús» is a café and the same name as osm_cafe; this shop sells coffee to take home, not to drink there.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_food",
+    "source": "Food Outlet",
+    "current": "Matstaður",
+    "suggested": "Matarbúð",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Matstaður» is a place to eat, but the comment says this is a food shop and not a restaurant.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_sun_protection",
+    "source": "Sun Protection Shop",
+    "current": "Sólarvarnaverslun",
+    "suggested": "Markísu- og gardínugerð",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Sólarvörn» is sun cream, which the comment rules out; this business makes and fits awnings and blinds.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_diving",
+    "source": "Diving",
+    "current": "Köfunarsvæði",
+    "suggested": "Dýfingasvæði",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Köfun» is scuba or underwater diving; diving into water from a board is «dýfingar».",
+    "status": "changed"
+  },
+  {
+    "context": "osm_craft",
+    "source": "Craft Shop",
+    "current": "Handverksbúð",
+    "suggested": "Föndurbúð",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Handverksbúð» sells finished handmade things, which the comment rules out, and is also the name of osm_handicraft; a shop for craft materials is «föndurbúð».",
+    "status": "changed"
+  },
+  {
+    "context": "osm_navigationaid",
+    "source": "Navigation Aid",
+    "current": "Siglingaleiðsögutæki",
+    "suggested": "Flugleiðsögubúnaður",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Siglinga-» means navigation at sea; this is a light or sign that guides aircraft at an airfield.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_terminal",
+    "source": "Terminal",
+    "current": "Samgöngustöð",
+    "suggested": "Flugstöð",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Samgöngustöð» is a general transport hub; an airport terminal is «flugstöð».",
+    "status": "changed"
+  },
+  {
+    "context": "osm_training_area",
+    "source": "Training Area",
+    "current": "Æfingasvæði",
+    "suggested": "Heræfingasvæði",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Nothing says this is military, so it sounds like a sports practice area.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_access_point",
+    "source": "Access Point",
+    "current": "Aðgangsstaður",
+    "suggested": "Skilti með neyðarstaðsetningu",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Aðgangsstaður» sounds like a way in; this is a numbered sign quoted to emergency services to say where you are.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_bird_hide",
+    "source": "Bird Hide",
+    "current": "Fuglakofi",
+    "suggested": "Fuglaskoðunarskýli",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Fuglakofi» is a hut for birds, not a hut from which people watch them.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_roundhouse",
+    "source": "Roundhouse",
+    "current": "Hringhús",
+    "suggested": "Eimreiðaskemma",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Hringhús» is just a round house, which the comment rules out; this is a building where locomotives are kept and repaired.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_range",
+    "source": "Firing Range",
+    "current": "Skotæfingasvæði",
+    "suggested": "Skotæfingasvæði hersins",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Same name as osm_shooting, a sports shooting range; a listener needs to know that this one is military.",
+    "status": "open"
+  },
+  {
+    "context": "osm_farm_auxiliary",
+    "source": "Farm Building",
+    "current": "Bæjarbygging",
+    "suggested": "Útihús",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Bæjarbygging» can be heard as a town or municipal building; the everyday word for non-residential farm buildings is «útihús».",
+    "status": "open"
+  },
+  {
+    "context": "osm_games",
+    "source": "Games Shop",
+    "current": "Leikjabúð",
+    "suggested": "Spilabúð",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Leikjabúð» is usually understood as a video game shop and is hardly different from osm_video_games; board and card games are «spil».",
+    "status": "open"
+  },
+  {
+    "context": "osm_video_games",
+    "source": "Video Game Shop",
+    "current": "Leikjavöruverslun",
+    "suggested": "Tölvuleikjabúð",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Leikjavöruverslun» does not say video games and is hardly different from osm_games.",
+    "status": "open"
+  },
+  {
+    "context": "osm_transformer_tower",
+    "source": "Transformer Tower",
+    "current": "Rafmagnsturn",
+    "suggested": "Spennistöð",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Rafmagnsturn» sounds like a pylon; the everyday word for a small building housing a transformer is «spennistöð».",
+    "status": "open"
+  },
+  {
+    "context": "osm_water_works",
+    "source": "Water Works",
+    "current": "Vatnsveita",
+    "suggested": "Vatnshreinsistöð",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Same name as osm_water_utility, the water company office; this is the plant that treats the water.",
+    "status": "open"
+  },
+  {
+    "context": "osm_surveillance",
+    "source": "Surveillance",
+    "current": "Eftirlit",
+    "suggested": "Eftirlitsmyndavél",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Eftirlit» alone is only the abstract word supervision; the feature is a surveillance camera.",
+    "status": "open"
+  },
+  {
+    "context": "osm_assembly_point",
+    "source": "Assembly Point",
+    "current": "Samkomusvæði",
+    "suggested": "Söfnunarsvæði í neyð",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Samkomusvæði» sounds like a place for social gatherings or events; this is where people gather in an emergency.",
+    "status": "open"
+  },
+  {
+    "context": "osm_public",
+    "source": "Public Facility",
+    "current": "Opinbert rými",
+    "suggested": "Opinber bygging",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Opinbert rými» means public space, not a building; the suggestion is shared with osm_civic, which has practically the same meaning.",
+    "status": "open"
+  },
+  {
+    "context": "osm_plasterer",
+    "source": "Plasterer",
+    "current": "Pússari",
+    "suggested": "Múrari",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Pússari» sounds like someone who polishes; the trade that plasters walls is «múrari».",
+    "status": "open"
+  },
+  {
+    "context": "osm_orienteering",
+    "source": "Orienteering",
+    "current": "Rötunarsvæði",
+    "suggested": "Rathlaupasvæði",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "The sport is called «rathlaup» in Icelandic; «rötunarsvæði» is not a familiar word for it.",
+    "status": "open"
+  },
+  {
+    "context": "osm_forestry",
+    "source": "Forestry",
+    "current": "Skógrækt",
+    "suggested": "Skrifstofa skógræktar",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Skógrækt» is also the everyday word for a planted woodland, and the comment says this is an office and not the forest.",
+    "status": "open"
+  },
+  {
+    "context": "osm_debris",
+    "source": "Debris",
+    "current": "Rusl",
+    "suggested": "Laust grjót og brak",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Rusl» is litter; this is rubble or loose material that obstructs the way.",
+    "status": "open"
+  },
+  {
+    "context": "osm_lock_gate",
+    "source": "Lock Gate",
+    "current": "Slusshlið",
+    "suggested": "Skipastigahlið",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Sluss» is not an established Icelandic word for a canal lock; the word is «skipastigi».",
+    "status": "open"
+  },
+  {
+    "context": "osm_kent_carriage_gap",
+    "source": "Kent Carriage Gap",
+    "current": "Kent-vagnagap",
+    "suggested": "Stauraröð",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Gap» in Icelandic is a gaping mouth or void, so this word-for-word copy is not understood; the feature is a row of posts.",
+    "status": "open"
+  },
+  {
+    "context": "osm_horse_stile",
+    "source": "Horse Stile",
+    "current": "Hestastigi",
+    "suggested": "Hestastigi",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Sounds like a ladder or staircase for horses, not a low barrier that they step over; no sure replacement, so the current text is kept.",
+    "status": "open"
+  },
+  {
+    "context": "osm_bunker_silo",
+    "source": "Bunker Silo",
+    "current": "Bunkersíló",
+    "suggested": "Votheysgryfja",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Bunkersíló» copies the English and suggests a bunker; the farm word for this silage store is «votheysgryfja».",
+    "status": "open"
+  },
+  {
+    "context": "osm_milestone",
+    "source": "Milestone",
+    "current": "Áfangasteinn",
+    "suggested": "Vegalengdarmerki",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Áfangasteinn» suggests a stage or project milestone; the suggestion says that it shows the distance.",
+    "status": "open"
+  },
+  {
+    "context": "osm_river",
+    "source": "River",
+    "current": "Á",
+    "suggested": "Fljót",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Spoken alone, the single letter «Á» is also the word for on, so «Á, 50 metrar» is easily misheard.",
+    "status": "open"
+  },
+  {
+    "context": "osm_digester",
+    "source": "Sewage Digester",
+    "current": "Rotþró",
+    "suggested": "Rotþró",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Rotþró» is a household septic tank, not a sewage works digester; no sure replacement, so the current text is kept (already an open question in the guidance).",
+    "status": "open"
+  },
+  {
+    "context": "osm_fireplace",
+    "source": "Fireplace",
+    "current": "Arinn",
+    "suggested": "Arinverslun",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: the English names only a fireplace, but the comment says it is a shop that sells fireplaces and stoves.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_energy",
+    "source": "Energy Company",
+    "current": "Orkufyrirtæki",
+    "suggested": "Orkubúnaðarverslun",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: the English says a company, but the comment describes a shop that sells equipment such as solar panels.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_insulation",
+    "source": "Insulation",
+    "current": "Einangrun",
+    "suggested": "Einangrunarþjónusta",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: the English names only insulation, but this is a business; «einangrun» alone also means isolation.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_jeweller",
+    "source": "Jewellery Shop",
+    "current": "Skartgripaverslun",
+    "suggested": "Gullsmiður",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: the English says a shop, but the comment describes a workshop that makes and repairs jewellery, which is a «gullsmiður».",
+    "status": "open"
+  },
+  {
+    "context": "osm_multi",
+    "source": "Multi-use",
+    "current": "Fjölnota",
+    "suggested": "Fjölnota íþróttasvæði",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: the English is a bare adjective; heard alone, «Fjölnota» does not say what is there.",
+    "status": "open"
+  },
+  {
+    "context": "osm_butcher",
+    "source": "Butcher Shop",
+    "current": "Kjötsala",
+    "suggested": "Kjötbúð",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "«Kjötsala» means meat sales; the everyday word for the shop is «kjötbúð».",
+    "status": "open"
+  },
+  {
+    "context": "osm_tiler",
+    "source": "Tiler",
+    "current": "Flísasmiður",
+    "suggested": "Flísaleggjari",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "«Flísasmiður» sounds like someone who makes tiles; the tradesperson who lays them is «flísaleggjari».",
+    "status": "open"
+  },
+  {
+    "context": "osm_campanile",
+    "source": "Bell Tower",
+    "current": "Bjölluturn",
+    "suggested": "Klukknaturn",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "«Bjölluturn» copies the English; church bells are «klukkur», so the tower is a «klukknaturn».",
+    "status": "open"
+  },
+  {
+    "context": "osm_free_flying",
+    "source": "Free Flight",
+    "current": "Frjálst flug",
+    "suggested": "Svifvængjasvæði",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "«Frjálst flug» copies the English and is not understood as a paragliding site; osm_pitch_free_flying already uses the suggestion.",
+    "status": "open"
+  },
+  {
+    "context": "osm_caterer",
+    "source": "Caterer",
+    "current": "Veitingafyrirtæki",
+    "suggested": "Veisluþjónusta",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "«Veitingafyrirtæki» can be a restaurant business; catering for events is «veisluþjónusta».",
+    "status": "open"
+  },
+  {
+    "context": "osm_deli",
+    "source": "Deli Shop",
+    "current": "Delí",
+    "suggested": "Sælkeraverslun",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "«Delí» only respells the English; the everyday word is «sælkeraverslun».",
+    "status": "open"
+  },
+  {
+    "context": "osm_barracks",
+    "source": "Barracks",
+    "current": "Barakkar",
+    "suggested": "Herskálar",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "«Barakkar» copies the English and suggests shabby huts; military barracks are «herskálar».",
+    "status": "open"
+  }
+]

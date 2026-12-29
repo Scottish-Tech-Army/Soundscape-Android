@@ -1,0 +1,482 @@
+[
+  {
+    "context": "directions_crossing_waterway",
+    "source": "Passing over %1$s",
+    "current": "Проїзд над %1$s",
+    "suggested": "Ви над %1$s",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Проїзд» only fits driving, but this is also spoken on foot; «Ви над» suits walkers and passengers (the undeclined map name is the separate, already known UK-G3 problem).",
+    "status": "open"
+  },
+  {
+    "context": "directions_crossing_railway_generic",
+    "source": "Passing over the railway",
+    "current": "Проїзд над залізницею",
+    "suggested": "Ви над залізницею",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Проїзд» only fits driving, but this is also spoken on foot.",
+    "status": "open"
+  },
+  {
+    "context": "directions_going_under_railway",
+    "source": "Passing under %1$s",
+    "current": "Проїзд під %1$s",
+    "suggested": "Ви під %1$s",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Проїзд» only fits driving, but this is also spoken on foot; keep symmetrical with directions_crossing_waterway.",
+    "status": "open"
+  },
+  {
+    "context": "directions_going_under_railway_generic",
+    "source": "Passing under the railway",
+    "current": "Проїзд під залізницею",
+    "suggested": "Ви під залізницею",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Проїзд» only fits driving, but this is also spoken on foot.",
+    "status": "open"
+  },
+  {
+    "context": "osm_covered_pavilion",
+    "source": "Covered Pavilion",
+    "current": "Критий павільйон",
+    "suggested": "Навіс на опорах",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Павільйон» is an enclosed building or stall, while this is an open roof on posts; the suggestion stays distinct from osm_shelter «Навіс».",
+    "status": "open"
+  },
+  {
+    "context": "osm_pitch_four_square",
+    "source": "Four Square Court",
+    "current": "Майданчик для фор-сквер",
+    "suggested": "Майданчик для гри у квадрат",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "«фор-сквер» is an undeclined transliteration that Ukrainian speakers don't know; the game is «квадрат».",
+    "status": "open"
+  },
+  {
+    "context": "osm_trunk",
+    "source": "Trunk Road",
+    "current": "Транзитна дорога",
+    "suggested": "Шосе",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "«Транзитна дорога» means a road for through traffic; the everyday word for a major road is «шосе» (only the unused osm_highway has it).",
+    "status": "open"
+  },
+  {
+    "context": "osm_transit",
+    "source": "Transit Route",
+    "current": "Маршрут громадського транспорту",
+    "suggested": "Рейкова лінія",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Says \"public transport route\", a service, but this is the light rail or underground track itself, which the comment stresses.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_fire_flapper",
+    "source": "Fire Flapper",
+    "current": "Засіб для задушення вогню",
+    "suggested": "Хлопавка для гасіння вогню",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "«Засіб для задушення вогню» is a vague, unnatural \"means for smothering fire\" that doesn't tell the listener it is a beater.",
+    "status": "open"
+  },
+  {
+    "context": "osm_access_point",
+    "source": "Access Point",
+    "current": "Точка доступу",
+    "suggested": "Табличка для виклику рятувальників",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Точка доступу» is the standard term for a Wi-Fi access point, which the comment rules out; this is a numbered sign for emergency calls.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_signal",
+    "source": "Signal",
+    "current": "Сигнал",
+    "suggested": "Залізничний світлофор",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Bare «Сигнал» is heard as a sound or alert; nothing says it is a railway signal.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_rock",
+    "source": "Rock",
+    "current": "Валун",
+    "suggested": "Скеля",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Валун» is a loose, rounded boulder, while this is rock that is part of the ground.",
+    "status": "open"
+  },
+  {
+    "context": "osm_stone",
+    "source": "Stone",
+    "current": "Стоячий камінь",
+    "suggested": "Великий камінь",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "«Стоячий камінь» is a word-for-word copy of \"standing stone\" and doesn't fit an ordinary boulder.",
+    "status": "open"
+  },
+  {
+    "context": "osm_terminal",
+    "source": "Terminal",
+    "current": "Термінал",
+    "suggested": "Термінал аеропорту",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Bare «Термінал» is the everyday word for a payment kiosk; nothing says it is an airport building.",
+    "status": "open"
+  },
+  {
+    "context": "osm_surveillance",
+    "source": "Surveillance",
+    "current": "Система спостереження",
+    "suggested": "Камера відеоспостереження",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "The feature is a single CCTV camera, not a \"surveillance system\".",
+    "status": "open"
+  },
+  {
+    "context": "osm_waste_disposal",
+    "source": "Waste Disposal",
+    "current": "Пункт викидання відходів",
+    "suggested": "Сміттєві контейнери",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "«Пункт викидання відходів» is an unnatural calque; people say «сміттєві контейнери».",
+    "status": "open"
+  },
+  {
+    "context": "osm_fireplace",
+    "source": "Fireplace",
+    "current": "Камін",
+    "suggested": "Магазин камінів",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Names a fireplace, but this is a shop that sells fireplaces and stoves.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_sun_protection",
+    "source": "Sun Protection Shop",
+    "current": "Магазин засобів сонцезахисту",
+    "suggested": "Майстерня маркіз і жалюзі",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Sounds like a shop for sun cream, which the comment rules out; this business makes and fits awnings and blinds.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_handicraft",
+    "source": "Handicraft Shop",
+    "current": "Магазин виробів ручної роботи",
+    "suggested": "Реміснича майстерня",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "This is a workshop where things are made by hand, not a shop selling them.",
+    "status": "open"
+  },
+  {
+    "context": "osm_cowshed",
+    "source": "Cowshed",
+    "current": "Коровник",
+    "suggested": "Корівник",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "«Коровник» is the Russian spelling; the Ukrainian word is «корівник».",
+    "status": "open"
+  },
+  {
+    "context": "osm_apartment",
+    "source": "Apartment",
+    "current": "Квартира",
+    "suggested": "Апартаменти",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Квартира» sounds like someone's private home; a flat let to holidaymakers is «апартаменти».",
+    "status": "open"
+  },
+  {
+    "context": "osm_model_aerodrome",
+    "source": "Model Airfield",
+    "current": "Модельний аеродром",
+    "suggested": "Майданчик для авіамоделей",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "«Модельний аеродром» is a calque that reads as \"an exemplary aerodrome\", not a place to fly model aircraft.",
+    "status": "open"
+  },
+  {
+    "context": "osm_10pin",
+    "source": "Tenpin Bowling",
+    "current": "Тенпін-боулінг",
+    "suggested": "Боулінг",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "«Тенпін-боулінг» is a transliteration nobody uses; a bowling alley is simply «боулінг».",
+    "status": "open"
+  },
+  {
+    "context": "osm_coffee",
+    "source": "Coffee Shop",
+    "current": "Кав'ярня",
+    "suggested": "Магазин кави",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Кав'ярня» is a café, but this shop sells coffee to take home, as the comment says.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_paddle_tennis",
+    "source": "Paddle Tennis",
+    "current": "Корт для падл‑тенісу",
+    "suggested": "Корт для паделу",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "The comment says this is a padel court, not North American paddle tennis; use the same words as osm_pitch_padel.",
+    "status": "open"
+  },
+  {
+    "context": "osm_diving",
+    "source": "Diving",
+    "current": "Місце для дайвінгу",
+    "suggested": "Стрибки у воду",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Дайвінг» means scuba diving in Ukrainian, which the comment rules out; this is diving from a board or tower.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_climbing_adventure",
+    "source": "Climbing Adventure",
+    "current": "Парк пригодницького скелелазіння",
+    "suggested": "Мотузковий парк",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Says \"park of adventure rock climbing\"; a park with rope walks between trees is «мотузковий парк».",
+    "status": "open"
+  },
+  {
+    "context": "osm_confectionery",
+    "source": "Confectionery Shop",
+    "current": "Кондитерський магазин",
+    "suggested": "Магазин солодощів",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Almost the same name as osm_pastry «Кондитерська», but this shop sells sweets and chocolate, not cakes.",
+    "status": "open"
+  },
+  {
+    "context": "osm_educational_institution",
+    "source": "Educational Institution",
+    "current": "Освітній заклад",
+    "suggested": "Офіс освітньої організації",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Says a school or college itself, which the comment rules out; this is an organisation's office.",
+    "status": "open"
+  },
+  {
+    "context": "osm_jeweller",
+    "source": "Jewellery Shop",
+    "current": "Ювелірний магазин",
+    "suggested": "Ювелірна майстерня",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "This is a workshop that makes and repairs jewellery; the current name is identical to the shop osm_jewelry.",
+    "status": "open"
+  },
+  {
+    "context": "osm_9pin",
+    "source": "9-Pin",
+    "current": "9-кегельний боулінг",
+    "suggested": "Кегельбан",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "«9-кегельний боулінг» is a word-for-word copy; the Ukrainian word for a ninepin alley is «кегельбан».",
+    "status": "open"
+  },
+  {
+    "context": "osm_energy",
+    "source": "Energy Company",
+    "current": "Енергетична компанія",
+    "suggested": "Магазин енергетичного обладнання",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: the English \"Energy Company\" contradicts its comment, which describes a shop selling equipment such as solar panels; the translation follows the English and sounds like a power supplier.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_fashion",
+    "source": "Fashion Shop",
+    "current": "Магазин моди",
+    "suggested": "Магазин модного одягу",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "«Магазин моди» is a word-for-word copy of \"fashion shop\".",
+    "status": "open"
+  },
+  {
+    "context": "osm_skating",
+    "source": "Skating Rink",
+    "current": "Каток",
+    "suggested": "Ковзанка",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "«Каток» is a Russianism that in Ukrainian mainly means a roller; the word for a rink is «ковзанка».",
+    "status": "open"
+  },
+  {
+    "context": "osm_ice_skating",
+    "source": "Ice Skating Rink",
+    "current": "Льодовий каток",
+    "suggested": "Ковзанка",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "«Каток» is a Russianism; the Ukrainian word for an ice rink is «ковзанка».",
+    "status": "open"
+  },
+  {
+    "context": "osm_ice_rink",
+    "source": "Ice Rink",
+    "current": "Каток",
+    "suggested": "Ковзанка",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "«Каток» is a Russianism; the Ukrainian word for an ice rink is «ковзанка».",
+    "status": "open"
+  },
+  {
+    "context": "osm_horse_racing",
+    "source": "Horse Racing Track",
+    "current": "Траса для кінних перегонів",
+    "suggested": "Іподром",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "A horse racing track is called «іподром», as osm_pitch_horse_racing already says; the current text is a word-for-word copy.",
+    "status": "open"
+  },
+  {
+    "context": "osm_frame",
+    "source": "Frame Shop",
+    "current": "Магазин рам",
+    "suggested": "Багетна майстерня",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Магазин рам» could be window or bicycle frames; a shop that frames pictures is a «багетна майстерня».",
+    "status": "open"
+  },
+  {
+    "context": "osm_art",
+    "source": "Art Shop",
+    "current": "Магазин мистецтва та художніх матеріалів",
+    "suggested": "Художній салон",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Adds art materials, but this shop sells works of art; materials are osm_craft.",
+    "status": "open"
+  },
+  {
+    "context": "osm_model",
+    "source": "Model Shop",
+    "current": "Магазин моделей",
+    "suggested": "Магазин масштабних моделей",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Bare «моделей» doesn't say what kind of models and can be heard as fashion models or product models.",
+    "status": "open"
+  },
+  {
+    "context": "osm_insulation",
+    "source": "Insulation",
+    "current": "Ізоляція",
+    "suggested": "Утеплення будівель",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Ізоляція» alone is heard as isolation or as the material; this is a business that insulates buildings.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_food",
+    "source": "Food Outlet",
+    "current": "Заклад харчування",
+    "suggested": "Продуктовий магазин",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Заклад харчування» means a place to eat, but this is a shop that sells food and not a restaurant.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_airfield",
+    "source": "Airfield",
+    "current": "Аеродром",
+    "suggested": "Військовий аеродром",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "This is a military airfield, but it has the same name as the civil osm_aerodrome.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_wreck",
+    "source": "Wreck",
+    "current": "Уламки",
+    "suggested": "Затонуле судно",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Уламки» just means debris; nothing says it is a shipwreck.",
+    "status": "open"
+  },
+  {
+    "context": "osm_water_point",
+    "source": "Water Point",
+    "current": "Питний кран",
+    "suggested": "Місце набору питної води",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "«Питний кран» (\"drinking tap\") is unnatural and close to osm_water_tap; this is a place to fill large containers.",
+    "status": "open"
+  },
+  {
+    "context": "osm_hampshire_gate",
+    "source": "Hampshire Gate",
+    "current": "Гемпширські ворота",
+    "suggested": "Дротяні ворота",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Гемпширські ворота» is a calque that means nothing in Ukrainian; it is a removable piece of wire fence.",
+    "status": "open"
+  },
+  {
+    "context": "osm_swing_gate",
+    "source": "Swing Gate",
+    "current": "Розпашні ворота",
+    "suggested": "Поворотний шлагбаум",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Розпашні ворота» are full hinged gates, while this is a single bar that turns sideways.",
+    "status": "open"
+  },
+  {
+    "context": "osm_training_area",
+    "source": "Training Area",
+    "current": "Тренувальна зона",
+    "suggested": "Військовий полігон",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Тренувальна зона» sounds like a sports or workout area; nothing says it is military.",
+    "status": "changed"
+  }
+]

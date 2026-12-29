@@ -1,0 +1,722 @@
+[
+  {
+    "context": "directions_name_is_currently_street_address",
+    "source": "%1$s is currently %2$s. Street address is %3$s.",
+    "current": "%1$s اس وقت %2$s ہے۔ گلی کا پتہ %3$s ہے۔",
+    "suggested": "%1$s کا موجودہ فاصلہ %2$s ہے۔ گلی کا پتہ %3$s ہے۔",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"X is currently 700 metres\" reads as the place's size or state in Urdu; it needs the word \"distance\", as the comment suggests.",
+    "status": "open"
+  },
+  {
+    "context": "directions_name_is_currently",
+    "source": "%1$s is currently %2$s.",
+    "current": "%1$s اس وقت %2$s ہے۔",
+    "suggested": "%1$s کا موجودہ فاصلہ %2$s ہے۔",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"X is currently 700 metres\" reads as the place's size or state in Urdu; it needs the word \"distance\", as the comment suggests.",
+    "status": "open"
+  },
+  {
+    "context": "menu_manage_locale",
+    "source": "Locale",
+    "current": "لوکیل",
+    "suggested": "زبان اور علاقہ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Transliterates the computing term \"locale\", which the comment rules out and most Urdu speakers don't know.",
+    "status": "open"
+  },
+  {
+    "context": "osm_covered_pavilion",
+    "source": "Covered Pavilion",
+    "current": "چھت دار پویلین",
+    "suggested": "ستونوں والی چھت",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "پویلین is a sports pavilion (cricket) in Urdu, which the comment rules out; this is an open-sided roof on posts.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_transit",
+    "source": "Transit Route",
+    "current": "ٹرانزٹ روٹ",
+    "suggested": "شہری ریل لائن",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Transit route\" sounds like a service or itinerary; the feature is the light rail or tram track itself.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_path",
+    "source": "Path",
+    "current": "راستہ",
+    "suggested": "پیدل راستہ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "راستہ is any \"way\" or \"the way to somewhere\", not a footpath; پیدل راستہ is only used by osm_walking_path, which means the same and is never heard.",
+    "status": "open"
+  },
+  {
+    "context": "osm_cattle_grid",
+    "source": "Cattle Guard",
+    "current": "مویشی گرِڈ",
+    "suggested": "مویشی روکنے کی جالی",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Cattle grid\" with گرڈ transliterated is not understandable (گرڈ suggests the electricity grid), and it is an uneven surface to walk on.",
+    "status": "open"
+  },
+  {
+    "context": "osm_water",
+    "source": "Water",
+    "current": "پانی",
+    "suggested": "جھیل یا تالاب",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "پانی alone is heard as the substance or water to drink; the feature is a body of water.",
+    "status": "open"
+  },
+  {
+    "context": "osm_fire_flapper",
+    "source": "Fire Flapper",
+    "current": "فائر فلیپر",
+    "suggested": "آگ بجھانے کا جھاڑو",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Transliterated English that an Urdu listener can't decode.",
+    "status": "open"
+  },
+  {
+    "context": "osm_access_point",
+    "source": "Access Point",
+    "current": "رسائی پوائنٹ",
+    "suggested": "ہنگامی مقام کا نشان",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "رسائی پوائنٹ is the Urdu computing term for a Wi-Fi access point, or suggests an entrance; it is a sign that gives your location to emergency services.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_turntable",
+    "source": "Turntable",
+    "current": "گھومنے والا پلیٹ فارم",
+    "suggested": "انجن گھمانے والی پٹری",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Rotating platform\" suggests a passenger platform; it is a rotating piece of track for locomotives.",
+    "status": "open"
+  },
+  {
+    "context": "osm_mast",
+    "source": "Mast",
+    "current": "انٹینا ٹاور",
+    "suggested": "اونچا کھمبا",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Antenna tower\" is wrong for masts that carry lights or other equipment; the comment says not only for aerials.",
+    "status": "open"
+  },
+  {
+    "context": "osm_rune_stone",
+    "source": "Rune Stone",
+    "current": "کتبہ پتھر",
+    "suggested": "قدیم تحریر والا پتھر",
+    "severity": "low",
+    "category": "tone",
+    "reason": "\"کتبہ پتھر\" is two nouns side by side, not an Urdu phrase, and کتبہ suggests a gravestone.",
+    "status": "open"
+  },
+  {
+    "context": "osm_signal",
+    "source": "Signal",
+    "current": "سگنل",
+    "suggested": "ریلوے سگنل",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "سگنل alone means a road traffic light in everyday Urdu; this is a railway signal.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_navigationaid",
+    "source": "Navigation Aid",
+    "current": "بحری رہنمائی کا آلہ",
+    "suggested": "ہوائی جہازوں کی رہنمائی کا آلہ",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "بحری means maritime; this aid guides aircraft at an airfield.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_pylon",
+    "source": "Pylon",
+    "current": "پائلن",
+    "suggested": "بجلی کا ٹاور",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "پائلن is not a word Urdu speakers use for a power line tower.",
+    "status": "open"
+  },
+  {
+    "context": "osm_surveillance",
+    "source": "Surveillance",
+    "current": "نگرانی",
+    "suggested": "نگرانی کا کیمرہ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Says only \"supervision\", which doesn't name anything; it is a CCTV camera.",
+    "status": "open"
+  },
+  {
+    "context": "osm_monitoring_station",
+    "source": "Monitoring Station",
+    "current": "نگرانی اسٹیشن",
+    "suggested": "پیمائشی اسٹیشن",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "نگرانی means watching over or surveillance, so it sounds like a surveillance post; it measures air, weather or water level.",
+    "status": "open"
+  },
+  {
+    "context": "osm_wayside_shrine",
+    "source": "Wayside Shrine",
+    "current": "راستے کا مزار",
+    "suggested": "سڑک کنارے زیارت گاہ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "مزار is the tomb of a Muslim saint; this is any small roadside shrine, and osm_shrine already uses زیارت گاہ.",
+    "status": "open"
+  },
+  {
+    "context": "osm_bollard",
+    "source": "Bollard",
+    "current": "رکاوٹ کھمبا",
+    "suggested": "رکاوٹی کھمبا",
+    "severity": "low",
+    "category": "tone",
+    "reason": "\"رکاوٹ کھمبا\" is two nouns side by side, copied from English order; it needs the adjective.",
+    "status": "open"
+  },
+  {
+    "context": "osm_block",
+    "source": "Block",
+    "current": "بلاک",
+    "suggested": "رکاوٹی بلاک",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "بلاک alone is a city or housing block in Urdu, which the comment rules out; it is a block placed to stop vehicles.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_bbq",
+    "source": "BBQ",
+    "current": "باربی کیو",
+    "suggested": "باربی کیو کی انگیٹھی",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "باربی کیو alone is heard as a barbecue restaurant or the food; it is a fixed grill for public use.",
+    "status": "open"
+  },
+  {
+    "context": "osm_fireplace",
+    "source": "Fireplace",
+    "current": "آتش دان",
+    "suggested": "آتش دان کی دکان",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Names a fireplace, not the shop that sells them.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_herbalist",
+    "source": "Herbalist Shop",
+    "current": "عطار کی دکان",
+    "suggested": "جڑی بوٹیوں کی دکان",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "عطار is also a perfumer, and the name is almost identical by ear to عطر کی دکان (osm_perfumery).",
+    "status": "open"
+  },
+  {
+    "context": "osm_deli",
+    "source": "Deli Shop",
+    "current": "ڈیلی کی دکان",
+    "suggested": "تیار کھانوں کی دکان",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "ڈیلی is heard as English \"daily\" and is easily confused with ڈیری کی دکان (osm_dairy).",
+    "status": "open"
+  },
+  {
+    "context": "osm_substation",
+    "source": "Substation",
+    "current": "سب اسٹیشن",
+    "suggested": "بجلی کا سب اسٹیشن",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Nothing says electricity, so it can be heard as a small station, which the comment rules out.",
+    "status": "open"
+  },
+  {
+    "context": "osm_wildlife_hide",
+    "source": "Wildlife Hide",
+    "current": "مشاہدے کی کمین گاہ",
+    "suggested": "جنگلی جانور دیکھنے کی کمین گاہ",
+    "severity": "low",
+    "category": "tone",
+    "reason": "\"Ambush place of observation\" doesn't mention animals; osm_bird_hide has the clear pattern.",
+    "status": "open"
+  },
+  {
+    "context": "osm_sun_protection",
+    "source": "Sun Protection Shop",
+    "current": "دھوپ سے تحفظ کی دکان",
+    "suggested": "سائبان اور بلائنڈز کی دکان",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Sun protection shop\" suggests sun cream, which the comment rules out; it makes and fits awnings and blinds.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_metal_construction",
+    "source": "Metal Construction",
+    "current": "دھاتی تعمیرات",
+    "suggested": "دھاتی کام کی ورکشاپ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Means \"metal buildings\"; it is a metalworking workshop.",
+    "status": "open"
+  },
+  {
+    "context": "osm_baby_hatch",
+    "source": "Baby Hatch",
+    "current": "بے بی ہیچ",
+    "suggested": "نوزائیدہ بچہ چھوڑنے کی محفوظ جگہ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Transliterated English that an Urdu listener can't understand.",
+    "status": "open"
+  },
+  {
+    "context": "osm_retail",
+    "source": "Retail Shop",
+    "current": "خوردہ دکان",
+    "suggested": "دکانوں کی عمارت",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Says a single retail shop; it is a building that contains shops.",
+    "status": "open"
+  },
+  {
+    "context": "osm_chalet",
+    "source": "Chalet",
+    "current": "پہاڑی تعطیلاتی گھر",
+    "suggested": "تعطیلاتی کاٹیج",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Says \"mountain\" holiday house, but the tag is any rented holiday cottage, wherever it is.",
+    "status": "open"
+  },
+  {
+    "context": "osm_model_aerodrome",
+    "source": "Model Airfield",
+    "current": "ماڈل ہوائی اڈہ",
+    "suggested": "ماڈل ہوائی جہازوں کا میدان",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "ماڈل ہوائی اڈہ is heard as an exemplary (\"model\") airport; it is a field for flying model aircraft.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_craft",
+    "source": "Craft Shop",
+    "current": "دستکاری کی دکان",
+    "suggested": "دستکاری کے سامان کی دکان",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Same name as osm_handicraft and says finished handmade goods, which the comment rules out; it sells craft materials.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_tea",
+    "source": "Tea Shop",
+    "current": "چائے کی دکان",
+    "suggested": "چائے کی پتی کی دکان",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "چائے کی دکان is the everyday name for a tea stall where you drink tea; this shop sells tea to take home.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_coffee",
+    "source": "Coffee Shop",
+    "current": "کافی شاپ",
+    "suggested": "کافی بینز کی دکان",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "کافی شاپ is a place to drink coffee, which the comment rules out; this shop sells beans or ground coffee.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_amusement_arcade",
+    "source": "Amusement Arcade",
+    "current": "کھیلوں کا آرکیڈ",
+    "suggested": "ویڈیو گیمز کا آرکیڈ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "کھیلوں means sports and آرکیڈ is a shopping arcade, so it is heard as a sports mall.",
+    "status": "open"
+  },
+  {
+    "context": "osm_rc_car",
+    "source": "Remote-Control Car",
+    "current": "ریموٹ کنٹرول کار",
+    "suggested": "ریموٹ کنٹرول کاروں کا ٹریک",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Names the car, which the comment rules out; it is a track for racing model cars.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_collector",
+    "source": "Collectibles Shop",
+    "current": "جمع کرنے والی اشیاء کی دکان",
+    "suggested": "شوقیہ جمع کی جانے والی اشیاء کی دکان",
+    "severity": "low",
+    "category": "tone",
+    "reason": "\"جمع کرنے والی اشیاء\" literally means things that do the collecting.",
+    "status": "open"
+  },
+  {
+    "context": "osm_beauty",
+    "source": "Beauty Shop",
+    "current": "بیوٹی شاپ",
+    "suggested": "بیوٹی پارلر",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "بیوٹی شاپ is heard as a cosmetics shop, which the comment rules out; بیوٹی پارلر is the everyday word for the salon.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_tax",
+    "source": "Tax Office",
+    "current": "ٹیکس مشاورت کا دفتر",
+    "suggested": "ٹیکس کا دفتر",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Says tax consultancy only, but the comment says it may be the government tax office; osm_tax_advisor already covers advisers.",
+    "status": "open"
+  },
+  {
+    "context": "osm_educational_institution",
+    "source": "Educational Institution",
+    "current": "تعلیمی ادارہ",
+    "suggested": "تعلیمی تنظیم کا دفتر",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "تعلیمی ادارہ is the everyday term for a school or college, which the comment rules out; it is an organisation's office.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_climbing_adventure",
+    "source": "Climbing Adventure",
+    "current": "چڑھائی کی مہم جوئی",
+    "suggested": "رسیوں والا ایڈونچر پارک",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"The adventure of ascent\" doesn't name a place; it is a rope-walk adventure park.",
+    "status": "open"
+  },
+  {
+    "context": "osm_pitch_climbing",
+    "source": "Climbing Area",
+    "current": "چڑھائی کی جگہ",
+    "suggested": "کلائمبنگ ایریا",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "چڑھائی is an uphill slope, so a pedestrian hears \"a place where the ground climbs\"; it is for the sport.",
+    "status": "open"
+  },
+  {
+    "context": "osm_climbing",
+    "source": "Climbing Area",
+    "current": "چڑھائی کی جگہ",
+    "suggested": "کلائمبنگ ایریا",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "چڑھائی is an uphill slope, so a pedestrian hears \"a place where the ground climbs\"; it is for the sport.",
+    "status": "open"
+  },
+  {
+    "context": "osm_diving",
+    "source": "Diving",
+    "current": "غوطہ خوری",
+    "suggested": "پانی میں چھلانگ لگانے کی جگہ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "غوطہ خوری is underwater (scuba) diving; this is diving in from a board or tower.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_vacant",
+    "source": "Vacant Property",
+    "current": "خالی جائیداد",
+    "suggested": "خالی دکان",
+    "severity": "low",
+    "category": "tone",
+    "reason": "Says vacant property of any kind; it is an empty shop.",
+    "status": "open"
+  },
+  {
+    "context": "osm_energy",
+    "source": "Energy Company",
+    "current": "توانائی کمپنی",
+    "suggested": "سولر اور توانائی کے سامان کی دکان",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: the English says \"Energy Company\", heard as a utility, but the tag is a shop selling equipment such as solar panels.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_fabric",
+    "source": "Fabric Shop",
+    "current": "تھان کپڑے کی دکان",
+    "suggested": "ان سلے کپڑے کی دکان",
+    "severity": "low",
+    "category": "tone",
+    "reason": "\"تھان کپڑے\" is not an Urdu phrase; ان سلا کپڑا is the usual term and stays distinct from the clothing shop.",
+    "status": "open"
+  },
+  {
+    "context": "osm_bunker_silo",
+    "source": "Bunker Silo",
+    "current": "بنکر سائیلو",
+    "suggested": "چارے کا کھلا گودام",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Transliterated, and بنکر is heard as a military bunker, which the comment rules out; it is an open farm store for silage.",
+    "status": "open"
+  },
+  {
+    "context": "osm_rigger",
+    "source": "Rigger",
+    "current": "سازوسامان نصب کرنے والا",
+    "suggested": "بادبانی کشتیوں کی رسیاں لگانے والا",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Means \"equipment installer\"; it is a workshop for the ropes and rigging of sailing boats.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_apron",
+    "source": "Aircraft Apron",
+    "current": "ہوائی جہازوں کا صحن",
+    "suggested": "ہوائی جہازوں کی پارکنگ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Courtyard of aeroplanes\" is not a term anyone uses for where aircraft are parked.",
+    "status": "open"
+  },
+  {
+    "context": "osm_bed",
+    "source": "Bed Shop",
+    "current": "بستر کی دکان",
+    "suggested": "بیڈ اور گدوں کی دکان",
+    "severity": "low",
+    "category": "tone",
+    "reason": "بستر is mainly bedding; the shop sells beds and mattresses.",
+    "status": "open"
+  },
+  {
+    "context": "osm_model",
+    "source": "Model Shop",
+    "current": "ماڈل کی دکان",
+    "suggested": "اسکیل ماڈلز کی دکان",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "ماڈل alone doesn't say scale models and can be heard as a fashion model.",
+    "status": "open"
+  },
+  {
+    "context": "osm_forestry",
+    "source": "Forestry",
+    "current": "جنگلبانی",
+    "suggested": "جنگلات کا دفتر",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "جنگلبانی is the activity of forestry; the feature is an office.",
+    "status": "open"
+  },
+  {
+    "context": "osm_insulation",
+    "source": "Insulation",
+    "current": "موصلیت کار",
+    "suggested": "عمارتوں کی انسولیشن کرنے والا",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "موصلیت is conductivity (موصل is a conductor), so this says close to the opposite of insulation.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_free_flying",
+    "source": "Free Flight",
+    "current": "آزاد پرواز کا علاقہ",
+    "suggested": "پیرا گلائیڈنگ کی جگہ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Free flight area\" is a word-for-word copy that isn't understood; osm_pitch_free_flying already names the same thing clearly.",
+    "status": "open"
+  },
+  {
+    "context": "osm_airfield",
+    "source": "Airfield",
+    "current": "ہوائی میدان",
+    "suggested": "فوجی ہوائی اڈہ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "ہوائی میدان is a word-for-word copy, not the usual word, and it doesn't say that the airfield is military.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_ship",
+    "source": "Ship",
+    "current": "جہاز",
+    "suggested": "بحری جہاز",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "جہاز alone is commonly heard as an aeroplane in Urdu.",
+    "status": "open"
+  },
+  {
+    "context": "osm_wreck",
+    "source": "Wreck",
+    "current": "جہاز کا ملبہ",
+    "suggested": "بحری جہاز کا ملبہ",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "جہاز کا ملبہ is commonly heard as the wreckage of an aeroplane; this is a shipwreck.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_chemist",
+    "source": "Chemist Shop",
+    "current": "کیمسٹ کی دکان",
+    "suggested": "ذاتی نگہداشت کے سامان کی دکان",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "کیمسٹ is the everyday word for a medicine shop, which the comment rules out; this one sells toiletries and cleaning products.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_kissing_gate",
+    "source": "Kissing Gate",
+    "current": "کسنگ گیٹ",
+    "suggested": "ایک ایک کر کے گزرنے کا گیٹ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Transliterated, so it is either not understood or heard as something to do with kissing.",
+    "status": "open"
+  },
+  {
+    "context": "osm_shelter",
+    "source": "Shelter",
+    "current": "پناہ گاہ",
+    "suggested": "سائبان",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "پناہ گاہ is a refuge or homeless shelter, which the comment rules out; it is a roof against the weather.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_subway_entrance",
+    "source": "Subway Entrance",
+    "current": "سب وے کا داخلی راستہ",
+    "suggested": "سب وے اسٹیشن کا داخلی راستہ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "سب وے alone is also a pedestrian underpass; naming the station, as osm_subway does, avoids that.",
+    "status": "open"
+  },
+  {
+    "context": "osm_swing_gate",
+    "source": "Swing Gate",
+    "current": "جھولنے والا گیٹ",
+    "suggested": "ایک طرف گھومنے والا بیریئر",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Sounds like a gate that sways like a swing; it is a bar that turns sideways to let vehicles through.",
+    "status": "open"
+  },
+  {
+    "context": "osm_horse_stile",
+    "source": "Horse Stile",
+    "current": "گھوڑوں کے گزرنے کی سیڑھی",
+    "suggested": "گھوڑوں کے پار کرنے کی نیچی رکاوٹ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "سیڑھی is a ladder or stairs; it is a low barrier to step over.",
+    "status": "open"
+  },
+  {
+    "context": "osm_hampshire_gate",
+    "source": "Hampshire Gate",
+    "current": "ہیمپشائر گیٹ",
+    "suggested": "تاروں والا گیٹ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Transliterated name that tells an Urdu listener nothing; it is a gate made of wire fence.",
+    "status": "open"
+  },
+  {
+    "context": "osm_kent_carriage_gap",
+    "source": "Kent Carriage Gap",
+    "current": "کینٹ کیریج گیپ",
+    "suggested": "گاڑیاں روکنے والے کھمبوں کی قطار",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Transliterated name that an Urdu listener can't understand; it is a row of posts across the path.",
+    "status": "open"
+  },
+  {
+    "context": "osm_log",
+    "source": "Log",
+    "current": "درخت کا تنا",
+    "suggested": "راستے میں پڑا درخت کا تنا",
+    "severity": "low",
+    "category": "tone",
+    "reason": "\"Tree trunk\" alone is heard as a standing tree; this one lies across the path and blocks it.",
+    "status": "open"
+  },
+  {
+    "context": "osm_jersey_barrier",
+    "source": "Jersey Barrier",
+    "current": "جرسی بیریئر",
+    "suggested": "کنکریٹ کا بیریئر",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "جرسی is a sweater in Urdu, which the comment rules out, and the term isn't known.",
+    "status": "open"
+  },
+  {
+    "context": "osm_ridge",
+    "source": "Ridge",
+    "current": "پہاڑی کگار",
+    "suggested": "لمبی پہاڑی چوٹی",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "کگار is a brink or edge, so it sounds like a cliff edge; a ridge is a long narrow crest.",
+    "status": "open"
+  },
+  {
+    "context": "osm_training_area",
+    "source": "Training Area",
+    "current": "تربیتی علاقہ",
+    "suggested": "فوجی تربیتی علاقہ",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: like the English, it doesn't say military, so it sounds like a sports or education area.",
+    "status": "changed"
+  }
+]

@@ -1,0 +1,492 @@
+[
+  {
+    "context": "osm_access_point",
+    "source": "Access Point",
+    "current": "نقطه دسترسی",
+    "suggested": "تابلوی موقعیت اضطراری",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "The current text is the standard Persian term for a Wi-Fi access point, which the comment rules out; it is a numbered emergency location sign.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_pylon",
+    "source": "Pylon",
+    "current": "پایلون",
+    "suggested": "دکل برق",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "The loanword is used for bridge towers and roadside posts, not for a tower carrying power lines; the everyday word is 'power mast'.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_block",
+    "source": "Block",
+    "current": "بلوک",
+    "suggested": "بلوک بتنی",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Heard alone, the word means a block of flats, which the comment rules out; 'concrete block' names the obstacle.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_sun_protection",
+    "source": "Sun Protection Shop",
+    "current": "فروشگاه محصولات ضدآفتاب",
+    "suggested": "نصب سایبان و کرکره",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Says 'sunscreen products shop', which the comment rules out; the business makes and fits awnings and blinds.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_craft",
+    "source": "Craft Shop",
+    "current": "فروشگاه صنایع‌دستی",
+    "suggested": "فروشگاه لوازم هنری و کاردستی",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Means a shop selling finished handicrafts, which the comment rules out, and is the same name as osm_handicraft; this shop sells craft materials.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_handicraft",
+    "source": "Handicraft Shop",
+    "current": "فروشگاه صنایع دستی",
+    "suggested": "کارگاه صنایع دستی",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: the English says shop but the comment says a workshop where things are made by hand; the name is also shared with osm_craft.",
+    "status": "open"
+  },
+  {
+    "context": "osm_coffee",
+    "source": "Coffee Shop",
+    "current": "کافه",
+    "suggested": "قهوه‌فروشی",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Says 'cafe', the same as osm_cafe, but this shop sells coffee to take home.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_diving",
+    "source": "Diving",
+    "current": "غواصی",
+    "suggested": "شیرجه",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "The word means underwater or scuba diving; this is diving into water from a board or tower.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_rc_car",
+    "source": "Remote-Control Car",
+    "current": "ماشین کنترلی",
+    "suggested": "پیست ماشین کنترلی",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Names the toy car itself, which the comment rules out; it is the track.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_kitchen",
+    "source": "Kitchen Shop",
+    "current": "فروشگاه لوازم آشپزخانه",
+    "suggested": "فروشگاه کابینت آشپزخانه",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Means a shop for kitchen utensils; this one plans and sells fitted kitchens.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_beauty",
+    "source": "Beauty Shop",
+    "current": "فروشگاه زیبایی و آرایشی",
+    "suggested": "سالن زیبایی",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Says a shop selling beauty and cosmetic goods, which the comment rules out; it is a beauty salon.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_rigger",
+    "source": "Rigger",
+    "current": "ریگر (نصاب تجهیزات بالابری)",
+    "suggested": "نصاب طناب و بادبان قایق",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Says an installer of lifting equipment; this workshop makes and fits the rigging of sailing boats.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_food",
+    "source": "Food Outlet",
+    "current": "محل عرضه غذا",
+    "suggested": "فروشگاه مواد غذایی",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Sounds like a place that serves meals, but the comment says a food shop, not a restaurant.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_airfield",
+    "source": "Airfield",
+    "current": "فرودگاه کوچک",
+    "suggested": "فرودگاه نظامی",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Says 'small airport', the same as osm_aerodrome; this is a military airfield.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_chemist",
+    "source": "Chemist Shop",
+    "current": "داروخانه",
+    "suggested": "فروشگاه مواد شوینده و بهداشتی",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Says 'pharmacy', the same as osm_pharmacy, but this shop sells toiletries and cleaning products and no prescription medicines.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_horse_stile",
+    "source": "Horse Stile",
+    "current": "گذرگاه مخصوص اسب",
+    "suggested": "مانع کوتاه با امکان عبور اسب",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Says 'crossing for horses', which the comment rules out; it is a low barrier that must be stepped over.",
+    "status": "changed"
+  },
+  {
+    "context": "menu_manage_locale",
+    "source": "Locale",
+    "current": "تنظیمات محلی",
+    "suggested": "زبان و منطقه",
+    "severity": "medium",
+    "category": "terminology",
+    "reason": "'Local settings' is the computing term the comment asks to avoid and doesn't tell the user that language is here.",
+    "status": "open"
+  },
+  {
+    "context": "osm_covered_pavilion",
+    "source": "Covered Pavilion",
+    "current": "آلاچیق سرپوشیده",
+    "suggested": "سایبان",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Says 'covered gazebo'; the feature is any open-sided roof, such as a petrol station or market canopy.",
+    "status": "open"
+  },
+  {
+    "context": "osm_transit",
+    "source": "Transit Route",
+    "current": "مسیر حمل‌و‌نقل عمومی",
+    "suggested": "خط قطار شهری",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Public transport route' sounds like a service or bus route; it is the tram, light rail or metro track itself.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_turntable",
+    "source": "Turntable",
+    "current": "صفحه گردان",
+    "suggested": "صفحهٔ گردان لوکوموتیو",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Alone, the term also means a record turntable, which the comment rules out; it needs the word locomotive.",
+    "status": "open"
+  },
+  {
+    "context": "osm_roundhouse",
+    "source": "Roundhouse",
+    "current": "آشیانهٔ گردان لوکوموتیو",
+    "suggested": "آشیانهٔ مدور لوکوموتیو",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Says a revolving locomotive shed; the building is round and doesn't turn.",
+    "status": "open"
+  },
+  {
+    "context": "osm_signal",
+    "source": "Signal",
+    "current": "سیگنال",
+    "suggested": "سیگنال راه‌آهن",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Alone, the word is heard as a phone or radio signal; it is a railway signal.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_terminal",
+    "source": "Terminal",
+    "current": "پایانه",
+    "suggested": "پایانهٔ فرودگاه",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Alone, the word usually means a bus terminal; this is an airport terminal building.",
+    "status": "open"
+  },
+  {
+    "context": "osm_surveillance",
+    "source": "Surveillance",
+    "current": "سیستم نظارتی",
+    "suggested": "دوربین مداربسته",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Monitoring system' is vague; the feature is a CCTV camera.",
+    "status": "open"
+  },
+  {
+    "context": "osm_waste_disposal",
+    "source": "Waste Disposal",
+    "current": "محل دفع زباله",
+    "suggested": "مخزن زباله",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Sounds like a landfill or disposal site; it is a place with large bins for household rubbish.",
+    "status": "open"
+  },
+  {
+    "context": "osm_fireplace",
+    "source": "Fireplace",
+    "current": "شومینه",
+    "suggested": "فروشگاه شومینه",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: the English, like the translation, names a fireplace, but the feature is a shop that sells them.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_watchmaker",
+    "source": "Watchmaker Shop",
+    "current": "ساعت‌فروشی و تعمیرات",
+    "suggested": "تعمیرات ساعت",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Leads with 'watch seller', but this is a workshop that makes and repairs watches.",
+    "status": "open"
+  },
+  {
+    "context": "osm_chalet",
+    "source": "Chalet",
+    "current": "کلبهٔ کوهستانی",
+    "suggested": "ویلای اجاره‌ای",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Says 'mountain hut', easily confused with osm_alpine_hut; it is a holiday cottage to rent, anywhere.",
+    "status": "open"
+  },
+  {
+    "context": "osm_repair",
+    "source": "Repair Shop",
+    "current": "تعمیرگاه",
+    "suggested": "تعمیر لوازم خانگی و الکترونیکی",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Alone, the word is heard as a car repair garage; this shop repairs electronics and household items.",
+    "status": "open"
+  },
+  {
+    "context": "osm_houseware",
+    "source": "Houseware Shop",
+    "current": "فروشگاه لوازم خانه",
+    "suggested": "فروشگاه ظروف و وسایل خانه",
+    "severity": "medium",
+    "category": "terminology",
+    "reason": "Almost identical by ear to osm_appliance; this shop sells household goods and utensils, not appliances.",
+    "status": "open"
+  },
+  {
+    "context": "osm_jeweller",
+    "source": "Jewellery Shop",
+    "current": "جواهرفروشی",
+    "suggested": "جواهرسازی",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: the English says shop but the comment says a workshop that makes and repairs jewellery; the current text means a jewellery seller.",
+    "status": "open"
+  },
+  {
+    "context": "osm_games",
+    "source": "Games Shop",
+    "current": "فروشگاه بازی",
+    "suggested": "فروشگاه بازی‌های رومیزی",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Game shop' is usually heard as video games, which are osm_video_games; this one sells board and card games.",
+    "status": "open"
+  },
+  {
+    "context": "osm_energy",
+    "source": "Energy Company",
+    "current": "شرکت انرژی",
+    "suggested": "فروشگاه تجهیزات انرژی",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: the English says company, but the feature is a shop that sells energy equipment such as solar panels.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_bunker_silo",
+    "source": "Bunker Silo",
+    "current": "سیلوی انباری",
+    "suggested": "سیلوی زمینی علوفه",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Storage silo' doesn't separate it from a tower silo; it is a ground-level silage store.",
+    "status": "open"
+  },
+  {
+    "context": "osm_works",
+    "source": "Industrial Works",
+    "current": "کارگاه صنعتی",
+    "suggested": "کارخانه",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Says 'industrial workshop'; the comment says a factory.",
+    "status": "open"
+  },
+  {
+    "context": "osm_water_works",
+    "source": "Water Works",
+    "current": "تأسیسات آب",
+    "suggested": "تصفیه‌خانهٔ آب",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Water installations' is vague; it is a drinking water treatment plant, matching the word used for the wastewater plant.",
+    "status": "open"
+  },
+  {
+    "context": "osm_attraction",
+    "source": "Attraction",
+    "current": "جاذبه",
+    "suggested": "جاذبهٔ گردشگری",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Alone, the word means attraction or gravity; it needs 'tourist' to be understood.",
+    "status": "open"
+  },
+  {
+    "context": "osm_food_court",
+    "source": "Food Court",
+    "current": "سالن غذاخوری",
+    "suggested": "فودکورت",
+    "severity": "medium",
+    "category": "terminology",
+    "reason": "Says dining hall or canteen; the everyday word in Iranian shopping centres is the loanword.",
+    "status": "open"
+  },
+  {
+    "context": "osm_swing_gate",
+    "source": "Swing Gate",
+    "current": "درب لولایی",
+    "suggested": "راه‌بند چرخان",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Says 'hinged door'; it is a bar across the road that turns sideways to let vehicles through.",
+    "status": "open"
+  },
+  {
+    "context": "osm_training_area",
+    "source": "Training Area",
+    "current": "منطقهٔ تمرین",
+    "suggested": "منطقهٔ تمرین نظامی",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Sounds like a sports practice area; it is a military training area.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_dyke",
+    "source": "Dyke",
+    "current": "سد خاکی (دایک)",
+    "suggested": "سیل‌بند",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Says 'earth dam', a barrier across a river; a dyke is a long bank that holds back water.",
+    "status": "open"
+  },
+  {
+    "context": "osm_shed",
+    "source": "Shed",
+    "current": "آلونک",
+    "suggested": "انباری",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "The current word means a shack that poor people live in; a storage outbuilding has its own everyday word.",
+    "status": "open"
+  },
+  {
+    "context": "osm_biergarten",
+    "source": "Beer Garden",
+    "current": "باغ آبجو",
+    "suggested": "آبجوخوری روباز",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "Word-for-word copy that sounds like an orchard of beer.",
+    "status": "open"
+  },
+  {
+    "context": "osm_motel",
+    "source": "Motel",
+    "current": "موتل (مسافرخانه کنار جاده)",
+    "suggested": "متل",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "Unusual spelling plus a bracketed explanation that is read aloud; the usual word is enough.",
+    "status": "open"
+  },
+  {
+    "context": "osm_carpet_layer",
+    "source": "Carpet Layer",
+    "current": "نصاب فرش",
+    "suggested": "نصاب موکت",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "The word used is for rugs, which are not fitted; fitted carpet has its own everyday word.",
+    "status": "open"
+  },
+  {
+    "context": "osm_climbing_adventure",
+    "source": "Climbing Adventure",
+    "current": "مجموعهٔ صعود ماجراجویانه",
+    "suggested": "پارک ماجراجویی",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "Literal 'adventurous ascent complex' is not something a speaker would say; it is an adventure park.",
+    "status": "open"
+  },
+  {
+    "context": "osm_outdoor",
+    "source": "Outdoor Shop",
+    "current": "فروشگاه تجهیزات فضای باز",
+    "suggested": "فروشگاه لوازم کوهنوردی و کمپینگ",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "Literal 'open space equipment' is unclear; the everyday name is mountaineering and camping gear.",
+    "status": "open"
+  },
+  {
+    "context": "osm_theme_park",
+    "source": "Theme Park",
+    "current": "پارک موضوعی",
+    "suggested": "شهربازی",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "Word-for-word copy of 'theme park'; the everyday word is the one for an amusement park.",
+    "status": "open"
+  },
+  {
+    "context": "osm_viewpoint",
+    "source": "Viewpoint",
+    "current": "منظره‌گاه",
+    "suggested": "چشم‌انداز",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "The current word is a coinage that speakers don't use.",
+    "status": "open"
+  }
+]

@@ -1,0 +1,332 @@
+[
+  {
+    "context": "osm_diving",
+    "source": "Diving",
+    "current": "Tauchplatz",
+    "suggested": "Wasserspringen",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Tauchplatz» is a place for scuba diving; the tag is diving from a board or tower.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_access_point",
+    "source": "Access Point",
+    "current": "Zugangspunkt",
+    "suggested": "Rettungspunkt",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Zugangspunkt» is an entry or Wi-Fi access point; these numbered emergency location signs are called Rettungspunkte.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_apartment",
+    "source": "Apartment",
+    "current": "Wohnung",
+    "suggested": "Ferienwohnung",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Wohnung» is an ordinary home; this is a flat that holidaymakers rent.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_energy",
+    "source": "Energy Company",
+    "current": "Energieversorger",
+    "suggested": "Geschäft für Energietechnik",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Energieversorger» is an electricity or gas supply company, not a shop that sells solar panels and similar equipment.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_food",
+    "source": "Food Outlet",
+    "current": "Lebensmittelbetrieb",
+    "suggested": "Lebensmittelgeschäft",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Lebensmittelbetrieb» is a food-processing business, not a shop that sells food.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_fireplace",
+    "source": "Fireplace",
+    "current": "Kamin",
+    "suggested": "Kaminstudio",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Kamin» is a fireplace or chimney itself, not a shop that sells them.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_insulation",
+    "source": "Insulation",
+    "current": "Dämmung",
+    "suggested": "Fachbetrieb für Dämmung",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«Dämmung» is the insulation material or layer, which the comment rules out; this is a business.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_paddle_tennis",
+    "source": "Paddle Tennis",
+    "current": "Paddle-Tennis",
+    "suggested": "Padelplatz",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "The comment says these are padel courts, not paddle tennis; use the same name as osm_pitch_padel.",
+    "status": "open"
+  },
+  {
+    "context": "osm_climbing_adventure",
+    "source": "Climbing Adventure",
+    "current": "Kletteranlage",
+    "suggested": "Hochseilgarten",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Kletteranlage» is a climbing wall and is easily confused with osm_climbing; this is a rope-walk adventure park.",
+    "status": "open"
+  },
+  {
+    "context": "osm_clinic",
+    "source": "Clinic",
+    "current": "Klinik",
+    "suggested": "Ärztezentrum",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Klinik» is commonly heard as a hospital; this is a medical centre with no overnight stays.",
+    "status": "open"
+  },
+  {
+    "context": "osm_forestry",
+    "source": "Forestry",
+    "current": "Forstwirtschaft",
+    "suggested": "Forstamt",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Forstwirtschaft» is the forestry industry; this is a forestry office.",
+    "status": "open"
+  },
+  {
+    "context": "osm_training_area",
+    "source": "Training Area",
+    "current": "Übungsplatz",
+    "suggested": "Truppenübungsplatz",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Übungsplatz» alone can be a driving or dog training ground; nothing says it is military.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_airfield",
+    "source": "Airfield",
+    "current": "Flugplatz",
+    "suggested": "Militärflugplatz",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Same name as the civilian osm_aerodrome («Flugplatz»); this one is military.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_health_food",
+    "source": "Health Food",
+    "current": "Naturkostladen",
+    "suggested": "Reformhaus",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Naturkostladen» means the same as «Bioladen» (osm_organic); a shop for health food, vitamins and supplements is a Reformhaus.",
+    "status": "open"
+  },
+  {
+    "context": "osm_parking_entrance",
+    "source": "Parking Entrance",
+    "current": "Parkplatzeinfahrt",
+    "suggested": "Parkhauseinfahrt",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Parkplatz» is an open-air car park; this is the entrance to an underground or multi-storey one.",
+    "status": "open"
+  },
+  {
+    "context": "osm_platform",
+    "source": "Platform",
+    "current": "Bahnsteig",
+    "suggested": "Bahn- oder Bussteig",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Bahnsteig» is only for rail, but the tag also covers platforms where people wait for buses.",
+    "status": "open"
+  },
+  {
+    "context": "osm_station",
+    "source": "Station",
+    "current": "Station",
+    "suggested": "Bahnhof",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "The tag is railway=station; «Station» alone does not say what kind (it is also a hospital ward).",
+    "status": "open"
+  },
+  {
+    "context": "osm_transit",
+    "source": "Transit Route",
+    "current": "ÖPNV‑Route",
+    "suggested": "Stadtbahnstrecke",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«ÖPNV-Route» is a public transport service, including buses; this is the light rail track itself.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_castle",
+    "source": "Castle",
+    "current": "Burg",
+    "suggested": "Burg oder Schloss",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Burg» is only a fortified castle; the tag also covers palaces, which are «Schloss».",
+    "status": "open"
+  },
+  {
+    "context": "osm_observatory",
+    "source": "Observatory",
+    "current": "Sternwarte",
+    "suggested": "Observatorium",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Sternwarte» is only for stars; the tag also covers weather observatories.",
+    "status": "open"
+  },
+  {
+    "context": "osm_chalet",
+    "source": "Chalet",
+    "current": "Chalet",
+    "suggested": "Ferienhaus",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Chalet» in German is an Alpine-style wooden house; the tag is any rented holiday cottage.",
+    "status": "open"
+  },
+  {
+    "context": "osm_college",
+    "source": "College",
+    "current": "Hochschule",
+    "suggested": "Fachschule",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Hochschule» is degree-level higher education and includes universities, which the comment rules out.",
+    "status": "open"
+  },
+  {
+    "context": "osm_surveillance",
+    "source": "Surveillance",
+    "current": "Überwachung",
+    "suggested": "Überwachungskamera",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Überwachung» is the activity of surveillance; the feature is a camera.",
+    "status": "open"
+  },
+  {
+    "context": "osm_wayside_shrine",
+    "source": "Wayside Shrine",
+    "current": "Wegkapelle",
+    "suggested": "Bildstock",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Wegkapelle» is a small chapel building; a wayside shrine is usually a Bildstock.",
+    "status": "open"
+  },
+  {
+    "context": "osm_covered_pavilion",
+    "source": "Covered Pavilion",
+    "current": "Überdachter Pavillon",
+    "suggested": "Überdachung",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "The tag is any roof on posts, such as a petrol station canopy; «Pavillon» suggests a garden or exhibition pavilion.",
+    "status": "open"
+  },
+  {
+    "context": "osm_navigationaid",
+    "source": "Navigation Aid",
+    "current": "Navigationshilfe",
+    "suggested": "Flugnavigationsanlage",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Heard alone in a navigation app, «Navigationshilfe» sounds like help for the user; it guides aircraft.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_swing_gate",
+    "source": "Swing Gate",
+    "current": "Schwenktor",
+    "suggested": "Drehschranke",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Schwenktor» is a gate; this is a bar that turns sideways.",
+    "status": "open"
+  },
+  {
+    "context": "osm_sally_port",
+    "source": "Sally Port",
+    "current": "Ausfallpforte",
+    "suggested": "Sicherheitsschleuse",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Ausfallpforte» is an obscure term for medieval fortresses only; the comment describes a controlled entrance with two sets of doors, also at prisons.",
+    "status": "open"
+  },
+  {
+    "context": "osm_hampshire_gate",
+    "source": "Hampshire Gate",
+    "current": "Hampshire-Gatter",
+    "suggested": "Drahtgatter",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Hampshire-Gatter» means nothing to a German listener; it is a section of wire fence used as a gate.",
+    "status": "open"
+  },
+  {
+    "context": "osm_kent_carriage_gap",
+    "source": "Kent Carriage Gap",
+    "current": "Kent-Durchlass",
+    "suggested": "Kutschendurchlass",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Kent-Durchlass» means nothing to a German listener and does not say that it is a gap for carriages.",
+    "status": "open"
+  },
+  {
+    "context": "osm_folly",
+    "source": "Folly",
+    "current": "Folly",
+    "suggested": "Zierbau",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«Folly» is not known in German; it is a building put up only for decoration.",
+    "status": "open"
+  },
+  {
+    "context": "osm_beach_resort",
+    "source": "Beach Resort",
+    "current": "Strandresort",
+    "suggested": "Strandbad",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: from memory, OpenStreetMap defines leisure=beach_resort as a managed bathing beach with facilities, not a holiday resort, so the comment looks wrong; check it first.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_charity",
+    "source": "Charity Shop",
+    "current": "Wohltätigkeitsladen",
+    "suggested": "Sozialkaufhaus",
+    "severity": "low",
+    "category": "tone",
+    "reason": "«Wohltätigkeitsladen» is a word-for-word copy of the English.",
+    "status": "open"
+  }
+]

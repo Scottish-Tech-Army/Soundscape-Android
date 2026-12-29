@@ -1,0 +1,512 @@
+[
+  {
+    "context": "osm_access_point",
+    "source": "Access Point",
+    "current": "出入口",
+    "suggested": "救援定位牌",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "The current text means an entrance/exit; this is a numbered sign for telling emergency services where you are.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_signal",
+    "source": "Signal",
+    "current": "信号灯",
+    "suggested": "铁路信号机",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Heard as traffic lights, which a blind pedestrian would act on; this is a railway signal.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_terminal",
+    "source": "Terminal",
+    "current": "客运站",
+    "suggested": "航站楼",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "The current text means a coach or passenger transport station; this is an airport terminal building.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_sun_protection",
+    "source": "Sun Protection Shop",
+    "current": "防晒用品店",
+    "suggested": "遮阳篷店",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "The current text is a shop for sun cream and similar, which the comment rules out; this business makes awnings and blinds.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_craft",
+    "source": "Craft Shop",
+    "current": "手工艺品店",
+    "suggested": "手工材料店",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "The current text is a shop selling finished handmade things, which the comment rules out; it sells craft materials.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_coffee",
+    "source": "Coffee Shop",
+    "current": "咖啡店",
+    "suggested": "咖啡豆店",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "The current text is the everyday word for a place to drink coffee; this shop sells beans or ground coffee to take home.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_diving",
+    "source": "Diving",
+    "current": "潜水场",
+    "suggested": "跳水池",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "The current text means underwater (scuba) diving; this is diving into water from a board or tower.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_climbing_adventure",
+    "source": "Climbing Adventure",
+    "current": "攀岩探险",
+    "suggested": "高空绳索乐园",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "The current text means rock-climbing adventure; this is an adventure park with rope walks and wires.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_games",
+    "source": "Games Shop",
+    "current": "游戏店",
+    "suggested": "桌游店",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "The current text is normally understood as video games; this shop sells board and card games.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_art",
+    "source": "Art Shop",
+    "current": "美术用品店",
+    "suggested": "艺术品店",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "The current text is a shop for art supplies; this shop sells works of art.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_insulation",
+    "source": "Insulation",
+    "current": "隔热材料",
+    "suggested": "隔热工程公司",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "The current text names insulation material, which the comment rules out; this is a business that insulates buildings.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_airfield",
+    "source": "Airfield",
+    "current": "飞机场",
+    "suggested": "军用机场",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "The current text is an everyday word for a civilian airport; this is a military airfield.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_covered_pavilion",
+    "source": "Covered Pavilion",
+    "current": "有顶凉亭",
+    "suggested": "顶棚",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "The current text suggests a garden pavilion; this is any roof on posts, such as a canopy over a market or petrol station.",
+    "status": "open"
+  },
+  {
+    "context": "osm_transit",
+    "source": "Transit Route",
+    "current": "公共交通线路",
+    "suggested": "轨道交通线路",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "The current text covers bus routes too and is mostly heard that way; this is a tram, light rail or underground line.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_busway",
+    "source": "Busway",
+    "current": "公交专用道",
+    "suggested": "公交专用路",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "The current text is the standard term for a bus lane on an ordinary road, which the comment rules out.",
+    "status": "open"
+  },
+  {
+    "context": "osm_playground",
+    "source": "Playground",
+    "current": "游乐场",
+    "suggested": "儿童游乐场",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "The current text alone often means an amusement park with rides; this is a children's play area.",
+    "status": "open"
+  },
+  {
+    "context": "osm_information_point",
+    "source": "Information Point",
+    "current": "信息点",
+    "suggested": "问讯处",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "This is a staffed or dedicated information desk, but it has the same vague name as osm_information.",
+    "status": "open"
+  },
+  {
+    "context": "osm_mast",
+    "source": "Mast",
+    "current": "天线杆",
+    "suggested": "高杆",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "The current text says aerial mast, but the comment says it may carry lights or other equipment.",
+    "status": "open"
+  },
+  {
+    "context": "osm_tomb",
+    "source": "Tomb",
+    "current": "墓",
+    "suggested": "陵墓",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "A single syllable with many homophones is hard to recognise when heard alone.",
+    "status": "open"
+  },
+  {
+    "context": "osm_kiln",
+    "source": "Kiln",
+    "current": "窑",
+    "suggested": "窑炉",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "A single syllable with many homophones is hard to recognise when heard alone.",
+    "status": "open"
+  },
+  {
+    "context": "osm_weir",
+    "source": "Weir",
+    "current": "堰",
+    "suggested": "拦河堰",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "A single uncommon syllable with many homophones is hard to recognise when heard alone.",
+    "status": "open"
+  },
+  {
+    "context": "osm_waste_disposal",
+    "source": "Waste Disposal",
+    "current": "废物处理站",
+    "suggested": "垃圾投放点",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "The current text suggests a waste treatment plant; this is a place with large bins for household rubbish.",
+    "status": "open"
+  },
+  {
+    "context": "osm_fireplace",
+    "source": "Fireplace",
+    "current": "壁炉",
+    "suggested": "壁炉店",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "The current text names a fireplace itself; this is a shop that sells fireplaces and stoves.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_watchmaker",
+    "source": "Watchmaker Shop",
+    "current": "钟表店",
+    "suggested": "钟表维修店",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "This is a workshop that makes and repairs watches, but it has the same name as the watch shop (osm_watches).",
+    "status": "open"
+  },
+  {
+    "context": "osm_handicraft",
+    "source": "Handicraft Shop",
+    "current": "手工艺品店",
+    "suggested": "手工艺工坊",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "The current text is a shop selling craft goods; this is a workshop where things are made by hand.",
+    "status": "open"
+  },
+  {
+    "context": "osm_beverages",
+    "source": "Beverages Shop",
+    "current": "饮品店",
+    "suggested": "饮料店",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "The current text is commonly heard as a bubble tea or freshly made drinks outlet; this store sells bottled drinks.",
+    "status": "open"
+  },
+  {
+    "context": "osm_pasta",
+    "source": "Pasta Shop",
+    "current": "意面店",
+    "suggested": "意面食材店",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "The current text is commonly heard as a pasta restaurant; this is a food shop that sells pasta.",
+    "status": "open"
+  },
+  {
+    "context": "osm_apartment",
+    "source": "Apartment",
+    "current": "公寓",
+    "suggested": "度假公寓",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "This is a holiday rental flat, but it has the same name as a residential block of flats (osm_apartments).",
+    "status": "open"
+  },
+  {
+    "context": "osm_toboggan",
+    "source": "Toboggan",
+    "current": "平底雪橇",
+    "suggested": "雪橇滑道",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "The current text names the sled; this is a slope or track for sledging.",
+    "status": "open"
+  },
+  {
+    "context": "osm_bobsleigh",
+    "source": "Bobsleigh",
+    "current": "有舵雪橇",
+    "suggested": "雪车赛道",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "The current text names the sled or the sport; this is a bobsleigh track.",
+    "status": "open"
+  },
+  {
+    "context": "osm_hockey",
+    "source": "Hockey",
+    "current": "曲棍球",
+    "suggested": "曲棍球或冰球",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "The current text means only field hockey; the data doesn't say whether it is field or ice hockey.",
+    "status": "open"
+  },
+  {
+    "context": "osm_free_flying",
+    "source": "Free Flight",
+    "current": "自由飞行区",
+    "suggested": "滑翔伞场地",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Free flight area\" is not understandable by ear; use the same words as osm_pitch_free_flying, which is the same kind of place.",
+    "status": "open"
+  },
+  {
+    "context": "osm_upholsterer",
+    "source": "Upholsterer",
+    "current": "家具装饰师",
+    "suggested": "沙发翻新店",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "The current text means a furniture decorator; an upholsterer re-covers sofas and chairs.",
+    "status": "open"
+  },
+  {
+    "context": "osm_energy",
+    "source": "Energy Company",
+    "current": "能源公司",
+    "suggested": "能源设备店",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: the English says company, but the comment describes a shop selling equipment such as solar panels.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_ev_charging",
+    "source": "EV Charging",
+    "current": "电动车充电站",
+    "suggested": "电动汽车充电站",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "In mainland China the current word for electric vehicle is mostly heard as an electric bike or scooter; this is for cars.",
+    "status": "open"
+  },
+  {
+    "context": "osm_gambling",
+    "source": "Gambling Venue",
+    "current": "赌场",
+    "suggested": "博彩场所",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Same name as Casino, and the comment says this isn't a casino.",
+    "status": "open"
+  },
+  {
+    "context": "osm_forestry",
+    "source": "Forestry",
+    "current": "林业",
+    "suggested": "林业办公室",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "The current text names the forestry industry; this is a forestry office.",
+    "status": "open"
+  },
+  {
+    "context": "osm_memorial",
+    "source": "Memorial",
+    "current": "纪念地",
+    "suggested": "纪念物",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "The current text means a commemorative site; this is a structure, often a small one such as a plaque or statue.",
+    "status": "open"
+  },
+  {
+    "context": "osm_studio",
+    "source": "Studio",
+    "current": "工作室",
+    "suggested": "演播室",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "The current text is heard as an artist's or design workspace; this is a radio, television or recording studio.",
+    "status": "open"
+  },
+  {
+    "context": "osm_sally_port",
+    "source": "Sally Port",
+    "current": "出击门",
+    "suggested": "双重安全门",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "A literal copy of the English that listeners won't recognise; this is a secure controlled entrance with two sets of doors.",
+    "status": "open"
+  },
+  {
+    "context": "osm_swing_gate",
+    "source": "Swing Gate",
+    "current": "摆动门",
+    "suggested": "平开式栏杆",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "The current text suggests a swinging door; this is a bar that turns sideways to let vehicles through.",
+    "status": "open"
+  },
+  {
+    "context": "osm_horse_stile",
+    "source": "Horse Stile",
+    "current": "马匹通道",
+    "suggested": "可跨越矮栏",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "The current text says a passage for horses and hides that there is a low barrier to step over.",
+    "status": "open"
+  },
+  {
+    "context": "osm_hampshire_gate",
+    "source": "Hampshire Gate",
+    "current": "汉普郡门",
+    "suggested": "铁丝网门",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "A literal copy of the English place name that means nothing in Chinese; this is a gate made of wire fence.",
+    "status": "open"
+  },
+  {
+    "context": "osm_training_area",
+    "source": "Training Area",
+    "current": "训练场",
+    "suggested": "军事训练场",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "The current text is heard as a sports training ground; this is a military training area.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_range",
+    "source": "Firing Range",
+    "current": "射击场",
+    "suggested": "军事靶场",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Same name as a sport shooting range; this is a military firing range that a listener needs to tell apart.",
+    "status": "open"
+  },
+  {
+    "context": "osm_pavillion",
+    "source": "Pavilion",
+    "current": "体育馆",
+    "suggested": "运动场更衣楼",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "The current text means an indoor sports arena; this is a changing-room building beside a sports ground (rarely heard).",
+    "status": "open"
+  },
+  {
+    "context": "osm_cycle_barrier",
+    "source": "Cycle Barrier",
+    "current": "自行车限行桩",
+    "suggested": "自行车限行栏杆",
+    "severity": "low",
+    "category": "tone",
+    "reason": "The current text says a post, like a bollard; this is a small railing-type barrier.",
+    "status": "open"
+  },
+  {
+    "context": "osm_10pin",
+    "source": "Tenpin Bowling",
+    "current": "十瓶保龄球",
+    "suggested": "保龄球馆",
+    "severity": "low",
+    "category": "tone",
+    "reason": "Word-for-word from the English; the everyday name for a bowling alley doesn't mention ten pins.",
+    "status": "open"
+  },
+  {
+    "context": "osm_vacant",
+    "source": "Vacant Property",
+    "current": "空置场所",
+    "suggested": "空置店铺",
+    "severity": "low",
+    "category": "tone",
+    "reason": "The current text is a vague, unnatural phrase; this is an empty, closed shop.",
+    "status": "open"
+  },
+  {
+    "context": "osm_kissing_gate",
+    "source": "Kissing Gate",
+    "current": "单通门",
+    "suggested": "单人通行门",
+    "severity": "low",
+    "category": "tone",
+    "reason": "The current text is a coined abbreviation that is hard to understand by ear.",
+    "status": "open"
+  },
+  {
+    "context": "osm_shelter",
+    "source": "Shelter",
+    "current": "遮蔽处",
+    "suggested": "避雨亭",
+    "severity": "low",
+    "category": "tone",
+    "reason": "The current text is unnatural and abstract; this is a small roofed structure such as a bus shelter.",
+    "status": "open"
+  }
+]

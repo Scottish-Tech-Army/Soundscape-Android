@@ -1,0 +1,492 @@
+[
+  {
+    "context": "osm_fireplace",
+    "source": "Fireplace",
+    "current": "Камина",
+    "suggested": "Магазин за камини",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "'Камина' is a fireplace itself, not a shop that sells fireplaces and stoves.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_coffee",
+    "source": "Coffee Shop",
+    "current": "Кафене",
+    "suggested": "Магазин за кафе",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "'Кафене' is a place to drink coffee (osm_cafe); this is a shop selling coffee to take home.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_diving",
+    "source": "Diving",
+    "current": "Гмуркане",
+    "suggested": "Скокове във вода",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "'Гмуркане' is underwater diving, which is osm_scuba_diving; this is diving from a board or tower.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_rc_car",
+    "source": "Remote-Control Car",
+    "current": "Радиоуправляем автомобил",
+    "suggested": "Писта за радиоуправляеми коли",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Names the car itself, while the comment says it is the track.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_access_point",
+    "source": "Access Point",
+    "current": "Точка за достъп",
+    "suggested": "Табела за спешни случаи",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "'Точка за достъп' is the standard term for a Wi-Fi access point; this is a sign giving a location to quote to emergency services.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_cabin",
+    "source": "Cabin",
+    "current": "Хижа",
+    "suggested": "Дървена къщичка",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "'Хижа' is a mountain lodge where hikers stay; this is a small wooden house.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_craft",
+    "source": "Craft Shop",
+    "current": "Магазин за занаяти",
+    "suggested": "Магазин за творчески материали",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Sounds like a shop for handmade craft goods, which the comment rules out; it sells arts and crafts materials.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_sun_protection",
+    "source": "Sun Protection Shop",
+    "current": "Магазин за слънцезащита",
+    "suggested": "Фирма за сенници и щори",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "'Слънцезащита' in a shop name suggests sun cream, which the comment rules out; this business makes and fits awnings and blinds.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_training_area",
+    "source": "Training Area",
+    "current": "Тренировъчна зона",
+    "suggested": "Военен полигон",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "'Тренировъчна зона' sounds like a place for sports training; this is a military training area.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_educational_institution",
+    "source": "Educational Institution",
+    "current": "Учебно заведение",
+    "suggested": "Образователна организация",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "'Учебно заведение' means a school or college, which the comment rules out; this is an organisation's office.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_multi",
+    "source": "Multi-use",
+    "current": "Многофункционален",
+    "suggested": "Съоръжение за различни спортове",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "A bare masculine adjective ('multifunctional') with no noun, not understandable when heard alone.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_kissing_gate",
+    "source": "Kissing Gate",
+    "current": "Порта тип „целувка“",
+    "suggested": "Пешеходна порта",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Literal 'gate of the kiss type', which means nothing in Bulgarian; the comment says it has nothing to do with kissing.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_kent_carriage_gap",
+    "source": "Kent Carriage Gap",
+    "current": "Кентски процеп за карета",
+    "suggested": "Проход за каруци",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Word-for-word 'Kentish slit for a carriage' is not understandable; it is a gap between posts that lets carriages through.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_hampshire_gate",
+    "source": "Hampshire Gate",
+    "current": "Хампширска порта",
+    "suggested": "Телена порта",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "A calque of an English regional name that tells a Bulgarian listener nothing; it is an opening section of wire fence.",
+    "status": "open"
+  },
+  {
+    "context": "osm_covered_pavilion",
+    "source": "Covered Pavilion",
+    "current": "Покрит павилион",
+    "suggested": "Навес",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Павилион' is a kiosk or stall in Bulgarian (osm_kiosk); a roof on posts is 'навес'.",
+    "status": "open"
+  },
+  {
+    "context": "osm_handicraft",
+    "source": "Handicraft Shop",
+    "current": "Магазин за занаятчийски изделия",
+    "suggested": "Занаятчийска работилница",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Says a shop for craft goods, but this is a workshop where things are made by hand.",
+    "status": "open"
+  },
+  {
+    "context": "osm_watchmaker",
+    "source": "Watchmaker Shop",
+    "current": "Часовникарски магазин",
+    "suggested": "Часовникарско ателие",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Sounds the same as a shop that sells watches (osm_watches); this is a workshop that makes and repairs them.",
+    "status": "open"
+  },
+  {
+    "context": "osm_jeweller",
+    "source": "Jewellery Shop",
+    "current": "Бижутерия",
+    "suggested": "Бижутерско ателие",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Бижутерия' is a jewellery shop, the same as osm_jewelry; this is a workshop that makes and repairs jewellery.",
+    "status": "open"
+  },
+  {
+    "context": "osm_crane",
+    "source": "Crane",
+    "current": "Кран",
+    "suggested": "Подемен кран",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Кран' heard alone can equally be a water tap; adding 'подемен' makes it the lifting machine.",
+    "status": "open"
+  },
+  {
+    "context": "osm_signal",
+    "source": "Signal",
+    "current": "Сигнал",
+    "suggested": "Железопътен сигнал",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Сигнал' alone can be any sound or alert; nothing says it is a railway signal.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_milestone",
+    "source": "Milestone",
+    "current": "Пътен камък",
+    "suggested": "Километричен камък",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Пътен камък' is just a 'road stone'; the established name for a distance stone is 'километричен камък'.",
+    "status": "open"
+  },
+  {
+    "context": "osm_fire_flapper",
+    "source": "Fire Flapper",
+    "current": "Уред за гасене на пожари",
+    "suggested": "Тупалка за гасене на пожари",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Device for putting out fires' would be heard as a fire extinguisher (osm_fire_extinguisher); this is a beater.",
+    "status": "open"
+  },
+  {
+    "context": "osm_bollard",
+    "source": "Bollard",
+    "current": "Болард",
+    "suggested": "Антипаркинг колче",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Болард' is a technical and nautical loanword many listeners won't know; people call these posts 'антипаркинг колчета'.",
+    "status": "open"
+  },
+  {
+    "context": "osm_transit",
+    "source": "Transit Route",
+    "current": "Транспортна линия",
+    "suggested": "Релсова линия",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Transport line' sounds like a bus or transit service; the comment says it is the tram, light rail or metro track.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_confectionery",
+    "source": "Confectionery Shop",
+    "current": "Магазин за сладкарски изделия",
+    "suggested": "Магазин за захарни изделия",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Сладкарски изделия' are cakes and pastries (osm_pastry); this shop sells sweets and chocolate.",
+    "status": "open"
+  },
+  {
+    "context": "osm_chalet",
+    "source": "Chalet",
+    "current": "Шале",
+    "suggested": "Ваканционна къща",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Шале' suggests an Alpine-style house; this is any self-catering holiday cottage for rent.",
+    "status": "open"
+  },
+  {
+    "context": "osm_model",
+    "source": "Model Shop",
+    "current": "Магазин за модели",
+    "suggested": "Магазин за моделизъм",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Магазин за модели' doesn't say what kind of models; 'моделизъм' is the hobby of scale models and kits.",
+    "status": "open"
+  },
+  {
+    "context": "osm_rigger",
+    "source": "Rigger",
+    "current": "Такелажник",
+    "suggested": "Майстор на корабен такелаж",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Такелажник' is commonly someone who moves heavy loads; this workshop makes sailing-boat rigging.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_sailmaker",
+    "source": "Sailmaker",
+    "current": "Майстор на платна",
+    "suggested": "Майстор на корабни платна",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Платна' alone also means cloth or canvases, so sails are not understood.",
+    "status": "open"
+  },
+  {
+    "context": "osm_orienteering",
+    "source": "Orienteering",
+    "current": "Ориентиране",
+    "suggested": "Спортно ориентиране",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Ориентиране' alone means finding your bearings, which is confusing in a navigation app; the sport is 'спортно ориентиране'.",
+    "status": "open"
+  },
+  {
+    "context": "osm_climbing_adventure",
+    "source": "Climbing Adventure",
+    "current": "Приключенско катерене",
+    "suggested": "Въжен парк",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Literal 'adventurous climbing'; a park with rope walks between trees is called 'въжен парк'.",
+    "status": "open"
+  },
+  {
+    "context": "osm_bunker_silo",
+    "source": "Bunker Silo",
+    "current": "Силозен бункер",
+    "suggested": "Силажна яма",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Suggests a hopper or tower silo; the farm term for a drive-in silage store is 'силажна яма'.",
+    "status": "open"
+  },
+  {
+    "context": "osm_range",
+    "source": "Firing Range",
+    "current": "Стрелбище",
+    "suggested": "Военно стрелбище",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Same name as the sport shooting range (osm_shooting, osm_pitch_shooting); this one is military.",
+    "status": "open"
+  },
+  {
+    "context": "osm_airfield",
+    "source": "Airfield",
+    "current": "Летателно поле",
+    "suggested": "Военно летище",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Летателно поле' sounds like a small civil flying field; this is a military airfield.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_swing_gate",
+    "source": "Swing Gate",
+    "current": "Порта на панти",
+    "suggested": "Въртяща се бариера",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Gate on hinges' describes an ordinary gate; this is a bar that turns sideways to let vehicles through.",
+    "status": "open"
+  },
+  {
+    "context": "osm_horse_stile",
+    "source": "Horse Stile",
+    "current": "Прелаз за коне",
+    "suggested": "Ниска преграда за коне",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Прелаз за коне' sounds like a horse crossing, which the comment rules out; it is a low barrier to step over.",
+    "status": "open"
+  },
+  {
+    "context": "osm_jersey_barrier",
+    "source": "Jersey Barrier",
+    "current": "Джърси бариера",
+    "suggested": "Пътна разделителна преграда",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "A half-translated name that says only 'Jersey barrier'; it doesn't tell a listener that it is a heavy traffic barrier.",
+    "status": "open"
+  },
+  {
+    "context": "osm_sally_port",
+    "source": "Sally Port",
+    "current": "Потерна",
+    "suggested": "Охраняем вход",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Потерна' is a fortification term few people know, and it doesn't fit a prison entrance.",
+    "status": "open"
+  },
+  {
+    "context": "osm_studio",
+    "source": "Studio",
+    "current": "Студио",
+    "suggested": "Звукозаписно или телевизионно студио",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Студио' alone is also the everyday word for a one-room flat, which the comment rules out.",
+    "status": "open"
+  },
+  {
+    "context": "osm_energy",
+    "source": "Energy Company",
+    "current": "Енергийна компания",
+    "suggested": "Магазин за енергийно оборудване",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: the English name says a company, so this sounds like the electricity supplier, but the comment describes a shop selling equipment such as solar panels.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_construction",
+    "source": "Construction",
+    "current": "Строителство",
+    "suggested": "Строеж",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "Names the activity; the everyday word for a building site is 'строеж'.",
+    "status": "open"
+  },
+  {
+    "context": "osm_turnstile",
+    "source": "Turnstile",
+    "current": "Въртяща се преграда",
+    "suggested": "Турникет",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "A description instead of the everyday word 'турникет', which osm_full_height_turnstile already uses.",
+    "status": "open"
+  },
+  {
+    "context": "osm_assembly_point",
+    "source": "Assembly Point",
+    "current": "Място за събиране",
+    "suggested": "Сборен пункт",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "The usual term on emergency signs and plans is 'сборен пункт'; the current text could be a place for collecting things.",
+    "status": "open"
+  },
+  {
+    "context": "osm_retail",
+    "source": "Retail Shop",
+    "current": "Магазин на дребно",
+    "suggested": "Сграда с магазини",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "'Магазин на дребно' is an unnatural calque, and this is a building that contains shops.",
+    "status": "open"
+  },
+  {
+    "context": "osm_vacant",
+    "source": "Vacant Property",
+    "current": "Незает имот",
+    "suggested": "Празен магазин",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "'Unoccupied property' could be a flat or land; this is an empty, closed shop.",
+    "status": "open"
+  },
+  {
+    "context": "osm_trophy",
+    "source": "Trophy Shop",
+    "current": "Магазин за трофеи",
+    "suggested": "Магазин за купи и медали",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "'Трофеи' suggests hunting trophies; a shop for awards sells 'купи и медали'.",
+    "status": "open"
+  },
+  {
+    "context": "osm_seafood",
+    "source": "Seafood Shop",
+    "current": "Магазин за морски дарове",
+    "suggested": "Магазин за риба и морски дарове",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "'Морски дарове' normally means shellfish and squid, not fish, but this is a fishmonger.",
+    "status": "open"
+  },
+  {
+    "context": "osm_model_aerodrome",
+    "source": "Model Airfield",
+    "current": "Летище за модели",
+    "suggested": "Летище за авиомодели",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "'Модели' alone is unclear; model aircraft are 'авиомодели'.",
+    "status": "open"
+  },
+  {
+    "context": "osm_highway_ramp",
+    "source": "Highway Ramp",
+    "current": "Магистрална рампа",
+    "suggested": "Връзка с магистрала",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "'Рампа' is a sloping ramp, which the comment rules out; low because the string is not used.",
+    "status": "open"
+  }
+]

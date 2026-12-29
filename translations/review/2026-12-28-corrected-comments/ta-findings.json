@@ -1,0 +1,622 @@
+[
+  {
+    "context": "osm_music",
+    "source": "Music Shop",
+    "current": "இசைக் கருவி கடை",
+    "suggested": "இசைத்தட்டுக் கடை",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Says musical instrument shop, the same as osm_musical_instrument; this shop sells records and CDs.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_tea",
+    "source": "Tea Shop",
+    "current": "தேநீர் கடை",
+    "suggested": "தேயிலைக் கடை",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«தேநீர் கடை» is the everyday word for a stall where you drink tea; this shop sells tea leaves to take home.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_coffee",
+    "source": "Coffee Shop",
+    "current": "காபி கடை",
+    "suggested": "காபித் தூள் கடை",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«காபி கடை» is heard as a place to drink coffee; this shop sells beans or ground coffee.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_food",
+    "source": "Food Outlet",
+    "current": "உணவகம்",
+    "suggested": "உணவுப் பொருட்கள் கடை",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Says restaurant, the same word as osm_restaurant, which the comment rules out.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_chemist",
+    "source": "Chemist Shop",
+    "current": "மருந்தகம்",
+    "suggested": "சுகாதாரப் பொருட்கள் கடை",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Says pharmacy, the same word as osm_pharmacy; this shop sells toiletries and no prescription medicines.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_craft",
+    "source": "Craft Shop",
+    "current": "கைவினைப் பொருட்கள் கடை",
+    "suggested": "கைவினை மூலப்பொருட்கள் கடை",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Says a shop selling finished handicrafts, which the comment rules out, and is the same as osm_handicraft.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_sun_protection",
+    "source": "Sun Protection Shop",
+    "current": "சூரிய பாதுகாப்பு கடை",
+    "suggested": "வெயில் மறைப்புக் கடை",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Literally 'sun protection shop', heard as sun cream; the business makes and fits awnings and blinds.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_access_point",
+    "source": "Access Point",
+    "current": "அணுகல் புள்ளி",
+    "suggested": "அவசரகால இட அடையாளப் பலகை",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "The computing calque for a (Wi-Fi) access point; it is a numbered sign for telling emergency services where you are.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_horse_stile",
+    "source": "Horse Stile",
+    "current": "குதிரை கடவை",
+    "suggested": "குதிரை தாண்டும் தடுப்பு",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Says 'horse crossing', which the comment rules out; it is a low barrier that horses step over.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_diving",
+    "source": "Diving",
+    "current": "நீர்மூழ்கல்",
+    "suggested": "நீரில் குதிக்கும் விளையாட்டு",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Says going underwater, the word used for scuba diving and the dive centre; this is diving into water from a board.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_climbing_adventure",
+    "source": "Climbing Adventure",
+    "current": "சாகச மலையேற்றம்",
+    "suggested": "கயிறு சாகசப் பூங்கா",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Says 'adventure mountaineering'; it is a park with rope walks and wires between trees.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_garage",
+    "source": "Garage",
+    "current": "வாகன கராஜ்",
+    "suggested": "வாகன நிறுத்தக் கொட்டகை",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "The loanword «கராஜ்» is commonly heard as a repair workshop, which the comment rules out; the suggestion is the singular of osm_garages.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_fireplace",
+    "source": "Fireplace",
+    "current": "நெருப்பிடம்",
+    "suggested": "கணப்பு அடுப்புக் கடை",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Names a fireplace or hearth, not the shop that sells fireplaces and stoves.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_rc_car",
+    "source": "Remote-Control Car",
+    "current": "தொலைநிலைக் கட்டுப்பாட்டு கார்",
+    "suggested": "ரிமோட் கார் பந்தயப் பாதை",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Names the car; the comment says it is the track, not the car.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_hotel",
+    "source": "Hotel",
+    "current": "ஹோட்டல்",
+    "suggested": "தங்கும் விடுதி",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "In everyday Tamil «ஹோட்டல்» often means a place to eat, so it is easily heard as a restaurant.",
+    "status": "open"
+  },
+  {
+    "context": "osm_covered_pavilion",
+    "source": "Covered Pavilion",
+    "current": "மூடிய பந்தல்",
+    "suggested": "கூரைப் பந்தல்",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«மூடிய» says closed or enclosed, but this is a roof on posts with open sides.",
+    "status": "open"
+  },
+  {
+    "context": "osm_convenience_store",
+    "source": "Convenience Store",
+    "current": "வசதிக் கடை",
+    "suggested": "சிறு மளிகைக் கடை",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Word-for-word 'convenience/facility shop', which doesn't tell a listener what it sells.",
+    "status": "open"
+  },
+  {
+    "context": "osm_water_fountain",
+    "source": "Water Fountain",
+    "current": "குடிநீர் ஊற்று",
+    "suggested": "குடிநீர்க் குழாய்",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«ஊற்று» is a natural spring (the osm_spring word), so it sounds like a drinking-water spring, not a tap.",
+    "status": "open"
+  },
+  {
+    "context": "osm_pitch_badminton",
+    "source": "Badminton Court",
+    "current": "பூப்பந்து மைதானம்",
+    "suggested": "இறகுப்பந்து மைதானம்",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "In Tamil Nadu «பூப்பந்து» is ball badminton, a different game; badminton is «இறகுப்பந்து».",
+    "status": "open"
+  },
+  {
+    "context": "osm_badminton",
+    "source": "Badminton",
+    "current": "பூப்பந்து",
+    "suggested": "இறகுப்பந்து",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "In Tamil Nadu «பூப்பந்து» is ball badminton, a different game; badminton is «இறகுப்பந்து».",
+    "status": "open"
+  },
+  {
+    "context": "osm_pitch_climbing",
+    "source": "Climbing Area",
+    "current": "மலையேற்றப் பகுதி",
+    "suggested": "பாறை ஏறும் பகுதி",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«மலையேற்றம்» is mountaineering or hill trekking, not climbing on a rock or bouldering wall.",
+    "status": "open"
+  },
+  {
+    "context": "osm_climbing",
+    "source": "Climbing Area",
+    "current": "மலையேற்றப் பகுதி",
+    "suggested": "பாறை ஏறும் பகுதி",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«மலையேற்றம்» is mountaineering or hill trekking, not climbing on a crag or climbing wall.",
+    "status": "open"
+  },
+  {
+    "context": "osm_transit",
+    "source": "Transit Route",
+    "current": "போக்குவரத்துப் பாதை",
+    "suggested": "இலகு ரயில் பாதை",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Says only 'transport/traffic path'; nothing tells the listener that it is a tram or light rail line.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_turntable",
+    "source": "Turntable",
+    "current": "சுழல் தளம்",
+    "suggested": "ரயில் சுழல் மேடை",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Rotating floor' gives no hint that it is railway track for turning locomotives.",
+    "status": "open"
+  },
+  {
+    "context": "osm_signal",
+    "source": "Signal",
+    "current": "சமிக்ஞை",
+    "suggested": "ரயில் சமிக்ஞை",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "A bare 'signal' is likely to be heard as traffic lights; this is a railway signal.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_navigationaid",
+    "source": "Navigation Aid",
+    "current": "வழிசெலுத்தல் உதவி",
+    "suggested": "விமான வழிகாட்டிக் கருவி",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Heard as 'navigation help' for the user; it is equipment that guides aircraft.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_terminal",
+    "source": "Terminal",
+    "current": "முனையம்",
+    "suggested": "விமான நிலைய முனையம்",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "A bare 'terminal' could be bus, rail or ferry; this is an airport terminal building.",
+    "status": "open"
+  },
+  {
+    "context": "osm_pylon",
+    "source": "Pylon",
+    "current": "மின்கம்பம்",
+    "suggested": "உயர் மின்கோபுரம்",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«மின்கம்பம்» is an ordinary street electricity pole, not a tall power-line tower.",
+    "status": "open"
+  },
+  {
+    "context": "osm_surveillance",
+    "source": "Surveillance",
+    "current": "கண்காணிப்பு",
+    "suggested": "கண்காணிப்பு கேமரா",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Names the activity of watching; the feature is a surveillance camera.",
+    "status": "open"
+  },
+  {
+    "context": "osm_block",
+    "source": "Block",
+    "current": "தடுப்புத் தொகுதி",
+    "suggested": "தடுப்புக் கல்",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«தொகுதி» is a set, volume or constituency, not a solid block of stone or concrete.",
+    "status": "open"
+  },
+  {
+    "context": "osm_pub",
+    "source": "Pub",
+    "current": "மதுக்கடை (பப்)",
+    "suggested": "பப்",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«மதுக்கடை» is a liquor shop, the same words as osm_alcohol, and the bracketed gloss is awkward when spoken.",
+    "status": "open"
+  },
+  {
+    "context": "osm_game_feeding",
+    "source": "Game Feeding",
+    "current": "வேட்டை விலங்கு உணவளிப்பு",
+    "suggested": "வனவிலங்கு உணவளிக்கும் இடம்",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«வேட்டை விலங்கு» is easily heard as a predator or hunting animal; it is a place where wild animals are fed.",
+    "status": "open"
+  },
+  {
+    "context": "osm_crypt",
+    "source": "Crypt",
+    "current": "நிலவறை",
+    "suggested": "நிலத்தடிக் கல்லறை",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«நிலவறை» is any cellar or basement; the burial sense is missing.",
+    "status": "open"
+  },
+  {
+    "context": "osm_multi",
+    "source": "Multi-use",
+    "current": "பல்பயன்பாடு",
+    "suggested": "பல்நோக்கு விளையாட்டு இடம்",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Only the abstract 'multi-use', which means nothing when heard alone; it is a place for several sports.",
+    "status": "open"
+  },
+  {
+    "context": "osm_chalet",
+    "source": "Chalet",
+    "current": "மலைவீடு",
+    "suggested": "விடுமுறை இல்லம்",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Says 'mountain house'; it is a rented holiday cottage, anywhere.",
+    "status": "open"
+  },
+  {
+    "context": "osm_apartment",
+    "source": "Apartment",
+    "current": "அடுக்குமாடிக் குடியிருப்பு",
+    "suggested": "விடுமுறை அடுக்குமாடி வீடு",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Heard as a block of flats, differing from osm_apartments only by the plural; it is a single flat rented to holidaymakers.",
+    "status": "open"
+  },
+  {
+    "context": "osm_10pin",
+    "source": "Tenpin Bowling",
+    "current": "டென்பின் பந்துவீச்சு",
+    "suggested": "டென்பின் பௌலிங்",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«பந்துவீச்சு» is bowling in cricket; osm_9pin already uses «பௌலிங்».",
+    "status": "open"
+  },
+  {
+    "context": "osm_bungalow",
+    "source": "Bungalow",
+    "current": "பங்களா",
+    "suggested": "ஒரு தள வீடு",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "In Tamil «பங்களா» is a large, grand house, not a single-storey one.",
+    "status": "open"
+  },
+  {
+    "context": "osm_toboggan",
+    "source": "Toboggan",
+    "current": "பனிச்சறுக்கு பாதை",
+    "suggested": "பனிச்சறுக்கு வண்டிப் பாதை",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Heard as a ski run because «பனிச்சறுக்கு» is the skiing word here; the sledge is missing.",
+    "status": "open"
+  },
+  {
+    "context": "osm_ice_skating",
+    "source": "Ice Skating Rink",
+    "current": "பனிச் சறுக்கு மைதானம்",
+    "suggested": "ஐஸ் ஸ்கேட்டிங் மைதானம்",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Sounds the same as the skiing word «பனிச்சறுக்கு», so an ice rink is heard as a ski area.",
+    "status": "open"
+  },
+  {
+    "context": "osm_paddle_tennis",
+    "source": "Paddle Tennis",
+    "current": "பேடில் டென்னிஸ்",
+    "suggested": "பேடல்",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: the English says Paddle Tennis but the comment says these are padel courts, which osm_pitch_padel calls «பேடல்».",
+    "status": "open"
+  },
+  {
+    "context": "osm_tiler",
+    "source": "Tiler",
+    "current": "ஓடு பதிப்பவர்",
+    "suggested": "டைல்ஸ் பதிப்பவர்",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«ஓடு» is mainly a roof tile, so it sounds like a roofer; osm_tiles already uses «டைல்ஸ்».",
+    "status": "open"
+  },
+  {
+    "context": "osm_public",
+    "source": "Public Facility",
+    "current": "பொது வசதி",
+    "suggested": "பொதுக் கட்டிடம்",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Public convenience/facility' can be heard as public toilets; it is a building open to the public.",
+    "status": "open"
+  },
+  {
+    "context": "osm_dormitory",
+    "source": "Dormitory",
+    "current": "பொது உறைவிடம்",
+    "suggested": "மாணவர் விடுதி",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Public lodging' sounds like somewhere anyone can stay; it is mainly a residence for students.",
+    "status": "open"
+  },
+  {
+    "context": "osm_vacant",
+    "source": "Vacant Property",
+    "current": "காலி இடம்",
+    "suggested": "காலிக் கடை",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«காலி இடம்» is an empty plot or space; this is an empty, closed shop.",
+    "status": "open"
+  },
+  {
+    "context": "osm_energy",
+    "source": "Energy Company",
+    "current": "எரிசக்தி நிறுவனம்",
+    "suggested": "எரிசக்தி உபகரணக் கடை",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: the English says Energy Company, but the comment describes a shop selling equipment such as solar panels.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_variety_store",
+    "source": "Variety Store",
+    "current": "பல்பொருள் அங்காடி",
+    "suggested": "மலிவு விலைப் பொருட்கள் கடை",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«பல்பொருள் அங்காடி» is the usual Tamil for a supermarket or department store, not a shop of low-cost household items.",
+    "status": "open"
+  },
+  {
+    "context": "osm_insulation",
+    "source": "Insulation",
+    "current": "வெப்பக் காப்பு",
+    "suggested": "வெப்பக் காப்பு நிறுவனம்",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Names insulation itself, which the comment rules out; it is a business that insulates buildings.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_rigger",
+    "source": "Rigger",
+    "current": "ரிக்கிங் நிபுணர்",
+    "suggested": "படகுக் கயிறு அமைப்பவர்",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Rigging expert' in transliteration isn't understandable and recalls vote rigging; it is a workshop for sailing-boat ropes.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_model",
+    "source": "Model Shop",
+    "current": "மாதிரி பொருட்கள் கடை",
+    "suggested": "மினியேச்சர் மாடல் கடை",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«மாதிரி பொருட்கள்» is heard as 'sample goods', not scale models and kits.",
+    "status": "open"
+  },
+  {
+    "context": "osm_free_flying",
+    "source": "Free Flight",
+    "current": "சுதந்திர பறத்தல்",
+    "suggested": "பாராகிளைடிங் தளம்",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Word-for-word 'freedom flying' isn't understandable; osm_pitch_free_flying already uses the suggested name for the same sport.",
+    "status": "open"
+  },
+  {
+    "context": "osm_beacon",
+    "source": "Beacon",
+    "current": "சமிக்ஞை விளக்கு",
+    "suggested": "கப்பல் வழிகாட்டி விளக்கு",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Signal light' is likely to be heard as a traffic light; this one guides ships.",
+    "status": "open"
+  },
+  {
+    "context": "osm_kissing_gate",
+    "source": "Kissing Gate",
+    "current": "கிஸிங் கேட்",
+    "suggested": "ஒருவர் மட்டும் செல்லும் வாயில்",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "The transliterated English means nothing to a Tamil listener, or suggests kissing; it is a gate that lets one person through at a time.",
+    "status": "open"
+  },
+  {
+    "context": "osm_hampshire_gate",
+    "source": "Hampshire Gate",
+    "current": "ஹாம்ப்ஷயர் வாயில்",
+    "suggested": "கம்பி வேலி வாயில்",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Hampshire gate' means nothing to a Tamil listener; it is a section of wire fence used as a gate.",
+    "status": "open"
+  },
+  {
+    "context": "osm_sump_buster",
+    "source": "Sump Buster",
+    "current": "சம்ப் பஸ்டர்",
+    "suggested": "கார் தடுப்பு மேடு",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "The transliteration isn't understandable; it is a block or ridge in the road that stops cars.",
+    "status": "open"
+  },
+  {
+    "context": "osm_training_area",
+    "source": "Training Area",
+    "current": "பயிற்சி பகுதி",
+    "suggested": "இராணுவப் பயிற்சிப் பகுதி",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: a bare 'training area' sounds like exercise or sports training; it is a military area.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_biergarten",
+    "source": "Beer Garden",
+    "current": "பீர் தோட்டம்",
+    "suggested": "திறந்தவெளி பீர் விடுதி",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "Word-for-word 'beer garden (plants)'; the suggestion says an open-air place to drink beer.",
+    "status": "open"
+  },
+  {
+    "context": "osm_waste_disposal",
+    "source": "Waste Disposal",
+    "current": "கழிவு அகற்றல்",
+    "suggested": "குப்பை சேகரிப்பு இடம்",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "Names the activity of waste removal, not the place with bins.",
+    "status": "open"
+  },
+  {
+    "context": "osm_laundry",
+    "source": "Laundry",
+    "current": "சலவை",
+    "suggested": "சலவையகம்",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "«சலவை» is the act of washing; the suggestion names the place.",
+    "status": "open"
+  },
+  {
+    "context": "osm_catalogue",
+    "source": "Catalog Showroom",
+    "current": "பட்டியல் காட்சியகம்",
+    "suggested": "கேட்லாக் கடை",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "Word-for-word 'list exhibition hall', which doesn't suggest a shop.",
+    "status": "open"
+  },
+  {
+    "context": "osm_doityourself",
+    "source": "DIY Shop",
+    "current": "சொந்தமாகச் செய் (DIY) கடை",
+    "suggested": "வீட்டுப் பராமரிப்புப் பொருட்கள் கடை",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "Word-for-word 'do it on your own' with a bracketed English abbreviation, awkward when spoken.",
+    "status": "open"
+  },
+  {
+    "context": "osm_attraction",
+    "source": "Attraction",
+    "current": "சுற்றுலா ஈர்ப்பு",
+    "suggested": "சுற்றுலாத் தலம்",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "Word-for-word 'tourism attraction (pull)'; the everyday term is «சுற்றுலாத் தலம்».",
+    "status": "open"
+  }
+]

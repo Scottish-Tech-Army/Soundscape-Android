@@ -1,0 +1,902 @@
+[
+  {
+    "context": "stationary_on_way",
+    "source": "Not moving on %1$s",
+    "current": "Ba a motsi a kan %1$s",
+    "suggested": "Kuna tsaye a kan %1$s",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Impersonal 'there is no movement on X' sounds like stopped traffic; the comment says it is the user who is standing still.",
+    "status": "changed"
+  },
+  {
+    "context": "directions_name_is_currently_street_address",
+    "source": "%1$s is currently %2$s. Street address is %3$s.",
+    "current": "%1$s yana %2$s a yanzu. Adireshin titi shi ne %3$s.",
+    "suggested": "%1$s yana a nisan %2$s a yanzu. Adireshin titi shi ne %3$s.",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'X is 700 metres' has no word for distance, so it can be heard as a size; the comment asks for 'away' or 'distance'.",
+    "status": "open"
+  },
+  {
+    "context": "directions_name_is_currently",
+    "source": "%1$s is currently %2$s.",
+    "current": "%1$s yana %2$s a yanzu.",
+    "suggested": "%1$s yana a nisan %2$s a yanzu.",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Same fault as directions_name_is_currently_street_address: no word for distance.",
+    "status": "open"
+  },
+  {
+    "context": "menu_manage_locale",
+    "source": "Locale",
+    "current": "Yanki",
+    "suggested": "Harshe da Yanki",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Only says 'area'; the settings group also covers language, which is what the user will look for.",
+    "status": "open"
+  },
+  {
+    "context": "osm_water_fountain",
+    "source": "Water Fountain",
+    "current": "Marmaron Ruwa",
+    "suggested": "Famfon Ruwan Sha",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Marmaro' is a spring or ornamental fountain (used for both), so nothing says this is drinking water.",
+    "status": "open"
+  },
+  {
+    "context": "osm_pitch_skateboard",
+    "source": "Skate Park",
+    "current": "Filin Wasan Sketi",
+    "suggested": "Filin Wasan Skateboard",
+    "severity": "medium",
+    "category": "terminology",
+    "reason": "'Sketi' sounds the same as the 'Isketi' used for ice and roller skating rinks.",
+    "status": "open"
+  },
+  {
+    "context": "osm_skateboard",
+    "source": "Skateboarding",
+    "current": "Wasan Sketi",
+    "suggested": "Wasan Skateboard",
+    "severity": "medium",
+    "category": "terminology",
+    "reason": "'Sketi' sounds the same as the 'Isketi' used for ice and roller skating.",
+    "status": "open"
+  },
+  {
+    "context": "osm_path",
+    "source": "Path",
+    "current": "Ƙaramar Hanya",
+    "suggested": "Hanyar Ƙafa",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Says 'small road', which can be heard as a minor road for vehicles rather than a footpath.",
+    "status": "open"
+  },
+  {
+    "context": "osm_raceway",
+    "source": "Raceway",
+    "current": "Filin Tsere",
+    "suggested": "Hanyar Tseren Motoci",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Racing field' doesn't say it is for motor vehicles and can be heard as a running or horse track.",
+    "status": "open"
+  },
+  {
+    "context": "osm_transit",
+    "source": "Transit Route",
+    "current": "Hanyar Sufuri",
+    "suggested": "Layin Dogo na Cikin Gari",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Transport route' is too vague for a tram or light rail track; it sounds like a road or a service.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_roundabout",
+    "source": "Roundabout",
+    "current": "Zagaye",
+    "suggested": "Shataletale",
+    "severity": "medium",
+    "category": "terminology",
+    "reason": "'Zagaye' alone means 'going round' or a round; the everyday Hausa word for a roundabout is 'shataletale'.",
+    "status": "open"
+  },
+  {
+    "context": "osm_cattle_grid",
+    "source": "Cattle Guard",
+    "current": "Shingen Shanu",
+    "suggested": "Ragar Ƙarfe ta Hana Shanu",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Says 'cattle fence'; the listener isn't told of a grid of bars in the road surface.",
+    "status": "open"
+  },
+  {
+    "context": "osm_swing_gate",
+    "source": "Swing Gate",
+    "current": "Ƙofa Mai Juyawa",
+    "suggested": "Ƙofar Sanda Mai Juyawa",
+    "severity": "medium",
+    "category": "terminology",
+    "reason": "Nearly identical to the turnstile 'Ƙofar Juyawa', a different barrier.",
+    "status": "open"
+  },
+  {
+    "context": "osm_access_point",
+    "source": "Access Point",
+    "current": "Wurin Shiga",
+    "suggested": "Alamar Wurin Kiran Agaji",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Says 'place to enter'; it is a numbered sign for telling emergency services where you are.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_turntable",
+    "source": "Turntable",
+    "current": "Faifan Juyawa",
+    "suggested": "Dandamalin Juya Jirgin Ƙasa",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Turning disc' suggests a record or plate and says nothing about railway locomotives.",
+    "status": "open"
+  },
+  {
+    "context": "osm_survey_point",
+    "source": "Survey Point",
+    "current": "Wurin Aunawa",
+    "suggested": "Alamar Masu Auna Ƙasa",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Measuring place' doesn't convey a surveyors' pillar or marker.",
+    "status": "open"
+  },
+  {
+    "context": "osm_mast",
+    "source": "Mast",
+    "current": "Ginshiƙin Eriya",
+    "suggested": "Dogon Ginshiƙi",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Says 'aerial pole', but the comment says masts are not only for aerials.",
+    "status": "open"
+  },
+  {
+    "context": "osm_transformer_tower",
+    "source": "Transformer Tower",
+    "current": "Hasumiyar Wutar Lantarki",
+    "suggested": "Ginin Taransfoma",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Electricity tower' will be heard as a pylon; this is a small building housing a transformer.",
+    "status": "open"
+  },
+  {
+    "context": "osm_signal",
+    "source": "Signal",
+    "current": "Sigina",
+    "suggested": "Siginar Jirgin Ƙasa",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Bare 'signal' is the app's own word for its audio beacon sound (siginar sauti); this is a railway signal.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_kiln",
+    "source": "Kiln",
+    "current": "Tanda",
+    "suggested": "Tandar Gasa Tubali",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "'Tanda' alone is a cooking oven, which the comment rules out.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_navigationaid",
+    "source": "Navigation Aid",
+    "current": "Na'urar Taimakon Kewayawa",
+    "suggested": "Na'urar Jagorar Jiragen Sama",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Navigation aid device' could be taken as something for the user; it guides aircraft.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_gallows",
+    "source": "Gallows",
+    "current": "Wurin Rataya",
+    "suggested": "Dandalin Kisan Rataya",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Place for hanging' can be heard as somewhere to hang things.",
+    "status": "open"
+  },
+  {
+    "context": "osm_traffic_cones",
+    "source": "Traffic Cones",
+    "current": "Kwanon Tsaro na Hanya",
+    "suggested": "Mazugan Tsaron Hanya",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "'Kwano' is a bowl or sheet metal, not a cone.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_surveillance",
+    "source": "Surveillance",
+    "current": "Sa Ido",
+    "suggested": "Kyamarar Tsaro",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Watching over' names an activity; the feature is a surveillance camera.",
+    "status": "open"
+  },
+  {
+    "context": "osm_monitoring_station",
+    "source": "Monitoring Station",
+    "current": "Tashar Sa Ido",
+    "suggested": "Tashar Auna Muhalli",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Sa ido' means surveillance or supervision; this station measures air, weather or water.",
+    "status": "open"
+  },
+  {
+    "context": "osm_fireplace",
+    "source": "Fireplace",
+    "current": "Murhu",
+    "suggested": "Kantin Murhu",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Names a cooking hearth; it is a shop that sells fireplaces and stoves.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_pastry",
+    "source": "Pastry Shop",
+    "current": "Kantin Gurasa",
+    "suggested": "Kantin Kek",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "'Gurasa' is bread, which the comment assigns to the bakery; this shop sells cakes and pastries.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_sun_protection",
+    "source": "Sun Protection Shop",
+    "current": "Kantin Kayan Kariya daga Rana",
+    "suggested": "Kantin Rumfunan Kare Rana",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Sun protection goods' suggests sun cream, which the comment rules out; it makes awnings and blinds.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_craft",
+    "source": "Craft Shop",
+    "current": "Kantin Sana'ar Hannu",
+    "suggested": "Kantin Kayan Yin Sana'ar Hannu",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Same name as osm_handicraft, and it suggests finished handmade goods, which the comment rules out.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_public_bookcase",
+    "source": "Public Bookcase",
+    "current": "Shiryayyen Littattafai na Jama'a",
+    "suggested": "Kabad ɗin Littattafai na Jama'a",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Shiryayye' means 'arranged', so it isn't heard as a cupboard or shelf.",
+    "status": "open"
+  },
+  {
+    "context": "osm_garages",
+    "source": "Garages",
+    "current": "Wuraren Ajiye Motoci",
+    "suggested": "Garejojin Ajiye Motoci",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Same words as a car park (plural), so lock-up garages are heard as public parking.",
+    "status": "open"
+  },
+  {
+    "context": "osm_garage",
+    "source": "Garage",
+    "current": "Garaji",
+    "suggested": "Garejin Ajiye Mota",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Bare 'garaji' in Hausa is usually a repair workshop or motor park, and the comment rules out a repair workshop.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_camp_site",
+    "source": "Campsite",
+    "current": "Sansani",
+    "suggested": "Wurin Kafa Tanti",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Bare 'sansani' is normally a military or displaced people's camp.",
+    "status": "open"
+  },
+  {
+    "context": "osm_multi",
+    "source": "Multi-use",
+    "current": "Amfani Iri-iri",
+    "suggested": "Wurin Wasanni Iri-iri",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Various uses' says nothing about sport or a place.",
+    "status": "open"
+  },
+  {
+    "context": "osm_apartment",
+    "source": "Apartment",
+    "current": "Ɗakin Zama",
+    "suggested": "Gidan Haya na Masu Hutu",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "'Ɗakin zama' is a living room, not a holiday flat.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_apartments",
+    "source": "Apartments",
+    "current": "Gidajen Haya",
+    "suggested": "Ginin Rukunin Gidaje",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Rental houses' doesn't convey a block of flats.",
+    "status": "open"
+  },
+  {
+    "context": "osm_safety_training",
+    "source": "Safety Training",
+    "current": "Horar da Tsaro",
+    "suggested": "Wurin Horon Kariya daga Haɗari",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Horar da tsaro' is heard as training security forces, not safety training.",
+    "status": "open"
+  },
+  {
+    "context": "osm_casino",
+    "source": "Casino",
+    "current": "Wurin Caca",
+    "suggested": "Gidan Caca",
+    "severity": "medium",
+    "category": "terminology",
+    "reason": "Same name as osm_gambling, whose comment says it isn't a casino.",
+    "status": "open"
+  },
+  {
+    "context": "osm_antiques",
+    "source": "Antique Shop",
+    "current": "Kantin Kayayyakin Gargajiya",
+    "suggested": "Kantin Tsofaffin Kayan Tarihi",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Kayayyakin gargajiya' are traditional or cultural goods, not antiques.",
+    "status": "open"
+  },
+  {
+    "context": "osm_architect",
+    "source": "Architect",
+    "current": "Ofishin Gine-gine",
+    "suggested": "Ofishin Mai Zanen Gine-gine",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Buildings office' sounds like a construction or public works office, not an architect.",
+    "status": "open"
+  },
+  {
+    "context": "osm_detached",
+    "source": "Detached House",
+    "current": "Gida Daban",
+    "suggested": "Gida Shi Kaɗai",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Gida daban' means 'a different house'.",
+    "status": "open"
+  },
+  {
+    "context": "osm_diving",
+    "source": "Diving",
+    "current": "Nutsewa",
+    "suggested": "Tsalle Cikin Ruwa",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Nutsewa' is sinking or going under water, the word used for scuba diving; this is diving in from a board.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_bunker",
+    "source": "Bunker",
+    "current": "Mafaka",
+    "suggested": "Mafakar Soja",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Mafaka' is any refuge or shelter; nothing says it is a military bunker.",
+    "status": "open"
+  },
+  {
+    "context": "osm_rc_car",
+    "source": "Remote-Control Car",
+    "current": "Motar Sarrafawa daga Nesa",
+    "suggested": "Filin Tseren Motocin Rimot",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Names the car, but the comment says it is the track.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_paddle_tennis",
+    "source": "Paddle Tennis",
+    "current": "Tanis na Paddle",
+    "suggested": "Wasan Padel",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "The comment says these courts are mostly for padel, not paddle tennis.",
+    "status": "open"
+  },
+  {
+    "context": "osm_pet_grooming",
+    "source": "Pet Groomer",
+    "current": "Wurin Kula da Dabbobin Gida",
+    "suggested": "Wurin Gyaran Gashin Dabbobi",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Pet care place' sounds like boarding or a vet, not grooming.",
+    "status": "open"
+  },
+  {
+    "context": "osm_kitchen",
+    "source": "Kitchen Shop",
+    "current": "Shagon Kayan Girki",
+    "suggested": "Shagon Kabad ɗin Kicin",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Cooking things' suggests pots and pans; the shop sells fitted kitchens.",
+    "status": "open"
+  },
+  {
+    "context": "osm_beauty",
+    "source": "Beauty Shop",
+    "current": "Shagon Kayan Kwalliya",
+    "suggested": "Salon Kwalliya",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Says a shop selling cosmetics, which the comment rules out; it is a beauty salon.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_tax",
+    "source": "Tax Office",
+    "current": "Ofishin Shawarar Haraji",
+    "suggested": "Ofishin Haraji",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Says only 'tax advice office', but the comment says it may be the government tax office, so the general name is safer.",
+    "status": "open"
+  },
+  {
+    "context": "osm_educational_institution",
+    "source": "Educational Institution",
+    "current": "Cibiyar Ilimi",
+    "suggested": "Ofishin Cibiyar Ilimi",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Sounds like a school or college; the comment says it is an organisation's office, not a school.",
+    "status": "open"
+  },
+  {
+    "context": "osm_forestry",
+    "source": "Forestry",
+    "current": "Gandun Daji",
+    "suggested": "Ofishin Gandun Daji",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Names the forest reserve itself, which the comment rules out; it is a forestry office.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_floorer",
+    "source": "Floorer",
+    "current": "Mai Shimfiɗa Bene",
+    "suggested": "Mai Yin Daɓe",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "'Bene' is an upper storey or multi-storey building, not a floor surface ('daɓe').",
+    "status": "changed"
+  },
+  {
+    "context": "osm_parquet_layer",
+    "source": "Parquet Layer",
+    "current": "Mai Shimfiɗa Katakon Bene",
+    "suggested": "Mai Shimfiɗa Daɓen Katako",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Bene' is an upper storey, not a floor surface ('daɓe').",
+    "status": "open"
+  },
+  {
+    "context": "osm_dormitory",
+    "source": "Dormitory",
+    "current": "Ɗakin Kwana na Ɗalibai",
+    "suggested": "Gidan Kwanan Ɗalibai",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Ɗakin kwana' is a single bedroom, which the comment rules out; this is a building.",
+    "status": "open"
+  },
+  {
+    "context": "osm_climbing_adventure",
+    "source": "Climbing Adventure",
+    "current": "Hawan Dutse Mai Kasada",
+    "suggested": "Wurin Wasan Hawan Igiya",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Says 'risky rock climbing'; it is an adventure park with rope walks between trees or poles.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_music",
+    "source": "Music Shop",
+    "current": "Shagon Kayan Kiɗa",
+    "suggested": "Shagon Faifan Waƙa",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Same as the musical instrument shop; the comment says this one sells recorded music.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_games",
+    "source": "Games Shop",
+    "current": "Shagon Wasanni",
+    "suggested": "Shagon Wasannin Allo da Kati",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Wasanni' is also sports, so it is confused with the sports shop 'Shagon Kayan Wasanni'.",
+    "status": "open"
+  },
+  {
+    "context": "osm_outdoor",
+    "source": "Outdoor Shop",
+    "current": "Shagon Kayan Waje",
+    "suggested": "Shagon Kayan Yawon Daji",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "'Kayan waje' is commonly understood as foreign or imported goods, not outdoor equipment.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_energy",
+    "source": "Energy Company",
+    "current": "Kamfanin Makamashi",
+    "suggested": "Shagon Kayan Makamashi",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: the English says 'Energy Company' but the comment describes a shop selling equipment such as solar panels.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_bathroom_furnishing",
+    "source": "Bathroom Shop",
+    "current": "Shagon Kayan Wanka",
+    "suggested": "Shagon Kayan Banɗaki",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Bathing things' suggests soap and towels, not bathroom fixtures.",
+    "status": "open"
+  },
+  {
+    "context": "osm_rigger",
+    "source": "Rigger",
+    "current": "Mai Shirya Kayan Ɗagawa",
+    "suggested": "Mai Gyaran Igiyoyin Jirgin Ruwa",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Says 'preparer of lifting gear'; it is a workshop for the ropes and rigging of sailing boats.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_art",
+    "source": "Art Shop",
+    "current": "Shagon Fasaha",
+    "suggested": "Shagon Zane-zane",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Fasaha' alone is now mostly heard as technology, so this sounds like a tech shop.",
+    "status": "open"
+  },
+  {
+    "context": "osm_arts_centre",
+    "source": "Arts Centre",
+    "current": "Cibiyar Fasaha",
+    "suggested": "Cibiyar Zane-zane da Wasan Kwaikwayo",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Cibiyar fasaha' is heard as a technology centre.",
+    "status": "open"
+  },
+  {
+    "context": "osm_gallery",
+    "source": "Gallery",
+    "current": "Zauren Nunin Fasaha",
+    "suggested": "Zauren Nunin Zane-zane",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Nunin fasaha' is heard as a technology exhibition.",
+    "status": "open"
+  },
+  {
+    "context": "osm_organic",
+    "source": "Organic Shop",
+    "current": "Shagon Kayan Halitta",
+    "suggested": "Shagon Abinci Marar Sinadari",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Shop of natural/creation things' doesn't convey organic food.",
+    "status": "open"
+  },
+  {
+    "context": "osm_chemist",
+    "source": "Chemist Shop",
+    "current": "Shagon Magani",
+    "suggested": "Shagon Kayan Tsafta",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Says 'medicine shop' like the pharmacy; the comment says it sells toiletries, not medicines.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_insulation",
+    "source": "Insulation",
+    "current": "Kayan Hana Zafi da Sanyi",
+    "suggested": "Mai Sanya Kayan Hana Zafi da Sanyi",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Names the material, which the comment rules out; it is a business that insulates buildings.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_food",
+    "source": "Food Outlet",
+    "current": "Wurin Sayar da Abinci",
+    "suggested": "Kantin Kayan Abinci",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Place selling food' is easily heard as an eating place; the comment says it is a shop, not a restaurant.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_kiosk",
+    "source": "Kiosk",
+    "current": "Kanti Ƙarami",
+    "suggested": "Rumfar Sayar da Kaya",
+    "severity": "medium",
+    "category": "terminology",
+    "reason": "Same words as the convenience store 'Ƙaramin Kanti', only reordered.",
+    "status": "open"
+  },
+  {
+    "context": "osm_planetarium",
+    "source": "Planetarium",
+    "current": "Cibiyar Nazarin Sararin Samaniya",
+    "suggested": "Gidan Nunin Taurari",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Centre for studying space' sounds like an observatory or space agency, not a star show theatre.",
+    "status": "open"
+  },
+  {
+    "context": "osm_attraction",
+    "source": "Attraction",
+    "current": "Wurin Jan Hankali",
+    "suggested": "Wurin Yawon Buɗe Ido",
+    "severity": "low",
+    "category": "tone",
+    "reason": "'Place of drawing attention' is a word-for-word copy of the English.",
+    "status": "open"
+  },
+  {
+    "context": "osm_artwork_sculpture",
+    "source": "Sculpture",
+    "current": "Sassaka",
+    "suggested": "Sassaƙa",
+    "severity": "low",
+    "category": "formatting",
+    "reason": "The hooked ƙ is missing; osm_sculptor spells it correctly.",
+    "status": "open"
+  },
+  {
+    "context": "osm_restroom",
+    "source": "Restroom",
+    "current": "Bandaki",
+    "suggested": "Banɗaki",
+    "severity": "low",
+    "category": "formatting",
+    "reason": "The hooked ɗ is missing from 'banɗaki'.",
+    "status": "open"
+  },
+  {
+    "context": "osm_airfield",
+    "source": "Airfield",
+    "current": "Filin Jirgin Sama Ƙarami",
+    "suggested": "Filin Jirgin Saman Soja",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Same words as osm_aerodrome reordered, and doesn't say it is military.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_services",
+    "source": "Service Area",
+    "current": "Wurin Hidima",
+    "suggested": "Wurin Hutawa na Babbar Hanya",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Place of service' doesn't convey a motorway stop with fuel, food and toilets.",
+    "status": "open"
+  },
+  {
+    "context": "osm_windmill",
+    "source": "Windmill",
+    "current": "Injin Iska",
+    "suggested": "Injin Niƙa na Iska",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Wind engine' sounds like a fan or air machine; nothing says it is a mill.",
+    "status": "open"
+  },
+  {
+    "context": "osm_watermill",
+    "source": "Watermill",
+    "current": "Injin Ruwa",
+    "suggested": "Injin Niƙa na Ruwa",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Water engine' sounds like a water pump; nothing says it is a mill.",
+    "status": "open"
+  },
+  {
+    "context": "osm_sally_port",
+    "source": "Sally Port",
+    "current": "Ƙofar Ɓoye",
+    "suggested": "Ƙofar Tsaro",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Says 'hidden door'; it is a secure, controlled entrance.",
+    "status": "open"
+  },
+  {
+    "context": "osm_food_court",
+    "source": "Food Court",
+    "current": "Wurin Cin Abinci",
+    "suggested": "Zauren Gidajen Abinci",
+    "severity": "medium",
+    "category": "terminology",
+    "reason": "'Eating place' is nearly the same as the restaurant 'Gidan Cin Abinci'.",
+    "status": "open"
+  },
+  {
+    "context": "osm_checkpoint",
+    "source": "Checkpoint",
+    "current": "Wurin Bincike",
+    "suggested": "Shingen Bincike",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Wurin bincike' is heard as a research or investigation site; a checkpoint is commonly 'shingen bincike'.",
+    "status": "open"
+  },
+  {
+    "context": "osm_car_sharing",
+    "source": "Car Sharing",
+    "current": "Rabon Mota",
+    "suggested": "Wurin Motocin Amfani Tare",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Rabon mota' means giving out or dividing a car.",
+    "status": "open"
+  },
+  {
+    "context": "osm_boat_sharing",
+    "source": "Boat Sharing",
+    "current": "Rabon Jirgin Ruwa",
+    "suggested": "Wurin Jiragen Ruwa na Amfani Tare",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Rabo' means giving out or dividing, not shared use.",
+    "status": "open"
+  },
+  {
+    "context": "osm_water_point",
+    "source": "Water Point",
+    "current": "Wurin Ruwa",
+    "suggested": "Wurin Ɗibar Ruwa",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Water place' can be heard as a pond or wet area; this is where containers are filled.",
+    "status": "open"
+  },
+  {
+    "context": "osm_platform",
+    "source": "Platform",
+    "current": "Dandali",
+    "suggested": "Dandamalin Fasinjoji",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Dandali' is an open public square; nothing says it is where passengers wait.",
+    "status": "open"
+  },
+  {
+    "context": "osm_hampshire_gate",
+    "source": "Hampshire Gate",
+    "current": "Ƙofar Hampshire",
+    "suggested": "Ƙofar Shingen Waya",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "A copy of the English name that tells a Hausa listener nothing; it is a gate made of wire fence.",
+    "status": "open"
+  },
+  {
+    "context": "osm_kent_carriage_gap",
+    "source": "Kent Carriage Gap",
+    "current": "Ramin Ƙetarewa na Kent",
+    "suggested": "Sandunan Hana Motoci na Kent",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "'Rami' is a hole or pit, so it warns of a hole in the path; it is a row of posts that stops cars.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_training_area",
+    "source": "Training Area",
+    "current": "Wurin Horo",
+    "suggested": "Filin Horon Soja",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Only 'training place'; it doesn't say it is a military area.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_range",
+    "source": "Firing Range",
+    "current": "Filin Harbi",
+    "suggested": "Filin Harbin Soja",
+    "severity": "medium",
+    "category": "terminology",
+    "reason": "Same name as the sport shooting range; this one is military.",
+    "status": "open"
+  },
+  {
+    "context": "osm_log",
+    "source": "Log",
+    "current": "Katakon Itace",
+    "suggested": "Gungumen Itace",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "'Katako' is a sawn plank; the obstacle is a tree trunk ('gungume').",
+    "status": "open"
+  },
+  {
+    "context": "osm_health_food",
+    "source": "Health Food",
+    "current": "Abincin Lafiya",
+    "suggested": "Shagon Abincin Lafiya",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Names the food, not the shop that sells it.",
+    "status": "open"
+  }
+]

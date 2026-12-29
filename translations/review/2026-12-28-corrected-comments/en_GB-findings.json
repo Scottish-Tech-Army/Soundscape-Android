@@ -1,0 +1,482 @@
+[
+  {
+    "context": "osm_chemist",
+    "source": "Chemist Shop",
+    "current": "Chemist",
+    "suggested": "Toiletries Shop",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "In the UK a chemist is where you get prescriptions; the comment says this shop doesn't sell them.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_food",
+    "source": "Food Outlet",
+    "current": "Food Outlet",
+    "suggested": "Food Shop",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "In the UK a food outlet usually means a takeaway or restaurant, which the comment rules out.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_beauty",
+    "source": "Beauty Shop",
+    "current": "Beauty Shop",
+    "suggested": "Beauty Salon",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: this is a salon offering treatments, but \"Beauty Shop\" sounds like the cosmetics shop the comment rules out.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_coffee",
+    "source": "Coffee Shop",
+    "current": "Coffee Shop",
+    "suggested": "Coffee Merchant",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: \"Coffee Shop\" means a cafe to a UK listener, but this shop sells beans or ground coffee to take home.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_tea",
+    "source": "Tea Shop",
+    "current": "Tea Shop",
+    "suggested": "Tea Merchant",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: in the UK \"Tea Shop\" commonly means a tea room, which the comment rules out.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_fireplace",
+    "source": "Fireplace",
+    "current": "Fireplace",
+    "suggested": "Fireplace Shop",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: this is a shop that sells fireplaces, not a fireplace.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_sun_protection",
+    "source": "Sun Protection Shop",
+    "current": "Sun Protection Shop",
+    "suggested": "Awning and Blind Fitter",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: \"Sun Protection Shop\" suggests sun cream, which the comment rules out; the business fits awnings and blinds.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_access_point",
+    "source": "Access Point",
+    "current": "Access Point",
+    "suggested": "Emergency Location Sign",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: \"Access Point\" sounds like a way in, but this is a numbered sign you quote to the emergency services.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_handicraft",
+    "source": "Handicraft Shop",
+    "current": "Craft Shop",
+    "suggested": "Craft Workshop",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "This is a workshop where things are made, and \"Craft Shop\" is already osm_craft, which sells materials.",
+    "status": "open"
+  },
+  {
+    "context": "osm_surveillance",
+    "source": "Surveillance",
+    "current": "Surveillance System",
+    "suggested": "CCTV Camera",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "The feature is a camera; \"Surveillance System\" doesn't tell the listener that.",
+    "status": "open"
+  },
+  {
+    "context": "osm_apartment",
+    "source": "Apartment",
+    "current": "Flat",
+    "suggested": "Holiday Flat",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "\"Flat\" alone sounds like someone's home, not a flat rented to holidaymakers.",
+    "status": "open"
+  },
+  {
+    "context": "osm_chalet",
+    "source": "Chalet",
+    "current": "Chalet",
+    "suggested": "Holiday Cottage",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: the tag covers any self-catering holiday cottage, while a chalet is a wooden or Alpine-style building.",
+    "status": "open"
+  },
+  {
+    "context": "osm_retail",
+    "source": "Retail Shop",
+    "current": "Retail Shop",
+    "suggested": "Retail Building",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: this is a building that contains shops, not one shop.",
+    "status": "open"
+  },
+  {
+    "context": "osm_public",
+    "source": "Public Facility",
+    "current": "Public Facility",
+    "suggested": "Public Building",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: \"public facility\" can be heard as public toilets; this is a building such as a court or town hall (osm_public_building has the same name and the same meaning).",
+    "status": "open"
+  },
+  {
+    "context": "osm_covered_pavilion",
+    "source": "Covered Pavilion",
+    "current": "Covered Pavilion",
+    "suggested": "Canopy",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: a pavilion in the UK is usually a sports pavilion, which the comment rules out; this is a roof on posts.",
+    "status": "open"
+  },
+  {
+    "context": "osm_navigationaid",
+    "source": "Navigation Aid",
+    "current": "Navigation Aid",
+    "suggested": "Aircraft Navigation Aid",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: in an app for blind people \"Navigation Aid\" sounds meant for the listener, but it guides aircraft.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_signal",
+    "source": "Signal",
+    "current": "Signal",
+    "suggested": "Railway Signal",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: \"Signal\" alone could be a traffic or phone signal.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_beacon",
+    "source": "Beacon",
+    "current": "Beacon",
+    "suggested": "Shipping Beacon",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: \"Beacon\" alone is the app's own word for its audio beacon, which the comment says to avoid.",
+    "status": "open"
+  },
+  {
+    "context": "osm_training_area",
+    "source": "Training Area",
+    "current": "Training Area",
+    "suggested": "Military Training Area",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: \"Training Area\" sounds like a place for sport or courses, not army land.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_insulation",
+    "source": "Insulation",
+    "current": "Insulation",
+    "suggested": "Insulation Installer",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: this is a business, and the comment says it is not the material.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_forestry",
+    "source": "Forestry",
+    "current": "Forestry",
+    "suggested": "Forestry Office",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: \"Forestry\" sounds like woodland; the comment says it is the office, not the forest.",
+    "status": "open"
+  },
+  {
+    "context": "osm_educational_institution",
+    "source": "Educational Institution",
+    "current": "Educational Institution",
+    "suggested": "Educational Organisation Office",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: \"Educational Institution\" sounds like a school or college, which the comment rules out.",
+    "status": "open"
+  },
+  {
+    "context": "osm_ses_station",
+    "source": "Emergency Service Station",
+    "current": "Emergency Service Station",
+    "suggested": "State Emergency Service Base",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: \"Emergency Service Station\" can be heard as a service station, meaning a petrol station.",
+    "status": "open"
+  },
+  {
+    "context": "osm_energy",
+    "source": "Energy Company",
+    "current": "Energy Company",
+    "suggested": "Energy Equipment Shop",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: this is a shop selling equipment such as solar panels, but \"Energy Company\" suggests a gas or electricity supplier.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_art",
+    "source": "Art Shop",
+    "current": "Art Shop",
+    "suggested": "Art Dealer",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: an art shop in the UK usually sells paints and brushes, but this one sells works of art.",
+    "status": "open"
+  },
+  {
+    "context": "osm_music",
+    "source": "Music Shop",
+    "current": "Music Shop",
+    "suggested": "Record Shop",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: a music shop in the UK often means instruments, which have their own string; this one sells records and CDs.",
+    "status": "open"
+  },
+  {
+    "context": "osm_games",
+    "source": "Games Shop",
+    "current": "Games Shop",
+    "suggested": "Board Games Shop",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: \"Games Shop\" is usually heard as video games, which are osm_video_games.",
+    "status": "open"
+  },
+  {
+    "context": "osm_car_sharing",
+    "source": "Car Sharing",
+    "current": "Car Sharing",
+    "suggested": "Car Club",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "In the UK \"car sharing\" usually means sharing a lift; shared cars for hire are a car club.",
+    "status": "open"
+  },
+  {
+    "context": "osm_watering_place",
+    "source": "Watering Place",
+    "current": "Watering Place",
+    "suggested": "Animal Drinking Place",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: a watering place is an old word for a spa or a pub, and nothing says that it is for animals.",
+    "status": "open"
+  },
+  {
+    "context": "osm_paddle_tennis",
+    "source": "Paddle Tennis",
+    "current": "Paddle Tennis",
+    "suggested": "Padel",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: the comment says that most of these are padel courts, not paddle tennis.",
+    "status": "open"
+  },
+  {
+    "context": "osm_climbing_adventure",
+    "source": "Climbing Adventure",
+    "current": "Climbing Adventure",
+    "suggested": "High Ropes Course",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: \"Climbing Adventure\" doesn't name a place; the UK term for this kind of park is a high ropes course.",
+    "status": "open"
+  },
+  {
+    "context": "osm_9pin",
+    "source": "9-Pin",
+    "current": "9-Pin",
+    "suggested": "Nine-pin Bowling",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: \"9-Pin\" heard alone doesn't say that it is bowling.",
+    "status": "open"
+  },
+  {
+    "context": "osm_ice_stock",
+    "source": "Ice Stock",
+    "current": "Ice Stock",
+    "suggested": "Ice Stock Curling",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: \"Ice Stock\" alone sounds like a supply of ice, not a sport.",
+    "status": "open"
+  },
+  {
+    "context": "osm_free_flying",
+    "source": "Free Flight",
+    "current": "Free Flight",
+    "suggested": "Paragliding and Hang Gliding Site",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: few listeners know \"free flight\" as a name for paragliding and hang gliding.",
+    "status": "open"
+  },
+  {
+    "context": "osm_fencing",
+    "source": "Fencing",
+    "current": "Fencing",
+    "suggested": "Fencing Club",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: \"Fencing\" heard alone outdoors can mean fences, which the comment rules out.",
+    "status": "open"
+  },
+  {
+    "context": "osm_digester",
+    "source": "Sewage Digester",
+    "current": "Sewage Digester",
+    "suggested": "Anaerobic Digester",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "CROSS-LANGUAGE: many of these process farm or food waste, so \"Sewage\" is wrong for them.",
+    "status": "open"
+  },
+  {
+    "context": "osm_recycling_bin",
+    "source": "Recycling Bin",
+    "current": "Recycling Bin",
+    "suggested": "Recycling Point",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "CROSS-LANGUAGE: the tag also covers staffed recycling centres, which are not a bin.",
+    "status": "open"
+  },
+  {
+    "context": "osm_jeweller",
+    "source": "Jewellery Shop",
+    "current": "Jewellery Shop",
+    "suggested": "Jeweller",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "This is a workshop that makes and repairs jewellery, but it has the same name as the shop, osm_jewelry.",
+    "status": "open"
+  },
+  {
+    "context": "osm_shoemaker",
+    "source": "Shoemaker",
+    "current": "Shoemaker",
+    "suggested": "Cobbler",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "Most of these are shoe repair shops, and the everyday UK word is cobbler.",
+    "status": "open"
+  },
+  {
+    "context": "osm_vacant",
+    "source": "Vacant Property",
+    "current": "Vacant Property",
+    "suggested": "Vacant Shop",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "CROSS-LANGUAGE: this is an empty shop, while \"property\" could be a house.",
+    "status": "open"
+  },
+  {
+    "context": "osm_works",
+    "source": "Industrial Works",
+    "current": "Industrial Works",
+    "suggested": "Factory",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "CROSS-LANGUAGE: \"Industrial Works\" is unnatural; the everyday word is factory.",
+    "status": "open"
+  },
+  {
+    "context": "osm_floorer",
+    "source": "Floorer",
+    "current": "Floorer",
+    "suggested": "Floor Fitter",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "CROSS-LANGUAGE: \"Floorer\" is not the usual UK word for this trade.",
+    "status": "open"
+  },
+  {
+    "context": "osm_stand_builder",
+    "source": "Stand Builder",
+    "current": "Stand Builder",
+    "suggested": "Exhibition Stand Builder",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "CROSS-LANGUAGE: \"Stand Builder\" doesn't say what kind of stand.",
+    "status": "open"
+  },
+  {
+    "context": "osm_frame",
+    "source": "Frame Shop",
+    "current": "Frame Shop",
+    "suggested": "Picture Framer",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "CROSS-LANGUAGE: \"Frame Shop\" is unnatural in the UK and doesn't say that it frames pictures.",
+    "status": "open"
+  },
+  {
+    "context": "osm_water_utility",
+    "source": "Water Utility",
+    "current": "Water Utility",
+    "suggested": "Water Company",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "\"Water Utility\" is not everyday UK English; people say water company.",
+    "status": "open"
+  },
+  {
+    "context": "osm_confectionery",
+    "source": "Confectionery Shop",
+    "current": "Confectionery Shop",
+    "suggested": "Sweet Shop",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "\"Confectionery Shop\" is stiff; the everyday UK name is sweet shop.",
+    "status": "open"
+  },
+  {
+    "context": "osm_variety_store",
+    "source": "Variety Store",
+    "current": "Variety Shop",
+    "suggested": "Discount Shop",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "\"Variety Shop\" is a word-for-word change from the US \"variety store\" and isn't said in the UK.",
+    "status": "open"
+  },
+  {
+    "context": "osm_fire_flapper",
+    "source": "Fire Flapper",
+    "current": "Fire Flapper",
+    "suggested": "Fire Beater",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "The usual UK name for this tool is a fire beater.",
+    "status": "open"
+  }
+]

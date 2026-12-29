@@ -1,0 +1,652 @@
+[
+  {
+    "context": "osm_access_point",
+    "source": "Access Point",
+    "current": "출입 지점",
+    "suggested": "구조 위치 표지판",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Says 'entry/exit point'; it is a numbered sign used to tell emergency services where you are.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_navigationaid",
+    "source": "Navigation Aid",
+    "current": "항해 보조 시설",
+    "suggested": "항공 유도 시설",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«항해» is navigation at sea; this guides aircraft at an airfield.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_surveillance",
+    "source": "Surveillance",
+    "current": "감시 구역",
+    "suggested": "감시 카메라",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Says 'surveillance zone'; the feature is a camera.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_information",
+    "source": "Information",
+    "current": "안내소",
+    "suggested": "안내 시설",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«안내소» is a staffed information office, but this is of unknown kind and is often only a sign, board or map.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_fireplace",
+    "source": "Fireplace",
+    "current": "벽난로",
+    "suggested": "벽난로 판매점",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Names a fireplace; the feature is a shop that sells fireplaces and stoves.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_sun_protection",
+    "source": "Sun Protection Shop",
+    "current": "햇빛 차단용품점",
+    "suggested": "차양 시공업체",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Sounds like a shop for sun cream or parasols, which the comment rules out; the business makes and fits awnings and blinds.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_craft",
+    "source": "Craft Shop",
+    "current": "공예품점",
+    "suggested": "공예 재료점",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Says a shop selling finished craft items, which the comment rules out; it sells materials.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_tea",
+    "source": "Tea Shop",
+    "current": "찻집",
+    "suggested": "찻잎 판매점",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«찻집» is a tea room, which the comment rules out («차 판매점» would sound like a car dealer).",
+    "status": "changed"
+  },
+  {
+    "context": "osm_coffee",
+    "source": "Coffee Shop",
+    "current": "커피숍",
+    "suggested": "커피 원두 판매점",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«커피숍» is a cafe where you drink coffee; this shop sells beans or ground coffee to take home.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_rc_car",
+    "source": "Remote-Control Car",
+    "current": "무선 조종 자동차",
+    "suggested": "무선 조종 자동차 트랙",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Names the model car; the comment says it is the track, not the car.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_kitchen",
+    "source": "Kitchen Shop",
+    "current": "주방용품점",
+    "suggested": "주방 가구점",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«주방용품점» sells pots and utensils; this shop plans and sells fitted kitchens.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_beauty",
+    "source": "Beauty Shop",
+    "current": "미용용품점",
+    "suggested": "뷰티 숍",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "Says a shop selling beauty products, which the comment rules out; it is a salon offering treatments.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_music",
+    "source": "Music Shop",
+    "current": "음악용품점",
+    "suggested": "음반 가게",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«음악용품점» suggests instruments and accessories; this shop sells records and CDs.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_games",
+    "source": "Games Shop",
+    "current": "게임 판매점",
+    "suggested": "보드게임 판매점",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«게임 판매점» is heard as a video game shop, which is a separate feature; this one sells board and card games.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_art",
+    "source": "Art Shop",
+    "current": "미술용품점",
+    "suggested": "미술품 판매점",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«미술용품점» sells art supplies; this shop sells works of art.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_swing_gate",
+    "source": "Swing Gate",
+    "current": "여닫이문",
+    "suggested": "여닫이 차단봉",
+    "severity": "high",
+    "category": "meaning",
+    "reason": "«여닫이문» is an ordinary hinged door; this is a bar or pole across a road that swings sideways for vehicles.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_covered_pavilion",
+    "source": "Covered Pavilion",
+    "current": "지붕이 있는 정자",
+    "suggested": "지붕 구조물",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«정자» is a traditional garden pavilion; this is any open-sided roof, such as a petrol station or market canopy.",
+    "status": "open"
+  },
+  {
+    "context": "osm_path",
+    "source": "Path",
+    "current": "소로",
+    "suggested": "소로",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«소로» is a written-style word that is hard to catch by ear, and this is one of the most often heard names (open question 8); no replacement is suggested because the guidance keeps it distinct from «보행로» and «경로».",
+    "status": "open"
+  },
+  {
+    "context": "osm_transit",
+    "source": "Transit Route",
+    "current": "대중교통 노선",
+    "suggested": "도시철도 선로",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«대중교통 노선» is any public transport service, buses included; this is the tram, light rail or underground track itself.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_raceway",
+    "source": "Raceway",
+    "current": "경주로",
+    "suggested": "자동차 경주 트랙",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Heard alone, «경주로» also means 'to Gyeongju' (the city), and it doesn't say what kind of race.",
+    "status": "open"
+  },
+  {
+    "context": "osm_turntable",
+    "source": "Turntable",
+    "current": "회전대",
+    "suggested": "기관차 회전대",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«회전대» is any rotating stand; nothing says it turns locomotives.",
+    "status": "open"
+  },
+  {
+    "context": "osm_mast",
+    "source": "Mast",
+    "current": "안테나 기둥",
+    "suggested": "높은 기둥",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Says 'antenna pole', but the comment says masts are not only for aerials.",
+    "status": "open"
+  },
+  {
+    "context": "osm_signal",
+    "source": "Signal",
+    "current": "신호기",
+    "suggested": "철도 신호기",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Without 'railway' it can be taken for a road traffic signal.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_terminal",
+    "source": "Terminal",
+    "current": "터미널",
+    "suggested": "공항 터미널",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "On its own «터미널» is normally understood as a bus terminal; this is an airport terminal building.",
+    "status": "open"
+  },
+  {
+    "context": "osm_water_tap",
+    "source": "Water Tap",
+    "current": "급수대",
+    "suggested": "수도꼭지",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Same name as osm_water_point, a place to fill large containers; this is a tap.",
+    "status": "open"
+  },
+  {
+    "context": "osm_block",
+    "source": "Block",
+    "current": "블록",
+    "suggested": "차단 블록",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«블록» alone suggests a city block or paving block; this is a large obstacle placed to stop vehicles.",
+    "status": "open"
+  },
+  {
+    "context": "osm_waste_disposal",
+    "source": "Waste Disposal",
+    "current": "폐기물 처리소",
+    "suggested": "쓰레기 수거장",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«폐기물 처리소» sounds like a waste treatment plant; this is a place with large bins for household rubbish.",
+    "status": "open"
+  },
+  {
+    "context": "osm_pastry",
+    "source": "Pastry Shop",
+    "current": "제과점",
+    "suggested": "케이크 가게",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«제과점» is an everyday word for a bakery, so it means the same as osm_bakery «베이커리»; this shop sells cakes and pastries.",
+    "status": "open"
+  },
+  {
+    "context": "osm_handicraft",
+    "source": "Handicraft Shop",
+    "current": "수공예품점",
+    "suggested": "수공예 공방",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Says a shop selling handmade goods; the feature is a workshop where they are made.",
+    "status": "open"
+  },
+  {
+    "context": "osm_hunting_stand",
+    "source": "Hunting Stand",
+    "current": "수렵대",
+    "suggested": "사냥 망루",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«수렵대» can be heard as a hunting party; this is a raised platform hunters shoot from.",
+    "status": "open"
+  },
+  {
+    "context": "osm_retail",
+    "source": "Retail Shop",
+    "current": "소매점",
+    "suggested": "상가 건물",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«소매점» is a single retail shop; this is a building that contains shops.",
+    "status": "open"
+  },
+  {
+    "context": "osm_chalet",
+    "source": "Chalet",
+    "current": "샬레",
+    "suggested": "독채 펜션",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«샬레» is best known as a Petri dish and doesn't say that this is a rented holiday cottage.",
+    "status": "open"
+  },
+  {
+    "context": "osm_apartment",
+    "source": "Apartment",
+    "current": "아파트 세대",
+    "suggested": "숙박용 아파트",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«아파트 세대» means a household unit in a block of flats; this is a flat that holidaymakers rent.",
+    "status": "open"
+  },
+  {
+    "context": "osm_model_aerodrome",
+    "source": "Model Airfield",
+    "current": "모형 비행장",
+    "suggested": "모형 항공기 비행장",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«모형 비행장» can be heard as a model of an airfield; it is a place for flying model aircraft.",
+    "status": "open"
+  },
+  {
+    "context": "osm_bookmaker",
+    "source": "Betting Shop",
+    "current": "마권 판매소",
+    "suggested": "베팅 업소",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«마권» are horse racing tickets only; a betting shop takes bets on all sports.",
+    "status": "open"
+  },
+  {
+    "context": "osm_adult_gaming_centre",
+    "source": "Gambling Arcade",
+    "current": "도박장",
+    "suggested": "성인 오락실",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Almost the same as osm_gambling «도박시설»; «성인 오락실» is the everyday word for an adults-only arcade with gambling machines.",
+    "status": "open"
+  },
+  {
+    "context": "osm_charging_station",
+    "source": "Charging Station",
+    "current": "충전소",
+    "suggested": "전기차 충전소",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«충전소» alone is also the usual word for an LPG filling station; this is for electric vehicles.",
+    "status": "open"
+  },
+  {
+    "context": "osm_telecommunication",
+    "source": "Telecommunication Shop",
+    "current": "통신기기 판매점",
+    "suggested": "통신사 영업점",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Says a shop selling communication devices; it is the office or shop of a phone or internet company.",
+    "status": "open"
+  },
+  {
+    "context": "osm_educational_institution",
+    "source": "Educational Institution",
+    "current": "교육기관",
+    "suggested": "교육기관 사무소",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Sounds like the school itself, which the comment rules out; it is the organisation's office.",
+    "status": "open"
+  },
+  {
+    "context": "osm_jeweller",
+    "source": "Jewellery Shop",
+    "current": "보석상",
+    "suggested": "귀금속 세공소",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«보석상» is a jewellery shop, the same as osm_jewelry; this is a workshop that makes and repairs jewellery.",
+    "status": "open"
+  },
+  {
+    "context": "osm_internet_cafe",
+    "source": "Internet Cafe",
+    "current": "인터넷 카페",
+    "suggested": "PC방",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "In Korean «인터넷 카페» usually means an online community; the place is called «PC방».",
+    "status": "open"
+  },
+  {
+    "context": "osm_climbing_adventure",
+    "source": "Climbing Adventure",
+    "current": "클라이밍 어드벤처",
+    "suggested": "로프 체험 시설",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "A transliteration that suggests rock climbing; it is a park with rope walks and wires between trees or poles.",
+    "status": "open"
+  },
+  {
+    "context": "osm_vacant",
+    "source": "Vacant Property",
+    "current": "공실 건물",
+    "suggested": "빈 점포",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Says a vacant building; the feature is a single empty shop.",
+    "status": "open"
+  },
+  {
+    "context": "osm_energy",
+    "source": "Energy Company",
+    "current": "에너지 기업",
+    "suggested": "에너지 설비 판매점",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Says an energy corporation; it is a shop selling equipment such as solar panels.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_rigger",
+    "source": "Rigger",
+    "current": "리깅 작업자",
+    "suggested": "요트 밧줄 작업소",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«리깅 작업자» is a transliteration few listeners know, and names a worker; it is a workshop for sailing boat ropes and rigging.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_wilderness_hut",
+    "source": "Wilderness Hut",
+    "current": "야생 대피소",
+    "suggested": "오지 대피소",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«야생 대피소» sounds like a shelter for wildlife; it is a hut for hikers in a remote area.",
+    "status": "open"
+  },
+  {
+    "context": "osm_forestry",
+    "source": "Forestry",
+    "current": "임업",
+    "suggested": "산림 관리 사무소",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«임업» is the forestry industry, not a place; the feature is a forestry office.",
+    "status": "open"
+  },
+  {
+    "context": "osm_airfield",
+    "source": "Airfield",
+    "current": "비행장",
+    "suggested": "군용 비행장",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Same name as osm_aerodrome; this one is a military airfield.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_college",
+    "source": "College",
+    "current": "단과대학",
+    "suggested": "전문대학",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«단과대학» is a faculty within a university, or a small university; the comment says this is not a university.",
+    "status": "open"
+  },
+  {
+    "context": "osm_weir",
+    "source": "Weir",
+    "current": "보",
+    "suggested": "수중보",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "The single syllable «보» is very hard to recognise when heard alone.",
+    "status": "open"
+  },
+  {
+    "context": "osm_slipway",
+    "source": "Boat Ramp",
+    "current": "선박 진수로",
+    "suggested": "보트 경사로",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«선박 진수로» is a technical term for launching ships and is hard to follow by ear; this is a ramp for boats.",
+    "status": "open"
+  },
+  {
+    "context": "osm_sally_port",
+    "source": "Sally Port",
+    "current": "샐리 포트",
+    "suggested": "이중 보안 출입문",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«샐리 포트» is a transliteration that means nothing in Korean; it is a secure entrance with two sets of doors.",
+    "status": "open"
+  },
+  {
+    "context": "osm_kissing_gate",
+    "source": "Kissing Gate",
+    "current": "키싱 게이트",
+    "suggested": "가축 방지 쪽문",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«키싱 게이트» is a transliteration that means nothing in Korean; it is a small gate for one person that keeps livestock in.",
+    "status": "open"
+  },
+  {
+    "context": "osm_hampshire_gate",
+    "source": "Hampshire Gate",
+    "current": "햄프셔 게이트",
+    "suggested": "철조망 문",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«햄프셔 게이트» is a transliteration that means nothing in Korean; it is a piece of wire fence used as a gate.",
+    "status": "open"
+  },
+  {
+    "context": "osm_kent_carriage_gap",
+    "source": "Kent Carriage Gap",
+    "current": "켄트 캐리지 갭",
+    "suggested": "마차 통로",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«켄트 캐리지 갭» is a transliteration that means nothing in Korean; it is a gap between posts for horse-drawn carriages.",
+    "status": "open"
+  },
+  {
+    "context": "osm_bicycle_repair_station",
+    "source": "Bicycle Repair Station",
+    "current": "자전거 수리소",
+    "suggested": "자전거 수리대",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«수리소» suggests a staffed repair shop; this is a stand with tools and a pump.",
+    "status": "open"
+  },
+  {
+    "context": "osm_training_area",
+    "source": "Training Area",
+    "current": "훈련장",
+    "suggested": "군사 훈련장",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "«훈련장» alone can be a sports training ground; this is a military training area.",
+    "status": "changed"
+  },
+  {
+    "context": "osm_range",
+    "source": "Firing Range",
+    "current": "사격장",
+    "suggested": "군 사격장",
+    "severity": "medium",
+    "category": "meaning",
+    "reason": "Same name as the sport shooting ranges osm_shooting and osm_pitch_shooting; this is a military firing range.",
+    "status": "open"
+  },
+  {
+    "context": "osm_entrance_named_with_destination",
+    "source": "%1$s %2$s from %3$s",
+    "current": "%3$s에서 %1$s %2$s",
+    "suggested": "%3$s 쪽 %1$s %2$s",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "«에서» needs a verb after it, so the phrase sounds like an unfinished 'from Hills Road …'.",
+    "status": "open"
+  },
+  {
+    "context": "osm_canoe",
+    "source": "Canoeing",
+    "current": "카누",
+    "suggested": "카누장",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "«카누» alone is the boat; the feature is a place, and most sibling sports end in «장».",
+    "status": "open"
+  },
+  {
+    "context": "osm_fishing",
+    "source": "Fishing",
+    "current": "낚시",
+    "suggested": "낚시터",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "Names the activity; the everyday word for a fishing spot is «낚시터».",
+    "status": "open"
+  },
+  {
+    "context": "osm_equestrian",
+    "source": "Horse Riding",
+    "current": "승마",
+    "suggested": "승마장",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "Names the activity; the place is «승마장», as in osm_pitch_equestrian.",
+    "status": "open"
+  },
+  {
+    "context": "osm_motor",
+    "source": "Motorsport",
+    "current": "모터스포츠",
+    "suggested": "모터스포츠 경기장",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "Names the activity; the comment says it is a place for motorsport.",
+    "status": "open"
+  },
+  {
+    "context": "osm_sailing",
+    "source": "Sailing",
+    "current": "세일링장",
+    "suggested": "요트장",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "«세일링장» is not a word Korean speakers use.",
+    "status": "open"
+  },
+  {
+    "context": "osm_upholsterer",
+    "source": "Upholsterer",
+    "current": "가구 덮개 수선점",
+    "suggested": "가구 천갈이점",
+    "severity": "low",
+    "category": "terminology",
+    "reason": "«가구 덮개 수선점» literally means repairing furniture covers; reupholstering is «천갈이».",
+    "status": "open"
+  }
+]
