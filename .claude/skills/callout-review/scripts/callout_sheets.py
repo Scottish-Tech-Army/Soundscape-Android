@@ -96,14 +96,20 @@ def written_by_people(qualifier):
     return found
 
 
-def situation(callout):
+# The app never makes these in a vehicle, so a ride's recording has them from the walk to or from it
+ON_FOOT = re.compile(r"DirectionsAheadRoad|DirectionsName(Goes|Continues)|IntersectionApproaching")
+
+
+def situation(callout, strings):
     clip, moment, *_ = callout.split("/")
     for name, text in ASKED:
         if name in moment:
             return text
     if clip == "templates":
         return "Spoken by the app; no other context"
-    return f"Automatic, travelling by {RIDING[clip]}" if clip in RIDING else "Automatic, walking"
+    if clip not in RIDING or any(ON_FOOT.match(s) for s in strings):
+        return "Automatic, walking"
+    return f"Automatic, travelling by {RIDING[clip]}"
 
 
 def make(out, qualifiers):
@@ -135,7 +141,7 @@ def make(out, qualifiers):
         people = written_by_people(qualifier)
         sheet, key, used, last = [], [], {}, None
         for n, id in enumerate(chosen, 1):
-            when = situation(id)
+            when = situation(id, lines["en"][id]["strings"])
             if when != last:
                 sheet.append(f"\n[{when}]")
                 last = when

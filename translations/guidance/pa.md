@@ -227,4 +227,6 @@ Left for a speaker:
 - `directions_name_goes_left` (and 4 like it): «%1$s, ਖੱਬੇ ਪਾਸੇ ਜਾਂਦੀ ਹੈ» → «%1$s, ਖੱਬੇ ਪਾਸੇ ਨੂੰ». Heard as: A footpath goes left, with a feminine verb, as if something else were going.
 - `directions_along_traveling_n` (and 15 like it): «%1$s 'ਤੇ ਉੱਤਰ ਵੱਲ ਸਫ਼ਰ» → «%1$s 'ਤੇ ਉੱਤਰ ਵੱਲ ਸਫ਼ਰ ਕਰਦੇ ਹੋਏ». Heard as: On the M80 a journey towards the north-east towards Cumbernauld.
 
-Left for code: the app's own words need the oblique before a postposition («ਦਰਵਾਜ਼ਾ ਤੱਕ» → «ਦਰਵਾਜ਼ੇ ਤੱਕ»), with a marker like the Slovenian one (C18).
+The app's own words need the oblique before a postposition («ਦਰਵਾਜ਼ਾ ਤੱਕ» → «ਦਰਵਾਜ਼ੇ ਤੱਕ»). That was left for code: see the next entry.
+
+**2026-12-29 — the oblique of the app's own words is chosen in code (C18), no speaker involved.** 61 templates now write a name and its postposition as «{pa:%1$s|'ਤੇ}». «ਪੈਦਲ ਰਸਤਾ 'ਤੇ» → «ਪੈਦਲ ਰਸਤੇ 'ਤੇ», «ਦਰਵਾਜ਼ਾ ਤੱਕ» → «ਦਰਵਾਜ਼ੇ ਤੱਕ», «ਪੈਦਲ ਰਸਤਾ, X ਤੱਕ 'ਤੇ» → «ਪੈਦਲ ਰਸਤੇ 'ਤੇ, X ਤੱਕ». AI choices, `unconfirmed`.

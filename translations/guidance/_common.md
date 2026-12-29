@@ -195,6 +195,8 @@ screens.
 | et | «{kuni %2$s}» | "as far as": an ordinary word takes the ending («peronini»), a name keeps «kuni» |
 | sl, sr | «Na {sl-loc:%1$s}», «до {sr-gen:%2$s}»: the marker names the case (loc, gen, acc, and ins for sl) | the app's own words for ways and common places are declined and go lowercase («Na pešpoti», «до паркинга»); map names and other words stay as they are |
 | ta | «{ta:%1$s இல்}», «{ta:%1$s இலிருந்து}», «{ta:%1$s-க்கு}», «{ta:%1$s-ஐ}» | a name ending in a Tamil word is joined to the ending («சாலையில்», «தெருவுக்கு», «பாலத்தை»); any other name keeps it apart |
+| mr, pa | «{mr:%1$s\|वर}», «{pa:%1$s\|'ਤੇ}» (the bar is written plain in the string): a name, then the postposition and what belongs to it | the last word of the name takes the oblique if it is one of the app's own («वाटेवर», «ਰਸਤੇ 'ਤੇ»), and in Marathi the postposition joins it; when a description starts with the way, the postposition goes on the way («वाटेवर, डेड एंडपर्यंत»); map names stay as they are |
+| en_GB | «On {en:%1$s}», «Passing over {en-over:%1$s}» | "the" before road numbers, railway lines, canals, towpaths and tunnels («the M80»), "a" or "the" before a way without a name («a path», «the path to Lennox Park»); `en-over` is for what is crossed, and also adds "the" to a river («the Allander Water»). US English has no markers |
 | fr, fr_CA, es, it, pt, pt_BR | «{fr:de %1$s}», «{es:por %1$s}», «{it:a %1$s}», «{pt:na %1$s}»: a preposition and a map name, tagged with the language | the article is added and fused from the name: fr «le long de la rue de Rivoli», «au boulevard Haussmann», «du Bon Marché»; es «por la avenida de Mayo», «del Corte Inglés» (only «el» contracts); it «alla Scala», «sul Corso» (no article before via/piazza); pt «no Largo do Carmo», «na Rua Augusta», «ao Mercado». A name with no known type keeps the template's wording. A road number is feminine: «le long de la M80», «sur l’A7», «por la A-7», «sulla SS1», «na BR-101» (but «no IC19») |
 | ca | «{ca:a %1$s}», «{ca:de %1$s}», «{ca:per %1$s}», «{ca:entre %1$s}», «{ca:i %1$s}» | as for the other Romance languages: «al carrer Major», «pel passeig de Gràcia», «l'avinguda Diagonal», «d'Olot», «al Prat»; road numbers by letter name («l'M80», «la C-32») |
 | sv, da, nb, nl | «{sv:På %1$s}», «{da:På %1$s}», «{nb:langs %1$s}», «{nl:Op %1$s}» | a way without a name takes its article («På en väg som går mellan…», «Op een pad»), because «På väg» and «Op weg» mean "on the way"; it is recognised by the app's own type name followed by one of the `confect_name_*` linking words, so a street name is left alone |
@@ -207,8 +209,8 @@ screens.
 So **keep** these markers in translations and never replace them with one
 fixed form: a bare «와» or «a» is wrong for some names. A marker that isn't
 in the table is read aloud as written. Add it to the code (with a test)
-before translations start using it. If you rename a way type or a linking word in sv, da, nb, nl
-or el, `GrammarMarkerStringsTest` fails until the word lists in the code match. Anything shared rather than shown or
+before translations start using it. If you rename a way type or a linking word in sv, da, nb, nl,
+el, mr, pa or en_GB, `GrammarMarkerStringsTest` fails until the word lists in the code match. Anything shared rather than shown or
 spoken (the share-location message) is left as written.
 
 ## C10 — `confect_name_to` means "a path that leads to", not "from … to"

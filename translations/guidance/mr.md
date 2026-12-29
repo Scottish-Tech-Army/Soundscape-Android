@@ -209,4 +209,6 @@ Left for a speaker:
 - `directions_generic_tram` (and 1 like it): «ट्राम मार्ग» → «ट्राम लाईन». Heard as: Tram line, on, and close to West End.
 - `osm_pier`: «धक्का» → «जेट्टी». Heard as: A shove, a jolt.
 
-Left for code: the app's own words before a postposition («वाट वर», «फलाट कडे») need a case marker like the Slovenian one (C18).
+The app's own words before a postposition («वाट वर», «फलाट कडे») were left for code: see the next entry.
+
+**2026-12-29 — endings on the app's own words are chosen in code (C18), no speaker involved.** 59 templates now write a name and its postposition as «{mr:%1$s|वर}». «वाट वर» → «वाटेवर», «रस्ता जवळ» → «रस्त्याजवळ», «पायऱ्या मार्गे» → «पायऱ्यांमार्गे», «वाट, डेड एंडपर्यंत वर» → «वाटेवर, डेड एंडपर्यंत». Map names keep the postposition apart, now always with a space («Main Street वरून»). The endings are AI choices, `unconfirmed`.

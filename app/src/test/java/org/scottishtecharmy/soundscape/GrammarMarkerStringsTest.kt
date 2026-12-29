@@ -130,11 +130,55 @@ class GrammarMarkerStringsTest {
         }
     }
 
+    /** «वाटेवर, डेड एंडपर्यंत»: the postposition is on the way itself, wherever that is in the description */
+    @Test
+    fun everyUnnamedWayTakesItsPostposition() {
+        for (language in listOf("mr", "pa")) {
+            val strings = strings(language)
+            val onRoad = strings.getValue("directions_on_road")
+            for (way in ways) {
+                val name = strings.getValue(way)
+                val bare = resolveGrammarMarkers(fill(onRoad, name))
+                assertTrue("$language $way: $bare", language == "pa" || !bare.contains(' ') || !bare.endsWith(" वर"))
+                for (description in descriptions) {
+                    val described = resolveGrammarMarkers(fill(strings.getValue(description), name, "Aa", "Bb"))
+                    val spoken = resolveGrammarMarkers(fill(onRoad, described))
+                    assertTrue("$language $way $description: $spoken", spoken.startsWith("$bare, ") || spoken.endsWith(bare))
+                }
+            }
+        }
+    }
+
+    @Test
+    fun everyUnnamedPlaceJoinsItsMarathiPostposition() {
+        val strings = strings("mr")
+        for (place in places + ways) {
+            val spoken = resolveGrammarMarkers(fill(strings.getValue("directions_near_name"), strings.getValue(place)))
+            assertEquals("$place: $spoken", false, spoken.endsWith(" जवळ"))
+        }
+    }
+
+    @Test
+    fun everyUnnamedWayGetsItsEnglishArticle() {
+        val strings = strings("en-rGB")
+        val onRoad = strings.getValue("directions_on_road")
+        for (way in ways) {
+            val name = strings.getValue(way)
+            val bare = resolveGrammarMarkers(fill(onRoad, name))
+            assertEquals(if (way == "osm_steps") "On steps" else "On a ${name.lowercase()}", bare)
+            for (description in descriptions) {
+                val described = resolveGrammarMarkers(fill(strings.getValue(description), name, "Aa", "Bb"))
+                val spoken = resolveGrammarMarkers(fill(onRoad, described))
+                assertTrue("$way $description: $spoken", spoken.startsWith("On the ${name.lowercase()} "))
+            }
+        }
+    }
+
     @Test
     fun noMarkerIsLeftToBeReadAloud() {
-        for (language in articles.keys + listOf("ca", "fr", "fr-rCA", "es", "it", "pt", "pt-rBR", "et", "fi", "sl", "sr", "ta")) {
+        for (language in articles.keys + listOf("ca", "fr", "fr-rCA", "es", "it", "pt", "pt-rBR", "et", "fi", "sl", "sr", "ta", "mr", "pa", "en-rGB")) {
             for ((key, template) in strings(language)) {
-                if (!template.contains(Regex("\\{((fr|es|it|pt|ca|sv|da|nb|nl|el|ta):|(sl|sr)-|kuni |[Tt]eel |[Tt]änaval |[Tt]iellä |[Kk]adulla )"))) continue
+                if (!template.contains(Regex("\\{((fr|es|it|pt|ca|sv|da|nb|nl|el|ta|mr|pa|en|en-over):|(sl|sr)-|kuni |[Tt]eel |[Tt]änaval |[Tt]iellä |[Kk]adulla )"))) continue
                 val spoken = resolveGrammarMarkers(fill(template, "Aa", "Bb", "Cc", "Dd"))
                 assertEquals("$language $key: $spoken", false, spoken.contains('{') || spoken.contains('}'))
             }

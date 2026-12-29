@@ -4,8 +4,8 @@ package org.scottishtecharmy.soundscape.i18n
  * Resolves the "either form" markers that translators write when a word's form depends on the
  * text a placeholder is replaced with, e.g. Hungarian «a(z) %1$s», Korean «%1$s을(를)»,
  * Turkish «%1$s'{DA}», Finnish «{Tiellä %1$s}», Estonian «{Tänaval %1$s}», the Romance
- * «le long {fr:de %1$s}», the Germanic «{sv:På %1$s}», the Greek «{el:Στην %1$s}» or the Slovenian
- * «Na {sl-loc:%1$s}».
+ * «le long {fr:de %1$s}», the Germanic «{sv:På %1$s}», the Greek «{el:Στην %1$s}», the Slovenian
+ * «Na {sl-loc:%1$s}», the Marathi «{mr:%1$s|वर}» or the UK English «On {en:%1$s}».
  *
  * A translation can't pick the right form because it doesn't know the street or place name that
  * will be filled in, so it writes both. On screen that's merely awkward, but a screen reader
@@ -20,7 +20,7 @@ fun resolveGrammarMarkers(text: String): String {
     val hungarian = resolveHungarianArticles(resolveHungarianTerminative(resolveHungarianRoadCase(text)))
     val articles = resolveGreekArticles(resolveGermanicArticles(resolveRomanceArticles(hungarian)))
     val finnic = resolveEstonianTerminative(resolveEstonianRoadCase(resolveFinnishRoadCase(articles)))
-    val cases = resolveTamilCases(resolveSlavicCases(finnic))
+    val cases = resolvePostpositions(resolveTamilCases(resolveSlavicCases(resolveEnglishArticles(finnic))))
     return resolveTurkishSuffixes(resolveKoreanParticles(cases))
 }
 
