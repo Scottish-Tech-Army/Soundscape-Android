@@ -715,6 +715,8 @@
     <string name="number_decimal_separator">.</string>
     <!-- Spoken form of the decimal separator, used in screen-reader content descriptions where punctuation gets mispronounced (e.g. iOS VoiceOver reads "1.05" as "one dot oh five"). Surround with spaces so it reads as a discrete word, e.g. " point " (English), " Komma " (German), " virgule " (French). -->
     <string name="number_decimal_separator_a11y"> point </string>
+    <!-- The comma put between two parts of a phrase that the app joins itself, such as the distance and the direction in "15 metres, South East", or the names in a spoken list. Give only your language's comma, with no space: "," in most languages, "،" in Arabic and Persian, "、" in Japanese. The app adds the space. -->
+    <string name="list_separator">,</string>
     <!-- Byte count, fewer than 1000 bytes. %s is a number, "950 B". The singular form is only ever used for exactly 1 (or -1). -->
     <plurals name="bytes_format_b">
         <item quantity="one">%1$s B</item>

@@ -1500,6 +1500,7 @@ Sigue informándonos de cualquier problema, por pequeño que sea, a través de �
     </plurals>
     <string name="number_decimal_separator">,</string>
     <string name="number_decimal_separator_a11y">coma</string>
+    <string name="list_separator">,</string>
     <plurals name="bytes_format_b">
         <item quantity="one">%1$s B</item>
         <item quantity="many">%1$s B</item>

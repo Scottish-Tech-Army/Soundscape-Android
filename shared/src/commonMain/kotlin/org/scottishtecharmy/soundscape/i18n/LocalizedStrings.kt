@@ -25,7 +25,29 @@ interface LocalizedStrings {
      */
     val fractionalPluralQuantity: Int get() = 2
 
+    /**
+     * What goes between two parts of a phrase that are joined in code, such as the distance and
+     * the direction of "15 metres, South East", or the names in a spoken list. It is the
+     * language's own comma with the space that follows it: ", " in English, "، " in Persian and
+     * Arabic, "、" in Japanese.
+     */
+    val listSeparator: String get() = ", "
+
     fun resolveFeatureClass(key: String): String?
+}
+
+/**
+ * Turns the `list_separator` string, which holds only the comma because resource files don't keep
+ * a trailing space reliably, into the text to put between two parts. The full-width commas of
+ * Chinese and Japanese carry their own spacing, so they get no space.
+ */
+fun listSeparatorFromMark(mark: String): String {
+    val trimmed = mark.trim()
+    return when {
+        trimmed.isEmpty() -> ", "
+        trimmed.last() in "、，" -> trimmed
+        else -> "$trimmed "
+    }
 }
 
 /**
@@ -90,6 +112,7 @@ enum class StringKey {
     DirectionsNameContinuesAhead,
     NumberDecimalSeparator,
     NumberDecimalSeparatorA11y,
+    ListSeparator,
     RelativeClockDirection,
     RelativeClockHour1,
     RelativeClockHour2,

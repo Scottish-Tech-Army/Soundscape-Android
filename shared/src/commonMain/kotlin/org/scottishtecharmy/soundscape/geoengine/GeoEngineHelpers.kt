@@ -228,13 +228,14 @@ fun formatDistanceAndDirection(
     }
 
     var headingText = ""
+    val listSeparator = localized?.listSeparator ?: ", "
     if (heading != null) {
         if (userHeading == null) {
             if (localized != null) {
                 val key =
                     if (abbreviatedDirection) getCompassLabelAbbreviated(heading.toInt())
                     else getCompassLabel(heading.toInt())
-                headingText = ", " + localized.get(key)
+                headingText = listSeparator + localized.get(key)
             }
         } else {
             // COMPASS gives left/right here: a caller that wants a compass point in that mode
@@ -242,7 +243,7 @@ fun formatDistanceAndDirection(
             when (directionMode) {
                 DirectionMode.CLOCK_FACE -> {
                     val timeHeading = getRelativeClockTime(heading.toInt(), userHeading.toInt())
-                    headingText = ", " +
+                    headingText = listSeparator +
                             (localized?.get(
                                 StringKey.RelativeClockDirection,
                                 localized.get(getRelativeClockHourLabel(timeHeading))
@@ -253,14 +254,14 @@ fun formatDistanceAndDirection(
                 DirectionMode.DEGREES -> {
                     val relativeHeading = (heading - userHeading)
                     val degrees = normalizeHeading(((relativeHeading / 5.0).roundToInt() * 5))
-                    headingText = ", " +
+                    headingText = listSeparator +
                             (localized?.getPlural(PluralKey.RelativeDegreesDirection, degrees, degrees.toString())
                                 ?: "at $degrees degrees")
                 }
 
                 else -> {
                     val labelKey = getRelativeLeftRightLabel((heading - userHeading).toInt())
-                    headingText = ", " + (localized?.get(labelKey) ?: when (labelKey) {
+                    headingText = listSeparator + (localized?.get(labelKey) ?: when (labelKey) {
                         StringKey.RelativeLeftRightDirectionAhead -> "Ahead"
                         StringKey.RelativeLeftRightDirectionAheadRight -> "Ahead to the right"
                         StringKey.RelativeLeftRightDirectionRight -> "Right"

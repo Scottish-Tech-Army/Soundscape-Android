@@ -1125,6 +1125,7 @@ Silakan terus laporkan masalah apa pun, sekecil apa pun itu, melalui “Hubungi 
     </plurals>
     <string name="number_decimal_separator">,</string>
     <string name="number_decimal_separator_a11y">koma</string>
+    <string name="list_separator">,</string>
     <plurals name="bytes_format_b">
         <item quantity="other">%1$s B</item>
     </plurals>

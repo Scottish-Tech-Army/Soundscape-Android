@@ -221,7 +221,7 @@ class SoundscapeActionExecutor(
      * a comma in every translation, so the names follow it directly.
      */
     private fun spokenList(leadIn: StringKey, names: List<String>): String =
-        "${strings.get(leadIn)} ${names.joinToString(", ")}"
+        "${strings.get(leadIn)} ${names.joinToString(strings.listSeparator)}"
 
     /**
      * Issues a callout, first checking the two things it silently needs: a position

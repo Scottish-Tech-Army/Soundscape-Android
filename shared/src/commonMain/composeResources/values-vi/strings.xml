@@ -911,6 +911,7 @@ Vui lòng tiếp tục báo cáo bất kỳ vấn đề nào bạn gặp phải,
     </plurals>
     <string name="number_decimal_separator">,</string>
     <string name="number_decimal_separator_a11y">phẩy</string>
+    <string name="list_separator">,</string>
     <plurals name="bytes_format_b">
         <item quantity="other">%1$s B</item>
     </plurals>
