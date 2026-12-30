@@ -26,6 +26,7 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
+import org.scottishtecharmy.soundscape.i18n.listSeparatorFromMark
 import androidx.compose.runtime.derivedStateOf
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -45,6 +46,7 @@ import androidx.compose.ui.unit.dp
 import org.jetbrains.compose.resources.stringResource
 import org.scottishtecharmy.soundscape.platform.testTagsAsResourceId
 import org.scottishtecharmy.soundscape.resources.Res
+import org.scottishtecharmy.soundscape.resources.list_separator
 import org.scottishtecharmy.soundscape.resources.no_language_selected
 import org.scottishtecharmy.soundscape.resources.offline_maps_free_space
 import org.scottishtecharmy.soundscape.ui.theme.spacing
@@ -131,7 +133,7 @@ fun StorageDropDownMenu(
                 Text(
                     text = if (storageSelected) {
                         storages[selectedStorageIndex].description +
-                                ", " +
+                                listSeparatorFromMark(stringResource(Res.string.list_separator)) +
                                 stringResource(Res.string.offline_maps_free_space).format(storages[selectedStorageIndex].availableString)
                     } else {
                         stringResource(Res.string.no_language_selected)

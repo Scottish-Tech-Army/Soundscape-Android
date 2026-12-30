@@ -1500,6 +1500,7 @@ Continue relatando quaisquer problemas, por menores que sejam, por meio de “Co
     </plurals>
     <string name="number_decimal_separator">,</string>
     <string name="number_decimal_separator_a11y">vírgula</string>
+    <string name="list_separator">,</string>
     <plurals name="bytes_format_b">
         <item quantity="one">%1$s B</item>
         <item quantity="many">%1$s B</item>

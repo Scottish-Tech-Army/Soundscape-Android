@@ -1130,6 +1130,7 @@ Da fatan za a ci gaba da ba da rahoton duk wata matsala, ko da ƙarama ce, ta ha
     </plurals>
     <string name="number_decimal_separator">.</string>
     <string name="number_decimal_separator_a11y">digo</string>
+    <string name="list_separator">,</string>
     <plurals name="bytes_format_b">
         <item quantity="one">%1$s B</item>
         <item quantity="other">%1$s B</item>

@@ -1494,6 +1494,7 @@ Ne kadar küçük olursa olsun karşılaştığınız sorunları lütfen ana men
     </plurals>
     <string name="number_decimal_separator">,</string>
     <string name="number_decimal_separator_a11y">virgül</string>
+    <string name="list_separator">,</string>
     <plurals name="bytes_format_b">
         <item quantity="one">%1$s B</item>
         <item quantity="other">%1$s B</item>

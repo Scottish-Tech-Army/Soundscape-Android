@@ -1506,6 +1506,7 @@
     </plurals>
     <string name="number_decimal_separator">,</string>
     <string name="number_decimal_separator_a11y">запятая</string>
+    <string name="list_separator">,</string>
     <plurals name="bytes_format_b">
         <item quantity="one">%1$s Б</item>
         <item quantity="few">%1$s Б</item>

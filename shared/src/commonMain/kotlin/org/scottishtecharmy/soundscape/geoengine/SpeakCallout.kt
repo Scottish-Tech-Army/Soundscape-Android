@@ -65,9 +65,10 @@ fun speakCalloutCommon(
                         ruler = CheapRuler(location.latitude)
                     val distance = ruler.distance(location, resultLocation)
                     val heading = ruler.bearing(location, resultLocation)
-                    result.text + ", " + formatDistanceAndDirection(
+                    val strings = ComposeLocalizedStrings()
+                    result.text + strings.listSeparator + formatDistanceAndDirection(
                         distance, heading,
-                        ComposeLocalizedStrings(),
+                        strings,
                         lastGeometry.heading(),
                         directionMode = directionMode,
                         speed = lastGeometry.speed
