@@ -13,6 +13,7 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.wrapContentHeight
 import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.VolumeMute
@@ -89,8 +90,8 @@ import org.scottishtecharmy.soundscape.resources.behavior_experiences_route_nav_
 import org.scottishtecharmy.soundscape.resources.callouts_action_more_info
 import org.scottishtecharmy.soundscape.resources.markers_action_add_to_markers
 import org.scottishtecharmy.soundscape.resources.location_detail_full_screen_hint
-import org.scottishtecharmy.soundscape.resources.permissions_button
-import org.scottishtecharmy.soundscape.resources.permissions_required
+import org.scottishtecharmy.soundscape.resources.home_location_problem_button
+import org.scottishtecharmy.soundscape.resources.home_location_problem
 import org.scottishtecharmy.soundscape.resources.route_beacon_progress
 import org.scottishtecharmy.soundscape.resources.route_detail_action_next
 import org.scottishtecharmy.soundscape.resources.route_detail_action_next_disabled_hint
@@ -110,6 +111,7 @@ import org.scottishtecharmy.soundscape.resources.search_nearby_screen_title
 import org.scottishtecharmy.soundscape.resources.search_use_current_location
 import org.scottishtecharmy.soundscape.screens.activationHint
 import org.scottishtecharmy.soundscape.screens.home.data.LocationDescription
+import org.scottishtecharmy.soundscape.screens.markers_routes.components.CustomButton
 import org.scottishtecharmy.soundscape.screens.talkbackDescription
 import org.scottishtecharmy.soundscape.screens.talkbackHint
 import org.scottishtecharmy.soundscape.services.BeaconState
@@ -208,7 +210,6 @@ fun SharedHomeContent(
     streetPreviewState: StreetPreviewState,
     streetPreviewFunctions: StreetPreviewFunctions,
     routeFunctions: RouteFunctions,
-    goToAppSettings: () -> Unit,
     map: FullScreenableMap,
     permissionsRequired: Boolean,
     showMap: Boolean,
@@ -342,7 +343,9 @@ fun SharedHomeContent(
                 // display preference with nothing to do with permissions, so with the map on
                 // (the default) or before any fix had arrived at all, it could never render.
                 if (permissionsRequired) {
-                    PermissionsRequiredBanner(goToAppSettings = goToAppSettings)
+                    PermissionsRequiredBanner(
+                        onTroubleshoot = { onNavigate(SharedRoutes.TROUBLESHOOTING) },
+                    )
                 }
                 if (location != null) {
                     val currentRoute = routePlayerState.routeData
@@ -607,10 +610,10 @@ fun SharedHomeContent(
 }
 
 @Composable
-private fun PermissionsRequiredBanner(goToAppSettings: () -> Unit) {
+private fun PermissionsRequiredBanner(onTroubleshoot: () -> Unit) {
     Column {
         Text(
-            stringResource(Res.string.permissions_required),
+            stringResource(Res.string.home_location_problem),
             style = MaterialTheme.typography.bodyLarge,
             color = MaterialTheme.colorScheme.onSurface,
             textAlign = TextAlign.Center,
@@ -619,14 +622,18 @@ private fun PermissionsRequiredBanner(goToAppSettings: () -> Unit) {
                 .fillMaxWidth()
                 .mediumPadding(),
         )
-        NavigationButton(
-            onClick = { goToAppSettings() },
-            text = stringResource(Res.string.permissions_button),
-            horizontalPadding = spacing.small,
+        // Not a NavigationButton: beside its chevron, a long word is broken in two on a phone with a
+        // large display size
+        CustomButton(
+            onClick = onTroubleshoot,
             modifier = Modifier
                 .fillMaxWidth()
-                .mediumPadding()
-                .testTag("homeAppSettings"),
+                .padding(horizontal = spacing.small)
+                .testTag("homeTroubleshooting"),
+            shape = RoundedCornerShape(spacing.small),
+            text = stringResource(Res.string.home_location_problem_button),
+            textStyle = MaterialTheme.typography.bodyLarge,
+            fontWeight = FontWeight.Bold,
         )
     }
 }

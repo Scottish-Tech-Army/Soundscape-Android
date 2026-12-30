@@ -24,6 +24,16 @@ fun mediaVolumeDescription(context: Context): String {
     return "$volume/$max ($percent%)$muted"
 }
 
+/** The same volume as [mediaVolumeDescription], 0-100, and never 0 unless there is no sound. */
+fun mediaVolumePercent(context: Context): Int {
+    val audioManager = context.getSystemService(Context.AUDIO_SERVICE) as AudioManager
+    if (audioManager.isStreamMute(AudioManager.STREAM_MUSIC)) return 0
+    val volume = audioManager.getStreamVolume(AudioManager.STREAM_MUSIC)
+    val max = audioManager.getStreamMaxVolume(AudioManager.STREAM_MUSIC)
+    if (volume <= 0 || max <= 0) return 0
+    return (volume * 100 / max).coerceAtLeast(1)
+}
+
 @Suppress("NewApi") // Inlined int constants, safe on all API levels
 private val typeNames = mapOf(
     AudioDeviceInfo.TYPE_BUILTIN_EARPIECE to "Built-in Earpiece",

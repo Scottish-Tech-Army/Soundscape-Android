@@ -77,7 +77,6 @@ class HomeRouteDetailsNavigationTest {
                     streetPreviewState = org.scottishtecharmy.soundscape.geoengine.StreetPreviewState(),
                     streetPreviewFunctions = StreetPreviewFunctions(),
                     routeFunctions = RouteFunctions(),
-                    goToAppSettings = {},
                     map = rememberFullScreenableMap(
                         mapCenter = null,
                         userLocation = null,

@@ -1,6 +1,5 @@
 package org.scottishtecharmy.soundscape
 
-import kotlin.math.roundToInt
 import kotlinx.cinterop.BetaInteropApi
 import kotlinx.cinterop.ExperimentalForeignApi
 import org.scottishtecharmy.soundscape.geoengine.utils.ResourceMapper
@@ -11,8 +10,6 @@ import org.scottishtecharmy.soundscape.platform.appVersionName
 import platform.AVFAudio.AVAudioSession
 import platform.AVFAudio.AVAudioSessionPortDescription
 import platform.AVFAudio.currentRoute
-import platform.AVFAudio.outputVolume
-import platform.CoreLocation.CLAccuracyAuthorization
 import platform.CoreLocation.CLAuthorizationStatus
 import platform.CoreLocation.CLLocationManager
 import platform.CoreLocation.kCLAuthorizationStatusAuthorizedAlways
@@ -129,13 +126,6 @@ private fun buildSupportSubject(): String {
     return "Soundscape Feedback (iOS $osVersion, Apple $deviceModel, $language, ${appVersionName()})"
 }
 
-/**
- * The system output volume for the current route (the hardware volume buttons), 0-1. iOS has no
- * separate media/ringer split for app audio, so this is the volume Soundscape plays at.
- */
-private fun mediaVolumeDescription(): String =
-    "${(AVAudioSession.sharedInstance().outputVolume * 100).roundToInt()}%"
-
 @OptIn(ExperimentalForeignApi::class)
 private fun buildSupportReport(
     service: IosSoundscapeService,
@@ -164,7 +154,7 @@ private fun buildSupportReport(
         append(reportLine("Audio Input", "${port.portName} (${port.portType})"))
     }
 
-    append(reportLine("Media volume", mediaVolumeDescription()))
+    append(reportLine("Media volume", "${mediaVolumePercent()}%"))
 
     for ((key, value) in permissions) append(reportLine(key, value))
 
@@ -200,10 +190,8 @@ private fun permissionsDescription(): List<Pair<String, String>> {
     val result = mutableListOf<Pair<String, String>>()
     val locationManager = CLLocationManager()
     result += "Permission: Location" to locationStatusName(locationManager.authorizationStatus)
-    result += "Location accuracy" to when (locationManager.accuracyAuthorization) {
-        CLAccuracyAuthorization.CLAccuracyAuthorizationFullAccuracy -> "Precise"
-        CLAccuracyAuthorization.CLAccuracyAuthorizationReducedAccuracy -> "Approximate (Precise Location off)"
-    }
+    result += "Location accuracy" to
+        if (locationManager.isPrecise()) "Precise" else "Approximate (Precise Location off)"
     result += "Permission: Motion & Fitness" to
         motionStatusName(CMPedometer.authorizationStatus())
     if (IosHeadTrackingProvider.isHeadphoneMotionSupported()) {

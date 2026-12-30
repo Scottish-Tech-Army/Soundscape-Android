@@ -68,6 +68,18 @@ Allow?" prompt. That prompt appeared when the app came back to the foreground. S
 real Always for walking with the phone locked, which is why main asks for it (see
 `isPermissionGranted`).
 
+What the user is told depends on the state:
+
+| State | Home screen | Troubleshooting screen |
+|---|---|---|
+| Not asked yet | nothing | says what to choose, and a tap shows the prompt |
+| Denied, or Location Services off | warning | problem, and a tap opens Settings |
+| While Using, once the upgrade prompt has been used | warning | problem, and a tap opens Settings |
+| Always, provisional or real | nothing | OK, with advice to check Settings if callouts stop when locked |
+| Always, but Precise Location off | nothing | problem, and a tap opens Settings |
+
+The app can't tell provisional Always from real Always, so never warn about it as if it were known.
+
 Step counts can't show suspension either: `GpxRecorder` samples the pedometer only when it stores
 a fix, so no fixes means no step data.
 
