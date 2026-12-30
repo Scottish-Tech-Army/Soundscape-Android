@@ -227,3 +227,13 @@ The two `first_launch_callouts_example_*` texts changed with «continua à esque
 - `street_description_intersection`: «Perto do cruzamento de %1$s» → «Perto do cruzamento {pt:de %1$s}». Heard as: Near the junction of Main Street, Station Road; the list sounds unfinished.
 - `action_no_location`: «O Soundscape ainda não sabe onde está» → «O Soundscape ainda não sabe a sua localização». Heard as: 'Soundscape doesn't yet know where it is'.
 - `callouts_no_beacon_active` (and 2 like it): «Nenhum sinal ativo» → «Nenhum Sinal de Áudio ativo». Heard as: 'No active signal', like no phone or GPS signal; 'a stationary signal'.
+
+**2026-12-30 — full review and blind callout review, no speaker involved.** All 1719 units read by `/translation-review` and 334 callouts by `/callout-review`; 66 and 12 findings, and the 22 strings of the medium ones applied. All AI choices, `unconfirmed`.
+- `directions_facing_*` and `directions_along_facing_*` (16 strings): «Virado para norte» → «De frente para norte». Masculine (C15). This departs from Microsoft's wording; ask a speaker whether the generic masculine would have been accepted.
+- `directions_at_junction_inline`: «{pt:em %1$s}» → «junto {pt:a %1$s}»; `directions_on_road_at_junction`: «{pt:Na %1$s} {pt:em %2$s}» → «{pt:Na %1$s}, junto {pt:a %2$s}». Heard as: on exit 5, as if leaving the motorway. Gives «junto à saída 5».
+- `callouts_audio_beacon_distance`: «O sinal está atualmente a…» → «O Sinal de Áudio está atualmente a…». Heard as: a traffic or phone signal.
+- `confect_name_joins`: «%1$s que liga %2$s e %3$s» → «%1$s que liga %2$s {pt:a %3$s}». Heard as: three things joined by «e».
+- `faq_controlling_what_you_hear_answer`: «*Silencioso* para todos os avisos» → «*Silencioso* interrompe todos os avisos». After a label «para» is read as the preposition.
+- `osm_watering_place` «Abrevadouro» → «Bebedouro para animais»: the old word is Spanish, not Portuguese.
+
+Left out: the iOS button names in `first_launch_permissions_location_always` (they look like the Brazilian labels; not checked on a pt-PT device). Code faults, not translation: the app's own words get no article after «para» («para Plataforma», «para Marco do correio») because the word table in `GrammarMarkers.kt` lacks them; and the motorway replay opens with the on-foot «a caminhar em direção a nordeste».
