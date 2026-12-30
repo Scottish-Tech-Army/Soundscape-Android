@@ -91,7 +91,6 @@ import org.scottishtecharmy.soundscape.resources.callouts_action_more_info
 import org.scottishtecharmy.soundscape.resources.markers_action_add_to_markers
 import org.scottishtecharmy.soundscape.resources.location_detail_full_screen_hint
 import org.scottishtecharmy.soundscape.resources.home_location_problem_button
-import org.scottishtecharmy.soundscape.resources.home_location_problem
 import org.scottishtecharmy.soundscape.resources.route_beacon_progress
 import org.scottishtecharmy.soundscape.resources.route_detail_action_next
 import org.scottishtecharmy.soundscape.resources.route_detail_action_next_disabled_hint
@@ -111,6 +110,8 @@ import org.scottishtecharmy.soundscape.resources.search_nearby_screen_title
 import org.scottishtecharmy.soundscape.resources.search_use_current_location
 import org.scottishtecharmy.soundscape.screens.activationHint
 import org.scottishtecharmy.soundscape.screens.home.data.LocationDescription
+import org.scottishtecharmy.soundscape.screens.home.troubleshooting.SystemCheck
+import org.scottishtecharmy.soundscape.screens.home.troubleshooting.locationWarningText
 import org.scottishtecharmy.soundscape.screens.markers_routes.components.CustomButton
 import org.scottishtecharmy.soundscape.screens.talkbackDescription
 import org.scottishtecharmy.soundscape.screens.talkbackHint
@@ -211,7 +212,7 @@ fun SharedHomeContent(
     streetPreviewFunctions: StreetPreviewFunctions,
     routeFunctions: RouteFunctions,
     map: FullScreenableMap,
-    permissionsRequired: Boolean,
+    locationProblem: SystemCheck?,
     showMap: Boolean,
     modifier: Modifier = Modifier,
 ) {
@@ -288,6 +289,13 @@ fun SharedHomeContent(
                         .onSizeChanged { contentHeightPx = it.height }
                 },
             ) {
+                // Before everything else, as nothing else works properly until it is put right
+                if (locationProblem != null && !fullscreen) {
+                    LocationProblemBanner(
+                        problem = locationProblem,
+                        onTroubleshoot = { onNavigate(SharedRoutes.TROUBLESHOOTING) },
+                    )
+                }
                 if (!fullscreen) {
                     NavigationButton(
                         onClick = { onNavigate(SharedRoutes.PLACES_NEARBY) },
@@ -336,15 +344,6 @@ fun SharedHomeContent(
                             .testTag("homeCurrentLocation"),
                         loading = fetchingLocation,
                         loadingTestTag = "homeCurrentLocationLoading",
-                    )
-                }
-                // Shown regardless of location/map/route state - previously this was nested
-                // inside `if (location != null) { ... } else { ... }` keyed off `showMap`, a
-                // display preference with nothing to do with permissions, so with the map on
-                // (the default) or before any fix had arrived at all, it could never render.
-                if (permissionsRequired) {
-                    PermissionsRequiredBanner(
-                        onTroubleshoot = { onNavigate(SharedRoutes.TROUBLESHOOTING) },
                     )
                 }
                 if (location != null) {
@@ -610,10 +609,10 @@ fun SharedHomeContent(
 }
 
 @Composable
-private fun PermissionsRequiredBanner(onTroubleshoot: () -> Unit) {
+private fun LocationProblemBanner(problem: SystemCheck, onTroubleshoot: () -> Unit) {
     Column {
         Text(
-            stringResource(Res.string.home_location_problem),
+            stringResource(locationWarningText(problem)),
             style = MaterialTheme.typography.bodyLarge,
             color = MaterialTheme.colorScheme.onSurface,
             textAlign = TextAlign.Center,

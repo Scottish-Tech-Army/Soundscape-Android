@@ -36,6 +36,7 @@ import org.scottishtecharmy.soundscape.resources.Res
 import org.scottishtecharmy.soundscape.resources.search_bar_hint
 import org.scottishtecharmy.soundscape.screens.home.HomeState
 import org.scottishtecharmy.soundscape.screens.home.data.LocationDescription
+import org.scottishtecharmy.soundscape.screens.home.troubleshooting.SystemCheck
 
 @Composable
 fun keyboardAsState(): State<Boolean> {
@@ -64,7 +65,8 @@ fun SharedHomeScreen(
     toggleTutorial: () -> Unit,
     tutorialRunning: Boolean,
     recordingEnabled: Boolean,
-    permissionsRequired: Boolean,
+    /** Why location isn't working, to be shown until it is put right. */
+    locationProblem: SystemCheck?,
     onSleep: () -> Unit,
     modifier: Modifier = Modifier,
 ) {
@@ -193,7 +195,7 @@ fun SharedHomeScreen(
                 routeFunctions = routeFunctions,
                 streetPreviewFunctions = streetPreviewFunctions,
                 map = map,
-                permissionsRequired = permissionsRequired,
+                locationProblem = locationProblem,
                 showMap = showMap,
             )
         }

@@ -966,7 +966,7 @@ private fun BaseHomePreview(state: HomeState) {
         toggleTutorial = {},
         tutorialRunning = false,
         recordingEnabled = false,
-        permissionsRequired = false,
+        locationProblem = null,
         onSleep = {},
     )
 }
@@ -1133,6 +1133,7 @@ private fun TroubleshootingPreview(vararg checks: Pair<SystemCheckKind, SystemCh
         getSystemChecks = { checks.map { (kind, status) -> SystemCheck(kind, status) {} } },
         locationAccuracy = 5f,
         getMediaVolumePercent = { volume },
+        getVoiceName = { "Speech Recognition & Synthesis from Google" },
         onCheckAudio = { true },
         recordingEnabled = false,
         contactSupport = {},

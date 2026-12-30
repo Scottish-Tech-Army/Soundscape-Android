@@ -42,8 +42,6 @@ import org.scottishtecharmy.soundscape.screens.markers_routes.screens.addandedit
 import org.scottishtecharmy.soundscape.screens.markers_routes.screens.markersscreen.MarkersViewModel
 import org.scottishtecharmy.soundscape.screens.markers_routes.screens.routesscreen.RoutesViewModel
 import platform.CoreLocation.CLLocationManager
-import platform.Foundation.NSNotificationCenter
-import platform.UIKit.UIApplicationDidBecomeActiveNotification
 import platform.CoreGraphics.CGRectMake
 import platform.Foundation.NSURL
 import platform.StoreKit.SKStoreReviewController
@@ -112,25 +110,6 @@ fun MainViewController() = ComposeUIViewController {
         onDispose { prefs.removeListener(listener) }
     }
 
-    // The home screen's warning about location, which leads to the Troubleshooting screen. Shown
-    // for denied and for While Using, both of which leave a locked phone silent, but not for
-    // provisional Always, which can't be told from the real thing: iOS's own "Change to Always
-    // Allow?" deals with that. Every prompt and every trip to Settings ends with the app becoming
-    // active again, so that is when to look.
-    val permissionsRequired = remember {
-        MutableStateFlow(service.iosLocationProvider.isPermissionDenied())
-    }
-    DisposableEffect(service) {
-        val center = NSNotificationCenter.defaultCenter
-        val observer = center.addObserverForName(
-            UIApplicationDidBecomeActiveNotification,
-            `object` = null,
-            queue = null,
-        ) { _ ->
-            permissionsRequired.value = service.iosLocationProvider.isPermissionDenied()
-        }
-        onDispose { center.removeObserver(observer) }
-    }
     val checksLocationManager = remember { CLLocationManager() }
 
     // TTS voice picker contents for the Audio section of the iOS settings
@@ -197,7 +176,6 @@ fun MainViewController() = ComposeUIViewController {
                 audioTourRunning = audioTourRunning,
                 audioTourInstruction = audioTour.currentInstruction,
                 recordingEnabled = recordingEnabled,
-                permissionsRequired = permissionsRequired,
                 pendingIntent = service.pendingIntent,
                 onPendingIntentHandled = { service.pendingIntentHandled() },
             ),
@@ -320,10 +298,13 @@ fun MainViewController() = ComposeUIViewController {
                 onAudioTourInstructionAcknowledged = { audioTour.onInstructionAcknowledged() },
                 getSystemChecks = { iosSystemChecks(checksLocationManager) },
                 getMediaVolumePercent = { mediaVolumePercent() },
+                getVoiceName = { service.audioEngine.voiceName() },
                 onCheckAudio = { text ->
-                    service.speak2dText(text, clearQueue = true)
-                    true
+                    service.audioEngine.readyToPlay().also { ready ->
+                        if (ready) service.speak2dText(text, clearQueue = true)
+                    }
                 },
+                onSpeakWarning = { text -> service.speak2dText(text, clearQueue = true) },
                 onGetCurrentLocationDescription = {
                     val location = homeViewModel.state.value.location
                     if (location != null) {

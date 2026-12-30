@@ -41,6 +41,8 @@ class TtsRenderer {
         selectedVoice = resolveVoice()
     }
 
+    val voiceName: String? get() = selectedVoice?.name
+
     /** Pass null/empty to fall back to the language-derived default voice. */
     fun setVoiceId(voiceId: String?) {
         this.voiceId = voiceId?.takeIf { it.isNotEmpty() }

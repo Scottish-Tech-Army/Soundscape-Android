@@ -141,7 +141,7 @@ class IosLocationProvider : LocationProvider() {
      * Allow?" reaffirmation - observed firing when the app is moved to the background, not
      * on an unlock - and only *that* answer is durable. Until then the app can't tell, so the
      * Troubleshooting screen says to check. "Keep Only While Using" reads back as When-In-Use,
-     * and gets the home screen's warning: see [isPermissionDenied].
+     * and gets a warning when the app opens: see LocationWarning.kt.
      */
     fun isPermissionGranted(): Boolean =
         locationManager.authorizationStatus == kCLAuthorizationStatusAuthorizedAlways

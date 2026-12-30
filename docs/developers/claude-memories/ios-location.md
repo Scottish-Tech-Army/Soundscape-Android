@@ -70,13 +70,19 @@ real Always for walking with the phone locked, which is why main asks for it (se
 
 What the user is told depends on the state:
 
-| State | Home screen | Troubleshooting screen |
+| State | Warning when the app opens, and on Home | Troubleshooting screen |
 |---|---|---|
 | Not asked yet | nothing | says what to choose, and a tap shows the prompt |
 | Denied, or Location Services off | warning | problem, and a tap opens Settings |
-| While Using, once the upgrade prompt has been used | warning | problem, and a tap opens Settings |
+| While Using | warning | problem, and a tap opens Settings |
 | Always, provisional or real | nothing | OK, with advice to check Settings if callouts stop when locked |
-| Always, but Precise Location off | nothing | problem, and a tap opens Settings |
+| Always, but Precise Location off | warning | problem, and a tap opens Settings |
+
+The warning is a dialog, read out by a screen reader or spoken by Soundscape if there isn't one,
+because a user who is about to pocket the phone won't look for text on the Home screen. It comes
+back each time the app is opened until the problem is put right (`LocationWarning.kt`, both
+platforms). Location is read again every two seconds while the app is in front, as iOS can report
+a change made in Settings after the app has become active.
 
 The app can't tell provisional Always from real Always, so never warn about it as if it were known.
 

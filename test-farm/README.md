@@ -18,7 +18,9 @@ plugged into this PC. Each phone loops forever:
 3. **Roam**: `roam_rounds` rounds of `flows/roam/*.yaml`, shuffled each round,
    while the phone follows its GPX track (see Tracks below). These look around (callouts, beacons on
    places and search results, the route, markers, menus, sleep) and assert
-   only that the screens work, not what's nearby. They use the markers and
+   only that the screens work, not what's nearby. `Troubleshooting.yaml` also checks
+   what the app says about itself: no location warning, a GPS accuracy, and a
+   test message that could be spoken. They use the markers and
    route the set-up made, and change nothing that later flows rely on.
    Each starts with `flows/LaunchHome.yaml`, which brings the app to the
    front and backs out to Home without restarting it, so one app process runs

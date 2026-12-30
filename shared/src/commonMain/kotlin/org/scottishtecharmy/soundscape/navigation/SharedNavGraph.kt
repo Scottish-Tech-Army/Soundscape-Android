@@ -54,7 +54,9 @@ import org.scottishtecharmy.soundscape.screens.home.offlinemaps.SharedOfflineMap
 import org.scottishtecharmy.soundscape.screens.home.placesnearby.PlacesNearbyScreen
 import org.scottishtecharmy.soundscape.screens.home.placesnearby.PlacesNearbyUiState
 import org.scottishtecharmy.soundscape.screens.home.settings.SharedSettingsScreen
+import org.scottishtecharmy.soundscape.screens.home.troubleshooting.LocationWarningDialog
 import org.scottishtecharmy.soundscape.screens.home.troubleshooting.SharedTroubleshootingScreen
+import org.scottishtecharmy.soundscape.screens.home.troubleshooting.rememberLocationWarningState
 import org.scottishtecharmy.soundscape.screens.markers_routes.screens.MarkersAndRoutesUiState
 import org.scottishtecharmy.soundscape.screens.markers_routes.screens.addandeditroutescreen.SharedAddAndEditRouteScreen
 import org.scottishtecharmy.soundscape.screens.markers_routes.screens.markersscreen.SharedAddMarkerScreen
@@ -133,6 +135,8 @@ fun SharedNavHost(
         }
     }
 
+    val locationWarning = rememberLocationWarningState(callbacks.getSystemChecks)
+
     NavHost(navController = navController, startDestination = startDestination) {
 
         composable(SharedRoutes.WELCOME) {
@@ -183,8 +187,6 @@ fun SharedNavHost(
                 val recordingEnabled by flows.recordingEnabled?.collectAsState()
                     ?: remember { mutableStateOf(false) }
                 val audioTourRunning by flows.audioTourRunning?.collectAsState()
-                    ?: remember { mutableStateOf(false) }
-                val permissionsRequired by flows.permissionsRequired?.collectAsState()
                     ?: remember { mutableStateOf(false) }
 
                 SharedHomeScreen(
@@ -238,12 +240,25 @@ fun SharedNavHost(
                     toggleTutorial = callbacks.onToggleAudioTour,
                     tutorialRunning = audioTourRunning,
                     recordingEnabled = recordingEnabled,
-                    permissionsRequired = permissionsRequired,
+                    locationProblem = locationWarning.problem,
                     onSleep = {
                         callbacks.onSleep()
                         navController.navigate(SharedRoutes.SLEEP)
                     },
                 )
+                locationWarning.problem?.takeIf { locationWarning.shouldInterrupt }?.let { problem ->
+                    LocationWarningDialog(
+                        problem = problem,
+                        speak = callbacks.onSpeakWarning,
+                        onTroubleshoot = {
+                            locationWarning.answer()
+                            navController.navigate(SharedRoutes.TROUBLESHOOTING) {
+                                launchSingleTop = true
+                            }
+                        },
+                        onDismiss = { locationWarning.answer() },
+                    )
+                }
             }
         }
 
@@ -682,6 +697,7 @@ fun SharedNavHost(
                 getSystemChecks = callbacks.getSystemChecks,
                 locationAccuracy = homeState.locationAccuracy,
                 getMediaVolumePercent = callbacks.getMediaVolumePercent,
+                getVoiceName = callbacks.getVoiceName,
                 onCheckAudio = callbacks.onCheckAudio,
                 recordingEnabled = recordingEnabled,
                 contactSupport = callbacks.onContactSupport,

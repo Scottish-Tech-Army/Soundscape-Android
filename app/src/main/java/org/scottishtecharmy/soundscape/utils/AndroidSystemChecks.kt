@@ -46,18 +46,17 @@ class AndroidSystemState(context: Context) {
 }
 
 /**
- * The Troubleshooting screen's rows. A problem always leads to the phone's settings rather than to
- * the permission prompt, which Android silently doesn't show once a permission has been refused.
+ * The Troubleshooting screen's rows. A problem leads as near as Android allows to where it can be put
+ * right: only system apps may open an app's page for a single permission.
  */
-fun androidSystemChecks(context: Context): List<SystemCheck> {
+fun androidSystemChecks(context: Context, requestLocation: () -> Unit): List<SystemCheck> {
     val state = AndroidSystemState(context)
-    val openAppSettings = { goToAppSettings(context) }
     return buildList {
         add(
             SystemCheck(
                 SystemCheckKind.LOCATION,
                 androidLocationStatus(state.fineLocation, state.coarseLocation),
-                openAppSettings,
+                requestLocation,
             )
         )
         add(
@@ -69,8 +68,7 @@ fun androidSystemChecks(context: Context): List<SystemCheck> {
             SystemCheck(
                 SystemCheckKind.NOTIFICATIONS,
                 allowedStatus(state.notificationPermission && state.notificationsEnabled),
-                openAppSettings,
-            )
+            ) { goToNotificationSettings(context) }
         )
         // Without a step sensor there is nothing for the permission to grant
         if (AndroidStepProvider.hasStepSensor(context)) {
@@ -78,8 +76,10 @@ fun androidSystemChecks(context: Context): List<SystemCheck> {
                 SystemCheck(
                     SystemCheckKind.PHYSICAL_ACTIVITY,
                     allowedStatus(state.physicalActivity),
-                    openAppSettings,
-                )
+                ) {
+                    // Not the prompt: Google Play wants our disclosure shown just before it
+                    goToAppSettings(context)
+                }
             )
         }
         add(

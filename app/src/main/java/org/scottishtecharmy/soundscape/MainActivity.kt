@@ -29,8 +29,6 @@ import androidx.appcompat.app.AppCompatDelegate
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
-import androidx.compose.runtime.mutableStateOf
-import androidx.compose.runtime.setValue
 import androidx.core.content.ContextCompat
 import androidx.core.os.LocaleListCompat
 import androidx.core.content.FileProvider
@@ -75,6 +73,7 @@ import org.scottishtecharmy.soundscape.screens.home.HomeScreen
 import org.scottishtecharmy.soundscape.screens.home.Navigator
 import org.scottishtecharmy.soundscape.screens.onboarding.battery.requestBatteryOptimizationExemption
 import org.scottishtecharmy.soundscape.utils.AndroidSystemState
+import org.scottishtecharmy.soundscape.utils.goToAppSettings
 import org.scottishtecharmy.soundscape.utils.isPermissionGranted
 import org.scottishtecharmy.soundscape.services.SoundscapeService
 import org.scottishtecharmy.soundscape.ui.theme.SoundscapeTheme
@@ -145,7 +144,6 @@ class MainActivity : AppCompatActivity() {
         when {
             permissions.getOrDefault(Manifest.permission.ACCESS_FINE_LOCATION, false) -> {
                 // Precise location access granted, service can run
-                permissionsRequired = false
                 startSoundscapeService()
                 requestActivityRecognitionOnce()
             }
@@ -160,6 +158,42 @@ class MainActivity : AppCompatActivity() {
                     .show()
             }
         }
+    }
+
+    // Whether Android would have had the app explain itself before the request below: true once the
+    // user has refused, but can still be asked. Null when there is no request to compare with.
+    private var couldExplainLocation: Boolean? = null
+
+    private val troubleshootingLocationRequest = registerForActivityResult(
+        ActivityResultContracts.RequestMultiplePermissions()
+    ) { permissions ->
+        val before = couldExplainLocation
+        couldExplainLocation = null
+        val granted = permissions.getOrDefault(Manifest.permission.ACCESS_FINE_LOCATION, false)
+        // Refusing a prompt changes the answer, or it was true already. False both times means
+        // that Android showed nothing, having been told no for good. onResume starts the service
+        // if it was granted.
+        if (!granted && before == false && !canExplainLocation()) goToAppSettings(this)
+    }
+
+    private fun canExplainLocation() =
+        shouldShowRequestPermissionRationale(Manifest.permission.ACCESS_FINE_LOCATION)
+
+    /**
+     * For the Troubleshooting screen: Android's own prompt where it will still show one, which is
+     * a tap rather than a search through the settings, and otherwise the app's settings.
+     *
+     * It has to be tried to find out. Never having asked, having taken the permission back from an
+     * unused app and having been refused for good all look the same, and only the last has no prompt.
+     */
+    fun requestLocationOrOpenSettings() {
+        couldExplainLocation = canExplainLocation()
+        troubleshootingLocationRequest.launch(
+            arrayOf(
+                Manifest.permission.ACCESS_FINE_LOCATION,
+                Manifest.permission.ACCESS_COARSE_LOCATION,
+            )
+        )
     }
 
     inner class AppLifecycleObserver : LifecycleEventObserver {
@@ -260,10 +294,6 @@ class MainActivity : AppCompatActivity() {
     private var locationPermissionGranted = -1
     private var notificationPermissionGranted = -1
 
-    // Drives the home screen's "requires location permissions" message. Compose state so that the
-    // message goes away when the user grants location in Settings and comes back to the app.
-    private var permissionsRequired by mutableStateOf(false)
-
     /**
      * Moves anyone still set to Egyptian Arabic onto Arabic, on the first launch after upgrading.
      *
@@ -326,8 +356,6 @@ class MainActivity : AppCompatActivity() {
             }
         } else
             1
-
-        permissionsRequired = locationPermission != 1
 
         var change = false
         if (locationPermissionGranted == -1)
@@ -681,7 +709,6 @@ class MainActivity : AppCompatActivity() {
                             thisActivity.contactSupport(includeRecording)
                         }
                     },
-                    permissionsRequired = permissionsRequired
                 )
             }
         }

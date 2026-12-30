@@ -3,6 +3,7 @@ package org.scottishtecharmy.soundscape.audio
 import kotlinx.cinterop.ExperimentalForeignApi
 import kotlinx.cinterop.cValue
 import kotlinx.coroutines.CoroutineDispatcher
+import kotlinx.coroutines.withContext
 import org.scottishtecharmy.soundscape.geojsonparser.geojson.LngLatAlt
 import org.scottishtecharmy.soundscape.logging.AppLog
 import org.scottishtecharmy.soundscape.services.mediacontrol.MediaControlTarget
@@ -208,6 +209,7 @@ class IosAudioEngine : AudioEngine {
             waitedMs += SESSION_ACTIVATION_RETRY_INTERVAL_MS
             sessionActive = AVAudioSession.sharedInstance().setActive(true, error = null)
         }
+        needsReactivation = !sessionActive
         if (sessionActive && waitedMs > 0) {
             logger.d { "Audio session activated after ${waitedMs}ms" }
         }
@@ -237,6 +239,20 @@ class IosAudioEngine : AudioEngine {
             }
         }
     }
+
+    /**
+     * Whether a sound played now would be heard, having started the engine if it needed it. False
+     * while something else holds the audio, such as a phone call.
+     */
+    suspend fun readyToPlay(): Boolean = withContext(audioDispatcher) {
+        // An interruption's end isn't always reported, so see whether the session can be had again
+        if (needsReactivation) needsReactivation = !configureAudioSession()
+        ensureEngineStarted()
+        !needsReactivation && engineStarted && engine.isRunning()
+    }
+
+    /** The name of the voice that speaks, or null if iOS has none for the language. */
+    fun voiceName(): String? = ttsRenderer.voiceName
 
     /**
      * Idempotent AVAudioSession setup. Called internally when the audio engine

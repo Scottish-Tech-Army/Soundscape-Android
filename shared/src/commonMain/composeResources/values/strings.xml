@@ -959,9 +959,15 @@
     <string name="first_launch_permissions_location_denied">Not set to Always. Tap to open Settings, then choose Location, select Always and turn on Precise Location.</string>
     <!-- Text to indicate that a permission is required -->
     <string name="permissions_required">The app requires location permissions to be able to run.</string>
-    <!-- Warning on the home screen when the phone doesn't let Soundscape use the user's exact location, or on iOS only lets it while the app is open. Below it is the button home_location_problem_button. -->
-    <string name="home_location_problem">Soundscape doesn't have the location access it needs.</string>
-    <!-- Button under home_location_problem. It opens the Troubleshooting screen (menu_troubleshooting), so use the same word for it. -->
+    <!-- Warning in a dialog when the app is opened, also shown on the home screen until it is put right. It is spoken aloud to blind users who are about to put the phone away and start walking, so it has to be short and make sense by itself. Below it is the button home_location_problem_button. -->
+    <string name="location_warning_not_allowed">Soundscape can't tell you what is around you, because it isn't allowed to use your location.</string>
+    <!-- As location_warning_not_allowed, but the phone only gives Soundscape a rough idea of where the user is -->
+    <string name="location_warning_approximate">Soundscape can't tell you what is around you, because it can only see your approximate location.</string>
+    <!-- As location_warning_not_allowed, but location is turned off for every app -->
+    <string name="location_warning_services_off">Soundscape can't tell you what is around you, because location is turned off on your phone.</string>
+    <!-- iOS only. As location_warning_not_allowed, but callouts work until the phone is locked. "Location" and "Always" are the names in the iPhone's Settings app, as in troubleshooting_location_always_advice. -->
+    <string name="location_warning_not_always">Soundscape will go silent when you lock your phone, because Location isn't set to Always.</string>
+    <!-- Button under the location_warning strings. It opens the Troubleshooting screen (menu_troubleshooting), so use the same word for it. -->
     <string name="home_location_problem_button">Open Troubleshooting</string>
     <!-- Main menu item, and the title of the screen it opens: checks for finding out why the app isn't working properly -->
     <string name="menu_troubleshooting">Troubleshooting</string>
@@ -971,10 +977,10 @@
     <string name="troubleshooting_ok">OK</string>
     <!-- Name of the location permission in the list on the Troubleshooting screen. Use the name the phone's own settings use. -->
     <string name="troubleshooting_location">Location</string>
-    <!-- Shown under troubleshooting_location when the app may not use the user's location. Tapping it opens the app's page in the phone's settings. -->
-    <string name="troubleshooting_location_not_allowed">Not allowed, so Soundscape can't tell you what is around you. Tap to open settings and allow location.</string>
+    <!-- Shown under troubleshooting_location when the app may not use the user's location. Tapping it shows the phone's own question about location, or opens the app's page in the phone's settings. -->
+    <string name="troubleshooting_location_not_allowed">Not allowed, so Soundscape can't tell you what is around you. Tap to allow location.</string>
     <!-- Shown under troubleshooting_location when the phone only gives the app an approximate location. "Precise location" is the name of the switch in the phone's settings, so use the phone's name for it. -->
-    <string name="troubleshooting_location_approximate">Soundscape can only see your approximate location. Tap to open settings, then turn on precise location.</string>
+    <string name="troubleshooting_location_approximate">Soundscape can only see your approximate location. Tap to turn on precise location.</string>
     <!-- iOS only: shown under troubleshooting_location after troubleshooting_ok, because the app can't be certain. "Location" and "Always" must match the names iOS's Settings app uses in this language. -->
     <string name="troubleshooting_location_always_advice">If callouts stop when your phone is locked, open the Settings app and check that Location is set to Always for Soundscape.</string>
     <!-- Android only: the switch that turns location on or off for the whole phone, not just for this app. Use Android's name for it. -->
@@ -991,12 +997,14 @@
     <string name="troubleshooting_audio_volume">Volume: %1$d percent</string>
     <!-- Shown instead of troubleshooting_audio_volume when the volume is at zero. The button is the physical one on the phone. -->
     <string name="troubleshooting_audio_volume_zero">The volume is turned all the way down. Press the volume up button on your phone.</string>
+    <!-- The voice that Soundscape speaks with. %1$s is the name of a voice or a speech engine, such as "Samantha" or "Speech Recognition & Synthesis from Google". -->
+    <string name="troubleshooting_audio_voice">Voice: %1$s</string>
     <!-- Button that speaks troubleshooting_audio_test_message -->
     <string name="troubleshooting_audio_play">Play a test message</string>
     <!-- Spoken by the app when the user presses troubleshooting_audio_play -->
     <string name="troubleshooting_audio_test_message">This is Soundscape. If you can hear this, your audio is working.</string>
     <!-- Shown when the test message couldn't be spoken. The location permission is in the list higher up on the same screen. -->
-    <string name="troubleshooting_audio_failed">Soundscape couldn't play the message. Check that location is allowed, and that you are not on a phone call.</string>
+    <string name="troubleshooting_audio_failed">Soundscape couldn't play the message. Check that location is allowed, that you are not on a phone call, and that your phone's text-to-speech is working.</string>
     <!-- Title text for screen to choose an audio beacon -->
     <string name="first_launch_beacon_title">Choose an Audio Beacon</string>
     <!-- Message text that explains what an audio beacon is -->

@@ -84,7 +84,7 @@ class HomeRouteDetailsNavigationTest {
                         beaconLocation = null,
                         routeData = null,
                     ),
-                    permissionsRequired = false,
+                    locationProblem = null,
                     showMap = false,
                 )
             }
