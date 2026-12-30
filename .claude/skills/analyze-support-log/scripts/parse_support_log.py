@@ -28,7 +28,7 @@ LOG_LINE = re.compile(TS + r" (?P<sev>[VDIWEA])/(?P<tag>[^:]+): (?P<msg>.*)$")
 PREF_LINE = re.compile(r"Preference: (?P<key>.+?) = (?P<value>.*)$")
 # "Key: value" (current) or "Key:\t\tvalue" (2.0.113 and older). "Permission: Location: ..." keeps
 # its two-part key. Old builds wrote "AccessibilityService::".
-REPORT_KV = re.compile(r"^(?P<key>Permission: [^:]+|[^:\t]+?):+[ \t]+(?P<value>.*)$")
+REPORT_KV = re.compile(r"^(?P<key>Permission: [^:]+|[^:\t]+?):+(?:[ \t]+|$)(?P<value>.*)$")
 
 # Report rows that describe the device rather than a stored preference.
 DEVICE_KEYS = {
