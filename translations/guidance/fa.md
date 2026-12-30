@@ -197,3 +197,16 @@ Also changed: `osm_running` «پیست دویدن» («مسیر» is the Routes 
 - `intersection_approaching_intersection_distance`: «تقاطع در %1$s» → «%1$s تا تقاطع». Heard as: "Junction, within 10 metres".
 - `action_item_not_found`: «آن دیگر در ساند‌اسکیپ ذخیره نشده است» → «این مورد از ساند‌اسکیپ حذف شده است». Heard as: "That other one has not been saved in Soundscape".
 - `action_route_started`: «شروع %1$s» → «مسیر %1$s شروع شد». Heard as: "Beginning of To the library": not clear that a route has started.
+
+**2026-12-30 — full review and blind callout review, no speaker involved.** All 1718 units read by `/translation-review` and 332 callouts by `/callout-review`; 108 flagged, and the 47 high and medium ones applied. All word choices are AI, `unconfirmed`. The low findings and seven questions for a speaker were left.
+- The eight `directions_cardinal_*_bound` strings: «به سمت شمال» → «جهت حرکت: شمال», with a comma before it in `directions_transit_stop_street_locality_bound`, `_common_name_bound` and `_with_landmark`. Heard as: the stop or the town lies to the north. It was also the same phrase as "Heading north".
+- `confect_name_via` and the four `..._to_via` strings: «از مسیر %2$s» → «با گذر از %2$s». Heard as: a path coming from "the steps route"; «مسیر» is also the Routes word.
+- `directions_name_is_currently_street_address`: «نشانی خیابان» → «نشانی». Heard as: "the address of the street".
+- `directions_at_poi`: «در محل %1$s» → «در %1$s هستید». Heard as: "at the site of Giffnock".
+- `osm_entrance_named_with_destination`: «%2$s %1$s از %3$s» → «%2$s %1$s، از سمت %3$s». The bare «از» attached to nothing.
+- `osm_sports_field` «زمین ورزش» → «زمین ورزشی».
+- "Minor paths" is «باریکه‌راه‌های فرعی» in `callouts_verbosity_description` (was «گذرگاه‌های فرعی», heard as minor crossings) and `help_text_automatic_callouts_when_2` (was «گذرهای کوچک»).
+- `osm_bakery` «نانوایی و قنادی» → «نانوایی»: «قنادی» is `osm_pastry`.
+- Bracketed glosses, which are read aloud, removed from 24 map names: `osm_boules` «پتانک», `osm_bobsleigh` «پیست بوبسلی», `osm_amusement_arcade` «سالن بازی‌های آرکید», `osm_dojo` «باشگاه ورزش‌های رزمی», `osm_motel` «متل», `osm_paddle_tennis` «زمین پدل», `osm_bowls` «زمین بولز چمنی», `osm_e_cigarette`, `osm_erotic`, `osm_ngo` «دفتر سازمان مردم‌نهاد», `osm_winery` «کارخانهٔ شراب‌سازی», `osm_stripclub` «کلوپ رقص برهنه», `osm_orienteering` «جهت‌یابی ورزشی», `osm_bandy`, `osm_pelota`, `osm_caterer`, `osm_swingerclub`, `osm_battlefield` «میدان نبرد تاریخی», `osm_weir` «بند رودخانه», `osm_hangar` «آشیانهٔ هواپیما», `osm_pillory`, `osm_stile` «پله‌گذر حصار», `osm_kent_carriage_gap`, `osm_jersey_barrier` «جداساز نیوجرسی». Don't add a gloss in brackets to a spoken name.
+
+Still left for a speaker: `osm_road` «جاده» (heard as an out-of-town highway, but «راه» would make «در راه…» mean "on the way"), `osm_police` «ایستگاه پلیس» or «کلانتری», `osm_bollard` «ستونک», `osm_viewpoint` «منظره‌گاه», `osm_static_caravan` with `osm_caravan_site`, `callouts_mobility` «تحرک», and clause (2) of `terms_of_use_medical_safety_disclaimer`, which is condensed and drops "judgment".
