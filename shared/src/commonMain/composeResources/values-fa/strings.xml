@@ -16,8 +16,8 @@
     <string name="voice_voices">صداها</string>
     <string name="voice_other_voices">صداهای دیگر</string>
     <string name="beacon_settings_style">سبک‌های جهت‌نمای صوتی</string>
-    <string name="beacon_styles_current">جدید</string>
-    <string name="beacon_styles_original">قدیمی</string>
+    <string name="beacon_styles_current">کنونی</string>
+    <string name="beacon_styles_original">اولیه</string>
     <string name="beacon_styles_flare">جرقه‌ی پر‌نور</string>
     <string name="beacon_styles_shimmer">جرقه‌ی کم‌نور</string>
     <string name="beacon_styles_tactile">ضربه</string>
@@ -78,7 +78,7 @@
     <string name="routes_title">مسیرها</string>
     <string name="routes_action_deleted">مسیر حذف شد</string>
     <string name="routes_action_created">مسیر ایجاد شد</string>
-    <string name="routes_no_routes_title">ایجاد مسیر</string>
+    <string name="routes_no_routes_title">شروع کار با مسیرها</string>
     <string name="routes_no_routes_hint_1">برای خود یا دیگران یک مسیر ایجاد کنید. از دکمهٔ «جدید» در گوشهٔ بالای سمت چپ صفحه استفاده کنید، سپس تعدادی نشانه را به‌عنوان نقاط بین‌راهی اضافه کنید تا مسیر ساخته شود.</string>
     <string name="routes_no_routes_hint_2">هنگامی که در مسیر خود حرکت می‌کنید، ساند‌اسکیپ رسیدن شما به هر نقطه‌ی بین‌راهی را اعلام می‌کند. سپس جهت‌نمای صوتی به‌طور خودکار به نقطه‌ی بین‌راهی بعدی منتقل می‌شود.</string>
     <string name="routes_sort_by_name">مرتب‌سازی بر اساس نام</string>
@@ -89,7 +89,7 @@
     <string name="markers_sort_button_sort_by_name_voiceover">ترتیب‌بندی بر اساس نام</string>
     <string name="markers_sort_button_sort_by_distance">فاصله</string>
     <string name="markers_sort_button_sort_by_distance_voiceover">ترتیب‌بندی بر اساس فاصله</string>
-    <string name="markers_no_markers_title">ایجاد نشانه</string>
+    <string name="markers_no_markers_title">شروع کار با نشانه‌ها</string>
     <string name="markers_no_markers_hint_1">مقصد‌های دل‌خواه، نقاط بین‌راهی یا هر جای دیگری که می‌خواهید به شما اعلام شود را نشانه‌گذاری کنید. با دکمهٔ «جدید» در گوشهٔ بالای سمت چپ صفحه، موقعیت مکانی فعلی خود یا مکانی در نزدیکی را نشانه‌گذاری کنید، یا در صفحهٔ اصلی مکانی را جستجو کرده و «نشانه‌گذاری و ذخیره» را انتخاب نمایید.</string>
     <string name="markers_no_markers_hint_2">برای مثال، منزل، ورودی محل کار یا نقطه‌ی دل‌خواهتان در پارک را نشانه‌گذاری کنید.</string>
     <string name="markers_edit_screen_title_edit">ویرایش نشانه</string>
@@ -266,7 +266,7 @@
     <string name="help_explore_page_title">مقابل من</string>
     <string name="help_creating_markers_page_title">ایجاد نشانه</string>
     <string name="help_edit_markers_page_title">شخصی‌سازی نشانه‌ها</string>
-    <string name="help_remote_page_title">استفاده از دکمه‌های کنترل پخش صوت و تصویر روی هندزفری</string>
+    <string name="help_remote_page_title">استفاده از کنترل‌های رسانه‌ای</string>
     <string name="terms_of_use_title">شرایط استفاده</string>
     <string name="terms_of_use_message">استفاده‌ی شما از ساند‌اسکیپ تابع شرایط %1$s و شرایط مصرح در زیر می‌باشد (که در مجموع *«شرایط استفاده»* نامیده می‌شود).</string>
     <string name="terms_of_use_service_agreement">Scottish Tech Army Services Agreement</string>
@@ -315,7 +315,7 @@
     <string name="help_text_automatic_callouts_when_1">وقتی به تقاطعی نزدیک می‌شوید، ساند‌اسکیپ نام هر راهی را که از آن جدا می‌شود می‌گوید. می‌شنوید کدام راه به چپ می‌رود، کدام مستقیم ادامه دارد و کدام به راست می‌رود.</string>
     <string name="help_text_automatic_callouts_when_2">منو را باز کنید و *تنظیمات* و سپس *مدیریت اعلان‌ها* را انتخاب کنید. *جزئیات اعلان‌ها* چهار سطح دارد.\n\n*مفصل* هر چیزی را که نزدیک است اعلام می‌کند.\n\n*ساده‌شده* باریکه‌راه‌های فرعی و راه‌های سرویس را کنار می‌گذارد و کمتر تکرار می‌کند.\n\n*ضروری* فقط خیابان‌ها، تقاطع‌ها و نقاط شاخص را اعلام می‌کند.\n\n*بی‌صدا* هیچ اعلان خودکاری نمی‌دهد. جهت‌نماها، مسیرها و دکمه‌های صفحه‌ی اصلی همچنان کار می‌کنند.</string>
     <string name="help_text_automatic_callouts_when_3">*مدیریت اعلان‌ها* دو تنظیم دیگر هم دارد. *خیابان‌ها و تقاطع‌ها* اعلان خیابان‌ها و تقاطع‌ها را روشن یا خاموش می‌کند. *مکان‌هایی که اعلام می‌شوند* مشخص می‌کند چه نوع مکان‌هایی را بشنوید، مثل *حمل‌و‌نقل عمومی* یا *غذا و نوشیدنی*. نشانه‌های شما همیشه اعلام می‌شوند.</string>
-    <string name="help_text_automatic_callouts_how_1">دکمه‌ی *قبلی* را روی کنترل هندزفری فشار دهید. هر فشار یک سطح آرام‌تر می‌شود: *مفصل*، *ساده‌شده*، *ضروری* و سپس *بی‌صدا*. یک فشار دیگر به *مفصل* برمی‌گردد. صفحه‌ی راهنمای *استفاده از دکمه‌های کنترل پخش صوت و تصویر روی هندزفری* را ببینید.</string>
+    <string name="help_text_automatic_callouts_how_1">دکمه‌ی *قبلی* را روی کنترل هندزفری فشار دهید. هر فشار یک سطح آرام‌تر می‌شود: *مفصل*، *ساده‌شده*، *ضروری* و سپس *بی‌صدا*. یک فشار دیگر به *مفصل* برمی‌گردد. صفحه‌ی راهنمای *استفاده از کنترل‌های رسانه‌ای* را ببینید.</string>
     <string name="help_text_automatic_callouts_how_2">دکمه‌ی *حالت خواب* را در بالای صفحه‌ی اصلی انتخاب کنید. ساند‌اسکیپ استفاده از موقعیت مکانی شما را متوقف می‌کند و تا وقتی *خروج از حالت خواب* را انتخاب نکنید صدایی ندارد. یا *بیدار شدن هنگام ترک محل* را انتخاب کنید تا ساند‌اسکیپ وقتی از جایی که هستید می‌روید بیدار شود.</string>
     <string name="help_text_automatic_callouts_vehicle">ساند‌اسکیپ متوجه می‌شود که با سرعت وسیله‌ی نقلیه حرکت می‌کنید. آن‌وقت اعلام تقاطع‌ها و فروشگاه‌های نزدیک را متوقف می‌کند، چون خیلی سریع می‌گذرند. به‌جای آن، راهی را که در آن هستید، نقاط شاخص، ایستگاه‌ها، رودخانه‌ها و تونل‌ها را اعلام می‌کند.</string>
     <string name="help_callouts_intersections_heading">تقاطع‌ها</string>
@@ -374,7 +374,7 @@
     <string name="osm_building_entrance">ورودی ساختمان</string>
     <string name="osm_assembly_point">نقطه‌ی تجمع</string>
     <string name="osm_cycle_barrier">مانع دوچرخه</string>
-    <string name="osm_turnstile">دروازه گردان</string>
+    <string name="osm_turnstile">گیت گردان</string>
     <string name="osm_cattle_grid">محافظ میله‌ای جلوگیری از عبور دام</string>
     <string name="osm_gate">دروازه</string>
     <string name="osm_restroom">توالت عمومی</string>
@@ -390,7 +390,7 @@
     <string name="osm_bike_parking">پارکینگ دوچرخه</string>
     <string name="osm_cafe">کافه</string>
     <string name="osm_restaurant">رستوران</string>
-    <string name="osm_telephone">تلفن</string>
+    <string name="osm_telephone">تلفن عمومی</string>
     <string name="osm_gas_station">پمپ بنزین</string>
     <string name="osm_bank">بانک</string>
     <string name="osm_atm">دستگاه خودپرداز</string>
@@ -486,7 +486,7 @@
     <string name="faq_battery_impact_answer">ساند‌اسکیپ همیشه از موقعیت مکانی شما استفاده می‌کند و این کار باتری مصرف می‌کند. برای مصرف کمتر:\n\n1. وقتی از صفحه استفاده نمی‌کنید آن را خاموش نگه دارید.\n\n2. وقتی مدتی توقف می‌کنید، *حالت خواب* را در بالای صفحه‌ی اصلی انتخاب کنید. اگر می‌خواهید ساند‌اسکیپ با ادامه‌ی راه شما بیدار شود، *بیدار شدن هنگام ترک محل* را انتخاب کنید.\n\n3. وقتی کارتان تمام شد، ساند‌اسکیپ را ببندید.</string>
     <string name="faq_mobile_data_use_question">ساند‌اسکیپ چقدر اینترنت تلفن همراه مصرف می‌کند؟</string>
     <string name="faq_mobile_data_use_answer">ساند‌اسکیپ هنگام حرکت شما مقدار کمی داده‌ی نقشه دانلود می‌کند. برای مصرف بسیار کمتر، پیش از سفر با Wi-Fi یک نقشه‌ی آفلاین دانلود کنید. منو را باز کنید و *نقشه‌های آفلاین* را انتخاب کنید.</string>
-    <string name="faq_difference_from_map_apps_question">ساند‌اسکیپ چه تفاوتی با سایر اپلیکیشن‌های مسیریابی دارد؟</string>
+    <string name="faq_difference_from_map_apps_question">ساند‌اسکیپ چه تفاوتی با سایر اپلیکیشن‌های نقشه دارد؟</string>
     <string name="faq_difference_from_map_apps_answer">بیشتر اپلیکیشن‌های نقشه مسیریابی قدم‌به‌قدم می‌دهند. ساند‌اسکیپ می‌گوید اطراف شما چه چیزهایی هست و از جهت مقصدتان یک جهت‌نما پخش می‌کند. راه را شما انتخاب می‌کنید.\n\nمی‌توانید هر دو را با هم به کار ببرید. مسیریابی را در اپلیکیشن نقشه‌ی خود شروع کنید و سپس روی همان مکان یک جهت‌نمای ساند‌اسکیپ تنظیم کنید.</string>
     <string name="faq_controlling_what_you_hear_question">چطور ساند‌اسکیپ را آرام‌تر کنم؟</string>
     <string name="faq_controlling_what_you_hear_answer">1. برای شنیدن اعلان‌های کمتر، *تنظیمات* را باز کنید، *مدیریت اعلان‌ها* را انتخاب کنید و *جزئیات اعلان‌ها* را پایین بیاورید. *بی‌صدا* همه‌ی اعلان‌های خودکار را متوقف می‌کند.\n\n2. برای ساکت کردن جهت‌نما، در صفحه‌ی اصلی *بستن صدای جهت‌نما* را انتخاب کنید.\n\n3. برای متوقف کردن ساند‌اسکیپ برای مدتی، *حالت خواب* را در بالای صفحه‌ی اصلی انتخاب کنید.</string>
@@ -550,7 +550,7 @@
     <string name="troubleshooting_permissions">مجوزها و تنظیمات گوشی</string>
     <string name="troubleshooting_ok">مشکلی نیست</string>
     <string name="troubleshooting_location">مکان</string>
-    <string name="troubleshooting_location_not_allowed">مجاز نیست، بنابراین ساند‌اسکیپ نمی‌تواند بگوید چه چیزهایی در اطراف شماست. برای اجازه دادن به مکان، ضربه بزنید.</string>
+    <string name="troubleshooting_location_not_allowed">مجاز نیست، بنابراین ساند‌اسکیپ نمی‌تواند بگوید چه چیزهایی در اطراف شماست. برای اجازه دادن به استفاده از مکان، ضربه بزنید.</string>
     <string name="troubleshooting_location_approximate">ساند‌اسکیپ فقط مکان تقریبی شما را می‌بیند. برای روشن کردن مکان دقیق، ضربه بزنید.</string>
     <string name="troubleshooting_location_always_advice">اگر اعلان‌ها هنگام قفل بودن گوشی متوقف می‌شوند، برنامه‌ی Settings را باز کنید و بررسی کنید که «Location» برای ساند‌اسکیپ روی «Always» تنظیم شده باشد.</string>
     <string name="troubleshooting_location_services">خدمات مکان‌یابی</string>
@@ -657,9 +657,9 @@
     <string name="osm_fuel">پمپ بنزین</string>
     <string name="osm_information">اطلاعات</string>
     <string name="osm_fire_extinguisher">کپسول آتش‌نشانی</string>
-    <string name="osm_defibrillator">دفیبریلاتور</string>
+    <string name="osm_defibrillator">دستگاه شوک قلبی</string>
     <string name="osm_guide">دفتر راهنمای تور</string>
-    <string name="osm_water">آب</string>
+    <string name="osm_water">آبگیر</string>
     <string name="osm_fire_hose">شلنگ آتش‌نشانی</string>
     <string name="osm_fire_flapper">ابزار دستی برای خفه کردن آتش</string>
     <string name="osm_information_point">باجهٔ اطلاعات</string>
@@ -700,7 +700,7 @@
     <string name="osm_optical_telegraph">تلگراف نوری</string>
     <string name="osm_cannon">توپ تاریخی</string>
     <string name="osm_boundary_stone">سنگ مرزی</string>
-    <string name="osm_shed">آلونک</string>
+    <string name="osm_shed">انباری</string>
     <string name="osm_traffic_cones">مخروط‌های ترافیکی</string>
     <string name="osm_firepit">آتشدان</string>
     <string name="osm_stone">سنگ ایستاده</string>
@@ -742,7 +742,7 @@
     <string name="osm_ammunition">انبار مهمات</string>
     <string name="osm_wildlife_hide">پناهگاه مشاهده حیات‌وحش</string>
     <string name="osm_watchmaker">تعمیرات ساعت</string>
-    <string name="osm_tinsmith">کارگاه ساخت ظروف فلزی</string>
+    <string name="osm_tinsmith">حلبی‌سازی</string>
     <string name="osm_sun_protection">نصب سایبان و کرکره</string>
     <string name="osm_sculptor">آتلیه مجسمه‌سازی</string>
     <string name="osm_metal_construction">کارگاه ساخت سازه‌های فلزی</string>
@@ -767,7 +767,7 @@
     <string name="osm_public_bookcase">قفسه کتاب عمومی</string>
     <string name="osm_biergarten">باغ آبجو</string>
     <string name="osm_running">پیست دویدن</string>
-    <string name="osm_glaziery">شیشه‌فروشی</string>
+    <string name="osm_glaziery">شیشه‌بری</string>
     <string name="osm_garages">گاراژهای پارک خودرو</string>
     <string name="osm_retail">ساختمان فروشگاهی</string>
     <string name="osm_hotel">هتل</string>
@@ -785,7 +785,7 @@
     <string name="osm_billiards">بیلیارد</string>
     <string name="osm_toys">فروشگاه اسباب‌بازی</string>
     <string name="osm_pyrotechnics">فروشگاه آتش‌بازی</string>
-    <string name="osm_laundry">لباسشویی</string>
+    <string name="osm_laundry">مغازهٔ لباسشویی</string>
     <string name="osm_funeral_directors">دفتر خدمات تشییع جنازه</string>
     <string name="osm_dry_cleaning">خشکشویی</string>
     <string name="osm_copyshop">مرکز تکثیر و چاپ</string>
@@ -850,7 +850,7 @@
     <string name="osm_amusement_arcade">سالن بازی‌های آرکید</string>
     <string name="osm_adult_gaming_centre">سالن بازی‌های شرط‌بندی</string>
     <string name="osm_window_construction">کارگاه ساخت و نصب پنجره</string>
-    <string name="osm_upholsterer">روکش‌کار مبلمان</string>
+    <string name="osm_upholsterer">رویه‌کوب مبل</string>
     <string name="osm_shoemaker">کفاش</string>
     <string name="osm_sawmill">کارگاه چوب‌بری</string>
     <string name="osm_pottery">کارگاه سفالگری</string>
@@ -978,9 +978,9 @@
     <string name="osm_plasterer">گچ‌کار</string>
     <string name="osm_painter">نقاش ساختمان</string>
     <string name="osm_jeweller">جواهرسازی</string>
-    <string name="osm_floorer">نصاب کف</string>
+    <string name="osm_floorer">نصاب کف‌پوش</string>
     <string name="osm_distillery">کارخانه تقطیر</string>
-    <string name="osm_carpet_layer">نصاب فرش</string>
+    <string name="osm_carpet_layer">نصاب موکت</string>
     <string name="osm_beekeeper">زنبوردار</string>
     <string name="osm_public">ساختمان عمومی</string>
     <string name="osm_dormitory">خوابگاه</string>
@@ -1023,7 +1023,7 @@
     <string name="osm_games">فروشگاه بازی‌های رومیزی</string>
     <string name="osm_tyres">فروشگاه لاستیک</string>
     <string name="osm_sports">فروشگاه لوازم ورزشی</string>
-    <string name="osm_outdoor">فروشگاه تجهیزات فضای باز</string>
+    <string name="osm_outdoor">فروشگاه لوازم کوهنوردی و کمپینگ</string>
     <string name="osm_car">نمایندگی خودرو</string>
     <string name="osm_electronics">فروشگاه لوازم الکترونیکی</string>
     <string name="osm_computer">فروشگاه کامپیوتر</string>
@@ -1057,7 +1057,7 @@
     <string name="osm_garage">گاراژ</string>
     <string name="osm_transportation">تأسیسات حمل‌و‌نقل</string>
     <string name="osm_house">خانه</string>
-    <string name="osm_helipad">هلی‌پد</string>
+    <string name="osm_helipad">محل فرود بالگرد</string>
     <string name="osm_apron">محوطه پارک هواپیما</string>
     <string name="osm_consumer_electronics_store">فروشگاه لوازم الکترونیکی</string>
     <string name="osm_speciality_store">فروشگاه تخصصی</string>
@@ -1134,7 +1134,7 @@
     <string name="osm_photographer">عکاس</string>
     <string name="osm_insulation">عایق‌کاری</string>
     <string name="osm_electrician">برق‌کار</string>
-    <string name="osm_dressmaker">خیاط</string>
+    <string name="osm_dressmaker">خیاطی زنانه</string>
     <string name="osm_caterer">خدمات پذیرایی</string>
     <string name="osm_terrace">خانه‌های ردیفی</string>
     <string name="osm_toy_shop">فروشگاه اسباب‌بازی</string>
@@ -1149,7 +1149,7 @@
     <string name="osm_food">فروشگاه مواد غذایی</string>
     <string name="osm_waterfall">آبشار</string>
     <string name="osm_boatyard">کارگاه کشتی‌سازی و تعمیر قایق</string>
-    <string name="osm_theme_park">پارک موضوعی</string>
+    <string name="osm_theme_park">شهربازی</string>
     <string name="osm_roundhouse">آشیانهٔ مدور لوکوموتیو</string>
     <string name="osm_generator">مولد برق</string>
     <string name="osm_beach">ساحل</string>
@@ -1174,8 +1174,8 @@
     <string name="osm_gallery">نگارخانه</string>
     <string name="osm_artwork">اثر هنری</string>
     <string name="osm_artwork_mural">نقاشی دیواری</string>
-    <string name="osm_artwork_sculpture">اثر حجمی</string>
-    <string name="osm_artwork_statue">مجسمه</string>
+    <string name="osm_artwork_sculpture">مجسمه</string>
+    <string name="osm_artwork_statue">تندیس</string>
     <string name="osm_artwork_mosaic">موزاییک</string>
     <string name="osm_artwork_graffiti">گرافیتی</string>
     <string name="osm_artwork_installation">چیدمان هنری</string>
@@ -1252,7 +1252,7 @@
     <string name="osm_lifeguard_tower">برج نجات‌غریق</string>
     <string name="osm_temple">معبد</string>
     <string name="osm_national_park">پارک ملی</string>
-    <string name="osm_heliport">هلی‌پورت</string>
+    <string name="osm_heliport">فرودگاه بالگرد</string>
     <string name="osm_public_park">پارک عمومی</string>
     <string name="osm_department_store">فروشگاه بزرگ</string>
     <string name="osm_studio">استودیو</string>
@@ -1330,10 +1330,10 @@
     <string name="osm_shared_space">فضای مشترک</string>
     <string name="osm_cliff">پرتگاه</string>
     <string name="osm_training_area">منطقهٔ تمرین نظامی</string>
-    <string name="osm_log">کندهٔ درخت</string>
+    <string name="osm_log">تنهٔ درخت</string>
     <string name="osm_jersey_barrier">جداساز نیوجرسی</string>
     <string name="osm_construction_site">محل ساخت‌وساز</string>
-    <string name="osm_ridge">خط‌الراس</string>
+    <string name="osm_ridge">خط‌الرأس</string>
     <string name="osm_nuclear_explosion_site">محل آزمایش هسته‌ای</string>
     <string name="osm_dyke">سیل‌بند</string>
     <string name="osm_sump_buster">مانع عبور خودروهای کم‌ارتفاع</string>
@@ -1378,9 +1378,9 @@
     <string name="osm_pavillion">پاویلیون</string>
     <string name="osm_sport">ورزش</string>
     <string name="osm_health_food">فروشگاه غذاهای سالم</string>
-    <string name="osm_events_venue">محل برگزاری رویداد</string>
+    <string name="osm_events_venue">تالار مراسم</string>
     <string name="menu_help">راهنما</string>
-    <string name="tour_welcome">به آموزش راهنمایی‌شده خوش آمدید. این آموزش شما را در استفاده از ویژگی‌های اصلی اپ راهنمایی می‌کند. شما می‌توانید در هر زمان آموزش را متوقف کنید؛ برای این کار از منوی اصلی گزینه‌ی «لغو آموزش راهنمایی‌شده» را انتخاب نمایید. بیایید با «مکان‌های نزدیک» شروع کنیم. این بخش به شما امکان می‌دهد نقاط شاخص را پیدا کنید. دکمه‌ی «مکان‌های نزدیک» در صفحه‌ی اصلی، درست زیر نوار جستجو قرار دارد. اکنون روی آن ضربه بزنید تا آن را امتحان کنید.</string>
+    <string name="tour_welcome">به آموزش راهنمایی‌شده خوش آمدید. این آموزش شما را در استفاده از ویژگی‌های اصلی اپلیکیشن راهنمایی می‌کند. شما می‌توانید در هر زمان آموزش را متوقف کنید؛ برای این کار از منوی اصلی گزینه‌ی «لغو آموزش راهنمایی‌شده» را انتخاب نمایید. بیایید با «مکان‌های نزدیک» شروع کنیم. این بخش به شما امکان می‌دهد نقاط شاخص را پیدا کنید. دکمه‌ی «مکان‌های نزدیک» در صفحه‌ی اصلی، درست زیر نوار جستجو قرار دارد. اکنون روی آن ضربه بزنید تا آن را امتحان کنید.</string>
     <string name="tour_select_place">«مکان‌های نزدیک» نقاط شاخص را بر اساس نوع دسته‌بندی می‌کند. مکان‌های موجود در فهرست‌ها را مرور کنید و یکی را انتخاب نمایید.</string>
     <string name="tour_create_marker_started">عالی! اکنون در صفحه‌ی جزئیات موقعیت مکانی هستید. از اینجا می‌توانید این مکان را به‌عنوان یک نشانه ذخیره کنید و کارهای دیگری نیز انجام دهید. با ساند‌اسکیپ می‌توانید هر مکانی را که برایتان اهمیت دارد نشانه‌گذاری کنید؛ مثلاً منزل، ایستگاه اتوبوس یا حتی همان نقطه‌ای که اکنون در آن ایستاده‌اید. اکنون امتحان کنید. این مکان را با ضربه زدن روی «نشانه‌گذاری و ذخیره» به‌عنوان نشانه ذخیره کنید.</string>
     <string name="tour_create_marker_done">عالی! هنگام ایجاد نشانه می‌توانید نام آن را ویرایش کرده و یادداشت اضافه کنید. اکنون این کار را انجام دهید و وقتی آماده بودید، روی «تمام» ضربه بزنید.</string>
@@ -1406,8 +1406,8 @@
     <string name="intersections_places_nearby_description">فهرستی از تقاطع‌های نزدیک را ببینید</string>
     <string name="places_nearby_selection_description">از فهرست مکان‌های نزدیک انتخاب کنید</string>
     <string name="accessibility_title">دسترسی‌پذیری</string>
-    <string name="accessibility_screen_reader_enabled">از آنجا که یک خواننده‌ی صفحه فعال دارید، پیشنهاد می‌کنیم نقشه‌های گرافیکی اپ را خاموش کنید. می‌توانید این تنظیم را در اینجا تغییر دهید یا به‌سادگی ادامه دهید.</string>
-    <string name="accessibility_screen_reader_disabled">از آنجا که خواننده‌ی صفحه فعال ندارید، فرض می‌کنیم می‌خواهید نقشه‌های گرافیکی را در اپ ببینید. می‌توانید این تنظیم را در اینجا تغییر دهید یا به‌سادگی ادامه دهید.</string>
+    <string name="accessibility_screen_reader_enabled">از آنجا که صفحه‌خوان شما فعال است، پیشنهاد می‌کنیم نقشه‌های گرافیکی اپلیکیشن را خاموش کنید. می‌توانید این تنظیم را در اینجا تغییر دهید یا به‌سادگی ادامه دهید.</string>
+    <string name="accessibility_screen_reader_disabled">از آنجا که صفحه‌خوان شما فعال نیست، فرض می‌کنیم می‌خواهید نقشه‌های گرافیکی را در اپلیکیشن ببینید. می‌توانید این تنظیم را در اینجا تغییر دهید یا به‌سادگی ادامه دهید.</string>
     <string name="tour_continue_button">ادامه</string>
     <string name="tour_continue_hint">پنجره‌ی پاپ‌آپ را ببندید و آموزش را ادامه دهید</string>
     <string name="location_detail_action_beacon_from_markers">فعال‌سازی جهت‌نمای صوتی روی این نشانه</string>
@@ -1416,7 +1416,7 @@
     <string name="street_description_relative_after">در %1$s درست بعد از %2$s</string>
     <string name="street_description_intersection">نزدیک تقاطع %1$s</string>
     <string name="general_error_add_marker_duplicate">در این مکان در مسیر از پیش نشانه‌ای وجود دارد. نمی‌توانید آن را دوباره اضافه کنید.</string>
-    <string name="settings_explanation">تنظیمات اپ در پایین گروه‌بندی شده‌اند. برای باز شدن یک گروه و دیدن گزینه‌های در دسترس روی آن ضربه بزنید.</string>
+    <string name="settings_explanation">تنظیمات اپلیکیشن در پایین گروه‌بندی شده‌اند. برای باز شدن یک گروه و دیدن گزینه‌های در دسترس روی آن ضربه بزنید.</string>
     <string name="settings_section_units_description">واحد اندازه‌گیری مورد استفاده برای نمایش فواصل را انتخاب کنید</string>
     <string name="settings_section_search_network">حالت جستجو</string>
     <string name="settings_section_search_network_description">تعیین کنید آیا جستجو تنها از داده‌های آفلاین استفاده کند</string>
@@ -1445,20 +1445,20 @@
     <string name="voice_cmd_routes_list">مسیرهای موجود عبارتند از:</string>
     <string name="voice_cmd_markers_list">نشانه‌های موجود عبارتند از:</string>
     <string name="battery_optimization_title">مصرف باتری در پس‌زمینه</string>
-    <string name="battery_optimization_message">ساند‌اسکیپ برای ادامه‌ی ارائه‌ی ناوبری صوتی هنگام قفل بودن گوشی شما نیاز به استفاده‌ی بدون محدودیت از باتری دارد. لطفاً در پنجره‌ی بعدی اجازه‌ی استفاده‌ی بدون محدودیت از باتری را صادر کنید. اگر ساند‌اسکیپ را ببندید، همه‌ی سرویس‌ها متوقف می‌شوند و اپ دیگر باتری مصرف نخواهد کرد.</string>
+    <string name="battery_optimization_message">ساند‌اسکیپ برای ادامه‌ی ارائه‌ی ناوبری صوتی هنگام قفل بودن گوشی شما نیاز به استفاده‌ی بدون محدودیت از باتری دارد. لطفاً در پنجره‌ی بعدی اجازه‌ی استفاده‌ی بدون محدودیت از باتری را صادر کنید. اگر ساند‌اسکیپ را ببندید، همه‌ی سرویس‌ها متوقف می‌شوند و اپلیکیشن دیگر باتری مصرف نخواهد کرد.</string>
     <string name="route_detail_action_start_route_reverse">شروع مسیر به‌صورت معکوس</string>
     <string name="route_detail_action_start_route_reverse_hint">پخش معکوس این مسیر را شروع کنید</string>
     <string name="route_reverse_name">%1$s به‌صورت معکوس</string>
     <string name="route_detail_edit_no_waypoints">قبل از شروع مسیر، نقاط بین‌راهی اضافه کنید.</string>
-    <string name="callouts_no_nearby_markers">در نزدیکی شما هیچ نشانه‌ای وجود ندارد</string>
+    <string name="callouts_no_nearby_markers">هیچ نشانهٔ ذخیره‌شده‌ای در نزدیکی شما نیست</string>
     <string name="stationary_on_way">در %1$s هستید و حرکت نمی‌کنید</string>
     <string name="settings_direction_mode_text">حالت جهت‌ها</string>
     <string name="settings_direction_mode_description">نحوهٔ توصیف جهت یک مکان را تغییر دهید. جهت حرکت شما همیشه با جهت‌های جغرافیایی گفته می‌شود.</string>
     <string name="settings_direction_mode_compass">جهت‌های جغرافیایی</string>
-    <string name="settings_direction_mode_clockface">نمای ساعت</string>
+    <string name="settings_direction_mode_clockface">صفحهٔ ساعت</string>
     <string name="settings_direction_mode_degrees">درجه</string>
     <string name="settings_direction_mode_left_right">چپ/راست</string>
-    <string name="callout_settings_position_text">هنگام اعلام نقاط شاخص، فاصله و جهت آنها را نیز اعلام کنید</string>
+    <string name="callout_settings_position_text">هنگام اعلام نقاط شاخص، فاصله و جهت آنها نیز اعلام شود</string>
     <string name="callout_settings_position_description">به‌صورت پیش‌فرض، اعلان‌های مربوط به نقاط شاخص شامل فاصله یا جهت نمی‌شوند. این تنظیم آنها را اضافه می‌کند.</string>
     <string name="relative_clock_direction">در جهت ساعت %1$s</string>
     <plurals name="relative_degrees_direction">
@@ -1536,7 +1536,7 @@
         <item quantity="one">%1$s ترابایت</item>
         <item quantity="other">%1$s ترابایت</item>
     </plurals>
-    <string name="help_config_voices_content_ios">ساند‌اسکیپ می‌تواند از هر صدایی که روی iPhone شما نصب است استفاده کند، به‌جز صداهای Siri. صداهای *Enhanced* بهترین کیفیت را دارند، اما ابتدا باید آن‌ها را دانلود کنید. در اپ تنظیمات iOS به Accessibility &gt; Read &amp; Speak &gt; Voices بروید و یک صدا را انتخاب کنید. پیش از iOS 26، نام *Read &amp; Speak* عبارت *Spoken Content* است. برای انتخاب صدا در ساند‌اسکیپ، منو را باز کنید و *تنظیمات*، سپس *صدا* و سپس *صداها* را انتخاب کنید.</string>
+    <string name="help_config_voices_content_ios">ساند‌اسکیپ می‌تواند از هر صدایی که روی iPhone شما نصب است استفاده کند، به‌جز صداهای Siri. صداهای *Enhanced* بهترین کیفیت را دارند، اما ابتدا باید آن‌ها را دانلود کنید. در اپلیکیشن تنظیمات iOS به Accessibility &gt; Read &amp; Speak &gt; Voices بروید و یک صدا را انتخاب کنید. پیش از iOS 26، نام *Read &amp; Speak* عبارت *Spoken Content* است. برای انتخاب صدا در ساند‌اسکیپ، منو را باز کنید و *تنظیمات*، سپس *صدا* و سپس *صداها* را انتخاب کنید.</string>
     <string name="settings_mix_audio">ترکیب صدا با اپلیکیشن‌های دیگر</string>
     <string name="settings_mix_audio_description">هنگامی که غیرفعال باشد، سایر اپلیکیشن‌های صوتی متوقف می‌شوند و کنترل‌های رسانه‌ای صفحهٔ قفل در دسترس خواهند بود</string>
     <string name="settings_head_tracking">فعال‌سازی ردیابی سر</string>
@@ -1571,12 +1571,12 @@
     <string name="directions_junction_with_ref">تقاطع %1$s</string>
     <string name="directions_junction_with_ref_and_name">تقاطع %1$s، %2$s</string>
     <string name="directions_on_road">در %1$s</string>
-    <string name="directions_on_road_and_settlement">در %1$s و نزدیک %2$s</string>
+    <string name="directions_on_road_and_settlement">در %1$s، نزدیک %2$s</string>
     <string name="directions_on_road_at_junction">در %1$s، در %2$s</string>
     <string name="directions_at_junction_inline">در %1$s</string>
-    <string name="directions_on_road_and_settlement_since">در %1$s و نزدیک %2$s، %3$s از %4$s گذشته</string>
-    <string name="directions_towards_settlement">به سمت %1$s، به فاصله %2$s</string>
-    <string name="directions_away_from_settlement">در حال دور شدن از %1$s، %2$s پشت سر شما</string>
+    <string name="directions_on_road_and_settlement_since">در %1$s، نزدیک %2$s، %3$s از %4$s گذشته</string>
+    <string name="directions_towards_settlement">به سمت %1$s، که %2$s جلوتر است</string>
+    <string name="directions_away_from_settlement">و دور شدن از %1$s، که %2$s پشت سر شماست</string>
     <string name="directions_near_settlement_inline">نزدیک %1$s</string>
     <string name="directions_close_to_settlement_inline">در نزدیکی %1$s</string>
     <string name="directions_generic_train">خط راه‌آهن</string>
@@ -1615,7 +1615,7 @@
     <string name="help_assistant_notes_heading">خوب است بدانید</string>
     <string name="help_text_assistant_what_ios">در iPhone می‌توانید بدون دست زدن به گوشی از Siri بخواهید کارهایی را در ساند‌اسکیپ انجام دهد. مثلاً یک اعلان بشنوید، مسیری را شروع کنید یا روی یک نشانه جهت‌نما تنظیم کنید.\n\nساند‌اسکیپ با صدای خودش و با اعلان‌ها و صداهای همیشگی جهت‌نما پاسخ می‌دهد. پس همچنان هر صدا را از جهت همان مکان می‌شنوید.</string>
     <string name="help_text_assistant_when">وقتی گوشی در جیبتان است یا دست‌هایتان پر است از فرمان‌های صوتی استفاده کنید. این فرمان‌ها وقتی ساند‌اسکیپ در پس‌زمینه است و وقتی گوشی قفل است کار می‌کنند. درخواست یک اعلان، اپلیکیشن را باز نمی‌کند.\n\nشنونده Siri است، نه ساند‌اسکیپ. پس ساند‌اسکیپ هرگز از میکروفون شما استفاده نمی‌کند و هندزفری Bluetooth شما صدای باکیفیت خود را حفظ می‌کند.</string>
-    <string name="help_text_assistant_how_ios">همه‌ی فرمان‌ها یک شکل دارند: *«Soundscape»*، سپس یک گروه و سپس انتخاب شما. مثلاً *«Soundscape surroundings around me»*.\n\nمی‌توانید بعد از نام گروه هم مکث کنید تا Siri بپرسد کدام انتخاب را می‌خواهید. پس هر گروه مثل یک منوی گفتاری کار می‌کند. فقط هفت گروه برای به خاطر سپردن وجود دارد.</string>
+    <string name="help_text_assistant_how_ios">همه‌ی فرمان‌ها یک شکل دارند: *«Soundscape»*، سپس یک گروه و سپس انتخاب شما. مثلاً *«Soundscape surroundings around me»*.\n\nمی‌توانید بعد از نام گروه هم دیگر چیزی نگویید تا Siri بپرسد کدام انتخاب را می‌خواهید. پس هر گروه مثل یک منوی گفتاری کار می‌کند. فقط هفت گروه برای به خاطر سپردن وجود دارد.</string>
     <string name="help_text_assistant_commands_ios">*«Soundscape surroundings»* — سپس *موقعیت مکانی من*، *اطراف من*، *مقابل من*، *نشانه‌های نزدیک*، *اعلام جهت‌نما* یا *اطلاعات جهت‌نما*.\n\n*«Soundscape route»* — سپس *نقطه‌ی بین‌راهی بعدی*، *نقطه‌ی بین‌راهی قبلی*، *بستن صدای جهت‌نما* یا *توقف*.\n\n*«Soundscape start route»* — سپس نام یکی از مسیرهای شما.\n\n*«Soundscape beacon»* — سپس نام یکی از نشانه‌های شما.\n\n*«Soundscape stop beacon»*.\n\n*«Soundscape detail»* — سپس *بی‌صدا*، *ضروری*، *ساده‌شده* یا *مفصل*. *بی‌صدا* اعلان‌های خودکار را خاموش می‌کند.\n\n*«Soundscape list»* — سپس *مسیرها*، *نشانه‌ها* یا *فرمان‌ها*. *فرمان‌ها* این فهرست را برای شما می‌خواند.</string>
     <string name="help_text_assistant_notes_ios">این فرمان‌ها در برنامه‌ی Shortcuts و همچنین در برنامه‌ی تنظیمات iOS زیر *Siri* هم دیده می‌شوند. آنجا می‌توانید کل فهرست را ببینید و برای هر فرمان عبارت دلخواه خود را اضافه کنید.</string>
     <string name="action_route_started">مسیر %1$s شروع شد</string>
@@ -1649,8 +1649,8 @@
     <string name="siri_desc_list">مسیرهای ذخیره‌شده، نشانه‌های ذخیره‌شده، یا فرمان‌هایی که می‌توانید بگویید را می‌خواند.</string>
     <string name="siri_error_needs_app">برای تکمیل آن ساند‌اسکیپ را باز کنید.</string>
     <string name="siri_error_generic">ساند‌اسکیپ نتوانست آن را انجام دهد.</string>
-    <string name="action_at_route_start">شما همین حالا در نخستین نقطه‌ی بین‌راهی هستید</string>
-    <string name="action_at_route_end">شما همین حالا در آخرین نقطه‌ی بین‌راهی هستید</string>
+    <string name="action_at_route_start">شما همین حالا هم در نخستین نقطه‌ی بین‌راهی هستید</string>
+    <string name="action_at_route_end">شما همین حالا هم در آخرین نقطه‌ی بین‌راهی هستید</string>
     <string name="action_no_other_waypoints">نقطه‌ی بین‌راهی دیگری وجود ندارد</string>
     <string name="action_service_not_running">ابتدا ساند‌اسکیپ را باز کنید</string>
     <string name="legacy_migration_title">در حال وارد کردن داده‌های ذخیره‌شده‌تان</string>
@@ -1743,7 +1743,7 @@
     <string name="search_synonyms_place_of_worship">مسجد، کلیسا، کنیسه، معبد، عبادتگاه</string>
     <string name="search_synonyms_school">مدرسه، دبستان، دبیرستان</string>
     <string name="search_synonyms_cinema">سینما</string>
-    <string name="search_synonyms_bakery">نانوایی، شیرینی‌فروشی</string>
+    <string name="search_synonyms_bakery">نانوایی، نان‌فروشی</string>
     <string name="search_synonyms_hairdresser">آرایشگاه، آرایشگر، سلمانی</string>
     <string name="search_synonyms_bench">نیمکت</string>
     <string name="search_synonyms_drinking_water">آب آشامیدنی، آبخوری</string>
