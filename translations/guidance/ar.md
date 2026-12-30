@@ -179,7 +179,7 @@ Also changed: `osm_tax` «مكتب استشارات ضريبية» (an adviser, 
 - `osm_entrance_with_destination` (and 1 like it): «%2$s %1$s» → «%2$s إلى %1$s». Heard as: An entrance that is itself called Douglas House.
 
 Left for a speaker, or for code:
-- `osm_shelter` «مظلة» was heard as "umbrella". A better word for a small shelter?
+- `osm_shelter` «مظلة» was heard as "umbrella" by two blind readings, and became «مظلة انتظار» on 2026-12-30. Does that fit a mountain or picnic shelter too, or is «سقيفة» better?
 
 **2026-12-29 — medium-confidence findings of the blind callout review, no speaker involved.** Checked a second time, then changed. All `unconfirmed`.
 - `confect_name_to_dead_end` (and 1 like it): «%1$s إلى طريق مسدود» → «%1$s بنهاية مسدودة». Heard as: A road leading to another road that is blocked; with a road name, being sent to a closed road.
@@ -190,3 +190,15 @@ Left for a speaker, or for code:
 - `osm_sports_field`: «ميدان رياضي» → «ملعب رياضي». Heard as: A sports square.
 - `osm_crossing` (and 1 like it): «ممر مشاة» → «معبر مشاة». Heard as: A pedestrian crossing, or a pedestrian passage.
 - `osm_car_wash` (and 1 like it): «غسيل سيارات» → «مغسلة سيارات». Heard as: Washing cars, the activity; and «مغسلة» as a laundry or a car wash.
+
+**2026-12-30 — full review and blind callout review, no speaker involved.** All 1719 units read by `/translation-review` and 334 callouts by `/callout-review`; 53 and 18 findings, and the 53 strings of the high and medium ones applied. All word choices are AI, `unconfirmed`. The low findings were left.
+- `directions_away_from_settlement`: «بعيدًا عن %1$s، على بعد %2$s خلفك» → «مبتعدًا عن %1$s، وهي خلفك على بعد %2$s». Heard as: far from Cumbernauld, then something unnamed 1.3 km behind you.
+- The 32 `directions_heading_*`, `directions_traveling_*`, `directions_along_heading_*` and `directions_along_traveling_*` strings: «السير نحو الشمال» → «أنت تسير نحو الشمال», «التوجه نحو الشمال» → «أنت متجه نحو الشمال», and «على طول %1$s» → «على %1$s». Heard as: an instruction, "walk north", "head north-east along the M80". They now match the facing and ahead strings of 2026-12-29.
+- The eight `directions_cardinal_*_bound` strings: «باتجاه الشمال» → «للمتجهين نحو الشمال». Heard as: the stop lies to the north. Ask a speaker whether this is how a northbound stop is described.
+- "Close to": `directions_on_road_and_settlement` and `_since` «وقريبًا من» → «، بالقرب من»; `directions_near_road_and_settlement` → «بالقرب من %1$s، وعلى مقربة من %2$s»; `directions_close_to_settlement_inline` likewise. «قريبًا» alone is first heard as "soon".
+- `distance_format_km`: «كم» → «كيلومتر» in the forms `distance_format_km_a11y` already had. «كم» is spelled like "how many". Not yet heard on a device.
+- `confect_name_joins`, `street_description_between`: a space after «و», which was glued onto Latin-script names («وStation Road»).
+- `help_text_automatic_callouts_vehicle`, `faq_callouts_stopping_in_vehicle_answer`: «المواقف والمحطات» → «محطات الحافلات والقطارات». «المواقف» is first heard as car parks.
+- `osm_water` «مياه» → «مسطح مائي» (a body of water, not the substance). `osm_beacon` «منارة ملاحية» → «إشارة ملاحية للسفن»: «منارة» is the audio beacon's word. `osm_shelter` «مظلة» → «مظلة انتظار».
+
+Left out: `number_decimal_separator` «٫» with Western digits (how voices read «1٫2» is not verified), `talkback_double_tap_template` (a standalone «لـ», which only works together with seven hint strings), `osm_bus_stop` «محطة حافلات» against «موقف حافلات», and Apple's Arabic menu names in `help_config_voices_content_ios`.
