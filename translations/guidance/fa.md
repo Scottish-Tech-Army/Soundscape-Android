@@ -25,7 +25,7 @@ Things that already work:
 - «مختصر» (brief) for Quiet keeps it apart from «بی‌صدا» (silent).
 - There is no `fa.lproj`, so the Siri phrases stay in English.
 
-Questions: `docs/translation-questions/questions-fa.md` (Q1…Q7).
+Questions: `docs/translation-questions/questions-fa.md` (Q1…Q13).
 
 ## Glossary
 
@@ -64,7 +64,13 @@ Nothing yet.
    (e.g. «مکان‌های دیدنی» or «مکان‌ها» for points of interest)? Raised by the
    2026-09-29 review, and unchanged until answered.
 6. **The four detail levels** (مفصل / ساده‌شده / ضروری / بی‌صدا), renamed 2026-09-30 (C22) and retranslated literally: distinct by ear? Better names for the middle two?
-7. Anything else.
+7. `osm_road` «جاده», the word for a road with no name: heard as an out-of-town highway? «راه» would make «در راه…» mean "on the way". Raised by the 2026-12-30 review and its blind reader, as are Q8 to Q12.
+8. `osm_police` «ایستگاه پلیس» (literal), «کلانتری» (Iran) or «پاسگاه پلیس»?
+9. `osm_bollard` «ستونک»: a machine choice. What do people call them?
+10. `osm_viewpoint` «منظره‌گاه»: sounds coined. «چشم‌انداز»?
+11. `osm_static_caravan` «کاروان ثابت» and `osm_caravan_site` «محل توقف کاروان»: «کاروان» is mostly a group of travellers or pilgrims.
+12. `terms_of_use_medical_safety_disclaimer`, clause (2): the Persian is condensed to "should not be used as a substitute" and drops "not designed or intended" and "judgment". Legal text, so not for a machine to change.
+13. Anything else.
 
 ## Provenance
 
@@ -209,4 +215,4 @@ Also changed: `osm_running` «پیست دویدن» («مسیر» is the Routes 
 - `osm_bakery` «نانوایی و قنادی» → «نانوایی»: «قنادی» is `osm_pastry`.
 - Bracketed glosses, which are read aloud, removed from 24 map names: `osm_boules` «پتانک», `osm_bobsleigh` «پیست بوبسلی», `osm_amusement_arcade` «سالن بازی‌های آرکید», `osm_dojo` «باشگاه ورزش‌های رزمی», `osm_motel` «متل», `osm_paddle_tennis` «زمین پدل», `osm_bowls` «زمین بولز چمنی», `osm_e_cigarette`, `osm_erotic`, `osm_ngo` «دفتر سازمان مردم‌نهاد», `osm_winery` «کارخانهٔ شراب‌سازی», `osm_stripclub` «کلوپ رقص برهنه», `osm_orienteering` «جهت‌یابی ورزشی», `osm_bandy`, `osm_pelota`, `osm_caterer`, `osm_swingerclub`, `osm_battlefield` «میدان نبرد تاریخی», `osm_weir` «بند رودخانه», `osm_hangar` «آشیانهٔ هواپیما», `osm_pillory`, `osm_stile` «پله‌گذر حصار», `osm_kent_carriage_gap`, `osm_jersey_barrier` «جداساز نیوجرسی». Don't add a gloss in brackets to a spoken name.
 
-Still left for a speaker: `osm_road` «جاده» (heard as an out-of-town highway, but «راه» would make «در راه…» mean "on the way"), `osm_police` «ایستگاه پلیس» or «کلانتری», `osm_bollard` «ستونک», `osm_viewpoint` «منظره‌گاه», `osm_static_caravan` with `osm_caravan_site`, `callouts_mobility` «تحرک», and clause (2) of `terms_of_use_medical_safety_disclaimer`, which is condensed and drops "judgment".
+Six of the seven doubts left for a speaker are open questions Q7 to Q12. The seventh, `callouts_mobility` «تحرک», is not asked: no screen shows that string any more.
