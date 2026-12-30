@@ -241,3 +241,12 @@ Left for a speaker: `beacon_styles_drop` «Queda» (Microsoft's, "a fall"): «Go
 - `osm_steps`: «Degraus» → «Escada». Heard as: Path by way of stair treads.
 - `directions_facing_n` (and 15 like it): «Voltado para norte» → «De frente para o norte». Heard as: Facing north lengthwise along the street; the speaker is a man.
 - `street_description_intersection`: «Perto do cruzamento de %1$s» → «Perto do cruzamento {pt:de %1$s}». Heard as: Near the junction of Main Street, Station Road.
+
+**2026-12-30 — full review and blind callout review, no speaker involved.** All 1719 units read by `/translation-review` and 334 callouts by `/callout-review`; 32 and 9 findings, and the 44 strings of the high and medium ones applied. All AI choices, `unconfirmed`. No European vocabulary or constructions were found in the corpus.
+- `directions_name_continues_ahead`: «%1$s, continua à frente» → «%1$s, à frente». Heard as: keep going straight ahead (PTBR-S1, the third of the three strings).
+- 40 strings, `directions_heading_*`, `directions_ahead_road_heading_*`, `directions_along_heading_*`, `directions_traveling_*` and `directions_along_traveling_*`: «para norte» → «para o norte». Only the article is added, as `directions_facing_*` has had since 2026-12-29. This departs from Microsoft's «Indo para norte» / «Movendo-se para norte» (C14 check 4).
+- `callouts_audio_beacon_distance`: «O sinalizador está atualmente a…» → «O sinalizador está a…», as its two Microsoft siblings say.
+- `callouts_verbosity_description`: «rodovias principais e numeradas» → «vias principais e numeradas». «Rodovias» are highways between towns.
+- `osm_doctors` «Clínica Médica» → «Consultório Médico»: one word from `osm_clinic`, and also a medical specialty.
+
+Left out: the iOS button names in `first_launch_permissions_location_always` (not checked on a device); «Bem-vindo(a)!» and «pronto(a)» (PTBR-R1, Q4); «Movendo-se … ao longo da» against «Seguindo … pela» (a question for a speaker). The blind reader did not understand «localizador» (PTBR-T1) or «Detalhe das notificações»: evidence for open questions 1 and 5. The app's own words get no article after «para» («para Plataforma», «para Caixa de Correio»): the word table in `GrammarMarkers.kt` lacks them, a code fix.
