@@ -10,8 +10,7 @@ machine-translated: true
 
 # Versjonsmerknader
 
-Soundscape 2.0 er en stor utgivelse og er nå i åpen beta på Android.
-Det betyr at hvem som helst kan få tilgang til betaversjonen ved ganske enkelt å gå til Play-butikken [her](https://play.google.com/store/apps/details?id=org.scottishtecharmy.soundscape).
+Soundscape 2.0 er en stor utgivelse og er nå i produksjon på Android.
 Den viktigste endringen er at
 Soundscape nå har noe nyttig å si når du reiser med bil, buss eller tog, og ikke lenger bare når du
 går. I tillegg kommer mye mindre arbeid med hvordan steder beskrives, tjueen nye språk og en lang liste
@@ -20,10 +19,28 @@ med feilrettinger.
 Merknader for eldre versjoner finnes på siden
 [Versjonsmerknader for 1.x]({{ "/v1.0-release-notes.html" | relative_url }}).
 
-## Endringer siden 2.0.120
+## Endringer i 2.0.134
 
-Disse endringene er i betaversjonen og kommer med neste produksjonsversjon.
+Dette er endringene siden forrige produksjonsversjon, 2.0.120.
 
+* **Soundscape advarer deg når du åpner appen hvis posisjonen ikke fungerer**, og sier hvorfor den
+  ikke kan fortelle deg hva som er rundt deg: for eksempel fordi den ikke har lov til å bruke
+  posisjonen din, eller fordi posisjon er slått av på telefonen. Advarselen leses opp av
+  skjermleseren din, eller sies av Soundscape hvis du ikke bruker en. På iPhone advarer den deg også
+  hvis meldingene stopper når du låser telefonen.
+* **En ny skjerm, *Feilsøking*, i hovedmenyen** viser om Soundscape har tillatelsene og
+  telefoninnstillingene den trenger; trykk på et punkt som ikke er i orden for å rette det. Skjermen
+  viser også hvor nøyaktig posisjonen din er, spiller av en testmelding så du kan sjekke lyden, og
+  inneholder *Kontakt brukerstøtte*. *Tilbakestill innstillingene til standard* ligger nå her i
+  stedet for i *Innstillinger*.
+* **Når du går, sier Soundscape hvilken retning du følger veien foran deg**, for eksempel *Foran deg
+  Moor Road, går mot nord*.
+* **Steder beskrives mer nøyaktig.** En pub beskrives ikke lenger som *Alkoholbutikk*, og en
+  ladestasjon ikke som *Bensinstasjon*. Mange flere typer steder beskrives, for eksempel escape
+  rooms og pakkebokser, og porter, gjerdeklyvere og bommer har tydeligere navn.
+* **Gårder nevnes.** På mindre veier forteller Soundscape deg om gårder med navn når du passerer dem
+  i et kjøretøy. En gård uten navn kalles nå *Gård*, både når du går og i *Rundt meg* og *Foran
+  meg*.
 * **En ny innstilling, *Modus for retninger***, som erstatter *Modus for relative retninger*.
   Standardvalget, *Himmelretninger*, virker som før: *Rundt meg*, *Foran meg* og *Markører i
   nærheten* oppgir himmelretninger, og de automatiske opplesningene bruker venstre, høyre og rett
@@ -35,6 +52,8 @@ Disse endringene er i betaversjonen og kommer med neste produksjonsversjon.
   som ligger foran deg, eller hvilken vei du reiser langs.
 * ***Min posisjon* sier et husnummer eller et sted i nærheten fra retningen det ligger i**, i stedet
   for fra der du står, slik at du hører hvilken side det er på.
+* ***Min posisjon* svarer raskere** når internettforbindelsen er treg og telefonen allerede kjenner
+  adressen.
 * **Rettelser for lydsignalet.** Et lydsignal som hadde blitt stille, kommer tilbake når du slår på
   lyden igjen, eller etter en telefonsamtale eller et bytte av hodetelefoner. Et nytt lydsignal
   eller en ny rute starter alltid med lyd, selv om du hadde dempet det forrige. Raske trykk på neste
@@ -42,8 +61,17 @@ Disse endringene er i betaversjonen og kommer med neste produksjonsversjon.
   fra en snarvei eller en stemmeassistent fjerner nå også lydsignalet fra startskjermen.
 * **På Android blir ikke meldinger lenger avbrutt** når en travel telefon bruker lang tid på å lage
   talen. Dette kunne også føre til at den neste meldingen ikke ble lest opp.
+* **På Android går en melding ikke lenger tapt** når telefonen nettopp har lukket talemotoren for å
+  frigjøre minne og raskt kan starte den igjen.
+* **På Android stopper ikke meldingene lenger i flere minutter** når telefonens talemotor ikke
+  begynner å snakke.
+* På Android er det rettet et krasj som kunne oppstå når hodetelefoner eller en annen lydenhet ble
+  koblet fra.
 * På iPhone krasjer ikke appen lenger når du åpner *Innstillinger* etter å ha endret noen av
   bryterne der.
+* ***Markør opprettet* og *Ruten er opprettet* sies igjen** når du lagrer en markør eller en rute.
+* **Når du søker etter en adresse, vises det nærmeste treffet først**, hvis flere steder har samme
+  adresse.
 * **Stedsnavn.** Et sted kalles ved navnet sitt på ditt språk, deretter ved det engelske navnet hvis
   språket ditt skrives med latinske bokstaver, og ellers ved det lokale navnet. Datagenererte
   stavemåter med latinske bokstaver brukes ikke lenger.
@@ -53,7 +81,9 @@ Disse endringene er i betaversjonen og kommer med neste produksjonsversjon.
   telefonen med det nyeste.
 * **Offlinekart forteller hva de dekker**: en by med omegn, en hel delstat eller provins, eller et
   helt land. Noen, som Quebec og New York, har samme navn som en by i dem.
-* Rettelser i mange oversettelser, takket være gjennomganger fra morsmålsbrukere.
+* **Meldinger og stedsnavn er tydeligere på de fleste språk**, med mange rettelser av grammatikk og
+  formuleringer. De fleste er laget med KI og er ikke kontrollert av en morsmålsbruker, så si fra
+  via *Kontakt brukerstøtte* hvis noe høres feil ut.
 
 ### Deling av offlinekart {#sharing-offline-maps}
 
@@ -83,8 +113,8 @@ og iPhone, men begge må ha denne versjonen av Soundscape eller nyere.
 
 ## Endringer mellom 2.0.95 og 2.0.120
 
-2.0.120 er den gjeldende produksjonsversjonen. Vi har rettet flere problemer som er rapportert siden
-2.0.95, og meldingene er mer pålitelige og adressene mer nøyaktige:
+Vi har rettet flere problemer som er rapportert siden 2.0.95, og meldingene er mer pålitelige og
+adressene mer nøyaktige:
 
 * Meldinger når du går, starter tidligere etter at du har gått av bussen eller ut av bilen, og
   Soundscape merker raskere at toget ditt har kjørt fra stasjonen.

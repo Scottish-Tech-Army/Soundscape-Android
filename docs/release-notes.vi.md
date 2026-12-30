@@ -10,8 +10,7 @@ machine-translated: true
 
 # Ghi chú phát hành
 
-Soundscape 2.0 là một bản phát hành lớn và hiện đang trong giai đoạn beta mở trên Android.
-Điều này có nghĩa là bất kỳ ai cũng có thể dùng bản beta chỉ bằng cách vào Cửa hàng Play [tại đây](https://play.google.com/store/apps/details?id=org.scottishtecharmy.soundscape).
+Soundscape 2.0 là một bản phát hành lớn và hiện đã phát hành chính thức trên Android.
 Thay đổi nổi bật
 nhất là giờ đây Soundscape có điều gì đó hữu ích để nói khi bạn đi ô tô, xe buýt hoặc tàu hỏa, chứ
 không chỉ khi đi bộ. Bên cạnh đó là rất nhiều công việc nhỏ hơn về cách mô tả địa điểm, hai mươi mốt ngôn
@@ -20,10 +19,27 @@ ngữ mới và một danh sách dài các bản sửa lỗi.
 Ghi chú của các phiên bản cũ hơn nằm ở trang
 [Ghi chú phát hành cho 1.x]({{ "/v1.0-release-notes.html" | relative_url }}).
 
-## Thay đổi kể từ 2.0.120
+## Thay đổi trong 2.0.134
 
-Những thay đổi này có trong bản beta và sẽ có trong bản phát hành chính thức tiếp theo.
+Đây là những thay đổi kể từ bản phát hành chính thức trước đó, 2.0.120.
 
+* **Soundscape cảnh báo bạn khi mở ứng dụng nếu vị trí không hoạt động**, và nói rõ vì sao ứng dụng
+  không thể cho bạn biết xung quanh có gì: ví dụ, vì ứng dụng không được phép dùng vị trí của bạn,
+  hoặc vì vị trí đang tắt trên điện thoại. Trình đọc màn hình sẽ đọc cảnh báo này, hoặc Soundscape
+  sẽ nói nếu bạn không dùng trình đọc màn hình. Trên iPhone, ứng dụng cũng cảnh báo nếu các thông
+  báo sẽ dừng khi bạn khóa điện thoại.
+* **Màn hình mới *Khắc phục sự cố* trong menu chính** cho biết Soundscape có đủ các quyền và cài đặt
+  điện thoại cần thiết hay không; hãy chạm vào mục chưa đúng để khắc phục. Màn hình này cũng cho
+  biết vị trí của bạn chính xác đến đâu, phát một tin nhắn thử để bạn kiểm tra âm thanh, và có mục
+  *Liên hệ hỗ trợ*. *Đặt lại cài đặt về mặc định* giờ nằm ở đây thay vì trong *Cài đặt*.
+* **Khi bạn đi bộ, Soundscape cho biết bạn đang đi theo hướng nào trên con đường phía trước**, ví dụ
+  *Phía trước là Moor Road, bạn đang đi về hướng Bắc*.
+* **Địa điểm được mô tả chính xác hơn.** Quán rượu không còn bị gọi là *Cửa hàng rượu*, và trạm sạc
+  không còn bị gọi là *Trạm xăng*. Nhiều loại địa điểm khác cũng được mô tả, như phòng giải đố thoát
+  hiểm và tủ nhận bưu kiện, còn các loại cổng, bậc vượt rào và thanh chắn có tên rõ ràng hơn.
+* **Trang trại được thông báo.** Trên những con đường nhỏ hơn, Soundscape cho bạn biết về các trang
+  trại có tên khi bạn đi xe ngang qua. Trang trại không có tên giờ được gọi là *Trang trại*, cả khi
+  bạn đi bộ lẫn trong *Xung quanh tôi* và *Phía trước tôi*.
 * **Một cài đặt mới, *Chế độ hướng***, thay cho *Chế độ hướng tương đối*. Lựa chọn mặc định, *Hướng
   la bàn*, hoạt động như trước: *Xung quanh tôi*, *Phía trước tôi* và *Điểm đánh dấu gần đây* cho
   biết hướng la bàn, còn các thông báo tự động dùng trái, phải và phía trước. Nếu bạn chọn *Mặt đồng
@@ -35,6 +51,8 @@ Những thay đổi này có trong bản beta và sẽ có trong bản phát hà
   ở phía trước hoặc bạn đang đi dọc con đường nào.
 * ***Vị trí của tôi* đọc số nhà hoặc một địa điểm gần đó từ đúng hướng của nó**, thay vì từ chỗ bạn
   đứng, để bạn nghe được nó ở phía nào.
+* ***Vị trí của tôi* trả lời nhanh hơn** khi kết nối Internet chậm và điện thoại của bạn đã biết địa
+  chỉ.
 * **Sửa lỗi đèn hiệu.** Đèn hiệu bị im lặng giờ sẽ phát lại khi bạn bật tiếng, hoặc sau một cuộc gọi
   hay khi đổi tai nghe. Đèn hiệu hoặc lộ trình mới luôn bắt đầu với âm thanh bật, kể cả khi bạn đã
   tắt tiếng cái trước. Nhấn nhanh tiếp theo hoặc trước đó khi đi theo lộ trình không còn để sai đèn
@@ -42,8 +60,17 @@ Những thay đổi này có trong bản beta và sẽ có trong bản phát hà
   hình chính.
 * **Trên Android, thông báo không còn bị ngắt giữa chừng** khi điện thoại đang bận tạo giọng nói
   chậm. Lỗi này cũng có thể khiến thông báo tiếp theo không được đọc.
+* **Trên Android, thông báo không còn bị mất** khi điện thoại vừa đóng bộ máy giọng nói để giải
+  phóng bộ nhớ và có thể khởi động lại nhanh chóng.
+* **Trên Android, các thông báo không còn im lặng trong nhiều phút** khi bộ máy giọng nói của điện
+  thoại không bắt đầu nói.
+* Trên Android, đã sửa một lỗi có thể làm ứng dụng dừng đột ngột khi tai nghe hoặc thiết bị âm thanh
+  khác bị ngắt kết nối.
 * Trên iPhone, mở *Cài đặt* không còn làm ứng dụng bị treo sau khi bạn đã thay đổi một số công tắc ở
   đó.
+* ***Đã tạo điểm đánh dấu* và *Đã tạo lộ trình* lại được đọc lên** khi bạn lưu một điểm đánh dấu
+  hoặc một lộ trình.
+* **Khi tìm một địa chỉ, kết quả gần nhất được xếp đầu tiên**, nếu nhiều nơi có cùng địa chỉ đó.
 * **Tên địa điểm.** Một địa điểm được gọi bằng tên trong ngôn ngữ của bạn, sau đó bằng tên tiếng Anh
   nếu ngôn ngữ của bạn viết bằng chữ Latinh, và nếu không thì bằng tên địa phương. Các cách viết
   bằng chữ Latinh do máy tính tự tạo không còn được dùng nữa.
@@ -55,7 +82,9 @@ Những thay đổi này có trong bản beta và sẽ có trong bản phát hà
 * **Bản đồ ngoại tuyến cho biết phạm vi bao phủ**: một thành phố và vùng lân cận, toàn bộ một bang
   hoặc tỉnh, hoặc toàn bộ một quốc gia. Một số bản đồ, như Quebec và New York, trùng tên với một
   thành phố nằm trong đó.
-* Sửa nhiều bản dịch, nhờ các bài đánh giá của người bản ngữ.
+* **Thông báo và tên địa điểm rõ ràng hơn trong hầu hết các ngôn ngữ**, với nhiều chỗ sửa về ngữ
+  pháp và cách diễn đạt. Phần lớn được thực hiện bằng AI và chưa được người bản ngữ kiểm tra, vì vậy
+  hãy cho chúng tôi biết qua *Liên hệ hỗ trợ* nếu có gì nghe không đúng.
 
 ### Chia sẻ bản đồ ngoại tuyến {#sharing-offline-maps}
 
@@ -86,8 +115,8 @@ giữa Android và iPhone, nhưng cả hai người đều cần phiên bản So
 
 ## Thay đổi giữa 2.0.95 và 2.0.120
 
-2.0.120 là bản phát hành chính thức hiện tại. Chúng tôi đã sửa một số lỗi được báo cáo kể từ bản
-2.0.95, và các thông báo giờ đáng tin cậy hơn, địa chỉ chính xác hơn:
+Chúng tôi đã sửa một số lỗi được báo cáo kể từ bản 2.0.95, và các thông báo giờ đáng tin cậy hơn,
+địa chỉ chính xác hơn:
 
 * Thông báo khi đi bộ bắt đầu sớm hơn sau khi bạn xuống xe buýt hoặc ô tô, và Soundscape nhận ra
   nhanh hơn khi tàu của bạn đã rời ga.

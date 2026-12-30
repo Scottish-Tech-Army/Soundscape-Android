@@ -10,8 +10,7 @@ machine-translated: true
 
 # Versionsinformation
 
-Soundscape 2.0 är en stor version och befinner sig nu i öppen betatestning på Android.
-Det betyder att vem som helst kan få tillgång till betaversionen genom att helt enkelt gå till Play Butik [här](https://play.google.com/store/apps/details?id=org.scottishtecharmy.soundscape).
+Soundscape 2.0 är en stor version och finns nu som produktionsversion på Android.
 Den
 viktigaste förändringen är att Soundscape nu har något användbart att säga när du reser med bil,
 buss eller tåg, och inte längre bara när du går. Därtill kommer en mängd mindre arbete med hur
@@ -20,10 +19,28 @@ platser beskrivs, tjugoett nya språk och en lång lista med rättningar.
 Information om äldre versioner finns på sidan
 [Versionsinformation för 1.x]({{ "/v1.0-release-notes.html" | relative_url }}).
 
-## Ändringar sedan 2.0.120
+## Ändringar i 2.0.134
 
-De här ändringarna finns i betaversionen och kommer i nästa produktionsversion.
+Det här är ändringarna sedan den förra produktionsversionen, 2.0.120.
 
+* **Soundscape varnar dig när du öppnar appen om platsen inte fungerar**, och säger varför den inte
+  kan berätta vad som finns omkring dig: till exempel för att den inte får använda din plats, eller
+  för att plats är avstängt på telefonen. Varningen läses upp av din skärmläsare, eller sägs av
+  Soundscape om du inte använder någon. På iPhone varnar den dig också om informationsljuden kommer
+  att sluta när du låser telefonen.
+* **En ny skärm, *Felsökning*, i huvudmenyn** visar om Soundscape har de behörigheter och
+  telefoninställningar som behövs; tryck på en punkt som inte är rätt för att åtgärda den. Skärmen
+  visar också hur exakt din plats är, spelar upp ett testmeddelande så att du kan kontrollera
+  ljudet, och innehåller *Kontakta supporten*. *Återställ inställningarna till standard* finns nu
+  här i stället för i *Inställningar*.
+* **När du går säger Soundscape åt vilket håll du följer vägen framför dig**, till exempel *Rakt
+  fram Moor Road, på väg norrut*.
+* **Platser beskrivs mer exakt.** En pub beskrivs inte längre som *Alkoholbutik*, och en laddstation
+  inte som *Bensinstation*. Många fler typer av platser beskrivs, till exempel escape rooms och
+  paketautomater, och grindar, stättor och bommar har tydligare namn.
+* **Bondgårdar nämns.** På mindre vägar berättar Soundscape om bondgårdar med namn när du passerar
+  dem i ett fordon. En bondgård utan namn kallas nu *Bondgård*, både när du går och i *Omkring mig*
+  och *Framför mig*.
 * **En ny inställning, *Läge för riktningar***, som ersätter *Läge för relativa riktningar*.
   Standardvalet, *Väderstreck*, fungerar som förut: *Omkring mig*, *Framför mig* och *Platsmarkörer
   i närheten* anger väderstreck, och de automatiska utropen använder vänster, höger och rakt fram.
@@ -35,6 +52,8 @@ De här ändringarna finns i betaversionen och kommer i nästa produktionsversio
   som ligger framför dig eller vilken väg du färdas längs.
 * ***Min plats* säger ett husnummer eller en plats i närheten från dess riktning**, i stället för
   från där du står, så att du hör vilken sida den ligger på.
+* ***Min plats* svarar snabbare** när internetanslutningen är långsam och telefonen redan känner
+  till adressen.
 * **Rättningar för ljudfyren.** En ljudfyr som hade tystnat kommer tillbaka när du slår på ljudet
   igen, eller efter ett telefonsamtal eller ett byte av hörlurar. En ny ljudfyr eller rutt startar
   alltid med ljud, även om du hade tystat den förra. Snabba tryck på nästa eller föregående under en
@@ -42,8 +61,18 @@ De här ändringarna finns i betaversionen och kommer i nästa produktionsversio
   röstassistent tar nu också bort ljudfyren från startskärmen.
 * **På Android avbryts informationsljud inte längre i förtid** när en hårt belastad telefon är
   långsam med att skapa talet. Det kunde också göra att nästa informationsljud inte lästes upp.
+* **På Android går ett informationsljud inte längre förlorat** när telefonen just har stängt sin
+  talmotor för att frigöra minne och snabbt kan starta om den.
+* **På Android tystnar informationsljuden inte längre i flera minuter** när telefonens talmotor inte
+  börjar tala.
+* På Android har en krasch åtgärdats som kunde inträffa när hörlurar eller en annan ljudenhet
+  kopplades från.
 * På iPhone kraschar appen inte längre när du öppnar *Inställningar* efter att ha ändrat några av
   reglagen där.
+* ***Platsmarkör har skapats* och *Rutten har skapats* sägs igen** när du sparar en platsmarkör
+  eller en rutt.
+* **När du söker efter en adress visas den närmaste träffen först**, om flera orter har samma
+  adress.
 * **Ortnamn.** En plats kallas vid sitt namn på ditt språk, sedan vid sitt engelska namn om ditt
   språk skrivs med latinska bokstäver, och annars vid sitt lokala namn. Datorgenererade stavningar
   med latinska bokstäver används inte längre.
@@ -53,7 +82,9 @@ De här ändringarna finns i betaversionen och kommer i nästa produktionsversio
   i telefonen med den senaste.
 * **Offlinekartor talar om vad de täcker**: en stad med omnejd, en hel delstat eller provins, eller
   ett helt land. Vissa, till exempel Quebec och New York, har samma namn som en stad i dem.
-* Rättningar i många översättningar, tack vare granskningar av personer med språket som modersmål.
+* **Informationsljud och platsnamn är tydligare på de flesta språk**, med många rättningar av
+  grammatik och formuleringar. De flesta har gjorts med AI och har inte kontrollerats av någon med
+  språket som modersmål, så berätta för oss via *Kontakta supporten* om något låter fel.
 
 ### Dela offlinekartor {#sharing-offline-maps}
 
@@ -83,8 +114,8 @@ Android och iPhone, men båda personerna behöver den här versionen av Soundsca
 
 ## Ändringar mellan 2.0.95 och 2.0.120
 
-2.0.120 är den aktuella produktionsversionen. Vi har åtgärdat flera problem som har rapporterats
-sedan 2.0.95, och informationsljuden är mer tillförlitliga och adresserna mer exakta:
+Vi har åtgärdat flera problem som har rapporterats sedan 2.0.95, och informationsljuden är mer
+tillförlitliga och adresserna mer exakta:
 
 * Informationsljud när du går börjar tidigare efter att du har klivit av bussen eller ur bilen, och
   Soundscape märker snabbare att ditt tåg har lämnat stationen.

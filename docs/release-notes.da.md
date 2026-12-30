@@ -10,8 +10,7 @@ machine-translated: true
 
 # Udgivelsesnoter
 
-Soundscape 2.0 er en stor udgivelse og er nu i åben beta på Android.
-Det betyder, at alle kan få adgang til betaversionen ved blot at gå til Play Butik [her](https://play.google.com/store/apps/details?id=org.scottishtecharmy.soundscape).
+Soundscape 2.0 er en stor udgivelse og er nu i produktion på Android.
 Den vigtigste ændring er, at
 Soundscape nu har noget nyttigt at sige, når du rejser med bil, bus eller tog, og ikke længere kun
 når du går. Dertil kommer en mængde mindre arbejde med, hvordan steder beskrives, enogtyve nye sprog og
@@ -20,10 +19,28 @@ en lang liste af rettelser.
 Noter til ældre versioner findes på siden
 [Udgivelsesnoter for 1.x]({{ "/v1.0-release-notes.html" | relative_url }}).
 
-## Ændringer siden 2.0.120
+## Ændringer i 2.0.134
 
-Disse ændringer er i betaversionen og kommer med den næste produktionsversion.
+Dette er ændringerne siden den forrige produktionsversion, 2.0.120.
 
+* **Soundscape advarer dig, når du åbner appen, hvis placeringen ikke virker**, og siger, hvorfor
+  den ikke kan fortælle dig, hvad der er omkring dig: for eksempel fordi den ikke har lov til at
+  bruge din placering, eller fordi placering er slået fra på telefonen. Advarslen læses op af din
+  skærmlæser eller siges af Soundscape, hvis du ikke bruger en. På iPhone advarer den dig også, hvis
+  lydbeskederne stopper, når du låser telefonen.
+* **En ny skærm, *Fejlfinding*, i hovedmenuen** viser, om Soundscape har de tilladelser og
+  telefonindstillinger, den har brug for; tryk på et punkt, der ikke er i orden, for at rette det.
+  Skærmen viser også, hvor præcis din placering er, afspiller en testbesked, så du kan tjekke lyden,
+  og indeholder *Kontakt support*. *Gendan standardindstillinger* findes nu her i stedet for i
+  *Indstillinger*.
+* **Når du går, siger Soundscape, hvilken vej du bevæger dig ad vejen foran dig**, for eksempel
+  *Forude Moor Road, på vej nord*.
+* **Steder beskrives mere præcist.** En pub beskrives ikke længere som *Spiritusbutik* og en
+  ladestation ikke som *Tankstation*. Mange flere slags steder beskrives, såsom escape rooms og
+  pakkebokse, og låger, stenter og bomme har tydeligere navne.
+* **Gårde nævnes.** På mindre veje fortæller Soundscape dig om gårde med et navn, når du passerer
+  dem i et køretøj. En gård uden navn kaldes nu *Gård*, både når du går, og i *Omkring mig* og
+  *Foran mig*.
 * **En ny indstilling, *Tilstand for retninger***, der erstatter *Tilstand for relative retninger*.
   Standardindstillingen, *Verdenshjørner*, virker som før: *Omkring mig*, *Foran mig* og *Mærker i
   nærheden* angiver verdenshjørner, og de automatiske meddelelser bruger venstre, højre og ligeud.
@@ -35,6 +52,8 @@ Disse ændringer er i betaversionen og kommer med den næste produktionsversion.
   hvilken vej der ligger foran dig, eller hvilken vej du kører ad.
 * ***Min placering* siger et husnummer eller et sted i nærheden fra dets retning**, i stedet for fra
   der, hvor du står, så du kan høre, hvilken side det ligger på.
+* ***Min placering* svarer hurtigere**, når internetforbindelsen er langsom, og telefonen allerede
+  kender adressen.
 * **Rettelser til lydfyret.** Et lydfyr, der var blevet tavst, kommer tilbage, når du slår lyden til
   igen, eller efter et telefonopkald eller et skift af hovedtelefoner. Et nyt lydfyr eller en ny
   rute starter altid med lyd, også selvom du havde slået lyden fra på det forrige. Hurtige tryk på
@@ -42,8 +61,17 @@ Disse ændringer er i betaversionen og kommer med den næste produktionsversion.
   lydfyr* fra en genvej eller en stemmeassistent fjerner nu også lydfyret fra startskærmen.
 * **På Android bliver lydbeskeder ikke længere afbrudt**, når en travl telefon er langsom til at
   danne talen. Det kunne også betyde, at den næste lydbesked ikke blev læst op.
+* **På Android går en lydbesked ikke længere tabt**, når telefonen netop har lukket sin talemaskine
+  for at frigøre hukommelse og hurtigt kan starte den igen.
+* **På Android stopper lydbeskederne ikke længere i flere minutter**, når telefonens talemaskine
+  ikke begynder at tale.
+* På Android er der rettet et nedbrud, som kunne ske, når hovedtelefoner eller en anden lydenhed
+  blev afbrudt.
 * På iPhone går appen ikke længere ned, når du åbner *Indstillinger*, efter at du har ændret nogle
   af kontakterne der.
+* ***Mærke oprettet* og *Rute er oprettet* siges igen**, når du gemmer et mærke eller en rute.
+* **Når du søger efter en adresse, vises det nærmeste resultat først**, hvis flere byer har den
+  samme adresse.
 * **Stednavne.** Et sted kaldes ved sit navn på dit sprog, derefter ved sit engelske navn, hvis dit
   sprog skrives med latinske bogstaver, og ellers ved sit lokale navn. Computergenererede stavemåder
   med latinske bogstaver bruges ikke længere.
@@ -53,7 +81,9 @@ Disse ændringer er i betaversionen og kommer med den næste produktionsversion.
   på din telefon med det nyeste.
 * **Offline-kort fortæller, hvad de dækker**: en by og dens omegn, en hel delstat eller provins
   eller et helt land. Nogle, for eksempel Quebec og New York, har samme navn som en by i dem.
-* Rettelser i mange oversættelser, takket være gennemlæsninger fra modersmålstalere.
+* **Lydbeskeder og stednavne er tydeligere på de fleste sprog**, med mange rettelser af grammatik og
+  formuleringer. De fleste er lavet med AI og er ikke kontrolleret af en modersmålstaler, så fortæl
+  os via *Kontakt support*, hvis noget lyder forkert.
 
 ### Deling af offline-kort {#sharing-offline-maps}
 
@@ -83,8 +113,8 @@ Android og iPhone, men begge personer skal have denne version af Soundscape elle
 
 ## Ændringer mellem 2.0.95 og 2.0.120
 
-2.0.120 er den aktuelle produktionsversion. Vi har rettet flere problemer, som er blevet rapporteret
-siden 2.0.95, og lydbeskederne er mere pålidelige og adresserne mere præcise:
+Vi har rettet flere problemer, som er blevet rapporteret siden 2.0.95, og lydbeskederne er mere
+pålidelige og adresserne mere præcise:
 
 * Lydbeskeder, mens du går, starter hurtigere, når du står af bussen eller ud af bilen, og
   Soundscape opdager hurtigere, når dit tog er kørt fra stationen.

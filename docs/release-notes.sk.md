@@ -10,8 +10,7 @@ machine-translated: true
 
 # Poznámky k vydaniu
 
-Soundscape 2.0 je veľké vydanie a teraz je v otvorenej beta verzii pre Android.
-To znamená, že k beta verzii sa môže dostať ktokoľvek, stačí prejsť do Obchodu Play [tu](https://play.google.com/store/apps/details?id=org.scottishtecharmy.soundscape).
+Soundscape 2.0 je veľké vydanie a teraz je v produkčnej verzii pre Android.
 Hlavnou zmenou je, že
 Soundscape má teraz čo užitočné povedať aj vtedy, keď cestujete autom, autobusom alebo vlakom, a nie
 len keď idete pešo. Pribudlo aj množstvo menších úprav v tom, ako sa opisujú miesta, dvadsaťjeden nových
@@ -20,10 +19,27 @@ jazykov a dlhý zoznam opráv.
 Poznámky k starším verziám nájdete na stránke
 [Poznámky k vydaniu pre 1.x]({{ "/v1.0-release-notes.html" | relative_url }}).
 
-## Zmeny od verzie 2.0.120
+## Zmeny vo verzii 2.0.134
 
-Tieto zmeny sú v beta verzii a prídu s ďalšou produkčnou verziou.
+Toto sú zmeny od predchádzajúcej produkčnej verzie 2.0.120.
 
+* **Soundscape vás pri otvorení upozorní, keď nefunguje poloha**, a povie, prečo vám nemôže oznámiť,
+  čo je okolo vás: napríklad preto, že nemá povolené používať vašu polohu, alebo preto, že je poloha
+  v telefóne vypnutá. Upozornenie prečíta vaša čítačka obrazovky, alebo ho vysloví Soundscape, ak
+  žiadnu nepoužívate. Na iPhone vás upozorní aj na to, že hlásenia po uzamknutí telefónu prestanú.
+* **Nová obrazovka *Riešenie problémov* v hlavnej ponuke** ukazuje, či má Soundscape potrebné
+  povolenia a nastavenia telefónu; ťuknutím na položku, ktorá nie je v poriadku, ju môžete napraviť.
+  Obrazovka tiež ukazuje, aká presná je vaša poloha, prehrá skúšobnú správu, aby ste mohli
+  skontrolovať zvuk, a obsahuje *Kontaktovať podporu*. *Obnoviť predvolené nastavenia* je teraz tu
+  namiesto v *Nastaveniach*.
+* **Pri chôdzi Soundscape hovorí, ktorým smerom idete po ceste pred vami**, napríklad *Vpredu Moor
+  Road, smerujete na sever*.
+* **Miesta sú opísané presnejšie.** Krčma už nie je opísaná ako *Obchod s alkoholom* ani nabíjacia
+  stanica ako *Čerpacia stanica*. Opísaných je oveľa viac druhov miest, napríklad únikové hry a boxy
+  na balíky, a brány, priechody cez plot a závory majú jasnejšie názvy.
+* **Hlásia sa farmy.** Na menších cestách vám Soundscape povie o farmách, ktoré majú názov, keď
+  okolo nich prechádzate vo vozidle. Farma bez názvu sa teraz volá *Farma*, a to pri chôdzi aj v
+  *Okolo mňa* a *Predo mnou*.
 * **Nové nastavenie *Režim smerov***, ktoré nahrádza *Režim relatívnych smerov*. Predvolená možnosť
   *Svetové strany* funguje ako doteraz: *Okolo mňa*, *Predo mnou* a *Značky v okolí* udávajú svetové
   strany a automatické hlásenia používajú vľavo, vpravo a rovno. Keď zvolíte *Ciferník hodín*,
@@ -34,6 +50,7 @@ Tieto zmeny sú v beta verzii a prídu s ďalšou produkčnou verziou.
   pred vami alebo po ktorej ceste idete.
 * ***Moja poloha* oznamuje číslo domu alebo miesto v okolí zo smeru, kde sa nachádza**, a nie z
   miesta, kde stojíte, takže počujete, na ktorej strane je.
+* ***Moja poloha* odpovie skôr**, keď je internetové pripojenie pomalé a telefón už adresu pozná.
 * **Opravy navádzača.** Navádzač, ktorý stíchol, sa znova ozve, keď zrušíte stlmenie, alebo po
   telefonickom hovore či výmene slúchadiel. Nový navádzač alebo trasa vždy začína nestlmená, aj keď
   ste ten predchádzajúci stlmili. Rýchle stláčanie tlačidiel ďalší alebo predchádzajúci na trase už
@@ -41,8 +58,17 @@ Tieto zmeny sú v beta verzii a prídu s ďalšou produkčnou verziou.
   odstráni navádzač aj z domovskej obrazovky.
 * **V Androide sa oznámenia už neprerušujú pred koncom**, keď vyťažený telefón vytvára reč pomaly.
   Mohlo to spôsobiť aj to, že nasledujúce oznámenie nezaznelo.
+* **V Androide sa hlásenie už nestratí**, keď telefón práve ukončil hlasový modul, aby uvoľnil
+  pamäť, a dokáže ho rýchlo znova spustiť.
+* **V Androide už hlásenia nestíchnu na niekoľko minút**, keď hlasový modul telefónu nezačne
+  hovoriť.
+* V Androide bol opravený pád, ku ktorému mohlo dôjsť pri odpojení slúchadiel alebo iného zvukového
+  zariadenia.
 * Na iPhone už aplikácia nespadne pri otvorení *Nastavení* potom, čo ste tam zmenili niektoré
   prepínače.
+* ***Značka bola vytvorená* a *Trasa bola vytvorená* sa znova vyslovuje**, keď uložíte značku alebo
+  trasu.
+* **Pri hľadaní adresy je najbližší výsledok na prvom mieste**, keď má rovnakú adresu viac obcí.
 * **Názvy miest.** Miesto sa nazýva svojím názvom vo vašom jazyku, potom anglickým názvom, ak sa váš
   jazyk píše latinkou, a inak miestnym názvom. Automaticky vytvorené prepisy do latinky sa už
   nepoužívajú.
@@ -54,7 +80,9 @@ Tieto zmeny sú v beta verzii a prídu s ďalšou produkčnou verziou.
 * **Offline mapy uvádzajú, čo pokrývajú**: mesto a okolie, celý spolkový štát alebo provinciu, alebo
   celú krajinu. Niektoré, napríklad Quebec a New York, majú rovnaký názov ako mesto, ktoré v nich
   leží.
-* Opravy v mnohých prekladoch vďaka kontrolám rodenými hovoriacimi.
+* **Hlásenia a názvy miest sú vo väčšine jazykov zrozumiteľnejšie**, s mnohými opravami gramatiky a
+  formulácií. Väčšina z nich vznikla pomocou AI a neskontroloval ich rodený hovoriaci, takže ak
+  niečo znie zle, dajte nám vedieť cez *Kontaktovať podporu*.
 
 ### Zdieľanie offline máp {#sharing-offline-maps}
 
@@ -84,8 +112,8 @@ zdieľať medzi Androidom a iPhonom, ale obaja potrebujú túto alebo novšiu ve
 
 ## Zmeny medzi verziami 2.0.95 a 2.0.120
 
-Verzia 2.0.120 je aktuálna produkčná verzia. Opravili sme niekoľko problémov nahlásených od verzie
-2.0.95 a hlásenia sú spoľahlivejšie a adresy presnejšie:
+Opravili sme niekoľko problémov nahlásených od verzie 2.0.95 a hlásenia sú spoľahlivejšie a adresy
+presnejšie:
 
 * Hlásenia pri chôdzi sa začínajú skôr, keď vystúpite z autobusu alebo z auta, a Soundscape
   rýchlejšie zistí, že váš vlak odišiel zo stanice.

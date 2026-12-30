@@ -10,8 +10,7 @@ machine-translated: true
 
 # Notas de lançamento
 
-O Soundscape 2.0 é uma versão importante e encontra-se agora em beta aberta no Android.
-Isto significa que qualquer pessoa pode aceder à versão beta simplesmente indo à Play Store [aqui](https://play.google.com/store/apps/details?id=org.scottishtecharmy.soundscape).
+O Soundscape 2.0 é uma versão importante e está agora em produção no Android.
 A principal
 alteração é que o Soundscape passa a ter algo de útil a dizer quando viaja de carro, autocarro ou
 comboio, e não apenas quando anda a pé. Há também muito trabalho de menor dimensão sobre a forma
@@ -20,10 +19,29 @@ como os locais são descritos, vinte e um novos idiomas e uma longa lista de cor
 As notas de versões anteriores estão na página
 [Notas de lançamento da 1.x]({{ "/v1.0-release-notes.html" | relative_url }}).
 
-## Alterações desde a 2.0.120
+## Alterações na 2.0.134
 
-Estas alterações estão na beta e chegarão com a próxima versão de produção.
+Estas são as alterações desde a versão de produção anterior, a 2.0.120.
 
+* **O Soundscape avisa-o ao abrir se a localização não estiver a funcionar**, e explica porque não
+  consegue dizer o que está à sua volta: por exemplo, porque não tem autorização para usar a sua
+  localização ou porque a localização está desligada no telemóvel. O aviso é lido pelo seu leitor de
+  ecrã ou, se não usar nenhum, dito pelo Soundscape. No iPhone, também o avisa se os avisos sonoros
+  forem parar quando bloquear o telemóvel.
+* **Um novo ecrã *Resolução de problemas* no menu principal** mostra se o Soundscape tem as
+  permissões e as definições do telemóvel de que precisa; toque num item que não esteja bem para o
+  corrigir. O ecrã também mostra a precisão da sua localização, reproduz uma mensagem de teste para
+  verificar o som e inclui *Contactar o apoio ao cliente*. *Repor as definições para os valores
+  predefinidos* está agora aqui, em vez de nas *Definições*.
+* **Quando anda a pé, o Soundscape diz em que direção segue pela rua à sua frente**, por exemplo, *À
+  frente, Moor Road, a caminhar em direção a norte*.
+* **Os locais são descritos com mais precisão.** Um pub já não é descrito como *Loja de bebidas
+  alcoólicas*, nem um posto de carregamento como *Posto de combustível*. São descritos muitos mais
+  tipos de locais, como salas de fuga e cacifos de encomendas, e os portões, as passagens sobre
+  vedações e as barreiras têm nomes mais claros.
+* **As quintas são anunciadas.** Em estradas menores, o Soundscape informa-o das quintas com nome
+  quando passa por elas num veículo. Uma quinta sem nome chama-se agora *Quinta*, tanto quando anda
+  a pé como em *Em Meu Redor* e *À Minha Frente*.
 * **Uma nova definição, *Modo de direções***, que substitui o *Modo de direções relativas*. A
   predefinição, *Pontos cardeais*, funciona como antes: *Em Meu Redor*, *À Minha Frente* e *Marcos
   nas Proximidades* indicam pontos cardeais, e os anúncios automáticos usam esquerda, direita e em
@@ -35,6 +53,8 @@ Estas alterações estão na beta e chegarão com a próxima versão de produç�
   frente ou ao longo de que rua se desloca.
 * ***A Minha Localização* diz um número de porta ou um local próximo a partir da sua direção**, em
   vez de a partir de onde está, para que ouça de que lado fica.
+* ***A Minha Localização* responde mais depressa** quando a ligação à Internet é lenta e o telemóvel
+  já conhece a morada.
 * **Correções do sinal.** Um sinal que tinha ficado em silêncio volta a ouvir-se quando tira o
   silêncio, ou depois de uma chamada ou de uma troca de auscultadores. Um novo sinal ou percurso
   começa sempre sem silêncio, mesmo que tenha silenciado o anterior. Premir rapidamente seguinte ou
@@ -42,8 +62,17 @@ Estas alterações estão na beta e chegarão com a próxima versão de produç�
   atalho ou de um assistente de voz passa também a retirar o sinal do ecrã inicial.
 * **No Android, os avisos já não são cortados antes do fim** quando um telefone sobrecarregado
   demora a gerar a voz. Isto também podia impedir que o aviso seguinte fosse dito.
+* **No Android, um aviso já não se perde** quando o telemóvel acabou de fechar o motor de voz para
+  libertar memória e consegue reiniciá-lo rapidamente.
+* **No Android, os avisos já não param durante minutos** quando o motor de voz do telemóvel não
+  começa a falar.
+* No Android, foi corrigida uma falha que podia ocorrer quando os auscultadores ou outro dispositivo
+  de áudio se desligavam.
 * No iPhone, abrir as *Definições* já não faz a aplicação falhar depois de ter alterado aí alguns
   interruptores.
+* ***Marco criado* e *Rota criada* voltam a ser ditos em voz alta** quando guarda um marco ou uma rota.
+* **A pesquisa de uma morada mostra primeiro o resultado mais próximo**, quando várias localidades
+  têm a mesma morada.
 * **Nomes de locais.** Um local é designado pelo nome no seu idioma, depois pelo nome em inglês se o
   seu idioma se escrever em letras latinas e, caso contrário, pelo nome local. Já não são usadas
   grafias em letras latinas geradas automaticamente.
@@ -55,7 +84,9 @@ Estas alterações estão na beta e chegarão com a próxima versão de produç�
 * **Os mapas offline indicam o que abrangem**: uma cidade e arredores, um estado ou província
   inteiros, ou um país inteiro. Alguns, como o Quebeque e Nova Iorque, têm o mesmo nome de uma
   cidade que fica dentro deles.
-* Correções em muitas traduções, graças às revisões de falantes nativos.
+* **Os avisos e os nomes de locais estão mais claros na maioria dos idiomas**, com muitas correções
+  de gramática e redação. A maioria foi feita com IA e não foi verificada por um falante nativo, por
+  isso diga-nos tudo o que soar mal através de *Contactar o apoio ao cliente*.
 
 ### Partilhar mapas offline {#sharing-offline-maps}
 
@@ -89,8 +120,8 @@ Soundscape ou de uma posterior.
 
 ## Alterações entre a 2.0.95 e a 2.0.120
 
-A 2.0.120 é a versão de produção atual. Corrigimos vários problemas comunicados desde a 2.0.95, e os
-avisos estão mais fiáveis e os endereços mais precisos:
+Corrigimos vários problemas comunicados desde a 2.0.95, e os avisos estão mais fiáveis e os
+endereços mais precisos:
 
 * Os avisos a pé começam mais cedo depois de sair do autocarro ou do carro, e o Soundscape
   apercebe-se mais depressa de que o comboio saiu da estação.

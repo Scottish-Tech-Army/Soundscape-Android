@@ -10,8 +10,7 @@ machine-translated: true
 
 # Note di rilascio
 
-Soundscape 2.0 è una versione importante ed è ora in beta aperta su Android.
-Questo significa che chiunque può accedere alla versione beta semplicemente andando sul Play Store [qui](https://play.google.com/store/apps/details?id=org.scottishtecharmy.soundscape).
+Soundscape 2.0 è una versione importante ed è ora in produzione su Android.
 La novità principale è che
 ora Soundscape ha qualcosa di utile da dire anche quando viaggi in auto, in autobus o in treno, e
 non soltanto quando cammini. Ci sono inoltre molti interventi più piccoli su come vengono descritti
@@ -20,10 +19,29 @@ i luoghi, ventuno nuove lingue e un lungo elenco di correzioni.
 Le note delle versioni precedenti si trovano nella pagina
 [Note di rilascio per la 1.x]({{ "/v1.0-release-notes.html" | relative_url }}).
 
-## Novità dalla 2.0.120
+## Novità della 2.0.134
 
-Queste modifiche sono nella beta e arriveranno con la prossima versione di produzione.
+Queste sono le modifiche dalla precedente versione di produzione, la 2.0.120.
 
+* **Soundscape ti avvisa all’apertura se la posizione non funziona**, e spiega perché non può dirti
+  che cosa c’è intorno a te: per esempio, perché non è autorizzato a usare la tua posizione o perché
+  la posizione è disattivata sul telefono. L’avviso viene letto dallo screen reader oppure, se non
+  ne usi uno, pronunciato da Soundscape. Su iPhone ti avvisa anche se le notifiche si
+  interromperanno quando blocchi il telefono.
+* **Una nuova schermata *Risoluzione dei problemi* nel menu principale** mostra se Soundscape ha le
+  autorizzazioni e le impostazioni del telefono di cui ha bisogno; tocca una voce che non va per
+  correggerla. La schermata mostra anche quanto è precisa la tua posizione, riproduce un messaggio
+  di prova per controllare l’audio e contiene *Contatta l'assistenza*. *Ripristina impostazioni
+  predefinite* si trova ora qui, invece che in *Impostazioni*.
+* **Quando cammini, Soundscape dice in che direzione stai percorrendo la strada davanti a te**, per
+  esempio *Davanti a te Moor Road, sei diretto verso nord*.
+* **I luoghi sono descritti con più precisione.** Un pub non è più descritto come *Negozio di
+  alcolici*, né una colonnina di ricarica come *Stazione di servizio*. Sono descritti molti altri
+  tipi di luoghi, come le escape room e gli armadietti per pacchi, e cancelli, scalette e barriere
+  hanno nomi più chiari.
+* **Le fattorie vengono annunciate.** Sulle strade minori, Soundscape ti segnala le fattorie che
+  hanno un nome quando ci passi accanto in un veicolo. Una fattoria senza nome ora si chiama
+  *Fattoria*, sia quando cammini sia in *Intorno a me* e *Davanti a me*.
 * **Una nuova impostazione, *Modalità direzioni***, che sostituisce *Modalità direzioni relative*.
   L’impostazione predefinita, *Punti cardinali*, funziona come prima: *Intorno a me*, *Davanti a me*
   e *Indicatori nelle vicinanze* indicano i punti cardinali, e gli annunci automatici usano
@@ -35,6 +53,8 @@ Queste modifiche sono nella beta e arriveranno con la prossima versione di produ
   hai davanti o lungo quale strada stai viaggiando.
 * ***La mia posizione* annuncia un numero civico o un luogo vicino dalla sua direzione**, invece che
   dal punto in cui ti trovi, così senti da che lato si trova.
+* ***La mia posizione* risponde prima** quando la connessione a Internet è lenta e il telefono
+  conosce già l’indirizzo.
 * **Correzioni all’audiofaro.** Un audiofaro rimasto in silenzio torna a farsi sentire quando
   riattivi l’audio, oppure dopo una telefonata o un cambio di cuffie. Un nuovo audiofaro o un nuovo
   percorso parte sempre con l’audio attivo, anche se avevi silenziato il precedente. Premere
@@ -44,8 +64,18 @@ Queste modifiche sono nella beta e arriveranno con la prossima versione di produ
 * **Su Android, le notifiche non vengono più interrotte prima della fine** quando un telefono
   sovraccarico è lento a generare la voce. Questo poteva anche impedire la lettura della notifica
   successiva.
+* **Su Android, una notifica non va più persa** quando il telefono ha appena chiuso il motore di
+  sintesi vocale per liberare memoria e può riavviarlo rapidamente.
+* **Su Android, le notifiche non si interrompono più per minuti** quando il motore di sintesi vocale
+  del telefono non inizia a parlare.
+* Su Android è stato corretto un arresto anomalo che poteva verificarsi quando si scollegavano le
+  cuffie o un altro dispositivo audio.
 * Su iPhone, aprire *Impostazioni* non provoca più un arresto anomalo dopo che vi hai modificato
   alcuni interruttori.
+* ***Indicatore creato* e *Percorso creato* vengono di nuovo pronunciati** quando salvi un
+  indicatore o un percorso.
+* **La ricerca di un indirizzo mostra per primo il risultato più vicino**, quando lo stesso
+  indirizzo esiste in più località.
 * **Nomi dei luoghi.** Un luogo viene chiamato con il suo nome nella tua lingua, poi con il nome
   inglese se la tua lingua si scrive in caratteri latini, e altrimenti con il nome locale. Le grafie
   in caratteri latini generate automaticamente non vengono più usate.
@@ -57,7 +87,9 @@ Queste modifiche sono nella beta e arriveranno con la prossima versione di produ
 * **Le mappe offline indicano che cosa coprono**: una città e i dintorni, un intero stato o
   provincia, oppure un intero paese. Alcune, come Quebec e New York, hanno lo stesso nome di una
   città al loro interno.
-* Correzioni a molte traduzioni, grazie alle revisioni di madrelingua.
+* **Le notifiche e i nomi dei luoghi sono più chiari nella maggior parte delle lingue**, con molte
+  correzioni di grammatica e formulazione. La maggior parte è stata fatta con l’IA e non è stata
+  verificata da un madrelingua: segnalaci tutto ciò che suona sbagliato con *Contatta l'assistenza*.
 
 ### Condividere le mappe offline {#sharing-offline-maps}
 
@@ -89,8 +121,8 @@ Soundscape o una successiva.
 
 ## Modifiche tra la 2.0.95 e la 2.0.120
 
-La 2.0.120 è l’attuale versione di produzione. Abbiamo corretto diversi problemi segnalati dalla
-2.0.95, e le notifiche sono più affidabili e gli indirizzi più precisi:
+Abbiamo corretto diversi problemi segnalati dalla 2.0.95, e le notifiche sono più affidabili e gli
+indirizzi più precisi:
 
 * Le notifiche a piedi iniziano prima dopo che scendi dall'autobus o dall'auto, e Soundscape si
   accorge più rapidamente che il tuo treno è partito dalla stazione.

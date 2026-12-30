@@ -10,8 +10,7 @@ machine-translated: true
 
 # Notes de version
 
-Soundscape 2.0 est une version importante, désormais en bêta ouverte sur Android.
-Cela signifie que tout le monde peut accéder à la version bêta simplement en se rendant sur le Play Store [ici](https://play.google.com/store/apps/details?id=org.scottishtecharmy.soundscape).
+Soundscape 2.0 est une version importante, désormais disponible en version de production sur Android.
 Le changement principal est
 que Soundscape a désormais quelque chose d'utile à dire lorsque vous voyagez en voiture, en bus ou
 en train, et plus seulement lorsque vous marchez. S'y ajoutent de nombreux travaux plus modestes sur
@@ -20,10 +19,30 @@ la description des lieux, vingt et une nouvelles langues et une longue liste de 
 Les notes des versions précédentes se trouvent sur la page
 [Notes de version pour la 1.x]({{ "/v1.0-release-notes.html" | relative_url }}).
 
-## Changements depuis la 2.0.120
+## Changements dans la 2.0.134
 
-Ces changements sont dans la bêta et seront dans la prochaine version de production.
+Voici les changements depuis la version de production précédente, la 2.0.120.
 
+* **Soundscape vous avertit à l’ouverture si la localisation ne fonctionne pas**, et explique
+  pourquoi il ne peut pas vous dire ce qui vous entoure : par exemple, parce qu’il n’est pas
+  autorisé à utiliser votre position, ou parce que la localisation est désactivée sur votre
+  téléphone. L’avertissement est lu par votre lecteur d’écran, ou prononcé par Soundscape si vous
+  n’en utilisez pas. Sur iPhone, il vous avertit aussi si les annonces vont s’arrêter quand vous
+  verrouillez votre téléphone.
+* **Un nouvel écran *Résolution des problèmes* dans le menu principal** indique si Soundscape
+  dispose des autorisations et des réglages du téléphone dont il a besoin ; touchez un élément qui
+  pose problème pour le corriger. L’écran indique aussi la précision de votre position, lit un
+  message de test pour vérifier le son, et contient *Contacter le support*. *Réinitialiser les
+  réglages par défaut* se trouve désormais ici, et non plus dans les *Réglages*.
+* **Quand vous marchez, Soundscape indique dans quelle direction vous suivez la route devant vous**,
+  par exemple *Face à vous Moor Road, en direction du nord*.
+* **Les lieux sont décrits plus précisément.** Un pub n’est plus décrit comme *Magasin d'alcools*,
+  ni une station de recharge comme *Station-service*. Beaucoup d’autres types de lieux sont décrits,
+  comme les jeux d’évasion et les casiers à colis, et les portails, échaliers et barrières ont des
+  noms plus clairs.
+* **Les fermes sont annoncées.** Sur les petites routes, Soundscape vous signale les fermes qui ont
+  un nom quand vous passez devant en véhicule. Une ferme sans nom est maintenant appelée *Ferme*,
+  aussi bien quand vous marchez que dans *Autour de moi* et *Devant moi*.
 * **Un nouveau réglage *Mode des directions***, qui remplace le *Mode des directions relatives*. Le
   réglage par défaut, *Points cardinaux*, fonctionne comme avant : *Autour de moi*, *Devant moi* et
   *Marqueurs à proximité* donnent des points cardinaux, et les annonces automatiques utilisent
@@ -36,6 +55,8 @@ Ces changements sont dans la bêta et seront dans la prochaine version de produc
   déplacez.
 * ***Mon emplacement* annonce un numéro de maison ou un lieu proche depuis sa direction**, plutôt
   que depuis l’endroit où vous êtes, pour que vous entendiez de quel côté il se trouve.
+* ***Mon emplacement* répond plus vite** quand la connexion Internet est lente et que votre
+  téléphone connaît déjà l’adresse.
 * **Corrections de la balise.** Une balise devenue silencieuse revient quand vous réactivez le son,
   ou après un appel téléphonique ou un changement d’écouteurs. Une nouvelle balise ou un nouvel
   itinéraire démarre toujours avec le son, même si vous aviez coupé le son de la précédente. Appuyer
@@ -44,8 +65,18 @@ Ces changements sont dans la bêta et seront dans la prochaine version de produc
   de l’écran d’accueil.
 * **Sur Android, les annonces ne sont plus coupées avant la fin** lorsqu’un téléphone très sollicité
   tarde à produire la voix. Cela pouvait aussi empêcher l’annonce suivante d’être prononcée.
+* **Sur Android, une annonce n’est plus perdue** quand le téléphone vient de fermer son moteur de
+  synthèse vocale pour libérer de la mémoire et peut le relancer rapidement.
+* **Sur Android, les annonces ne s’arrêtent plus pendant plusieurs minutes** quand le moteur de
+  synthèse vocale du téléphone ne se met pas à parler.
+* Sur Android, un plantage qui pouvait se produire à la déconnexion d’un casque ou d’un autre
+  appareil audio a été corrigé.
 * Sur iPhone, l’ouverture des *Réglages* ne plante plus après que vous y avez modifié certains
   interrupteurs.
+* ***Marqueur créé* et *Itinéraire créé* sont de nouveau prononcés** quand vous enregistrez un
+  marqueur ou un itinéraire.
+* **La recherche d’une adresse affiche en premier le résultat le plus proche**, quand la même
+  adresse existe dans plusieurs villes.
 * **Noms de lieux.** Un lieu est désigné par son nom dans votre langue, puis par son nom anglais si
   votre langue s'écrit en lettres latines, et sinon par son nom local. Les graphies en lettres
   latines générées automatiquement ne sont plus utilisées.
@@ -57,7 +88,10 @@ Ces changements sont dans la bêta et seront dans la prochaine version de produc
 * **Les cartes hors ligne indiquent ce qu’elles couvrent** : une ville et ses environs, un État ou
   une province entière, ou un pays entier. Certaines, comme Québec et New York, portent le même nom
   qu’une ville qui s’y trouve.
-* Corrections de nombreuses traductions, grâce aux relectures de locuteurs natifs.
+* **Les annonces et les noms de lieux sont plus clairs dans la plupart des langues**, avec de
+  nombreuses corrections de grammaire et de formulation. La plupart ont été faites avec une IA et
+  n’ont pas été vérifiées par un locuteur natif : signalez-nous tout ce qui sonne faux avec
+  *Contacter le support*.
 
 ### Partager des cartes hors ligne {#sharing-offline-maps}
 
@@ -92,8 +126,8 @@ ont besoin de cette version de Soundscape ou d’une version ultérieure.
 
 ## Changements entre la 2.0.95 et la 2.0.120
 
-La 2.0.120 est la version de production actuelle. Nous avons corrigé plusieurs problèmes signalés
-depuis la 2.0.95 : les annonces sont plus fiables et les adresses plus précises.
+Nous avons corrigé plusieurs problèmes signalés depuis la 2.0.95 : les annonces sont plus fiables et
+les adresses plus précises.
 
 * Les annonces à pied commencent plus tôt après votre descente du bus ou de la voiture, et
   Soundscape remarque plus vite que votre train a quitté la gare.

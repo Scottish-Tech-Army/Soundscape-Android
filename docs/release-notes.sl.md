@@ -10,8 +10,7 @@ machine-translated: true
 
 # Opombe ob izdaji
 
-Soundscape 2.0 je velika izdaja in je zdaj v odprti beta različici za Android.
-To pomeni, da lahko do beta različice dostopa kdor koli, preprosto tako, da obišče Trgovino Play [tukaj](https://play.google.com/store/apps/details?id=org.scottishtecharmy.soundscape).
+Soundscape 2.0 je velika izdaja in je zdaj v produkcijski različici za Android.
 Glavna sprememba je, da ima
 Soundscape zdaj kaj koristnega povedati tudi, ko potujete z avtomobilom, avtobusom ali vlakom, in ne
 le, ko hodite peš. Poleg tega je bilo opravljenega veliko manjšega dela pri tem, kako so opisani
@@ -20,10 +19,28 @@ kraji, dodanih je enaindvajset novih jezikov in dolg je seznam popravkov.
 Opombe za starejše različice so na strani
 [Opombe ob izdajah 1.x]({{ "/v1.0-release-notes.html" | relative_url }}).
 
-## Spremembe od različice 2.0.120
+## Spremembe v različici 2.0.134
 
-Te spremembe so v različici beta in bodo prišle z naslednjo produkcijsko različico.
+To so spremembe od prejšnje produkcijske različice 2.0.120.
 
+* **Soundscape vas ob odprtju opozori, če lokacija ne deluje**, in pove, zakaj vam ne more povedati,
+  kaj je okoli vas: na primer zato, ker nima dovoljenja za uporabo vaše lokacije, ali zato, ker je
+  lokacija v telefonu izklopljena. Opozorilo prebere vaš bralnik zaslona, če ga ne uporabljate, pa
+  ga izgovori Soundscape. Na iPhonu vas opozori tudi, če bodo zvočna obvestila utihnila, ko
+  zaklenete telefon.
+* **Nov zaslon *Odpravljanje težav* v glavnem meniju** pokaže, ali ima Soundscape potrebna
+  dovoljenja in nastavitve telefona; tapnite postavko, ki ni v redu, da jo popravite. Zaslon pokaže
+  tudi, kako natančna je vaša lokacija, predvaja preizkusno sporočilo, da lahko preverite zvok, in
+  vsebuje *Stik s podporo*. *Ponastavi nastavitve na privzete vrednosti* je zdaj tukaj namesto v
+  *Nastavitvah*.
+* **Med hojo Soundscape pove, v katero smer greste po cesti pred vami**, na primer *Pred vami Moor
+  Road, greste proti severu*.
+* **Kraji so opisani natančneje.** Pivnica ni več opisana kot *Trgovina z alkoholnimi pijačami*,
+  polnilna postaja pa ne kot *Bencinska črpalka*. Opisanih je veliko več vrst krajev, na primer sobe
+  pobega in paketomati, vrata, prehodi čez ograjo in zapornice pa imajo jasnejša imena.
+* **Napovedane so kmetije.** Na manjših cestah vam Soundscape pove za kmetije z imenom, ko se
+  peljete mimo njih. Kmetija brez imena se zdaj imenuje *Kmetija*, tako med hojo kot v *Okoli mene*
+  in *Pred menoj*.
 * **Nova nastavitev *Način smeri***, ki nadomešča *Način relativnih smeri*. Privzeta možnost *Strani
   neba* deluje kot doslej: *Okoli mene*, *Pred menoj* in *Oznake v bližini* navajajo strani neba,
   samodejna obvestila pa uporabljajo levo, desno in naravnost. Če izberete *Urna številčnica*,
@@ -34,6 +51,8 @@ Te spremembe so v različici beta in bodo prišle z naslednjo produkcijsko razli
   ali po kateri cesti potujete.
 * ***Moja lokacija* pove hišno številko ali bližnji kraj iz smeri, v kateri je**, in ne s kraja,
   kjer stojite, tako da slišite, na kateri strani je.
+* ***Moja lokacija* odgovori hitreje**, kadar je internetna povezava počasna in telefon naslov že
+  pozna.
 * **Popravki svetilnika.** Svetilnik, ki je utihnil, se znova oglasi, ko izklopite utišanje, ali po
   telefonskem klicu oziroma menjavi slušalk. Nov svetilnik ali pot se vedno začne neutišan, tudi če
   ste prejšnjega utišali. Hitro pritiskanje na naslednji ali prejšnji med potjo ne pusti več igrati
@@ -41,8 +60,16 @@ Te spremembe so v različici beta in bodo prišle z naslednjo produkcijsko razli
   odstrani tudi z začetnega zaslona.
 * **V Androidu se zvočna obvestila ne prekinejo več pred koncem**, kadar zaseden telefon počasi
   ustvarja govor. Zaradi tega včasih tudi naslednje obvestilo ni bilo izgovorjeno.
+* **V Androidu se zvočno obvestilo ne izgubi več**, kadar je telefon pravkar zaprl govorni
+  mehanizem, da bi sprostil pomnilnik, in ga lahko hitro znova zažene.
+* **V Androidu zvočna obvestila ne utihnejo več za več minut**, kadar govorni mehanizem telefona ne
+  začne govoriti.
+* V Androidu je odpravljeno sesutje, do katerega je lahko prišlo ob prekinitvi povezave s slušalkami
+  ali drugo zvočno napravo.
 * Na iPhonu se aplikacija ne sesuje več ob odpiranju *Nastavitev*, potem ko ste tam spremenili
   nekatera stikala.
+* ***Oznaka ustvarjena* in *Pot ustvarjena* se znova izgovori**, ko shranite oznako ali pot.
+* **Pri iskanju naslova je najbližji zadetek na prvem mestu**, kadar ima isti naslov več krajev.
 * **Imena krajev.** Kraj se imenuje z imenom v vašem jeziku, nato z angleškim imenom, če se vaš
   jezik piše z latinico, sicer pa s krajevnim imenom. Samodejno ustvarjeni zapisi v latinici se ne
   uporabljajo več.
@@ -54,7 +81,9 @@ Te spremembe so v različici beta in bodo prišle z naslednjo produkcijsko razli
 * **Zemljevidi brez povezave povedo, kaj zajemajo**: mesto in okolico, celotno zvezno državo ali
   provinco ali celotno državo. Nekateri, na primer Quebec in New York, imajo enako ime kot mesto v
   njih.
-* Popravki v številnih prevodih na podlagi pregledov naravnih govorcev.
+* **Zvočna obvestila in imena krajev so v večini jezikov jasnejši**, z veliko popravki slovnice in
+  izražanja. Večina jih je narejena z umetno inteligenco in jih ni preveril naravni govorec, zato
+  nam prek *Stik s podporo* sporočite, če kaj zveni narobe.
 
 ### Deljenje zemljevidov brez povezave {#sharing-offline-maps}
 
@@ -87,8 +116,8 @@ različico Soundscapa.
 
 ## Spremembe med različicama 2.0.95 in 2.0.120
 
-Različica 2.0.120 je trenutna produkcijska različica. Odpravili smo več težav, prijavljenih od
-različice 2.0.95, zvočna obvestila pa so zanesljivejša in naslovi natančnejši:
+Odpravili smo več težav, prijavljenih od različice 2.0.95, zvočna obvestila pa so zanesljivejša in
+naslovi natančnejši:
 
 * Zvočna obvestila med hojo se začnejo prej, ko izstopite iz avtobusa ali avtomobila, Soundscape pa
   hitreje opazi, da je vaš vlak odpeljal s postaje.

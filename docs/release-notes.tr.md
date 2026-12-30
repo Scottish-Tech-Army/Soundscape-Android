@@ -10,8 +10,7 @@ machine-translated: true
 
 # Sürüm notları
 
-Soundscape 2.0 büyük bir sürüm ve artık Android'de açık beta aşamasında.
-Bu, herkesin Play Store'a [buradan](https://play.google.com/store/apps/details?id=org.scottishtecharmy.soundscape) giderek beta sürümüne kolayca erişebileceği anlamına geliyor.
+Soundscape 2.0 büyük bir sürüm ve artık Android'de kararlı sürüm olarak yayında.
 En önemli değişiklik, Soundscape'in
 artık yalnızca yürürken değil, arabayla, otobüsle veya trenle yolculuk ederken de söyleyecek yararlı
 bir şeyinin olması. Bunun yanında yerlerin nasıl tarif edildiğine dair pek çok küçük çalışma, yirmi bir
@@ -20,10 +19,28 @@ yeni dil ve uzun bir düzeltme listesi var.
 Daha eski sürümlerin notları
 [1.x sürüm notları]({{ "/v1.0-release-notes.html" | relative_url }}) sayfasında.
 
-## 2.0.120'den bu yana yapılan değişiklikler
+## 2.0.134 sürümündeki değişiklikler
 
-Bu değişiklikler beta sürümünde yer alıyor ve bir sonraki kararlı sürümle gelecek.
+Bunlar, bir önceki kararlı sürüm olan 2.0.120'den bu yana yapılan değişikliklerdir.
 
+* **Konum çalışmıyorsa Soundscape açılışta sizi uyarır** ve çevrenizde ne olduğunu neden
+  söyleyemediğini belirtir: örneğin, konumunuzu kullanmasına izin verilmediği için ya da
+  telefonunuzda konum kapalı olduğu için. Uyarıyı ekran okuyucunuz okur; ekran okuyucu
+  kullanmıyorsanız Soundscape seslendirir. iPhone'da, telefonu kilitlediğinizde anonslar kesilecekse
+  bunu da bildirir.
+* **Ana menüdeki yeni *Sorun Giderme* ekranı**, Soundscape'in gerekli izinlere ve telefon ayarlarına
+  sahip olup olmadığını gösterir; sorunlu bir öğeye dokunarak onu düzeltebilirsiniz. Ekran ayrıca
+  konumunuzun ne kadar doğru olduğunu gösterir, sesi kontrol edebilmeniz için bir deneme mesajı
+  çalar ve *Destek ile iletişime geç* seçeneğini içerir. *Ayarları varsayılana sıfırla* artık
+  *Ayarlar* yerine burada.
+* **Yürürken Soundscape, önünüzdeki yolda hangi yöne gittiğinizi söyler**, örneğin *İleride Moor
+  Road, kuzeye ilerliyorsunuz*.
+* **Yerler daha doğru tanımlanıyor.** Bir pub artık *Tekel Bayi*, bir şarj istasyonu da *Benzin
+  İstasyonu* olarak tanımlanmıyor. Kaçış oyunları ve kargo dolapları gibi çok daha fazla yer türü
+  tanımlanıyor; kapıların, çit geçitlerinin ve bariyerlerin adları da daha açık.
+* **Çiftlikler bildiriliyor.** Küçük yollarda, bir araçla yanından geçerken Soundscape adı olan
+  çiftlikleri söyler. Adı olmayan bir çiftlik artık hem yürürken hem de *Etrafımda* ve *Önümde*
+  özelliklerinde *Çiftlik* olarak adlandırılıyor.
 * ***Göreli Yön Modu*'nun yerini alan yeni bir *Yön Modu* ayarı.** Varsayılan seçenek olan *Pusula
   Yönleri* eskisi gibi çalışır: *Etrafımda*, *Önümde* ve *Yakındaki Kayıtlı Noktalar* pusula
   yönlerini söyler, otomatik bildirimler ise sol, sağ ve düz ileri ifadelerini kullanır. *Saat
@@ -35,6 +52,8 @@ Bu değişiklikler beta sürümünde yer alıyor ve bir sonraki kararlı sürüm
   ilerlediğinizi söylemeden önce bir ses.
 * ***Konumum*, bir kapı numarasını veya yakındaki bir yeri bulunduğu yönden söyler**; durduğunuz
   yerden değil. Böylece hangi tarafta olduğunu duyarsınız.
+* **İnternet bağlantısı yavaşsa ve telefonunuz adresi zaten biliyorsa *Konumum* daha çabuk yanıt
+  verir**.
 * **İşaret düzeltmeleri.** Sessizleşmiş bir işaret, sesini açtığınızda ya da bir telefon
   görüşmesinden veya kulaklık değişikliğinden sonra yeniden duyulur. Yeni bir işaret veya rota,
   öncekini sessize almış olsanız bile her zaman sesli başlar. Bir rotada ileri veya geri düğmesine
@@ -42,8 +61,18 @@ Bu değişiklikler beta sürümünde yer alıyor ve bir sonraki kararlı sürüm
   *İşareti Durdur* artık işareti ana ekrandan da kaldırır.
 * **Android'de anonslar artık yarıda kesilmiyor**; bu, yoğun çalışan bir telefon konuşmayı
   oluşturmakta geciktiğinde oluyordu. Bu sorun bir sonraki anonsun okunmasını da engelleyebiliyordu.
+* **Android'de**, telefon bellek boşaltmak için konuşma motorunu yeni kapatmışsa ve hızla yeniden
+  başlatabiliyorsa **anonslar artık kaybolmuyor**.
+* **Android'de**, telefonun konuşma motoru konuşmaya başlamadığında **anonslar artık dakikalarca
+  kesilmiyor**.
+* Android'de, kulaklık veya başka bir ses aygıtının bağlantısı kesildiğinde oluşabilen bir çökme
+  düzeltildi.
 * iPhone'da, oradaki bazı anahtarları değiştirdikten sonra *Ayarlar*'ı açmak artık uygulamanın
   çökmesine yol açmıyor.
+* **Bir yeri veya rotayı kaydettiğinizde *Kayıtlı nokta oluşturuldu* ve *Rota oluşturuldu* yeniden
+  seslendiriliyor**.
+* **Aynı adres birden fazla yerleşim yerinde varsa adres araması en yakın sonucu ilk sırada
+  gösterir**.
 * **Yer adları.** Bir yer, dilinizdeki adıyla, ardından diliniz Latin harfleriyle yazılıyorsa
   İngilizce adıyla, aksi halde yerel adıyla anılır. Bilgisayarın otomatik olarak ürettiği Latin
   harfli yazımlar artık kullanılmıyor.
@@ -55,7 +84,9 @@ Bu değişiklikler beta sürümünde yer alıyor ve bir sonraki kararlı sürüm
 * **Çevrimdışı haritalar neyi kapsadıklarını belirtiyor**: bir şehir ve çevresi, bir eyaletin veya
   ilin tamamı ya da bir ülkenin tamamı. Quebec ve New York gibi bazı haritalar, içlerindeki bir
   şehirle aynı adı taşır.
-* Ana dili konuşanların incelemeleri sayesinde birçok çeviride düzeltmeler.
+* **Anonslar ve yer adları çoğu dilde daha anlaşılır**; dil bilgisi ve ifadelerde birçok düzeltme
+  yapıldı. Bunların çoğu yapay zekâ ile yapıldı ve ana dili konuşan biri tarafından kontrol
+  edilmedi; yanlış gelen bir şey olursa lütfen *Destek ile iletişime geç* üzerinden bize bildirin.
 
 ### Çevrimdışı haritaları paylaşma {#sharing-offline-maps}
 
@@ -88,8 +119,8 @@ yenisine ihtiyacı vardır.
 
 ## 2.0.95 ile 2.0.120 arasındaki değişiklikler
 
-2.0.120, şu anki kararlı sürümdür. 2.0.95'ten bu yana bildirilen birkaç sorunu düzelttik; anonslar
-daha güvenilir, adresler de daha doğru:
+2.0.95'ten bu yana bildirilen birkaç sorunu düzelttik; anonslar daha güvenilir, adresler de daha
+doğru:
 
 * Yürüyüş anonsları otobüsten veya arabadan indikten sonra daha erken başlıyor ve Soundscape
   treninizin istasyondan ayrıldığını daha çabuk fark ediyor.

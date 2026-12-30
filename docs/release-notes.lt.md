@@ -10,8 +10,7 @@ machine-translated: true
 
 # Versijų aprašai
 
-Soundscape 2.0 – didelė versija, kuri dabar „Android“ sistemoje yra atvirojo beta testavimo etape. Tai reiškia, kad beta
-versiją gali gauti bet kas, tiesiog atidarę [Soundscape Play parduotuvėje](https://play.google.com/store/apps/details?id=org.scottishtecharmy.soundscape).
+Soundscape 2.0 – didelė versija, kuri dabar „Android“ sistemoje yra gamybinė.
 Svarbiausias pokytis – Soundscape dabar turi ką naudingo pasakyti ir tada, kai važiuojate automobiliu, autobusu ar
 traukiniu, o ne tik einant pėsčiomis. Be to, daug smulkesnio darbo atlikta aprašant vietas, pridėta
 dvidešimt viena nauja kalba ir ištaisyta daugybė klaidų.
@@ -19,10 +18,28 @@ dvidešimt viena nauja kalba ir ištaisyta daugybė klaidų.
 Senesnių versijų aprašai pateikti puslapyje
 [1.x versijų aprašai]({{ "/v1.0-release-notes.html" | relative_url }}).
 
-## Pakeitimai nuo 2.0.120
+## Pakeitimai 2.0.134 versijoje
 
-Šie pakeitimai yra beta versijoje ir pateks į kitą gamybinę versiją.
+Tai pakeitimai nuo ankstesnės gamybinės versijos 2.0.120.
 
+* **Atidarius Soundscape, programėlė įspėja, jei vietos nustatymas neveikia**, ir pasako, kodėl
+  negali pranešti, kas yra aplink jus: pavyzdžiui, todėl, kad jai neleidžiama naudoti jūsų vietos,
+  arba todėl, kad vietos nustatymas telefone išjungtas. Įspėjimą perskaito ekrano skaitytuvas, o jei
+  jo nenaudojate, jį ištaria Soundscape. iPhone telefone taip pat įspėjama, jei užrakinus telefoną
+  pranešimai nutils.
+* **Naujas ekranas *Trikčių šalinimas* pagrindiniame meniu** rodo, ar Soundscape turi reikiamus
+  leidimus ir telefono nustatymus; palieskite netinkamą elementą, kad jį sutvarkytumėte. Ekrane taip
+  pat rodoma, kaip tiksliai nustatyta jūsų vieta, galima paleisti bandomąjį pranešimą garsui
+  patikrinti ir yra *Kreiptis pagalbos*. *Atkurti numatytuosius nustatymus* dabar yra čia, o ne
+  *Nustatymuose*.
+* **Einant pėsčiomis Soundscape pasako, kuria kryptimi einate priekyje esančiu keliu**, pavyzdžiui,
+  *Priekyje Moor Road, einate į šiaurę*.
+* **Vietos aprašomos tiksliau.** Aludė nebevadinama *Alkoholinių gėrimų parduotuvė*, o įkrovimo
+  stotelė – *Degalinė*. Aprašoma daug daugiau vietų rūšių, pavyzdžiui, pabėgimo kambariai ir
+  paštomatai, o vartai, perlipos ir užtvarai turi aiškesnius pavadinimus.
+* **Pranešama apie ūkius.** Mažesniuose keliuose Soundscape pasako apie pavadinimą turinčius ūkius,
+  kai pro juos važiuojate. Ūkis be pavadinimo dabar vadinamas *Ūkis* – ir einant pėsčiomis, ir
+  *Aplink mane* bei *Priešais mane*.
 * **Naujas nustatymas *Krypčių režimas***, kuris pakeičia *Santykinių krypčių režimą*. Numatytasis
   *Pasaulio šalys* veikia kaip anksčiau: *Aplink mane*, *Priešais mane* ir *Artimiausios žymės*
   nurodo pasaulio šalis, o automatiniai pranešimai naudoja kairėje, dešinėje ir tiesiai. Pasirinkus
@@ -34,6 +51,7 @@ Senesnių versijų aprašai pateikti puslapyje
   priešais jus arba kuriuo keliu keliaujate.
 * ***Mano vieta* pasako namo numerį ar netoliese esančią vietą iš tos krypties, kurioje ji yra**, o
   ne iš ten, kur stovite, todėl girdite, kurioje pusėje ji yra.
+* ***Mano vieta* atsako greičiau**, kai interneto ryšys lėtas, o telefonas jau žino adresą.
 * **Švyturio pataisymai.** Nutilęs švyturys vėl pasigirsta, kai įjungiate garsą, arba po telefono
   skambučio ar ausinių pakeitimo. Naujas švyturys ar maršrutas visada pradedamas su garsu, net jei
   buvote nutildę ankstesnį. Greitai spaudžiant kitas arba ankstesnis maršrute nebegroja ne tas
@@ -41,8 +59,17 @@ Senesnių versijų aprašai pateikti puslapyje
   ir iš pradžios ekrano.
 * **„Android“ telefonuose pranešimai nebenutrūksta anksčiau laiko**, kai apkrautas telefonas lėtai
   kuria kalbą. Dėl to kartais nebūdavo ištariamas ir kitas pranešimas.
+* **„Android“ sistemoje pranešimas nebeprarandamas**, kai telefonas ką tik uždarė kalbos sintezės
+  variklį, kad atlaisvintų atminties, ir gali greitai jį vėl paleisti.
+* **„Android“ sistemoje pranešimai nebenutyla kelioms minutėms**, kai telefono kalbos sintezės
+  variklis nepradeda kalbėti.
+* „Android“ sistemoje ištaisyta strigtis, kuri galėjo įvykti atsijungus ausinėms ar kitam garso
+  įrenginiui.
 * iPhone telefone programėlė nebeužstringa atidarius *Nustatymus*, kai ten pakeitėte kai kuriuos
   jungiklius.
+* ***Žymė sukurta* ir *Maršrutas sukurtas* vėl ištariama**, kai išsaugote žymę arba maršrutą.
+* **Ieškant adreso, artimiausias rezultatas rodomas pirmas**, kai tas pats adresas yra keliose
+  vietovėse.
 * **Vietovardžiai.** Vieta vadinama jos pavadinimu jūsų kalba, tada – angliškuoju pavadinimu, jei
   jūsų kalba rašoma lotyniškais rašmenimis, o kitu atveju – vietiniu pavadinimu. Kompiuterio
   sugeneruotos rašybos lotyniškais rašmenimis nebenaudojamos.
@@ -54,7 +81,9 @@ Senesnių versijų aprašai pateikti puslapyje
 * **Žemėlapiai be interneto nurodo, ką jie apima**: miestą ir jo apylinkes, visą valstiją arba
   provinciją ar visą šalį. Kai kurie, pavyzdžiui, Kvebeko ir Niujorko, vadinasi taip pat, kaip juose
   esantis miestas.
-* Daugelio vertimų pataisymai, atsižvelgiant į gimtakalbių peržiūras.
+* **Pranešimai ir vietų pavadinimai aiškesni daugeliu kalbų**: pataisyta daug gramatikos ir
+  formuluočių. Dauguma pataisymų atlikta naudojant DI ir jų netikrino gimtakalbiai, todėl per
+  *Kreiptis pagalbos* praneškite mums, jei kas nors skamba netinkamai.
 
 ### Dalijimasis žemėlapiais be interneto {#sharing-offline-maps}
 
@@ -88,8 +117,8 @@ Failą taip pat galite atidaryti su „Soundscape“ tiesiai iš programėlės, 
 
 ## Pakeitimai tarp 2.0.95 ir 2.0.120
 
-2.0.120 yra dabartinė gamybinė versija. Ištaisėme kelias problemas, apie kurias buvo pranešta po
-2.0.95 versijos, todėl pranešimai patikimesni, o adresai tikslesni:
+Ištaisėme kelias problemas, apie kurias buvo pranešta po 2.0.95 versijos, todėl pranešimai
+patikimesni, o adresai tikslesni:
 
 * Pėsčiųjų pranešimai prasideda greičiau, kai išlipate iš autobuso ar automobilio, o Soundscape
   greičiau pastebi, kad jūsų traukinys išvažiavo iš stoties.

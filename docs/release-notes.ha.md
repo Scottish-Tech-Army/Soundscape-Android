@@ -10,8 +10,7 @@ machine-translated: true
 
 # Bayanan sakin sigar
 
-Soundscape 2.0 babban saki ne kuma yanzu yana matakin gwaji na budaddiyar beta a Android.
-Wannan yana nufin kowa zai iya samun sakin beta ta hanyar zuwa Play Store kawai [a nan](https://play.google.com/store/apps/details?id=org.scottishtecharmy.soundscape).
+Soundscape 2.0 babban saki ne kuma yanzu ya zama sigar samarwa a Android.
 Babban
 canjin shi ne cewa yanzu Soundscape yana da abin da zai fada mai amfani lokacin da kake tafiya da
 mota, bas ko jirgin kasa, ba kawai lokacin da kake tafiya a kafa ba. Bugu da kari, an yi aiki mai
@@ -21,10 +20,27 @@ jerin gyare-gyare.
 Bayanan sigogin da suka gabata suna shafin
 [Bayanan sakin sigar 1.x]({{ "/v1.0-release-notes.html" | relative_url }}).
 
-## Canje-canje tun daga 2.0.120
+## Canje-canje a 2.0.134
 
-Wadannan canje-canje suna cikin sigar beta kuma za su zo a sigar samarwa ta gaba.
+Waɗannan su ne canje-canje tun daga sigar samarwa ta baya, 2.0.120.
 
+* **Soundscape yana gargaɗinka idan ka buɗe shi kuma wuri ba ya aiki**, kuma yana faɗin dalilin da
+  ya sa ba zai iya gaya maka abin da ke kewaye da kai ba: misali, saboda ba a ba shi izinin amfani
+  da wurinka ba, ko saboda an kashe wuri a wayarka. Mai karanta allo naka ne zai karanta gargaɗin,
+  ko Soundscape ya faɗa idan ba ka amfani da shi. A iPhone, yana kuma gargaɗinka idan sanarwa za ta
+  daina lokacin da ka kulle wayarka.
+* **Sabon allo na *Magance Matsaloli* a babban menu** yana nuna ko Soundscape yana da izini da
+  saitunan waya da yake buƙata; taɓa abin da ba daidai ba don gyara shi. Allon kuma yana nuna
+  daidaiton wurinka, yana kunna saƙon gwaji don ka duba sauti, kuma yana da *Tuntuɓi Tallafi*.
+  *Mayar da Saitunan zuwa Asali* yanzu yana nan maimakon a *Saitunan*.
+* **Lokacin da kake tafiya da ƙafa, Soundscape yana faɗin wace hanya kake nufa a kan titin da ke
+  gaba**, misali *A gaba, Moor Road, ana nufar arewa*.
+* **Ana bayyana wurare da ƙarin daidaito.** Ba a ƙara kiran mashaya *Kantin Barasa*, ko wurin caji
+  *Tashar Man Fetur*. Ana bayyana ƙarin nau’o’in wurare da yawa, kamar ɗakunan wasan tserewa da
+  akwatunan karɓar kaya, kuma ƙofofi, matakan haye shinge da shingaye suna da sunaye mafi bayyana.
+* **Ana sanar da gonaki.** A ƙananan tituna, Soundscape yana gaya maka game da gonaki masu suna
+  yayin da kake wuce su a cikin abin hawa. Gonar da ba ta da suna yanzu ana kiranta *Gona*, lokacin
+  da kake tafiya da ƙafa da kuma a *Kewaye da Ni* da *Gaba da Ni*.
 * **Sabon saiti, *Yanayin alkibla***, wanda ya maye gurbin *Yanayin alkiblar dangi*. Tsohon zabi,
   *Kusurwoyin duniya*, yana aiki kamar da: *Kewaye da Ni*, *Gaba da Ni* da *Alamomi na Kusa* suna
   fadin kusurwoyin duniya, kuma sanarwar kai-tsaye tana amfani da hagu, dama da gaba. Idan ka zabi
@@ -36,6 +52,8 @@ Wadannan canje-canje suna cikin sigar beta kuma za su zo a sigar samarwa ta gaba
   hanya ce a gabanka ko wace hanya kake bi.
 * ***Wurina* yana fadin lambar gida ko wuri na kusa daga alkiblar da yake**, maimakon daga inda kake
   tsaye, don ka ji a wane gefe yake.
+* ***Wurina* yana amsawa da sauri** idan haɗin intanet yana da jinkiri kuma wayarka ta riga ta san
+  adireshin.
 * **Gyare-gyaren sigina.** Siginar da ta yi shiru yanzu tana dawowa idan ka cire shiru, ko bayan
   kiran waya ko canza belun kunne. Sabuwar sigina ko hanya kullum tana farawa ba tare da shiru ba,
   ko da ka yi wa ta baya shiru. Danna na gaba ko na baya da sauri yayin bin hanya ba ya barin
@@ -43,7 +61,15 @@ Wadannan canje-canje suna cikin sigar beta kuma za su zo a sigar samarwa ta gaba
   murya yanzu yana cire siginar daga allon gida ma.
 * **A Android, ba a ƙara yanke sanarwa kafin ta ƙare** idan wayar da ke cike da aiki ta yi jinkirin
   samar da magana. Wannan kuma yana iya hana a faɗi sanarwa ta gaba.
+* **A Android, sanarwa ba ta ƙara ɓacewa** idan wayar ta rufe injin maganarta yanzu-yanzu don samun
+  sararin ƙwaƙwalwa kuma za ta iya sake kunna shi da sauri.
+* **A Android, sanarwa ba ta ƙara tsayawa na mintuna** idan injin maganar wayar ya kasa fara magana.
+* A Android, an gyara matsalar da za ta iya rufe manhajar ba zato ba tsammani idan belun kunne ko
+  wata na’urar sauti ta katse.
 * A iPhone, bude *Saitunan* ba ya sa manhajar ta daina aiki bayan ka canza wasu maballai a ciki.
+* **Ana sake faɗin *An ƙirƙiri alama* da *An ƙirƙiri tafarki*** idan ka adana alama ko tafarki.
+* **Neman adireshi yana nuna sakamako mafi kusa da farko**, idan garuruwa da yawa suna da adireshi
+  iri ɗaya.
 * **Sunayen wurare.** Ana kiran wuri da sunansa a harshenku, sannan da sunansa na Turanci idan ana
   rubuta harshenku da haruffan Latin, in ba haka ba kuma da sunansa na gida. Ba a ƙara amfani da
   rubutun haruffan Latin da kwamfuta ta ƙirƙira.
@@ -54,7 +80,9 @@ Wadannan canje-canje suna cikin sigar beta kuma za su zo a sigar samarwa ta gaba
   wayarku da ta baya-bayan nan.
 * **Taswirorin offline suna faɗin abin da suka ƙunsa**: birni da kewayensa, dukan jiha ko lardi, ko
   dukan ƙasa. Wasu, kamar Quebec da New York, suna da suna ɗaya da wani birni da ke cikinsu.
-* Gyare-gyare a fassarori da yawa, bisa bitar masu magana da harshen a matsayin harshen uwa.
+* **Sanarwa da sunayen wurare sun fi bayyana a yawancin harsuna**, tare da gyare-gyare da yawa na
+  nahawu da kalmomi. Yawancinsu an yi su ne da AI kuma mai magana da harshen uwa bai duba su ba, don
+  haka ka gaya mana ta *Tuntuɓi Tallafi* idan wani abu bai yi daidai ba.
 
 ### Raba taswirorin offline {#sharing-offline-maps}
 
@@ -85,8 +113,8 @@ ko wadda ta fi ta sabunta.
 
 ## Canje-canje tsakanin 2.0.95 da 2.0.120
 
-2.0.120 ita ce sigar samarwa ta yanzu. Mun gyara matsaloli da dama da aka ba da rahotonsu tun daga
-2.0.95, kuma sanarwa ta fi dogaro, adireshi kuma sun fi daidai:
+Mun gyara matsaloli da dama da aka ba da rahotonsu tun daga 2.0.95, kuma sanarwa ta fi dogaro,
+adireshi kuma sun fi daidai:
 
 * Sanarwar tafiya a kafa tana farawa da wuri bayan ka sauka daga bas ko mota, kuma Soundscape yana
   gane da sauri cewa jirgin kasanka ya bar tasha.

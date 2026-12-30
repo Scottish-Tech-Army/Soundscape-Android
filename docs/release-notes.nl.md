@@ -10,8 +10,7 @@ machine-translated: true
 
 # Releaseopmerkingen
 
-Soundscape 2.0 is een grote release en bevindt zich nu in een open bèta op Android.
-Dat betekent dat iedereen toegang heeft tot de bètaversie door simpelweg [hier](https://play.google.com/store/apps/details?id=org.scottishtecharmy.soundscape) naar de Play Store te gaan.
+Soundscape 2.0 is een grote release en is nu als productieversie beschikbaar op Android.
 De belangrijkste
 verandering is dat Soundscape nu ook iets nuttigs te melden heeft wanneer u met de auto, de bus of
 de trein reist, en niet langer alleen wanneer u te voet gaat. Daarnaast is er veel kleiner werk
@@ -21,10 +20,28 @@ is er een lange lijst met oplossingen.
 Opmerkingen bij oudere versies staan op de pagina
 [Releaseopmerkingen voor 1.x]({{ "/v1.0-release-notes.html" | relative_url }}).
 
-## Wijzigingen sinds 2.0.120
+## Wijzigingen in 2.0.134
 
-Deze wijzigingen zitten in de bèta en komen in de volgende productieversie.
+Dit zijn de wijzigingen sinds de vorige productieversie, 2.0.120.
 
+* **Soundscape waarschuwt u bij het openen als de locatie niet werkt**, en zegt waarom het u niet
+  kan vertellen wat er om u heen is: bijvoorbeeld omdat het uw locatie niet mag gebruiken, of omdat
+  de locatie op uw telefoon is uitgeschakeld. De waarschuwing wordt voorgelezen door uw schermlezer,
+  of uitgesproken door Soundscape als u er geen gebruikt. Op de iPhone waarschuwt het u ook als de
+  aankondigingen stoppen wanneer u uw telefoon vergrendelt.
+* **Een nieuw scherm *Problemen oplossen* in het hoofdmenu** laat zien of Soundscape de machtigingen
+  en telefooninstellingen heeft die het nodig heeft; tik op een onderdeel dat niet in orde is om het
+  te verhelpen. Het scherm laat ook zien hoe nauwkeurig uw locatie is, speelt een testbericht af
+  zodat u het geluid kunt controleren, en bevat *Contact opnemen met ondersteuning*. *Instellingen
+  terugzetten naar standaardwaarden* staat nu hier in plaats van in *Instellingen*.
+* **Als u loopt, zegt Soundscape in welke richting u de weg vóór u volgt**, bijvoorbeeld *Vóór u
+  Moor Road, u loopt naar het noorden*.
+* **Plaatsen worden nauwkeuriger beschreven.** Een pub wordt niet meer *Slijterij* genoemd, en een
+  laadstation niet meer *Tankstation*. Veel meer soorten plaatsen worden beschreven, zoals
+  escaperooms en pakketautomaten, en hekken, overstapjes en slagbomen hebben duidelijkere namen.
+* **Boerderijen worden aangekondigd.** Op kleinere wegen noemt Soundscape boerderijen met een naam
+  wanneer u er in een voertuig langskomt. Een boerderij zonder naam heet nu *Boerderij*, zowel
+  wanneer u loopt als bij *Om me heen* en *Vóór me*.
 * **Een nieuwe instelling, *Modus voor richtingen***, die de *Modus voor relatieve richtingen*
   vervangt. De standaardwaarde, *Windrichtingen*, werkt zoals voorheen: *Om me heen*, *Vóór me* en
   *Markeringen in de buurt* geven windrichtingen, en de automatische meldingen gebruiken links,
@@ -36,6 +53,8 @@ Deze wijzigingen zitten in de bèta en komen in de volgende productieversie.
   vertelt welke weg er voor u ligt of langs welke weg u reist.
 * ***Mijn locatie* noemt een huisnummer of een plaats in de buurt vanuit de richting waar die
   ligt**, in plaats van vanaf waar u staat, zodat u hoort aan welke kant het is.
+* ***Mijn locatie* antwoordt sneller** wanneer de internetverbinding traag is en uw telefoon het
+  adres al kent.
 * **Verbeteringen aan het baken.** Een baken dat stil was gevallen, is weer te horen wanneer u het
   dempen opheft, of na een telefoongesprek of een wissel van koptelefoon. Een nieuw baken of een
   nieuwe route begint altijd ongedempt, ook als u het vorige had gedempt. Snel op volgende of vorige
@@ -43,8 +62,18 @@ Deze wijzigingen zitten in de bèta en komen in de volgende productieversie.
   snelkoppeling of spraakassistent haalt het baken nu ook van het startscherm.
 * **Op Android worden aankondigingen niet meer afgekapt** wanneer een drukbezette telefoon de spraak
   traag aanmaakt. Hierdoor kon ook de volgende aankondiging wegvallen.
+* **Op Android gaat een aankondiging niet meer verloren** wanneer de telefoon net de spraakengine
+  heeft gesloten om geheugen vrij te maken en die snel opnieuw kan starten.
+* **Op Android vallen de aankondigingen niet meer minutenlang stil** wanneer de spraakengine van de
+  telefoon niet begint te spreken.
+* Op Android is een crash verholpen die kon optreden wanneer een koptelefoon of ander audioapparaat
+  werd losgekoppeld.
 * Op de iPhone loopt het openen van *Instellingen* niet meer vast nadat u daar enkele schakelaars
   hebt gewijzigd.
+* ***Markering gemaakt* en *Route gemaakt* worden weer uitgesproken** wanneer u een markering of een
+  route opslaat.
+* **Bij het zoeken naar een adres staat het dichtstbijzijnde resultaat bovenaan**, wanneer meerdere
+  plaatsen hetzelfde adres hebben.
 * **Plaatsnamen.** Een plaats wordt genoemd bij de naam in uw taal, daarna bij de Engelse naam als
   uw taal in Latijnse letters wordt geschreven, en anders bij de plaatselijke naam. Door de computer
   gemaakte spellingen in Latijnse letters worden niet meer gebruikt.
@@ -56,7 +85,9 @@ Deze wijzigingen zitten in de bèta en komen in de volgende productieversie.
 * **Offline kaarten geven aan wat ze beslaan**: een stad en omgeving, een hele staat of provincie,
   of een heel land. Sommige, zoals Quebec en New York, hebben dezelfde naam als een stad die erin
   ligt.
-* Verbeteringen in veel vertalingen, dankzij beoordelingen door moedertaalsprekers.
+* **Aankondigingen en plaatsnamen zijn in de meeste talen duidelijker**, met veel verbeteringen in
+  grammatica en formulering. De meeste zijn met AI gemaakt en niet door een moedertaalspreker
+  gecontroleerd. Laat ons via *Contact opnemen met ondersteuning* weten als iets verkeerd klinkt.
 
 ### Offline kaarten delen {#sharing-offline-maps}
 
@@ -88,8 +119,8 @@ versie van Soundscape of een nieuwere nodig.
 
 ## Wijzigingen tussen 2.0.95 en 2.0.120
 
-2.0.120 is de huidige productieversie. We hebben verschillende problemen opgelost die sinds 2.0.95
-zijn gemeld, en de aankondigingen zijn betrouwbaarder en de adressen nauwkeuriger:
+We hebben verschillende problemen opgelost die sinds 2.0.95 zijn gemeld, en de aankondigingen zijn
+betrouwbaarder en de adressen nauwkeuriger:
 
 * Aankondigingen tijdens het lopen beginnen eerder nadat u uit de bus of auto bent gestapt, en
   Soundscape merkt sneller dat uw trein het station heeft verlaten.

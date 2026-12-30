@@ -10,8 +10,7 @@ machine-translated: true
 
 # Catatan rilis
 
-Soundscape 2.0 adalah rilis besar dan kini berada dalam tahap beta terbuka di Android.
-Artinya, siapa pun dapat mengakses rilis beta cukup dengan membuka Play Store [di sini](https://play.google.com/store/apps/details?id=org.scottishtecharmy.soundscape).
+Soundscape 2.0 adalah rilis besar dan kini sudah menjadi rilis produksi di Android.
 Perubahan paling
 menonjol adalah kini Soundscape punya sesuatu yang berguna untuk dikatakan ketika Anda bepergian
 dengan mobil, bus, atau kereta, bukan hanya ketika berjalan kaki. Selain itu ada banyak pekerjaan
@@ -21,10 +20,30 @@ panjang.
 Catatan untuk versi lama ada di halaman
 [Catatan rilis untuk 1.x]({{ "/v1.0-release-notes.html" | relative_url }}).
 
-## Perubahan sejak 2.0.120
+## Perubahan di 2.0.134
 
-Perubahan ini ada di versi beta dan akan hadir di rilis produksi berikutnya.
+Inilah perubahan sejak rilis produksi sebelumnya, 2.0.120.
 
+* **Soundscape memperingatkan Anda saat dibuka jika lokasi tidak berfungsi**, dan menjelaskan
+  mengapa ia tidak dapat memberi tahu apa yang ada di sekitar Anda: misalnya, karena tidak diizinkan
+  menggunakan lokasi Anda, atau karena lokasi dimatikan di ponsel. Peringatan ini dibacakan oleh
+  pembaca layar Anda, atau diucapkan oleh Soundscape jika Anda tidak menggunakannya. Di iPhone,
+  Soundscape juga memperingatkan jika pemberitahuan akan berhenti saat Anda mengunci ponsel.
+* **Layar baru *Pemecahan Masalah* di menu utama** menunjukkan apakah Soundscape memiliki izin dan
+  pengaturan ponsel yang diperlukan; ketuk item yang bermasalah untuk memperbaikinya. Layar ini juga
+  menunjukkan seberapa akurat lokasi Anda, memutar pesan uji agar Anda dapat memeriksa suara, dan
+  memuat *Hubungi Dukungan*. *Atur ulang pengaturan ke default* kini ada di sini, bukan lagi di
+  *Pengaturan*.
+* **Saat Anda berjalan kaki, Soundscape menyebutkan ke arah mana Anda menyusuri jalan di depan**,
+  misalnya *Di depan ada Moor Road, berjalan ke utara*.
+* **Tempat dideskripsikan dengan lebih akurat.** Pub tidak lagi disebut *Toko Minuman Keras*, dan
+  stasiun pengisian daya tidak lagi disebut *Pom Bensin*. Lebih banyak jenis tempat dideskripsikan,
+  seperti escape room dan loker paket, dan gerbang, tangga pagar, serta palang memiliki nama yang
+  lebih jelas.
+* **Lahan pertanian disebutkan.** Di jalan yang lebih kecil, Soundscape memberi tahu Anda tentang
+  lahan pertanian yang memiliki nama saat Anda melewatinya dengan kendaraan. Lahan pertanian tanpa
+  nama kini disebut *Lahan Pertanian*, baik saat Anda berjalan kaki maupun di *Di Sekitar Saya* dan
+  *Di Depan Saya*.
 * **Pengaturan baru, *Mode arah***, yang menggantikan *Mode arah relatif*. Pilihan bawaan, *Arah
   mata angin*, bekerja seperti sebelumnya: *Di Sekitar Saya*, *Di Depan Saya*, dan *Penanda
   Terdekat* menyebutkan arah mata angin, sedangkan pengumuman otomatis memakai kiri, kanan, dan
@@ -36,6 +55,8 @@ Perubahan ini ada di versi beta dan akan hadir di rilis produksi berikutnya.
   depan Anda atau jalan mana yang sedang Anda lalui.
 * ***Lokasi Saya* menyebutkan nomor rumah atau tempat terdekat dari arah tempat itu berada**, bukan
   dari tempat Anda berdiri, sehingga Anda dapat mendengar di sisi mana letaknya.
+* ***Lokasi Saya* menjawab lebih cepat** saat koneksi internet lambat dan ponsel Anda sudah
+  mengetahui alamatnya.
 * **Perbaikan suar.** Suar yang sempat senyap kini terdengar lagi ketika Anda membatalkan bisu, atau
   setelah panggilan telepon atau pergantian headphone. Suar atau rute baru selalu dimulai tanpa
   bisu, meskipun Anda membisukan yang sebelumnya. Menekan berikutnya atau sebelumnya dengan cepat
@@ -43,8 +64,17 @@ Perubahan ini ada di versi beta dan akan hadir di rilis produksi berikutnya.
   atau asisten suara kini juga menghapus suar dari layar utama.
 * **Di Android, pemberitahuan tidak lagi terpotong** saat ponsel yang sibuk lambat menghasilkan
   ucapan. Hal ini juga bisa membuat pemberitahuan berikutnya tidak diucapkan.
+* **Di Android, pemberitahuan tidak lagi hilang** saat ponsel baru saja menutup mesin suaranya untuk
+  mengosongkan memori dan dapat memulainya kembali dengan cepat.
+* **Di Android, pemberitahuan tidak lagi berhenti selama beberapa menit** saat mesin suara ponsel
+  gagal mulai berbicara.
+* Di Android, crash yang dapat terjadi saat headphone atau perangkat audio lain terputus telah
+  diperbaiki.
 * Di iPhone, membuka *Pengaturan* tidak lagi membuat aplikasi mogok setelah Anda mengubah beberapa
   sakelar di sana.
+* ***Penanda dibuat* dan *Rute dibuat* diucapkan lagi** saat Anda menyimpan penanda atau rute.
+* **Pencarian alamat menampilkan hasil terdekat lebih dahulu**, jika beberapa kota memiliki alamat
+  yang sama.
 * **Nama tempat.** Sebuah tempat disebut dengan namanya dalam bahasa Anda, lalu dengan nama bahasa
   Inggrisnya jika bahasa Anda ditulis dengan huruf Latin, dan jika tidak, dengan nama lokalnya.
   Ejaan huruf Latin buatan komputer tidak lagi digunakan.
@@ -56,7 +86,9 @@ Perubahan ini ada di versi beta dan akan hadir di rilis produksi berikutnya.
 * **Peta offline menyebutkan cakupannya**: kota dan sekitarnya, seluruh negara bagian atau provinsi,
   atau seluruh negara. Beberapa di antaranya, seperti Quebec dan New York, bernama sama dengan
   sebuah kota di dalamnya.
-* Perbaikan pada banyak terjemahan, berkat tinjauan penutur asli.
+* **Pemberitahuan dan nama tempat lebih jelas di sebagian besar bahasa**, dengan banyak perbaikan
+  tata bahasa dan susunan kata. Sebagian besar dibuat dengan AI dan belum diperiksa oleh penutur
+  asli, jadi beri tahu kami lewat *Hubungi Dukungan* jika ada yang terdengar salah.
 
 ### Berbagi peta offline {#sharing-offline-maps}
 
@@ -88,8 +120,8 @@ yang lebih baru.
 
 ## Perubahan antara 2.0.95 dan 2.0.120
 
-2.0.120 adalah rilis produksi saat ini. Kami telah memperbaiki beberapa masalah yang dilaporkan
-sejak 2.0.95, dan pemberitahuan kini lebih andal serta alamat lebih akurat:
+Kami telah memperbaiki beberapa masalah yang dilaporkan sejak 2.0.95, dan pemberitahuan kini lebih
+andal serta alamat lebih akurat:
 
 * Pemberitahuan saat berjalan kaki dimulai lebih cepat setelah Anda turun dari bus atau mobil, dan
   Soundscape lebih cepat menyadari bahwa kereta Anda telah meninggalkan stasiun.
