@@ -10,8 +10,7 @@ machine-translated: true
 
 # Útgáfunótur
 
-Soundscape 2.0 er stór útgáfa og er nú í opinni beta-prófun á Android.
-Það þýðir að hver sem er getur nálgast beta-útgáfuna einfaldlega með því að fara í Play Store [hér](https://play.google.com/store/apps/details?id=org.scottishtecharmy.soundscape).
+Soundscape 2.0 er stór útgáfa og er nú komin í almenna útgáfu á Android.
 Stærsta breytingin er sú að nú
 hefur Soundscape eitthvað gagnlegt að segja þegar þú ferðast með bíl, strætó eða lest, ekki bara þegar
 þú gengur. Að auki hefur verið unnið mikið af smærri verkum um það hvernig staðir eru lýstir, tuttugu og eitt
@@ -20,10 +19,28 @@ nýtt tungumál hefur bæst við og langur listi af lagfæringum.
 Nótur fyrir eldri útgáfur eru á síðunni
 [Útgáfunótur fyrir 1.x]({{ "/v1.0-release-notes.html" | relative_url }}).
 
-## Breytingar frá 2.0.120
+## Breytingar í 2.0.134
 
-Þessar breytingar eru í beta-útgáfunni og koma í næstu almennu útgáfu.
+Þetta eru breytingarnar frá síðustu almennu útgáfu, 2.0.120.
 
+* **Soundscape varar þig við þegar þú opnar það ef staðsetning virkar ekki**, og segir hvers vegna
+  það getur ekki sagt þér hvað er í kringum þig: til dæmis vegna þess að það má ekki nota
+  staðsetninguna þína eða vegna þess að slökkt er á staðsetningu í símanum. Skjálesarinn þinn les
+  viðvörunina, eða Soundscape segir hana ef þú notar ekki skjálesara. Á iPhone varar það þig líka
+  við ef tilkynningar hætta þegar þú læsir símanum.
+* **Nýr skjár, *Úrræðaleit*, í aðalvalmyndinni** sýnir hvort Soundscape hefur þær heimildir og
+  símastillingar sem það þarf; ýttu á atriði sem er ekki í lagi til að laga það. Skjárinn sýnir líka
+  hversu nákvæm staðsetningin þín er, spilar prufuskilaboð svo þú getir athugað hljóðið og
+  inniheldur *Hafa samband við þjónustuver*. *Endurstilla stillingar í sjálfgefið ástand* er nú hér
+  í stað þess að vera í *Stillingar*.
+* **Þegar þú gengur segir Soundscape í hvaða átt þú ferð eftir veginum framundan**, til dæmis
+  *Framundan Moor Road, þú stefnir í norður*.
+* **Stöðum er lýst nákvæmar.** Krá er ekki lengur kölluð *Vínbúð* og hleðslustöð ekki *Bensínstöð*.
+  Mun fleiri tegundum staða er lýst, svo sem flóttaherbergjum og bögglaskápum, og hlið, þrep yfir
+  girðingar og slár hafa skýrari heiti.
+* **Sagt er frá bújörðum.** Á minni vegum segir Soundscape þér frá búum sem bera nafn þegar þú ferð
+  fram hjá þeim í ökutæki. Bú án nafns kallast nú *Bú*, bæði þegar þú gengur og í *Í kringum mig* og
+  *Fyrir framan mig*.
 * **Ný stilling, *Framsetning átta***, sem kemur í stað *Afstæðar áttir*. Sjálfgefna stillingin,
   *Höfuðáttir*, virkar eins og áður: *Í kringum mig*, *Fyrir framan mig* og *Nálæg merki* gefa upp
   höfuðáttir og sjálfvirkar tilkynningar nota til vinstri, til hægri og beint áfram. Ef þú velur
@@ -35,6 +52,8 @@ Nótur fyrir eldri útgáfur eru á síðunni
   vegur er fram undan eða eftir hvaða vegi þú ferðast.
 * ***Mín staðsetning* segir húsnúmer eða nálægan stað úr þeirri átt sem hann er í**, í stað þess að
   segja það frá þeim stað sem þú stendur á, svo þú heyrir hvoru megin hann er.
+* ***Mín staðsetning* svarar fyrr** þegar nettengingin er hæg og síminn veit heimilisfangið nú
+  þegar.
 * **Lagfæringar á hljóðvita.** Hljóðviti sem hafði þagnað heyrist aftur þegar þú kveikir á hljóðinu,
   eða eftir símtal eða skipti á heyrnartólum. Nýr hljóðviti eða leið byrjar alltaf með hljóði,
   jafnvel þótt þú hafir þaggað niður í þeim fyrri. Hröð ýting á næsta eða fyrri á leið lætur ekki
@@ -42,8 +61,16 @@ Nótur fyrir eldri útgáfur eru á síðunni
   hljóðvitann líka af heimaskjánum.
 * **Í Android eru tilkynningar ekki lengur klipptar** þegar sími undir álagi er lengi að búa til
   talið. Þetta gat líka komið í veg fyrir að næsta tilkynning væri lesin upp.
+* **Á Android týnist tilkynning ekki lengur** þegar síminn er nýbúinn að loka talgervlinum til að
+  losa minni og getur ræst hann fljótt aftur.
+* **Á Android stöðvast tilkynningar ekki lengur í margar mínútur** þegar talgervill símans byrjar
+  ekki að tala.
+* Á Android hefur verið lagað hrun sem gat orðið þegar heyrnartól eða annað hljóðtæki aftengdist.
 * Á iPhone hrynur forritið ekki lengur þegar þú opnar *Stillingar* eftir að hafa breytt einhverjum
   rofum þar.
+* ***Merki búið til* og *Leið búin til* heyrist aftur** þegar þú vistar merki eða leið.
+* **Þegar leitað er að heimilisfangi birtist næsta niðurstaðan fyrst**, ef sama heimilisfang er til
+  í fleiri en einum bæ.
 * **Staðanöfn.** Staður er nefndur nafni sínu á þínu tungumáli, síðan enska nafninu ef tungumálið
   þitt er skrifað með latneskum stöfum, og annars nafninu á staðarmálinu. Tölvugerðar umritanir með
   latneskum stöfum eru ekki lengur notaðar.
@@ -54,7 +81,9 @@ Nótur fyrir eldri útgáfur eru á síðunni
   símanum saman við það nýjasta.
 * **Ónettengd kort segja hvað þau ná yfir**: borg og nágrenni, heilt fylki eða hérað eða heilt land.
   Sum, eins og Quebec og New York, heita sama nafni og borg innan þeirra.
-* Lagfæringar á mörgum þýðingum, byggðar á yfirlestri móðurmálshafa.
+* **Tilkynningar og staðaheiti eru skýrari á flestum tungumálum**, með mörgum lagfæringum á málfræði
+  og orðalagi. Flestar voru gerðar með gervigreind og móðurmálshafi hefur ekki yfirfarið þær, svo
+  láttu okkur vita í gegnum *Hafa samband við þjónustuver* ef eitthvað hljómar rangt.
 
 ### Að deila ónettengdum kortum {#sharing-offline-maps}
 
@@ -84,8 +113,8 @@ kortum milli Android og iPhone, en báðir aðilar þurfa þessa útgáfu af Sou
 
 ## Breytingar milli 2.0.95 og 2.0.120
 
-2.0.120 er núverandi almenn útgáfa. Við höfum lagað nokkur vandamál sem tilkynnt hefur verið um frá
-útgáfu 2.0.95, og tilkynningar eru áreiðanlegri og heimilisföng nákvæmari:
+Við höfum lagað nokkur vandamál sem tilkynnt hefur verið um frá útgáfu 2.0.95, og tilkynningar eru
+áreiðanlegri og heimilisföng nákvæmari:
 
 * Tilkynningar á göngu byrja fyrr eftir að þú ferð út úr strætó eða bíl, og Soundscape tekur fyrr
   eftir því þegar lestin þín er farin af stöðinni.

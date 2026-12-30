@@ -11,10 +11,27 @@ Soundscape 2.0 is a big release and is now in production on Android.
 
 Notes for older versions are on the [Release notes for 1.x]({% link v1.0-release-notes.md %}) page.
 
-## Changes since 2.0.120
+## Changes in 2.0.134
 
-These changes are in the beta and will be in the next production release.
+These are the changes since the previous production release, 2.0.120.
 
+* **Soundscape warns you when you open it if location isn't working**, and says why it can't tell
+  you what is around you: for example, because it isn't allowed to use your location, or because
+  location is turned off on your phone. The warning is read by your screen reader, or spoken by
+  Soundscape if you don't use one. On iPhone, it also warns you if callouts will stop when you lock
+  your phone.
+* **A new *Troubleshooting* screen in the main menu** shows whether Soundscape has the permissions
+  and phone settings it needs, and tapping one that's wrong helps you put it right. The screen also
+  shows how accurate your location is, plays a test message so that you can check the audio, and has
+  *Contact support*. *Reset settings to defaults* has moved here from *Settings*.
+* **When you're walking, Soundscape says which way you're going along the road ahead**, for example
+  *Ahead Moor Road, heading north*.
+* **Places are described more accurately.** A pub is no longer described as an *Alcohol Shop*, or a
+  charging station as a *Gas Station*. Many more kinds of place are described, such as escape rooms
+  and parcel lockers, and gates, stiles and barriers have clearer names.
+* **Farms are called out.** On smaller roads, Soundscape tells you about farms with a name as you
+  pass them in a vehicle. A farm without a name is now called *Farm*, both when you're walking and
+  in *Around Me* and *Ahead of Me*.
 * **A new *Directions mode* setting**, which replaces *Relative directions mode*. The default,
   *Compass points*, works as before: *Around Me*, *Ahead of Me* and *Nearby Markers* give compass
   points, and the automatic callouts use left, right and ahead. Choosing *Clock face*, *Degrees* or
@@ -25,6 +42,8 @@ These changes are in the beta and will be in the next production release.
   ahead of you, or which road you're travelling along.
 * ***My Location* says a house number or nearby place from its direction**, rather than from where
   you're standing, so you can hear which side it's on.
+* ***My Location* answers sooner** when the internet connection is slow and your phone already knows
+  the address.
 * **Beacon fixes.** A beacon that had gone silent now comes back when you unmute it, or after a
   phone call or a change of headphones. A new beacon or route always starts unmuted, even if you
   muted the previous one. Pressing next or previous quickly while following a route no longer
@@ -34,7 +53,14 @@ These changes are in the beta and will be in the next production release.
   This could also stop the next callout from being spoken.
 * **On Android, a callout is no longer lost** when the phone has just closed its speech engine to free
   memory and can restart it quickly.
+* **On Android, callouts no longer stop for minutes at a time** when the phone's speech engine fails
+  to start speaking.
+* On Android, a crash that could happen when headphones or another audio device disconnected has
+  been fixed.
 * On iPhone, opening *Settings* no longer crashes after you've changed some of the switches there.
+* ***Marker created* and *Route created* are spoken again** when you save a marker or a route.
+* **Searching for a street address lists the nearest match first**, when several towns have the same
+  address.
 * **Place names.** A place is called by its name in your language, then by its English name if
   your language is written in Latin letters, and otherwise by its local name. Computer-generated
   spellings in Latin letters are no longer used.
@@ -44,7 +70,9 @@ These changes are in the beta and will be in the next production release.
   phone with the latest one.
 * **Offline maps say what they cover**: a city and its surrounding area, a whole state or province,
   or a whole country. Some, such as Quebec and New York, have the same name as a city in them.
-* Corrections to many translations, from native speakers' reviews.
+* **Callouts and place names are clearer in most languages**, with many corrections to grammar and
+  wording. Most of these were made with AI and haven't been checked by a native speaker, so please
+  tell us about anything that sounds wrong through *Contact support*.
 
 ### Sharing offline maps
 
@@ -79,9 +107,8 @@ shared between Android and iPhone, but both people need this version of Soundsca
 
 ## Changes between 2.0.95 and 2.0.120
 
-2.0.120 is the current production release. Since the first production release, 2.0.95, we've fixed
-several problems that were reported, with callouts being more dependable and addresses more
-accurate:
+Since the first production release, 2.0.95, we've fixed several problems that were reported, with
+callouts being more dependable and addresses more accurate:
 
 * Walking callouts start sooner after you get off a bus or out of a car, and Soundscape is quicker
   to notice when your train has pulled out of a station.

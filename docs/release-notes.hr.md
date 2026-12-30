@@ -10,8 +10,7 @@ machine-translated: true
 
 # Bilješke o izdanju
 
-Soundscape 2.0 veliko je izdanje i sada je u otvorenoj beta verziji na Androidu.
-To znači da beta izdanju može pristupiti svatko, jednostavnim odlaskom u Trgovinu Play [ovdje](https://play.google.com/store/apps/details?id=org.scottishtecharmy.soundscape).
+Soundscape 2.0 veliko je izdanje i sada je u produkcijskoj verziji na Androidu.
 Glavna je promjena to što
 Soundscape sada ima nešto korisno za reći i kada putujete automobilom, autobusom ili vlakom, a ne samo
 kada hodate. Uz to je obavljeno mnogo manjih zahvata u načinu opisivanja mjesta, dodan je dvadeset i jedan
@@ -20,10 +19,27 @@ novi jezik i dug je popis ispravaka.
 Bilješke za starija izdanja nalaze se na stranici
 [Bilješke o izdanjima 1.x]({{ "/v1.0-release-notes.html" | relative_url }}).
 
-## Promjene od verzije 2.0.120
+## Promjene u verziji 2.0.134
 
-Ove su promjene u beta verziji i stići će sa sljedećom produkcijskom verzijom.
+Ovo su promjene od prethodne produkcijske verzije 2.0.120.
 
+* **Soundscape vas pri otvaranju upozorava ako lokacija ne radi** i govori zašto vam ne može reći
+  što je oko vas: primjerice, zato što nema dopuštenje za korištenje vaše lokacije ili zato što je
+  lokacija isključena na telefonu. Upozorenje čita vaš čitač zaslona, a ako ga ne koristite,
+  izgovara ga Soundscape. Na iPhoneu vas upozorava i ako će najave utihnuti kada zaključate telefon.
+* **Novi zaslon *Rješavanje problema* u glavnom izborniku** pokazuje ima li Soundscape potrebna
+  dopuštenja i postavke telefona; dodirnite stavku koja nije u redu kako biste je ispravili. Zaslon
+  pokazuje i koliko je vaša lokacija precizna, reproducira probnu poruku kako biste mogli provjeriti
+  zvuk i sadrži *Kontaktiraj podršku*. *Vrati postavke na zadano* sada je ovdje, a ne u
+  *Postavkama*.
+* **Dok hodate, Soundscape govori u kojem smjeru idete cestom ispred vas**, primjerice *Sprijeda
+  Moor Road, krećete se prema sjeveru*.
+* **Mjesta su točnije opisana.** Pub se više ne opisuje kao *Trgovina alkoholnim pićima*, a
+  punionica kao *Benzinska postaja*. Opisano je mnogo više vrsta mjesta, primjerice escape roomovi i
+  paketomati, a vrata, prijelazi preko ograde i rampe imaju jasnije nazive.
+* **Najavljuju se farme.** Na manjim cestama Soundscape vam govori o farmama koje imaju naziv dok
+  prolazite pokraj njih u vozilu. Farma bez naziva sada se zove *Farma*, i dok hodate i u *Oko mene*
+  i *Ispred mene*.
 * **Nova postavka *Način smjerova***, koja zamjenjuje *Način relativnih smjerova*. Zadana mogućnost
   *Strane svijeta* radi kao i dosad: *Oko mene*, *Ispred mene* i *Oznake u blizini* navode strane
   svijeta, a automatske obavijesti koriste lijevo, desno i ravno. Ako odaberete *Brojčanik sata*,
@@ -35,6 +51,7 @@ Ove su promjene u beta verziji i stići će sa sljedećom produkcijskom verzijom
   ispred vas ili kojom cestom putujete.
 * ***Moja lokacija* izgovara kućni broj ili obližnje mjesto iz smjera u kojem se nalazi**, a ne s
   mjesta na kojem stojite, pa čujete s koje je strane.
+* ***Moja lokacija* odgovara brže** kada je internetska veza spora, a telefon već zna adresu.
 * **Ispravci svjetionika.** Svjetionik koji je utihnuo ponovno se čuje kad isključite utišavanje,
   ili nakon telefonskog poziva ili promjene slušalica. Novi svjetionik ili ruta uvijek počinje bez
   utišavanja, čak i ako ste prethodni utišali. Brzo pritiskanje sljedećeg ili prethodnog na ruti
@@ -42,8 +59,16 @@ Ove su promjene u beta verziji i stići će sa sljedećom produkcijskom verzijom
   pomoćnika sada uklanja svjetionik i s početnog zaslona.
 * **Na Androidu se najave više ne prekidaju prije kraja** kada zauzet telefon sporo stvara govor.
   Zbog toga se ponekad nije izgovorila ni sljedeća najava.
+* **Na Androidu se najava više ne gubi** kada je telefon upravo zatvorio govorni mehanizam radi
+  oslobađanja memorije, a može ga brzo ponovno pokrenuti.
+* **Na Androidu najave više ne utihnu na nekoliko minuta** kada govorni mehanizam telefona ne počne
+  govoriti.
+* Na Androidu je ispravljeno rušenje do kojeg je moglo doći pri odspajanju slušalica ili drugog
+  audiouređaja.
 * Na iPhoneu se aplikacija više ne ruši pri otvaranju *Postavki* nakon što ste ondje promijenili
   neke prekidače.
+* ***Oznaka izrađena* i *Ruta izrađena* ponovno se izgovara** kada spremite oznaku ili rutu.
+* **Pri traženju adrese najbliži je rezultat prvi**, kada više mjesta ima istu adresu.
 * **Nazivi mjesta.** Mjesto se naziva svojim nazivom na vašem jeziku, zatim engleskim nazivom ako se
   vaš jezik piše latinicom, a inače lokalnim nazivom. Računalno stvoreni zapisi latinicom više se ne
   koriste.
@@ -54,7 +79,9 @@ Ove su promjene u beta verziji i stići će sa sljedećom produkcijskom verzijom
   usporediti s najnovijom.
 * **Izvanmrežne karte navode što obuhvaćaju**: grad i okolicu, cijelu saveznu državu ili pokrajinu
   ili cijelu zemlju. Neke, poput Quebeca i New Yorka, imaju isti naziv kao grad u njima.
-* Ispravci u mnogim prijevodima, na temelju pregleda izvornih govornika.
+* **Najave i nazivi mjesta jasniji su na većini jezika**, uz mnogo ispravaka gramatike i izričaja.
+  Većina je napravljena pomoću umjetne inteligencije i nije ih provjerio izvorni govornik, pa nam
+  putem *Kontaktiraj podršku* javite ako nešto zvuči pogrešno.
 
 ### Dijeljenje izvanmrežnih karata {#sharing-offline-maps}
 
@@ -84,8 +111,8 @@ dijeliti između Androida i iPhonea, ali obje osobe trebaju ovu ili noviju verzi
 
 ## Promjene između verzija 2.0.95 i 2.0.120
 
-Verzija 2.0.120 trenutačna je produkcijska verzija. Ispravili smo nekoliko problema prijavljenih od
-verzije 2.0.95, a najave su pouzdanije i adrese točnije:
+Ispravili smo nekoliko problema prijavljenih od verzije 2.0.95, a najave su pouzdanije i adrese
+točnije:
 
 * Najave tijekom hodanja počinju ranije nakon što izađete iz autobusa ili automobila, a Soundscape
   brže primijeti da je vaš vlak krenuo sa stanice.

@@ -10,8 +10,7 @@ machine-translated: true
 
 # Versionshinweise
 
-Soundscape 2.0 ist eine große Veröffentlichung und befindet sich nun auf Android in einer offenen Beta.
-Das bedeutet, dass alle die Beta-Version nutzen können, indem sie einfach [hier](https://play.google.com/store/apps/details?id=org.scottishtecharmy.soundscape) den Play Store aufrufen.
+Soundscape 2.0 ist eine große Veröffentlichung und ist nun auf Android als Produktionsversion verfügbar.
 Die wichtigste Neuerung ist, dass Soundscape nun auch dann etwas Nützliches zu sagen hat, wenn
 Sie mit dem Auto, dem Bus oder der Bahn unterwegs sind, und nicht mehr nur zu Fuß. Hinzu kommen viele
 kleinere Verbesserungen bei der Beschreibung von Orten, einundzwanzig neue Sprachen und eine lange Liste
@@ -20,10 +19,28 @@ von Fehlerbehebungen.
 Hinweise zu älteren Versionen finden Sie auf der Seite
 [Versionshinweise für 1.x]({{ "/v1.0-release-notes.html" | relative_url }}).
 
-## Änderungen seit 2.0.120
+## Änderungen in 2.0.134
 
-Diese Änderungen sind in der Beta enthalten und kommen mit der nächsten Produktionsversion.
+Dies sind die Änderungen seit der vorherigen Produktionsversion 2.0.120.
 
+* **Soundscape warnt Sie beim Öffnen, wenn der Standort nicht funktioniert**, und sagt, warum es
+  Ihnen nicht mitteilen kann, was um Sie herum ist: zum Beispiel, weil es Ihren Standort nicht
+  verwenden darf oder weil der Standort auf Ihrem Telefon ausgeschaltet ist. Die Warnung wird von
+  Ihrem Screenreader vorgelesen oder, wenn Sie keinen verwenden, von Soundscape gesprochen. Auf dem
+  iPhone warnt es Sie auch, wenn die Ansagen beim Sperren des Telefons aufhören würden.
+* **Ein neuer Bildschirm *Problembehandlung* im Hauptmenü** zeigt, ob Soundscape die nötigen
+  Berechtigungen und Telefoneinstellungen hat. Tippen Sie auf einen Punkt, der nicht stimmt, um ihn
+  zu beheben. Der Bildschirm zeigt außerdem, wie genau Ihr Standort ist, spielt eine Testnachricht
+  ab, mit der Sie den Ton prüfen können, und enthält *Support kontaktieren*. *Einstellungen auf
+  Standardwerte zurücksetzen* finden Sie jetzt hier statt in den *Einstellungen*.
+* **Beim Gehen sagt Soundscape, in welche Richtung Sie auf der Straße vor Ihnen unterwegs sind**,
+  zum Beispiel *Voraus Moor Road, in Richtung Norden*.
+* **Orte werden genauer beschrieben.** Ein Pub wird nicht mehr als *Spirituosenladen* bezeichnet und
+  eine Ladestation nicht mehr als *Tankstelle*. Viele weitere Arten von Orten werden beschrieben,
+  etwa Escape-Rooms und Paketautomaten, und Tore, Zauntritte und Schranken haben klarere Namen.
+* **Bauernhöfe werden angesagt.** Auf kleineren Straßen nennt Soundscape Bauernhöfe mit Namen, wenn
+  Sie in einem Fahrzeug daran vorbeifahren. Ein Bauernhof ohne Namen heißt jetzt *Bauernhof*, sowohl
+  beim Gehen als auch bei *Um mich herum* und *Vor mir*.
 * **Eine neue Einstellung *Modus für Richtungsangaben***, die den *Modus für relative
   Richtungsangaben* ersetzt. Die Standardeinstellung *Himmelsrichtungen* funktioniert wie bisher:
   *Um mich herum*, *Vor mir* und *Markierungen in der Nähe* nennen Himmelsrichtungen, und die
@@ -36,6 +53,8 @@ Diese Änderungen sind in der Beta enthalten und kommen mit der nächsten Produk
   Soundscape Ihnen sagt, welche Straße vor Ihnen liegt oder auf welcher Straße Sie unterwegs sind.
 * ***Mein Standort* sagt eine Hausnummer oder einen Ort in der Nähe aus dessen Richtung an**, statt
   von Ihrem Standpunkt aus, sodass Sie hören, auf welcher Seite er liegt.
+* ***Mein Standort* antwortet schneller**, wenn die Internetverbindung langsam ist und Ihr Telefon
+  die Adresse bereits kennt.
 * **Korrekturen am Beacon.** Ein verstummtes Beacon ist wieder zu hören, wenn Sie die Stummschaltung
   aufheben, sowie nach einem Telefonat oder einem Wechsel der Kopfhörer. Ein neues Beacon oder eine
   neue Route beginnt immer mit Ton, auch wenn Sie das vorherige Beacon stummgeschaltet hatten.
@@ -44,8 +63,18 @@ Diese Änderungen sind in der Beta enthalten und kommen mit der nächsten Produk
   Beacon jetzt auch vom Startbildschirm.
 * **Unter Android werden Hinweise nicht mehr abgeschnitten**, wenn ein ausgelastetes Telefon die
   Sprache nur langsam erzeugt. Dadurch konnte auch der nächste Hinweis ausfallen.
+* **Auf Android geht eine Ansage nicht mehr verloren**, wenn das Telefon seine Sprachausgabe gerade
+  beendet hat, um Speicher freizugeben, und sie schnell neu starten kann.
+* **Auf Android bleiben die Ansagen nicht mehr minutenlang aus**, wenn die Sprachausgabe des
+  Telefons nicht zu sprechen beginnt.
+* Auf Android wurde ein Absturz behoben, der auftreten konnte, wenn Kopfhörer oder ein anderes
+  Audiogerät getrennt wurden.
 * Auf dem iPhone stürzt das Öffnen der *Einstellungen* nicht mehr ab, nachdem Sie dort einige
   Schalter geändert haben.
+* ***Markierung erstellt* und *Route erstellt* werden wieder gesprochen**, wenn Sie eine Markierung
+  oder eine Route speichern.
+* **Bei der Suche nach einer Adresse steht der nächstgelegene Treffer an erster Stelle**, wenn es
+  dieselbe Adresse in mehreren Orten gibt.
 * **Ortsnamen.** Ein Ort wird mit seinem Namen in Ihrer Sprache genannt, danach mit seinem
   englischen Namen, wenn Ihre Sprache in lateinischen Buchstaben geschrieben wird, und sonst mit
   seinem örtlichen Namen. Computergenerierte Schreibweisen in lateinischen Buchstaben werden nicht
@@ -58,8 +87,10 @@ Diese Änderungen sind in der Beta enthalten und kommen mit der nächsten Produk
 * **Offline-Karten geben an, was sie abdecken**: eine Stadt und ihre Umgebung, ein ganzes Bundesland
   oder eine ganze Provinz oder ein ganzes Land. Manche, etwa Quebec und New York, heißen genauso wie
   eine Stadt, die darin liegt.
-* Korrekturen an vielen Übersetzungen, dank der Durchsicht durch Muttersprachlerinnen und
-  Muttersprachler.
+* **Ansagen und Ortsbezeichnungen sind in den meisten Sprachen verständlicher**, mit vielen
+  Korrekturen an Grammatik und Formulierung. Die meisten davon wurden mit KI erstellt und nicht von
+  Muttersprachlerinnen oder Muttersprachlern geprüft. Bitte melden Sie uns über *Support
+  kontaktieren* alles, was falsch klingt.
 
 ### Offline-Karten weitergeben {#sharing-offline-maps}
 
@@ -93,8 +124,8 @@ eine neuere Version von Soundscape.
 
 ## Änderungen zwischen 2.0.95 und 2.0.120
 
-2.0.120 ist die aktuelle Produktionsversion. Wir haben mehrere Probleme behoben, die seit 2.0.95
-gemeldet wurden. Die Ansagen sind zuverlässiger und die Adressen genauer:
+Wir haben mehrere Probleme behoben, die seit 2.0.95 gemeldet wurden. Die Ansagen sind zuverlässiger
+und die Adressen genauer:
 
 * Ansagen beim Gehen beginnen früher, nachdem Sie aus einem Bus oder Auto ausgestiegen sind, und
   Soundscape bemerkt schneller, dass Ihr Zug aus dem Bahnhof ausgefahren ist.

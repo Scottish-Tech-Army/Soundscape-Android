@@ -10,8 +10,7 @@ machine-translated: true
 
 # Notes de la versió
 
-Soundscape 2.0 és una versió important i ara es troba en beta oberta a Android.
-Això vol dir que qualsevol persona pot accedir a la versió beta simplement anant a la Play Store [aquí](https://play.google.com/store/apps/details?id=org.scottishtecharmy.soundscape).
+Soundscape 2.0 és una versió important i ara ja és en producció a Android.
 El canvi principal és
 que ara Soundscape té alguna cosa útil a dir quan viatgeu amb cotxe, autobús o tren, i no només quan
 aneu a peu. També hi ha molta feina de menor abast sobre com es descriuen els llocs, vint-i-una llengües
@@ -20,10 +19,29 @@ noves i una llarga llista de correccions.
 Les notes de versions anteriors són a la pàgina
 [Notes de la versió 1.x]({{ "/v1.0-release-notes.html" | relative_url }}).
 
-## Canvis des de la 2.0.120
+## Canvis a la 2.0.134
 
-Aquests canvis són a la beta i arribaran amb la propera versió de producció.
+Aquests són els canvis des de la versió de producció anterior, la 2.0.120.
 
+* **Soundscape t’adverteix quan l’obres si la ubicació no funciona**, i explica per què no et pot
+  dir què hi ha al teu voltant: per exemple, perquè no té permís per fer servir la teva ubicació o
+  perquè la ubicació està desactivada al telèfon. L’advertiment el llegeix el teu lector de pantalla
+  o, si no en fas servir cap, el diu Soundscape. A l’iPhone, també t’adverteix si els avisos
+  s’aturaran quan bloquis el telèfon.
+* **Una nova pantalla, *Resolució de problemes*, al menú principal** mostra si Soundscape té els
+  permisos i la configuració del telèfon que necessita; toca qualsevol element que no estigui bé per
+  corregir-lo. La pantalla també mostra la precisió de la teva ubicació, reprodueix un missatge de
+  prova per comprovar l’àudio i inclou *Contacta amb el suport*. *Restableix la configuració als
+  valors predeterminats* ara és aquí, en lloc de ser a *Configuració*.
+* **Quan camines, Soundscape diu en quina direcció vas pel carrer que tens al davant**, per exemple,
+  *Al davant, Moor Road, caminant cap al nord*.
+* **Els llocs es descriuen amb més precisió.** Un pub ja no es descriu com a *Botiga de begudes
+  alcohòliques*, ni un punt de càrrega com a *Estació de servei*. Es descriuen molts més tipus de
+  llocs, com ara sales d’escapada i taquilles de paquets, i les portes, els passos sobre tanques i
+  les barreres tenen noms més clars.
+* **S’anuncien les granges.** En carreteres petites, Soundscape t’informa de les granges que tenen
+  nom quan hi passes pel costat en un vehicle. Una granja sense nom ara es diu *Granja*, tant quan
+  camines com a *Al meu voltant* i *Davant meu*.
 * **Un nou paràmetre, *Mode de direccions***, que substitueix el *Mode de direccions relatives*. El
   valor per defecte, *Punts cardinals*, funciona com abans: *Al meu voltant*, *Davant meu* i
   *Marcadors propers* indiquen punts cardinals, i els avisos automàtics fan servir esquerra, dreta i
@@ -35,6 +53,8 @@ Aquests canvis són a la beta i arribaran amb la propera versió de producció.
   davant o per quin carrer us desplaceu.
 * ***La meva ubicació* diu un número de portal o un lloc proper des de la seva direcció**, en lloc
   de des d’on sou, perquè sentiu a quin costat queda.
+* ***La meva ubicació* respon abans** quan la connexió a Internet és lenta i el telèfon ja coneix
+  l’adreça.
 * **Correccions de la balisa.** Una balisa que s’havia quedat en silenci torna a sonar quan en
   reactiveu el so, o després d’una trucada o d’un canvi d’auriculars. Una balisa o una ruta nova
   sempre comença sense silenciar, encara que haguéssiu silenciat l’anterior. Prémer de pressa
@@ -42,8 +62,18 @@ Aquests canvis són a la beta i arribaran amb la propera versió de producció.
   des d’una drecera o un assistent de veu ara també treu la balisa de la pantalla d’inici.
 * **A Android, els avisos de veu ja no es tallen abans d’acabar** quan un telèfon ocupat triga a
   generar la veu. Això també podia impedir que es digués l’avís següent.
+* **A Android, un avís ja no es perd** quan el telèfon acaba de tancar el motor de veu per alliberar
+  memòria i el pot reiniciar ràpidament.
+* **A Android, els avisos ja no s’aturen durant minuts** quan el motor de veu del telèfon no comença
+  a parlar.
+* A Android, s’ha corregit un tancament inesperat que es podia produir en desconnectar-se els
+  auriculars o un altre dispositiu d’àudio.
 * A l’iPhone, obrir la *Configuració* ja no fa que l’aplicació es tanqui després d’haver-hi canviat
   alguns interruptors.
+* ***Marcador creat* i *Ruta creada* es tornen a dir en veu alta** quan deses un marcador o una
+  ruta.
+* **En cercar una adreça, el resultat més proper surt primer**, quan diverses poblacions tenen la
+  mateixa adreça.
 * **Noms de llocs.** Un lloc s'anomena pel seu nom en la teva llengua, després pel seu nom en anglès
   si la teva llengua s'escriu amb lletres llatines, i si no, pel seu nom local. Ja no es fan servir
   les grafies en lletres llatines generades automàticament.
@@ -55,7 +85,9 @@ Aquests canvis són a la beta i arribaran amb la propera versió de producció.
 * **Els mapes fora de línia indiquen què cobreixen**: una ciutat i la seva rodalia, tot un estat o
   una província, o tot un país. Alguns, com ara Quebec i Nova York, tenen el mateix nom que una
   ciutat que hi ha dins.
-* Correccions en moltes traduccions, gràcies a les revisions de parlants nadius.
+* **Els avisos i els noms de llocs són més clars en la majoria de llengües**, amb moltes correccions
+  de gramàtica i redacció. La majoria s’han fet amb IA i no les ha revisat cap parlant nadiu; si
+  alguna cosa sona malament, digues-nos-ho des de *Contacta amb el suport*.
 
 ### Compartir mapes fora de línia {#sharing-offline-maps}
 
@@ -88,8 +120,8 @@ Soundscape o una de posterior.
 
 ## Canvis entre la 2.0.95 i la 2.0.120
 
-La 2.0.120 és la versió de producció actual. Hem corregit diversos problemes que se'ns han comunicat
-des de la 2.0.95, i els avisos són més fiables i les adreces més precises:
+Hem corregit diversos problemes que se'ns han comunicat des de la 2.0.95, i els avisos són més
+fiables i les adreces més precises:
 
 * Els avisos mentre camineu comencen abans quan baixeu de l'autobús o del cotxe, i Soundscape
   detecta més ràpidament que el vostre tren ha sortit de l'estació.

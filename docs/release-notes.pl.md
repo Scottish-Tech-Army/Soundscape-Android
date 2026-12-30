@@ -10,8 +10,7 @@ machine-translated: true
 
 # Informacje o wersji
 
-Soundscape 2.0 to duże wydanie, teraz w otwartej wersji beta na Androidzie.
-Oznacza to, że każdy może uzyskać dostęp do wersji beta, po prostu przechodząc do Sklepu Play [tutaj](https://play.google.com/store/apps/details?id=org.scottishtecharmy.soundscape).
+Soundscape 2.0 to duże wydanie, dostępne teraz w wersji produkcyjnej na Androidzie.
 Najważniejsza zmiana polega na tym,
 że Soundscape ma teraz coś użytecznego do powiedzenia, gdy podróżujesz samochodem, autobusem lub
 pociągiem, a nie tylko wtedy, gdy idziesz pieszo. Doszło też wiele mniejszych prac nad tym, jak
@@ -20,10 +19,28 @@ opisywane są miejsca, dwadzieścia jeden nowych języków oraz długa lista pop
 Informacje o starszych wersjach znajdują się na stronie
 [Informacje o wersjach 1.x]({{ "/v1.0-release-notes.html" | relative_url }}).
 
-## Zmiany od wersji 2.0.120
+## Zmiany w wersji 2.0.134
 
-Te zmiany są w wersji beta i trafią do następnej wersji produkcyjnej.
+To zmiany od poprzedniej wersji produkcyjnej, 2.0.120.
 
+* **Soundscape ostrzega przy otwarciu, jeśli lokalizacja nie działa**, i mówi, dlaczego nie może
+  powiedzieć, co jest wokół ciebie: na przykład dlatego, że nie ma zgody na używanie twojej
+  lokalizacji albo że lokalizacja jest wyłączona w telefonie. Ostrzeżenie odczytuje czytnik ekranu,
+  a jeśli go nie używasz, wypowiada je Soundscape. Na iPhonie ostrzega też, jeśli komunikaty ucichną
+  po zablokowaniu telefonu.
+* **Nowy ekran *Rozwiązywanie problemów* w menu głównym** pokazuje, czy Soundscape ma potrzebne
+  uprawnienia i ustawienia telefonu; dotknij pozycji, która jest nieprawidłowa, aby ją naprawić.
+  Ekran pokazuje też dokładność twojej lokalizacji, odtwarza wiadomość testową, aby można było
+  sprawdzić dźwięk, i zawiera *Kontakt z pomocą techniczną*. *Przywróć ustawienia domyślne* znajduje
+  się teraz tutaj, a nie w *Ustawieniach*.
+* **Gdy idziesz pieszo, Soundscape mówi, w którą stronę idziesz drogą przed tobą**, na przykład
+  *Przed tobą Moor Road, idziesz na północ*.
+* **Miejsca są opisywane dokładniej.** Pub nie jest już opisywany jako *Sklep monopolowy*, a stacja
+  ładowania jako *Stacja paliw*. Opisywanych jest o wiele więcej rodzajów miejsc, takich jak escape
+  roomy i automaty paczkowe, a bramy, przełazy i szlabany mają jaśniejsze nazwy.
+* **Zapowiadane są gospodarstwa rolne.** Na mniejszych drogach Soundscape informuje o
+  gospodarstwach, które mają nazwę, gdy mijasz je w pojeździe. Gospodarstwo bez nazwy to teraz
+  *Gospodarstwo rolne*, zarówno podczas chodzenia, jak i w *Wokół mnie* i *Przede mną*.
 * **Nowe ustawienie *Tryb kierunków***, które zastępuje *Tryb kierunków względnych*. Domyślne
   *Strony świata* działa jak dotąd: *Wokół mnie*, *Przede mną* i *Bliskie znaczniki* podają strony
   świata, a automatyczne komunikaty używają kierunków w lewo, w prawo i na wprost. Wybranie *Tarcza
@@ -35,6 +52,8 @@ Te zmiany są w wersji beta i trafią do następnej wersji produkcyjnej.
   droga jest przed Tobą lub wzdłuż jakiej drogi jedziesz.
 * ***Moja lokalizacja* podaje numer domu lub pobliskie miejsce z kierunku, w którym się znajduje**,
   a nie z miejsca, w którym stoisz, więc słyszysz, po której stronie jest.
+* ***Moja lokalizacja* odpowiada szybciej**, gdy połączenie z internetem jest wolne, a telefon zna
+  już adres.
 * **Poprawki naprowadzania.** Naprowadzanie, które ucichło, wraca po wyłączeniu wyciszenia albo po
   rozmowie telefonicznej lub zmianie słuchawek. Nowe naprowadzanie lub trasa zawsze startuje bez
   wyciszenia, nawet jeśli poprzednie zostało wyciszone. Szybkie naciskanie przycisków następny lub
@@ -42,7 +61,17 @@ Te zmiany są w wersji beta i trafią do następnej wersji produkcyjnej.
   naprowadzanie* ze skrótu lub asystenta głosowego usuwa je teraz także z ekranu głównego.
 * **Na Androidzie powiadomienia nie są już ucinane**, gdy obciążony telefon wolno generuje mowę.
   Mogło to też sprawić, że kolejne powiadomienie nie zostało odczytane.
+* **Na Androidzie komunikat nie ginie już**, gdy telefon właśnie zamknął syntezator mowy, aby
+  zwolnić pamięć, i może go szybko uruchomić ponownie.
+* **Na Androidzie komunikaty nie milkną już na wiele minut**, gdy syntezator mowy telefonu nie
+  zaczyna mówić.
+* Na Androidzie naprawiono awarię, która mogła wystąpić po odłączeniu słuchawek lub innego
+  urządzenia audio.
 * Na iPhonie otwarcie *Ustawień* nie powoduje już awarii po zmianie niektórych przełączników.
+* ***Znacznik utworzony* i *Trasa utworzona* znów są wypowiadane**, gdy zapisujesz znacznik lub
+  trasę.
+* **Wyszukiwanie adresu pokazuje najbliższy wynik jako pierwszy**, gdy ten sam adres istnieje w
+  kilku miejscowościach.
 * **Nazwy miejsc.** Miejsce jest nazywane swoją nazwą w twoim języku, potem nazwą angielską, jeśli
   twój język zapisuje się alfabetem łacińskim, a w przeciwnym razie nazwą lokalną. Komputerowo
   generowane zapisy alfabetem łacińskim nie są już używane.
@@ -54,7 +83,9 @@ Te zmiany są w wersji beta i trafią do następnej wersji produkcyjnej.
 * **Mapy offline informują, co obejmują**: miasto i okolice, cały stan, prowincję lub województwo
   albo cały kraj. Niektóre, na przykład Quebec i Nowy Jork, nazywają się tak samo jak miasto, które
   się w nich znajduje.
-* Poprawki w wielu tłumaczeniach, dzięki recenzjom rodzimych użytkowników języka.
+* **Komunikaty i nazwy miejsc są jaśniejsze w większości języków**, dzięki wielu poprawkom gramatyki
+  i sformułowań. Większość z nich wprowadzono za pomocą AI i nie sprawdził ich rodzimy użytkownik
+  języka, więc jeśli coś brzmi źle, daj nam znać przez *Kontakt z pomocą techniczną*.
 
 ### Udostępnianie map offline {#sharing-offline-maps}
 
@@ -85,8 +116,8 @@ Soundscape.
 
 ## Zmiany między wersjami 2.0.95 a 2.0.120
 
-2.0.120 to obecna wersja produkcyjna. Naprawiliśmy kilka problemów zgłoszonych od wersji 2.0.95, a
-komunikaty są bardziej niezawodne, a adresy dokładniejsze:
+Naprawiliśmy kilka problemów zgłoszonych od wersji 2.0.95, a komunikaty są bardziej niezawodne, a
+adresy dokładniejsze:
 
 * Komunikaty podczas chodzenia zaczynają się wcześniej po wyjściu z autobusu lub samochodu, a
   Soundscape szybciej zauważa, że twój pociąg odjechał ze stacji.

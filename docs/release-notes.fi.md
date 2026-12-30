@@ -10,8 +10,7 @@ machine-translated: true
 
 # Julkaisutiedot
 
-Soundscape 2.0 on suuri julkaisu ja on nyt avoimessa beta-vaiheessa Androidilla.
-Tämä tarkoittaa, että kuka tahansa pääsee käyttämään beta-versiota yksinkertaisesti siirtymällä Play Kauppaan [tästä](https://play.google.com/store/apps/details?id=org.scottishtecharmy.soundscape).
+Soundscape 2.0 on suuri julkaisu ja on nyt tuotantoversiona Androidilla.
 Tärkein muutos on,
 että Soundscapella on nyt jotain hyödyllistä sanottavaa myös silloin, kun matkustat autolla, bussilla
 tai junalla, eikä enää vain kävellessäsi. Lisäksi paikkojen kuvaamiseen on tehty paljon pienempää
@@ -20,10 +19,27 @@ työtä, mukana on kaksikymmentäyksi uutta kieltä ja pitkä lista korjauksia.
 Vanhempien versioiden tiedot löytyvät sivulta
 [Julkaisutiedot 1.x-versioille]({{ "/v1.0-release-notes.html" | relative_url }}).
 
-## Muutokset version 2.0.120 jälkeen
+## Muutokset versiossa 2.0.134
 
-Nämä muutokset ovat beetaversiossa ja tulevat seuraavaan tuotantoversioon.
+Nämä ovat muutokset edellisen tuotantoversion 2.0.120 jälkeen.
 
+* **Soundscape varoittaa avattaessa, jos sijainti ei toimi**, ja kertoo, miksi se ei voi sanoa, mitä
+  ympärilläsi on: esimerkiksi siksi, ettei sillä ole lupaa käyttää sijaintiasi, tai siksi, että
+  sijainti on poistettu puhelimessa käytöstä. Varoituksen lukee ruudunlukuohjelmasi, tai Soundscape
+  puhuu sen, jos et käytä sellaista. iPhonessa se varoittaa myös, jos ilmoitukset loppuvat, kun
+  lukitset puhelimen.
+* **Uusi näyttö *Vianmääritys* päävalikossa** näyttää, onko Soundscapella tarvittavat luvat ja
+  puhelimen asetukset; napauta kohtaa, joka ei ole kunnossa, niin voit korjata sen. Näyttö kertoo
+  myös, kuinka tarkka sijaintisi on, toistaa testiviestin äänen tarkistamista varten ja sisältää
+  kohdan *Ota yhteyttä tukeen*. *Palauta oletusasetukset* on nyt täällä eikä *Asetuksissa*.
+* **Kun kävelet, Soundscape kertoo, mihin suuntaan kuljet edessä olevaa tietä**, esimerkiksi *Edessä
+  Moor Road, matkalla pohjoiseen*.
+* **Paikat kuvataan tarkemmin.** Pubin kuvauksena ei enää ole *Alkoholikauppa* eikä latauspisteen
+  kuvauksena *Huoltoasema*. Kuvattuja paikkatyyppejä on paljon enemmän, esimerkiksi pakohuoneet ja
+  pakettiautomaatit, ja porteilla, aidanylityspaikoilla ja puomeilla on selkeämmät nimet.
+* **Maatiloista kerrotaan.** Pienemmillä teillä Soundscape kertoo nimetyistä maatiloista, kun ohitat
+  ne ajoneuvossa. Nimetön maatila on nyt *Maatila*, sekä kävellessäsi että kohdissa *Lähiympäristö*
+  ja *Edessäpäin*.
 * **Uusi asetus, *Suuntien tila***, joka korvaa asetuksen *Suhteellisten suuntien tila*. Oletusarvo
   *Ilmansuunnat* toimii kuten ennenkin: *Lähiympäristö*, *Edessäpäin* ja *Lähiympäristön
   merkitsimet* kertovat ilmansuunnat, ja automaattiset ilmoitukset käyttävät sanoja vasemmalla,
@@ -35,6 +51,7 @@ Nämä muutokset ovat beetaversiossa ja tulevat seuraavaan tuotantoversioon.
   on edessäsi tai mitä tietä pitkin kuljet.
 * ***Oma sijaintini* kertoo talon numeron tai lähellä olevan paikan sen suunnasta**, eikä siitä,
   missä seisot, joten kuulet, kummalla puolella se on.
+* ***Oma sijaintini* vastaa nopeammin**, kun internetyhteys on hidas ja puhelin tietää osoitteen jo.
 * **Korjauksia majakkaan.** Hiljaiseksi jäänyt majakka palaa kuuluviin, kun poistat mykistyksen, tai
   puhelun tai kuulokkeiden vaihdon jälkeen. Uusi majakka tai reitti alkaa aina mykistämättömänä,
   vaikka olisit mykistänyt edellisen. Seuraava- tai edellinen-painikkeen nopea painelu reitillä ei
@@ -42,8 +59,18 @@ Nämä muutokset ovat beetaversiossa ja tulevat seuraavaan tuotantoversioon.
   nyt majakan myös aloitusnäytöltä.
 * **Androidissa ilmoitukset eivät enää katkea kesken**, kun kiireinen puhelin tuottaa puhetta
   hitaasti. Tämä saattoi myös estää seuraavan ilmoituksen lukemisen.
+* **Androidilla ilmoitus ei enää katoa**, kun puhelin on juuri sulkenut puhesyntetisaattorin
+  vapauttaakseen muistia ja pystyy käynnistämään sen nopeasti uudelleen.
+* **Androidilla ilmoitukset eivät enää lakkaa minuuteiksi**, kun puhelimen puhesyntetisaattori ei
+  ala puhua.
+* Androidilla on korjattu kaatuminen, joka saattoi tapahtua, kun kuulokkeiden tai muun äänilaitteen
+  yhteys katkesi.
 * iPhonessa *Asetusten* avaaminen ei enää kaada sovellusta sen jälkeen, kun olet muuttanut siellä
   joitakin kytkimiä.
+* ***Merkitsin luotu* ja *Reitti luotu* sanotaan taas ääneen**, kun tallennat merkitsimen tai
+  reitin.
+* **Osoitetta haettaessa lähin tulos näkyy ensimmäisenä**, kun sama osoite on usealla
+  paikkakunnalla.
 * **Paikannimet.** Paikasta käytetään sen nimeä kielelläsi, sitten sen englanninkielistä nimeä, jos
   kielesi kirjoitetaan latinalaisin kirjaimin, ja muuten sen paikallista nimeä. Tietokoneen
   tuottamia latinalaisin kirjaimin kirjoitettuja muotoja ei enää käytetä.
@@ -55,7 +82,10 @@ Nämä muutokset ovat beetaversiossa ja tulevat seuraavaan tuotantoversioon.
 * **Offline-kartat kertovat, mitä ne kattavat**: kaupungin ja sen ympäristön, koko osavaltion tai
   maakunnan tai koko maan. Joillakin, kuten Quebecilla ja New Yorkilla, on sama nimi kuin niissä
   sijaitsevalla kaupungilla.
-* Korjauksia moniin käännöksiin äidinkielisten puhujien tarkistusten ansiosta.
+* **Ilmoitukset ja paikkojen nimitykset ovat selkeämpiä useimmilla kielillä**, ja kielioppia ja
+  sanamuotoja on korjattu paljon. Useimmat korjaukset on tehty tekoälyllä, eikä äidinkielinen puhuja
+  ole tarkistanut niitä, joten kerro meille kohdasta *Ota yhteyttä tukeen*, jos jokin kuulostaa
+  väärältä.
 
 ### Offline-karttojen jakaminen {#sharing-offline-maps}
 
@@ -84,8 +114,8 @@ Androidin ja iPhonen välillä, mutta molemmat tarvitsevat tämän tai uudemman 
 
 ## Muutokset versioiden 2.0.95 ja 2.0.120 välillä
 
-2.0.120 on nykyinen tuotantoversio. Korjasimme useita version 2.0.95 jälkeen raportoituja ongelmia,
-ja ilmoitukset ovat luotettavampia ja osoitteet tarkempia:
+Korjasimme useita version 2.0.95 jälkeen raportoituja ongelmia, ja ilmoitukset ovat luotettavampia
+ja osoitteet tarkempia:
 
 * Kävelyn ilmoitukset alkavat aiemmin, kun nouset bussista tai autosta, ja Soundscape huomaa
   nopeammin, että junasi on lähtenyt asemalta.

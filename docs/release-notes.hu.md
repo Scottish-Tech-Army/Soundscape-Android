@@ -10,8 +10,7 @@ machine-translated: true
 
 # Kiadási megjegyzések
 
-A Soundscape 2.0 nagy kiadás, és Androidon mostantól nyílt bétaverzióban érhető el.
-Ez azt jelenti, hogy a bétaverzióhoz bárki hozzáférhet, egyszerűen a Play Áruházban, [itt](https://play.google.com/store/apps/details?id=org.scottishtecharmy.soundscape).
+A Soundscape 2.0 nagy kiadás, és Androidon mostantól éles verzióként érhető el.
 A legfontosabb változás, hogy
 a Soundscape mostantól akkor is tud valami hasznosat mondani, amikor autóval, busszal vagy vonattal
 utazik, nem csupán gyaloglás közben. Emellett sok kisebb munka történt azon, ahogyan a helyeket
@@ -20,10 +19,29 @@ leírja, huszonegy új nyelv került be, és hosszú a javítások listája.
 A korábbi verziók megjegyzései a
 [Kiadási megjegyzések az 1.x-hez]({{ "/v1.0-release-notes.html" | relative_url }}) oldalon találhatók.
 
-## Változások a 2.0.120 óta
+## Változások a 2.0.134-ben
 
-Ezek a változások a béta verzióban vannak, és a következő éles verzióval érkeznek.
+Ezek a változások az előző éles verzió, a 2.0.120 óta.
 
+* **A Soundscape megnyitáskor figyelmezteti, ha a helymeghatározás nem működik**, és megmondja,
+  miért nem tudja közölni, mi van Ön körül: például azért, mert nem használhatja az Ön tartózkodási
+  helyét, vagy mert a helymeghatározás ki van kapcsolva a telefonon. A figyelmeztetést a
+  képernyőolvasó olvassa fel, vagy ha nem használ ilyet, a Soundscape mondja ki. iPhone-on arra is
+  figyelmeztet, ha a bemondások a telefon zárolásakor elhallgatnak.
+* **Egy új képernyő, a *Hibaelhárítás* a főmenüben** megmutatja, hogy a Soundscape rendelkezik-e a
+  szükséges engedélyekkel és telefonbeállításokkal; koppintson arra az elemre, amelyik nincs
+  rendben, hogy kijavítsa. A képernyő azt is mutatja, mennyire pontos a helymeghatározás, lejátszik
+  egy tesztüzenetet a hang ellenőrzéséhez, és itt van a *Kapcsolatfelvétel az ügyfélszolgálattal*
+  is. A *Beállítások visszaállítása alapértelmezettre* mostantól itt található, nem a
+  *Beállításokban*.
+* **Gyaloglás közben a Soundscape megmondja, merre halad az Ön előtt lévő úton**, például *Ön előtt:
+  Moor Road, észak felé halad*.
+* **A helyek leírása pontosabb.** Egy kocsma leírása már nem *Szeszesital-bolt*, egy töltőállomásé
+  pedig nem *Benzinkút*. Sokkal többféle helynek van leírása, például a szabadulószobáknak és a
+  csomagautomatáknak, a kapuk, kerítésátjárók és sorompók neve pedig érthetőbb.
+* **A gazdaságokat is bemondja.** Kisebb utakon a Soundscape szól a névvel rendelkező gazdaságokról,
+  amikor járművel elhalad mellettük. A név nélküli gazdaság neve mostantól *Gazdaság*, gyaloglás
+  közben, valamint a *Körülöttem* és a *Előttem* funkcióban is.
 * **Új beállítás: *Irányok módja***, amely a *Relatív irányok módja* helyébe lép. Az alapértelmezett
   *Égtájak* a korábbiak szerint működik: a *Körülöttem*, az *Előttem* és a *Közeli jelölők*
   égtájakat mond, az automatikus bemondások pedig a balra, jobbra és egyenesen irányokat használják.
@@ -35,6 +53,8 @@ Ezek a változások a béta verzióban vannak, és a következő éles verzióva
   Soundscape megmondja, melyik út van Ön előtt, vagy melyik úton halad.
 * **A *Saját helyzetem* egy házszámot vagy közeli helyet abból az irányból mond be, ahol az van**,
   nem onnan, ahol Ön áll, így hallja, melyik oldalon van.
+* **A *Saját helyzetem* hamarabb válaszol**, ha az internetkapcsolat lassú, és a telefon már ismeri
+  a címet.
 * **Javítások az irányjelző hangnál.** Az elhallgatott irányjelző hang újra megszólal, amikor
   megszünteti a némítást, illetve egy telefonhívás vagy fejhallgatócsere után. Egy új irányjelző
   hang vagy útvonal mindig némítás nélkül indul, akkor is, ha az előzőt elnémította. A következő
@@ -43,8 +63,18 @@ Ezek a változások a béta verzióban vannak, és a következő éles verzióva
   kezdőképernyőről is eltávolítja azt.
 * **Androidon már nem szakadnak félbe a bemondások**, ha egy leterhelt telefon lassan állítja elő a
   beszédet. Emiatt a következő bemondás is elmaradhatott.
+* **Androidon már nem vész el egy bemondás**, ha a telefon épp bezárta a beszédmotort, hogy memóriát
+  szabadítson fel, és gyorsan újra tudja indítani.
+* **Androidon a bemondások már nem maradnak el percekre**, ha a telefon beszédmotorja nem kezd el
+  beszélni.
+* Androidon kijavítottunk egy összeomlást, amely a fejhallgató vagy más hangeszköz leválasztásakor
+  fordulhatott elő.
 * iPhone-on a *Beállítások* megnyitása már nem okoz összeomlást, miután ott módosított néhány
   kapcsolót.
+* **A *Jelölő létrehozva* és a *Útvonal létrehozva* üzenet újra elhangzik**, amikor jelölőt vagy
+  útvonalat ment.
+* **Cím keresésekor a legközelebbi találat áll az első helyen**, ha több településen is létezik
+  ugyanaz a cím.
 * **Helynevek.** A Soundscape egy helyet az Ön nyelvén használt nevén nevez meg, ezután az angol
   nevén, ha az Ön nyelvét latin betűkkel írják, egyébként pedig a helyi nevén. A számítógéppel
   előállított latin betűs átírásokat már nem használja.
@@ -56,7 +86,10 @@ Ezek a változások a béta verzióban vannak, és a következő éles verzióva
 * **Az offline térképek megadják, mit fednek le**: egy várost és környékét, egy teljes államot vagy
   tartományt, vagy egy teljes országot. Némelyiknek, például Quebecnek és New Yorknak, ugyanaz a
   neve, mint egy benne található városnak.
-* Javítások sok fordításban, anyanyelvi lektorok átnézése alapján.
+* **A bemondások és a helyek megnevezései a legtöbb nyelven érthetőbbek**, sok nyelvtani és
+  megfogalmazási javítással. A legtöbb javítás mesterséges intelligenciával készült, és anyanyelvi
+  beszélő nem ellenőrizte, ezért a *Kapcsolatfelvétel az ügyfélszolgálattal* menüpontban jelezze
+  nekünk, ha valami rosszul hangzik.
 
 ### Offline térképek megosztása {#sharing-offline-maps}
 
@@ -89,8 +122,8 @@ verziójára van szüksége.
 
 ## Változások a 2.0.95 és a 2.0.120 között
 
-A 2.0.120 a jelenlegi éles verzió. Kijavítottunk több, a 2.0.95 óta jelentett hibát, és a bemondások
-megbízhatóbbak, a címek pedig pontosabbak lettek:
+Kijavítottunk több, a 2.0.95 óta jelentett hibát, és a bemondások megbízhatóbbak, a címek pedig
+pontosabbak lettek:
 
 * A gyalogos bemondások hamarabb elindulnak, miután leszállt a buszról vagy kiszállt az autóból, és
   a Soundscape gyorsabban észreveszi, ha a vonata kigördült az állomásról.

@@ -10,8 +10,7 @@ machine-translated: true
 
 # Note de lansare
 
-Soundscape 2.0 este o versiune importantă și se află acum în beta deschisă pe Android.
-Aceasta înseamnă că oricine poate accesa versiunea beta pur și simplu mergând în Magazinul Play [aici](https://play.google.com/store/apps/details?id=org.scottishtecharmy.soundscape).
+Soundscape 2.0 este o versiune importantă și este acum în producție pe Android.
 Principala schimbare
 este că Soundscape are acum ceva util de spus și atunci când călătoriți cu mașina, autobuzul sau
 trenul, nu doar când mergeți pe jos. Există de asemenea multă muncă de mai mică amploare privind modul
@@ -20,10 +19,29 @@ trenul, nu doar când mergeți pe jos. Există de asemenea multă muncă de mai 
 Notele pentru versiunile mai vechi se află pe pagina
 [Note de lansare pentru 1.x]({{ "/v1.0-release-notes.html" | relative_url }}).
 
-## Modificări de la 2.0.120
+## Modificări în 2.0.134
 
-Aceste modificări sunt în versiunea beta și vor ajunge în următoarea versiune de producție.
+Acestea sunt modificările de la versiunea de producție anterioară, 2.0.120.
 
+* **Soundscape vă avertizează la deschidere dacă localizarea nu funcționează** și spune de ce nu vă
+  poate spune ce se află în jur: de exemplu, pentru că nu are permisiunea să vă folosească locația
+  sau pentru că localizarea este dezactivată pe telefon. Avertismentul este citit de cititorul de
+  ecran sau, dacă nu folosiți unul, este rostit de Soundscape. Pe iPhone, vă avertizează și dacă
+  anunțurile se vor opri când blocați telefonul.
+* **Un ecran nou, *Depanare*, în meniul principal** arată dacă Soundscape are permisiunile și
+  setările telefonului de care are nevoie; atingeți un element care nu este în regulă pentru a-l
+  corecta. Ecranul arată și cât de precisă este locația, redă un mesaj de test ca să verificați
+  sunetul și conține *Contactează asistența*. *Resetare setări la valorile implicite* se află acum
+  aici, nu în *Setări*.
+* **Când mergeți pe jos, Soundscape spune în ce direcție mergeți pe drumul din față**, de exemplu
+  *În față, Moor Road, te îndrepți spre nord*.
+* **Locurile sunt descrise mai precis.** Un pub nu mai este descris ca *Magazin de băuturi
+  alcoolice*, nici o stație de încărcare ca *Benzinărie*. Sunt descrise mult mai multe tipuri de
+  locuri, cum ar fi camerele de evadare și lockerele pentru colete, iar porțile, trecerile peste
+  garduri și barierele au nume mai clare.
+* **Fermele sunt anunțate.** Pe drumurile mai mici, Soundscape vă spune despre fermele cu nume când
+  treceți pe lângă ele într-un vehicul. O fermă fără nume se numește acum *Fermă*, atât când mergeți
+  pe jos, cât și în *În jurul meu* și *Înaintea mea*.
 * **O setare nouă, *Mod direcții***, care înlocuiește *Mod direcții relative*. Valoarea implicită,
   *Puncte cardinale*, funcționează ca înainte: *În jurul meu*, *Înaintea mea* și *Marcaje din
   apropiere* indică puncte cardinale, iar anunțurile automate folosesc stânga, dreapta și înainte.
@@ -35,6 +53,8 @@ Aceste modificări sunt în versiunea beta și vor ajunge în următoarea versiu
   drum aveți în față sau de-a lungul cărui drum călătoriți.
 * ***Locația mea* rostește un număr de casă sau un loc din apropiere din direcția în care se află**,
   nu din locul în care stați, ca să auziți de ce parte se află.
+* ***Locația mea* răspunde mai repede** când conexiunea la internet este lentă și telefonul știe
+  deja adresa.
 * **Remedieri pentru baliză.** O baliză care amuțise se aude din nou când reporniți sunetul, sau
   după un apel telefonic ori o schimbare a căștilor. O baliză sau un traseu nou pornește întotdeauna
   cu sunet, chiar dacă ați oprit sunetul celei anterioare. Apăsarea rapidă pe următorul sau
@@ -42,8 +62,17 @@ Aceste modificări sunt în versiunea beta și vor ajunge în următoarea versiu
   rapidă sau dintr-un asistent vocal elimină acum baliza și de pe ecranul principal.
 * **Pe Android, anunțurile nu mai sunt întrerupte înainte de final** când un telefon solicitat
   generează vorbirea cu întârziere. Acest lucru putea împiedica și rostirea anunțului următor.
+* **Pe Android, un anunț nu se mai pierde** când telefonul tocmai și-a închis motorul de vorbire
+  pentru a elibera memorie și îl poate reporni repede.
+* **Pe Android, anunțurile nu se mai opresc minute întregi** când motorul de vorbire al telefonului
+  nu începe să vorbească.
+* Pe Android, a fost remediată o blocare care putea apărea la deconectarea căștilor sau a altui
+  dispozitiv audio.
 * Pe iPhone, deschiderea *Setărilor* nu mai blochează aplicația după ce ați modificat acolo unele
   comutatoare.
+* ***Marcaj creat* și *Rută creată* sunt rostite din nou** când salvați un marcaj sau o rută.
+* **Căutarea unei adrese afișează primul rezultatul cel mai apropiat**, când mai multe localități au
+  aceeași adresă.
 * **Numele locurilor.** Un loc este numit după numele său în limba ta, apoi după numele în engleză
   dacă limba ta se scrie cu litere latine, iar altfel după numele local. Grafiile cu litere latine
   generate automat nu mai sunt folosite.
@@ -54,7 +83,9 @@ Aceste modificări sunt în versiunea beta și vor ajunge în următoarea versiu
 * **Hărțile offline indică ce acoperă**: un oraș și împrejurimile sale, un stat întreg sau o
   provincie întreagă, ori o țară întreagă. Unele, precum Quebec și New York, au același nume ca un
   oraș aflat în ele.
-* Corecturi în multe traduceri, pe baza verificărilor făcute de vorbitori nativi.
+* **Anunțurile și numele locurilor sunt mai clare în majoritatea limbilor**, cu multe corecturi de
+  gramatică și formulare. Cele mai multe au fost făcute cu IA și nu au fost verificate de un
+  vorbitor nativ, așa că spuneți-ne prin *Contactează asistența* dacă ceva sună greșit.
 
 ### Partajarea hărților offline {#sharing-offline-maps}
 
@@ -86,8 +117,8 @@ sau de una mai nouă.
 
 ## Modificări între 2.0.95 și 2.0.120
 
-2.0.120 este versiunea de producție actuală. Am remediat mai multe probleme raportate de la 2.0.95
-încoace, iar anunțurile sunt mai fiabile și adresele mai precise:
+Am remediat mai multe probleme raportate de la 2.0.95 încoace, iar anunțurile sunt mai fiabile și
+adresele mai precise:
 
 * Anunțurile la mersul pe jos încep mai devreme după ce coborâți din autobuz sau din mașină, iar
   Soundscape observă mai repede că trenul dumneavoastră a plecat din gară.

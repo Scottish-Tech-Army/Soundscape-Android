@@ -10,8 +10,7 @@ machine-translated: true
 
 # Maelezo ya toleo
 
-Soundscape 2.0 ni toleo kubwa na sasa liko katika hatua ya beta iliyo wazi kwenye Android.
-Hii inamaanisha kwamba mtu yeyote anaweza kupata toleo la beta kwa kwenda tu kwenye Play Store [hapa](https://play.google.com/store/apps/details?id=org.scottishtecharmy.soundscape).
+Soundscape 2.0 ni toleo kubwa na sasa ni toleo kuu kwenye Android.
 Badiliko kuu ni
 kwamba sasa Soundscape ina jambo la maana la kusema unaposafiri kwa gari, basi au treni, siyo tu
 unapotembea kwa miguu. Zaidi ya hayo, kuna kazi nyingi ndogo kuhusu jinsi maeneo yanavyoelezwa,
@@ -20,10 +19,29 @@ lugha mpya ishirini na moja, na orodha ndefu ya marekebisho.
 Maelezo ya matoleo ya zamani yako kwenye ukurasa wa
 [Maelezo ya toleo la 1.x]({{ "/v1.0-release-notes.html" | relative_url }}).
 
-## Mabadiliko tangu 2.0.120
+## Mabadiliko katika 2.0.134
 
-Mabadiliko haya yamo katika toleo la beta na yatakuja katika toleo kuu linalofuata.
+Haya ni mabadiliko tangu toleo kuu lililotangulia, 2.0.120.
 
+* **Soundscape hukuonya unapoifungua ikiwa mahali hapafanyi kazi**, na husema kwa nini haiwezi
+  kukuambia kilicho karibu nawe: kwa mfano, kwa sababu hairuhusiwi kutumia mahali ulipo, au kwa
+  sababu huduma ya mahali imezimwa kwenye simu yako. Onyo husomwa na kisoma skrini chako, au husemwa
+  na Soundscape ikiwa hutumii kisoma skrini. Kwenye iPhone, hukuonya pia ikiwa matangazo yatakoma
+  unapofunga simu yako.
+* **Skrini mpya ya *Utatuzi wa matatizo* katika menyu kuu** huonyesha kama Soundscape ina ruhusa na
+  mipangilio ya simu inayohitaji; gusa kipengee chenye tatizo ili kukirekebisha. Skrini hiyo pia
+  huonyesha usahihi wa mahali ulipo, hucheza ujumbe wa majaribio ili uweze kukagua sauti, na ina
+  *Wasiliana na Usaidizi*. *Rejesha mipangilio kwa chaguomsingi* sasa iko hapa badala ya kwenye
+  *Mipangilio*.
+* **Unapotembea, Soundscape husema unaelekea upande gani kwenye barabara iliyo mbele yako**, kwa
+  mfano *Mbele Moor Road, unatembea kuelekea kaskazini*.
+* **Mahali huelezwa kwa usahihi zaidi.** Baa haiitwi tena *Duka la Pombe*, wala kituo cha kuchaji
+  hakiitwi *Kituo cha Mafuta*. Aina nyingi zaidi za mahali huelezwa, kama vile vyumba vya michezo ya
+  kutoroka na makabati ya vifurushi, na malango, ngazi za kuvukia uzio na vizuizi vina majina yaliyo
+  wazi zaidi.
+* **Mashamba hutangazwa.** Kwenye barabara ndogo, Soundscape hukuambia kuhusu mashamba yenye majina
+  unapoyapita ukiwa kwenye gari. Shamba lisilo na jina sasa huitwa *Shamba*, unapotembea na pia
+  katika *Karibu Nami* na *Mbele Yangu*.
 * **Mpangilio mpya, *Hali ya maelekezo***, unaochukua nafasi ya *Hali ya maelekezo linganishi*.
   Chaguo-msingi, *Pande za dira*, linafanya kazi kama awali: *Karibu Nami*, *Mbele Yangu* na *Alama
   za Karibu* hutaja pande za dira, na matangazo ya kiotomatiki hutumia kushoto, kulia na mbele.
@@ -35,6 +53,8 @@ Mabadiliko haya yamo katika toleo la beta na yatakuja katika toleo kuu linalofua
   yako au unasafiri kwenye barabara gani.
 * ***Mahali Nilipo* hutaja namba ya nyumba au mahali pa karibu kutoka upande kilipo**, badala ya
   kutoka mahali uliposimama, ili usikie kiko upande gani.
+* ***Mahali Nilipo* hujibu haraka zaidi** wakati muunganisho wa intaneti ni wa polepole na simu yako
+  tayari inajua anwani.
 * **Marekebisho ya beacon.** Beacon iliyokuwa imenyamaza sasa inarudi unapoondoa unyamazishaji, au
   baada ya simu au kubadilisha vipokea sauti. Beacon au njia mpya huanza kila mara bila
   kunyamazishwa, hata kama ulinyamazisha ile iliyotangulia. Kubonyeza ifuatayo au iliyotangulia kwa
@@ -42,8 +62,17 @@ Mabadiliko haya yamo katika toleo la beta na yatakuja katika toleo kuu linalofua
   njia ya mkato au msaidizi wa sauti sasa huiondoa beacon pia kwenye skrini ya mwanzo.
 * **Kwenye Android, matangazo ya sauti hayakatizwi tena kabla ya kuisha** wakati simu yenye shughuli
   nyingi inapochelewa kutengeneza matamshi. Hili pia lingeweza kuzuia tangazo linalofuata lisisemwe.
+* **Kwenye Android, tangazo halipotei tena** wakati simu imetoka tu kufunga injini yake ya usemi ili
+  kuokoa kumbukumbu na inaweza kuiwasha tena haraka.
+* **Kwenye Android, matangazo hayakomi tena kwa dakika kadhaa** wakati injini ya usemi ya simu
+  inashindwa kuanza kusema.
+* Kwenye Android, hitilafu iliyoweza kufunga programu wakati vipokea sauti vya masikioni au kifaa
+  kingine cha sauti kilipotenganishwa imerekebishwa.
 * Kwenye iPhone, kufungua *Mipangilio* hakusababishi tena programu kuacha kufanya kazi baada ya
   kubadilisha baadhi ya swichi humo.
+* ***Alama imeundwa* na *Njia imeundwa* husemwa tena** unapohifadhi alama au njia.
+* **Utafutaji wa anwani huonyesha tokeo lililo karibu zaidi kwanza**, wakati miji kadhaa ina anwani
+  ileile.
 * **Majina ya mahali.** Mahali huitwa kwa jina lake katika lugha yako, kisha kwa jina lake la
   Kiingereza ikiwa lugha yako huandikwa kwa herufi za Kilatini, na vinginevyo kwa jina lake la
   kienyeji. Maendelezo ya herufi za Kilatini yanayotengenezwa na kompyuta hayatumiki tena.
@@ -55,7 +84,9 @@ Mabadiliko haya yamo katika toleo la beta na yatakuja katika toleo kuu linalofua
 * **Ramani za nje ya mtandao zinasema zinashughulikia eneo gani**: jiji na maeneo ya karibu, jimbo
   au mkoa mzima, au nchi nzima. Baadhi, kama vile Quebec na New York, zina jina sawa na jiji lililo
   ndani yake.
-* Marekebisho katika tafsiri nyingi, kutokana na ukaguzi wa wazungumzaji asilia.
+* **Matangazo na majina ya mahali ni wazi zaidi katika lugha nyingi**, kwa marekebisho mengi ya
+  sarufi na maneno. Mengi ya haya yamefanywa kwa AI na hayajakaguliwa na mzungumzaji asilia, kwa
+  hivyo tafadhali tuambie kupitia *Wasiliana na Usaidizi* ikiwa kitu chochote kinasikika vibaya.
 
 ### Kushiriki ramani za nje ya mtandao {#sharing-offline-maps}
 
@@ -89,8 +120,8 @@ Soundscape au jipya zaidi.
 
 ## Mabadiliko kati ya 2.0.95 na 2.0.120
 
-2.0.120 ndilo toleo kuu la sasa. Tumerekebisha matatizo kadhaa yaliyoripotiwa tangu 2.0.95, na
-matangazo sasa yanategemewa zaidi na anwani ni sahihi zaidi:
+Tumerekebisha matatizo kadhaa yaliyoripotiwa tangu 2.0.95, na matangazo sasa yanategemewa zaidi na
+anwani ni sahihi zaidi:
 
 * Matangazo ya kutembea kwa miguu huanza mapema zaidi baada ya kushuka kutoka kwenye basi au gari,
   na Soundscape hutambua haraka zaidi kwamba treni yako imeondoka kituoni.

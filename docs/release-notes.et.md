@@ -10,8 +10,7 @@ machine-translated: true
 
 # Väljalaskemärkmed
 
-Soundscape 2.0 on suur väljalase ja on nüüd Androidis avatud beetajärgus.
-See tähendab, et beetaversiooni saab igaüks lihtsalt Play poest [siit](https://play.google.com/store/apps/details?id=org.scottishtecharmy.soundscape).
+Soundscape 2.0 on suur väljalase ja on nüüd Androidis tootmisversioonina saadaval.
 Kõige olulisem muudatus on see, et
 nüüd on Soundscape'il midagi kasulikku öelda ka siis, kui sõidad autoga, bussiga või rongiga, mitte
 üksnes jalgsi liikudes. Lisaks on tehtud palju väiksemat tööd kohtade kirjeldamise osas, lisandunud on
@@ -20,10 +19,27 @@ kakskümmend üks uut keelt ja pikk paranduste loend.
 Vanemate versioonide märkmed on lehel
 [1.x väljalaskemärkmed]({{ "/v1.0-release-notes.html" | relative_url }}).
 
-## Muudatused alates 2.0.120
+## Muudatused versioonis 2.0.134
 
-Need muudatused on beetaversioonis ja jõuavad järgmisse tootmisversiooni.
+Need on muudatused alates eelmisest tootmisversioonist 2.0.120.
 
+* **Soundscape hoiatab avamisel, kui asukoht ei tööta**, ja ütleb, miks see ei saa sulle öelda, mis
+  su ümber on: näiteks seetõttu, et sellel pole luba sinu asukohta kasutada, või seetõttu, et
+  asukoht on telefonis välja lülitatud. Hoiatuse loeb ette ekraanilugeja või, kui sa seda ei kasuta,
+  ütleb selle Soundscape. iPhone'is hoiatab see ka siis, kui häälteated telefoni lukustamisel
+  lõpevad.
+* **Uus kuva *Tõrkeotsing* peamenüüs** näitab, kas Soundscape'il on vajalikud load ja telefoni
+  seadistused; puuduta punkti, mis pole korras, et see parandada. Kuva näitab ka, kui täpne on sinu
+  asukoht, esitab heli kontrollimiseks proovisõnumi ja sisaldab valikut *Võta ühendust toega*.
+  *Lähtesta seadistused vaikeväärtustele* on nüüd siin, mitte *Seadistustes*.
+* **Kõndides ütleb Soundscape, mis suunas sa ees oleval teel liigud**, näiteks *Otse ees Moor Road,
+  liigud põhja suunas*.
+* **Kohti kirjeldatakse täpsemalt.** Pubi ei nimetata enam *Alkoholipood* ega laadimisjaama
+  *Tankla*. Kirjeldatakse palju rohkem kohaliike, näiteks põgenemistube ja pakiautomaate, ning
+  väravatel, aiaületuskohtadel ja tõkkepuudel on selgemad nimed.
+* **Taludest teatatakse.** Väiksematel teedel ütleb Soundscape sulle nimega taludest, kui neist
+  sõidukiga möödud. Nimeta talu on nüüd *Talu*, nii kõndides kui ka valikutes *Minu ümber* ja *Minu
+  ees*.
 * **Uus seadistus *Suundade režiim***, mis asendab seadistuse *Suhteliste suundade režiim*.
   Vaikimisi valik *Ilmakaared* töötab nagu varem: *Minu ümber*, *Minu ees* ja *Lähedal asuvad
   markerid* annavad ilmakaared ning automaatsed teadaanded kasutavad vasakul, paremal ja otse. Kui
@@ -35,6 +51,8 @@ Need muudatused on beetaversioonis ja jõuavad järgmisse tootmisversiooni.
   millist teed te liigute.
 * ***Minu asukoht* ütleb majanumbri või läheduses oleva koha selle suunast**, mitte sealt, kus te
   seisate, nii et kuulete, kummal pool see asub.
+* ***Minu asukoht* vastab kiiremini**, kui internetiühendus on aeglane ja telefon juba teab
+  aadressi.
 * **Majaka parandused.** Vaikseks jäänud majakas kostab taas, kui vaigistuse tühistate, või pärast
   telefonikõnet või kõrvaklappide vahetust. Uus majakas või marsruut algab alati vaigistamata, isegi
   kui vaigistasite eelmise. Kiire vajutamine nupule järgmine või eelmine marsruudil ei jäta enam
@@ -42,8 +60,15 @@ Need muudatused on beetaversioonis ja jõuavad järgmisse tootmisversiooni.
   ka avakuvalt.
 * **Androidis ei katke häälteated enam poole pealt**, kui hõivatud telefon loob kõnet aeglaselt. See
   võis takistada ka järgmise häälteate esitamist.
+* **Androidis ei lähe häälteade enam kaduma**, kui telefon on mälu vabastamiseks kõnemootori äsja
+  sulgenud ja saab selle kiiresti uuesti käivitada.
+* **Androidis ei jää häälteated enam minutiteks vait**, kui telefoni kõnemootor ei hakka rääkima.
+* Androidis parandati krahh, mis võis tekkida kõrvaklappide või muu heliseadme ühenduse katkemisel.
 * iPhone'is ei jookse rakendus enam kokku, kui avate *Seadistused* pärast seda, kui olete seal mõnda
   lülitit muutnud.
+* ***Marker loodud* ja *Marsruut loodud* öeldakse jälle välja**, kui salvestad markeri või
+  marsruudi.
+* **Aadressi otsimisel on lähim tulemus esimene**, kui sama aadress on mitmes asulas.
 * **Kohanimed.** Kohta nimetatakse selle nimega sinu keeles, seejärel ingliskeelse nimega, kui sinu
   keelt kirjutatakse ladina tähtedega, ja muidu kohaliku nimega. Arvuti loodud ladinatähelisi
   kirjapilte enam ei kasutata.
@@ -55,7 +80,9 @@ Need muudatused on beetaversioonis ja jõuavad järgmisse tootmisversiooni.
 * **Võrguühenduseta kaardid ütlevad, mida need hõlmavad**: linna ja selle ümbrust, tervet osariiki
   või provintsi või tervet riiki. Mõnel, näiteks Québecil ja New Yorgil, on sama nimi kui selles
   asuval linnal.
-* Parandused paljudes tõlgetes emakeelsete kõnelejate ülevaatuste põhjal.
+* **Häälteated ja kohanimetused on enamikus keeltes selgemad** tänu paljudele grammatika- ja
+  sõnastusparandustele. Enamik neist on tehtud tehisintellektiga ja emakeelne kõneleja pole neid
+  kontrollinud, seega anna meile valiku *Võta ühendust toega* kaudu teada, kui miski kõlab valesti.
 
 ### Võrguühenduseta kaartide jagamine {#sharing-offline-maps}
 
@@ -86,8 +113,8 @@ ja iPhone'i vahel, kuid mõlemal inimesel peab olema see või uuem Soundscape'i 
 
 ## Muudatused versioonide 2.0.95 ja 2.0.120 vahel
 
-2.0.120 on praegune tootmisversioon. Parandasime mitu pärast versiooni 2.0.95 teatatud probleemi
-ning häälteated on usaldusväärsemad ja aadressid täpsemad:
+Parandasime mitu pärast versiooni 2.0.95 teatatud probleemi ning häälteated on usaldusväärsemad ja
+aadressid täpsemad:
 
 * Kõndimise häälteated algavad varem, kui oled bussist või autost väljunud, ja Soundscape märkab
   kiiremini, et sinu rong on jaamast lahkunud.
