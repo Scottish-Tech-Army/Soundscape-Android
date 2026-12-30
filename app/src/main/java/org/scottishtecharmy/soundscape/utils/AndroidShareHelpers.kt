@@ -19,6 +19,14 @@ fun goToAppSettings(context: Context) {
     context.startActivity(intent)
 }
 
+/** The app's own page of notification settings, unlike the other permissions', which Android keeps to itself. */
+fun goToNotificationSettings(context: Context) {
+    context.startActivity(
+        Intent(Settings.ACTION_APP_NOTIFICATION_SETTINGS)
+            .putExtra(Settings.EXTRA_APP_PACKAGE, context.packageName)
+    )
+}
+
 fun shareLocation(context: Context, message: String, locationDescription: LocationDescription) {
     val body = buildShareLocationText(
         desc = locationDescription,

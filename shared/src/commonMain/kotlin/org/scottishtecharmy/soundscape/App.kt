@@ -119,13 +119,18 @@ data class AppCallbacks(
     val onAudioTourInstructionAcknowledged: () -> Unit = {},
     /**
      * The permissions and phone settings Soundscape needs, as they are now, for the
-     * Troubleshooting screen, which calls this repeatedly while it is open.
+     * Troubleshooting screen and the warning about location. Called every second or two while the
+     * app is in front.
      */
     val getSystemChecks: () -> List<SystemCheck> = { emptyList() },
     /** The volume Soundscape plays at, 0-100. */
     val getMediaVolumePercent: () -> Int = { 100 },
-    /** Speaks a test message, or returns false if it can't be spoken. */
-    val onCheckAudio: (String) -> Boolean = { false },
+    /** The voice or speech engine that Soundscape speaks with, or null if it isn't known. */
+    val getVoiceName: () -> String? = { null },
+    /** Speaks a test message, or returns false if it can't be spoken. May take a few seconds. */
+    val onCheckAudio: suspend (String) -> Boolean = { false },
+    /** Speaks a warning that location isn't working, which on Android means without the service. */
+    val onSpeakWarning: (String) -> Unit = {},
     val onGetCurrentLocationDescription: () -> LocationDescription = {
         LocationDescription(
             "",
@@ -199,7 +204,6 @@ data class AppFlows(
     val audioTourRunning: StateFlow<Boolean>? = null,
     val audioTourInstruction: StateFlow<AudioTourInstruction?>? = null,
     val recordingEnabled: StateFlow<Boolean>? = null,
-    val permissionsRequired: StateFlow<Boolean>? = null,
     /**
      * Single-shot inbound intent (URL, file import, deep link) emitted by the
      * platform launch handler. SharedNavHost dispatches to navigation/callbacks

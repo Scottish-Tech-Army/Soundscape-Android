@@ -26,6 +26,7 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.key
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
@@ -38,6 +39,7 @@ import androidx.compose.ui.semantics.liveRegion
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
 import kotlinx.coroutines.delay
+import kotlinx.coroutines.launch
 import org.jetbrains.compose.resources.stringResource
 import org.scottishtecharmy.soundscape.platform.testTagsAsResourceId
 import org.scottishtecharmy.soundscape.resources.Res
@@ -52,11 +54,13 @@ import org.scottishtecharmy.soundscape.resources.settings_reset_dialog_title
 import org.scottishtecharmy.soundscape.resources.troubleshooting_audio_failed
 import org.scottishtecharmy.soundscape.resources.troubleshooting_audio_play
 import org.scottishtecharmy.soundscape.resources.troubleshooting_audio_test_message
+import org.scottishtecharmy.soundscape.resources.troubleshooting_audio_voice
 import org.scottishtecharmy.soundscape.resources.troubleshooting_audio_volume
 import org.scottishtecharmy.soundscape.resources.troubleshooting_audio_volume_zero
 import org.scottishtecharmy.soundscape.resources.troubleshooting_check_audio
 import org.scottishtecharmy.soundscape.resources.troubleshooting_permissions
 import org.scottishtecharmy.soundscape.resources.ui_continue
+import org.scottishtecharmy.soundscape.screens.StartsSpeechControl
 import org.scottishtecharmy.soundscape.screens.home.home.ContactSupportRecordingDialog
 import org.scottishtecharmy.soundscape.screens.home.home.GpsAccuracyText
 import org.scottishtecharmy.soundscape.screens.markers_routes.components.CustomAppBar
@@ -82,8 +86,10 @@ fun SharedTroubleshootingScreen(
     locationAccuracy: Float?,
     /** The volume Soundscape plays at, 0-100. */
     getMediaVolumePercent: () -> Int,
+    /** The voice or speech engine that Soundscape speaks with, or null if it isn't known. */
+    getVoiceName: () -> String?,
     /** Speaks the text, or returns false if it can't be spoken. */
-    onCheckAudio: (String) -> Boolean,
+    onCheckAudio: suspend (String) -> Boolean,
     recordingEnabled: Boolean,
     contactSupport: (includeRecording: Boolean) -> Unit,
     onResetSettings: (() -> Unit)?,
@@ -93,6 +99,8 @@ fun SharedTroubleshootingScreen(
     val currentGetVolume by rememberUpdatedState(getMediaVolumePercent)
     var checks by remember { mutableStateOf(getSystemChecks()) }
     var volume by remember { mutableStateOf(getMediaVolumePercent()) }
+    // Not watched: changing it means leaving this screen for the settings
+    val voiceName = remember { getVoiceName() }
     LaunchedEffect(Unit) {
         while (true) {
             delay(REFRESH_INTERVAL_MS)
@@ -154,13 +162,14 @@ fun SharedTroubleshootingScreen(
             // Not announced as it changes, unlike on its help page: it would talk over the rest
             // of the screen.
             GpsAccuracyText(
-                accuracyMetres = locationAccuracy,
+                // The last fix is kept when location is turned off, however old it gets
+                accuracyMetres = locationAccuracy.takeUnless { checks.any(::stopsFixes) },
                 announceChanges = false,
                 modifier = Modifier.testTag("troubleshootingGpsAccuracy"),
             )
 
             SectionHeading(stringResource(Res.string.troubleshooting_check_audio))
-            CheckAudio(volume, onCheckAudio)
+            CheckAudio(volume, voiceName, onCheckAudio)
 
             WideButton(
                 text = stringResource(Res.string.menu_contact_support),
@@ -252,7 +261,13 @@ private fun SystemCheckRow(check: SystemCheck) {
 }
 
 @Composable
-private fun CheckAudio(volumePercent: Int, onCheckAudio: (String) -> Boolean) {
+private fun CheckAudio(
+    volumePercent: Int,
+    voiceName: String?,
+    onCheckAudio: suspend (String) -> Boolean,
+) {
+    val scope = rememberCoroutineScope()
+    var checking by remember { mutableStateOf(false) }
     var failed by remember { mutableStateOf(false) }
     val testMessage = stringResource(Res.string.troubleshooting_audio_test_message)
     Text(
@@ -265,11 +280,38 @@ private fun CheckAudio(volumePercent: Int, onCheckAudio: (String) -> Boolean) {
         color = MaterialTheme.colorScheme.onSurface,
         modifier = Modifier.testTag("troubleshootingVolume"),
     )
-    WideButton(
-        text = stringResource(Res.string.troubleshooting_audio_play),
-        onClick = { failed = !onCheckAudio(testMessage) },
-        modifier = Modifier.testTag("troubleshootingCheckAudio"),
-    )
+    if (voiceName != null) {
+        Text(
+            text = stringResource(Res.string.troubleshooting_audio_voice, voiceName),
+            style = MaterialTheme.typography.bodyLarge,
+            color = MaterialTheme.colorScheme.onSurface,
+            modifier = Modifier.testTag("troubleshootingVoice"),
+        )
+    }
+    val label = stringResource(Res.string.troubleshooting_audio_play)
+    val play: () -> Unit = {
+        if (!checking) {
+            checking = true
+            failed = false
+            scope.launch {
+                failed = !onCheckAudio(testMessage)
+                checking = false
+            }
+        }
+    }
+    StartsSpeechControl(
+        label = label,
+        hint = "", // The usual "Double tap to activate"
+        identifier = "troubleshootingCheckAudio",
+        onActivate = play,
+        modifier = Modifier.fillMaxWidth(),
+    ) { controlModifier ->
+        WideButton(
+            text = label,
+            onClick = play,
+            modifier = controlModifier.testTag("troubleshootingCheckAudio"),
+        )
+    }
     if (failed) {
         Text(
             text = stringResource(Res.string.troubleshooting_audio_failed),

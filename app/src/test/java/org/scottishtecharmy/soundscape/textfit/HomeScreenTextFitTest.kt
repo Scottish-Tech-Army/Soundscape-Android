@@ -36,6 +36,9 @@ import org.scottishtecharmy.soundscape.screens.home.home.RouteFunctions
 import org.scottishtecharmy.soundscape.screens.home.home.SearchFunctions
 import org.scottishtecharmy.soundscape.screens.home.home.SharedHomeScreen
 import org.scottishtecharmy.soundscape.screens.home.home.StreetPreviewFunctions
+import org.scottishtecharmy.soundscape.screens.home.troubleshooting.SystemCheck
+import org.scottishtecharmy.soundscape.screens.home.troubleshooting.SystemCheckKind
+import org.scottishtecharmy.soundscape.screens.home.troubleshooting.SystemCheckStatus
 import org.scottishtecharmy.soundscape.ui.theme.SoundscapeTheme
 import java.io.File
 import java.util.Locale
@@ -61,7 +64,7 @@ class HomeScreenTextFitTest(private val qualifier: String, private val fontScale
 
     @Test
     fun homeScreenTextFits() {
-        showHome(location = LngLatAlt(-4.2518, 55.8642), permissionsRequired = false)
+        showHome(location = LngLatAlt(-4.2518, 55.8642), locationProblem = null)
         report("Home", findTextProblems(composeRule.onRoot(useUnmergedTree = true).fetchSemanticsNode()))
     }
 
@@ -69,7 +72,7 @@ class HomeScreenTextFitTest(private val qualifier: String, private val fontScale
     @Test
     fun locationWarningTextFits() {
         RuntimeEnvironment.setQualifiers("+w320dp")
-        showHome(location = null, permissionsRequired = true)
+        showHome(location = null, locationProblem = SystemCheck(SystemCheckKind.LOCATION, SystemCheckStatus.NOT_ALLOWED) {})
         val problems = findTextProblems(composeRule.onRoot(useUnmergedTree = true).fetchSemanticsNode())
         val brokenWord = if (fontScale == 1f) {
             val button = composeRule.onNodeWithTag("homeTroubleshooting").fetchSemanticsNode()
@@ -82,7 +85,7 @@ class HomeScreenTextFitTest(private val qualifier: String, private val fontScale
         report("HomeLocationWarning", problems + brokenWord)
     }
 
-    private fun showHome(location: LngLatAlt?, permissionsRequired: Boolean) {
+    private fun showHome(location: LngLatAlt?, locationProblem: SystemCheck?) {
         RuntimeEnvironment.setQualifiers("+$qualifier")
         RuntimeEnvironment.setFontScale(fontScale)
         // Strings fetched outside composition (distances, directions) use the default locale.
@@ -111,7 +114,7 @@ class HomeScreenTextFitTest(private val qualifier: String, private val fontScale
                     toggleTutorial = {},
                     tutorialRunning = false,
                     recordingEnabled = false,
-                    permissionsRequired = permissionsRequired,
+                    locationProblem = locationProblem,
                     onSleep = {},
                 )
             }

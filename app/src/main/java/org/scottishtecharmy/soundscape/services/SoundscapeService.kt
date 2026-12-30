@@ -1207,6 +1207,16 @@ class SoundscapeService : MediaSessionService(), GeoEngineListener, MediaControl
             audioEngine.createTextToSpeech(text, AudioType.STANDARD)
     }
 
+    /**
+     * Speaks [text] to show that the audio works, or returns false if it can't: during a phone call,
+     * or without a working speech engine. Blocks for up to two seconds while the engine starts.
+     */
+    fun speakTestMessage(text: String): Boolean {
+        if (!requestAudioFocus()) return false
+        audioEngine.clearTextToSpeechQueue()
+        return audioEngine.createTextToSpeech(text, AudioType.STANDARD) != 0L
+    }
+
     override fun updateAudioEngineGeometry(
         userGeometry: UserGeometry
     ) {

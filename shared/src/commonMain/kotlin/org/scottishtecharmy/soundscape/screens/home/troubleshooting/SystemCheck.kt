@@ -54,6 +54,11 @@ data class SystemCheck(
     val fix: () -> Unit,
 )
 
+/** Whether [check] means that the phone isn't giving Soundscape any locations at all. */
+fun stopsFixes(check: SystemCheck): Boolean =
+    (check.kind == SystemCheckKind.LOCATION || check.kind == SystemCheckKind.LOCATION_SERVICES) &&
+        (check.status == SystemCheckStatus.NOT_ALLOWED || check.status == SystemCheckStatus.NOT_ASKED)
+
 /** What the row says under its title: OK, or what is wrong and what to do about it. */
 fun systemCheckDetail(kind: SystemCheckKind, status: SystemCheckStatus): StringResource =
     when (status) {

@@ -41,6 +41,10 @@ import org.scottishtecharmy.soundscape.screens.onboarding.language.getLanguageMi
 import org.scottishtecharmy.soundscape.utils.androidSystemChecks
 import org.scottishtecharmy.soundscape.viewmodels.SettingsViewModel
 import kotlin.system.exitProcess
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
+import org.scottishtecharmy.soundscape.audio.speakWarning
+import org.scottishtecharmy.soundscape.audio.speechEngineName
 
 private val navigatorLogger = AppLog.tag("NavigationRoot")
 private val homeScreenLogger = AppLog.tag("Home")
@@ -62,7 +66,6 @@ fun HomeScreen(
     audioTour: AudioTour,
     rateSoundscape: () -> Unit,
     contactSupport: (includeRecording: Boolean) -> Unit,
-    permissionsRequired: Boolean,
 ) {
     val context = LocalContext.current
     val activity = LocalActivity.current as MainActivity
@@ -109,10 +112,6 @@ fun HomeScreen(
         }
     }
 
-    // One flow for the screen's lifetime, updated in place: keying it on the value would rebuild
-    // AppFlows whenever the permission changed.
-    val permissionsRequiredFlow = remember { MutableStateFlow(permissionsRequired) }
-    LaunchedEffect(permissionsRequired) { permissionsRequiredFlow.value = permissionsRequired }
     val locationFlow: StateFlow<org.scottishtecharmy.soundscape.locationprovider.SoundscapeLocation?> =
         remember(viewModel) {
             viewModel.state
@@ -138,7 +137,6 @@ fun HomeScreen(
         audioTour,
         audioTourRunningFlow,
         recordingEnabledFlow,
-        permissionsRequiredFlow,
         intentBus,
         offlineMaps,
         locationFlow
@@ -149,7 +147,6 @@ fun HomeScreen(
             audioTourRunning = audioTourRunningFlow.asStateFlow(),
             audioTourInstruction = audioTour.currentInstruction,
             recordingEnabled = recordingEnabledFlow.asStateFlow(),
-            permissionsRequired = permissionsRequiredFlow.asStateFlow(),
             pendingIntent = intentBus.pendingIntent,
             onPendingIntentHandled = { intentBus.handled() },
             offlineMapsNearbyExtractsState = offlineMaps.nearbyExtractsState,
@@ -210,18 +207,16 @@ fun HomeScreen(
             onContactSupport = contactSupport,
             onToggleAudioTour = { audioTour.toggleState() },
             onAudioTourInstructionAcknowledged = { audioTour.onInstructionAcknowledged() },
-            getSystemChecks = { androidSystemChecks(context) },
+            getSystemChecks = { androidSystemChecks(context, activity::requestLocationOrOpenSettings) },
             getMediaVolumePercent = { mediaVolumePercent(context) },
             onCheckAudio = { text ->
-                // Stopped without location permission, and refused the audio during a phone call
-                val service = serviceConnection.soundscapeService
-                if (service?.running == true && service.requestAudioFocus()) {
-                    service.speak2dText(text, clearQueue = true)
-                    true
-                } else {
-                    false
-                }
+                // Stopped without location permission
+                val service = serviceConnection.soundscapeService?.takeIf { it.running }
+                // Waits a while for the speech engine if it isn't ready
+                withContext(Dispatchers.IO) { service?.speakTestMessage(text) == true }
             },
+            getVoiceName = { speechEngineName(context) },
+            onSpeakWarning = { text -> speakWarning(context, text) },
             onGetCurrentLocationDescription = {
                 val location = viewModel.state.value.location
                 if (location != null) {

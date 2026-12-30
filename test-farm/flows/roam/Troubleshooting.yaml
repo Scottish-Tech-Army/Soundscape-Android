@@ -1,0 +1,101 @@
+appId: org.scottishtecharmy.soundscape
+# Roaming flow: opens Troubleshooting from the menu and checks what it reports. The
+# farm gives the app its permissions and a fix a second, so there must be no location
+# warning, a GPS accuracy, and speech that works. Changes nothing: Reset settings and
+# Contact support, at the bottom of the screen, are only scrolled to.
+#
+# Uses testTags only, so it doesn't depend on the language. The farm keeps the media
+# volume at zero, so the volume line says that nothing can be heard; the message is
+# still spoken, and LogWatcher records it if the speech engine stalls.
+---
+- runFlow: ../LaunchHome.yaml
+
+# The warnings about location: the dialog as the app opens, and what it leaves on Home.
+# The dialog waits a moment before it shows.
+- runFlow:
+    file: ../../../maestro/Wait.yaml
+    env:
+      timeout: 4000
+- assertNotVisible:
+    id: locationWarningText
+- assertNotVisible:
+    id: homeTroubleshooting
+
+# The bottom of the drawer, where Troubleshooting is, is off a small screen. Releases
+# before the screen was added have no such item, and skip the rest: a phone starts one
+# release behind.
+- tapOn:
+    id: topBarMenu
+- scrollUntilVisible:
+    element:
+      id: menuAboutSoundscape
+    direction: DOWN
+- evalScript: ${output.hasTroubleshooting = false}
+- runFlow:
+    when:
+      visible:
+        id: menuTroubleshooting
+    commands:
+      - evalScript: ${output.hasTroubleshooting = true}
+- runFlow:
+    when:
+      true: ${!output.hasTroubleshooting}
+    commands:
+      - back
+- runFlow:
+    when:
+      true: ${output.hasTroubleshooting}
+    commands:
+      - tapOn:
+          id: menuTroubleshooting
+      - extendedWaitUntil:
+          visible:
+            id: troubleshootingCheckLOCATION
+          timeout: 20000
+      - assertVisible:
+          id: troubleshootingCheckLOCATION_SERVICES
+
+      # A figure, rather than the text shown when there is no fix.
+      - scrollUntilVisible:
+          element:
+            id: troubleshootingGpsAccuracy
+          direction: DOWN
+      - extendedWaitUntil:
+          visible:
+            id: troubleshootingGpsAccuracy
+            text: ".*[0-9].*"
+          timeout: 20000
+
+      - scrollUntilVisible:
+          element:
+            id: troubleshootingVoice
+          direction: DOWN
+      - assertVisible:
+          id: troubleshootingVolume
+      - runFlow:
+          file: ../../../maestro/SwipeAndTap.yaml
+          env:
+            id: troubleshootingCheckAudio
+      # Long enough for the message to be spoken, or for the app to give up on it.
+      - runFlow:
+          file: ../../../maestro/Wait.yaml
+          env:
+            timeout: 8000
+      # The failure message goes between the button and Contact support, so it would be
+      # on screen once Contact support is.
+      - scrollUntilVisible:
+          element:
+            id: troubleshootingContactSupport
+          direction: DOWN
+      - assertNotVisible:
+          id: troubleshootingAudioFailed
+
+      - back
+      # Some screens come back to the open menu drawer rather than Home.
+      - tapOn:
+          id: menuDrawerBack
+          optional: true
+- runFlow:
+    file: ../../../maestro/WaitForScreen.yaml
+    env:
+      screen: Home

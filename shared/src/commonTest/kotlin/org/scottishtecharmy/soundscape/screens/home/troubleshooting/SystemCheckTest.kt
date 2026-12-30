@@ -12,6 +12,10 @@ import kotlin.test.assertEquals
 import kotlin.test.assertFalse
 import kotlin.test.assertNull
 import kotlin.test.assertTrue
+import org.scottishtecharmy.soundscape.resources.location_warning_approximate
+import org.scottishtecharmy.soundscape.resources.location_warning_not_allowed
+import org.scottishtecharmy.soundscape.resources.location_warning_not_always
+import org.scottishtecharmy.soundscape.resources.location_warning_services_off
 
 class SystemCheckTest {
 
@@ -74,5 +78,25 @@ class SystemCheckTest {
             SystemCheckKind.BATTERY to Res.string.troubleshooting_battery_problem,
         )
         assertEquals(expected, SystemCheckKind.entries.associateWith { systemCheckDetail(it, status) })
+    }
+
+    @Test
+    fun onlyLocationIsWorthInterruptingTheUserFor() {
+        fun problem(kind: SystemCheckKind, status: SystemCheckStatus) =
+            locationProblem(listOf(SystemCheck(kind, status) {}))?.let(::locationWarningText)
+
+        val location = SystemCheckKind.LOCATION
+        assertEquals(Res.string.location_warning_not_allowed, problem(location, SystemCheckStatus.NOT_ALLOWED))
+        assertEquals(Res.string.location_warning_approximate, problem(location, SystemCheckStatus.APPROXIMATE_ONLY))
+        assertEquals(Res.string.location_warning_not_always, problem(location, SystemCheckStatus.NOT_ALWAYS))
+        assertEquals(
+            Res.string.location_warning_services_off,
+            problem(SystemCheckKind.LOCATION_SERVICES, SystemCheckStatus.NOT_ALLOWED),
+        )
+        // iOS is about to ask, and can't tell provisional Always from the real thing
+        assertNull(problem(location, SystemCheckStatus.NOT_ASKED))
+        assertNull(problem(location, SystemCheckStatus.ALWAYS_MAYBE_PROVISIONAL))
+        assertNull(problem(SystemCheckKind.BATTERY, SystemCheckStatus.NOT_ALLOWED))
+        assertNull(problem(SystemCheckKind.NOTIFICATIONS, SystemCheckStatus.NOT_ALLOWED))
     }
 }
