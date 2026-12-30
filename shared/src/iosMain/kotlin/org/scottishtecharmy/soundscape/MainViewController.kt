@@ -41,6 +41,9 @@ import org.scottishtecharmy.soundscape.screens.home.settings.SettingDetails
 import org.scottishtecharmy.soundscape.screens.markers_routes.screens.addandeditroutescreen.AddAndEditRouteViewModel
 import org.scottishtecharmy.soundscape.screens.markers_routes.screens.markersscreen.MarkersViewModel
 import org.scottishtecharmy.soundscape.screens.markers_routes.screens.routesscreen.RoutesViewModel
+import platform.CoreLocation.CLLocationManager
+import platform.Foundation.NSNotificationCenter
+import platform.UIKit.UIApplicationDidBecomeActiveNotification
 import platform.CoreGraphics.CGRectMake
 import platform.Foundation.NSURL
 import platform.StoreKit.SKStoreReviewController
@@ -109,10 +112,26 @@ fun MainViewController() = ComposeUIViewController {
         onDispose { prefs.removeListener(listener) }
     }
 
-    // Stub flows for features iOS doesn't yet have its own state for. A live signal here
-    // would duplicate iOS's own native "Change to Always Allow?" reaffirmation - deliberately
-    // left to iOS rather than adding an in-app nudge on top of a choice the user already made.
-    val permissionsRequired = remember { MutableStateFlow(false) }
+    // The home screen's warning about location, which leads to the Troubleshooting screen. Shown
+    // for denied and for While Using, both of which leave a locked phone silent, but not for
+    // provisional Always, which can't be told from the real thing: iOS's own "Change to Always
+    // Allow?" deals with that. Every prompt and every trip to Settings ends with the app becoming
+    // active again, so that is when to look.
+    val permissionsRequired = remember {
+        MutableStateFlow(service.iosLocationProvider.isPermissionDenied())
+    }
+    DisposableEffect(service) {
+        val center = NSNotificationCenter.defaultCenter
+        val observer = center.addObserverForName(
+            UIApplicationDidBecomeActiveNotification,
+            `object` = null,
+            queue = null,
+        ) { _ ->
+            permissionsRequired.value = service.iosLocationProvider.isPermissionDenied()
+        }
+        onDispose { center.removeObserver(observer) }
+    }
+    val checksLocationManager = remember { CLLocationManager() }
 
     // TTS voice picker contents for the Audio section of the iOS settings
     // screen. Voices are enumerated once per launch — adding/removing voices
@@ -299,9 +318,11 @@ fun MainViewController() = ComposeUIViewController {
                 },
                 onToggleAudioTour = { audioTour.toggleState() },
                 onAudioTourInstructionAcknowledged = { audioTour.onInstructionAcknowledged() },
-                onGoToAppSettings = {
-                    val url = NSURL.URLWithString("app-settings:")
-                    if (url != null) openExternalUrl(url)
+                getSystemChecks = { iosSystemChecks(checksLocationManager) },
+                getMediaVolumePercent = { mediaVolumePercent() },
+                onCheckAudio = { text ->
+                    service.speak2dText(text, clearQueue = true)
+                    true
                 },
                 onGetCurrentLocationDescription = {
                     val location = homeViewModel.state.value.location

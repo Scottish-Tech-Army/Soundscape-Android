@@ -88,7 +88,6 @@ class HomeBeaconCardTest {
                     org.scottishtecharmy.soundscape.geoengine.StreetPreviewState(),
                 streetPreviewFunctions = StreetPreviewFunctions(),
                 routeFunctions = routeFunctions,
-                goToAppSettings = {},
                 map = rememberFullScreenableMap(
                     mapCenter = null,
                     userLocation = null,

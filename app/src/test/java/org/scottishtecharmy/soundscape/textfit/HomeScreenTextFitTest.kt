@@ -13,6 +13,7 @@ import androidx.compose.ui.semantics.SemanticsNode
 import androidx.compose.ui.semantics.SemanticsProperties
 import androidx.compose.ui.semantics.getOrNull
 import androidx.compose.ui.test.junit4.v2.createComposeRule
+import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.onRoot
 import androidx.compose.ui.text.TextLayoutResult
 import org.junit.Rule
@@ -60,6 +61,28 @@ class HomeScreenTextFitTest(private val qualifier: String, private val fontScale
 
     @Test
     fun homeScreenTextFits() {
+        showHome(location = LngLatAlt(-4.2518, 55.8642), permissionsRequired = false)
+        report("Home", findTextProblems(composeRule.onRoot(useUnmergedTree = true).fetchSemanticsNode()))
+    }
+
+    /** On a narrower screen than the other test, as a phone with a large display size has. */
+    @Test
+    fun locationWarningTextFits() {
+        RuntimeEnvironment.setQualifiers("+w320dp")
+        showHome(location = null, permissionsRequired = true)
+        val problems = findTextProblems(composeRule.onRoot(useUnmergedTree = true).fetchSemanticsNode())
+        val brokenWord = if (fontScale == 1f) {
+            val button = composeRule.onNodeWithTag("homeTroubleshooting").fetchSemanticsNode()
+            val layouts = mutableListOf<TextLayoutResult>()
+            button.config[SemanticsActions.GetTextLayoutResult].action?.invoke(layouts)
+            layouts.mapNotNull(::brokenWord)
+        } else {
+            emptyList() // At twice the size, one long word can be wider than the phone
+        }
+        report("HomeLocationWarning", problems + brokenWord)
+    }
+
+    private fun showHome(location: LngLatAlt?, permissionsRequired: Boolean) {
         RuntimeEnvironment.setQualifiers("+$qualifier")
         RuntimeEnvironment.setFontScale(fontScale)
         // Strings fetched outside composition (distances, directions) use the default locale.
@@ -68,7 +91,7 @@ class HomeScreenTextFitTest(private val qualifier: String, private val fontScale
         composeRule.setContent {
             SoundscapeTheme {
                 SharedHomeScreen(
-                    state = HomeState(location = LngLatAlt(-4.2518, 55.8642)),
+                    state = HomeState(location = location),
                     onNavigate = {},
                     onSelectLocation = {},
                     preferencesProvider = TestPreferencesProvider,
@@ -88,16 +111,12 @@ class HomeScreenTextFitTest(private val qualifier: String, private val fontScale
                     toggleTutorial = {},
                     tutorialRunning = false,
                     recordingEnabled = false,
-                    permissionsRequired = false,
-                    goToAppSettings = {},
+                    permissionsRequired = permissionsRequired,
                     onSleep = {},
                 )
             }
         }
         composeRule.waitForIdle()
-
-        val problems = findTextProblems(composeRule.onRoot(useUnmergedTree = true).fetchSemanticsNode())
-        report("Home", problems)
     }
 
     private fun report(screen: String, problems: List<String>) {
@@ -178,6 +197,16 @@ private fun textLost(layout: TextLayoutResult): String? {
             "CUT OFF BELOW (needs ${layout.multiParagraph.height.toInt()} px, has ${layout.size.height})"
         else -> null
     }
+}
+
+/** The line of [layout] that ends in the middle of a word, if any, in a language that has spaces. */
+private fun brokenWord(layout: TextLayoutResult): String? {
+    val text = layout.layoutInput.text.text
+    if (' ' !in text) return null
+    return (0 until layout.lineCount - 1)
+        .map { layout.getLineEnd(it) }
+        .firstOrNull { !text[it - 1].isWhitespace() && text[it - 1] != '-' && !text[it].isWhitespace() }
+        ?.let { "BROKEN WORD (after \"${text.take(it)}\"): \"$text\"" }
 }
 
 private fun androidx.compose.ui.unit.IntSize.toSize() =

@@ -64,6 +64,10 @@ import org.scottishtecharmy.soundscape.screens.home.offlinemaps.SharedOfflineMap
 import org.scottishtecharmy.soundscape.screens.home.placesnearby.PlacesNearbyScreen
 import org.scottishtecharmy.soundscape.screens.home.placesnearby.PlacesNearbyUiState
 import org.scottishtecharmy.soundscape.screens.home.settings.SharedSettingsScreen
+import org.scottishtecharmy.soundscape.screens.home.troubleshooting.SharedTroubleshootingScreen
+import org.scottishtecharmy.soundscape.screens.home.troubleshooting.SystemCheck
+import org.scottishtecharmy.soundscape.screens.home.troubleshooting.SystemCheckKind
+import org.scottishtecharmy.soundscape.screens.home.troubleshooting.SystemCheckStatus
 import org.scottishtecharmy.soundscape.screens.markers_routes.components.FlexibleAppBar
 import org.scottishtecharmy.soundscape.screens.markers_routes.components.IconWithTextButton
 import org.scottishtecharmy.soundscape.screens.markers_routes.screens.MarkersAndRoutesUiState
@@ -963,7 +967,6 @@ private fun BaseHomePreview(state: HomeState) {
         tutorialRunning = false,
         recordingEnabled = false,
         permissionsRequired = false,
-        goToAppSettings = {},
         onSleep = {},
     )
 }
@@ -1120,6 +1123,19 @@ fun SettingsPreview() {
         beaconTypes = previewBeaconTypes,
         preferencesProvider = PreviewPreferencesProvider,
         onNavigateToAdvancedMarkersAndRoutes = {},
+    )
+}
+
+@Composable
+private fun TroubleshootingPreview(vararg checks: Pair<SystemCheckKind, SystemCheckStatus>, volume: Int) {
+    SharedTroubleshootingScreen(
+        onNavigateUp = {},
+        getSystemChecks = { checks.map { (kind, status) -> SystemCheck(kind, status) {} } },
+        locationAccuracy = 5f,
+        getMediaVolumePercent = { volume },
+        onCheckAudio = { true },
+        recordingEnabled = false,
+        contactSupport = {},
         onResetSettings = {},
     )
 }
@@ -1363,7 +1379,6 @@ private fun SettingsSectionPreview(section: String) {
         beaconTypes = previewBeaconTypes,
         preferencesProvider = PreviewPreferencesProvider,
         onNavigateToAdvancedMarkersAndRoutes = {},
-        onResetSettings = {},
         initialExpandedSection = section,
     )
 }
@@ -1641,6 +1656,34 @@ class ThemeTestClass {
     @PreviewTest
     fun NewReleaseDialogPreviewTest() {
         PreviewTheme { NewReleaseDialogPreview() }
+    }
+
+    @CustomPreviews
+    @Composable
+    @PreviewTest
+    fun TroubleshootingOkPreviewTest() {
+        PreviewTheme {
+            TroubleshootingPreview(
+                SystemCheckKind.LOCATION to SystemCheckStatus.ALWAYS_MAYBE_PROVISIONAL,
+                SystemCheckKind.MOTION to SystemCheckStatus.OK,
+                volume = 60,
+            )
+        }
+    }
+
+    @CustomPreviews
+    @Composable
+    @PreviewTest
+    fun TroubleshootingProblemsPreviewTest() {
+        PreviewTheme {
+            TroubleshootingPreview(
+                SystemCheckKind.LOCATION to SystemCheckStatus.APPROXIMATE_ONLY,
+                SystemCheckKind.LOCATION_SERVICES to SystemCheckStatus.NOT_ALLOWED,
+                SystemCheckKind.NOTIFICATIONS to SystemCheckStatus.OK,
+                SystemCheckKind.BATTERY to SystemCheckStatus.NOT_ALLOWED,
+                volume = 0,
+            )
+        }
     }
 
     @CustomPreviews

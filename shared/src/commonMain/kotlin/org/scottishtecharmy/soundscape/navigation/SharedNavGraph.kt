@@ -54,6 +54,7 @@ import org.scottishtecharmy.soundscape.screens.home.offlinemaps.SharedOfflineMap
 import org.scottishtecharmy.soundscape.screens.home.placesnearby.PlacesNearbyScreen
 import org.scottishtecharmy.soundscape.screens.home.placesnearby.PlacesNearbyUiState
 import org.scottishtecharmy.soundscape.screens.home.settings.SharedSettingsScreen
+import org.scottishtecharmy.soundscape.screens.home.troubleshooting.SharedTroubleshootingScreen
 import org.scottishtecharmy.soundscape.screens.markers_routes.screens.MarkersAndRoutesUiState
 import org.scottishtecharmy.soundscape.screens.markers_routes.screens.addandeditroutescreen.SharedAddAndEditRouteScreen
 import org.scottishtecharmy.soundscape.screens.markers_routes.screens.markersscreen.SharedAddMarkerScreen
@@ -238,7 +239,6 @@ fun SharedNavHost(
                     tutorialRunning = audioTourRunning,
                     recordingEnabled = recordingEnabled,
                     permissionsRequired = permissionsRequired,
-                    goToAppSettings = callbacks.onGoToAppSettings,
                     onSleep = {
                         callbacks.onSleep()
                         navController.navigate(SharedRoutes.SLEEP)
@@ -672,6 +672,37 @@ fun SharedNavHost(
             )
         }
 
+        composable(SharedRoutes.TROUBLESHOOTING) {
+            val homeState by flows.homeState?.collectAsState()
+                ?: remember { mutableStateOf(HomeState()) }
+            val recordingEnabled by flows.recordingEnabled?.collectAsState()
+                ?: remember { mutableStateOf(false) }
+            SharedTroubleshootingScreen(
+                onNavigateUp = { navController.navigateBack() },
+                getSystemChecks = callbacks.getSystemChecks,
+                locationAccuracy = homeState.locationAccuracy,
+                getMediaVolumePercent = callbacks.getMediaVolumePercent,
+                onCheckAudio = callbacks.onCheckAudio,
+                recordingEnabled = recordingEnabled,
+                contactSupport = callbacks.onContactSupport,
+                onResetSettings = if (preferencesProvider != null) {
+                    {
+                        preferencesProvider.clearAll()
+                        // Hand off to the platform first. Android kills its own process here, so
+                        // this call never returns and the navigation below is unreachable. iOS
+                        // leaves it null and falls through, landing the user on the first
+                        // onboarding screen of a freshly-defaulted app.
+                        callbacks.onResetSettings?.invoke()
+                        navController.navigate(SharedRoutes.ONBOARDING) {
+                            popUpTo(0) { inclusive = true }
+                        }
+                    }
+                } else {
+                    null
+                },
+            )
+        }
+
         composable(SharedRoutes.OPEN_SOURCE_LICENSES) {
             val getJson = callbacks.getOpenSourceLicensesJson
             if (getJson != null) {
@@ -734,21 +765,6 @@ fun SharedNavHost(
                     } else {
                         null
                     },
-                    onResetSettings = if (preferencesProvider != null) {
-                        {
-                            preferencesProvider.clearAll()
-                            // Hand off to the platform first. Android kills its
-                            // own process here so this call never returns and
-                            // the navigate-to-onboarding below is unreachable.
-                            // iOS leaves it null and falls through to the
-                            // in-app navigation, landing the user on the first
-                            // onboarding screen of a freshly-defaulted app.
-                            callbacks.onResetSettings?.invoke()
-                            navController.navigate(SharedRoutes.ONBOARDING) {
-                                popUpTo(0) { inclusive = true }
-                            }
-                        }
-                    } else null,
                     onSetApplicationLocale = callbacks.onSetApplicationLocale,
                     onBeaconPreviewStart = callbacks.onBeaconPreviewStart,
                     onBeaconPreviewUpdate = callbacks.onBeaconPreviewUpdate,

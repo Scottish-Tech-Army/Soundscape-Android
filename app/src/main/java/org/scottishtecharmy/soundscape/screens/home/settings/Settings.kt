@@ -39,7 +39,6 @@ fun Settings(
     onStorageSelected: (String) -> Unit,
     selectedStorageIndex: Int,
     headTrackerState: HeadTrackerState? = null,
-    onResetSettings: (() -> Unit)?,
     onVoicePreview: ((String) -> Unit)? = null,
     onVoicePreviewCancel: (() -> Unit)? = null,
     onSetApplicationLocale: ((String?) -> Unit)? = null,
@@ -89,7 +88,6 @@ fun Settings(
         onNavigateToAdvancedMarkersAndRoutes = {
             navController.navigate(SharedRoutes.ADVANCED_MARKERS_AND_ROUTES_SETTINGS)
         },
-        onResetSettings = onResetSettings,
         onSetApplicationLocale = onSetApplicationLocale,
         onBeaconPreviewStart = onBeaconPreviewStart,
         onBeaconPreviewUpdate = onBeaconPreviewUpdate,

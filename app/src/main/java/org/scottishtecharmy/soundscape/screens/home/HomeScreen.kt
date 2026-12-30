@@ -27,6 +27,7 @@ import org.scottishtecharmy.soundscape.MainActivity
 import org.scottishtecharmy.soundscape.SoundscapeServiceConnection
 import org.scottishtecharmy.soundscape.audio.AudioTour
 import org.scottishtecharmy.soundscape.audio.TourButton
+import org.scottishtecharmy.soundscape.audio.mediaVolumePercent
 import org.scottishtecharmy.soundscape.geojsonparser.geojson.LngLatAlt
 import org.scottishtecharmy.soundscape.intents.IntentEventBus
 import org.scottishtecharmy.soundscape.logging.AppLog
@@ -37,6 +38,7 @@ import org.scottishtecharmy.soundscape.preferences.PreferencesProvider
 import org.scottishtecharmy.soundscape.screens.home.data.LocationDescription
 import org.scottishtecharmy.soundscape.screens.home.settings.Settings
 import org.scottishtecharmy.soundscape.screens.onboarding.language.getLanguageMismatch
+import org.scottishtecharmy.soundscape.utils.androidSystemChecks
 import org.scottishtecharmy.soundscape.viewmodels.SettingsViewModel
 import kotlin.system.exitProcess
 
@@ -208,7 +210,18 @@ fun HomeScreen(
             onContactSupport = contactSupport,
             onToggleAudioTour = { audioTour.toggleState() },
             onAudioTourInstructionAcknowledged = { audioTour.onInstructionAcknowledged() },
-            onGoToAppSettings = { org.scottishtecharmy.soundscape.utils.goToAppSettings(context) },
+            getSystemChecks = { androidSystemChecks(context) },
+            getMediaVolumePercent = { mediaVolumePercent(context) },
+            onCheckAudio = { text ->
+                // Stopped without location permission, and refused the audio during a phone call
+                val service = serviceConnection.soundscapeService
+                if (service?.running == true && service.requestAudioFocus()) {
+                    service.speak2dText(text, clearQueue = true)
+                    true
+                } else {
+                    false
+                }
+            },
             onGetCurrentLocationDescription = {
                 val location = viewModel.state.value.location
                 if (location != null) {
@@ -348,11 +361,9 @@ fun HomeScreen(
             onOfflineMapsSaveCopy = { extract -> offlineMapExporter.saveCopy(extract) },
             onOfflineMapsFileResultShown = { offlineMaps.clearFileResult() },
             onResetSettings = {
-                // Android supplies its own settingsContent below, so SharedNavGraph's
-                // clearAll()-wrapping lambda is never built for this platform - clear here
-                // instead. Then relaunch MainActivity in a fresh task and kill the current
-                // process so the rebuilt app sees the cleared state from a clean slate.
-                prefsProvider.clearAll()
+                // SharedNavGraph has cleared the preferences. Relaunch MainActivity in a fresh
+                // task and kill the current process so the rebuilt app sees the cleared state
+                // from a clean slate.
                 // Explicitly stop the foreground service first. SoundscapeService is a
                 // MediaSessionService (effectively START_STICKY); killing the process
                 // without stopping it first leaves Android's restart bookkeeping intact,
@@ -392,7 +403,6 @@ fun HomeScreen(
                 onStorageSelected = { path -> settingsViewModel.selectStorage(path) },
                 selectedStorageIndex = uiState.selectedStorageIndex,
                 headTrackerState = headTrackerState,
-                onResetSettings = callbacks.onResetSettings,
                 onSetApplicationLocale = callbacks.onSetApplicationLocale,
                 onVoicePreview = { name -> settingsViewModel.previewVoice(name) },
                 onVoicePreviewCancel = { settingsViewModel.restoreVoice() },

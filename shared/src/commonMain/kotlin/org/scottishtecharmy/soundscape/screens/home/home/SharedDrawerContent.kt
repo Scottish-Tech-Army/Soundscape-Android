@@ -14,6 +14,7 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.ArrowBack
 import androidx.compose.material.icons.automirrored.rounded.HelpOutline
 import androidx.compose.material.icons.automirrored.rounded.ExitToApp
+import androidx.compose.material.icons.rounded.Build
 import androidx.compose.material.icons.rounded.Download
 import androidx.compose.material.icons.rounded.Headphones
 import androidx.compose.material.icons.rounded.Markunread
@@ -43,6 +44,7 @@ import org.scottishtecharmy.soundscape.resources.menu_contact_support
 import org.scottishtecharmy.soundscape.resources.menu_exit_app
 import org.scottishtecharmy.soundscape.resources.menu_help
 import org.scottishtecharmy.soundscape.resources.menu_rate
+import org.scottishtecharmy.soundscape.resources.menu_troubleshooting
 import org.scottishtecharmy.soundscape.resources.offline_maps_title
 import org.scottishtecharmy.soundscape.resources.settings_about_app
 import org.scottishtecharmy.soundscape.resources.settings_screen_title
@@ -161,6 +163,12 @@ fun SharedDrawerContent(
                         label = stringResource(Res.string.menu_rate),
                         icon = Icons.Rounded.Star,
                         modifier = Modifier.testTag("menuRate"),
+                    )
+                    DrawerMenuItem(
+                        onClick = { onNavigate(SharedRoutes.TROUBLESHOOTING) },
+                        label = stringResource(Res.string.menu_troubleshooting),
+                        icon = Icons.Rounded.Build,
+                        modifier = Modifier.testTag("menuTroubleshooting"),
                     )
                     DrawerMenuItem(
                         onClick = {

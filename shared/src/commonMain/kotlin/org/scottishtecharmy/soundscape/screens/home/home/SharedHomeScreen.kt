@@ -65,7 +65,6 @@ fun SharedHomeScreen(
     tutorialRunning: Boolean,
     recordingEnabled: Boolean,
     permissionsRequired: Boolean,
-    goToAppSettings: () -> Unit,
     onSleep: () -> Unit,
     modifier: Modifier = Modifier,
 ) {
@@ -148,7 +147,10 @@ fun SharedHomeScreen(
                 }
             },
             floatingActionButton = {
-                if ((!keyboardOpen.value) && showMap && (fullscreenMap.value || !routePlaying)) {
+                // Without a location there is no map to enlarge, and the button would only cover the
+                // way to Troubleshooting
+                val canEnlargeMap = !routePlaying && state.location != null
+                if ((!keyboardOpen.value) && showMap && (fullscreenMap.value || canEnlargeMap)) {
                     FullScreenMapFab(
                         fullscreenMap,
                         Modifier.testTag("homeFullScreenMap"),
@@ -190,7 +192,6 @@ fun SharedHomeScreen(
                 streetPreviewState = state.streetPreviewState,
                 routeFunctions = routeFunctions,
                 streetPreviewFunctions = streetPreviewFunctions,
-                goToAppSettings = goToAppSettings,
                 map = map,
                 permissionsRequired = permissionsRequired,
                 showMap = showMap,

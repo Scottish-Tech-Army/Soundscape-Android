@@ -30,6 +30,7 @@ import org.scottishtecharmy.soundscape.screens.home.data.LocationDescription
 import org.scottishtecharmy.soundscape.screens.home.locationDetails.MapApp
 import org.scottishtecharmy.soundscape.screens.home.home.AdvancedMarkersAndRoutesSettingsViewModel
 import org.scottishtecharmy.soundscape.screens.home.offlinemaps.NearbyExtractsState
+import org.scottishtecharmy.soundscape.screens.home.troubleshooting.SystemCheck
 import org.scottishtecharmy.soundscape.screens.home.placesnearby.PlacesNearbyUiState
 import org.scottishtecharmy.soundscape.screens.home.placesnearby.PlacesNearbyViewModel
 import org.scottishtecharmy.soundscape.screens.markers_routes.screens.MarkersAndRoutesUiState
@@ -116,7 +117,15 @@ data class AppCallbacks(
     val onContactSupport: (includeRecording: Boolean) -> Unit = {},
     val onToggleAudioTour: () -> Unit = {},
     val onAudioTourInstructionAcknowledged: () -> Unit = {},
-    val onGoToAppSettings: () -> Unit = {},
+    /**
+     * The permissions and phone settings Soundscape needs, as they are now, for the
+     * Troubleshooting screen, which calls this repeatedly while it is open.
+     */
+    val getSystemChecks: () -> List<SystemCheck> = { emptyList() },
+    /** The volume Soundscape plays at, 0-100. */
+    val getMediaVolumePercent: () -> Int = { 100 },
+    /** Speaks a test message, or returns false if it can't be spoken. */
+    val onCheckAudio: (String) -> Boolean = { false },
     val onGetCurrentLocationDescription: () -> LocationDescription = {
         LocationDescription(
             "",
@@ -139,9 +148,9 @@ data class AppCallbacks(
     val provideLocationProvider: (() -> LocationProvider)? = null,
     val getOpenSourceLicensesJson: (() -> String)? = null,
     /**
-     * Wipes preferences and immediately restarts the app. When non-null,
-     * SharedSettingsScreen renders a "Reset settings to defaults" button in
-     * the Debug section.
+     * Restarts the app after the Troubleshooting screen's "Reset settings to
+     * defaults" has wiped the preferences. Null on iOS, which goes to the
+     * onboarding instead.
      */
     val onResetSettings: (() -> Unit)? = null,
     /**

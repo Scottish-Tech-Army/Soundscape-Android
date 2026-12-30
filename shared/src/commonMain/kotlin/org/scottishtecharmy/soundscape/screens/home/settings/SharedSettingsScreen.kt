@@ -36,7 +36,6 @@ import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.semantics.stateDescription
-import androidx.compose.ui.text.AnnotatedString
 import androidx.compose.ui.text.font.FontWeight
 import me.zhanghai.compose.preference.Preference
 import me.zhanghai.compose.preference.LocalPreferenceTheme
@@ -113,10 +112,6 @@ import org.scottishtecharmy.soundscape.resources.settings_direction_mode_degrees
 import org.scottishtecharmy.soundscape.resources.settings_direction_mode_description
 import org.scottishtecharmy.soundscape.resources.settings_direction_mode_left_right
 import org.scottishtecharmy.soundscape.resources.settings_direction_mode_text
-import org.scottishtecharmy.soundscape.resources.settings_reset_button
-import org.scottishtecharmy.soundscape.resources.settings_reset_button_hint
-import org.scottishtecharmy.soundscape.resources.settings_reset_dialog_message
-import org.scottishtecharmy.soundscape.resources.settings_reset_dialog_title
 import org.scottishtecharmy.soundscape.resources.settings_screen_title
 import org.scottishtecharmy.soundscape.resources.settings_search_auto
 import org.scottishtecharmy.soundscape.resources.settings_search_offline
@@ -141,9 +136,7 @@ import org.scottishtecharmy.soundscape.resources.ui_continue
 import org.scottishtecharmy.soundscape.resources.voice_settings_speaking_rate
 import org.scottishtecharmy.soundscape.screens.markers_routes.components.CustomAppBar
 import org.scottishtecharmy.soundscape.screens.markers_routes.components.CustomButton
-import org.scottishtecharmy.soundscape.screens.talkbackHint
 import org.scottishtecharmy.soundscape.ui.theme.mediumPadding
-import org.scottishtecharmy.soundscape.ui.theme.smallPadding
 import org.scottishtecharmy.soundscape.ui.theme.spacing
 import kotlin.math.roundToInt
 
@@ -159,13 +152,6 @@ fun SharedSettingsScreen(
     platformLanguageContent: (LazyListScope.() -> Unit)? = null,
     platformDebugContent: (LazyListScope.() -> Unit)? = null,
     onNavigateToAdvancedMarkersAndRoutes: (() -> Unit)? = null,
-    /**
-     * If non-null, the Debug section shows a "Reset settings to defaults" button
-     * that pops a confirmation dialog and invokes this callback on confirmation.
-     * The platform implementation is expected to clear preferences and restart
-     * the app (Android relaunches the activity, iOS exits via `exit(0)`).
-     */
-    onResetSettings: (() -> Unit)? = null,
     /**
      * Persists the user's per-app language choice. When non-null, the Locale
      * section renders a [LanguageDropDownMenu] reflecting the current locale.
@@ -193,38 +179,6 @@ fun SharedSettingsScreen(
     initialExpandedSection: String? = null,
     modifier: Modifier = Modifier,
 ) {
-    val showResetDialog = rememberSaveable { mutableStateOf(false) }
-    if (showResetDialog.value && onResetSettings != null) {
-        AlertDialog(
-            // A dialog is its own window, outside the theme's testTagsAsResourceId.
-            modifier = Modifier.testTagsAsResourceId(),
-            onDismissRequest = { showResetDialog.value = false },
-            title = { Text(stringResource(Res.string.settings_reset_dialog_title)) },
-            text = { Text(stringResource(Res.string.settings_reset_dialog_message)) },
-            confirmButton = {
-                TextButton(
-                    onClick = {
-                        showResetDialog.value = false
-                        onResetSettings()
-                    },
-                    modifier = Modifier.testTag("settingsResetConfirm"),
-                ) {
-                    Text(
-                        text = stringResource(Res.string.ui_continue),
-                        modifier = Modifier.talkbackHint(stringResource(Res.string.settings_reset_button_hint)),
-                    )
-                }
-            },
-            dismissButton = {
-                TextButton(
-                    onClick = { showResetDialog.value = false },
-                    modifier = Modifier.testTag("settingsResetCancel"),
-                ) {
-                    Text(stringResource(Res.string.general_alert_cancel))
-                }
-            },
-        )
-    }
     val expandedSection = rememberSaveable { mutableStateOf(initialExpandedSection) }
     val alphaFeatures by rememberBooleanPreference(
         preferencesProvider,
@@ -836,27 +790,6 @@ fun SharedSettingsScreen(
                 }
 
                 platformDebugContent?.invoke(this)
-
-                if (onResetSettings != null) {
-                    item(key = "reset_settings") {
-                        Column(modifier = expandedSectionModifier.fillMaxWidth()) {
-                            CustomButton(
-                                onClick = { showResetDialog.value = true },
-                                modifier = Modifier
-                                    .fillMaxWidth()
-                                    .smallPadding()
-                                    .talkbackHint(stringResource(Res.string.settings_reset_button_hint))
-                                    .testTag("settingsReset"),
-                                buttonColor = MaterialTheme.colorScheme.errorContainer,
-                                contentColor = MaterialTheme.colorScheme.onErrorContainer,
-                                shape = RoundedCornerShape(spacing.small),
-                                text = stringResource(Res.string.settings_reset_button),
-                                textStyle = MaterialTheme.typography.bodyLarge,
-                                fontWeight = FontWeight.Bold,
-                            )
-                        }
-                    }
-                }
             }
         }
     }

@@ -2,7 +2,6 @@ package org.scottishtecharmy.soundscape
 
 import android.Manifest
 import android.accessibilityservice.AccessibilityServiceInfo
-import android.app.ActivityManager
 import android.app.ForegroundServiceStartNotAllowedException
 import android.content.ActivityNotFoundException
 import android.content.ClipData
@@ -11,7 +10,6 @@ import android.content.Context
 import android.content.Intent
 import android.content.SharedPreferences
 import android.content.pm.PackageManager
-import android.location.LocationManager
 import android.media.AudioManager
 import android.net.Uri
 import android.os.Build
@@ -19,7 +17,6 @@ import android.os.Bundle
 import android.os.Environment
 import android.os.Handler
 import android.os.Looper
-import android.os.PowerManager
 import android.os.StrictMode
 import android.provider.Settings
 import android.view.View
@@ -33,9 +30,7 @@ import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
-import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
-import androidx.core.app.NotificationManagerCompat
 import androidx.core.content.ContextCompat
 import androidx.core.os.LocaleListCompat
 import androidx.core.content.FileProvider
@@ -79,6 +74,8 @@ import org.scottishtecharmy.soundscape.resources.ui_continue
 import org.scottishtecharmy.soundscape.screens.home.HomeScreen
 import org.scottishtecharmy.soundscape.screens.home.Navigator
 import org.scottishtecharmy.soundscape.screens.onboarding.battery.requestBatteryOptimizationExemption
+import org.scottishtecharmy.soundscape.utils.AndroidSystemState
+import org.scottishtecharmy.soundscape.utils.isPermissionGranted
 import org.scottishtecharmy.soundscape.services.SoundscapeService
 import org.scottishtecharmy.soundscape.ui.theme.SoundscapeTheme
 import org.scottishtecharmy.soundscape.utils.AnalyticsProvider
@@ -820,45 +817,34 @@ class MainActivity : AppCompatActivity() {
      * "Only this time" reads back as granted and can't be told apart from "While using the app".
      */
     fun permissionsDescription(context: Context): List<Pair<String, String>> {
-        fun granted(permission: String) =
-            ContextCompat.checkSelfPermission(context, permission) ==
-                PackageManager.PERMISSION_GRANTED
-        fun grantedText(permission: String) = if (granted(permission)) "Granted" else "Not granted"
+        fun grantedText(granted: Boolean) = if (granted) "Granted" else "Not granted"
+        fun grantedText(permission: String) = grantedText(isPermissionGranted(context, permission))
 
+        val state = AndroidSystemState(context)
         val result = mutableListOf<Pair<String, String>>()
         val location = when {
-            granted(Manifest.permission.ACCESS_FINE_LOCATION) -> "Precise (while using the app)"
-            granted(Manifest.permission.ACCESS_COARSE_LOCATION) -> "Approximate only (while using the app)"
+            state.fineLocation -> "Precise (while using the app)"
+            state.coarseLocation -> "Approximate only (while using the app)"
             else -> "Not granted"
         }
         result += "Permission: Location" to location
-        val locationManager =
-            context.getSystemService(LOCATION_SERVICE) as LocationManager
-        result += "Location services" to if (locationManager.isLocationEnabled) "On" else "Off"
+        result += "Location services" to if (state.locationServicesOn) "On" else "Off"
         val notifications =
             if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU)
-                grantedText(Manifest.permission.POST_NOTIFICATIONS)
+                grantedText(state.notificationPermission)
             else
                 "Not needed (Android < 13)"
-        val notificationsEnabled =
-            NotificationManagerCompat.from(context).areNotificationsEnabled()
         result += "Permission: Notifications" to
-            "$notifications, ${if (notificationsEnabled) "enabled" else "disabled"} in settings"
-        result += "Permission: Physical activity" to
-            grantedText(Manifest.permission.ACTIVITY_RECOGNITION)
+            "$notifications, ${if (state.notificationsEnabled) "enabled" else "disabled"} in settings"
+        result += "Permission: Physical activity" to grantedText(state.physicalActivity)
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
             result += "Permission: Nearby devices" to
                 "scan ${grantedText(Manifest.permission.BLUETOOTH_SCAN)}, " +
                 "connect ${grantedText(Manifest.permission.BLUETOOTH_CONNECT)}"
         }
-        val powerManager = context.getSystemService(POWER_SERVICE) as PowerManager
-        result += "Battery optimisation" to
-            if (powerManager.isIgnoringBatteryOptimizations(context.packageName)) "Exempt"
-            else "Optimised"
-        val activityManager =
-            context.getSystemService(ACTIVITY_SERVICE) as ActivityManager
-        result += "Background restricted" to activityManager.isBackgroundRestricted.toString()
-        result += "Battery saver" to powerManager.isPowerSaveMode.toString()
+        result += "Battery optimisation" to if (state.batteryExempt) "Exempt" else "Optimised"
+        result += "Background restricted" to state.backgroundRestricted.toString()
+        result += "Battery saver" to state.batterySaver.toString()
         return result
     }
 

@@ -149,7 +149,6 @@ class DocumentationScreens {
                 routeFunctions = RouteFunctions(),
                 streetPreviewFunctions = StreetPreviewFunctions(),
                 modifier = Modifier.windowInsetsPadding(WindowInsets.safeDrawing),
-                goToAppSettings = { },
                 permissionsRequired = false,
                 onSleep = {},
             )
@@ -189,7 +188,6 @@ class DocumentationScreens {
                 routeFunctions = RouteFunctions(),
                 streetPreviewFunctions = StreetPreviewFunctions(),
                 modifier = Modifier.windowInsetsPadding(WindowInsets.safeDrawing),
-                goToAppSettings = { },
                 permissionsRequired = false,
                 onSleep = {},
             )
