@@ -233,3 +233,14 @@ Left for a speaker:
 - `directions_on_road_at_junction`: «{ta:%1$s இல்}, %2$s இடத்தில்» → «{ta:%1$s இல்}, %2$s அருகில்». Heard as: on the M8, in the junction 17 place.
 - `directions_near_road_and_settlement`: «%1$s அருகில் மற்றும் {ta:%2$s-க்கு} அருகாமையில்» → «%1$s மற்றும் %2$s அருகில்». Heard as: near Main Street and in the vicinity of Milngavie.
 - `osm_laundry` (and 1 like it): «சலவை» → «சலவைக் கடை». Heard as: washing of clothes.
+
+**2026-12-30 — full review and blind callout review, no speaker involved.** All 1719 units read by `/translation-review` and 334 callouts by `/callout-review`; 82 and 15 findings, and the 21 strings of the high and medium ones applied. All AI choices, `unconfirmed`.
+- `street_description_relative_after`: «%2$s கடந்த சிறிது தூரத்தில்» → «%2$s கடந்து சிறிது தூரத்தில்». Heard as: the short distance that the path passed.
+- `relative_left_right_direction_left` / `_right`: «இடது» / «வலது» → «இடதுபுறம்» / «வலதுபுறம்», as the other six have said since 2026-12-29.
+- The eight `directions_cardinal_*_bound` strings: «வடக்கு நோக்கி» → «வடக்கு நோக்கிச் செல்வதற்கு», with a comma before it in `directions_transit_stop_street_locality_bound` and `_common_name_bound`. Heard as: the stop lies to the north, or part of the name. Ask a speaker whether «… செல்லும் பேருந்துகளுக்கு» is more usual.
+- `distance_format_km`: «கி.மீ» → «கிலோமீட்டர்», as `distance_format_km_a11y` has. Every other unit was already spelled out.
+- `callouts_places_nothing` «இடங்கள் இல்லை» → «இடங்கள் வேண்டாம்» (heard as "there are no places"), and `callouts_places_to_call_out_description` reworded to quote the option names.
+- `faq_road_names_answer`: «இடம் மற்றும் வலம்» → «இடப்புறமும் வலப்புறமும்». «இடம்» is the word for a place.
+- `osm_river` «ஆறு» → «நதி»: also the number six, spoken beside distances. `osm_recycling_bin` «மறுசுழற்சி கூடை» → «மறுசுழற்சித் தொட்டி». `osm_lift_gate` «தூக்கு வாயில்» → «மேல்நோக்கித் திறக்கும் தடுப்பு» («தூக்கு» is the gallows word). `osm_kent_carriage_gap` → «கார்களைத் தடுக்கும் கம்ப வரிசை».
+
+Left for a speaker: `beacon_action_mute_beacon` «பீக்கனை முடக்கு» / «பீக்கனை இயக்கு» (heard as disable / start; 12 strings quote them); Route as «பாதை» («பாதை நிறுத்தப்பட்டது» is heard as a path being closed; «வழித்தடம்» would not collide); the last sentence of `terms_of_use_medical_safety_disclaimer`; and the Tamil iOS button names in `first_launch_permissions_location_always` (iOS may have no Tamil system language; not checked). A code fault, not translation: `GeoEngineHelpers.kt` joins the travelling sentence to the settlement or junction sentence with a bare space, so two finite sentences run together.
