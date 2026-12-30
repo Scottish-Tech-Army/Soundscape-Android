@@ -44,7 +44,7 @@ class GooglePlayLocationProvider(context: Context) :
         ) {
             fusedLocationClient.lastLocation
                 .addOnSuccessListener { location: Location? ->
-                    if (location != null) {
+                    if (location != null && location.isRecentEnoughToStartFrom()) {
                         publishLocation(location)
                     }
                 }

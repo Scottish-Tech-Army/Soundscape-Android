@@ -44,23 +44,11 @@ class AndroidLocationProvider(context: Context) : LocationProvider() {
                 Manifest.permission.ACCESS_FINE_LOCATION
             ) == PackageManager.PERMISSION_GRANTED
         ) {
-            val lastGpsLocation = locationManager.getLastKnownLocation(LocationManager.GPS_PROVIDER)
-            val lastNetworkLocation =
-                locationManager.getLastKnownLocation(LocationManager.NETWORK_PROVIDER)
-
-            val lastLocation = when {
-                lastGpsLocation != null && lastNetworkLocation != null -> {
-                    if (lastGpsLocation.time > lastNetworkLocation.time) lastGpsLocation else lastNetworkLocation
-                }
-
-                lastGpsLocation != null -> lastGpsLocation
-                lastNetworkLocation != null -> lastNetworkLocation
-                else -> null
-            }
-
-            lastLocation?.let { location ->
-                publishLocation(location)
-            }
+            listOf(LocationManager.GPS_PROVIDER, LocationManager.NETWORK_PROVIDER)
+                .mapNotNull { locationManager.getLastKnownLocation(it) }
+                .filter { it.isRecentEnoughToStartFrom() }
+                .maxByOrNull { it.elapsedRealtimeNanos }
+                ?.let { publishLocation(it) }
         }
     }
 
