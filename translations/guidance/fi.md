@@ -226,3 +226,5 @@ Not changed: the comma in «Herää kun poistut» (see 2026-12-07).
 - `confect_name_via` (and 3 like it): «%1$s kulkien kohteen %2$s kautta» → «%1$s, %2$s reitillä». Heard as: a path, "while going via the place called Stairs", turns right.
 - `street_description_since` (and 5 like it): «{Kadulla %1$s}, %2$s kuljettu kohteesta %3$s» → «{Tiellä %1$s}, %2$s kuljettu kohteesta %3$s». Heard as: on the street M80 (a motorway).
 - `osm_pier`: «Laituri» → «Venelaituri». Heard as: a railway platform.
+
+**2026-12-31 — `check-translations.py` findings fixed, no speaker involved.** AI choices, `unconfirmed`. `osm_water_works` «Vesilaitos» → «Vedenpuhdistamo»; `osm_water_utility` keeps «Vesilaitos».

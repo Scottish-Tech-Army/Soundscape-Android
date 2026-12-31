@@ -182,3 +182,5 @@ Words made consistent: to call out «memberitahukan» (not «mengumumkan»), hom
 - `directions_along_facing_n` (and 7 like it): «Menghadap ke utara di sepanjang %1$s» → «Menghadap ke utara di %1$s». Heard as: facing north throughout the length of Main Street.
 - `osm_clock`: «Jam» → «Jam Kota». Heard as: "hour": the start of a time announcement.
 - `osm_lawyer` (and 2 like it): «Pengacara» → «Kantor Pengacara». Heard as: a lawyer (a person) 20 metres away.
+
+**2026-12-31 — `check-translations.py` findings fixed, no speaker involved.** AI choices, `unconfirmed`. `osm_stone` «Batu» → «Batu Besar» (a single boulder); `osm_rock` keeps «Batu».
