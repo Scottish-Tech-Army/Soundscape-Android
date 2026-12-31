@@ -33,5 +33,7 @@ adb shell content read --uri $U/one.wav > one.wav
   name, a tab and the text in base64. Then call `batch` with `in` and `out` naming the
   files, and read `$U/<out>`: for each text a line `name bytes outcome`, followed by that
   many bytes of WAV.
+- Text can carry hints for the engine, to try what it makes of them: `⟦hi|15⟧` marks "15"
+  as Hindi (a `LocaleSpan`) and `⟦#|15⟧` as a number (a `TtsSpan`).
 
 Nothing is played aloud, and the phone's language and default engine are not changed.

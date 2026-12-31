@@ -21,6 +21,8 @@ import org.scottishtecharmy.soundscape.geoengine.callouts.buildMyLocationCallout
 import org.scottishtecharmy.soundscape.geoengine.callouts.buildNearbyMarkersCallout
 import org.scottishtecharmy.soundscape.geoengine.callouts.buildWhatsAroundMeCallout
 import org.scottishtecharmy.soundscape.geoengine.filters.TrackedCallout
+import org.scottishtecharmy.soundscape.geoengine.formatDistanceAndDirection
+import org.scottishtecharmy.soundscape.utils.formatBytes
 import org.scottishtecharmy.soundscape.geoengine.metric
 import org.scottishtecharmy.soundscape.geoengine.speakCalloutCommon
 import org.scottishtecharmy.soundscape.geoengine.utils.ResourceMapper
@@ -320,6 +322,22 @@ abstract class CalloutTranslationReport(private val shard: Int) {
         say(StringKey.MenuNoRoutes)
         say(StringKey.VoiceCmdRoutesList)
         say(StringKey.VoiceCmdMarkersList)
+
+        // What a screen reader is given instead of "1.2 km" and "1.5 GB": the decimal mark as a
+        // word, the digits after it apart, and the unit in full. They are not callouts, but
+        // scripts/callout-audio.py hears them spoken along with the decimals that are.
+        fun screenReader(id: String, text: String) {
+            lines.put(
+                JSONObject().put("id", "screen-reader/$id").put("text", text)
+                    .put("strings", JSONArray(strings.heardIn(text)))
+            )
+            strings.forget()
+        }
+        screenReader("km", formatDistanceAndDirection(1200.0, null, strings, forAccessibility = true))
+        metric = false
+        screenReader("miles", formatDistanceAndDirection(1290.0, null, strings, forAccessibility = true))
+        metric = true
+        screenReader("size", formatBytes(1_250_000_000L, strings, forAccessibility = true))
     }
 
     /** The app's strings for the current locale, noting which were used and what they said */
