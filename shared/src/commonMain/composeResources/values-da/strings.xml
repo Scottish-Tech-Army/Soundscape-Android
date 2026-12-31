@@ -954,7 +954,7 @@ Bliv endelig ved med at rapportere eventuelle problemer, uanset hvor små de er,
     <string name="osm_cheese">Osteforretning</string>
     <string name="osm_bakery">Bageri</string>
     <string name="osm_telecommunication">Telebutik</string>
-    <string name="osm_tax">Skatterådgiver</string>
+    <string name="osm_tax">Skatterådgivning</string>
     <string name="osm_real_estate_agent">Ejendomsmægler</string>
     <string name="osm_notary">Notar</string>
     <string name="osm_ngo">NGO</string>
@@ -1039,7 +1039,7 @@ Bliv endelig ved med at rapportere eventuelle problemer, uanset hvor små de er,
     <string name="osm_fabric">Stofbutik</string>
     <string name="osm_clothes">Tøjbutik</string>
     <string name="osm_butcher">Slagter</string>
-    <string name="osm_water_utility">Vandværk</string>
+    <string name="osm_water_utility">Vandforsyning</string>
     <string name="osm_realtor">Ejendomsmægler</string>
     <string name="osm_company">Virksomhed</string>
     <string name="osm_accountant">Revisor</string>

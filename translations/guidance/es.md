@@ -549,3 +549,5 @@ Left for a speaker, or for code:
 - `intersection_approaching_intersection`: «Acercándose al cruce» → «Acercándote al cruce». Heard as: approaching the junction, in the formal or third-person form.
 
 **2026-12-29 — endings and articles on ways and places without a name, in code (C18), no speaker involved.** The app's own words take the form that the sentence needs; map names stay as they are. Places that had no article now take it: «hacia el andén», «vía las escaleras». «vía» also takes it before a named street («vía la calle Mayor»). An AI choice, `unconfirmed`.
+
+**2026-12-31 — `check-translations.py` findings fixed.** `first_launch_permissions_denied` and `first_launch_permissions_location_denied` said «Toca»; now «Pulsa» (ES-R2).

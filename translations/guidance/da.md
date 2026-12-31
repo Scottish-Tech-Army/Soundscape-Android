@@ -223,3 +223,5 @@ Dave approved changing the 16 «facing» strings, which are Microsoft's wording 
 - `stationary_on_way`: «Ikke i bevægelse {da:på %1$s}» → «Du står stille {da:på %1$s}». Heard as: not in motion on Main Street.
 - `action_no_route_active`: «Der afspilles ingen rute» → «Der er ingen rute i gang». Heard as: no route is being played back, like a recording.
 - `relative_left_right_direction_behind` (and 2 like it): «bagved» → «bag dig». Heard as: a post box, 10 metres, behind it.
+
+**2026-12-31 — `check-translations.py` findings fixed, no speaker involved.** AI choices, `unconfirmed`. Two names were shared by two features: `osm_tax` «Skatterådgiver» → «Skatterådgivning» (`osm_tax_advisor` keeps the person), `osm_water_utility` «Vandværk» → «Vandforsyning» (`osm_water_works` keeps the plant).

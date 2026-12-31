@@ -1154,7 +1154,7 @@ Ilmoita meille jatkossakin kaikista ongelmista, olivatpa ne kuinka pieniä tahan
     <string name="osm_beach">Ranta</string>
     <string name="osm_naval_base">Laivastotukikohta</string>
     <string name="osm_works">Tehdas</string>
-    <string name="osm_water_works">Vesilaitos</string>
+    <string name="osm_water_works">Vedenpuhdistamo</string>
     <string name="osm_telescope">Teleskooppi</string>
     <string name="osm_pier">Venelaituri</string>
     <string name="osm_observatory">Observatorio</string>

@@ -238,3 +238,5 @@ For a speaker: waypoint «matsayi» was heard as "rank" («matsayi na farko», "
 - `action_item_not_found`: «Ba a ajiye wannan a Soundscape kuma» → «Yanzu wannan ba ya cikin abubuwan da aka ajiye a Soundscape». Heard as: This is not saved in Soundscape also / again.
 - `osm_restroom`: «Bandaki» → «Banɗaki». Heard as: A toilet (misspelt).
 - `confect_name_next_to` (and 1 like it): «%1$s kusa da %2$s» → «%1$s a gefen %2$s». Heard as: A path near the river; a pavement near Main Street.
+
+**2026-12-31 — `check-translations.py` findings fixed, no speaker involved.** AI choices, `unconfirmed`. `osm_stone` «Dutse» → «Babban Dutse» (a single boulder); `osm_rock` keeps «Dutse». Low confidence.

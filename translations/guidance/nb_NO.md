@@ -188,3 +188,5 @@ For a speaker: is «Bilvei» right for an unnamed road in the country?
 - `directions_facing_n` (and 15 like it): «Du står mot nord» → «Du står vendt mot nord». Heard as: standing towards the north along the street; not clearly the way you are facing.
 - `confect_name_next_to` (and 1 like it): «%1$s ved siden av %2$s» → «%1$s langs %2$s». Heard as: a path at the side of Allander Water, as if beside an object.
 - `action_no_route_active`: «Ingen rute spilles av» → «Ingen rute er i gang». Heard as: no route is being played back, like a recording.
+
+**2026-12-31 — `check-translations.py` findings fixed, no speaker involved.** AI choices, `unconfirmed`. Three names were shared by two features: `osm_tax` «Skatterådgiver» → «Skatterådgivning», `osm_water_works` «Vannverk» → «Vannbehandlingsanlegg» (`osm_water_utility` keeps «Vannverk»), `osm_stone` «Stein» → «Kampestein» (`osm_rock` keeps «Stein»).

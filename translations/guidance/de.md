@@ -230,3 +230,5 @@ Left for a speaker:
 **2026-12-29 — medium-confidence findings of the blind callout review, no speaker involved.** Checked a second time, then changed. All `unconfirmed`.
 - `directions_away_from_settlement`: «weg von %1$s, %2$s hinter Ihnen» → «aus Richtung %1$s, %2$s hinter Ihnen». Heard as: On M80, driving north-east, away from Cumbernauld, but unclear what is 1.3 km behind me.
 - `street_description_relative_after`: «Auf %1$s, kurz nach %2$s» → «Auf %1$s, kurz hinter %2$s». Heard as: On trail between New pathway and the towpath, shortly after trail after/to New pathway.
+
+**2026-12-31 — `check-translations.py` findings fixed, no speaker involved.** AI choices, `unconfirmed`. `osm_tax` «Steuerberater» → «Steuerbüro»; `osm_tax_advisor` keeps «Steuerberater».
