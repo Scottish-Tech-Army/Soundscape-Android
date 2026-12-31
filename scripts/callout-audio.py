@@ -1,0 +1,495 @@
+#!/usr/bin/env python3
+"""Hear how a phone says Soundscape's callouts, and write down what was heard.
+
+A callout that reads well can still be spoken badly: a decimal mark the voice drops, a letter
+it names, two sentences run together. This has a phone's own speech engine say each callout
+to a file, then a speech recogniser (Whisper) on this PC write down what it hears. Comparing
+that with the text shows what a listener gets. Nothing is played aloud.
+
+It needs no AI and can be left to run overnight. It carries on where it stopped.
+
+    scripts/render-callouts.py --run                    # the callouts, if they are out of date
+    scripts/callout-audio.py engines --serial SERIAL    # the phone's engines
+    scripts/callout-audio.py run --serial SERIAL        # speak and hear every language
+    scripts/callout-audio.py run --serial SERIAL --lang ar fa --proxy
+    scripts/callout-audio.py report --lang ar           # the callouts heard least like their text
+
+    speak    only make the recordings (needs the phone)
+    hear     only transcribe recordings that have none yet (needs no phone)
+    sheet    for the callout-review skill: what was heard for each numbered callout
+
+Languages are named as in values-<qualifier>, such as pt-rBR. Results are kept in
+app/build/test-output/callout-audio/<engine>/<qualifier>/: one WAV per callout, spoken.jsonl
+and heard.jsonl. A callout whose text has not changed is not spoken or transcribed again.
+
+The phone: any Android phone on adb. The helper in test-farm/tts-probe is built, installed
+and removed again. --engine names a speech engine (default: the phone's own default). Most of
+Google's voices are not on the phone and are spoken over the network: with --proxy the phone
+reaches it through this PC over USB, for as long as the script runs, and the phone's proxy
+setting is put back afterwards.
+
+The recogniser: faster-whisper and ffmpeg. Set it up once with
+
+    python3 -m venv ~/.cache/soundscape-asr
+    ~/.cache/soundscape-asr/bin/pip install faster-whisper
+
+and this script finds it there. The first run downloads the model (1.5 GB for "medium").
+A language has about 490 different callouts and takes about 20 minutes, nearly all of it
+transcribing, so all 47 take about 15 hours. For one night, name some with --lang, or give
+--per-kind 2 to leave out callouts that differ only in a name or a number (about a quarter
+fewer). More --workers than 4 did not make it faster on a 32-core PC.
+
+The recogniser makes mistakes of its own, most of all with street names, so one odd line
+means little. Look for what repeats: a number or a symbol that is never heard, a word
+always heard as another.
+"""
+import argparse
+import base64
+import difflib
+import hashlib
+import json
+import os
+import re
+import signal
+import socket
+import subprocess
+import sys
+import time
+import unicodedata
+from concurrent.futures import ProcessPoolExecutor, ThreadPoolExecutor
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+CALLOUTS = ROOT / "app/build/test-output/callouts"
+OUT = ROOT / "app/build/test-output/callout-audio"
+PROBE_DIR = ROOT / "test-farm/tts-probe"
+PROBE = "org.scottishtecharmy.ttsprobe"
+URI = f"content://{PROBE}"
+ASR_PYTHON = Path.home() / ".cache/soundscape-asr/bin/python"
+PROXY_PORT = 8118
+BATCH = 20  # callouts spoken for each command sent to the phone
+
+# Where the qualifier alone would let the engine choose a country
+LOCALES = {"en": "en-US", "pt": "pt-PT", "es": "es-ES", "fr": "fr-FR", "id": "id-ID", "nb": "nb-NO"}
+WHISPER = {"nb": "no", "id": "id"}
+
+
+def locale(q):
+    return LOCALES.get(q) or q.replace("-r", "-")
+
+
+def whisper_language(q):
+    base = q.split("-")[0]
+    return WHISPER.get(base, base)
+
+
+def languages(args):
+    found = sorted(p.stem for p in CALLOUTS.glob("*.json"))
+    if not found:
+        sys.exit("No callouts: run scripts/render-callouts.py --run first")
+    if not args.lang:
+        return found
+    missing = [q for q in args.lang if q not in found]
+    if missing:
+        sys.exit(f"No callouts for {', '.join(missing)}: run scripts/render-callouts.py --run --lang ...")
+    return args.lang
+
+
+def callouts(q, per_kind=0):
+    """
+    The texts to speak, each once, in the order of the journeys. Bare map names are left out.
+    With per_kind, at most that many for each combination of strings: the rest differ only in
+    the names and numbers filled in.
+    """
+    seen, texts, kinds = set(), [], {}
+    for line in json.loads((CALLOUTS / f"{q}.json").read_text(encoding="utf-8")):
+        text = line["text"].strip()
+        if not line["strings"] or not text or text in seen:
+            continue
+        kind = tuple(sorted(line["strings"]))
+        kinds[kind] = kinds.get(kind, 0) + 1
+        if per_kind and kinds[kind] > per_kind:
+            continue
+        seen.add(text)
+        texts.append(text)
+    return texts
+
+
+def key(text):
+    return hashlib.sha1(text.encode("utf-8")).hexdigest()[:16]
+
+
+def read_jsonl(path):
+    rows = {}
+    if path.exists():
+        for line in path.read_text(encoding="utf-8").splitlines():
+            if line.strip():
+                row = json.loads(line)
+                rows[row["key"]] = row
+    return rows
+
+
+def append_jsonl(path, row):
+    with path.open("a", encoding="utf-8") as f:
+        f.write(json.dumps(row, ensure_ascii=False) + "\n")
+
+
+def engine_dirs(args):
+    """The engines that have results, or the one that was asked for."""
+    if getattr(args, "engine", None):
+        return [OUT / args.engine]
+    return sorted(p for p in OUT.glob("*") if p.is_dir())
+
+
+# ---------------------------------------------------------------------------------------------
+# The phone
+
+class Phone:
+    def __init__(self, serial):
+        self.serial = serial
+        self.installed_here = False
+        self.old_proxy = None
+        self.proxy_set = False
+
+    def adb(self, *args, timeout=120, binary=False, stdin=None):
+        out = subprocess.run(["adb", "-s", self.serial, *args], capture_output=True,
+                             timeout=timeout, input=stdin)
+        return out.stdout if binary else (out.stdout + out.stderr).decode("utf-8", "replace").strip()
+
+    def shell(self, command, **kw):
+        return self.adb("shell", command, **kw)
+
+    def call(self, method, timeout=120, **extras):
+        words = " ".join(f"--extra {k}:s:{v}" for k, v in extras.items() if v)
+        answer = self.shell(f"content call --uri {URI} --method {method} {words}", timeout=timeout)
+        found = re.search(r"result=(.*)\}\]\s*$", answer, re.S)
+        return found.group(1) if found else f"failed: {answer[:200]}"
+
+    def install(self):
+        apk = PROBE_DIR / "build/tts-probe.apk"
+        sources = [p for p in PROBE_DIR.rglob("*") if p.is_file() and "build" not in p.parts]
+        if not apk.exists() or apk.stat().st_mtime < max(p.stat().st_mtime for p in sources):
+            subprocess.run([str(PROBE_DIR / "build.sh")], check=True)
+        self.installed_here = PROBE not in self.shell(f"pm list packages {PROBE}")
+        answer = self.adb("install", "-r", str(apk))
+        if "Success" not in answer:
+            sys.exit(f"Couldn't install the TTS probe: {answer}")
+
+    def start_proxy(self):
+        """Network for the phone through this PC, as the test farm does for map downloads."""
+        with socket.socket() as s:
+            listening = s.connect_ex(("127.0.0.1", PROXY_PORT)) == 0
+        if not listening:
+            sys.path.insert(0, str(ROOT / "test-farm"))
+            import usb_proxy
+            usb_proxy.start(PROXY_PORT)
+        self.old_proxy = self.shell("settings get global http_proxy")
+        self.adb("reverse", f"tcp:{PROXY_PORT}", f"tcp:{PROXY_PORT}")
+        self.shell(f"settings put global http_proxy 127.0.0.1:{PROXY_PORT}")
+        self.proxy_set = True
+        time.sleep(2)
+
+    def tidy(self):
+        if self.proxy_set:
+            old = self.old_proxy if self.old_proxy and self.old_proxy != "null" else ":0"
+            self.shell(f"settings put global http_proxy {old}")
+            self.adb("reverse", "--remove", f"tcp:{PROXY_PORT}")
+            self.proxy_set = False
+        if self.installed_here:
+            self.adb("uninstall", PROBE)
+            self.installed_here = False
+
+
+def default_engine(phone):
+    answer = phone.call("engines")
+    found = re.match(r"default=(\S+)", answer)
+    if not found:
+        sys.exit(f"Couldn't ask the phone for its speech engines: {answer}")
+    return found.group(1), [e.strip() for e in answer.split("|")[1:]]
+
+
+def speak(args, phone, engine, q):
+    folder = OUT / engine / q
+    folder.mkdir(parents=True, exist_ok=True)
+    done = read_jsonl(folder / "spoken.jsonl")
+    todo = [t for t in callouts(q, args.per_kind) if key(t) not in done or not (folder / f"{key(t)}.wav").exists()]
+    if args.limit:
+        todo = todo[:args.limit]
+    if not todo:
+        print(f"{q}: nothing new to speak", flush=True)
+        return
+    available = phone.call("voices", engine=engine, lang=locale(q))
+    if not available.startswith("available=") or available.split()[0].split("=")[1].startswith("-"):
+        print(f"{q}: {engine} has no voice for {locale(q)} ({available[:60]})", flush=True)
+        return
+    print(f"{q}: speaking {len(todo)} callouts", flush=True)
+    # Many at a time: each command to the phone takes over a second before any speech
+    failures = 0
+    for start in range(0, len(todo), BATCH):
+        batch = {key(t): t for t in todo[start:start + BATCH]}
+        lines = "".join(f"{k}\t{base64.b64encode(t.encode('utf-8')).decode('ascii')}\n"
+                        for k, t in batch.items())
+        phone.adb("shell", f"content write --uri {URI}/batch.in", stdin=lines.encode("ascii"))
+        answer = phone.call("batch", timeout=90 * len(batch), engine=engine, lang=locale(q),
+                            **{"in": "batch.in", "out": "batch.out"})
+        voice = re.search(r"voice=(\S+)", answer)
+        data = phone.adb("shell", f"content read --uri {URI}/batch.out", binary=True) \
+            if answer.startswith("spoken=") else b""
+        at = 0
+        while at < len(data):
+            end = data.index(b"\n", at)
+            k, size, outcome = data[at:end].decode("ascii").split(" ")
+            at = end + 1 + int(size)
+            if int(size) > 44:
+                (folder / f"{k}.wav").write_bytes(data[end + 1:at])
+                append_jsonl(folder / "spoken.jsonl",
+                             {"key": k, "text": batch[k], "voice": voice.group(1) if voice else None})
+                failures = 0
+                batch.pop(k)
+            else:
+                failures += 1
+                print(f"{q}: not spoken ({outcome}): {batch.pop(k)[:60]}", flush=True)
+        if batch:  # the phone gave no answer for these
+            failures += len(batch)
+            print(f"{q}: no answer for {len(batch)} callouts ({answer[:80]})", flush=True)
+        if failures >= 5:
+            print(f"{q}: five in a row failed, leaving this language. "
+                  f"A voice that isn't on the phone needs the network: try --proxy.", flush=True)
+            return
+        print(f"{q}: {min(start + BATCH, len(todo))} of {len(todo)}", flush=True)
+
+
+# ---------------------------------------------------------------------------------------------
+# The recogniser
+
+def ensure_recogniser():
+    try:
+        import faster_whisper  # noqa: F401
+        import numpy  # noqa: F401
+    except ImportError:
+        if ASR_PYTHON.exists() and Path(sys.executable) != ASR_PYTHON:
+            os.execv(str(ASR_PYTHON), [str(ASR_PYTHON), *sys.argv])
+        sys.exit("The recogniser isn't installed. Set it up once with:\n"
+                 "    python3 -m venv ~/.cache/soundscape-asr\n"
+                 "    ~/.cache/soundscape-asr/bin/pip install faster-whisper")
+
+
+def pcm(wav):
+    import numpy
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(wav), "-f", "s16le", "-ac", "1",
+                          "-ar", "16000", "-"], capture_output=True).stdout
+    return numpy.frombuffer(raw, numpy.int16).astype(numpy.float32) / 32768
+
+
+def pauses(samples):
+    """[start, length] in seconds of each silence of 0.15 s or more inside the speech"""
+    import numpy
+    step = 160  # 10 ms
+    frames = len(samples) // step
+    if not frames:
+        return []
+    level = numpy.abs(samples[:frames * step]).reshape(frames, step).max(axis=1)
+    quiet = level < 0.01
+    found, start = [], None
+    for i, q in enumerate(quiet):
+        if q and start is None:
+            start = i
+        elif not q and start is not None:
+            if start > 0 and i - start >= 15:
+                found.append([round(start / 100, 2), round((i - start) / 100, 2)])
+            start = None
+    return found
+
+
+_model = None
+
+
+def transcribe(job):
+    """Run in a worker process: one language's recordings"""
+    global _model
+    folder, language, keys, model, threads = job
+    from faster_whisper import WhisperModel
+    if _model is None:
+        _model = WhisperModel(model, device="cpu", compute_type="int8", cpu_threads=threads)
+    folder = Path(folder)
+    for k in keys:
+        samples = pcm(folder / f"{k}.wav")
+        segments, _ = _model.transcribe(samples, language=language, beam_size=5,
+                                        condition_on_previous_text=False)
+        heard = " ".join(s.text.strip() for s in segments)
+        append_jsonl(folder / "heard.jsonl",
+                     {"key": k, "heard": heard, "seconds": round(len(samples) / 16000, 2),
+                      "pauses": pauses(samples), "model": model})
+    return len(keys)
+
+
+def hear(args, engine, q):
+    folder = OUT / engine / q
+    spoken = read_jsonl(folder / "spoken.jsonl")
+    heard = read_jsonl(folder / "heard.jsonl")
+    todo = [k for k in spoken if (k not in heard or heard[k]["model"] != args.model)
+            and (folder / f"{k}.wav").exists()]
+    if not todo:
+        return
+    print(f"{q}: transcribing {len(todo)} recordings", flush=True)
+    workers = max(1, min(args.workers, len(todo)))
+    threads = max(1, (os.cpu_count() or 4) // workers)
+    jobs = [(str(folder), whisper_language(q), todo[i::workers], args.model, threads)
+            for i in range(workers)]
+    started = time.time()
+    import multiprocessing
+    with ProcessPoolExecutor(workers, mp_context=multiprocessing.get_context("spawn")) as pool:
+        list(pool.map(transcribe, jobs))
+    print(f"{q}: heard {len(todo)} in {time.time() - started:.0f} s", flush=True)
+
+
+# ---------------------------------------------------------------------------------------------
+# Comparing
+
+def plain(text):
+    """Letters and digits only, lower case, for comparing by eye-independent content"""
+    text = unicodedata.normalize("NFKC", text).casefold()
+    return " ".join("".join(c if unicodedata.category(c)[0] in "LNM" else " " for c in text).split())
+
+
+def likeness(text, heard):
+    return round(difflib.SequenceMatcher(None, plain(text), plain(heard)).ratio(), 2)
+
+
+def results(engine_dir, q):
+    """[{text, heard, likeness, seconds, pauses, voice}] for the callouts as they are now"""
+    folder = engine_dir / q
+    spoken, heard = read_jsonl(folder / "spoken.jsonl"), read_jsonl(folder / "heard.jsonl")
+    rows = []
+    for text in callouts(q):
+        k = key(text)
+        if k in spoken and k in heard:
+            h = heard[k]
+            rows.append({"text": text, "heard": h["heard"], "likeness": likeness(text, h["heard"]),
+                         "seconds": h["seconds"], "pauses": h["pauses"],
+                         "voice": spoken[k].get("voice"), "engine": engine_dir.name})
+    return rows
+
+
+def report(args):
+    for engine_dir in engine_dirs(args):
+        for q in languages(args):
+            rows = results(engine_dir, q)
+            total = len(callouts(q))
+            if not rows:
+                continue
+            rows.sort(key=lambda r: r["likeness"])
+            mean = sum(r["likeness"] for r in rows) / len(rows)
+            print(f"\n{q}  {engine_dir.name}  {len(rows)} of {total} callouts heard, "
+                  f"likeness {mean:.2f} on average")
+            for r in rows[:args.worst]:
+                print(f"  {r['likeness']:.2f}  {r['text']}\n        {r['heard']}")
+
+
+def sheet(args):
+    """For the callout-review skill: <out>/audio/<q>.json, numbered as keys/<q>.json is"""
+    out = Path(args.out)
+    (out / "audio").mkdir(parents=True, exist_ok=True)
+    for q in args.lang:
+        keys_file = out / "keys" / f"{q}.json"
+        if not keys_file.exists():
+            sys.exit(f"{keys_file} not found: make the sheets first")
+        by_text = {}
+        for engine_dir in engine_dirs(args):
+            for r in results(engine_dir, q):
+                by_text.setdefault(r["text"], []).append(
+                    {k: r[k] for k in ("engine", "voice", "heard", "likeness", "pauses")})
+        rows = [{"n": k["n"], "text": k["translation"], "spoken": by_text[k["translation"].strip()]}
+                for k in json.loads(keys_file.read_text(encoding="utf-8"))
+                if k["translation"].strip() in by_text]
+        (out / "audio" / f"{q}.json").write_text(
+            json.dumps(rows, ensure_ascii=False, indent=1), encoding="utf-8")
+        engines = sorted({s["engine"] for r in rows for s in r["spoken"]})
+        print(f"{q}: {len(rows)} callouts with audio" + (f" ({', '.join(engines)})" if rows else
+              ": run scripts/callout-audio.py run first"))
+
+
+# ---------------------------------------------------------------------------------------------
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__,
+                                 formatter_class=argparse.RawDescriptionHelpFormatter)
+    sub = ap.add_subparsers(dest="command", required=True)
+
+    def phone_args(p):
+        p.add_argument("--serial", required=True, help="the phone, as adb devices lists it")
+        p.add_argument("--engine", help="speech engine package (default: the phone's default)")
+        p.add_argument("--proxy", action="store_true",
+                       help="give the phone network through this PC while the script runs")
+        p.add_argument("--limit", type=int, help="at most this many new callouts per language")
+        p.add_argument("--per-kind", type=int, default=0, metavar="N",
+                       help="at most N callouts for each combination of strings (default: all)")
+
+    def hear_args(p):
+        p.add_argument("--model", default="medium", help="Whisper model (default: medium)")
+        p.add_argument("--workers", type=int, default=4, help="transcribing processes (default: 4)")
+
+    def lang_args(p):
+        p.add_argument("--lang", nargs="+", metavar="QUALIFIER", help="default: every language")
+
+    p = sub.add_parser("engines", help="list the phone's speech engines")
+    p.add_argument("--serial", required=True)
+    for name in ("speak", "run"):
+        p = sub.add_parser(name)
+        phone_args(p)
+        lang_args(p)
+        if name == "run":
+            hear_args(p)
+    p = sub.add_parser("hear")
+    p.add_argument("--engine", help="default: every engine that has recordings")
+    lang_args(p)
+    hear_args(p)
+    p = sub.add_parser("report")
+    p.add_argument("--engine")
+    p.add_argument("--worst", type=int, default=15, help="how many callouts to show per language")
+    lang_args(p)
+    p = sub.add_parser("sheet")
+    p.add_argument("--out", required=True, help="the callout-review skill's directory")
+    p.add_argument("--engine")
+    p.add_argument("lang", nargs="+", metavar="QUALIFIER")
+    args = ap.parse_args()
+
+    if args.command == "report":
+        return report(args)
+    if args.command == "sheet":
+        return sheet(args)
+    if args.command in ("hear", "run"):
+        ensure_recogniser()
+    if args.command == "hear":
+        for engine_dir in engine_dirs(args):
+            for q in languages(args):
+                hear(args, engine_dir.name, q)
+        return
+
+    phone = Phone(args.serial)
+    signal.signal(signal.SIGTERM, lambda *_: sys.exit(1))
+    try:
+        phone.install()
+        engine, installed = default_engine(phone)
+        if args.command == "engines":
+            print(f"default: {engine}")
+            for e in installed:
+                print(f"  {e}")
+            return
+        engine = args.engine or engine
+        if engine not in installed:
+            sys.exit(f"{engine} isn't on the phone. It has: {', '.join(installed)}")
+        if args.proxy:
+            phone.start_proxy()
+        # One language is transcribed while the next is spoken
+        with ThreadPoolExecutor(1) as hearing:
+            for q in languages(args):
+                speak(args, phone, engine, q)
+                if args.command == "run":
+                    hearing.submit(hear, args, engine, q)
+    finally:
+        phone.tidy()
+
+
+if __name__ == "__main__":
+    main()

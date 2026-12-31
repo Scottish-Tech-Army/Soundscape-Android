@@ -1,6 +1,6 @@
 ---
 name: callout-review
-description: Review how Soundscape's spoken callouts sound in one or more languages, blind - one fresh agent reads only the translated callouts and says what a listener would understand, a second compares that with the English. Finds meaning faults that a side-by-side review reads past. Review only; it never edits translations. Use when the user asks for a blind review, a callout review, or how the callouts sound to a listener. For checking every string against the English, including screens and help, that's [[translation-review]].
+description: Review how Soundscape's spoken callouts sound in one or more languages, blind - one fresh agent reads only the translated callouts and says what a listener would understand, a second compares that with the English, and with what a phone's voice was heard to say if scripts/callout-audio.py has recorded it. Finds meaning faults that a side-by-side review reads past. Review only; it never edits translations. Use when the user asks for a blind review, a callout review, or how the callouts sound to a listener. For checking every string against the English, including screens and help, that's [[translation-review]].
 ---
 
 # Callout review
@@ -34,6 +34,25 @@ in one command each, so that they get the same callouts:
 scripts/render-callouts.py --run --lang <qualifiers>
 python3 .claude/skills/callout-review/scripts/callout_sheets.py make --out <out> <qualifiers>
 ```
+
+### 1b. Audio, if it has been recorded
+
+`scripts/callout-audio.py` has a phone's speech engine say each callout to a
+file, and a speech recogniser write down what it hears. It uses no AI and
+takes about 20 minutes a language, so the user runs it beforehand, usually
+overnight:
+```
+scripts/callout-audio.py run --serial <phone> --proxy [--lang <qualifiers>]
+```
+Never start it as part of a review without being asked: it needs a phone, and
+`--proxy` puts that phone online. If its results are there, add them:
+```
+scripts/callout-audio.py sheet --out <out> <qualifiers>
+```
+This writes `<out>/audio/<q>.json` for the callouts whose text hasn't changed
+since they were recorded, and says how many that is. For a language with none,
+carry on without, and say in the report that it had no audio. A language the
+phone's engine has no voice for (Persian, on Google's) never has any.
 
 ### 2. Blind readers
 
@@ -100,6 +119,10 @@ As each reading arrives, start a second fresh agent for that language:
 > - <out>/strings/<q>.json: for each of those strings, the English, the
 >   comment written for translators, the current text and, if a person other
 >   than the maintainer chose that text, "written_by"
+> - <out>/audio/<q>.json, if it exists: for some of the numbers, what a
+>   phone's speech engine said ("heard", as a speech recogniser wrote it
+>   down), how like the text that is (0 to 1), and the pauses in it
+>   ([start, length] in seconds)
 > - <repo>/translations/guidance/<code>.md and _common.md: recorded
 >   decisions. An entry marked confirmed, agreed or fixed, or listed under
 >   Rejected, is settled: don't raise it as new, but do say if the blind
@@ -120,9 +143,20 @@ As each reading arrives, start a second fresh agent for that language:
 >    those with the same fault.
 > 4. Wording with "written_by" was chosen by a person, usually a native
 >    speaker. You may still report it, but say what a speaker should be asked.
+> 5. If there is audio, read "heard" beside the text for every number that
+>    has it. The recogniser makes mistakes of its own, above all with the
+>    British names, and writes numbers as digits or as words as it pleases:
+>    one odd line is not a finding. Report what repeats and has a cause in
+>    the text: a number, decimal mark, unit or symbol that is never heard or
+>    is heard as something else; a letter or abbreviation read by its name;
+>    an ending written apart that is heard as a separate word; two parts run
+>    together with no pause where the text needs one, or a pause that splits
+>    a phrase. Use kind "spoken" for these, quote what was heard, and name
+>    the engine. Where the text and the audio agree, say nothing.
 >
 > Write a JSON array to <out>/findings/<q>.json, most serious first, each with:
-> - "kind": "meaning", "grammar", "unnatural", "joining" or "english-source"
+> - "kind": "meaning", "grammar", "unnatural", "joining", "spoken" or
+>   "english-source"
 > - "confidence": "high", "medium" or "low"
 > - "changes": an array of {"string", "current", "proposed"}, one for each
 >   string, with resource names and the exact current text; "proposed" is null
@@ -159,6 +193,8 @@ Report, shortest first:
    language's sheet ([[translation-questionnaire]]), not edits.
 4. That the reviewers are the same kind of model that wrote many of the
    translations, so shared blind spots are likely.
+5. Which languages had audio, from which engine, and that a "spoken" finding
+   rests on one engine and a recogniser, not on a listener.
 
 Copy nothing into the repository. `<out>` lasts as long as the session.
 
@@ -170,6 +206,10 @@ Only when the user asks. Then, for each language:
 - Apply with `strings_sync.py validate --revise`, then `apply --revise`.
 - Render again, and read each changed string in place
   (`render-callouts.py --string NAME --lang ...`) before committing.
+- For a "spoken" finding, hear the new text before committing, if the user
+  agrees to the phone being used:
+  `scripts/callout-audio.py run --serial <phone> --proxy --lang <q>` speaks
+  and transcribes only the callouts that changed.
 - Record the changes in `translations/guidance/<code>.md`, update any question
   on the language's sheet that quotes the old wording, and run
   `translation-questionnaire/scripts/check_questionnaires.py`.
