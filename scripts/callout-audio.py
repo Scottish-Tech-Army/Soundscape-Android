@@ -367,16 +367,23 @@ _model = None
 
 def transcribe(job):
     """Run in a worker process: one language's recordings"""
-    global _model
+    global _model, _no_digits
     folder, language, keys, model, threads = job
     from faster_whisper import WhisperModel
     if _model is None:
         _model = WhisperModel(model, device="cpu", compute_type="int8", cpu_threads=threads)
+        # Without the tokens that have a digit in them, the recogniser has to write a number
+        # as the words it heard, which shows the language it was said in and whether it was
+        # "one" or "first"
+        tokens = _model.hf_tokenizer
+        _no_digits = [-1] + [i for i in range(tokens.token_to_id("<|endoftext|>"))
+                             if any(c.isdigit() for c in tokens.decode([i]))]
     folder = Path(folder)
     for k in keys:
         samples = pcm(folder / f"{k}.wav")
         segments, _ = _model.transcribe(samples, language=language, beam_size=5,
-                                        condition_on_previous_text=False)
+                                        condition_on_previous_text=False,
+                                        suppress_tokens=_no_digits)
         heard = " ".join(s.text.strip() for s in segments)
         append_jsonl(folder / "heard.jsonl",
                      {"key": k, "heard": heard, "seconds": round(len(samples) / 16000, 2),

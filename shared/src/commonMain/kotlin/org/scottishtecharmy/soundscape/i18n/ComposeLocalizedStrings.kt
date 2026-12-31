@@ -277,6 +277,9 @@ class ComposeLocalizedStrings : LocalizedStrings {
             return if (language in singularFractionLanguages) 1 else 2
         }
 
+    override val decimalMarkSpokenAsWord: Boolean
+        get() = (getAppLocale() ?: getSystemLocale()).language == "lt"
+
     override val listSeparator: String
         get() = listSeparatorFromMark(get(StringKey.ListSeparator))
 

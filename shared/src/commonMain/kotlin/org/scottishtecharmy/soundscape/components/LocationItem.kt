@@ -98,7 +98,8 @@ fun LocationItem(
         val distance = ruler.distance(userLocation, item.location)
         val bearing = ruler.bearing(userLocation, item.location)
         val localized = ComposeLocalizedStrings()
-        distanceString = formatDistanceAndDirection(distance, bearing, localized)
+        distanceString =
+            formatDistanceAndDirection(distance, bearing, localized, abbreviatedUnit = true)
         distanceStringA11y = formatDistanceAndDirection(
             distance, bearing, localized, forAccessibility = true
         )

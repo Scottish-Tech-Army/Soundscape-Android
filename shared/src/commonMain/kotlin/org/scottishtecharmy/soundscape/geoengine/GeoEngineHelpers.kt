@@ -157,6 +157,13 @@ object DirectionMode {
 var metric = true
 
 /**
+ * A distance, and a direction if there is a [heading], as they are spoken: "1.2 kilometres, North
+ * East". Text on screen asks for [abbreviatedUnit].
+ *
+ * @param abbreviatedUnit write the big unit as "km" rather than as a word. For text on screen;
+ * never for speech, because voices don't agree on what to do with it. Of Google's, the Lithuanian
+ * and Catalan ones say nothing at all for "km", and the Estonian, Romanian and Serbian ones read
+ * it as a word of its own.
  * @param abbreviatedDirection use the abbreviated cardinal ("NW") rather than the word ("north
  * west"). For text on screen where space is tight; never for speech.
  * @param speed the user's speed in m/s, if known. Above
@@ -173,7 +180,8 @@ fun formatDistanceAndDirection(
     directionMode: String = PreferenceDefaults.DIRECTION_MODE,
     forAccessibility: Boolean = false,
     speed: Double = 0.0,
-    abbreviatedDirection: Boolean = false
+    abbreviatedDirection: Boolean = false,
+    abbreviatedUnit: Boolean = false,
 ): String {
     var units = distance
     var bigUnitDivisor = 100
@@ -205,12 +213,15 @@ fun formatDistanceAndDirection(
         distanceText = localized?.getPlural(smallUnitKey, wholeUnits, wholeUnits.toString())
             ?: "$wholeUnits ${if (wholeUnits == 1) "metre" else "metres"}"
     } else {
-        val separator = decimalSeparator(localized, forAccessibility)
+        // A voice that doesn't say the decimal mark is given it as a word, as a screen reader is
+        val markAsWord = forAccessibility ||
+            (!abbreviatedUnit && (localized?.decimalMarkSpokenAsWord == true))
+        val separator = decimalSeparator(localized, markAsWord)
         val formatted = formatDecimal(
             bigUnits,
             decimals = bigUnitDecimals,
             separator = separator,
-            spaceFractionalDigits = forAccessibility,
+            spaceFractionalDigits = markAsWord,
         )
         // Plural rules select on a whole number, but "1.4 km" isn't one, so the fraction never
         // reaches them. Which whole number stands in for it is a per-language question - French
@@ -220,7 +231,8 @@ fun formatDistanceAndDirection(
             if (bigUnitDecimals == 0) round(bigUnits).toInt()
             else localized?.fractionalPluralQuantity ?: 2
         val bigUnitKey = if (metric) {
-            if (forAccessibility) PluralKey.DistanceKmA11y else PluralKey.DistanceKm
+            if (abbreviatedUnit && !forAccessibility) PluralKey.DistanceKm
+            else PluralKey.DistanceKmA11y
         } else {
             PluralKey.DistanceMiles
         }

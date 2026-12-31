@@ -236,10 +236,10 @@ class ManualCalloutsTest {
         assertEquals(4, callout.positionedStrings.size)
         // Individual direction segments (behind/left/ahead/right) are indexed south, west, north,
         // east when heading is due north - see getIndividualDirectionSegments.
-        assertTrue(callout.positionedStrings[0].text.startsWith("South Point. "))
-        assertTrue(callout.positionedStrings[1].text.startsWith("West Point. "))
-        assertTrue(callout.positionedStrings[2].text.startsWith("North Point. "))
-        assertTrue(callout.positionedStrings[3].text.startsWith("East Point. "))
+        assertTrue(callout.positionedStrings[0].text.startsWith("South Point; "))
+        assertTrue(callout.positionedStrings[1].text.startsWith("West Point; "))
+        assertTrue(callout.positionedStrings[2].text.startsWith("North Point; "))
+        assertTrue(callout.positionedStrings[3].text.startsWith("East Point; "))
         for (positionedString in callout.positionedStrings) {
             assertEquals(Earcons.SENSE_POI, positionedString.earcon)
             assertEquals(AudioType.LOCALIZED, positionedString.type)
@@ -287,7 +287,7 @@ class ManualCalloutsTest {
 
         assertNotNull(callout)
         assertEquals(1, callout.positionedStrings.size)
-        assertTrue(callout.positionedStrings[0].text.startsWith("Ahead Landmark. "))
+        assertTrue(callout.positionedStrings[0].text.startsWith("Ahead Landmark; "))
         assertEquals(Earcons.SENSE_POI, callout.positionedStrings[0].earcon)
         assertEquals(AudioType.LOCALIZED, callout.positionedStrings[0].type)
     }

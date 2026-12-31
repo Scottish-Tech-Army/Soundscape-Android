@@ -743,3 +743,23 @@ In a vehicle, «Traveling north along the M8» is followed by one of five phrase
 On Google's engine the separator adds a pause of 0.15 to 0.35 s at the join in tr, hi, ta and zh_Hans (synthesised on a phone, 2026-12-31); the other languages were not synthesised.
 
 **How to apply:** when changing one of the five phrases or a `directions_along_traveling_*` string, replay the callouts (`scripts/render-callouts.py --string DirectionsRoadThenInline`) and read the join. Change the separator there, so that the phrases themselves stay free of leading punctuation.
+
+## C32 — Speech spells the unit out and joins a name with a semicolon (code, 2026-12-31)
+
+Found by hearing the callouts spoken by phone voices (`scripts/callout-audio.py run --targeted`),
+not by reading them.
+
+- **Every spoken distance uses `distance_format_km_a11y`**, the unit as a word. Only text on
+  screen uses `distance_format_km`. Voices don't agree on "km": of Google's, the Lithuanian and
+  Catalan ones said nothing for it, and the Estonian, Romanian, Serbian and Punjabi ones read it
+  as a word or as letters. So `distance_format_km_a11y` is the wording a listener hears, and must
+  read naturally in a sentence ("The beacon is 1.2 kilometres away").
+- **A place's name is joined to where it is with "; "**, in every language: «Marker 1; 1,2
+  Kilometer, Nordost». It was a full stop. After a name ending in a number, voices read "1." as an
+  ordinal in the languages that write "1st" that way («Marker erster» in German, and the same in
+  Bulgarian, Czech, Danish, Estonian, Croatian, Hungarian, Icelandic, Norwegian, Polish, Slovak
+  and Turkish). Google's Hindi voice also read the number after the full stop in English.
+- **Lithuanian decimals are spoken with the mark as a word**, «1 kablelis 2 kilometrai»
+  (`decimalMarkSpokenAsWord`), because its voice read «0,8» as «nulis aštuoni». A language is
+  added to that list only when a voice is heard to drop the mark.
+- Not changed: Korean and Slovak voices say "ampersand" for "&" in a name from the map.

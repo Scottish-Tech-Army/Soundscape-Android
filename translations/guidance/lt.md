@@ -237,3 +237,4 @@ Held at first as Robertas's wording, then changed: see "Status of this file".
 - `directions_name_is_currently` (and 1 like it): «%1$s – dabar %2$s.» → «%1$s, atstumas dabar %2$s.». Heard as: Milngavie Library - now 40 metres (nothing says away).
 - `directions_name_goes_left` (and 1 like it): «%1$s, veda į kairę» → «%1$s, eina į kairę». Heard as: A path, leads to Main Street, leads to the left: two destinations, or a stutter.
 - `directions_close_to_settlement_inline` (and 1 like it): «greta: %1$s» → «netoli: %1$s». Heard as: Near Main Street, right beside Milngavie.
+- 2026-12-31, heard on Google's Lithuanian voice: it says nothing for «km» (so «12 km» was silent) and reads «0,8» as «nulis aštuoni». Spoken distances now use `distance_format_km_a11y` and the mark as a word, «1 kablelis 2 kilometrai»; see `_common.md` C32. The plural after a decimal is the `few` form («kilometrai»), where «kilometro» would be the grammatical one: a question for a speaker.

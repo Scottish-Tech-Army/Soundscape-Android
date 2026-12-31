@@ -226,7 +226,7 @@ private fun LocationDescriptionTextsSection(
             val distance = ruler.distance(userLocation, locationDescription.location)
             val bearing = ruler.bearing(userLocation, locationDescription.location)
             val localized = ComposeLocalizedStrings()
-            formatDistanceAndDirection(distance, bearing, localized) to
+            formatDistanceAndDirection(distance, bearing, localized, abbreviatedUnit = true) to
                     formatDistanceAndDirection(
                         distance,
                         bearing,

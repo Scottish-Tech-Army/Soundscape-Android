@@ -698,7 +698,7 @@
         <item quantity="one">%1$s km</item>
         <item quantity="other">%1$s km</item>
     </plurals>
-    <!-- Accessibility variant of distance_format_km. Used for screen-reader content descriptions where the abbreviation "km" gets mispronounced (e.g. iOS VoiceOver reads "km" as "K M"). Spell the unit out fully. %s is a number, "1.1 kilometres". The singular form is only ever used for exactly 1. -->
+    <!-- The spoken form of distance_format_km: used for every spoken callout and for screen-reader content descriptions, because voices mispronounce the abbreviation "km" or say nothing for it (iOS VoiceOver reads "km" as "K M"). Spell the unit out fully. %s is a number, "1.1 kilometres". The singular form is only ever used for exactly 1. -->
     <plurals name="distance_format_km_a11y">
         <item quantity="one">%1$s kilometre</item>
         <item quantity="other">%1$s kilometres</item>

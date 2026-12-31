@@ -43,7 +43,9 @@ internal fun GpsAccuracyText(
     val waiting = stringResource(Res.string.help_gps_accuracy_waiting)
     val formatted = remember(accuracyMetres) {
         accuracyMetres?.let {
-            formatDistanceAndDirection(it.toDouble(), null, ComposeLocalizedStrings())
+            formatDistanceAndDirection(
+                it.toDouble(), null, ComposeLocalizedStrings(), abbreviatedUnit = true
+            )
         }
     }
     val text = if ((formatted != null) && (quality != null)) {

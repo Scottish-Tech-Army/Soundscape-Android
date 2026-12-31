@@ -416,6 +416,7 @@ fun SharedHomeContent(
                                             bearing,
                                             localized,
                                             abbreviatedDirection = true,
+                                            abbreviatedUnit = true,
                                         ) to formatDistanceAndDirection(
                                             distance,
                                             bearing,
