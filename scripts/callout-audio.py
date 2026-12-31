@@ -18,6 +18,14 @@ It needs no AI and can be left to run overnight. It carries on where it stopped.
     hear     only transcribe recordings that have none yet (needs no phone)
     sheet    for the callout-review skill: what was heard for each numbered callout
 
+A quick test, a few minutes for all languages: the dozen callouts that voices are known to
+get wrong (decimal distances, units, clock and degree directions, road numbers, brackets, "&"
+and "/"). Each decimal is also spoken with its mark taken out and with a space in its place:
+a voice that says one of those exactly as it says the callout is not speaking the mark.
+
+    scripts/callout-audio.py run --serial SERIAL --proxy --targeted
+    scripts/callout-audio.py targeted
+
 Languages are named as in values-<qualifier>, such as pt-rBR. Results are kept in
 app/build/test-output/callout-audio/<engine>/<qualifier>/: one WAV per callout, spoken.jsonl
 and heard.jsonl. A callout whose text has not changed is not spoken or transcribed again.
@@ -112,6 +120,56 @@ def callouts(q, per_kind=0):
             continue
         seen.add(text)
         texts.append(text)
+    return texts
+
+
+# A quick test of the text that voices are known to get wrong, as (what it tests, the id of a
+# callout in the replay). The same callouts are used in every language.
+TARGETS = [
+    ("decimal km", "milngavie-precinct/100-nearby-markers/0"),
+    ("decimal km, beacon", "milngavie-precinct/100-beacon-metric/0"),
+    ("decimal miles", "milngavie-precinct/100-beacon-imperial/0"),
+    ("decimal after a join", "motorway/98/0"),
+    ("slash and decimal", "train/200-around-me-Compass/0"),
+    ("metres", "milngavie-precinct/7/0"),
+    ("clock", "milngavie-precinct/100-around-me-ClockFace/0"),
+    ("degrees", "milngavie-precinct/100-around-me-Degrees/0"),
+    ("road ref", "motorway/6/0"),
+    ("ref and brackets", "train/276/0"),
+    ("junction number", "motorway/29/0"),
+    ("bound stop", "moor-road/360/0"),
+    ("ampersand", "milngavie-precinct/69/2"),
+    # What a screen reader is given for a distance or a size on screen: the mark as a word
+    ("screen reader km", "screen-reader/km"),
+    ("screen reader miles", "screen-reader/miles"),
+    ("screen reader size", "screen-reader/size"),
+]
+DECIMAL = re.compile(r"(?<=\d)[.,٫](?=\d)")
+
+
+def targets(q):
+    """[(what it tests, text)] for this language"""
+    by_id = {line["id"]: line["text"].strip()
+             for line in json.loads((CALLOUTS / f"{q}.json").read_text(encoding="utf-8"))}
+    return [(label, by_id[i]) for label, i in TARGETS if by_id.get(i)]
+
+
+def controls(text):
+    """
+    The same text with its decimal mark taken out and with a space in its place. A voice that
+    says either of these exactly as it says the text is not speaking the mark.
+    """
+    if not DECIMAL.search(text):
+        return {}
+    return {"mark removed": DECIMAL.sub("", text), "space for the mark": DECIMAL.sub(" ", text)}
+
+
+def targeted_texts(q):
+    texts = []
+    for _, text in targets(q):
+        for t in [text, *controls(text).values()]:
+            if t not in texts:
+                texts.append(t)
     return texts
 
 
@@ -212,7 +270,8 @@ def speak(args, phone, engine, q):
     folder = OUT / engine / q
     folder.mkdir(parents=True, exist_ok=True)
     done = read_jsonl(folder / "spoken.jsonl")
-    todo = [t for t in callouts(q, args.per_kind) if key(t) not in done or not (folder / f"{key(t)}.wav").exists()]
+    todo = [t for t in (args.text or (targeted_texts(q) if args.targeted else callouts(q, args.per_kind)))
+            if key(t) not in done or not (folder / f"{key(t)}.wav").exists()]
     if args.limit:
         todo = todo[:args.limit]
     if not todo:
@@ -240,6 +299,8 @@ def speak(args, phone, engine, q):
             end = data.index(b"\n", at)
             k, size, outcome = data[at:end].decode("ascii").split(" ")
             at = end + 1 + int(size)
+            if k not in batch:  # an answer left from an earlier command
+                continue
             if int(size) > 44:
                 (folder / f"{k}.wav").write_bytes(data[end + 1:at])
                 append_jsonl(folder / "spoken.jsonl",
@@ -327,7 +388,8 @@ def hear(args, engine, q):
     folder = OUT / engine / q
     spoken = read_jsonl(folder / "spoken.jsonl")
     heard = read_jsonl(folder / "heard.jsonl")
-    todo = [k for k in spoken if (k not in heard or heard[k]["model"] != args.model)
+    wanted = {key(t) for _, t in targets(q)} if args.targeted else set(spoken)
+    todo = [k for k in spoken if k in wanted and (k not in heard or heard[k]["model"] != args.model)
             and (folder / f"{k}.wav").exists()]
     if not todo:
         return
@@ -386,6 +448,41 @@ def report(args):
                 print(f"  {r['likeness']:.2f}  {r['text']}\n        {r['heard']}")
 
 
+def targeted(args):
+    """What was heard for each of TARGETS, and whether the decimal mark is spoken"""
+    faults = []
+    for q in languages(args):
+        printed = False
+        for engine_dir in engine_dirs(args):
+            folder = engine_dir / q
+            spoken, heard = read_jsonl(folder / "spoken.jsonl"), read_jsonl(folder / "heard.jsonl")
+
+            def audio(text):
+                wav = folder / f"{key(text)}.wav"
+                return hashlib.sha1(wav.read_bytes()).hexdigest() if wav.exists() else None
+
+            rows = [(label, text) for label, text in targets(q) if key(text) in spoken]
+            if not rows:
+                continue
+            printed = True
+            print(f"\n{q}  {engine_dir.name}")
+            for label, text in rows:
+                h = heard.get(key(text), {})
+                verdict = ""
+                same = [name for name, t in controls(text).items() if audio(t) and audio(t) == audio(text)]
+                if same:
+                    verdict = f"   <-- DECIMAL MARK NOT SPOKEN: same audio as with the {same[0]}"
+                    faults.append((q, engine_dir.name, text))
+                elif controls(text):
+                    verdict = "   (mark is spoken)" if all(audio(t) for t in controls(text).values()) \
+                        else "   (no control recording)"
+                print(f"  {label}{verdict}\n      {text}\n      {h.get('heard', '(not transcribed)')}")
+        if not printed:
+            print(f"\n{q}  no recordings")
+    print(f"\n{len(faults)} callouts whose decimal mark is not spoken"
+          + "".join(f"\n  {q}  {e}  {t}" for q, e, t in faults))
+
+
 def sheet(args):
     """For the callout-review skill: <out>/audio/<q>.json, numbered as keys/<q>.json is"""
     out = Path(args.out)
@@ -422,6 +519,10 @@ def main():
         p.add_argument("--proxy", action="store_true",
                        help="give the phone network through this PC while the script runs")
         p.add_argument("--limit", type=int, help="at most this many new callouts per language")
+        p.add_argument("--targeted", action="store_true",
+                       help="only the short list of callouts that voices are known to get wrong")
+        p.add_argument("--text", nargs="+", metavar="TEXT",
+                       help="speak these instead of the callouts, to try a wording (with one --lang)")
         p.add_argument("--per-kind", type=int, default=0, metavar="N",
                        help="at most N callouts for each combination of strings (default: all)")
 
@@ -442,8 +543,12 @@ def main():
             hear_args(p)
     p = sub.add_parser("hear")
     p.add_argument("--engine", help="default: every engine that has recordings")
+    p.add_argument("--targeted", action="store_true")
     lang_args(p)
     hear_args(p)
+    p = sub.add_parser("targeted", help="the results of run --targeted")
+    p.add_argument("--engine")
+    lang_args(p)
     p = sub.add_parser("report")
     p.add_argument("--engine")
     p.add_argument("--worst", type=int, default=15, help="how many callouts to show per language")
@@ -458,6 +563,8 @@ def main():
         return report(args)
     if args.command == "sheet":
         return sheet(args)
+    if args.command == "targeted":
+        return targeted(args)
     if args.command in ("hear", "run"):
         ensure_recogniser()
     if args.command == "hear":

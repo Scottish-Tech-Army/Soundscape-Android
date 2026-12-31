@@ -10,6 +10,10 @@ import android.speech.tts.TextToSpeech;
 import android.speech.tts.UtteranceProgressListener;
 import android.speech.tts.Voice;
 import android.util.Base64;
+import android.text.SpannableStringBuilder;
+import android.text.Spanned;
+import android.text.style.LocaleSpan;
+import android.text.style.TtsSpan;
 import java.io.BufferedReader;
 import java.io.File;
 import java.io.FileInputStream;
@@ -123,6 +127,32 @@ public class Probe extends ContentProvider {
         return out;
     }
 
+    /**
+     * Hints for the engine, to try what it makes of them. ⟦hi|15⟧ marks "15" as Hindi (a
+     * LocaleSpan), and ⟦#|15⟧ marks it as a number to be read as one (a TtsSpan).
+     */
+    private CharSequence marked(String text) {
+        if (text.indexOf('⟦') < 0) return text;
+        SpannableStringBuilder out = new SpannableStringBuilder();
+        int at = 0;
+        while (true) {
+            int open = text.indexOf('⟦', at);
+            int bar = open < 0 ? -1 : text.indexOf('|', open);
+            int close = bar < 0 ? -1 : text.indexOf('⟧', bar);
+            if (close < 0) break;
+            out.append(text, at, open);
+            String how = text.substring(open + 1, bar), inner = text.substring(bar + 1, close);
+            int start = out.length();
+            out.append(inner);
+            Object span = how.equals("#") ? new TtsSpan.CardinalBuilder(inner).build()
+                    : new LocaleSpan(Locale.forLanguageTag(how));
+            out.setSpan(span, start, out.length(), Spanned.SPAN_EXCLUSIVE_EXCLUSIVE);
+            at = close + 1;
+        }
+        out.append(text, at, text.length());
+        return out;
+    }
+
     /** Writes [text] to [f] as speech, and says how that went: "ok", "error -4", "timeout". */
     private String say(TextToSpeech t, String text, File f) throws InterruptedException {
         f.delete();
@@ -134,7 +164,7 @@ public class Probe extends ContentProvider {
             @Override public void onError(String id) { how[0] = "error"; done.countDown(); }
             @Override public void onError(String id, int code) { how[0] = "error " + code; done.countDown(); }
         });
-        if (t.synthesizeToFile(text, new Bundle(), f, "u") != TextToSpeech.SUCCESS) return "refused";
+        if (t.synthesizeToFile(marked(text), new Bundle(), f, "u") != TextToSpeech.SUCCESS) return "refused";
         done.await(60, TimeUnit.SECONDS);
         return how[0];
     }

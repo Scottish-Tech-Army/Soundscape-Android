@@ -77,8 +77,13 @@ A callout that reads well can still be spoken badly. Arabic distances were writt
 scripts/callout-audio.py engines --serial SERIAL            # the phone's speech engines
 scripts/callout-audio.py run --serial SERIAL --proxy        # speak and transcribe every language
 scripts/callout-audio.py report --lang ar                   # the callouts heard least like their text
+scripts/callout-audio.py run --serial SERIAL --proxy --targeted   # a quick test, see below
+scripts/callout-audio.py targeted                           # its results
+scripts/callout-audio.py speak --serial SERIAL --lang hi --text "…"   # try a wording on a voice
 ```
 It uses no AI and carries on where it stopped, so it can be left running overnight: about 20 minutes a language. It builds and installs a small helper (`test-farm/tts-probe`) and removes it afterwards. Most of Google's voices are spoken over the network, and `--proxy` gives the phone that through the PC while the script runs. The script's own help says how to set up the recogniser. Its mistakes with street names are many, so look for what repeats. The `callout-review` skill reads these results when they are there.
+
+`--targeted` speaks only a dozen callouts in each language, the ones that voices are known to get wrong: decimal distances, units, clock and degree directions, road numbers, brackets, "&" and "/", and the decimals as a screen reader is given them ("1 point 2 kilometres"). Each decimal is also spoken with its mark taken out and with a space in its place. A voice that says either exactly as it says the callout is not speaking the mark, which shows it without relying on the recogniser.
 
 ### Reviewing only what changed
 
