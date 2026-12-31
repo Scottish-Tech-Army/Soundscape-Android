@@ -1,5 +1,7 @@
 package org.scottishtecharmy.soundscape.geoengine.headtracking
 
+import org.scottishtecharmy.soundscape.i18n.resolveGrammarMarkers
+import org.scottishtecharmy.soundscape.i18n.protectName
 import kotlinx.coroutines.CoroutineDispatcher
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
@@ -33,13 +35,13 @@ sealed interface HeadTrackerAnnouncement {
 suspend fun HeadTrackerAnnouncement.text(): String = when (this) {
     is HeadTrackerAnnouncement.Connected ->
         if (batteryPercent != null) {
-            getString(Res.string.head_tracker_connected_battery, deviceName ?: "", batteryPercent)
+            resolveGrammarMarkers(getString(Res.string.head_tracker_connected_battery, protectName(deviceName ?: ""), batteryPercent))
         } else {
-            getString(Res.string.head_tracker_connected, deviceName ?: "")
+            resolveGrammarMarkers(getString(Res.string.head_tracker_connected, protectName(deviceName ?: "")))
         }
     HeadTrackerAnnouncement.Calibrated -> getString(Res.string.head_tracker_calibrated)
     is HeadTrackerAnnouncement.Disconnected ->
-        getString(Res.string.head_tracker_disconnected, deviceName ?: "")
+        resolveGrammarMarkers(getString(Res.string.head_tracker_disconnected, protectName(deviceName ?: "")))
     is HeadTrackerAnnouncement.BatteryLow ->
         getString(Res.string.head_tracker_battery_low, batteryPercent)
 }

@@ -257,3 +257,5 @@ Left for a speaker: `beacon_action_mute_beacon` «பீக்கனை மு�
 - Map names: `osm_picnic_area` / `_table` «பிக்னிக் …», `osm_townhall` «நகராட்சி அலுவலகம்», `osm_telephone` «பொதுத் தொலைபேசி», `osm_waste_disposal` «குப்பை கொட்டும் இடம்», `osm_hearing_aids` «காது கேட்கும் கருவிக் கடை», `osm_upholsterer` «மரச்சாமான் மெத்தை உறை அமைப்பவர்», `osm_apartments` «அடுக்குமாடிக் கட்டிடம்», `osm_trophy` «பரிசுக் கோப்பைக் கடை», `osm_electronics` and `osm_consumer_electronics_store` «எலக்ட்ரானிக்ஸ் கடை», `osm_doityourself` «வீடு பழுதுபார்ப்புப் பொருட்கள் கடை», `osm_estate_agent` «ரியல் எஸ்டேட் முகவர்», `osm_attraction` «சுற்றுலாத் தலம்», `osm_generic_landmark` «அடையாளக் குறி», `osm_jersey_barrier` «கான்கிரீட் தடுப்பு».
 
 Not changed: `osm_boutique` and `osm_defibrillator` (Q15). The scavenger-hunt callouts can't take «{ta:%1$s இல்}» until `RoutePlayer` resolves grammar markers.
+
+**2026-12-31 — route beacon callouts take the marker.** `RoutePlayer` now resolves grammar markers, so `behavior_scavenger_hunt_callout_next_flag` and `_short_route` say «{ta:%1$s இல்} பீக்கன் அமைக்கப்பட்டது…», as `action_beacon_started` does (TA-G3).

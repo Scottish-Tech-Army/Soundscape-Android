@@ -1,5 +1,7 @@
 package org.scottishtecharmy.soundscape.services
 
+import org.scottishtecharmy.soundscape.i18n.resolveGrammarMarkers
+import org.scottishtecharmy.soundscape.i18n.protectName
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
@@ -112,7 +114,7 @@ class RoutePlayer(
             // A route with no waypoints has nothing to play
             if (route.markers.isEmpty()) return@launch
             val routeData = if (reverse) {
-                val reverseName = getString(Res.string.route_reverse_name, route.route.name)
+                val reverseName = resolveGrammarMarkers(getString(Res.string.route_reverse_name, protectName(route.route.name)))
                 RouteWithMarkers(
                     RouteEntity(route.route.routeId, reverseName, route.route.description),
                     route.markers.reversed()
@@ -162,10 +164,9 @@ class RoutePlayer(
                                     moveToNext(false)
                                 } else {
                                     // We've reached the end of the route
-                                    val endOfRouteText = getString(
+                                    val endOfRouteText = resolveGrammarMarkers(getString(
                                         Res.string.route_end_completed_accessibility,
-                                        route.route.name
-                                    )
+                                        protectName(route.route.name)))
                                     service.speakText(
                                         endOfRouteText,
                                         AudioType.STANDARD
@@ -198,9 +199,9 @@ class RoutePlayer(
                     val beaconSetText =
                         if (route.markers.size > 1) {
                             kotlinx.coroutines.runBlocking {
-                                getString(
+                                resolveGrammarMarkers(getString(
                                     Res.string.behavior_scavenger_hunt_callout_next_flag,
-                                    route.markers[index].name,
+                                    protectName(route.markers[index].name),
                                     formatDistanceAndDirection(
                                         distance,
                                         null,
@@ -208,19 +209,19 @@ class RoutePlayer(
                                     ),
                                     (index + 1).toString(),
                                     (route.markers.size).toString()
-                                )
+                                ))
                             }
                         } else {
                             kotlinx.coroutines.runBlocking {
-                                getString(
+                                resolveGrammarMarkers(getString(
                                     Res.string.behavior_scavenger_hunt_callout_next_flag_short_route,
-                                    route.markers[index].name,
+                                    protectName(route.markers[index].name),
                                     formatDistanceAndDirection(
                                         distance,
                                         null,
                                         ComposeLocalizedStrings()
                                     )
-                                )
+                                ))
                             }
                         }
                     if (userInitiated) service.clearTextToSpeechQueue()

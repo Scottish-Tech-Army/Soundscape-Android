@@ -1,5 +1,6 @@
 package org.scottishtecharmy.soundscape.screens.home.offlinemaps
 
+import org.scottishtecharmy.soundscape.i18n.protectName
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
@@ -273,7 +274,7 @@ fun OfflineMapsScreenContent(
                         text = if (fileResult is ExtractFileResult.Importing) {
                             stringResource(Res.string.offline_maps_importing)
                         } else if (fileResult is ExtractFileResult.Exporting) {
-                            stringResource(Res.string.offline_maps_exporting, fileResult.name)
+                            resolveGrammarMarkers(stringResource(Res.string.offline_maps_exporting, protectName(fileResult.name)))
                         } else resolveGrammarMarkers(
                             stringResource(
                                 if (caching) Res.string.offline_maps_caching
@@ -363,12 +364,12 @@ private fun OfflineMapsList(
         // The outcome of the last import or saved copy, spoken as it appears.
         val fileMessage = when (fileResult) {
             is ExtractFileResult.Imported ->
-                stringResource(Res.string.offline_maps_import_done, fileResult.name)
+                resolveGrammarMarkers(stringResource(Res.string.offline_maps_import_done, protectName(fileResult.name)))
             ExtractFileResult.NotAnExtract ->
                 stringResource(Res.string.offline_maps_import_not_a_map)
             ExtractFileResult.ImportFailed -> stringResource(Res.string.offline_maps_import_failed)
             is ExtractFileResult.Exported ->
-                stringResource(Res.string.offline_maps_export_done, fileResult.name)
+                resolveGrammarMarkers(stringResource(Res.string.offline_maps_export_done, protectName(fileResult.name)))
             ExtractFileResult.ExportFailed -> stringResource(Res.string.offline_maps_export_failed)
             ExtractFileResult.Importing, is ExtractFileResult.Exporting, null -> null
         }
