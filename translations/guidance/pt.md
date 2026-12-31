@@ -240,3 +240,13 @@ The two `first_launch_callouts_example_*` texts changed with «continua à esque
 - `osm_watering_place` «Abrevadouro» → «Bebedouro para animais»: the old word is Spanish, not Portuguese.
 
 Left out: the iOS button names in `first_launch_permissions_location_always` (they look like the Brazilian labels; not checked on a pt-PT device). Two faults were in code and are fixed there: the app's own words got no article after «para» («para Plataforma», «para Marco do correio»), so the word table in `GrammarMarkers.kt` now has the first words of the unnamed-place names (not sports or trades, which take no article as a label); and the on-foot «À frente, M80, a caminhar em direção a nordeste» was spoken on a motorway below vehicle speed, where the callout is now just «À frente, M80».
+
+**2026-12-31 — low findings of the 2026-12-30 review applied, no speaker involved.** All AI choices, `unconfirmed`. 55 strings.
+- U+2011 non-breaking hyphens replaced by ordinary hyphens in 19 strings («adicioná-lo», «encontra-se»); some speech engines pause at them.
+- European names for Brazilian ones: `osm_pier` «Pontão», `osm_gallows` «Forca», `osm_car_wash` «Lavagem de automóveis», `osm_bbq` «Grelhador», `osm_hostel` «Hostel», `osm_newsagent` «Loja de jornais e revistas», `osm_police` «Esquadra de polícia», `osm_rescue_station` «Posto de salvamento», `osm_cave_entrance` «Entrada de gruta», `osm_scaffolder` «Montador de andaimes», `osm_charity` «Loja solidária», `osm_estate_agent` «Imobiliária», `osm_rugby_union` «Râguebi», `osm_rugby_league` «Râguebi de treze», `osm_boules` «Petanca», `osm_billiards` «Bilhar», `osm_ambulance_station` «Base de ambulâncias».
+- Explicit «você» removed from four help texts («a escolha do caminho é sua»); masculine «ajuda-o», «o ajude», «virado» removed from three (C15). `first_launch_callouts_message` departs from Microsoft's wording for that reason.
+- `directions_towards_settlement` «rumo a %1$s»: «em direção a» was heard twice in «A viajar em direção a nordeste na M80 em direção a Cumbernauld».
+- `confect_name_to_locked_gate`, `_no_access_gate` and their `_via` forms take «um» («para um portão trancado»).
+- `relative_left_right_direction_ahead` «À frente»; the two scavenger-hunt callouts say «Sinal de Áudio definido em»; the three full-screen map buttons are labels with a capital; `location_detail_action_edit_hint` «notas»; `faq_why_not_every_business_question` «estabelecimentos».
+
+Not changed: `osm_helipad` (Q9), `help_config_voices_content` (Q10).
