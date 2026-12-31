@@ -71,8 +71,8 @@
     <string name="routes_action_deleted">Rota excluída</string>
     <string name="routes_action_created">Rota criada</string>
     <string name="routes_no_routes_title">Introdução às rotas</string>
-    <string name="routes_no_routes_hint_1">Crie uma rota para você mesmo ou para outra pessoa. Use o botão “Novo” no canto superior direito da tela e, em seguida, adicione um conjunto de favoritos como localizadores para montar a rota.</string>
-    <string name="routes_no_routes_hint_2">Enquanto você percorre sua rota, o Soundscape anuncia cada localizador ao chegar nele. Em seguida, o Sinalizador Sonoro avança automaticamente para o localizador seguinte.</string>
+    <string name="routes_no_routes_hint_1">Crie uma rota para você ou para outra pessoa. Use o botão “Novo” no canto superior direito da tela e, em seguida, adicione um conjunto de favoritos como localizadores para montar a rota.</string>
+    <string name="routes_no_routes_hint_2">Enquanto você percorre sua rota, o Soundscape anuncia cada localizador quando você chega a ele. Em seguida, o Sinalizador Sonoro avança automaticamente para o localizador seguinte.</string>
     <string name="routes_sort_by_name">Classificar por Nome</string>
     <string name="routes_sort_by_distance">Classificar por Distância</string>
     <string name="markers_title">Favoritos</string>
@@ -238,7 +238,7 @@
     <string name="help_offline_limitations_heading">Baixar um mapa offline</string>
     <string name="help_offline_limitations_description">1. Abra o menu e selecione *Mapas Offline*.\n\n2. Selecione um mapa em *Mapas offline nas proximidades*.\n\n3. Selecione *Baixar mapa offline*.\n\nOs mapas podem ser grandes, então use Wi-Fi se puder.</string>
     <string name="help_offline_import_description">Se você não consegue baixar um mapa offline, alguém que consiga pode enviar o arquivo do mapa para você, por exemplo em um aplicativo de mensagens. Para instalá-lo, abra *Mapas Offline*, selecione *Importar mapa offline de um arquivo* e escolha o arquivo.</string>
-    <string name="help_offline_share_description">Para passar um mapa baixado para outra pessoa, abra *Mapas Offline*, selecione o mapa e depois selecione *Compartilhar mapa offline*. Os arquivos de mapas costumam ser grandes demais para e-mail, mas podem ser enviados em muitos aplicativos de mensagens ou diretamente para um celular próximo. Em celulares Android, *Salvar uma cópia* salva o arquivo onde você escolher, por exemplo em um pen drive.</string>
+    <string name="help_offline_share_description">Para passar um mapa baixado para outra pessoa, abra *Mapas Offline*, selecione o mapa e depois selecione *Compartilhar mapa offline*. Os arquivos de mapas costumam ser grandes demais para e-mail, mas podem ser enviados em muitos aplicativos de mensagens ou diretamente para um telefone próximo. Em telefones Android, *Salvar uma cópia* salva o arquivo onde você escolher, por exemplo em um pen drive.</string>
     <string name="help_offline_troubleshooting_heading">Sem um mapa offline</string>
     <string name="help_offline_troubleshooting_description">As notificações ainda podem funcionar em lugares que você visitou há pouco tempo, porque o telefone guarda alguns dados do mapa por um tempo. A pesquisa encontra apenas os seus favoritos. Tudo volta ao normal quando o telefone estiver online de novo.</string>
     <string name="help_orient_page_title">Ao Meu Redor</string>
@@ -483,9 +483,9 @@
     <string name="settings_units_imperial">Imperial (Pés)</string>
     <string name="settings_units_metric">Métrico (Metros)</string>
     <string name="last_entry_in_list"> e %1$s</string>
-    <string name="location_detail_full_screen_hint">deixar o mapa em tela cheia</string>
-    <string name="location_detail_exit_full_screen_hint">sair do mapa em tela cheia</string>
-    <string name="directions_near_road_and_settlement">Perto {pt:de %1$s} e perto {pt:de %2$s}</string>
+    <string name="location_detail_full_screen_hint">Exibir o mapa em tela cheia</string>
+    <string name="location_detail_exit_full_screen_hint">Sair do mapa em tela cheia</string>
+    <string name="directions_near_road_and_settlement">Próximo {pt:a %1$s} e perto {pt:de %2$s}</string>
     <string name="directions_cardinal_north">Norte</string>
     <string name="directions_cardinal_north_east">Nordeste</string>
     <string name="directions_cardinal_east">Leste</string>
@@ -527,7 +527,7 @@
     <string name="settings_use_value">usar</string>
     <string name="street_preview_exit">Sair da simulação de localização</string>
     <string name="settings_travel_recording">Habilitar a gravação de viagens</string>
-    <string name="settings_travel_recording_description">Guarda um registro dos lugares por onde você passou na última hora, para nos ajudar a investigar problemas. Ele fica no seu celular, a menos que você opte por incluí-lo ao contatar o suporte.</string>
+    <string name="settings_travel_recording_description">Guarda um registro dos lugares por onde você passou na última hora, para nos ajudar a investigar problemas. Ele fica no seu telefone, a menos que você opte por incluí-lo ao contatar o suporte.</string>
     <string name="settings_alpha_features">Habilitar recursos de teste alfa</string>
     <string name="settings_alpha_features_description">Mostra as configurações de recursos que ainda estão em teste. Eles podem estar incompletos ou não ser confiáveis.</string>
     <string name="settings_record_head_tracker_input">Gravar os dados do sensor de rastreamento de cabeça</string>
@@ -601,8 +601,8 @@
     <string name="offline_map_type_state">Todo o estado ou província</string>
     <string name="offline_map_type_country">Todo o país</string>
     <string name="offline_map_storage_title">Armazenamento de mapas offline</string>
-    <string name="offline_map_storage_description">Você pode baixar mapas e armazená‑los no telefone para que o Soundscape funcione sem conexão com a Internet. Por padrão, os mapas são salvos no armazenamento externo do seu aparelho, mas você pode escolher outro local aqui.</string>
-    <string name="text_field_clear_text">limpar o texto</string>
+    <string name="offline_map_storage_description">Você pode baixar mapas e armazená‑los no telefone para que o Soundscape funcione sem conexão com a Internet. Por padrão, os mapas são salvos no armazenamento externo do telefone, mas você pode escolher outro local aqui.</string>
+    <string name="text_field_clear_text">Limpar texto</string>
     <string name="text_field_paste">Colar</string>
     <string name="marker_name_description_hint">editar o nome do favorito</string>
     <string name="annotation_description_hint">adicionar uma nota opcional que ajude você a reconhecer este favorito mais tarde</string>
@@ -615,13 +615,13 @@
     <string name="offline_maps_importing">Importando mapa offline</string>
     <string name="offline_maps_import_done">Mapa offline %1$s importado</string>
     <string name="offline_maps_import_not_a_map">Esse arquivo não é um mapa offline do Soundscape, ou está corrompido.</string>
-    <string name="offline_maps_import_failed">Não foi possível importar o mapa offline. Verifique se o celular tem espaço livre suficiente.</string>
+    <string name="offline_maps_import_failed">Não foi possível importar o mapa offline. Verifique se o telefone tem espaço livre suficiente.</string>
     <string name="offline_maps_exporting">Salvando uma cópia do mapa offline %1$s</string>
     <string name="offline_maps_export_done">Cópia do mapa offline %1$s salva</string>
     <string name="offline_maps_export_failed">Não foi possível salvar a cópia. Verifique se há espaço livre suficiente no local em que você a está salvando.</string>
     <string name="offline_map_details_share">Compartilhar mapa offline</string>
     <string name="offline_map_details_save_copy">Salvar uma cópia (%1$s)</string>
-    <string name="settings_reset_button">Redefinir Ajustes Padrão</string>
+    <string name="settings_reset_button">Restaurar Ajustes Padrão</string>
     <string name="settings_reset_button_hint">redefinir os ajustes para os padrões e reiniciar o aplicativo.</string>
     <string name="settings_reset_dialog_title">Tem certeza?</string>
     <string name="settings_reset_dialog_message">Redefinir os ajustes excluirá todas as configurações que você definiu no aplicativo. Deseja continuar?</string>
@@ -807,13 +807,13 @@ Continue relatando quaisquer problemas, por menores que sejam, por meio de “Co
     <string name="osm_ice_stock">Eisstock</string>
     <string name="osm_gymnastics">Ginástica</string>
     <string name="osm_football">Futebol</string>
-    <string name="osm_field_hockey">Hóquei em Campo</string>
+    <string name="osm_field_hockey">Hóquei sobre Grama</string>
     <string name="osm_equestrian">Equitação</string>
     <string name="osm_cycling">Ciclismo</string>
     <string name="osm_curling">Curling</string>
     <string name="osm_cricket_nets">Redes de Críquete</string>
-    <string name="osm_cliff_diving">Mergulho de Penhasco</string>
-    <string name="osm_boules">Pétanque</string>
+    <string name="osm_cliff_diving">Salto de Penhasco</string>
+    <string name="osm_boules">Petanca</string>
     <string name="osm_bobsleigh">Bobsleigh</string>
     <string name="osm_baseball">Beisebol</string>
     <string name="osm_aikido">Aikido</string>
@@ -890,7 +890,7 @@ Continue relatando quaisquer problemas, por menores que sejam, por meio de “Co
     <string name="osm_canoe">Canoagem</string>
     <string name="osm_scuba_diving">Mergulho autônomo</string>
     <string name="osm_fishing">Pesca</string>
-    <string name="osm_optician">Óptica</string>
+    <string name="osm_optician">Ótica</string>
     <string name="osm_confectionery">Loja de doces</string>
     <string name="osm_bunker">Bunker</string>
     <string name="osm_sleeping_pods">Cápsulas para dormir</string>
@@ -900,7 +900,7 @@ Continue relatando quaisquer problemas, por menores que sejam, por meio de “Co
     <string name="osm_toboggan">Pista de trenó</string>
     <string name="osm_skiing">Esqui</string>
     <string name="osm_rc_car">Pista de carros de controle remoto</string>
-    <string name="osm_paddle_tennis">Pádel</string>
+    <string name="osm_paddle_tennis">Padel</string>
     <string name="osm_hockey">Hóquei</string>
     <string name="osm_fencing">Esgrima</string>
     <string name="osm_bowls">Campo de Bocha na Grama</string>
@@ -988,7 +988,7 @@ Continue relatando quaisquer problemas, por menores que sejam, por meio de “Co
     <string name="osm_public">Edifício Público</string>
     <string name="osm_dormitory">Alojamento</string>
     <string name="osm_apartments">Prédio de Apartamentos</string>
-    <string name="osm_internet_cafe">Cibercafé</string>
+    <string name="osm_internet_cafe">Lan house</string>
     <string name="osm_shoe_shop">Loja de calçados</string>
     <string name="osm_generic_shop">Loja</string>
     <string name="osm_coffee_shop">Cafeteria</string>
@@ -1003,7 +1003,7 @@ Continue relatando quaisquer problemas, por menores que sejam, por meio de “Co
     <string name="osm_shooting">Campo de tiro</string>
     <string name="osm_rugby_union">Rúgbi</string>
     <string name="osm_orienteering">Corrida de orientação</string>
-    <string name="osm_netball">Netebol</string>
+    <string name="osm_netball">Netball</string>
     <string name="osm_motor">Automobilismo</string>
     <string name="osm_kitesurfing">Kitesurf</string>
     <string name="osm_karting">Kartódromo</string>
@@ -1052,7 +1052,7 @@ Continue relatando quaisquer problemas, por menores que sejam, por meio de “Co
     <string name="osm_bunker_silo">Silo trincheira</string>
     <string name="osm_hackerspace">Hackerspace</string>
     <string name="osm_lifeguard_base">Posto de Salva-vidas</string>
-    <string name="osm_roofer">Profissional de Telhados</string>
+    <string name="osm_roofer">Telhadista</string>
     <string name="osm_rigger">Oficina de Cabos para Veleiros</string>
     <string name="osm_parquet_layer">Instalador de Parquet</string>
     <string name="osm_gardener">Jardineiro</string>
@@ -1125,7 +1125,7 @@ Continue relatando quaisquer problemas, por menores que sejam, por meio de “Co
     <string name="osm_private_investigator">Detetive particular</string>
     <string name="osm_government">Órgão governamental</string>
     <string name="osm_forestry">Escritório florestal</string>
-    <string name="osm_estate_agent">Corretor de imóveis</string>
+    <string name="osm_estate_agent">Imobiliária</string>
     <string name="osm_spring">Nascente</string>
     <string name="osm_golf_course">Campo de Golfe</string>
     <string name="osm_ses_station">Posto da defesa civil</string>
@@ -1419,7 +1419,7 @@ Continue relatando quaisquer problemas, por menores que sejam, por meio de “Co
     <string name="street_description_relative_after">{pt:Na %1$s}, logo {pt:após %2$s}</string>
     <string name="street_description_intersection">Perto do cruzamento {pt:de %1$s}</string>
     <string name="general_error_add_marker_duplicate">Já existe um favorito na rota neste local. Você não pode adicioná‑lo novamente.</string>
-    <string name="settings_explanation">As configurações do aplicativo estão agrupadas abaixo. Toque em um grupo para expandi‑lo e ver as opções disponíveis.</string>
+    <string name="settings_explanation">Os ajustes do aplicativo estão agrupados abaixo. Toque em um grupo para expandi‑lo e ver as opções disponíveis.</string>
     <string name="settings_section_units_description">Selecione as unidades de medida a serem usadas para distâncias</string>
     <string name="settings_section_search_network">Modo de Pesquisa</string>
     <string name="settings_section_search_network_description">Controle se a pesquisa usa apenas dados offline</string>
@@ -1439,7 +1439,7 @@ Continue relatando quaisquer problemas, por menores que sejam, por meio de “Co
     <string name="menu_no_routes">Nenhuma rota salva</string>
     <string name="menu_main_menu">Menu principal</string>
     <string name="first_launch_permissions_physical_activity">Atividade física</string>
-    <string name="first_launch_permissions_physical_activity_disclosure">Obrigatória. O Soundscape usa o contador de passos do celular para saber quando você está andando, por exemplo quando desceu de um veículo ou parou. Os dados dos seus passos ficam no celular.</string>
+    <string name="first_launch_permissions_physical_activity_disclosure">Obrigatória. O Soundscape usa o contador de passos do telefone para saber quando você está andando, por exemplo quando desceu de um veículo ou parou. Os dados dos seus passos ficam no telefone.</string>
     <string name="menu_media_controls">Controles de Mídia</string>
     <string name="settings_section_media_controls">Modo dos controles de mídia</string>
     <string name="settings_section_media_controls_description">Esta configuração define como funcionam os botões de controle de mídia dos seus fones de ouvido ou do controle remoto.</string>
@@ -1556,7 +1556,7 @@ Continue relatando quaisquer problemas, por menores que sejam, por meio de “Co
     <string name="settings_mix_audio_description">Quando desativado, outros aplicativos de áudio serão pausados e os controles de mídia na tela de bloqueio estarão disponíveis</string>
     <string name="settings_head_tracking">Ativar rastreamento de cabeça</string>
     <string name="settings_head_tracking_description">Posiciona o áudio espacial em relação à direção para a qual sua cabeça está voltada, usando dados de movimento de AirPods compatíveis, Bose Frames ou um IMU Bluetooth externo. Calibra automaticamente enquanto você caminha.</string>
-    <string name="settings_head_tracking_description_android">O áudio 3D gira com a sua cabeça em vez de com o celular. Funciona com Bose Frames ou com um sensor de movimento Bluetooth WitMotion usado na cabeça. Os primeiros 30 segundos de movimento são usados para calibrar o rastreamento de cabeça e, depois disso, a direção da sua cabeça controla a posição de todo o áudio.</string>
+    <string name="settings_head_tracking_description_android">O áudio 3D gira com a sua cabeça em vez de com o telefone. Funciona com Bose Frames ou com um sensor de movimento Bluetooth WitMotion usado na cabeça. Os primeiros 30 segundos de movimento são usados para calibrar o rastreamento de cabeça e, depois disso, a direção da sua cabeça controla a posição de todo o áudio.</string>
     <string name="head_tracker_connected">Sensor de rastreamento de cabeça %1$s conectado</string>
     <string name="head_tracker_connected_battery">Sensor de rastreamento de cabeça %1$s conectado, bateria em %2$d por cento</string>
     <string name="head_tracker_calibrated">Rastreamento de cabeça calibrado, agora a direção da sua cabeça controla o áudio</string>
@@ -1682,7 +1682,7 @@ Continue relatando quaisquer problemas, por menores que sejam, por meio de “Co
     <string name="directions_generic_tram">linha do bonde</string>
     <string name="ios_permission_location_when_in_use">O Soundscape precisa da sua localização para fornecer navegação por áudio e descrever seus arredores.</string>
     <string name="ios_permission_location_always">O Soundscape precisa da sua localização para fornecer navegação por áudio mesmo quando o aplicativo está em segundo plano.</string>
-    <string name="ios_permission_motion">O Soundscape usa dados de movimento para detectar a direção para a qual você está voltado, saber quando você está andando e orientar as notificações de áudio em relação aos seus arredores.</string>
+    <string name="ios_permission_motion">O Soundscape usa dados de movimento para detectar a direção em que você está de frente, saber quando você está andando e orientar as notificações de áudio em relação aos seus arredores.</string>
     <string name="ios_permission_bluetooth">O Soundscape usa Bluetooth para descobrir fones de ouvido com rastreamento de cabeça e outros dispositivos de áudio e conectar-se a eles.</string>
     <string name="route_detail_edit_remove_waypoint_hint">remover este localizador da rota</string>
     <string name="route_detail_edit_remove_waypoint_alert_message">O localizador %1$s será removido desta rota. O favorito em si não será excluído. Deseja continuar?</string>
@@ -1724,7 +1724,7 @@ Continue relatando quaisquer problemas, por menores que sejam, por meio de “Co
     <string name="help_gps_accuracy_good">boa</string>
     <string name="help_gps_accuracy_ok">aceitável</string>
     <string name="help_gps_accuracy_poor">ruim</string>
-    <string name="help_gps_accuracy_waiting">Aguardando uma posição do seu celular…</string>
+    <string name="help_gps_accuracy_waiting">Aguardando uma posição do seu telefone…</string>
     <string name="beacon_action_callout_beacon">Anunciar Sinalizador</string>
     <string name="callouts_action_more_info">Mais Informações</string>
     <string name="menu_beacon_info">Informações do Sinalizador</string>
