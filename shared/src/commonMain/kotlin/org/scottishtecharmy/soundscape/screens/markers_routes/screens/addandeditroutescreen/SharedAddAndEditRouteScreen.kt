@@ -1,5 +1,7 @@
 package org.scottishtecharmy.soundscape.screens.markers_routes.screens.addandeditroutescreen
 
+import org.scottishtecharmy.soundscape.i18n.resolveGrammarMarkers
+import org.scottishtecharmy.soundscape.i18n.protectName
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -199,7 +201,7 @@ fun SharedAddAndEditRouteScreen(
             onDismissRequest = { waypointToRemove = null },
             title = { Text(stringResource(Res.string.settings_reset_dialog_title)) },
             text = {
-                Text(stringResource(Res.string.route_detail_edit_remove_waypoint_alert_message, waypoint.name))
+                Text(resolveGrammarMarkers(stringResource(Res.string.route_detail_edit_remove_waypoint_alert_message, protectName(waypoint.name))))
             },
             confirmButton = {
                 TextButton(

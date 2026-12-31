@@ -1,5 +1,7 @@
 package org.scottishtecharmy.soundscape.screens.home.settings
 
+import org.scottishtecharmy.soundscape.i18n.resolveGrammarMarkers
+import org.scottishtecharmy.soundscape.i18n.protectName
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -250,14 +252,14 @@ private fun headTrackerStatusText(state: HeadTrackerState?): String? {
     return when (state.status) {
         HeadTrackingStatus.Disconnected -> stringResource(Res.string.head_tracker_status_searching)
         HeadTrackingStatus.Connected -> if (battery != null) {
-            stringResource(Res.string.head_tracker_connected_battery, name, battery)
+            resolveGrammarMarkers(stringResource(Res.string.head_tracker_connected_battery, protectName(name), battery))
         } else {
-            stringResource(Res.string.head_tracker_connected, name)
+            resolveGrammarMarkers(stringResource(Res.string.head_tracker_connected, protectName(name)))
         }
         HeadTrackingStatus.Calibrated -> if (battery != null) {
-            stringResource(Res.string.head_tracker_status_calibrated_battery, name, battery)
+            resolveGrammarMarkers(stringResource(Res.string.head_tracker_status_calibrated_battery, protectName(name), battery))
         } else {
-            stringResource(Res.string.head_tracker_status_calibrated, name)
+            resolveGrammarMarkers(stringResource(Res.string.head_tracker_status_calibrated, protectName(name)))
         }
         HeadTrackingStatus.Inactive, HeadTrackingStatus.Unavailable -> null
     }

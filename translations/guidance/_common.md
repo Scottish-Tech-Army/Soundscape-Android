@@ -184,8 +184,13 @@ Some languages have a form that depends only on the sound of the name that
 follows or precedes it. Translators write both forms, and
 `resolveGrammarMarkers()` (`shared/.../i18n/GrammarMarkers.kt`) keeps the
 right one once the name has been filled in. It covers text formatted
-through `LocalizedStrings` (all callouts) and the offline-maps and Terms
-screens.
+through `LocalizedStrings` (all callouts) and, since 2026-12-31, every other
+string that a name is filled into: the route callouts and reversed-route name
+(`RoutePlayer`), the head-tracker announcements and status, and the
+offline-maps, open-in-map-app, troubleshooting, route-editing and Terms
+screens. Before that, Korean «%1$s을(를)» in `offline_maps_import_done` was
+shown as written. Code that fills a name into a string with `stringResource`
+or `getString` must wrap it: `resolveGrammarMarkers(… protectName(name) …)`.
 
 | Language | Marker | Chosen by |
 |---|---|---|

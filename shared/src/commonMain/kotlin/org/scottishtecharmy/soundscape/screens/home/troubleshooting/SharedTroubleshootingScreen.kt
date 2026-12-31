@@ -1,5 +1,7 @@
 package org.scottishtecharmy.soundscape.screens.home.troubleshooting
 
+import org.scottishtecharmy.soundscape.i18n.resolveGrammarMarkers
+import org.scottishtecharmy.soundscape.i18n.protectName
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
@@ -282,7 +284,7 @@ private fun CheckAudio(
     )
     if (voiceName != null) {
         Text(
-            text = stringResource(Res.string.troubleshooting_audio_voice, voiceName),
+            text = resolveGrammarMarkers(stringResource(Res.string.troubleshooting_audio_voice, protectName(voiceName))),
             style = MaterialTheme.typography.bodyLarge,
             color = MaterialTheme.colorScheme.onSurface,
             modifier = Modifier.testTag("troubleshootingVoice"),

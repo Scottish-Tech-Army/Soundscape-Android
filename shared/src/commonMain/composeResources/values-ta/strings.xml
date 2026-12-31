@@ -382,8 +382,8 @@
     <string name="advanced_markers_and_routes_description">இந்தத் திரை குறிப்பான்கள் மற்றும் பாதைகளை ஏற்றுமதி அல்லது இறக்குமதி செய்யவும், ஏற்கனவே உள்ள அனைத்து குறிப்பான்கள் மற்றும் பாதைகளையும் நீக்கவும் அனுமதிக்கிறது.</string>
     <string name="ui_back_button_title">பின்செல்</string>
     <string name="behavior_experiences_route_nav_title">பாதை விவரங்கள்</string>
-    <string name="behavior_scavenger_hunt_callout_next_flag">%1$s இல் பீக்கன் அமைக்கப்பட்டது, %2$s தொலைவில், %4$s இல் %3$s</string>
-    <string name="behavior_scavenger_hunt_callout_next_flag_short_route">%1$s இல் பீக்கன் அமைக்கப்பட்டது, %2$s தொலைவில்</string>
+    <string name="behavior_scavenger_hunt_callout_next_flag">{ta:%1$s இல்} பீக்கன் அமைக்கப்பட்டது, %2$s தொலைவில், %4$s இல் %3$s</string>
+    <string name="behavior_scavenger_hunt_callout_next_flag_short_route">{ta:%1$s இல்} பீக்கன் அமைக்கப்பட்டது, %2$s தொலைவில்</string>
     <string name="help_configuration_section_title">Soundscape-ஐ கட்டமைத்தல்</string>
     <string name="help_getting_started_section_title">தொடங்குதல்</string>
     <string name="help_more_help_section_title">மேலும் உதவி</string>

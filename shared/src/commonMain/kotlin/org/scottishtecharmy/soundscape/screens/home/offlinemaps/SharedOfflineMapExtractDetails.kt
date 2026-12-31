@@ -1,5 +1,7 @@
 package org.scottishtecharmy.soundscape.screens.home.offlinemaps
 
+import org.scottishtecharmy.soundscape.i18n.resolveGrammarMarkers
+import org.scottishtecharmy.soundscape.i18n.protectName
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
@@ -241,7 +243,7 @@ private fun MapExtractTextsSection(
         verticalArrangement = Arrangement.spacedBy(spacing.small),
     ) {
         Text(
-            text = stringResource(Res.string.offline_map_details_name, details.localName),
+            text = resolveGrammarMarkers(stringResource(Res.string.offline_map_details_name, protectName(details.localName))),
             style = MaterialTheme.typography.titleLarge,
             color = MaterialTheme.colorScheme.onSurface,
         )
@@ -328,17 +330,16 @@ private fun MapExtractTextsSection(
                     tint = MaterialTheme.colorScheme.onSurface,
                 )
                 Text(
-                    text = stringResource(Res.string.offline_map_details_city_list, cities),
+                    text = resolveGrammarMarkers(stringResource(Res.string.offline_map_details_city_list, protectName(cities))),
                     style = MaterialTheme.typography.bodyMedium,
                     color = MaterialTheme.colorScheme.onSurface,
                 )
             }
             if (details.alternateCities.isNotEmpty() && details.localCities.isNotEmpty()) {
                 Text(
-                    text = stringResource(
+                    text = resolveGrammarMarkers(stringResource(
                         Res.string.offline_map_details_alternate_city_list,
-                        details.alternateCities,
-                    ),
+                        protectName(details.alternateCities))),
                     style = MaterialTheme.typography.bodyMedium,
                     color = MaterialTheme.colorScheme.onSurface,
                 )

@@ -1,5 +1,7 @@
 package org.scottishtecharmy.soundscape.screens.home.locationDetails
 
+import org.scottishtecharmy.soundscape.i18n.resolveGrammarMarkers
+import org.scottishtecharmy.soundscape.i18n.protectName
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -133,7 +135,7 @@ fun rememberMapAppLauncher(
 /** "Open in Waze" once an app is remembered, "Open in Maps App" until then. */
 @Composable
 fun MapAppLauncher.label(): String =
-    preferred?.let { stringResource(Res.string.location_detail_action_open_in_named_app, it.name) }
+    preferred?.let { resolveGrammarMarkers(stringResource(Res.string.location_detail_action_open_in_named_app, protectName(it.name))) }
         ?: stringResource(Res.string.location_detail_action_open_in_app)
 
 /**
@@ -153,7 +155,7 @@ internal fun OpenInMapAppButton(
         icon = Icons.AutoMirrored.Filled.OpenInNew,
         text = launcher.label(),
         talkbackHint = if (preferred != null) {
-            stringResource(Res.string.location_detail_action_open_in_named_app_hint, preferred.name)
+            resolveGrammarMarkers(stringResource(Res.string.location_detail_action_open_in_named_app_hint, protectName(preferred.name)))
         } else {
             stringResource(Res.string.location_detail_action_open_in_app_hint)
         },
