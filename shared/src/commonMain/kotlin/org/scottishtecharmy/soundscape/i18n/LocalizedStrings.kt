@@ -26,6 +26,13 @@ interface LocalizedStrings {
     val fractionalPluralQuantity: Int get() = 2
 
     /**
+     * Whether a spoken decimal has its mark written as a word, "1 kablelis 2", as a screen reader
+     * is given it. For a language whose voices don't say the mark: Google's Lithuanian voice
+     * reads "0,8" as "nulis aštuoni", zero eight.
+     */
+    val decimalMarkSpokenAsWord: Boolean get() = false
+
+    /**
      * What goes between two parts of a phrase that are joined in code, such as the distance and
      * the direction of "15 metres, South East", or the names in a spoken list. It is the
      * language's own comma with the space that follows it: ", " in English, "، " in Persian and

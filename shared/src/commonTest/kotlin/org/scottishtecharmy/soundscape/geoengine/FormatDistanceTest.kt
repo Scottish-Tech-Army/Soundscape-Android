@@ -15,6 +15,7 @@ import kotlin.test.assertEquals
  */
 private class FakeLocalizedStrings(
     override val fractionalPluralQuantity: Int = 2,
+    override val decimalMarkSpokenAsWord: Boolean = false,
 ) : LocalizedStrings {
     override fun get(key: StringKey, vararg args: Any?): String = when (key) {
         StringKey.NumberDecimalSeparator -> "."
@@ -146,9 +147,9 @@ class FormatDistanceTest {
 
     @Test
     fun bigUnitsUnderTenGetOneDecimalPlace() {
-        assertEquals("DistanceKm[2](1.4)", format(1400.0))
-        assertEquals("DistanceKm[2](3.5)", format(3456.0))
-        assertEquals("DistanceKm[2](9.9)", format(9876.0))
+        assertEquals("DistanceKmA11y[2](1.4)", format(1400.0))
+        assertEquals("DistanceKmA11y[2](3.5)", format(3456.0))
+        assertEquals("DistanceKmA11y[2](9.9)", format(9876.0))
     }
 
     /**
@@ -157,9 +158,9 @@ class FormatDistanceTest {
      */
     @Test
     fun wholeBigUnitsDropTheDecimalPlace() {
-        assertEquals("DistanceKm[1](1)", format(1000.0))
-        assertEquals("DistanceKm[2](2)", format(2010.0))
-        assertEquals("DistanceKm[9](9)", format(8970.0))
+        assertEquals("DistanceKmA11y[1](1)", format(1000.0))
+        assertEquals("DistanceKmA11y[2](2)", format(2010.0))
+        assertEquals("DistanceKmA11y[9](9)", format(8970.0))
     }
 
     /**
@@ -168,8 +169,8 @@ class FormatDistanceTest {
      */
     @Test
     fun bigUnitsOverTenRoundToWholeUnits() {
-        assertEquals("DistanceKm[12](12)", format(12345.0))
-        assertEquals("DistanceKm[43](43)", format(43210.0))
+        assertEquals("DistanceKmA11y[12](12)", format(12345.0))
+        assertEquals("DistanceKmA11y[43](43)", format(43210.0))
     }
 
     /**
@@ -178,14 +179,14 @@ class FormatDistanceTest {
      */
     @Test
     fun bigUnitsRoundingUpToTenDropTheDecimalPlace() {
-        assertEquals("DistanceKm[10](10)", format(9960.0))
+        assertEquals("DistanceKmA11y[10](10)", format(9960.0))
     }
 
     @Test
     fun aboveThirtyMilesPerHourEverythingIsInBigUnits() {
         val fast = UserGeometry.BIG_UNIT_SPEED_THRESHOLD_MPS + 1.0
-        assertEquals("DistanceKm[2](0.2)", format(155.0, speed = fast))
-        assertEquals("DistanceKm[2](0.8)", format(800.0, speed = fast))
+        assertEquals("DistanceKmA11y[2](0.2)", format(155.0, speed = fast))
+        assertEquals("DistanceKmA11y[2](0.8)", format(800.0, speed = fast))
     }
 
     @Test
@@ -201,6 +202,36 @@ class FormatDistanceTest {
     @Test
     fun distancesTooShortForBigUnitsStayInSmallUnitsAtSpeed() {
         assertEquals("DistanceMeters[30](30)", format(30.0, speed = 30.0))
+    }
+
+    /**
+     * Speech has the unit as a word, because voices don't agree on what "km" is: some say
+     * nothing for it. Only text on screen abbreviates it.
+     */
+    @Test
+    fun onlyTextOnScreenAbbreviatesTheUnit() {
+        assertEquals("DistanceKmA11y[2](1.4)", format(1400.0))
+        assertEquals(
+            "DistanceKm[2](1.4)",
+            formatDistanceAndDirection(1400.0, null, localized, abbreviatedUnit = true)
+        )
+    }
+
+    /**
+     * A voice that doesn't say the decimal mark - Google's Lithuanian one reads "0,8" as "zero
+     * eight" - is given it as a word, as a screen reader is. Text on screen keeps the mark.
+     */
+    @Test
+    fun aLanguageWhoseVoicesSkipTheDecimalMarkHearsItAsAWord() {
+        val strings = FakeLocalizedStrings(decimalMarkSpokenAsWord = true)
+        assertEquals(
+            "DistanceKmA11y[2](1 point 4)", formatDistanceAndDirection(1400.0, null, strings)
+        )
+        assertEquals("DistanceKmA11y[12](12)", formatDistanceAndDirection(12345.0, null, strings))
+        assertEquals(
+            "DistanceKm[2](1.4)",
+            formatDistanceAndDirection(1400.0, null, strings, abbreviatedUnit = true)
+        )
     }
 
     /**
@@ -260,9 +291,9 @@ class FormatDistanceTest {
      */
     @Test
     fun onlyExactlyOneBigUnitSelectsTheSingularForm() {
-        assertEquals("DistanceKm[1](1)", format(1000.0))
-        assertEquals("DistanceKm[2](1.1)", format(1100.0))
-        assertEquals("DistanceKm[2](2)", format(2000.0))
+        assertEquals("DistanceKmA11y[1](1)", format(1000.0))
+        assertEquals("DistanceKmA11y[2](1.1)", format(1100.0))
+        assertEquals("DistanceKmA11y[2](2)", format(2000.0))
         metric = false
         assertEquals("DistanceMiles[1](1)", format(1609.0))
     }

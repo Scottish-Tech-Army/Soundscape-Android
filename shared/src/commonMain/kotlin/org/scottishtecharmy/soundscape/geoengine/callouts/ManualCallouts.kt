@@ -28,6 +28,16 @@ import org.scottishtecharmy.soundscape.i18n.StringKey
 import org.scottishtecharmy.soundscape.screens.home.data.LocationDescription
 
 /**
+ * What joins a place's name to where it is, "Hynds Travel; 15 metres, North". It was a full stop,
+ * but a name that ends in a number then reads as an ordinal in the many languages that write
+ * "1st" as "1.": Google's German voice said "Marker erster" for "Marker 1. 1,2 km". Its Hindi voice
+ * also read the number after the full stop in English. A semicolon gives the same pause in every
+ * voice that was tried, and a colon does too, but a comma runs into a decimal comma and a dash is
+ * read as a range, "1 bis 1,2".
+ */
+internal const val NAME_THEN_WHERE = "; "
+
+/**
  * The "Beacon is currently <distance> away" callout, spoken from the beacon's own direction.
  *
  * Shared by the automatic distance updates (see AutoCallout, which decides *when* one is due) and
@@ -343,7 +353,7 @@ fun buildWhatsAroundMeCallout(
                     val poiLocation =
                         getDistanceToFeature(userGeometry.location, feature, userGeometry.ruler)
                     val name = (feature as MvtFeature).getText(localizedStrings)
-                    val text = "${name.text}. ${
+                    val text = "${name.text}$NAME_THEN_WHERE${
                         formatDistanceAndDirection(
                             poiLocation.distance,
                             poiLocation.heading,
@@ -422,7 +432,7 @@ fun buildAheadOfMeCallout(
                     val poiLocation =
                         getDistanceToFeature(userGeometry.location, feature, userGeometry.ruler)
                     val name = (feature as MvtFeature).getText(localizedStrings)
-                    val text = "${name.text}. ${
+                    val text = "${name.text}$NAME_THEN_WHERE${
                         formatDistanceAndDirection(
                             poiLocation.distance,
                             poiLocation.heading,
@@ -501,7 +511,7 @@ fun buildNearbyMarkersCallout(
                             (feature as MvtFeature).getText(localizedStrings)
                         val markerLocation =
                             getDistanceToFeature(userGeometry.location, feature, userGeometry.ruler)
-                        val text = "${featureText.text}. ${
+                        val text = "${featureText.text}$NAME_THEN_WHERE${
                             formatDistanceAndDirection(
                                 markerLocation.distance,
                                 markerLocation.heading,
