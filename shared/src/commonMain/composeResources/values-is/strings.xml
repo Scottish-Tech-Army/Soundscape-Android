@@ -1573,6 +1573,7 @@ Vinsamlegast haltu áfram að láta okkur vita af öllum vandamálum, sama hvers
     <string name="directions_on_road_and_settlement">Á {is-dat:%1$s} og nálægt %2$s</string>
     <string name="directions_on_road_at_junction">Á {is-dat:%1$s} við %2$s</string>
     <string name="directions_at_junction_inline">við %1$s</string>
+    <string name="directions_road_then_inline">%1$s %2$s</string>
     <string name="directions_on_road_and_settlement_since">Á {is-dat:%1$s} og nálægt %2$s, %3$s frá %4$s</string>
     <string name="directions_towards_settlement">í átt að %1$s, %2$s í burtu</string>
     <string name="directions_away_from_settlement">burt frá %1$s, %2$s fyrir aftan þig</string>

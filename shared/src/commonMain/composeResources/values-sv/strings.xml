@@ -1573,6 +1573,7 @@ Fortsätt gärna rapportera eventuella problem, hur små de än är, via ”Kont
     <string name="directions_on_road_and_settlement">{sv:På %1$s} och nära %2$s</string>
     <string name="directions_on_road_at_junction">{sv:På %1$s} vid %2$s</string>
     <string name="directions_at_junction_inline">vid %1$s</string>
+    <string name="directions_road_then_inline">%1$s %2$s</string>
     <string name="directions_on_road_and_settlement_since">{sv:På %1$s} och nära %2$s, %3$s efter %4$s</string>
     <string name="directions_towards_settlement">mot %1$s, %2$s bort</string>
     <string name="directions_away_from_settlement">bort från %1$s, %2$s bakom dig</string>

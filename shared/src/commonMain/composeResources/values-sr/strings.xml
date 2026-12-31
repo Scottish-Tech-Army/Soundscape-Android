@@ -595,6 +595,7 @@
     <string name="directions_on_road_and_settlement">На {sr-loc:%1$s} и у близини %2$s</string>
     <string name="directions_on_road_at_junction">На {sr-loc:%1$s} код %2$s</string>
     <string name="directions_at_junction_inline">код %1$s</string>
+    <string name="directions_road_then_inline">%1$s %2$s</string>
     <string name="directions_on_road_and_settlement_since">На {sr-loc:%1$s} и у близини %2$s, %3$s после %4$s</string>
     <string name="directions_towards_settlement">према %1$s, удаљеност %2$s</string>
     <string name="directions_away_from_settlement">удаљавајући се од %1$s, %2$s иза вас</string>

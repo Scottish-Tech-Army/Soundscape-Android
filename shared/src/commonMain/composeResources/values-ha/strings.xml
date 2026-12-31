@@ -1025,6 +1025,7 @@ Da fatan za a ci gaba da ba da rahoton duk wata matsala, ko da ƙarama ce, ta ha
     <string name="directions_on_road_and_settlement">A kan %1$s kuma daf da %2$s</string>
     <string name="directions_on_road_at_junction">A kan %1$s a %2$s</string>
     <string name="directions_at_junction_inline">a %1$s</string>
+    <string name="directions_road_then_inline">%1$s %2$s</string>
     <string name="directions_on_road_and_settlement_since">A kan %1$s kuma daf da %2$s, %3$s bayan an wuce %4$s</string>
     <string name="directions_towards_settlement">a alkiblar %1$s, mai nisan %2$s</string>
     <string name="directions_away_from_settlement">ana barin %1$s, %2$s a bayanku</string>

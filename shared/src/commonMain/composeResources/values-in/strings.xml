@@ -1025,6 +1025,7 @@ Silakan terus laporkan masalah apa pun, sekecil apa pun itu, melalui “Hubungi 
     <string name="directions_on_road_and_settlement">Di %1$s, tidak jauh dari %2$s</string>
     <string name="directions_on_road_at_junction">Di %1$s pada %2$s</string>
     <string name="directions_at_junction_inline">pada %1$s</string>
+    <string name="directions_road_then_inline">%1$s %2$s</string>
     <string name="directions_on_road_and_settlement_since">Di %1$s, tidak jauh dari %2$s, %3$s setelah %4$s</string>
     <string name="directions_towards_settlement">menuju %1$s, %2$s jauhnya</string>
     <string name="directions_away_from_settlement">menjauh dari %1$s, %2$s di belakang Anda</string>

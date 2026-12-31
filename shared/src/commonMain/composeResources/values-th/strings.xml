@@ -575,6 +575,7 @@
     <string name="directions_on_road_and_settlement">บน %1$s ใกล้ %2$s</string>
     <string name="directions_on_road_at_junction">บน %1$s ที่ %2$s</string>
     <string name="directions_at_junction_inline">ที่ %1$s</string>
+    <string name="directions_road_then_inline">%1$s %2$s</string>
     <string name="directions_on_road_and_settlement_since">บน %1$s ใกล้ %2$s เดินทางมาแล้ว %3$s นับจาก %4$s</string>
     <string name="directions_towards_settlement">มุ่งหน้า %1$s ห่างออกไป %2$s</string>
     <string name="directions_away_from_settlement">ออกห่างจาก %1$s ซึ่งอยู่ด้านหลังคุณ %2$s</string>

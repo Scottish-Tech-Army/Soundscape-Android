@@ -1573,6 +1573,7 @@ Ilmoita meille jatkossakin kaikista ongelmista, olivatpa ne kuinka pieniä tahan
     <string name="directions_on_road_and_settlement">{Tiellä %1$s} ja lähellä kohdetta %2$s</string>
     <string name="directions_on_road_at_junction">{Tiellä %1$s}, %2$s</string>
     <string name="directions_at_junction_inline">kohdassa %1$s</string>
+    <string name="directions_road_then_inline">%1$s %2$s</string>
     <string name="directions_on_road_and_settlement_since">{Tiellä %1$s} ja lähellä kohdetta %2$s, %3$s asemalta %4$s</string>
     <string name="directions_towards_settlement">kohti kohdetta %1$s, etäisyys %2$s</string>
     <string name="directions_away_from_settlement">poispäin kohteesta %1$s, %2$s takanasi</string>

@@ -932,6 +932,7 @@
     <string name="directions_on_road_and_settlement">على %1$s، بالقرب من %2$s</string>
     <string name="directions_on_road_at_junction">على %1$s عند %2$s</string>
     <string name="directions_at_junction_inline">عند %1$s</string>
+    <string name="directions_road_then_inline">%1$s %2$s</string>
     <string name="directions_on_road_and_settlement_since">على %1$s، بالقرب من %2$s، %3$s بعد %4$s</string>
     <string name="directions_towards_settlement">باتجاه %1$s، على بعد %2$s</string>
     <string name="directions_away_from_settlement">مبتعدًا عن %1$s، وهي خلفك على بعد %2$s</string>

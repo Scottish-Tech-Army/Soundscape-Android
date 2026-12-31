@@ -1237,6 +1237,7 @@
     <string name="directions_on_road_and_settlement">{mr:%1$s|वर} आणि {mr:%2$s|च्या जवळपास}</string>
     <string name="directions_on_road_at_junction">{mr:%1$s|वर} %2$s येथे</string>
     <string name="directions_at_junction_inline">%1$s येथे</string>
+    <string name="directions_road_then_inline">%1$s, %2$s</string>
     <string name="directions_on_road_and_settlement_since">{mr:%1$s|वर} आणि {mr:%2$s|च्या जवळपास}, {mr:%4$s|पासून} %3$s</string>
     <string name="directions_towards_settlement">{mr:%1$s|कडे}, %2$s अंतरावर</string>
     <string name="directions_away_from_settlement">{mr:%1$s|पासून} दूर जात, %2$s तुमच्या मागे</string>

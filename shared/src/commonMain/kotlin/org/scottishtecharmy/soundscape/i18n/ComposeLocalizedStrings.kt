@@ -168,6 +168,7 @@ import org.scottishtecharmy.soundscape.resources.directions_on_road_and_settleme
 import org.scottishtecharmy.soundscape.resources.directions_on_road_at_junction
 import org.scottishtecharmy.soundscape.resources.directions_approaching_name
 import org.scottishtecharmy.soundscape.resources.directions_at_junction_inline
+import org.scottishtecharmy.soundscape.resources.directions_road_then_inline
 import org.scottishtecharmy.soundscape.resources.directions_towards_settlement
 import org.scottishtecharmy.soundscape.resources.directions_away_from_settlement
 import org.scottishtecharmy.soundscape.resources.directions_near_settlement_inline
@@ -420,6 +421,7 @@ class ComposeLocalizedStrings : LocalizedStrings {
         StringKey.DirectionsOnRoadAndSettlement -> Res.string.directions_on_road_and_settlement
         StringKey.DirectionsOnRoadAtJunction -> Res.string.directions_on_road_at_junction
         StringKey.DirectionsAtJunctionInline -> Res.string.directions_at_junction_inline
+        StringKey.DirectionsRoadThenInline -> Res.string.directions_road_then_inline
         StringKey.DirectionsOnRoadAndSettlementSince -> Res.string.directions_on_road_and_settlement_since
         StringKey.DirectionsTowardsSettlement -> Res.string.directions_towards_settlement
         StringKey.DirectionsAwayFromSettlement -> Res.string.directions_away_from_settlement

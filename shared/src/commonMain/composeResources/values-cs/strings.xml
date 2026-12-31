@@ -940,6 +940,7 @@
     <string name="directions_on_road_and_settlement">Na {cs-loc:%1$s} a blízko %2$s</string>
     <string name="directions_on_road_at_junction">Na {cs-loc:%1$s} u %2$s</string>
     <string name="directions_at_junction_inline">u %1$s</string>
+    <string name="directions_road_then_inline">%1$s, %2$s</string>
     <string name="directions_on_road_and_settlement_since">Na {cs-loc:%1$s}, blízko %2$s, %3$s za %4$s</string>
     <string name="directions_towards_settlement">směr %1$s, vzdálenost %2$s</string>
     <string name="directions_away_from_settlement">směrem od %1$s, %2$s za vámi</string>

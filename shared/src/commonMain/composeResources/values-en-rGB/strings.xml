@@ -1573,6 +1573,7 @@ Please continue to report any problems, however small, through “Contact suppor
     <string name="directions_on_road_and_settlement">On {en:%1$s} and close to %2$s</string>
     <string name="directions_on_road_at_junction">On {en:%1$s} at %2$s</string>
     <string name="directions_at_junction_inline">at %1$s</string>
+    <string name="directions_road_then_inline">%1$s %2$s</string>
     <string name="directions_on_road_and_settlement_since">On {en:%1$s}, close to %2$s, %3$s past %4$s</string>
     <string name="directions_towards_settlement">towards %1$s, %2$s away</string>
     <string name="directions_away_from_settlement">away from %1$s, %2$s behind you</string>

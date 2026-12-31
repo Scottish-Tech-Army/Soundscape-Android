@@ -717,8 +717,8 @@ class MvtTileTest {
 
         assertNotNull(result)
         assertEquals(
-            "DirectionsAlongTravelingN(DirectionsRoadWithRefAndName(A81, Glasgow Road)) " +
-                "DirectionsTowardsSettlement(Milngavie, DistanceKm(0.7))",
+            "DirectionsRoadThenInline(DirectionsAlongTravelingN(DirectionsRoadWithRefAndName(A81, Glasgow Road)), " +
+                "DirectionsTowardsSettlement(Milngavie, DistanceKm(0.7)))",
             result!!.text
         )
     }
@@ -831,8 +831,8 @@ class MvtTileTest {
 
         assertNotNull(result)
         assertEquals(
-            "DirectionsAlongTravelingS(DirectionsRoadWithRefAndName(A8, Glasgow and Edinburgh Road)) " +
-                "DirectionsAwayFromSettlement(Carnbroe, DistanceKm(0.9))",
+            "DirectionsRoadThenInline(DirectionsAlongTravelingS(DirectionsRoadWithRefAndName(A8, Glasgow and Edinburgh Road)), " +
+                "DirectionsAwayFromSettlement(Carnbroe, DistanceKm(0.9)))",
             result!!.text
         )
     }
@@ -852,8 +852,8 @@ class MvtTileTest {
 
         assertNotNull(result)
         assertEquals(
-            "DirectionsAlongTravelingN(DirectionsRoadWithRefAndName(A8, Glasgow and Edinburgh Road)) " +
-                "DirectionsTowardsSettlement(Carnbroe, DistanceKm(0.9))",
+            "DirectionsRoadThenInline(DirectionsAlongTravelingN(DirectionsRoadWithRefAndName(A8, Glasgow and Edinburgh Road)), " +
+                "DirectionsTowardsSettlement(Carnbroe, DistanceKm(0.9)))",
             result!!.text
         )
     }

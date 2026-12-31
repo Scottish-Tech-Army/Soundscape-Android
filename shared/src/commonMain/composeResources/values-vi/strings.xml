@@ -811,6 +811,7 @@ Vui lòng tiếp tục báo cáo bất kỳ vấn đề nào bạn gặp phải,
     <string name="directions_on_road_and_settlement">Trên %1$s, gần %2$s</string>
     <string name="directions_on_road_at_junction">Trên %1$s tại %2$s</string>
     <string name="directions_at_junction_inline">tại %1$s</string>
+    <string name="directions_road_then_inline">%1$s %2$s</string>
     <string name="directions_on_road_and_settlement_since">Trên %1$s, gần %2$s, đã đi %3$s kể từ %4$s</string>
     <string name="directions_towards_settlement">hướng về %1$s, cách %2$s</string>
     <string name="directions_away_from_settlement">rời xa %1$s, cách bạn %2$s ở phía sau</string>

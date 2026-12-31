@@ -1144,6 +1144,7 @@ Palun anna edaspidigi kõigist probleemidest teada, olgu need kui tahes väikese
     <string name="directions_on_road_and_settlement">{Teel %1$s}, %2$s lähedal</string>
     <string name="directions_on_road_at_junction">{Teel %1$s}, %2$s juures</string>
     <string name="directions_at_junction_inline">%1$s juures</string>
+    <string name="directions_road_then_inline">%1$s, %2$s</string>
     <string name="directions_on_road_and_settlement_since">{Teel %1$s}, %2$s lähedal, %3$s tagasi oli peatus %4$s</string>
     <string name="directions_towards_settlement">%1$s suunas, sinna on %2$s</string>
     <string name="directions_away_from_settlement">asulast %1$s eemale, %2$s selja taga</string>

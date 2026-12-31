@@ -193,6 +193,7 @@ enum class StringKey {
     DirectionsOnRoadAndSettlement,
     DirectionsOnRoadAtJunction,
     DirectionsAtJunctionInline,
+    DirectionsRoadThenInline,
     DirectionsOnRoadAndSettlementSince,
     DirectionsTowardsSettlement,
     DirectionsAwayFromSettlement,
