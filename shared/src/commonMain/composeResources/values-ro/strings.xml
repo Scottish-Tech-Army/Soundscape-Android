@@ -1589,6 +1589,7 @@ Te rugăm să continui să ne raportezi orice problemă, oricât de mică, prin 
     <string name="directions_on_road_and_settlement">Pe {ro-def:%1$s}, aproape de %2$s</string>
     <string name="directions_on_road_at_junction">Pe {ro-def:%1$s} la %2$s</string>
     <string name="directions_at_junction_inline">la %1$s</string>
+    <string name="directions_road_then_inline">%1$s %2$s</string>
     <string name="directions_on_road_and_settlement_since">Pe {ro-def:%1$s}, aproape de %2$s, la %3$s după %4$s</string>
     <string name="directions_towards_settlement">spre %1$s, la %2$s distanță</string>
     <string name="directions_away_from_settlement">cu %1$s la %2$s în urma ta</string>

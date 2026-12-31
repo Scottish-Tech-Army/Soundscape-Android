@@ -864,6 +864,18 @@ class GrammarMarkersTest {
     }
 
     @Test
+    fun portugueseAppWordsForUnnamedPlacesTakeTheirArticle() {
+        assertEquals("Caminho para a Plataforma", pt("Caminho {pt:para Plataforma}"))
+        assertEquals("Caminho para o Marco do correio", pt("Caminho {pt:para Marco do correio}"))
+        assertEquals("Caminho para o Contentor de reciclagem", pt("Caminho {pt:para Contentor de reciclagem}"))
+        assertEquals("Caminho para a Caixa de Correio", pt("Caminho {pt:para Caixa de Correio}"))
+        assertEquals("Caminho para a Lixeira de Reciclagem", pt("Caminho {pt:para Lixeira de Reciclagem}"))
+        assertEquals("Rua para o Playground", pt("Rua {pt:para Playground}"))
+        assertEquals("perto dos Semáforos", pt("perto {pt:de Semáforos}"))
+        assertEquals("junto às Ruínas", pt("junto {pt:a Ruínas}"))
+    }
+
+    @Test
     fun portugueseNamesOwnArticleFuses() {
         assertEquals("perto da Brasileira", pt("perto {pt:de A Brasileira}"))
     }

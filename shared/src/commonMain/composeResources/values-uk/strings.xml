@@ -1605,6 +1605,7 @@
     <string name="directions_on_road_and_settlement">На {uk-loc:%1$s}, поблизу %2$s</string>
     <string name="directions_on_road_at_junction">На {uk-loc:%1$s} біля %2$s</string>
     <string name="directions_at_junction_inline">біля %1$s</string>
+    <string name="directions_road_then_inline">%1$s, %2$s</string>
     <string name="directions_on_road_and_settlement_since">На {uk-loc:%1$s}, поблизу %2$s, %3$s після %4$s</string>
     <string name="directions_towards_settlement">попереду %1$s, за %2$s</string>
     <string name="directions_away_from_settlement">віддаляючись від %1$s, %2$s позаду вас</string>

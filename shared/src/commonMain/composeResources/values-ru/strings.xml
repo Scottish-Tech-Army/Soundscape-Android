@@ -1605,6 +1605,7 @@
     <string name="directions_on_road_and_settlement">На {ru-loc:%1$s}, недалеко от %2$s</string>
     <string name="directions_on_road_at_junction">На {ru-loc:%1$s} у %2$s</string>
     <string name="directions_at_junction_inline">у %1$s</string>
+    <string name="directions_road_then_inline">%1$s %2$s</string>
     <string name="directions_on_road_and_settlement_since">На {ru-loc:%1$s}, недалеко от %2$s, %3$s после %4$s</string>
     <string name="directions_towards_settlement">в направлении %1$s, на расстоянии %2$s</string>
     <string name="directions_away_from_settlement">удаляясь от %1$s, %2$s позади вас</string>

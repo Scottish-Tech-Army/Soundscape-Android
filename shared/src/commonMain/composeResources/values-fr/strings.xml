@@ -1589,6 +1589,7 @@ Merci de continuer à nous signaler tout problème, aussi minime soit-il, via «
     <string name="directions_on_road_and_settlement">{fr:Sur %1$s} et près {fr:de %2$s}</string>
     <string name="directions_on_road_at_junction">{fr:Sur %1$s} {fr:à %2$s}</string>
     <string name="directions_at_junction_inline">{fr:à %1$s}</string>
+    <string name="directions_road_then_inline">%1$s %2$s</string>
     <string name="directions_on_road_and_settlement_since">{fr:Sur %1$s} et près {fr:de %2$s}, %3$s {fr:depuis %4$s}</string>
     <string name="directions_towards_settlement">{fr:vers %1$s}, à %2$s</string>
     <string name="directions_away_from_settlement">en vous éloignant {fr:de %1$s}, à %2$s derrière vous</string>

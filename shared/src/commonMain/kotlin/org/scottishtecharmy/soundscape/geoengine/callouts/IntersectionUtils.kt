@@ -917,9 +917,15 @@ fun addIntersectionCalloutFromDescription(
                 // app did ("Heading north along Moor Road"), but keeping the road first:
                 // "Ahead Moor Road, heading north". The heading is the road's own once it's
                 // snapped to it, so a straight road doesn't flicker between north and northeast.
+                // Not on a motorway, where nobody is on foot: this callout is only reached there
+                // below vehicle speed, in a queue or in the first seconds of a location fix, and
+                // the walking wording of most languages ("a caminhar", "walking northeast") was
+                // spoken to a passenger. English "heading" hid it.
                 val heading = description.userGeometry.snappedHeading()
                 val calloutText =
-                    if ((heading != null) && description.userGeometry.inMotion())
+                    if ((heading != null) && description.userGeometry.inMotion() &&
+                        (nearestRoad.featureValue != "motorway")
+                    )
                         getAheadRoadHeading(localized, heading.toInt(), roadName)
                     else
                         aheadText

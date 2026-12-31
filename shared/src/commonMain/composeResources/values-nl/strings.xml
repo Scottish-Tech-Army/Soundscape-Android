@@ -1573,6 +1573,7 @@ Meld eventuele problemen, hoe klein ook, via “Contact opnemen met ondersteunin
     <string name="directions_on_road_and_settlement">{nl:Op %1$s} en dicht bij %2$s</string>
     <string name="directions_on_road_at_junction">{nl:Op %1$s} bij %2$s</string>
     <string name="directions_at_junction_inline">bij %1$s</string>
+    <string name="directions_road_then_inline">%1$s %2$s</string>
     <string name="directions_on_road_and_settlement_since">{nl:Op %1$s} en dicht bij %2$s, %3$s voorbij %4$s</string>
     <string name="directions_towards_settlement">richting %1$s, %2$s verderop</string>
     <string name="directions_away_from_settlement">met %1$s %2$s achter u</string>

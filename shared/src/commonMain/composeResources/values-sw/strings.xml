@@ -610,6 +610,7 @@
     <string name="directions_on_road_and_settlement">Kwenye %1$s, si mbali na %2$s</string>
     <string name="directions_on_road_at_junction">Kwenye %1$s katika %2$s</string>
     <string name="directions_at_junction_inline">katika %1$s</string>
+    <string name="directions_road_then_inline">%1$s %2$s</string>
     <string name="directions_on_road_and_settlement_since">Kwenye %1$s, si mbali na %2$s, %3$s kutoka %4$s</string>
     <string name="directions_towards_settlement">kuelekea %1$s, umbali wa %2$s</string>
     <string name="directions_away_from_settlement">ukitoka %1$s, %2$s nyuma yako</string>

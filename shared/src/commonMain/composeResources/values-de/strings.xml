@@ -1573,6 +1573,7 @@ Bitte melden Sie weiterhin alle Probleme, egal wie klein, über „Support konta
     <string name="directions_on_road_and_settlement">Auf %1$s und nahe bei %2$s</string>
     <string name="directions_on_road_at_junction">Auf %1$s bei %2$s</string>
     <string name="directions_at_junction_inline">bei %1$s</string>
+    <string name="directions_road_then_inline">%1$s, %2$s</string>
     <string name="directions_on_road_and_settlement_since">Auf %1$s und nahe bei %2$s, %3$s hinter %4$s</string>
     <string name="directions_towards_settlement">Richtung %1$s, %2$s entfernt</string>
     <string name="directions_away_from_settlement">aus Richtung %1$s, %2$s hinter Ihnen</string>

@@ -601,6 +601,12 @@ private fun travellingReverseGeocodeName(
             localized?.get(StringKey.DirectionsOnRoad, name) ?: "On $name"
         }
 
+    // The junction and settlement phrases are appended to roadPhrase(). English only needs a
+    // space ("Traveling north along M8 at Junction 2"), but where both halves are whole sentences
+    // (Tamil) they ran together with no pause, so the join is a string of its own.
+    fun roadPhraseThen(phrase: String, inline: String): String =
+        localized?.get(StringKey.DirectionsRoadThenInline, phrase, inline) ?: "$phrase $inline"
+
     // Check if we're at a highway junction (motorway exit, interchange etc.) on the road being
     // travelled - not relevant when travelling by train. Major junctions (motorway/trunk/primary)
     // are always eligible; minor ones only become eligible once nothing notable has been announced
@@ -644,10 +650,11 @@ private fun travellingReverseGeocodeName(
                 if (spokenRoadName != null) {
                     return ReverseGeocodeText(
                         text = if (travelHeadingDegrees != null) {
-                            "${roadPhrase(spokenRoadName)} " + (
+                            roadPhraseThen(
+                                roadPhrase(spokenRoadName),
                                 localized?.get(StringKey.DirectionsAtJunctionInline, junctionText)
                                     ?: "at $junctionText"
-                                )
+                            )
                         } else {
                             localized?.get(
                                 StringKey.DirectionsOnRoadAtJunction, spokenRoadName, junctionText
@@ -771,10 +778,11 @@ private fun travellingReverseGeocodeName(
         ) {
             if (nearestSettlementIsCity) {
                 return ReverseGeocodeText(
-                    text = "$phrase " + (
+                    text = roadPhraseThen(
+                        phrase,
                         localized?.get(StringKey.DirectionsCloseToSettlementInline, settlement.townName)
                             ?: "close to $nearestSettlementName"
-                        ),
+                    ),
                     // The same key as every other road-and-settlement phrasing - see below.
                     dedupText = roadDedup("On $roadName and close to $nearestSettlementName")
                 )
@@ -806,7 +814,7 @@ private fun travellingReverseGeocodeName(
                     ?: "near $nearestSettlementName"
             }
             return ReverseGeocodeText(
-                text = "$phrase $settlementPhrase",
+                text = roadPhraseThen(phrase, settlementPhrase),
                 // Excludes the ever-changing distance (see the "since station" case above), the
                 // direction of travel, and whether the settlement is ahead, alongside or behind.
                 // On a winding road the compass direction shifts tick to tick, and in a housing

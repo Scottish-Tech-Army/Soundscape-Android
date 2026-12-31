@@ -1174,6 +1174,7 @@
     <string name="directions_on_road_and_settlement">{ur:%1$s|پر} اور %2$s کے نزدیک</string>
     <string name="directions_on_road_at_junction">{ur:%1$s|پر}، %2$s پر</string>
     <string name="directions_at_junction_inline">%1$s پر</string>
+    <string name="directions_road_then_inline">%1$s، %2$s</string>
     <string name="directions_on_road_and_settlement_since">{ur:%1$s|پر} اور %2$s کے نزدیک، %4$s سے %3$s</string>
     <string name="directions_towards_settlement">%1$s کی طرف، %2$s دور</string>
     <string name="directions_away_from_settlement">%1$s سے دور جا رہے ہیں، %2$s آپ کے پیچھے</string>

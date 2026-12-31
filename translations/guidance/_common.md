@@ -724,3 +724,17 @@ A review pass must not copy one key's wording into the other to make them "consi
 
 On 2026-11-27 33 languages were changed to name the line, in the form each language's templates need: a definite noun where the template has no article (da «jernbanen», nl «het spoor»), the case the preposition governs (sk «železničnej trati», uk «залізниці», is «járnbrautinni»), or a street word the grammar markers (C18) recognise (es «vía férrea» → «En la vía férrea», fi «rautatie» → «rautatiellä», hu «vasútvonal» → «vasútvonalon», pt «linha férrea» → «Na linha férrea», it «La ferrovia» → «Sulla ferrovia»). Already right before: ar, cs, fa, fr_CA, pl, ta, zh_Hans. en_GB follows the English. (sr since 2026-12-29: «трамвајска пруга», declined by the markers.) (The English says «the train» and «the tram» since 2026-12-29.) Left for a speaker: ru and el, where «On» and «along» need different cases, so a template needs rewording; and ja and ko, where «on the train» reads naturally and naming the line would sound like standing on the tracks.
 
+
+## C31 — The travelling phrase and what follows it are joined by a string (code, 2026-12-31)
+
+In a vehicle, «Traveling north along the M8» is followed by one of five phrases: `directions_at_junction_inline`, `directions_towards_settlement`, `directions_away_from_settlement`, `directions_near_settlement_inline` or `directions_close_to_settlement_inline`. The code used to put a bare space between them. English, and every language where the second phrase starts with a preposition, reads well that way. Where the first phrase ends in a verb or the second starts with a name, the two ran together: «M80 を北東へ移動中 ジャンクション 5…», «…seyahat ediliyor Cumbernauld yönünde», «по M80 попереду Камбернолд».
+
+`directions_road_then_inline` («%1$s %2$s») now makes the join, so a language can put a pause there. No speaker was involved; the choices are AI and `unconfirmed`:
+
+- full stop: ta («…பயணிக்கிறீர்கள். சந்திப்பு 5…»), where both parts are whole sentences;
+- comma: bn, cs, de, et, hi, ko, lt, mr, pa, te, tr, uk; «،» in ur; «、» in ja; «，» in zh_Hans (no space);
+- plain space: every other language.
+
+On Google's engine the separator adds a pause of 0.15 to 0.35 s at the join in tr, hi, ta and zh_Hans (synthesised on a phone, 2026-12-31); the other languages were not synthesised.
+
+**How to apply:** when changing one of the five phrases or a `directions_along_traveling_*` string, replay the callouts (`scripts/render-callouts.py --string DirectionsRoadThenInline`) and read the join. Change the separator there, so that the phrases themselves stay free of leading punctuation.

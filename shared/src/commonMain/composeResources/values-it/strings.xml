@@ -1589,6 +1589,7 @@ Continua a segnalarci eventuali problemi, per quanto piccoli, tramite «Contatta
     <string name="directions_on_road_and_settlement">{it:Su %1$s} e vicino {it:a %2$s}</string>
     <string name="directions_on_road_at_junction">{it:Su %1$s} {it:a %2$s}</string>
     <string name="directions_at_junction_inline">{it:a %1$s}</string>
+    <string name="directions_road_then_inline">%1$s %2$s</string>
     <string name="directions_on_road_and_settlement_since">{it:Su %1$s}, vicino {it:a %2$s}, %3$s dopo %4$s</string>
     <string name="directions_towards_settlement">verso %1$s, a %2$s di distanza</string>
     <string name="directions_away_from_settlement">allontanandoti {it:da %1$s}, %2$s dietro di te</string>

@@ -203,6 +203,7 @@
     <string name="directions_on_road_and_settlement">{ta:%1$s இல்}, %2$s அருகில்</string>
     <string name="directions_on_road_at_junction">{ta:%1$s இல்}, %2$s அருகில்</string>
     <string name="directions_at_junction_inline">%1$s அருகில் உள்ளது</string>
+    <string name="directions_road_then_inline">%1$s. %2$s</string>
     <string name="directions_on_road_and_settlement_since">{ta:%1$s இல்}, %2$s அருகில், %4$s கடந்து %3$s</string>
     <string name="directions_towards_settlement">%1$s இன்னும் %2$s தொலைவில் உள்ளது</string>
     <string name="directions_away_from_settlement">%1$s உங்களுக்குப் பின்னால் %2$s தொலைவில் உள்ளது</string>

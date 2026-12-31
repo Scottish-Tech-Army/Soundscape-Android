@@ -254,6 +254,7 @@
     <string name="directions_on_road_and_settlement">{pa:%1$s|'ਤੇ} ਅਤੇ {pa:%2$s|ਦੇ ਕੋਲ}</string>
     <string name="directions_on_road_at_junction">{pa:%1$s|'ਤੇ}, {pa:%2$s|'ਤੇ}</string>
     <string name="directions_at_junction_inline">{pa:%1$s|'ਤੇ}</string>
+    <string name="directions_road_then_inline">%1$s, %2$s</string>
     <string name="directions_on_road_and_settlement_since">{pa:%1$s|'ਤੇ} ਅਤੇ {pa:%2$s|ਦੇ ਕੋਲ}, {pa:%4$s|ਤੋਂ} %3$s ਅੱਗੇ</string>
     <string name="directions_towards_settlement">{pa:%1$s|ਵੱਲ}, %2$s ਦੂਰ</string>
     <string name="directions_away_from_settlement">{pa:%1$s|ਤੋਂ} ਦੂਰ, ਜੋ ਤੁਹਾਡੇ ਤੋਂ %2$s ਪਿੱਛੇ ਹੈ</string>

@@ -1589,6 +1589,7 @@ Continue a comunicar quaisquer problemas, por pequenos que sejam, através de «
     <string name="directions_on_road_and_settlement">{pt:Na %1$s} e perto {pt:de %2$s}</string>
     <string name="directions_on_road_at_junction">{pt:Na %1$s}, junto {pt:a %2$s}</string>
     <string name="directions_at_junction_inline">junto {pt:a %1$s}</string>
+    <string name="directions_road_then_inline">%1$s %2$s</string>
     <string name="directions_on_road_and_settlement_since">{pt:Na %1$s} e perto {pt:de %2$s}, %3$s depois {pt:de %4$s}</string>
     <string name="directions_towards_settlement">em direção {pt:a %1$s}, a %2$s de distância</string>
     <string name="directions_away_from_settlement">a afastar-se {pt:de %1$s}, %2$s atrás de si</string>

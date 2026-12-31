@@ -1557,6 +1557,7 @@
     <string name="directions_on_road_and_settlement">在%1$s上，在%2$s附近</string>
     <string name="directions_on_road_at_junction">在%1$s上，%2$s</string>
     <string name="directions_at_junction_inline">在%1$s</string>
+    <string name="directions_road_then_inline">%1$s，%2$s</string>
     <string name="directions_on_road_and_settlement_since">在%1$s上，在%2$s附近，离开%4$s后已行驶%3$s</string>
     <string name="directions_towards_settlement">驶向%1$s，还有%2$s</string>
     <string name="directions_away_from_settlement">远离%1$s，它在您身后%2$s处</string>

@@ -1002,6 +1002,51 @@ private val portugueseTypes: Map<String, NounType> = buildMap {
         "restaurante", "café", "mosteiro", "palácio", "castelo", "convento", "instituto", "núcleo",
         "bar", "campo", "ginásio", "salão", "monumento", "camping", "clube", "estacionamento",
         "espaço", "externato", "talho", "forte", "caps", "ctg")
+    // The app's own words for a place with no name of its own, which a path can lead to («Caminho
+    // para a Plataforma», «para o Marco do correio»). European and Brazilian words are both here.
+    // Sports, trades and other words that take no article as a label are left out.
+    words(NounType(Gender.M), "abrigo", "acampamento", "aeródromo", "albergue", "alojamento", "apartamento", "armazém",
+        "armário", "armarinho", "aspirador", "atelier", "ateliê", "atendimento", "autódromo",
+        "açude", "açougue", "banheiro", "banho", "barracão", "bebedouro", "bicicletário", "bloco",
+        "bolardo", "bosque", "bowling", "boliche", "bunker", "cacifo", "caixote", "campanário",
+        "canhão", "canteiro", "cartório", "casino", "cassino", "celeiro", "chiqueiro", "chuveiro",
+        "cibercafé", "cinema", "circuito", "comedouro", "complexo", "concessionário", "consultório",
+        "contentor", "coreto", "crematório", "cruzamento", "curral", "depósito", "desfibrilhador",
+        "desfibrilador", "dique", "edifício", "elevador", "escritório", "estaleiro", "estande",
+        "estábulo", "estúdio", "extintor", "farol", "forno", "fórum", "gasómetro", "gasômetro",
+        "gerador", "glaciar", "guindaste", "géiser", "gêiser", "hangar", "heliponto", "heliporto",
+        "hipódromo", "hortifruti", "kartódromo", "laboratório", "lar", "lava-jato", "local",
+        "lugar", "lugarejo", "mapa", "marco", "mastro", "mata-burro", "memorial", "miradouro",
+        "mirante", "moinho", "mosaico", "motel", "mural", "naufrágio", "navio", "observatório",
+        "oratório", "painel", "patíbulo", "pavilhão", "pelourinho", "penhasco", "picadeiro", "pico",
+        "píer", "planetário", "playground", "polidesportivo", "ponto", "portal", "portão", "poste",
+        "postigo", "povoado", "poço", "prédio", "pub", "quartel", "quiosque", "radar", "refúgio",
+        "relvado", "relógio", "reservatório", "resort", "ringue", "rinque", "rio", "santuário",
+        "silo", "sítio", "tabuleiro", "tanque", "telefone", "telescópio", "telheiro", "telégrafo",
+        "templo", "torniquete", "totem", "trailer", "tribunal", "tronco", "túmulo", "vertedouro",
+        "videoclube", "vulcão", "zoológico")
+    words(NounType(Gender.F), "abertura", "academia", "adega", "aeronave", "agência", "albufeira", "aldeia", "autoescola",
+        "baliza", "banca", "barragem", "barreira", "baía", "bilheteira", "bilheteria", "boate",
+        "boia", "boutique", "cabana", "cabine", "cachoeira", "cafeteria", "caixa", "cancela",
+        "caravana", "casa-barco", "cascata", "catedral", "catenária", "catraca", "cavalariça",
+        "cervejaria", "cidade", "comporta", "concessionária", "confeitaria", "conservatória",
+        "copiadora", "creche", "cripta", "crista", "cruz", "cumeada", "delegacia", "destilaria",
+        "discoteca", "distribuidora", "doca", "drogaria", "embaixada", "embarcação", "empresa",
+        "ervanária", "escada", "escultura", "estante", "estufa", "estátua", "faixa", "fazenda",
+        "ferrovia", "floricultura", "frutaria", "fundação", "funerária", "fábrica", "galeria",
+        "garagem", "gelataria", "geleira", "grelha", "grua", "imobiliária", "instalação",
+        "joalharia", "joalheria", "lavandaria", "lavanderia", "livraria", "lixeira", "locadora",
+        "locomotiva", "mangueira", "maquete", "marina", "marmoraria", "mesa", "mesquita", "mina",
+        "moradia", "máquina", "nascente", "oficina", "organização", "papelaria", "parafarmácia",
+        "paragem", "passadeira", "pedra", "peixaria", "pensão", "perfumaria", "piscina", "placa",
+        "plataforma", "porta", "portinhola", "praia", "prisão", "quadra", "queijaria", "receção",
+        "recepção", "redação", "relojoaria", "reprografia", "reserva", "residência", "retrosaria",
+        "rocha", "rotatória", "sala", "sauna", "selaria", "serralheria", "serraria", "sinagoga",
+        "sinalização", "sirene", "sorveteria", "subestação", "tabacaria", "tinturaria", "torneira",
+        "torre", "usina", "vaga", "videolocadora", "vidraçaria", "vinícola", "zona", "área",
+        "ótica", "óptica")
+    words(NounType(Gender.M, plural = true), "semáforos", "correios", "contentores", "banhos")
+    words(NounType(Gender.F, plural = true), "ruínas", "garagens", "instalações")
 }
 
 // The preposition a template's wording stands for, with its article fused or not.
