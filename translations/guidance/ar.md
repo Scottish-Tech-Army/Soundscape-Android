@@ -5,7 +5,7 @@
 | Weblate component | `androidkmp` |
 | Corpus at last sweep | 1522 units (2026-09-24) |
 | Last native-speaker input | **none yet** |
-| Register | 2nd person masculine («أنت جاهز!»), `unconfirmed` |
+| Register | 2nd person masculine verbs («اختر», «انقر»), `unconfirmed`; adjectives said of the user are avoided since 2026-12-31 |
 
 Read with [`_common.md`](_common.md).
 
@@ -50,7 +50,7 @@ Nothing yet.
 
 1. Callout «النداء الصوتي»: natural? Or «التنبيه الصوتي» / «الإعلان الصوتي»?
 2. Beacon «المنارة الصوتية»: odd for a sound?
-3. «كل شيء جاهز!» instead of «أنت جاهز!»? (AR-R1)
+3. «كل شيء جاهز!» replaced «أنت جاهز!» on 2026-12-31. Natural? Are the masculine verbs elsewhere accepted? (AR-R1)
 4. Snooze «غافٍ»: clear?
 5. Siri phrases «Soundscape المحيط / المسار / المنارة / أوقف المنارة…»: natural?
 6. **The four detail levels** (مفصّل / مبسّط / أساسي / صامت), renamed 2026-09-30 (C22) and retranslated literally: distinct by ear? Better names for the middle two?
@@ -212,3 +212,12 @@ Then, the same day: `number_decimal_separator` «٫» → «.». «٫» belongs 
 Left out: `osm_bus_stop` «محطة حافلات» against «موقف حافلات», and Apple's Arabic menu names in `help_config_voices_content_ios`.
 
 **2026-12-31 — heard on phones.** The exact callout text was synthesised by the phone's speech engine and transcribed by a speech recogniser; no speaker listened. Google's engine reads «1٫6» and «1.6» identically («واحد فاصل ستة»); eSpeak dropped «٫» («واحد ستة») and reads «1.6» correctly. On Google's engine the old template «لـ %1$s» was heard as the letter name «لام» before the hint, and the new one as «لكتم صوت المنارة».
+
+**2026-12-31 — low findings of the 2026-12-30 review applied, no speaker involved.** All AI choices, `unconfirmed`. 28 strings.
+- Adjectives said of the user removed (AR-R1, C15): `first_launch_prompt_title` and `_message` «كل شيء جاهز», `settings_reset_dialog_title` «تأكيد إعادة التعيين», «تمشي» for «تكون ماشيًا» (two strings), `tour_create_marker_done` «عندما تنتهي», `tour_stop_beacon` «عندما تريد». The verbs are still masculine (Q3).
+- `relative_left_right_direction_left` / `_right` «على يسارك» / «على يمينك», as the other six address the listener; `relative_degrees_direction` «بزاوية %1$s درجة» (was «عند», heard as a temperature).
+- `last_entry_in_list` « و %1$s»: the space keeps «و» off a Latin-script name. `directions_transit_stop_with_landmark` «%1$s، قرب %2$s».
+- `first_launch_callouts_example_3` / `_4` match the real callout («الشارع الرئيسي، يتجه يسارًا»); `offline_maps_storage` needs no agreement with the storage name; `terms_of_use_message` and `first_launch_permissions_location_always` quote marks; `faq_why_does_beacon_disappear_answer`; `tour_welcome` «خيار إلغاء…»; tanween in `action_no_such_route`.
+- Map names: `osm_bowls` / `osm_pitch_bowls` «البولينغ», `osm_boules` «البيتانك», `osm_rugby_league` «دوري الرجبي», `osm_watchmaker` «ورشة ساعاتي», `osm_massage` «مركز تدليك», `osm_money_transfer` «مكتب تحويل أموال», `osm_stand_builder` «شركة تجهيز أجنحة المعارض».
+
+Not asked and not changed: `menu_main_menu` shares «القائمة الرئيسية» with the app's main menu, and the compass abbreviations on the beacon card are Latin letters.
