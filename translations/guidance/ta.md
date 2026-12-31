@@ -15,7 +15,7 @@ Read with [`_common.md`](_common.md).
 2026-08-22. Callout is consistently the native «அறிவிப்பு» (65). The
 VoiceOver hints are «-க்க» infinitives that compose correctly with «%1$s
 இரட்டை தட்டவும்». One `agreed` grammar defect: TA-G1. Questions:
-`docs/translation-questions/questions-ta.md` (Q1…Q12).
+`docs/translation-questions/questions-ta.md` (Q1…Q16).
 
 ## Glossary
 
@@ -86,7 +86,11 @@ Nothing yet.
 9. **App** «செயலி» (swept 2026-11-19 over «பயன்பாடு» / «ஆப்ஸ்»): the word people use?
 10. **Transport place names**, AI changes 2026-11-19: Subway Station «சுரங்க ரயில் நிலையம்» (was the Tunnel word), Platform «நடைமேடை», Shelter «நிழற்குடை» (does it cover hiking shelters?), Pier «படகுத்துறை».
 11. **No fix found:** Parking and Parking Space are both «வாகன நிறுத்துமிடம்»; Racquet «ராக்கெட்» sounds like "rocket"; beacon style Drop «சொட்டு» is a drop of liquid, the sound is an object dropped on a hard floor.
-12. Anything else.
+12. Northbound stop «வடக்கு நோக்கிச் செல்வதற்கு» (changed 2026-12-30): natural, or «வடக்கு நோக்கிச் செல்லும் பேருந்துகளுக்கு»?
+13. `beacon_action_mute_beacon` «பீக்கனை முடக்கு» / `beacon_action_unmute_beacon` «பீக்கனை இயக்கு»: heard as disable / start. 12 strings quote them.
+14. Route «பாதை»: «பாதை நிறுத்தப்பட்டது» is heard as a path being closed. «வழித்தடம்»?
+15. `osm_defibrillator` «இதய அதிர்வுநீக்கி» (a coinage) and `osm_boutique` «பூட்டிக் கடை» (sounds like «பூட்டிய», locked; the review proposed «பொட்டிக்»): what would a speaker say?
+16. Anything else.
 
 ## Provenance
 

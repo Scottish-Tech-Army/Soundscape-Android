@@ -182,7 +182,43 @@ incompleta.
 
 **A pergunta:** os quatro níveis são fáceis de distinguir e de entender quando você ouve? Você daria outro nome aos dois do meio?
 
-### Q9 — Mais alguma coisa? *(Anything else)*
+### Q9 — „Indo para o norte” *(Article added to the heading callouts, 2026-12-30)*
+
+**Quando você ouve:** durante a caminhada, quando o aplicativo diz para que lado você está indo.
+
+**Em inglês:** "Heading north", "Heading north along %1$s"
+
+**Como soa agora:** „Indo para o norte”, „Indo para o norte ao longo da Rua Augusta”.
+
+**O que nos deixa em dúvida:** a versão original para iPhone dizia „Indo para norte”, sem artigo. Acrescentamos o artigo porque nos pareceu a forma mais usada no Brasil, mas a escolha foi nossa, não de um falante nativo.
+
+**A pergunta:** „para o norte” soa mais natural do que „para norte”? Ou tanto faz?
+
+### Q10 — „Movendo-se para o nordeste ao longo da M80” *(Travelling phrase in a vehicle)*
+
+**Quando você ouve:** dentro de um ônibus, carro ou trem, quando o aplicativo diz por onde você está passando.
+
+**Em inglês:** "Traveling northeast along %1$s"
+
+**Como soa agora:** „Movendo-se para o nordeste ao longo da M80”.
+
+**O que nos deixa em dúvida:** a frase vem da versão original para iPhone e nos parece traduzida palavra por palavra. Uma alternativa seria „Seguindo para o nordeste pela M80”.
+
+**A pergunta:** a frase atual soa natural para quem está em um veículo? Como você diria?
+
+### Q11 — „Curral” *(Cowshed)*
+
+**Quando você ouve:** durante a caminhada, quando o aplicativo anuncia uma construção rural onde ficam vacas.
+
+**Em inglês:** "Cowshed"; e, para cavalos, "Stable".
+
+**Como soa agora:** „Curral”; e, para cavalos, „Estábulo”.
+
+**O que nos deixa em dúvida:** o mapa se refere a uma construção coberta, e „curral” nos parece um cercado ao ar livre. „Estábulo” já é usado para cavalos.
+
+**A pergunta:** que nomes você daria às duas construções, para que não se confundam?
+
+### Q12 — Mais alguma coisa? *(Anything else)*
 
 Se alguma frase parecer traduzida do inglês, longa demais ou confusa, avise a
 gente.

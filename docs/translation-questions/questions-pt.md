@@ -175,7 +175,43 @@ a aplicação evita isso porque não sabe quem a está a ouvir.
 
 **A pergunta:** o título atual soa bem? Se não, que título sem género sugere?
 
-### Q8 — Mais alguma coisa? *(Anything else)*
+### Q8 — „De frente para norte” *(Facing callouts, changed 2026-12-30)*
+
+**Quando se ouve:** quando está parado e a aplicação diz para que lado está de frente.
+
+**Em inglês:** "Facing north", "Facing north along %1$s"
+
+**Como soa agora:** „De frente para norte”, „De frente para norte na Rua Augusta”.
+
+**O que nos deixa em dúvida:** a versão original para iPhone dizia „Virado para norte”, que é masculino, e a aplicação não sabe quem a está a ouvir. Mudámos a frase por nossa conta, sem ouvir um falante nativo.
+
+**A pergunta:** „De frente para norte” soa natural? Preferia outra forma sem género, ou acha que „Virado para norte” seria aceite por todos?
+
+### Q9 — „Heliponto” *(Helipad, next to Heliport)*
+
+**Quando se ouve:** durante a caminhada, quando a aplicação anuncia um local de aterragem de helicópteros, por exemplo no topo de um hospital.
+
+**Em inglês:** "Helipad"; e, para a instalação maior, "Heliport".
+
+**Como soa agora:** „Heliponto”; e, para a instalação maior, „Heliporto”.
+
+**O que nos deixa em dúvida:** „heliponto” parece-nos um termo brasileiro, e ao ouvido quase não se distingue de „heliporto”.
+
+**A pergunta:** que nome daria a um simples local de aterragem, para se distinguir de „Heliporto”?
+
+### Q10 — „Saída de texto para voz” *(Android's name for the text-to-speech setting)*
+
+**Quando se ouve:** na ajuda, onde se explica como adicionar vozes ao telemóvel.
+
+**Em inglês:** "open your phone's settings and find *Text-to-speech output*"
+
+**Como soa agora:** „abra as definições do telemóvel e procure *Saída de texto para voz*”.
+
+**O que nos deixa em dúvida:** o nome tem de ser igual ao que aparece nas definições de um telemóvel Android em português de Portugal, e não o pudemos verificar. Pode ser „Saída de síntese de voz”.
+
+**A pergunta:** se tiver um telemóvel Android, como se chama esta opção nas definições?
+
+### Q11 — Mais alguma coisa? *(Anything else)*
 
 Se alguma frase soar a tradução do inglês, for demasiado longa ou pouco clara,
 diga-nos.

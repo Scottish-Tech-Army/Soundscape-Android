@@ -16,7 +16,7 @@ A well-preserved Microsoft baseline. Microsoft's Title Case style («Sinal de
 Áudio», «Ponto de Passagem») is carried through, which is a house style and
 not an error. The hints compose correctly («Toque duas vezes para desativar
 o Sinal de Áudio»), and the Siri phrases (`pt.lproj`) match the help text.
-Questions: `docs/translation-questions/questions-pt.md` (Q1…Q8).
+Questions: `docs/translation-questions/questions-pt.md` (Q1…Q11).
 
 ## Glossary
 
@@ -75,7 +75,10 @@ Nothing yet.
    «Pontos de Referência» / «ponto de referência»? Both are held unchanged under
    C14 (iOS users have heard Microsoft's wording) until Dave or a reviewer decides.
 7. Help heading `help_basics_direction_heading` «A Direção em Que Está de Frente» sounds awkward. The obvious «Para Onde Está Virado» is masculine (C15). A gender-free title?
-8. Anything else.
+8. «De frente para norte» (16 `directions_facing_*` / `directions_along_facing_*` strings, changed 2026-12-30 from Microsoft's masculine «Virado para norte»): natural? Would the generic masculine have been accepted?
+9. `osm_helipad` «Heliponto» is the Brazilian term and one sound from `osm_heliport` «Heliporto». A European name for a bare landing pad?
+10. `help_config_voices_content` quotes Android's setting as «Saída de texto para voz»; it may be «Saída de síntese de voz» on a pt-PT phone. Needs checking on a device.
+11. Anything else.
 
 ## Provenance
 
