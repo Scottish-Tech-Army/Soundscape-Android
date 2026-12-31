@@ -1,0 +1,897 @@
+{
+ "_about": [
+  "Names that the callout replay puts in place of some of its Scottish ones, for hearing a language spoken with names of its own (scripts/render-callouts.py --run --local-names).",
+  "Each language has a name for each of the English names under _replaces, in that order. The rest of the names in the journeys stay as they are, so that every language is also heard with foreign names.",
+  "tests says what grammar the names were chosen to try. They were written by AI and are unconfirmed: a speaker may know better ones."
+ ],
+ "_replaces": [
+  "Main Street",
+  "Station Road",
+  "Princes Street",
+  "Rupert Street",
+  "Douglas Street",
+  "Strathblane Road",
+  "Milngavie Library",
+  "Milngavie Town Hall",
+  "Café Alba",
+  "Hynds Travel",
+  "Cairns Church",
+  "Cumbernauld",
+  "Milngavie",
+  "Haymarket"
+ ],
+ "ar": {
+  "tests": "Names with and without «ال», a two-word iḍāfa, and a name that starts with a sun letter, after «إلى» and «لـ».",
+  "names": [
+   "شارع الملك فهد",
+   "طريق المحطة",
+   "شارع الأمير",
+   "شارع النصر",
+   "شارع عمر المختار",
+   "طريق السلام",
+   "مكتبة المدينة",
+   "دار البلدية",
+   "مقهى ألبا",
+   "وكالة الهدى للسفر",
+   "كنيسة مار جرجس",
+   "الزرقاء",
+   "طنطا",
+   "السوق القديم"
+  ]
+ },
+ "bg": {
+  "tests": "Feminine, masculine and plural street names, with a definite article at the end, after «до» and «към».",
+  "names": [
+   "улица „Главна“",
+   "улица „Гарова“",
+   "булевард „Княз Борис“",
+   "улица „Шипка“",
+   "улица „Иван Вазов“",
+   "Околовръстен път",
+   "Градската библиотека",
+   "Общината",
+   "кафене „Алба“",
+   "туристическа агенция „Хемус“",
+   "църквата „Свети Георги“",
+   "Велико Търново",
+   "Пловдив",
+   "Женски пазар"
+  ]
+ },
+ "bn": {
+  "tests": "Names that end in a vowel, a consonant and a conjunct, for the endings «-এ», «-য়», «-তে» and «-র».",
+  "names": [
+   "প্রধান সড়ক",
+   "স্টেশন রোড",
+   "রাজকুমার সরণি",
+   "নজরুল ইসলাম অ্যাভিনিউ",
+   "রবীন্দ্র সরণি",
+   "ঢাকা-ময়মনসিংহ মহাসড়ক",
+   "গণগ্রন্থাগার",
+   "পৌর ভবন",
+   "ক্যাফে আলবা",
+   "হক ট্রাভেলস",
+   "সেন্ট মেরিস গির্জা",
+   "কুমিল্লা",
+   "বগুড়া",
+   "নিউ মার্কেট"
+  ]
+ },
+ "ca": {
+  "tests": "Masculine, feminine, plural and vowel-initial names, for «al», «a la», «a l'», «als» and «pel».",
+  "names": [
+   "carrer Major",
+   "carrer de l'Estació",
+   "passeig dels Prínceps",
+   "avinguda Diagonal",
+   "carrer d'Aribau",
+   "carretera de les Aigües",
+   "Biblioteca Municipal",
+   "l'Ajuntament",
+   "Cafè Alba",
+   "Viatges Hynds",
+   "església de Sant Pere",
+   "El Prat de Llobregat",
+   "Girona",
+   "les Glòries"
+  ]
+ },
+ "cs": {
+  "tests": "Feminine, masculine and plural names and adjectival ones, which need the genitive after «do» and the locative after «v».",
+  "names": [
+   "Hlavní ulice",
+   "Nádražní",
+   "náměstí Míru",
+   "Dlouhá třída",
+   "Masarykova",
+   "Na Příkopě",
+   "Městská knihovna",
+   "Radnice",
+   "Kavárna Alba",
+   "Cestovní kancelář Hynek",
+   "kostel svatého Jakuba",
+   "Kutná Hora",
+   "Olomouc",
+   "Senný trh"
+  ]
+ },
+ "da": {
+  "tests": "Names that end in the definite article «-en», «-et» and «-gade», and one with «Sankt».",
+  "names": [
+   "Hovedgaden",
+   "Stationsvej",
+   "Prinsensgade",
+   "Nørrebrogade",
+   "Vestergade",
+   "Strandvejen",
+   "Hovedbiblioteket",
+   "Rådhuset",
+   "Café Alba",
+   "Hynds Rejser",
+   "Sankt Hans Kirke",
+   "Køge",
+   "Aarhus",
+   "Kultorvet"
+  ]
+ },
+ "de": {
+  "tests": "Feminine, masculine and neuter names, names that are a prepositional phrase, and an adjective that declines, for «zur», «zum», «in die» and «auf dem».",
+  "names": [
+   "Hauptstraße",
+   "Bahnhofstraße",
+   "Prinzenallee",
+   "Alter Postweg",
+   "Am Markt",
+   "Unter den Linden",
+   "Stadtbibliothek",
+   "Rathaus",
+   "Café Alba",
+   "Reisebüro Hansa",
+   "Marienkirche",
+   "Neustadt an der Weinstraße",
+   "Bad Homburg",
+   "Heumarkt"
+  ]
+ },
+ "el": {
+  "tests": "Feminine, masculine, neuter and plural names, which decline after «στην», «στον», «στο» and «προς».",
+  "names": [
+   "οδός Ερμού",
+   "οδός Σταθμού",
+   "λεωφόρος Βασιλίσσης Σοφίας",
+   "οδός Αθηνάς",
+   "οδός Πατησίων",
+   "λεωφόρος Κηφισίας",
+   "Δημοτική Βιβλιοθήκη",
+   "Δημαρχείο",
+   "Καφέ Άλμπα",
+   "Ταξιδιωτικό Γραφείο Ερμής",
+   "Άγιος Δημήτριος",
+   "Χαλάνδρι",
+   "Πάτρα",
+   "Μοναστηράκι"
+  ]
+ },
+ "es": {
+  "tests": "Masculine, feminine, plural and vowel-initial names, for «al», «a la», «del» and «por la».",
+  "names": [
+   "Calle Mayor",
+   "Calle de la Estación",
+   "Paseo del Príncipe",
+   "Avenida de América",
+   "Calle de Alcalá",
+   "Camino de los Molinos",
+   "Biblioteca Municipal",
+   "el Ayuntamiento",
+   "Café Alba",
+   "Viajes Hynds",
+   "Iglesia de San Pedro",
+   "El Escorial",
+   "Alcalá de Henares",
+   "Las Ventas"
+  ]
+ },
+ "et": {
+  "tests": "Names that end in a vowel and a consonant and a compound, for the adessive, the terminative «-ni» and the inessive.",
+  "names": [
+   "Peatänav",
+   "Jaama tänav",
+   "Printsi puiestee",
+   "Pikk tänav",
+   "Viru tänav",
+   "Narva maantee",
+   "Linnaraamatukogu",
+   "Raekoda",
+   "Kohvik Alba",
+   "Hyndsi Reisid",
+   "Jaani kirik",
+   "Pärnu",
+   "Tartu",
+   "Heinaturg"
+  ]
+ },
+ "fa": {
+  "tests": "Names that end in a consonant, in «ـه» and in a vowel, which change how the ezāfe is said after «خیابان» and «به».",
+  "names": [
+   "خیابان ولیعصر",
+   "خیابان ایستگاه",
+   "خیابان شاهزاده",
+   "خیابان آزادی",
+   "خیابان حافظ",
+   "جادهٔ چالوس",
+   "کتابخانهٔ مرکزی",
+   "شهرداری",
+   "کافه آلبا",
+   "آژانس مسافرتی هما",
+   "کلیسای وانک",
+   "کرج",
+   "شیراز",
+   "بازار تجریش"
+  ]
+ },
+ "fi": {
+  "tests": "Names with consonant gradation, back and front vowels, and a plural, for «-lla», «-lle», «-ssa» and «-lta».",
+  "names": [
+   "Pääkatu",
+   "Asemakatu",
+   "Prinssinkatu",
+   "Hämeentie",
+   "Mannerheimintie",
+   "Rantatie",
+   "Kaupunginkirjasto",
+   "Kaupungintalo",
+   "Kahvila Alba",
+   "Matkatoimisto Hynds",
+   "Tuomiokirkko",
+   "Jyväskylä",
+   "Tampere",
+   "Heinätori"
+  ]
+ },
+ "fr": {
+  "tests": "Masculine, feminine, plural and vowel-initial names, and towns that carry an article, for «au», «à la», «à l'», «aux» and «du».",
+  "names": [
+   "rue Principale",
+   "rue de la Gare",
+   "avenue des Princes",
+   "boulevard Voltaire",
+   "rue de l'Église",
+   "chemin des Vignes",
+   "Bibliothèque municipale",
+   "l'Hôtel de Ville",
+   "Café Alba",
+   "Voyages Hynds",
+   "église Saint-Pierre",
+   "Le Havre",
+   "Les Ulis",
+   "La Défense"
+  ]
+ },
+ "fr-rCA": {
+  "tests": "Quebec names: masculine, feminine, plural and vowel-initial, and a town that carries an article, for «au», «à la», «à l'» and «du».",
+  "names": [
+   "rue Principale",
+   "rue de la Gare",
+   "avenue des Pins",
+   "boulevard René-Lévesque",
+   "rue Sainte-Catherine",
+   "chemin du Roy",
+   "Bibliothèque municipale",
+   "l'hôtel de ville",
+   "Café Alba",
+   "Voyages Hynds",
+   "église Saint-Jean-Baptiste",
+   "Les Escoumins",
+   "Trois-Rivières",
+   "Le Plateau"
+  ]
+ },
+ "ha": {
+  "tests": "Names that begin with «Titin» and «Hanyar», and towns, after «zuwa» and «a».",
+  "names": [
+   "Titin Sarki",
+   "Titin Tasha",
+   "Titin Yarima",
+   "Titin Ahmadu Bello",
+   "Titin Zaria",
+   "Hanyar Kano",
+   "Laburaren Gari",
+   "Zauren Majalisa",
+   "Gidan Shayi Alba",
+   "Kamfanin Tafiye-tafiye na Hynds",
+   "Cocin Santa Maryamu",
+   "Kaduna",
+   "Sakkwato",
+   "Kasuwar Kurmi"
+  ]
+ },
+ "hi": {
+  "tests": "Feminine and masculine names and one that ends in «-ा», which becomes «-े» before «पर», «से» and «की ओर».",
+  "names": [
+   "मुख्य मार्ग",
+   "स्टेशन रोड",
+   "राजकुमार मार्ग",
+   "महात्मा गांधी मार्ग",
+   "नई सड़क",
+   "आगरा रोड",
+   "नगर पुस्तकालय",
+   "नगर निगम",
+   "कैफ़े अल्बा",
+   "हिंद ट्रैवल्स",
+   "संत मैरी गिरजाघर",
+   "आगरा",
+   "कानपुर",
+   "पुराना बाज़ार"
+  ]
+ },
+ "hr": {
+  "tests": "Feminine, masculine and plural names and adjectival ones, which need the genitive after «do» and the locative after «u».",
+  "names": [
+   "Glavna ulica",
+   "Kolodvorska ulica",
+   "Trg kralja Tomislava",
+   "Ilica",
+   "Vukovarska",
+   "Savska cesta",
+   "Gradska knjižnica",
+   "Gradska vijećnica",
+   "Kavana Alba",
+   "Putnička agencija Hynds",
+   "crkva svetog Marka",
+   "Slavonski Brod",
+   "Rijeka",
+   "Dolac"
+  ]
+ },
+ "hu": {
+  "tests": "Names that begin with a vowel and a consonant, for «a» and «az», with front and back vowels for «-ig», «-nál/-nél» and «-on/-en/-ön».",
+  "names": [
+   "Fő utca",
+   "Állomás utca",
+   "Erzsébet körút",
+   "Petőfi Sándor utca",
+   "Andrássy út",
+   "Üllői út",
+   "Városi Könyvtár",
+   "Városháza",
+   "Alba Kávéház",
+   "Hynds Utazási Iroda",
+   "Szent István-templom",
+   "Esztergom",
+   "Győr",
+   "Újpiac"
+  ]
+ },
+ "id": {
+  "tests": "Names with «Jalan», an abbreviation that is read out, and a two-word town, after «ke» and «di».",
+  "names": [
+   "Jalan Raya",
+   "Jalan Stasiun",
+   "Jalan Pangeran Diponegoro",
+   "Jalan Jenderal Sudirman",
+   "Jalan Merdeka",
+   "Jalan Tol Jagorawi",
+   "Perpustakaan Kota",
+   "Balai Kota",
+   "Kafe Alba",
+   "Hynds Tour dan Travel",
+   "Gereja Santo Petrus",
+   "Tanjung Pinang",
+   "Bandung",
+   "Pasar Baru"
+  ]
+ },
+ "is": {
+  "tests": "Masculine, feminine and neuter names, with and without the article at the end, which decline after «að», «á» and «í».",
+  "names": [
+   "Aðalstræti",
+   "Stöðvarvegur",
+   "Prinsagata",
+   "Laugavegur",
+   "Hverfisgata",
+   "Suðurlandsbraut",
+   "Borgarbókasafnið",
+   "Ráðhúsið",
+   "Kaffi Alba",
+   "Ferðaskrifstofa Hynds",
+   "Hallgrímskirkja",
+   "Akureyri",
+   "Selfoss",
+   "Lækjartorg"
+  ]
+ },
+ "it": {
+  "tests": "Masculine, feminine, plural, vowel-initial and s+consonant names, for «al», «alla», «all'», «allo» and «ai».",
+  "names": [
+   "Via Roma",
+   "Via della Stazione",
+   "Viale dei Principi",
+   "Corso Italia",
+   "Via dell'Orso",
+   "Strada degli Stagni",
+   "Biblioteca Comunale",
+   "il Municipio",
+   "Caffè Alba",
+   "Viaggi Hynds",
+   "Chiesa di San Pietro",
+   "La Spezia",
+   "L'Aquila",
+   "lo Stadio"
+  ]
+ },
+ "ja": {
+  "tests": "Names in kanji, kana and a mix, with a long vowel and a small «っ», which the voice has to read.",
+  "names": [
+   "中央通り",
+   "駅前通り",
+   "プリンス通り",
+   "桜通り",
+   "明治通り",
+   "国道１号",
+   "市立図書館",
+   "市役所",
+   "カフェ・アルバ",
+   "ハインズ旅行社",
+   "聖マリア教会",
+   "八王子",
+   "札幌",
+   "日本橋"
+  ]
+ },
+ "ko": {
+  "tests": "Names that end in a vowel, in a consonant and in «ㄹ», for «을/를», «으로/로» and «이/가».",
+  "names": [
+   "중앙로",
+   "역전길",
+   "왕자대로",
+   "세종대로",
+   "을지로",
+   "강변북로",
+   "시립도서관",
+   "시청",
+   "카페 알바",
+   "하인즈 여행사",
+   "명동성당",
+   "수원",
+   "대구",
+   "남대문시장"
+  ]
+ },
+ "lt": {
+  "tests": "Masculine and feminine names in «-as», «-is», «-ė» and «-a», which need the genitive after «iki» and the accusative after «į».",
+  "names": [
+   "Pagrindinė gatvė",
+   "Stoties gatvė",
+   "Kunigaikščių alėja",
+   "Gedimino prospektas",
+   "Vilniaus gatvė",
+   "Savanorių prospektas",
+   "Miesto biblioteka",
+   "Rotušė",
+   "Kavinė „Alba“",
+   "Kelionių agentūra „Hynds“",
+   "Šv. Onos bažnyčia",
+   "Panevėžys",
+   "Klaipėda",
+   "Halės turgus"
+  ]
+ },
+ "mr": {
+  "tests": "Feminine, masculine and neuter names, and one in «-ा», which takes the oblique before «-वर», «-कडे» and «-ला».",
+  "names": [
+   "मुख्य रस्ता",
+   "स्टेशन रोड",
+   "राजपुत्र मार्ग",
+   "महात्मा गांधी रस्ता",
+   "लक्ष्मी रोड",
+   "मुंबई-पुणे महामार्ग",
+   "नगर वाचनालय",
+   "महानगरपालिका",
+   "कॅफे अल्बा",
+   "हिंद ट्रॅव्हल्स",
+   "सेंट मेरी चर्च",
+   "सातारा",
+   "कोल्हापूर",
+   "मंडई"
+  ]
+ },
+ "nb": {
+  "tests": "Names that end in the definite article «-en», «-et» and «-a», and ones with «gate» and «vei».",
+  "names": [
+   "Storgata",
+   "Stasjonsveien",
+   "Prinsens gate",
+   "Karl Johans gate",
+   "Kirkeveien",
+   "Strandpromenaden",
+   "Hovedbiblioteket",
+   "Rådhuset",
+   "Kafé Alba",
+   "Hynds Reiser",
+   "Domkirken",
+   "Tromsø",
+   "Ålesund",
+   "Torget"
+  ]
+ },
+ "nl": {
+  "tests": "Names with «de» and «het», a name that begins with an article, and one with an apostrophe, after «naar» and «op».",
+  "names": [
+   "Hoofdstraat",
+   "Stationsweg",
+   "Prinsengracht",
+   "Het Plein",
+   "De Dam",
+   "Oude Rijksweg",
+   "Stadsbibliotheek",
+   "het Stadhuis",
+   "Café Alba",
+   "Reisbureau Hynds",
+   "Sint-Janskerk",
+   "'s-Hertogenbosch",
+   "Den Haag",
+   "Hooimarkt"
+  ]
+ },
+ "pa": {
+  "tests": "Masculine and feminine names, and one in «-ਾ», which becomes «-ੇ» before «'ਤੇ», «ਤੋਂ» and «ਵੱਲ».",
+  "names": [
+   "ਮੁੱਖ ਸੜਕ",
+   "ਸਟੇਸ਼ਨ ਰੋਡ",
+   "ਰਾਜਕੁਮਾਰ ਮਾਰਗ",
+   "ਮਾਲ ਰੋਡ",
+   "ਲਾਰੈਂਸ ਰੋਡ",
+   "ਜੀ.ਟੀ. ਰੋਡ",
+   "ਨਗਰ ਲਾਇਬ੍ਰੇਰੀ",
+   "ਨਗਰ ਨਿਗਮ",
+   "ਕੈਫ਼ੇ ਐਲਬਾ",
+   "ਹਿੰਦ ਟਰੈਵਲਜ਼",
+   "ਸੇਂਟ ਮੈਰੀ ਗਿਰਜਾਘਰ",
+   "ਬਠਿੰਡਾ",
+   "ਅੰਮ੍ਰਿਤਸਰ",
+   "ਪੁਰਾਣਾ ਬਾਜ਼ਾਰ"
+  ]
+ },
+ "pl": {
+  "tests": "Feminine, masculine and plural names and adjectival ones, which need the genitive after «do» and the locative after «na».",
+  "names": [
+   "ulica Główna",
+   "ulica Dworcowa",
+   "Aleje Jerozolimskie",
+   "ulica Długa",
+   "Krakowskie Przedmieście",
+   "Trakt Królewski",
+   "Biblioteka Miejska",
+   "Ratusz",
+   "Kawiarnia Alba",
+   "Biuro Podróży Hynds",
+   "kościół Mariacki",
+   "Zielona Góra",
+   "Katowice",
+   "Rynek Główny"
+  ]
+ },
+ "pt": {
+  "tests": "Masculine, feminine, plural and vowel-initial names, and towns with and without an article, for «ao», «à», «aos», «do» and «pela».",
+  "names": [
+   "Rua Direita",
+   "Rua da Estação",
+   "Avenida dos Príncipes",
+   "Avenida da Liberdade",
+   "Rua do Ouro",
+   "Estrada das Laranjeiras",
+   "Biblioteca Municipal",
+   "a Câmara Municipal",
+   "Café Alba",
+   "Viagens Hynds",
+   "Igreja de São Pedro",
+   "o Porto",
+   "Lisboa",
+   "as Caldas da Rainha"
+  ]
+ },
+ "pt-rBR": {
+  "tests": "Brazilian names: masculine, feminine, plural and vowel-initial, and towns with and without an article, for «ao», «à», «do» and «pela».",
+  "names": [
+   "Rua Principal",
+   "Rua da Estação",
+   "Avenida dos Bandeirantes",
+   "Avenida Paulista",
+   "Rua Augusta",
+   "Estrada das Lágrimas",
+   "Biblioteca Municipal",
+   "a Prefeitura",
+   "Café Alba",
+   "Hynds Viagens",
+   "Igreja de São Pedro",
+   "o Rio de Janeiro",
+   "Campinas",
+   "a Praça da Sé"
+  ]
+ },
+ "ro": {
+  "tests": "Feminine, masculine and neuter names with the article at the end, which need the genitive after «strada» and the accusative after «la».",
+  "names": [
+   "Strada Principală",
+   "Strada Gării",
+   "Bulevardul Prințului",
+   "Calea Victoriei",
+   "Bulevardul Unirii",
+   "Șoseaua Kiseleff",
+   "Biblioteca Orășenească",
+   "Primăria",
+   "Cafeneaua Alba",
+   "Agenția de Turism Hynds",
+   "Biserica Sfântul Gheorghe",
+   "Târgu Mureș",
+   "Cluj-Napoca",
+   "Piața Obor"
+  ]
+ },
+ "ru": {
+  "tests": "Feminine, masculine and plural names and adjectival ones, which need the genitive after «до» and the accusative after «на».",
+  "names": [
+   "Главная улица",
+   "Вокзальная улица",
+   "Княжеский проспект",
+   "Невский проспект",
+   "улица Ленина",
+   "Садовое кольцо",
+   "Городская библиотека",
+   "Ратуша",
+   "кафе «Альба»",
+   "турагентство «Хайндс»",
+   "церковь Святого Георгия",
+   "Нижний Новгород",
+   "Казань",
+   "Сенной рынок"
+  ]
+ },
+ "sk": {
+  "tests": "Feminine, masculine and plural names and adjectival ones, which need the genitive after «do» and the locative after «na».",
+  "names": [
+   "Hlavná ulica",
+   "Staničná",
+   "Námestie slobody",
+   "Dlhá",
+   "Štúrova",
+   "Račianske mýto",
+   "Mestská knižnica",
+   "Radnica",
+   "Kaviareň Alba",
+   "Cestovná kancelária Hynds",
+   "Kostol svätého Martina",
+   "Banská Bystrica",
+   "Košice",
+   "Senný trh"
+  ]
+ },
+ "sl": {
+  "tests": "Feminine, masculine and plural names and adjectival ones, with the dual in mind, which need the genitive after «do» and the locative after «na».",
+  "names": [
+   "Glavna ulica",
+   "Kolodvorska ulica",
+   "Prešernov trg",
+   "Dunajska cesta",
+   "Slovenska cesta",
+   "Tržaška cesta",
+   "Mestna knjižnica",
+   "Mestna hiša",
+   "Kavarna Alba",
+   "Turistična agencija Hynds",
+   "cerkev svetega Jakoba",
+   "Novo mesto",
+   "Maribor",
+   "Tromostovje"
+  ]
+ },
+ "sr": {
+  "tests": "Feminine, masculine and plural names and adjectival ones, in Cyrillic, which need the genitive after «до» and the locative after «у».",
+  "names": [
+   "Главна улица",
+   "Железничка улица",
+   "Кнез Михаилова",
+   "Булевар краља Александра",
+   "Немањина",
+   "Београдски пут",
+   "Градска библиотека",
+   "Градска кућа",
+   "Кафе Алба",
+   "Туристичка агенција Хајндс",
+   "Црква Светог Марка",
+   "Нови Сад",
+   "Крагујевац",
+   "Зелени венац"
+  ]
+ },
+ "sv": {
+  "tests": "Names that end in the definite article «-en», «-et» and «-an», and ones with «gatan» and «vägen».",
+  "names": [
+   "Storgatan",
+   "Stationsvägen",
+   "Prinsgatan",
+   "Drottninggatan",
+   "Kungsgatan",
+   "Strandvägen",
+   "Stadsbiblioteket",
+   "Rådhuset",
+   "Kafé Alba",
+   "Hynds Resor",
+   "Domkyrkan",
+   "Örebro",
+   "Göteborg",
+   "Hötorget"
+  ]
+ },
+ "sw": {
+  "tests": "Names with «Barabara ya» and «Mtaa wa», of different noun classes, and towns, after «hadi» and «karibu na».",
+  "names": [
+   "Barabara Kuu",
+   "Barabara ya Stesheni",
+   "Mtaa wa Mfalme",
+   "Barabara ya Uhuru",
+   "Mtaa wa Samora",
+   "Barabara ya Morogoro",
+   "Maktaba ya Mji",
+   "Ukumbi wa Mji",
+   "Mkahawa wa Alba",
+   "Wakala wa Safari Hynds",
+   "Kanisa la Mtakatifu Petro",
+   "Arusha",
+   "Mwanza",
+   "Soko la Kariakoo"
+  ]
+ },
+ "ta": {
+  "tests": "Names that end in a vowel, a consonant and «-ம்», which changes to «-த்த-» before «-இல்», «-க்கு» and «-இலிருந்து».",
+  "names": [
+   "முதன்மைச் சாலை",
+   "நிலையச் சாலை",
+   "இளவரசர் தெரு",
+   "அண்ணா சாலை",
+   "காமராஜர் சாலை",
+   "கிழக்குக் கடற்கரைச் சாலை",
+   "மாவட்ட நூலகம்",
+   "நகராட்சி அலுவலகம்",
+   "கஃபே ஆல்பா",
+   "ஹைண்ட்ஸ் டிராவல்ஸ்",
+   "தூய மரியன்னை தேவாலயம்",
+   "தாம்பரம்",
+   "மதுரை",
+   "பழைய சந்தை"
+  ]
+ },
+ "te": {
+  "tests": "Names that end in «-ం», «-డు» and a vowel, which take the oblique before «-లో», «-కి» and «నుండి».",
+  "names": [
+   "ప్రధాన రహదారి",
+   "స్టేషన్ రోడ్డు",
+   "రాజకుమార్ మార్గం",
+   "మహాత్మా గాంధీ రోడ్డు",
+   "అబిడ్స్ రోడ్డు",
+   "జాతీయ రహదారి 65",
+   "నగర గ్రంథాలయం",
+   "పురపాలక సంఘం",
+   "కేఫ్ ఆల్బా",
+   "హిండ్స్ ట్రావెల్స్",
+   "సెయింట్ మేరీస్ చర్చి",
+   "విజయవాడ",
+   "వరంగల్",
+   "పాత బజారు"
+  ]
+ },
+ "th": {
+  "tests": "Names with «ถนน» and «ซอย», a number, and a mark that is not read, after «ไปยัง» and «ที่».",
+  "names": [
+   "ถนนใหญ่",
+   "ถนนสถานี",
+   "ถนนเจ้าฟ้า",
+   "ถนนสุขุมวิท",
+   "ซอยสุขุมวิท 21",
+   "ถนนพระราม 4",
+   "ห้องสมุดประชาชน",
+   "ศาลากลาง",
+   "คาเฟ่อัลบา",
+   "ไฮนด์สทราเวล",
+   "โบสถ์เซนต์แมรี่",
+   "นครราชสีมา",
+   "เชียงใหม่",
+   "ตลาดเก่า"
+  ]
+ },
+ "tr": {
+  "tests": "Names with front and back, rounded and unrounded last vowels, a voiceless last consonant, and a possessive ending, for «-e/-a», «-de/-da/-te/-ta» and «-i/-ı/-u/-ü».",
+  "names": [
+   "Ana Cadde",
+   "İstasyon Caddesi",
+   "Şehzade Sokak",
+   "Atatürk Bulvarı",
+   "Bağdat Caddesi",
+   "Çevre Yolu",
+   "Şehir Kütüphanesi",
+   "Belediye Binası",
+   "Alba Kafe",
+   "Hynds Turizm",
+   "Aziz Petrus Kilisesi",
+   "Eskişehir",
+   "Trabzon",
+   "Saman Pazarı"
+  ]
+ },
+ "uk": {
+  "tests": "Feminine, masculine and plural names and adjectival ones, which need the genitive after «до» and the locative after «на».",
+  "names": [
+   "Головна вулиця",
+   "Вокзальна вулиця",
+   "Княжий проспект",
+   "Хрещатик",
+   "вулиця Шевченка",
+   "Окружна дорога",
+   "Міська бібліотека",
+   "Ратуша",
+   "кав'ярня «Альба»",
+   "турагенція «Гайндс»",
+   "церква Святого Юра",
+   "Кривий Ріг",
+   "Львів",
+   "Сінний ринок"
+  ]
+ },
+ "ur": {
+  "tests": "Masculine and feminine names, and one in «-ا», which becomes «-ے» before «پر», «سے» and «کی طرف».",
+  "names": [
+   "مرکزی سڑک",
+   "اسٹیشن روڈ",
+   "شہزادہ روڈ",
+   "مال روڈ",
+   "جناح ایونیو",
+   "جی ٹی روڈ",
+   "شہری کتب خانہ",
+   "بلدیہ",
+   "کیفے البا",
+   "ہند ٹریولز",
+   "سینٹ میری گرجا گھر",
+   "کوئٹہ",
+   "لاہور",
+   "پرانا بازار"
+  ]
+ },
+ "vi": {
+  "tests": "Names with «Đường» and «Phố», all six tones, and a number, after «đến» and «tại».",
+  "names": [
+   "Đường Chính",
+   "Đường Nhà Ga",
+   "Phố Hoàng Tử",
+   "Đường Lê Lợi",
+   "Phố Hàng Bạc",
+   "Đường Nguyễn Huệ",
+   "Thư viện Thành phố",
+   "Ủy ban Nhân dân",
+   "Quán cà phê Alba",
+   "Du lịch Hynds",
+   "Nhà thờ Đức Bà",
+   "Đà Nẵng",
+   "Huế",
+   "Chợ Bến Thành"
+  ]
+ },
+ "zh-rCN": {
+  "tests": "Names with a number, a character that has two readings, and a name with a Latin letter, which the voice has to read.",
+  "names": [
+   "中山路",
+   "站前路",
+   "王府井大街",
+   "长安街",
+   "重庆路",
+   "二环路",
+   "市图书馆",
+   "市政府",
+   "阿尔巴咖啡馆",
+   "海因兹旅行社",
+   "圣玛丽教堂",
+   "石家庄",
+   "重庆",
+   "菜市口"
+  ]
+ }
+}

@@ -83,6 +83,16 @@ scripts/callout-audio.py speak --serial SERIAL --lang hi --text "…"   # try a 
 ```
 It uses no AI and carries on where it stopped, so it can be left running overnight: about 20 minutes a language. It builds and installs a small helper (`test-farm/tts-probe`) and removes it afterwards. Most of Google's voices are spoken over the network, and `--proxy` gives the phone that through the PC while the script runs. The script's own help says how to set up the recogniser. Its mistakes with street names are many, so look for what repeats. The `callout-review` skill reads these results when they are there.
 
+Most place names in the journeys are Scottish, and are the same in every language. A Scottish name never takes a German article or a Turkish ending as a name of the language does, and a recogniser that is listening for the language makes nonsense of it. `translations/callout-names.json` has names of each language's own for fourteen of them, chosen to try its grammar, and `--local-names` puts them in:
+```
+scripts/render-callouts.py --run --local-names              # written apart, to callouts-local
+scripts/render-callouts.py --local-names --lang tr          # read them
+scripts/callout-audio.py --local-names run --serial SERIAL --proxy
+```
+The grammar is worked out for the new name ("Ana Cadde'ye", "à la rue Principale"), and the other names stay as they are, so a language is still heard with foreign names too. The names were written by AI.
+
+The likeness of a callout and what was heard leaves out the names that stayed Scottish, and compares a number as the words it should be heard as, where `num2words` knows the language (`pip install num2words` beside the recogniser).
+
 `--targeted` speaks only a dozen callouts in each language, the ones that voices are known to get wrong: decimal distances, units, clock and degree directions, road numbers, brackets, "&" and "/", and the decimals as a screen reader is given them ("1 point 2 kilometres"). Each decimal is also spoken with its mark taken out and with a space in its place. A voice that says either exactly as it says the callout is not speaking the mark, which shows it without relying on the recogniser.
 
 ### Reviewing only what changed
