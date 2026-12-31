@@ -253,3 +253,12 @@ Left for a speaker: `beacon_styles_drop` «Queda» (Microsoft's, "a fall"): «Go
 - `osm_doctors` «Clínica Médica» → «Consultório Médico»: one word from `osm_clinic`, and also a medical specialty.
 
 Left out: the iOS button names in `first_launch_permissions_location_always` (not checked on a device); «Bem-vindo(a)!» and «pronto(a)» (PTBR-R1, Q4); «Movendo-se … ao longo da» against «Seguindo … pela» (a question for a speaker). The blind reader did not understand «localizador» (PTBR-T1) or «Detalhe das notificações»: evidence for open questions 1 and 5. The app's own words got no article after «para» («para Plataforma», «para Caixa de Correio»): fixed in code, the word table in `GrammarMarkers.kt` now has the first words of the unnamed-place names (not sports or trades, which take no article as a label).
+
+**2026-12-31 — low findings of the 2026-12-30 review applied, no speaker involved.** All AI choices, `unconfirmed`. 25 strings.
+- Phone is «telefone» everywhere (seven strings said «celular» or «aparelho»).
+- Gender: `routes_no_routes_hint_1` drops «mesmo»; `ios_permission_motion` «a direção em que você está de frente».
+- Read as a button's name, so labels: `location_detail_full_screen_hint` «Exibir o mapa em tela cheia», `location_detail_exit_full_screen_hint`, `text_field_clear_text` «Limpar texto».
+- `settings_reset_button` «Restaurar Ajustes Padrão» (was "redefine the defaults"); `settings_explanation` says «ajustes»; `routes_no_routes_hint_2` «quando você chega a ele»; `directions_near_road_and_settlement` «Próximo a … e perto de …».
+- Map names: `osm_estate_agent` «Imobiliária», `osm_optician` «Ótica», `osm_internet_cafe` «Lan house», `osm_roofer` «Telhadista», `osm_cliff_diving` «Salto de Penhasco», `osm_field_hockey` «Hóquei sobre Grama», `osm_netball` «Netball», `osm_paddle_tennis` «Padel», `osm_boules` «Petanca».
+
+Not changed: `osm_cowshed` (Q11).
