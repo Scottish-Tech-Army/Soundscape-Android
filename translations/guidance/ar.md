@@ -14,7 +14,7 @@ Read with [`_common.md`](_common.md).
 **No native speaker has reviewed Arabic.** It has been AI-only since
 2026-08-22. The verbal-noun hints («كتم صوت المنارة الصوتية») compose with
 «انقر نقرًا مزدوجًا لـ %1$s». The authored Siri phrases (`ar.lproj`) match the
-help text. Questions: `docs/translation-questions/questions-ar.md` (Q1…Q7).
+help text. Questions: `docs/translation-questions/questions-ar.md` (Q1…Q13).
 
 ## Glossary
 
@@ -54,7 +54,13 @@ Nothing yet.
 4. Snooze «غافٍ»: clear?
 5. Siri phrases «Soundscape المحيط / المسار / المنارة / أوقف المنارة…»: natural?
 6. **The four detail levels** (مفصّل / مبسّط / أساسي / صامت), renamed 2026-09-30 (C22) and retranslated literally: distinct by ear? Better names for the middle two?
-7. Anything else.
+7. Northbound stop «للمتجهين نحو الشمال» (changed 2026-12-30 from «باتجاه الشمال», heard as the stop lying to the north): understood as the direction the buses go?
+8. `directions_junction_with_ref` «مفرق 5»: «مفرق» is Levantine; «مخرج» or «تقاطع» for a numbered motorway junction? «تقاطع» is the street intersection word.
+9. Exactly two: «2 متر» is read «اثنان متر» where Arabic says «متران» (also km, feet, miles). Acceptable by ear?
+10. `osm_milestone` «علامة مسافة» can be taken for one of the user's markers («علامة. <name>», C5). Another name?
+11. `beacon_action_callout_beacon` «نداء المنارة»: heard as the beacon's call, not "tell me about the beacon". Siri offers this name, so a change goes through the Siri script.
+12. `osm_bus_stop` «محطة حافلات» or «موقف حافلات» for a stop in the street?
+13. Anything else.
 
 ## Provenance
 

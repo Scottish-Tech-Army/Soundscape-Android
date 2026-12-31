@@ -15,7 +15,7 @@ Read with [`_common.md`](_common.md).
 A well-preserved Microsoft baseline, but Microsoft made two unusual term
 choices (PTBR-T1) that are worth putting to a speaker. The hints compose
 correctly. The Siri phrases (`pt-BR.lproj`) match the help text. Questions:
-`docs/translation-questions/questions-pt_BR.md` (Q1…Q9).
+`docs/translation-questions/questions-pt_BR.md` (Q1…Q12).
 
 ## Glossary
 
@@ -82,7 +82,10 @@ wording. Measured on the Rio Grande do Sul extract: 93% of Portuguese-language s
 6. Siri phrases «Soundscape arredores / rota / sinalizador / parar sinalizador…»: natural?
 7. Articles are now chosen from the name («ao longo do Parque Ibirapuera»). Right? (PTBR-G1)
 8. **The four detail levels** (Detalhado / Simplificado / Essencial / Silencioso), renamed 2026-09-30 (C22) and retranslated literally: distinct by ear? Better names for the middle two?
-9. Anything else.
+9. «Indo para o norte» and the 39 strings like it took the article on 2026-12-30, against Microsoft's «Indo para norte». More natural in Brazil, or no difference?
+10. The travelling phrase «Movendo-se para o nordeste ao longo da M80» (Microsoft's): natural in a vehicle, or «Seguindo para o nordeste pela M80»?
+11. `osm_cowshed` «Curral» is an open pen, and the tag is a building; «Estábulo» is `osm_stable` (horses). Two names that stay apart?
+12. Anything else.
 
 ## Provenance
 
