@@ -201,4 +201,8 @@ Left for a speaker, or for code:
 - `help_text_automatic_callouts_vehicle`, `faq_callouts_stopping_in_vehicle_answer`: «المواقف والمحطات» → «محطات الحافلات والقطارات». «المواقف» is first heard as car parks.
 - `osm_water` «مياه» → «مسطح مائي» (a body of water, not the substance). `osm_beacon` «منارة ملاحية» → «إشارة ملاحية للسفن»: «منارة» is the audio beacon's word. `osm_shelter` «مظلة» → «مظلة انتظار».
 
-Left out: `number_decimal_separator` «٫» with Western digits (how voices read «1٫2» is not verified), `talkback_double_tap_template` (a standalone «لـ», which only works together with seven hint strings), `osm_bus_stop` «محطة حافلات» against «موقف حافلات», and Apple's Arabic menu names in `help_config_voices_content_ios`.
+Then, the same day: `number_decimal_separator` «٫» → «.». «٫» belongs with Arabic-Indic digits, and the app prints Western ones («1.2 كيلومتر»). `talkback_double_tap_template` «انقر نقرًا مزدوجًا لـ %1$s» → «انقر نقرًا مزدوجًا ل%1$s»: the preposition stood alone before the hint, and now joins it («لكتم صوت…»). A hint must therefore be an indefinite verbal noun and never begin with «ال», which would need «لل…». Seven did, and were reworded: `preview_go_hint` «بدء التحرك…», the four `markers_sort_action_*` «ترتيب القائمة حسب…», `settings_keep_value` «إبقاء هذا الخيار», `settings_use_value` «استخدام هذا الخيار».
+
+Left out: `osm_bus_stop` «محطة حافلات» against «موقف حافلات», and Apple's Arabic menu names in `help_config_voices_content_ios`.
+
+**2026-12-31 — heard on phones.** The exact callout text was synthesised by the phone's speech engine and transcribed by a speech recogniser; no speaker listened. Google's engine reads «1٫6» and «1.6» identically («واحد فاصل ستة»); eSpeak dropped «٫» («واحد ستة») and reads «1.6» correctly. On Google's engine the old template «لـ %1$s» was heard as the letter name «لام» before the hint, and the new one as «لكتم صوت المنارة».

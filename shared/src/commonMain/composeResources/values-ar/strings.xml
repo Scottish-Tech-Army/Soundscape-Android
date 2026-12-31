@@ -593,9 +593,9 @@
     <string name="beacon_action_unmute_beacon_acc_hint">إلغاء كتم صوت المنارة الصوتية</string>
     <string name="preview_title">محاكاة الموقع</string>
     <string name="preview_go_title">انطلق</string>
-    <string name="preview_go_hint">التحرك في هذا الاتجاه نحو التقاطع التالي</string>
+    <string name="preview_go_hint">بدء التحرك في هذا الاتجاه نحو التقاطع التالي</string>
     <string name="talkback_default_activate">تفعيل</string>
-    <string name="talkback_double_tap_template">انقر نقرًا مزدوجًا لـ %1$s</string>
+    <string name="talkback_double_tap_template">انقر نقرًا مزدوجًا ل%1$s</string>
     <string name="last_entry_in_list"> و%1$s</string>
     <string name="preview_include_unnamed_roads_title">الطرق غير المسماة</string>
     <string name="location_detail_title_default">تفاصيل الموقع</string>
@@ -716,8 +716,8 @@
     <string name="settings_theme_contrast_regular">عادي</string>
     <string name="settings_theme_contrast_medium">متوسط</string>
     <string name="settings_theme_contrast_high">عالٍ</string>
-    <string name="settings_keep_value">الاحتفاظ</string>
-    <string name="settings_use_value">الاستخدام</string>
+    <string name="settings_keep_value">إبقاء هذا الخيار</string>
+    <string name="settings_use_value">استخدام هذا الخيار</string>
     <string name="street_preview_exit">الخروج من محاكاة الموقع</string>
     <string name="settings_travel_recording">تفعيل تسجيل التنقل</string>
     <string name="settings_travel_recording_description">يحتفظ بسجل للأماكن التي كنت فيها خلال الساعة الأخيرة، لمساعدتنا في التحقيق في المشكلات. يبقى على هاتفك ما لم تختر تضمينه عند التواصل مع الدعم.</string>
@@ -1363,7 +1363,7 @@
         <item quantity="many">%1$s ميلًا</item>
         <item quantity="other">%1$s ميل</item>
     </plurals>
-    <string name="number_decimal_separator">٫</string>
+    <string name="number_decimal_separator">.</string>
     <string name="number_decimal_separator_a11y">فاصلة</string>
     <string name="list_separator">،</string>
     <plurals name="bytes_format_b">
@@ -1740,10 +1740,10 @@
     <string name="markers_sort_name_descending">مرتب حسب الاسم، من ي إلى أ</string>
     <string name="markers_sort_distance_ascending">مرتب حسب المسافة، الأقرب أولاً</string>
     <string name="markers_sort_distance_descending">مرتب حسب المسافة، الأبعد أولاً</string>
-    <string name="markers_sort_action_name_ascending">الترتيب حسب الاسم، من أ إلى ي</string>
-    <string name="markers_sort_action_name_descending">الترتيب حسب الاسم، من ي إلى أ</string>
-    <string name="markers_sort_action_distance_ascending">الترتيب حسب المسافة، الأقرب أولاً</string>
-    <string name="markers_sort_action_distance_descending">الترتيب حسب المسافة، الأبعد أولاً</string>
+    <string name="markers_sort_action_name_ascending">ترتيب القائمة حسب الاسم، من أ إلى ي</string>
+    <string name="markers_sort_action_name_descending">ترتيب القائمة حسب الاسم، من ي إلى أ</string>
+    <string name="markers_sort_action_distance_ascending">ترتيب القائمة حسب المسافة، الأقرب أولًا</string>
+    <string name="markers_sort_action_distance_descending">ترتيب القائمة حسب المسافة، الأبعد أولًا</string>
     <string name="callouts_verbosity">تفاصيل النداءات الصوتية</string>
     <string name="callouts_verbosity_description">تحدد تفاصيل النداءات الصوتية مقدار ما يخبرك به Soundscape أثناء سيرك أو تنقلك. الوضع المفصّل ينادي بكل ما هو قريب منك. الوضع المبسّط يتجاهل الممرات الفرعية وطرق الخدمة، ويكرر نفسه بوتيرة أقل. الوضع الأساسي ينادي بالشوارع والتقاطعات والمعالم فقط، وعند التنقل بالسيارة أو الحافلة بالطرق الرئيسية والطرق المرقّمة فقط، دون محطات الحافلات. أما الوضع الصامت فلا يصدر أي نداءات صوتية تلقائية، مع إبقاء المنارات والمسارات والأزرار في الشاشة الرئيسية.</string>
     <string name="callouts_verbosity_level_silent">صامت</string>
