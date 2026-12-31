@@ -28,6 +28,7 @@ import org.scottishtecharmy.soundscape.geoengine.utils.geocoders.OfflineGeocoder
 import org.scottishtecharmy.soundscape.geoengine.utils.getDestinationCoordinate
 import org.scottishtecharmy.soundscape.geoengine.utils.rulers.CheapRuler
 import org.scottishtecharmy.soundscape.geojsonparser.geojson.LngLatAlt
+import org.scottishtecharmy.soundscape.i18n.joinRoadNames
 import org.scottishtecharmy.soundscape.i18n.ComposeLocalizedStrings
 import org.scottishtecharmy.soundscape.i18n.LocalizedStrings
 import org.scottishtecharmy.soundscape.i18n.PluralKey
@@ -267,7 +268,14 @@ abstract class CalloutTranslationReport(private val shard: Int) {
         say(StringKey.DirectionsEnteringTunnelNamed, "Clyde Tunnel")
         say(StringKey.DirectionsEnteringTunnelVehicle)
         say(StringKey.DirectionsEnteringTunnelNamedVehicle, "Clyde Tunnel")
-        say(StringKey.StreetDescriptionIntersection, "$road, Station Road")
+        say(
+            StringKey.StreetDescriptionIntersection,
+            joinRoadNames(
+                listOf(road, "Station Road", "Douglas Street"),
+                strings.get(StringKey.LastEntryInList, "Douglas Street"),
+                strings.listSeparator,
+            ),
+        )
         say(StringKey.StreetDescriptionRelativeNear, road, "Station Road")
         say(StringKey.StreetDescriptionBetween, road, "Station Road", "Douglas Street")
         say(StringKey.StreetDescriptionUntil, road, distance, "Station Road")

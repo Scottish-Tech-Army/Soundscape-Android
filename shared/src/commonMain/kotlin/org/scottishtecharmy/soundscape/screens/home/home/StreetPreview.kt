@@ -7,6 +7,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.testTag
 import org.jetbrains.compose.resources.stringResource
+import org.scottishtecharmy.soundscape.i18n.joinRoadNames
 import org.scottishtecharmy.soundscape.i18n.protectName
 import org.scottishtecharmy.soundscape.i18n.resolveGrammarMarkers
 import org.scottishtecharmy.soundscape.components.NavigationButton
@@ -52,17 +53,4 @@ fun StreetPreview(
             )
         }
     }
-}
-
-/**
- * "A, B and C": every road but the last joined with commas, then [lastEntry], which is
- * last_entry_in_list already filled in with the last road (" and C").
- *
- * The English string starts with a space, but about half the translations had lost it, which gave
- * "Bdan C" on screen. So the space is added here rather than trusted to the strings.
- */
-internal fun joinRoadNames(roads: List<String>, lastEntry: String?): String = when {
-    roads.isEmpty() -> ""
-    roads.size == 1 || lastEntry == null -> roads.first()
-    else -> roads.dropLast(1).joinToString(", ") + " " + lastEntry.trimStart()
 }

@@ -38,6 +38,9 @@ class Intersection : MvtFeature() {
         LngLatAlt()                                          // Location of the intersection
     var intersectionType = IntersectionType.REGULAR
 
+    /** The names of the ways that meet here, each once, as [updateName] found them. */
+    var names: List<String> = emptyList()
+
     // Dijkstra variables
     var dijkstraRunCount = 0
     var dijkstraDistance = Double.MAX_VALUE
@@ -81,6 +84,7 @@ class Intersection : MvtFeature() {
             }
         }
         name = updatedName.toString()
+        names = namesUsed.toList()
     }
 }
 
