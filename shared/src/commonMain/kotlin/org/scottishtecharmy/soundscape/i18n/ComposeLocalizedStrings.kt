@@ -196,6 +196,7 @@ import org.scottishtecharmy.soundscape.resources.voice_cmd_routes_list
 import org.scottishtecharmy.soundscape.resources.markers_marker_with_name
 import org.scottishtecharmy.soundscape.resources.number_decimal_separator
 import org.scottishtecharmy.soundscape.resources.number_decimal_separator_a11y
+import org.scottishtecharmy.soundscape.resources.last_entry_in_list
 import org.scottishtecharmy.soundscape.resources.list_separator
 import org.scottishtecharmy.soundscape.resources.osm_bus_stop
 import org.scottishtecharmy.soundscape.resources.osm_bus_stop_named
@@ -343,6 +344,7 @@ class ComposeLocalizedStrings : LocalizedStrings {
         StringKey.NumberDecimalSeparator -> Res.string.number_decimal_separator
         StringKey.NumberDecimalSeparatorA11y -> Res.string.number_decimal_separator_a11y
         StringKey.ListSeparator -> Res.string.list_separator
+        StringKey.LastEntryInList -> Res.string.last_entry_in_list
         StringKey.RelativeClockDirection -> Res.string.relative_clock_direction
         StringKey.RelativeClockHour1 -> Res.string.relative_clock_hour_1
         StringKey.RelativeClockHour2 -> Res.string.relative_clock_hour_2

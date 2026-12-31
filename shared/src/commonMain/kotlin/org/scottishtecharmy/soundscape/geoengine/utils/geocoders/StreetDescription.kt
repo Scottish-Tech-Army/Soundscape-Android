@@ -18,6 +18,7 @@ import org.scottishtecharmy.soundscape.geoengine.utils.getSideOfLine
 import org.scottishtecharmy.soundscape.geoengine.utils.rulers.Ruler
 import org.scottishtecharmy.soundscape.geojsonparser.geojson.LineString
 import org.scottishtecharmy.soundscape.geojsonparser.geojson.LngLatAlt
+import org.scottishtecharmy.soundscape.i18n.joinRoadNames
 import org.scottishtecharmy.soundscape.i18n.LocalizedStrings
 import org.scottishtecharmy.soundscape.i18n.StringKey
 import org.scottishtecharmy.soundscape.logging.AppLog
@@ -924,8 +925,16 @@ class StreetDescription(
                 crossStreetName(intersection, localizedStrings)?.let { return it }
             }
 
-            return localizedStrings?.get(StringKey.StreetDescriptionIntersection, intersection.name)
-                ?: "Near intersection of ${intersection.name}"
+            // "Main Street, Station Road and Douglas Street". The intersection's own name joins
+            // them with a slash, which is for logs and not for speech.
+            val roads = intersection.names.ifEmpty { listOf(intersection.name ?: "") }
+            val lastEntry = roads.last().let {
+                localizedStrings?.get(StringKey.LastEntryInList, it) ?: "and $it"
+            }
+            val roadList =
+                joinRoadNames(roads, lastEntry, localizedStrings?.listSeparator ?: ", ")
+            return localizedStrings?.get(StringKey.StreetDescriptionIntersection, roadList)
+                ?: "Near intersection of $roadList"
         }
         return null
     }

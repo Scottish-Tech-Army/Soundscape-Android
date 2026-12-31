@@ -51,6 +51,23 @@ fun listSeparatorFromMark(mark: String): String {
 }
 
 /**
+ * "A, B and C": every road but the last joined with [separator], then [lastEntry], which is
+ * last_entry_in_list already filled in with the last road (" and C").
+ *
+ * The English string starts with a space, but about half the translations had lost it, which gave
+ * "Bdan C" on screen. So the space is added here rather than trusted to the strings.
+ */
+fun joinRoadNames(
+    roads: List<String>,
+    lastEntry: String?,
+    separator: String = ", ",
+): String = when {
+    roads.isEmpty() -> ""
+    roads.size == 1 || lastEntry == null -> roads.first()
+    else -> roads.dropLast(1).joinToString(separator) + " " + lastEntry.trimStart()
+}
+
+/**
  * Keys for strings that decline with a quantity, kept apart from [StringKey] because they resolve
  * to a different kind of resource (`<plurals>` rather than `<string>`) and need the extra
  * quantity argument to resolve at all.
@@ -113,6 +130,7 @@ enum class StringKey {
     NumberDecimalSeparator,
     NumberDecimalSeparatorA11y,
     ListSeparator,
+    LastEntryInList,
     RelativeClockDirection,
     RelativeClockHour1,
     RelativeClockHour2,

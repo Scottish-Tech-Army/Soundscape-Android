@@ -989,6 +989,24 @@ class StreetDescriptionTest {
         )
     }
 
+    @Test
+    fun getIntersectionText_listsTheRoadsWithAnd() {
+        val sd = newStreetDescription()
+        val intersection = Intersection().apply {
+            name = "Main Street/Station Road/Douglas Street"
+            names = listOf("Main Street", "Station Road", "Douglas Street")
+        }
+        assertEquals(
+            "Near intersection of Main Street, Station Road and Douglas Street",
+            sd.getIntersectionText(intersection, null, null)
+        )
+        assertEquals(
+            "StreetDescriptionIntersection(Main Street, Station Road " +
+                "LastEntryInList(Douglas Street))",
+            sd.getIntersectionText(intersection, null, StreetDescriptionFakeLocalizedStrings())
+        )
+    }
+
     // ============================================================================================
     // describeLocation
     // ============================================================================================
