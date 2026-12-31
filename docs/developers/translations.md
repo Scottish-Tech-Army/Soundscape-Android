@@ -72,6 +72,14 @@ A fault that shows up in many languages usually belongs to the template or to th
 
 The `callout-review` skill has these callouts reviewed blind. One agent sees only the translation and writes down what a listener would understand, and a second compares that with the English. It finds wording that reads well but says something else, such as a "Facing north" that is heard as moving north. It doesn't change anything, and it marks wording that a named translator chose, so that a doubt about it becomes a question for a speaker.
 
+A callout that reads well can still be spoken badly. Arabic distances were written with the Arabic decimal mark, «1٫6», and one speech engine read that as "one six". `scripts/callout-audio.py` has a phone's own speech engine say each callout to a file, without playing it, and a speech recogniser on the PC write down what it hears:
+```
+scripts/callout-audio.py engines --serial SERIAL            # the phone's speech engines
+scripts/callout-audio.py run --serial SERIAL --proxy        # speak and transcribe every language
+scripts/callout-audio.py report --lang ar                   # the callouts heard least like their text
+```
+It uses no AI and carries on where it stopped, so it can be left running overnight: about 20 minutes a language. It builds and installs a small helper (`test-farm/tts-probe`) and removes it afterwards. Most of Google's voices are spoken over the network, and `--proxy` gives the phone that through the PC while the script runs. The script's own help says how to set up the recogniser. Its mistakes with street names are many, so look for what repeats. The `callout-review` skill reads these results when they are there.
+
 ### Reviewing only what changed
 
 Making an English string or its comment clearer often shows that translations of it are wrong. A changed comment doesn't make a string stale, so nothing else brings that up. The `translation-review` skill has a mode for this, `/translation-review --since <commit>`, which checks only those strings, in every language:

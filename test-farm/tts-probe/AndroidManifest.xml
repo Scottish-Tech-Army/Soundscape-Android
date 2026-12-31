@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Asks a text-to-speech engine to write given text to a WAV file, without playing it.
+     Not part of Soundscape: see README.md. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="org.scottishtecharmy.ttsprobe" android:versionCode="1" android:versionName="1.0">
+    <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="35" />
+    <queries>
+        <intent><action android:name="android.intent.action.TTS_SERVICE" /></intent>
+    </queries>
+    <application android:label="TTS probe" android:hasCode="true">
+        <provider android:name=".Probe" android:authorities="org.scottishtecharmy.ttsprobe"
+            android:exported="true" />
+    </application>
+</manifest>
