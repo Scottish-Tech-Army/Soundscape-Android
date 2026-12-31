@@ -71,7 +71,8 @@ def run(languages):
     before = {p: p.stat().st_mtime_ns for p in OUT.glob("*.json")}
     subprocess.run(
         ["./gradlew", ":app:testDebugUnitTest", "--tests", "*CalloutTranslationReport*",
-         f"-PcalloutReport={wanted}", "-PtestForks=8", "--console=plain", "-q"],
+         f"-PcalloutReport={wanted}", "-PtestForks=8", "--console=plain", "-q",
+         *(["-PcalloutNames=local"] if OUT.name == "callouts-local" else [])],
         cwd=ROOT, check=True)
     written = [p.stem for p in OUT.glob("*.json") if before.get(p) != p.stat().st_mtime_ns]
     missing = set(languages) - set(written)
@@ -142,12 +143,19 @@ def main():
     parser = argparse.ArgumentParser(
         description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--run", action="store_true", help="replay the journeys first")
+    parser.add_argument("--local-names", action="store_true",
+                        help="with each language's own names in place of some of the Scottish ones "
+                             "(translations/callout-names.json); kept apart, in callouts-local")
     parser.add_argument("--lang", nargs="+", default=[], metavar="QUALIFIER")
     parser.add_argument("--string", metavar="NAME", help="one string in every language")
     parser.add_argument("--problems", action="store_true")
     parser.add_argument("--unheard", action="store_true")
     parser.add_argument("--all", action="store_true", help="with --lang, leave nothing out")
     args = parser.parse_args()
+    if args.local_names:
+        global OUT
+        OUT = OUT.with_name("callouts-local")
+        OUT.mkdir(parents=True, exist_ok=True)
 
     if args.run:
         run(args.lang)

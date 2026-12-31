@@ -535,6 +535,10 @@ tasks.withType<Test>().configureEach {
     // CalloutTranslationReport only runs when -PcalloutReport names the languages ("all" for all).
     (project.findProperty("calloutReport") as String?)?.let {
         systemProperty("calloutReport", it)
+        // "local" puts each language's own names in place of some of the Scottish ones
+        (project.findProperty("calloutNames") as String?)?.let { names ->
+            systemProperty("calloutNames", names)
+        }
         outputs.upToDateWhen { false }
     }
     for (property in listOf("farmTrackSeed", "farmTrackJourneys")) {

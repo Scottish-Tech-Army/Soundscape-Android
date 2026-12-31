@@ -1,5 +1,6 @@
 package org.scottishtecharmy.soundscape
 
+import java.io.File
 import android.app.Application
 import org.json.JSONArray
 import org.json.JSONObject
@@ -81,6 +82,46 @@ abstract class CalloutTranslationReport(private val shard: Int) {
 
     private val beaconName = "Milngavie Library"
 
+    /** The language's own names for some of the names in the journeys, or null to keep them all */
+    private var localNames: LocalNames? = null
+
+    /**
+     * Names of a language's own to hear it spoken with, from `translations/callout-names.json`.
+     * A Scottish name never takes a German article or a Turkish ending as a name of the language
+     * does, and a recogniser listening for the language makes nonsense of it.
+     *
+     * A name is changed where a string is filled in with it, so that the grammar is worked out
+     * for the new name, and once more in the finished callout for a name that no string was
+     * filled with. Part of a longer name is left alone: "Milngavie Station" stays as it is.
+     */
+    private class LocalNames(private val names: List<Pair<Regex, String>>) {
+        fun put(text: String): String =
+            names.fold(text) { changed, (name, local) -> name.replace(changed, Regex.escapeReplacement(local)) }
+
+        companion object {
+            fun of(qualifier: String): LocalNames? {
+                var folder: File? = File("").absoluteFile
+                while (folder != null && !File(folder, "translations/callout-names.json").exists()) {
+                    folder = folder.parentFile
+                }
+                val all = JSONObject(File(folder!!, "translations/callout-names.json").readText())
+                val language = all.optJSONObject(qualifier)?.getJSONArray("names") ?: return null
+                val replaces = all.getJSONArray("_replaces")
+                return LocalNames(
+                    (0 until replaces.length())
+                        .map { replaces.getString(it) to language.getString(it) }
+                        .sortedByDescending { it.first.length }
+                        .map { (name, local) ->
+                            Regex(
+                                "(?<![\\p{L}\\p{N}])(?<!\\bof )" + Regex.escape(name) +
+                                    "(?![\\p{L}\\p{N}])(?! \\p{Lu})"
+                            ) to local
+                        }
+                )
+            }
+        }
+    }
+
     @Test
     fun calloutsInEachLanguage() {
         val wanted = System.getProperty("calloutReport")
@@ -99,9 +140,15 @@ abstract class CalloutTranslationReport(private val shard: Int) {
                 RuntimeEnvironment.setQualifiers("+$qualifier")
                 Locale.setDefault(Locale.forLanguageTag(qualifier.replace("-r", "-")))
                 val lines = JSONArray()
+                localNames = if (System.getProperty("calloutNames") == "local") {
+                    LocalNames.of(qualifier)
+                } else {
+                    null
+                }
                 for (clip in clips) replay(clip, qualifier, lines)
                 fillTemplates(lines)
-                testOutputFile("callouts/$qualifier.json").writeText(lines.toString(1))
+                val folder = if (System.getProperty("calloutNames") == "local") "callouts-local" else "callouts"
+                testOutputFile("$folder/$qualifier.json").writeText(lines.toString(1))
             }
         } finally {
             Locale.setDefault(originalLocale)
@@ -109,7 +156,7 @@ abstract class CalloutTranslationReport(private val shard: Int) {
     }
 
     private fun replay(clip: Clip, qualifier: String, lines: JSONArray) {
-        val strings = RecordingStrings(ComposeLocalizedStrings())
+        val strings = RecordingStrings(ComposeLocalizedStrings(), localNames)
 
         fun speak(id: String, callout: TrackedCallout?, geometry: UserGeometry?, mode: String) {
             val speech = RecordingAudioEngine()
@@ -125,7 +172,7 @@ abstract class CalloutTranslationReport(private val shard: Int) {
                         // Names from the map can differ between languages, and change which of two
                         // places is called out first, so the scripts only compare the same place
                         .put("at", place?.let { "%.5f,%.5f".format(Locale.ROOT, it.latitude, it.longitude) } ?: "")
-                        .put("text", text)
+                        .put("text", localNames?.put(text) ?: text)
                         .put("strings", JSONArray(strings.heardIn(text)))
                 )
             }
@@ -213,7 +260,7 @@ abstract class CalloutTranslationReport(private val shard: Int) {
      * out are listed by scripts/render-callouts.py.
      */
     private fun fillTemplates(lines: JSONArray) {
-        val strings = RecordingStrings(ComposeLocalizedStrings())
+        val strings = RecordingStrings(ComposeLocalizedStrings(), localNames)
 
         fun say(key: StringKey, vararg args: Any?) {
             val text = strings.get(key, *args)
@@ -341,7 +388,13 @@ abstract class CalloutTranslationReport(private val shard: Int) {
     }
 
     /** The app's strings for the current locale, noting which were used and what they said */
-    private class RecordingStrings(private val real: LocalizedStrings) : LocalizedStrings by real {
+    private class RecordingStrings(
+        private val real: LocalizedStrings,
+        private val localNames: LocalNames? = null,
+    ) : LocalizedStrings by real {
+        private fun local(args: Array<out Any?>): Array<Any?> =
+            Array(args.size) { index -> (args[index] as? String)?.let { localNames?.put(it) ?: it } ?: args[index] }
+
         private class Said(val text: String, val key: String, val args: List<String>)
 
         private val used = LinkedHashMap<String, Said>()
@@ -381,13 +434,13 @@ abstract class CalloutTranslationReport(private val shard: Int) {
         }
 
         override fun get(key: StringKey, vararg args: Any?): String =
-            note(key.name, real.get(key, *args), *args)
+            local(args).let { note(key.name, real.get(key, *it), *it) }
 
         override fun getOrNull(key: StringKey, vararg args: Any?): String? =
-            real.getOrNull(key, *args)?.let { note(key.name, it, *args) }
+            local(args).let { filled -> real.getOrNull(key, *filled)?.let { note(key.name, it, *filled) } }
 
         override fun getPlural(key: PluralKey, quantity: Int, vararg args: Any?): String =
-            note(key.name, real.getPlural(key, quantity, *args), *args)
+            local(args).let { note(key.name, real.getPlural(key, quantity, *it), *it) }
 
         override fun resolveFeatureClass(key: String): String? =
             real.resolveFeatureClass(key)?.let {

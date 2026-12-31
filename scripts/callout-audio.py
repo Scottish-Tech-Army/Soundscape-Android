@@ -68,7 +68,8 @@ from concurrent.futures import ProcessPoolExecutor, ThreadPoolExecutor
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-CALLOUTS = ROOT / "app/build/test-output/callouts"
+CALLOUTS = ROOT / "app/build/test-output" / (
+    "callouts-local" if os.environ.get("CALLOUT_LOCAL_NAMES") else "callouts")
 OUT = ROOT / "app/build/test-output/callout-audio"
 PROBE_DIR = ROOT / "test-farm/tts-probe"
 PROBE = "org.scottishtecharmy.ttsprobe"
@@ -379,16 +380,33 @@ def transcribe(job):
         _no_digits = [-1] + [i for i in range(tokens.token_to_id("<|endoftext|>"))
                              if any(c.isdigit() for c in tokens.decode([i]))]
     folder = Path(folder)
+    q = folder.name
+    spoken, before = read_jsonl(folder / "spoken.jsonl"), read_jsonl(folder / "heard.jsonl")
+
+    def listen(samples, **more):
+        segments, _ = _model.transcribe(samples, language=language, beam_size=5,
+                                        condition_on_previous_text=False, **more)
+        return " ".join(s.text.strip() for s in segments)
+
     for k in keys:
         samples = pcm(folder / f"{k}.wav")
-        segments, _ = _model.transcribe(samples, language=language, beam_size=5,
-                                        condition_on_previous_text=False,
-                                        suppress_tokens=_no_digits)
-        heard = " ".join(s.text.strip() for s in segments)
-        append_jsonl(folder / "heard.jsonl",
-                     {"key": k, "heard": heard, "seconds": round(len(samples) / 16000, 2),
-                      "pauses": pauses(samples), "model": model})
+        row = before.get(k)
+        if not row or row.get("model") != model or row.get("numbers") != "words":
+            row = {"key": k, "heard": listen(samples, suppress_tokens=_no_digits),
+                   "seconds": round(len(samples) / 16000, 2), "pauses": pauses(samples),
+                   "model": model, "numbers": "words"}
+        text = spoken.get(k, {}).get("text", "")
+        if wants_digits(text, row, q):
+            # Kept from writing digits, the recogniser sometimes gives up at a number and
+            # writes "ca. ca." or nothing more. It is heard again with digits allowed.
+            row["digits"] = listen(samples)
+        append_jsonl(folder / "heard.jsonl", row)
     return len(keys)
+
+
+def wants_digits(text, row, q):
+    """Whether a callout with a number was heard so badly that it should be heard with digits"""
+    return bool(NUMBER.search(text)) and "digits" not in row and likeness(text, row["heard"], q) < 0.8
 
 
 def hear(args, engine, q):
@@ -396,7 +414,9 @@ def hear(args, engine, q):
     spoken = read_jsonl(folder / "spoken.jsonl")
     heard = read_jsonl(folder / "heard.jsonl")
     wanted = {key(t) for _, t in targets(q)} if args.targeted else set(spoken)
-    todo = [k for k in spoken if k in wanted and (k not in heard or heard[k]["model"] != args.model)
+    todo = [k for k in spoken if k in wanted and (k not in heard or heard[k]["model"] != args.model
+                                               or heard[k].get("numbers") != "words"
+                                               or wants_digits(spoken[k]["text"], heard[k], q))
             and (folder / f"{k}.wav").exists()]
     if not todo:
         return
@@ -421,8 +441,115 @@ def plain(text):
     return " ".join("".join(c if unicodedata.category(c)[0] in "LNM" else " " for c in text).split())
 
 
-def likeness(text, heard):
-    return round(difflib.SequenceMatcher(None, plain(text), plain(heard)).ratio(), 2)
+NUMBER = re.compile(r"\d+(?:[.,٫]\d+)*")
+NUM2WORDS = {"en-rGB": "en", "fr-rCA": "fr", "pt-rBR": "pt_BR", "nb": "no"}
+_mark_words = {}
+
+
+def mark_word(q):
+    """The language's word for the decimal mark, "point", from its strings"""
+    if q not in _mark_words:
+        word = None
+        for folder in (f"values-{q}", "values"):
+            strings = ROOT / "shared/src/commonMain/composeResources" / folder / "strings.xml"
+            found = strings.exists() and re.search(
+                r'name="number_decimal_separator_a11y">([^<]*)<', strings.read_text(encoding="utf-8"))
+            if found:
+                word = found.group(1).strip()
+                break
+        _mark_words[q] = word or "point"
+    return _mark_words[q]
+
+
+def spelled(text, q):
+    """
+    The text with its numbers written as words, "1.2" as "one point two", or None if num2words
+    isn't installed or doesn't know the language. The recogniser is kept from writing digits,
+    so this is what a number should be heard as.
+    """
+    try:
+        from num2words import num2words
+    except ImportError:
+        return None
+    lang = NUM2WORDS.get(q, q)
+
+    def words(match):
+        whole, *fraction = re.split(r"[.,٫]", match.group(0))
+        said = [num2words(int(whole), lang=lang)]
+        for digits in fraction:
+            said += [mark_word(q), *(num2words(int(d), lang=lang) for d in digits)]
+        return " " + " ".join(said) + " "
+    try:
+        return NUMBER.sub(words, text)
+    except Exception:  # NotImplementedError for a language it lacks, and what its converters raise
+        return None
+
+
+NAME_REFERENCES = ("en", "fi", "tr", "ja")
+_names = {}
+
+
+def names_in(q):
+    """
+    {callout text: the words in it that are names from the map}. The journeys are the same in
+    every language, so a word that is in the same callout in two unrelated languages was not
+    translated: "Thornliebank" is a name, "Road" in the German callout is part of one.
+    """
+    if q not in _names:
+        def by_id(lang):
+            path = CALLOUTS / f"{lang}.json"
+            if not path.exists():
+                return {}
+            return {line["id"]: set(plain(line["text"]).split())
+                    for line in json.loads(path.read_text(encoding="utf-8"))}
+        references = [by_id(lang) for lang in NAME_REFERENCES if lang != q]
+        found = {}
+        path = CALLOUTS / f"{q}.json"
+        for line in json.loads(path.read_text(encoding="utf-8")) if path.exists() else []:
+            words = set(plain(line["text"]).split())
+            names = {w for w in words if not any(c.isdigit() for c in w)  # "M80" stays
+                     and sum(w in r.get(line["id"], ()) for r in references) >= 2}
+            found.setdefault(line["text"].strip(), set()).update(names)
+        _names[q] = found
+    return _names[q]
+
+
+def likeness(text, heard, q=None, digits=None):
+    """
+    How alike the text and what was heard are, from 0 to 1, without regard to spaces.
+
+    A number is compared as the words it should be heard as, so one that is dropped or misread
+    counts; where those can't be had, the numbers are left out. Names from the map are left
+    out too, because the recogniser is listening for the language and makes nonsense of a
+    Scottish street name. What is heard in place of something left out is not counted against
+    the text, up to an allowance for its length.
+    """
+    if digits:  # heard a second time with digits allowed: the better of the two counts
+        return max(likeness(text, heard, q), _likeness(text, digits, q, False))
+    return _likeness(text, heard, q, True)
+
+
+def _likeness(text, heard, q, numbers_as_words):
+    b = plain(heard).replace(" ", "")
+    allowance = 0
+    names = names_in(q).get(text.strip(), set()) if q else set()
+    if names:
+        allowance += sum(2 * len(w) + 2 for w in plain(text).split() if w in names)
+        text = " ".join("" if plain(w) in names or (plain(w).split() and all(p in names for p in plain(w).split()))
+                        else w for w in text.split())
+    if not numbers_as_words:
+        as_words = text
+    else:
+        as_words = spelled(text, q) if q and NUMBER.search(text) else None
+    if as_words is None:
+        allowance += 14 * sum(c.isdigit() for c in text)
+        as_words = NUMBER.sub(" ", text)
+    a = plain(as_words).replace(" ", "")
+    if not a:  # nothing but a name: all there is to check is that something was said
+        return 1.0 if b else 0.0
+    same = sum(block.size for block in difflib.SequenceMatcher(None, a, b).get_matching_blocks())
+    extra = min(len(b) - same, allowance)
+    return round(2 * same / max(1, len(a) + len(b) - extra), 2)
 
 
 def results(engine_dir, q):
@@ -434,7 +561,8 @@ def results(engine_dir, q):
         k = key(text)
         if k in spoken and k in heard:
             h = heard[k]
-            rows.append({"text": text, "heard": h["heard"], "likeness": likeness(text, h["heard"]),
+            rows.append({"text": text, "heard": h["heard"], "likeness": likeness(text, h["heard"], q, h.get("digits")),
+                         "digits": h.get("digits"),
                          "seconds": h["seconds"], "pauses": h["pauses"],
                          "voice": spoken[k].get("voice"), "engine": engine_dir.name})
     return rows
@@ -518,6 +646,9 @@ def sheet(args):
 def main():
     ap = argparse.ArgumentParser(description=__doc__,
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--local-names", action="store_true",
+                    help="the callouts with each language's own names in place of some of the "
+                         "Scottish ones, as scripts/render-callouts.py --run --local-names wrote them")
     sub = ap.add_subparsers(dest="command", required=True)
 
     def phone_args(p):
@@ -565,6 +696,10 @@ def main():
     p.add_argument("--engine")
     p.add_argument("lang", nargs="+", metavar="QUALIFIER")
     args = ap.parse_args()
+    if args.local_names:
+        os.environ["CALLOUT_LOCAL_NAMES"] = "1"  # for the processes that transcribe, too
+        global CALLOUTS
+        CALLOUTS = CALLOUTS.with_name("callouts-local")
 
     if args.command == "report":
         return report(args)
@@ -596,11 +731,24 @@ def main():
         if args.proxy:
             phone.start_proxy()
         # One language is transcribed while the next is spoken
-        with ThreadPoolExecutor(1) as hearing:
+        hearing = ThreadPoolExecutor(1)
+        try:
             for q in languages(args):
                 speak(args, phone, engine, q)
                 if args.command == "run":
                     hearing.submit(hear, args, engine, q)
+        except (KeyboardInterrupt, SystemExit):
+            # Stopped: what is waiting to be transcribed is left for the next run
+            print("Stopping", flush=True)
+            hearing.shutdown(wait=False, cancel_futures=True)
+            phone.tidy()
+            import multiprocessing
+            for child in multiprocessing.active_children():
+                child.terminate()
+            os._exit(1)
+        # The phone is finished with, however long the transcribing goes on
+        phone.tidy()
+        hearing.shutdown(wait=True)
     finally:
         phone.tidy()
 
