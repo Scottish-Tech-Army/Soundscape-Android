@@ -16,7 +16,7 @@ permalink: /users/help-frequently-asked-questions.html
 Use o Soundscape sempre que sair à rua. Funciona em segundo plano e diz-lhe as ruas em que está e os locais por onde passa. Também pode ajudar numa tarefa específica, como acompanhar um local para onde está a caminhar.
 
 ### Qual é a diferença entre o Soundscape e as outras aplicações de mapas?
-A maioria das aplicações de mapas dá indicações passo a passo. O Soundscape diz-lhe o que está à sua volta e reproduz um sinal a partir da direção do seu destino. Você escolhe o caminho.
+A maioria das aplicações de mapas dá indicações passo a passo. O Soundscape diz-lhe o que está à sua volta e reproduz um sinal a partir da direção do seu destino. A escolha do caminho é sua.
 
 Pode usar as duas coisas em conjunto. Inicie as indicações na sua aplicação de mapas e depois defina um sinal do Soundscape no mesmo local.
 
@@ -29,7 +29,7 @@ Não. Enquanto caminha, o Soundscape usa a sua direção de deslocação. Por is
 Sim. Escreva a morada na barra de pesquisa do ecrã principal e selecione-a nos resultados. Depois selecione *Iniciar Sinal de Áudio*. Para guardar a morada para a próxima vez, selecione *Guardar como Marco*.
 
 ### Como posso tirar o máximo partido de um sinal?
-Pense no sinal como um farol para os seus ouvidos. Mostra onde fica o local em linha reta, não o caminho até lá. Continua a ser você a escolher como contornar edifícios e atravessar ruas.
+Pense no sinal como um farol para os seus ouvidos. Mostra onde fica o local em linha reta, não o caminho até lá. Continua a ser sua a escolha de como contornar edifícios e atravessar ruas.
 
 O sinal muda de som quando fica de frente para o local. Para encontrar esse som, segure o telemóvel na horizontal e rode devagar.
 
@@ -44,7 +44,7 @@ Com o telemóvel num bolso ou numa mala, o Soundscape calcula a direção em que
 ### Porque é que ouço o nome de uma rua duas vezes num cruzamento?
 O Soundscape diz o nome de cada rua que sai do cruzamento, a partir da direção para onde ela vai. Uma rua que cruza a sua vai para a esquerda e para a direita, por isso ouve o nome duas vezes. Se ouvir apenas uma esquerda e uma direita, a sua rua termina à frente.
 
-### Por que motivo é que o Soundscape não anuncia cada empresa por que passo?
+### Por que motivo é que o Soundscape não anuncia todos os estabelecimentos por onde passo?
 O Soundscape obtém os seus locais do OpenStreetMap, um mapa criado por voluntários. Se um estabelecimento não estiver nesse mapa, o Soundscape não o consegue anunciar. O Soundscape também limita os avisos, para que não ouça demasiados. Para ouvir mais, defina *Detalhe dos Avisos* como *Detalhado* e verifique *Locais a Anunciar*.
 
 ### O que muda quando estou num veículo?
@@ -54,7 +54,7 @@ O Soundscape deixa de anunciar cruzamentos e lojas próximas, porque passam depr
 O Soundscape não guarda uma lista dos avisos anteriores. Peça de novo com os botões na parte inferior do ecrã principal: *A Minha Localização*, *Em Meu Redor* ou *À Minha Frente*.
 
 ### Como torno o Soundscape mais discreto?
-1. Para ouvir menos avisos, abra *Definições*, selecione *Gerir Avisos* e baixe o *Detalhe dos Avisos*. *Silencioso* para todos os avisos automáticos.
+1. Para ouvir menos avisos, abra *Definições*, selecione *Gerir Avisos* e baixe o *Detalhe dos Avisos*. *Silencioso* interrompe todos os avisos automáticos.
 
 2. Para silenciar o sinal, selecione *Desativar Sinal* no ecrã principal.
 

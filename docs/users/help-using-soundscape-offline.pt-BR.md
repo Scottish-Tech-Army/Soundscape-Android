@@ -26,7 +26,7 @@ Os mapas podem ser grandes, então use Wi-Fi se puder.
 
 Se você não consegue baixar um mapa offline, alguém que consiga pode enviar o arquivo do mapa para você, por exemplo em um aplicativo de mensagens. Para instalá-lo, abra *Mapas Offline*, selecione *Importar mapa offline de um arquivo* e escolha o arquivo.
 
-Para passar um mapa baixado para outra pessoa, abra *Mapas Offline*, selecione o mapa e depois selecione *Compartilhar mapa offline*. Os arquivos de mapas costumam ser grandes demais para e-mail, mas podem ser enviados em muitos aplicativos de mensagens ou diretamente para um celular próximo. Em celulares Android, *Salvar uma cópia* salva o arquivo onde você escolher, por exemplo em um pen drive.
+Para passar um mapa baixado para outra pessoa, abra *Mapas Offline*, selecione o mapa e depois selecione *Compartilhar mapa offline*. Os arquivos de mapas costumam ser grandes demais para e-mail, mas podem ser enviados em muitos aplicativos de mensagens ou diretamente para um telefone próximo. Em telefones Android, *Salvar uma cópia* salva o arquivo onde você escolher, por exemplo em um pen drive.
 
 ## Sem um mapa offline
 

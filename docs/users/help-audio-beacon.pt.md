@@ -10,7 +10,7 @@ permalink: /users/help-audio-beacon.html
 
 # Sinal de Áudio
 
-Um sinal de áudio é um som que vem da direção de um local que escolhe. Diz-lhe onde fica o local em linha reta. Não dá indicações passo a passo, por isso é você que escolhe o caminho.
+Um sinal de áudio é um som que vem da direção de um local que escolhe. Diz-lhe onde fica o local em linha reta. Não dá indicações passo a passo, por isso a escolha do caminho é sua.
 
 ## Definir um Sinal
 

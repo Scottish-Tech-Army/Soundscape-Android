@@ -22,7 +22,7 @@ Os quatro botões na parte inferior do ecrã principal descrevem o que está à 
 
 ## Sinal de Áudio
 
-Um sinal de áudio é um som que vem da direção de um local que escolhe. Mostra-lhe onde fica o local, e é você que decide como lá chegar. Consulte a página de ajuda *Sinal de Áudio*.
+Um sinal de áudio é um som que vem da direção de um local que escolhe. Mostra-lhe onde fica o local, e a decisão de como lá chegar é sua. Consulte a página de ajuda *Sinal de Áudio*.
 
 ## A Direção em Que Está de Frente
 
