@@ -19,7 +19,7 @@ la description des lieux, vingt et une nouvelles langues et une longue liste de 
 Les notes des versions précédentes se trouvent sur la page
 [Notes de version pour la 1.x]({{ "/v1.0-release-notes.html" | relative_url }}).
 
-## Changements dans la 2.0.134
+## Changements dans la 2.0.135
 
 Voici les changements depuis la version de production précédente, la 2.0.120.
 

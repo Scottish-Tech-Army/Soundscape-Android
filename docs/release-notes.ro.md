@@ -19,7 +19,7 @@ trenul, nu doar când mergeți pe jos. Există de asemenea multă muncă de mai 
 Notele pentru versiunile mai vechi se află pe pagina
 [Note de lansare pentru 1.x]({{ "/v1.0-release-notes.html" | relative_url }}).
 
-## Modificări în 2.0.134
+## Modificări în 2.0.135
 
 Acestea sunt modificările de la versiunea de producție anterioară, 2.0.120.
 

@@ -19,7 +19,7 @@ en lang liste af rettelser.
 Noter til ældre versioner findes på siden
 [Udgivelsesnoter for 1.x]({{ "/v1.0-release-notes.html" | relative_url }}).
 
-## Ændringer i 2.0.134
+## Ændringer i 2.0.135
 
 Dette er ændringerne siden den forrige produktionsversion, 2.0.120.
 

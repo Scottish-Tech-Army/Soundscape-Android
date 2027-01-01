@@ -20,7 +20,7 @@ jerin gyare-gyare.
 Bayanan sigogin da suka gabata suna shafin
 [Bayanan sakin sigar 1.x]({{ "/v1.0-release-notes.html" | relative_url }}).
 
-## Canje-canje a 2.0.134
+## Canje-canje a 2.0.135
 
 Waɗannan su ne canje-canje tun daga sigar samarwa ta baya, 2.0.120.
 

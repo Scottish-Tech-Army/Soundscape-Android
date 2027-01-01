@@ -19,7 +19,7 @@ lugha mpya ishirini na moja, na orodha ndefu ya marekebisho.
 Maelezo ya matoleo ya zamani yako kwenye ukurasa wa
 [Maelezo ya toleo la 1.x]({{ "/v1.0-release-notes.html" | relative_url }}).
 
-## Mabadiliko katika 2.0.134
+## Mabadiliko katika 2.0.135
 
 Haya ni mabadiliko tangu toleo kuu lililotangulia, 2.0.120.
 
