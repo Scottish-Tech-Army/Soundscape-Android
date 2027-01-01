@@ -91,7 +91,7 @@ scripts/callout-audio.py --local-names run --serial SERIAL --proxy
 ```
 The grammar is worked out for the new name ("Ana Cadde'ye", "à la rue Principale"), and the other names stay as they are, so a language is still heard with foreign names too. The names were written by AI.
 
-The likeness of a callout and what was heard leaves out the names that stayed Scottish, and compares a number as the words it should be heard as, where `num2words` knows the language (`pip install num2words` beside the recogniser).
+The likeness of a callout and what was heard leaves out the names that stayed Scottish, and compares a number as the words it should be heard as, where `num2words` knows the language (`pip install num2words unidecode` beside the recogniser; with `unidecode` a name that the recogniser wrote in Latin letters is matched with the same name in the language's script).
 
 The recogniser uses an NVIDIA graphics card if there is one, which is many times faster and has room for a larger model (`--device cuda --model large-v3-turbo`). It needs NVIDIA's driver, and `pip install nvidia-cublas-cu12 nvidia-cudnn-cu12` beside the recogniser.
 

@@ -639,9 +639,29 @@ def _likeness(text, heard, q, numbers_as_words):
     a = plain(as_words).replace(" ", "")
     if not a:  # nothing but a name: all there is to check is that something was said
         return 1.0 if b else 0.0
-    same = sum(block.size for block in difflib.SequenceMatcher(None, a, b).get_matching_blocks())
-    extra = min(len(b) - same, allowance)
-    return round(2 * same / max(1, len(a) + len(b) - extra), 2)
+    def score(a, b):
+        same = sum(block.size for block in difflib.SequenceMatcher(None, a, b).get_matching_blocks())
+        extra = min(len(b) - same, allowance)
+        return round(2 * same / max(1, len(a) + len(b) - extra), 2)
+
+    # The recogniser may write a name in Latin letters that the text has in the language's
+    # own ("Πανεπιστήμιο του Bristol" for "του Μπρίστολ"), which is the same thing said. So
+    # the two are compared in Latin letters as well, and the better likeness counts.
+    return max(score(a, b), score(latin(a), latin(b)))
+
+
+GREEK_PAIRS = (("μπ", "b"), ("ντ", "d"), ("γκ", "g"), ("ου", "u"), ("αι", "e"), ("ει", "i"), ("οι", "i"))
+
+
+def latin(text):
+    """The text in Latin letters, roughly as it sounds, or as it is without unidecode"""
+    try:
+        from unidecode import unidecode
+    except ImportError:
+        return text
+    for pair, sound in GREEK_PAIRS:
+        text = text.replace(pair, sound)
+    return plain(unidecode(text)).replace(" ", "")
 
 
 def results(engine_dir, q):
