@@ -426,12 +426,42 @@ def transcribe(job):
                    "seconds": round(len(samples) / 16000, 2), "pauses": pauses(samples),
                    "model": model, "numbers": "words"}
         text = spoken.get(k, {}).get("text", "")
+        if lost_script(text, row):
+            # After an English name the recogniser sometimes writes the rest in Latin letters
+            # too ("Bami Jai"). Shown some of the language first, it keeps to its script.
+            again = listen(samples, suppress_tokens=_no_digits, initial_prompt=script_prompt(q))
+            row["prompted"] = True
+            if likeness(text, again, q) > likeness(text, row["heard"], q):
+                row["latin"], row["heard"] = row["heard"], again
         if wants_digits(text, row, q):
             # Kept from writing digits, the recogniser sometimes gives up at a number and
             # writes "ca. ca." or nothing more. It is heard again with digits allowed.
             row["digits"] = listen(samples)
         append_jsonl(folder / "heard.jsonl", row)
     return len(keys)
+
+
+def other_letters(text):
+    """How many letters are not Latin ones"""
+    import unicodedata
+    return sum(c.isalpha() and "LATIN" not in unicodedata.name(c, "") for c in text)
+
+
+def lost_script(text, row):
+    """Whether text in another script was written down in Latin letters alone"""
+    return other_letters(text) >= 4 and not other_letters(row["heard"]) and not row.get("prompted")
+
+
+_prompts = {}
+
+
+def script_prompt(q):
+    """A few callouts of the language with no Latin letters or digits, to show its script"""
+    if q not in _prompts:
+        _prompts[q] = " ".join([t for t in callouts(q)
+                                if len(t) > 15 and other_letters(t) == sum(c.isalpha() for c in t)
+                                and not any(c.isdigit() for c in t)][:3])
+    return _prompts[q]
 
 
 def wants_digits(text, row, q):
@@ -446,6 +476,7 @@ def hear(args, engine, q):
     wanted = {key(t) for _, t in targets(q)} if args.targeted else set(spoken)
     todo = [k for k in spoken if k in wanted and (k not in heard or heard[k]["model"] != args.model
                                                or heard[k].get("numbers") != "words"
+                                               or lost_script(spoken[k]["text"], heard[k])
                                                or wants_digits(spoken[k]["text"], heard[k], q))
             and (folder / f"{k}.wav").exists()]
     if not todo:
