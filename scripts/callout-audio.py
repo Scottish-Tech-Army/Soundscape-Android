@@ -287,30 +287,42 @@ def speak(args, phone, engine, q):
     failures = 0
     for start in range(0, len(todo), BATCH):
         batch = {key(t): t for t in todo[start:start + BATCH]}
-        lines = "".join(f"{k}\t{base64.b64encode(t.encode('utf-8')).decode('ascii')}\n"
-                        for k, t in batch.items())
-        phone.adb("shell", f"content write --uri {URI}/batch.in", stdin=lines.encode("ascii"))
-        answer = phone.call("batch", timeout=90 * len(batch), engine=engine, lang=locale(q),
-                            **{"in": "batch.in", "out": "batch.out"})
-        voice = re.search(r"voice=(\S+)", answer)
-        data = phone.adb("shell", f"content read --uri {URI}/batch.out", binary=True) \
-            if answer.startswith("spoken=") else b""
-        at = 0
-        while at < len(data):
-            end = data.index(b"\n", at)
-            k, size, outcome = data[at:end].decode("ascii").split(" ")
-            at = end + 1 + int(size)
-            if k not in batch:  # an answer left from an earlier command
-                continue
-            if int(size) > 44:
-                (folder / f"{k}.wav").write_bytes(data[end + 1:at])
-                append_jsonl(folder / "spoken.jsonl",
-                             {"key": k, "text": batch[k], "voice": voice.group(1) if voice else None})
-                failures = 0
-                batch.pop(k)
-            else:
-                failures += 1
-                print(f"{q}: not spoken ({outcome}): {batch.pop(k)[:60]}", flush=True)
+        # Now and then the phone says that it spoke them all and hands back nothing, so what
+        # has no answer is asked for again before it counts as a failure
+        for attempt in range(3):
+            lines = "".join(f"{k}\t{base64.b64encode(t.encode('utf-8')).decode('ascii')}\n"
+                            for k, t in batch.items())
+            phone.adb("shell", f"content write --uri {URI}/batch.in", stdin=lines.encode("ascii"))
+            answer = phone.call("batch", timeout=90 * len(batch), engine=engine, lang=locale(q),
+                                **{"in": "batch.in", "out": "batch.out"})
+            voice = re.search(r"voice=(\S+)", answer)
+            data = phone.adb("shell", f"content read --uri {URI}/batch.out", binary=True) \
+                if answer.startswith("spoken=") else b""
+            at = 0
+            while at < len(data):
+                end = data.find(b"\n", at)
+                if end < 0:
+                    break
+                try:
+                    k, size, outcome = data[at:end].decode("ascii").split(" ")
+                    at = end + 1 + int(size)
+                except ValueError:  # not an answer: the rest can't be read
+                    break
+                if k not in batch or at > len(data):  # left from an earlier command, or cut short
+                    continue
+                if int(size) > 44:
+                    (folder / f"{k}.wav").write_bytes(data[end + 1:at])
+                    append_jsonl(folder / "spoken.jsonl",
+                                 {"key": k, "text": batch[k], "voice": voice.group(1) if voice else None})
+                    failures = 0
+                    batch.pop(k)
+                else:
+                    failures += 1
+                    print(f"{q}: not spoken ({outcome}): {batch.pop(k)[:60]}", flush=True)
+            if not batch:
+                break
+            print(f"{q}: no answer for {len(batch)} callouts, asking again ({answer[:80]})", flush=True)
+            time.sleep(3)
         if batch:  # the phone gave no answer for these
             failures += len(batch)
             print(f"{q}: no answer for {len(batch)} callouts ({answer[:80]})", flush=True)
@@ -647,10 +659,35 @@ def _likeness(text, heard, q, numbers_as_words):
     # The recogniser may write a name in Latin letters that the text has in the language's
     # own ("Πανεπιστήμιο του Bristol" for "του Μπρίστολ"), which is the same thing said. So
     # the two are compared in Latin letters as well, and the better likeness counts.
-    return max(score(a, b), score(latin(a), latin(b)))
+    best = max(score(a, b), score(latin(a), latin(b)))
+    if any(0x0900 <= ord(c) < 0x0D80 for c in a):
+        # The recogniser spells the languages of India as they sound, without the marks
+        # that double a consonant or make a vowel nasal or long
+        best = max(best, score(loose(a), loose(b)))
+    return best
 
 
 GREEK_PAIRS = (("μπ", "b"), ("ντ", "d"), ("γκ", "g"), ("ου", "u"), ("αι", "e"), ("ει", "i"), ("οι", "i"))
+
+
+# In each of the scripts of India, which Unicode lays out alike: the marks that a recogniser
+# leaves out, and the long vowels that it writes short
+INDIC_MARKS = {0x01, 0x02, 0x03, 0x3C, 0x4D, 0x70, 0x71}
+INDIC_SHORT = {0x08: 0x07, 0x0A: 0x09, 0x40: 0x3F, 0x42: 0x41}
+
+
+def loose(text):
+    """Text in a script of India in Latin letters, without its marks for nasal vowels, doubled
+    consonants and the nukta, with long vowels short and no letter twice in a row"""
+    kept = []
+    for c in text:
+        block, place = divmod(ord(c) - 0x0900, 0x80)
+        if 0 <= block < 9:
+            if place in INDIC_MARKS:
+                continue
+            c = chr(0x0900 + block * 0x80 + INDIC_SHORT.get(place, place))
+        kept.append(c)
+    return re.sub(r"(.)\1+", r"\1", latin("".join(kept)))
 
 
 def latin(text):
