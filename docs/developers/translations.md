@@ -93,6 +93,8 @@ The grammar is worked out for the new name ("Ana Cadde'ye", "à la rue Principal
 
 The likeness of a callout and what was heard leaves out the names that stayed Scottish, and compares a number as the words it should be heard as, where `num2words` knows the language (`pip install num2words` beside the recogniser).
 
+The recogniser uses an NVIDIA graphics card if there is one, which is many times faster and has room for a larger model (`--device cuda --model large-v3-turbo`). It needs NVIDIA's driver, and `pip install nvidia-cublas-cu12 nvidia-cudnn-cu12` beside the recogniser.
+
 `--targeted` speaks only a dozen callouts in each language, the ones that voices are known to get wrong: decimal distances, units, clock and degree directions, road numbers, brackets, "&" and "/", and the decimals as a screen reader is given them ("1 point 2 kilometres"). Each decimal is also spoken with its mark taken out and with a space in its place. A voice that says either exactly as it says the callout is not speaking the mark, which shows it without relying on the recogniser.
 
 ### Reviewing only what changed
