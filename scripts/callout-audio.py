@@ -366,13 +366,43 @@ def pauses(samples):
 _model = None
 
 
+def cuda_libraries():
+    """The CUDA libraries that pip put beside the recogniser (nvidia-cublas-cu12 and
+    nvidia-cudnn-cu12), loaded by hand because they aren't on the library path"""
+    import ctypes
+    import site
+    found = []
+    for packages in site.getsitepackages():
+        for library in sorted(Path(packages).glob("nvidia/*/lib/*.so*")):
+            try:
+                ctypes.CDLL(str(library), mode=ctypes.RTLD_GLOBAL)
+                found.append(library.name)
+            except OSError:
+                pass
+    return found
+
+
+def graphics_card():
+    """Whether there is an NVIDIA card that the recogniser can use"""
+    try:
+        cuda_libraries()
+        import ctranslate2
+        return ctranslate2.get_cuda_device_count() > 0
+    except Exception:
+        return False
+
+
 def transcribe(job):
     """Run in a worker process: one language's recordings"""
     global _model, _no_digits
-    folder, language, keys, model, threads = job
+    folder, language, keys, model, threads, device = job
     from faster_whisper import WhisperModel
     if _model is None:
-        _model = WhisperModel(model, device="cpu", compute_type="int8", cpu_threads=threads)
+        if device == "cuda":
+            cuda_libraries()
+            _model = WhisperModel(model, device="cuda", compute_type="float16")
+        else:
+            _model = WhisperModel(model, device="cpu", compute_type="int8", cpu_threads=threads)
         # Without the tokens that have a digit in them, the recogniser has to write a number
         # as the words it heard, which shows the language it was said in and whether it was
         # "one" or "first"
@@ -421,15 +451,20 @@ def hear(args, engine, q):
     if not todo:
         return
     print(f"{q}: transcribing {len(todo)} recordings", flush=True)
-    workers = max(1, min(args.workers, len(todo)))
+    device = args.device
+    if device == "auto":
+        device = "cuda" if graphics_card() else "cpu"
+    # A graphics card takes the recordings one after another, faster than the processor's
+    # cores take them side by side
+    workers = 1 if device == "cuda" else max(1, min(args.workers, len(todo)))
     threads = max(1, (os.cpu_count() or 4) // workers)
-    jobs = [(str(folder), whisper_language(q), todo[i::workers], args.model, threads)
+    jobs = [(str(folder), whisper_language(q), todo[i::workers], args.model, threads, device)
             for i in range(workers)]
     started = time.time()
     import multiprocessing
     with ProcessPoolExecutor(workers, mp_context=multiprocessing.get_context("spawn")) as pool:
         list(pool.map(transcribe, jobs))
-    print(f"{q}: heard {len(todo)} in {time.time() - started:.0f} s", flush=True)
+    print(f"{q}: heard {len(todo)} in {time.time() - started:.0f} s ({device})", flush=True)
 
 
 # ---------------------------------------------------------------------------------------------
@@ -667,6 +702,9 @@ def main():
     def hear_args(p):
         p.add_argument("--model", default="medium", help="Whisper model (default: medium)")
         p.add_argument("--workers", type=int, default=4, help="transcribing processes (default: 4)")
+        p.add_argument("--device", choices=["auto", "cuda", "cpu"], default="auto",
+                       help="cuda for an NVIDIA graphics card, which auto uses if there is one "
+                            "(pip install nvidia-cublas-cu12 nvidia-cudnn-cu12 beside the recogniser)")
 
     def lang_args(p):
         p.add_argument("--lang", nargs="+", metavar="QUALIFIER", help="default: every language")
