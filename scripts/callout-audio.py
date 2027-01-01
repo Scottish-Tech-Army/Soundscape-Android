@@ -527,11 +527,23 @@ def mark_word(q):
     return _mark_words[q]
 
 
-def spelled(text, q):
+# The other forms a number is said in, as what num2words takes for each language. A voice
+# rightly says "kahdensadan viidenkymmenen asteen" for "250 asteen", and that is no fault.
+NUMBER_FORMS = {
+    "fi": [{"case": case} for case in ("genitive", "partitive", "inessive", "elative", "illative",
+                                       "adessive", "ablative", "allative", "essive", "translative")],
+    "ru": [{"case": case, "gender": gender} for case in "ngdaip" for gender in "mfn"],
+    "uk": [{"case": case, "gender": gender} for case in "ngdaip" for gender in "mfn"],
+    "sr": [{"feminine": True}],
+}
+
+
+def spelled(text, q, heard=""):
     """
     The text with its numbers written as words, "1.2" as "one point two", or None if num2words
     isn't installed or doesn't know the language. The recogniser is kept from writing digits,
-    so this is what a number should be heard as.
+    so this is what a number should be heard as. Where a language declines its numbers, the
+    form that was heard is the one written.
     """
     try:
         from num2words import num2words
@@ -539,9 +551,23 @@ def spelled(text, q):
         return None
     lang = NUM2WORDS.get(q, q)
 
+    was_heard = plain(heard).replace(" ", "")
+
+    def number(value):
+        said = num2words(value, lang=lang)
+        found = ""
+        for form in NUMBER_FORMS.get(q, []) if was_heard else []:
+            try:
+                other = num2words(value, lang=lang, **form)
+            except Exception:
+                continue
+            if len(other) > len(found) and plain(other).replace(" ", "") in was_heard:
+                found = other
+        return said if not found or plain(said).replace(" ", "") in was_heard else found
+
     def words(match):
         whole, *fraction = re.split(r"[.,٫]", match.group(0))
-        said = [num2words(int(whole), lang=lang)]
+        said = [number(int(whole))]
         for digits in fraction:
             said += [mark_word(q), *(num2words(int(d), lang=lang) for d in digits)]
         return " " + " ".join(said) + " "
@@ -606,7 +632,7 @@ def _likeness(text, heard, q, numbers_as_words):
     if not numbers_as_words:
         as_words = text
     else:
-        as_words = spelled(text, q) if q and NUMBER.search(text) else None
+        as_words = spelled(text, q, heard) if q and NUMBER.search(text) else None
     if as_words is None:
         allowance += 14 * sum(c.isdigit() for c in text)
         as_words = NUMBER.sub(" ", text)
