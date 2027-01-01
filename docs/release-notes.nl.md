@@ -20,7 +20,7 @@ is er een lange lijst met oplossingen.
 Opmerkingen bij oudere versies staan op de pagina
 [Releaseopmerkingen voor 1.x]({{ "/v1.0-release-notes.html" | relative_url }}).
 
-## Wijzigingen in 2.0.134
+## Wijzigingen in 2.0.135
 
 Dit zijn de wijzigingen sinds de vorige productieversie, 2.0.120.
 

@@ -19,7 +19,7 @@ työtä, mukana on kaksikymmentäyksi uutta kieltä ja pitkä lista korjauksia.
 Vanhempien versioiden tiedot löytyvät sivulta
 [Julkaisutiedot 1.x-versioille]({{ "/v1.0-release-notes.html" | relative_url }}).
 
-## Muutokset versiossa 2.0.134
+## Muutokset versiossa 2.0.135
 
 Nämä ovat muutokset edellisen tuotantoversion 2.0.120 jälkeen.
 

@@ -19,7 +19,7 @@ ngữ mới và một danh sách dài các bản sửa lỗi.
 Ghi chú của các phiên bản cũ hơn nằm ở trang
 [Ghi chú phát hành cho 1.x]({{ "/v1.0-release-notes.html" | relative_url }}).
 
-## Thay đổi trong 2.0.134
+## Thay đổi trong 2.0.135
 
 Đây là những thay đổi kể từ bản phát hành chính thức trước đó, 2.0.120.
 

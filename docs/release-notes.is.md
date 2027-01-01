@@ -19,7 +19,7 @@ nýtt tungumál hefur bæst við og langur listi af lagfæringum.
 Nótur fyrir eldri útgáfur eru á síðunni
 [Útgáfunótur fyrir 1.x]({{ "/v1.0-release-notes.html" | relative_url }}).
 
-## Breytingar í 2.0.134
+## Breytingar í 2.0.135
 
 Þetta eru breytingarnar frá síðustu almennu útgáfu, 2.0.120.
 

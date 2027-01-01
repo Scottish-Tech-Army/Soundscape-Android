@@ -19,7 +19,7 @@ platser beskrivs, tjugoett nya språk och en lång lista med rättningar.
 Information om äldre versioner finns på sidan
 [Versionsinformation för 1.x]({{ "/v1.0-release-notes.html" | relative_url }}).
 
-## Ändringar i 2.0.134
+## Ändringar i 2.0.135
 
 Det här är ändringarna sedan den förra produktionsversionen, 2.0.120.
 
