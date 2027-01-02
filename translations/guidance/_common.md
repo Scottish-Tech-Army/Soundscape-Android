@@ -227,6 +227,18 @@ before translations start using it. If you rename a way type, a common place or 
 el, mr, pa, en_GB, sl, sr, pl, ru, cs, sk, uk, hr, is, ro, ur, it or es, `GrammarMarkerStringsTest` fails until the word lists in the code match. Anything shared rather than shown or
 spoken (the share-location message) is left as written.
 
+**A label in front of a name (2027-01-02).** In sl, sr, pl, ru, cs, sk, uk, hr, is, ro and el, a stop or
+station written by an `osm_*_named` template («Przystanek autobusowy: Walnut Road», «Stacja kolejowa –
+Barnhill», «Železničná stanica Ashfield») now takes the marker's case on its label, and loses the colon or
+dash: «tuż za stacją kolejową Barnhill», «blízko železničnej stanice Ashfield», «între stația de autobuz
+Buchanan Bus Station». The phones had said «tuż za Stacja kolejowa – Barnhill railway station». With only a
+space between them, a one-word label is left alone, because it can't be told from a name («Park Tivoli»).
+So keep the label of a `_named` template identical to the word in the language's table.
+
+**Turkish and English street words (2027-01-02).** Drive, Place, Avenue, Lane, Square, Terrace, Close, Gate
+and Grove take their suffix by how they are said: «Drive'a», «Place'e», «Avenue'ya». By spelling they gave
+«Drive'ye».
+
 Names are protected while markers are resolved, because a real one can contain
 `{`, `}` or `|` («Craobh {Kroov}»). `LocalizedStrings` does that itself. Code
 that calls `resolveGrammarMarkers(stringResource(…))` must pass each name
