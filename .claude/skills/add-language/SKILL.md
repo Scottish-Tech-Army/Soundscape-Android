@@ -99,9 +99,10 @@ spellings; work out the new language's before editing anything, cross-
 checking against the closest existing analogous entry in each file listed
 below (a same-family language, e.g. another single-variant vs. a
 region-variant language) rather than deriving them from a fixed formula —
-the existing files aren't perfectly self-consistent (e.g. `zh-rCN` in
-`app/build.gradle.kts` vs. bare `zh` in `locales_config.xml`), so match
-what's actually there:
+the existing files may not be perfectly self-consistent, so match what's
+actually there. A language whose folder has a region needs it in
+`locales_config.xml` too (`zh-CN`, not `zh`): Compose Resources doesn't
+match a region folder for a bare language, and the app comes up in English:
 
 1. **Language code** (underscore, as `translations/guidance/` uses) — from Phase 1,
    e.g. `et`, `nb_NO`.
