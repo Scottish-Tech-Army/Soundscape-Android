@@ -13,6 +13,8 @@ import org.scottishtecharmy.soundscape.geoengine.mvttranslation.Intersection
 import org.scottishtecharmy.soundscape.geoengine.mvttranslation.Way
 import org.scottishtecharmy.soundscape.geoengine.mvttranslation.WayEnd
 import org.scottishtecharmy.soundscape.geoengine.mvttranslation.WayType
+import org.scottishtecharmy.soundscape.geoengine.utils.DESTINATION_KIND
+import org.scottishtecharmy.soundscape.geoengine.utils.DESTINATION_KIND_ROAD
 import org.scottishtecharmy.soundscape.geoengine.utils.bearingFromTwoPoints
 import org.scottishtecharmy.soundscape.geoengine.utils.Direction
 import org.scottishtecharmy.soundscape.geoengine.utils.FeatureTree
@@ -321,7 +323,28 @@ private fun hasUnnamedArm(
     strings: LocalizedStrings?,
 ): Boolean = intersection.members.any { arm ->
     (arm.name == null) && (arm.ref == null) &&
-        arm.isJunctionArm(intersection, arriving, gridState, strings)
+        arm.isJunctionArm(intersection, arriving, gridState, strings) &&
+        !arm.isServiceRoadBackTo(arriving, intersection, gridState, strings)
+}
+
+/**
+ * Whether this is a service road which leaves [road] at [intersection] only to come back to it -
+ * the loop through a petrol station, or past a row of shops. "Service Road to Main Street goes
+ * left" says nothing to somebody walking along Main Street.
+ */
+private fun Way.isServiceRoadBackTo(
+    road: Way?,
+    intersection: Intersection,
+    gridState: GridState,
+    strings: LocalizedStrings?,
+): Boolean {
+    val roadName = road?.name ?: return false
+    if ((name != null) || (ref != null) || (featureValue != "service")) return false
+    // Its destinations are only looked for once something needs them
+    confectNamesForRoad(this, gridState, strings)
+    val away = if (intersections[WayEnd.START.id] === intersection) "forward" else "backward"
+    return (properties?.get("$DESTINATION_KIND:$away") == DESTINATION_KIND_ROAD) &&
+        (properties?.get("destination:$away") == roadName)
 }
 
 /** How far an arm can bend away from straight on and still be the road carrying on. */
@@ -1055,6 +1078,8 @@ fun addIntersectionCalloutFromDescription(
         if (way.isSidewalkOrCrossing() && (way.properties?.get("pavement") == null))
             confectNamesForRoad(way, gridState, localized)
         if (way.properties?.get("pavement") != null)
+            continue
+        if (way.isServiceRoadBackTo(description.nearestRoad, node, gridState, localized))
             continue
 
         val wayHeading = way.heading(node)

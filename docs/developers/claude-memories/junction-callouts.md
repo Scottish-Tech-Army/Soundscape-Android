@@ -72,6 +72,9 @@ What doesn't count as an arm:
   joiner (`sameOsmWay`).
 * **Pavements, crossings and joiners.** These never score. A short unnamed stub joining a road to
   its own pavement is detected by `isSidewalkConnector`, which checks every way at the far node.
+* **A service road that comes back to the road the user is on**, such as the loop through a petrol
+  station (`isServiceRoadBackTo`). It isn't named in the callout of a junction that is announced
+  for another arm either.
 * A road `ref` counts as a name.
 
 ## Pavements and cycle paths
