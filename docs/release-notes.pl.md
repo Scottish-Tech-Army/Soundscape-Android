@@ -19,7 +19,7 @@ opisywane są miejsca, dwadzieścia jeden nowych języków oraz długa lista pop
 Informacje o starszych wersjach znajdują się na stronie
 [Informacje o wersjach 1.x]({{ "/v1.0-release-notes.html" | relative_url }}).
 
-## Zmiany w wersji 2.0.135
+## Zmiany w wersji 2.0.136
 
 To zmiany od poprzedniej wersji produkcyjnej, 2.0.120.
 

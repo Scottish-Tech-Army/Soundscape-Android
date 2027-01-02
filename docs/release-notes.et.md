@@ -19,7 +19,7 @@ kakskümmend üks uut keelt ja pikk paranduste loend.
 Vanemate versioonide märkmed on lehel
 [1.x väljalaskemärkmed]({{ "/v1.0-release-notes.html" | relative_url }}).
 
-## Muudatused versioonis 2.0.135
+## Muudatused versioonis 2.0.136
 
 Need on muudatused alates eelmisest tootmisversioonist 2.0.120.
 

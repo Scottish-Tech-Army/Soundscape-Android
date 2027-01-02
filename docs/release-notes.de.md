@@ -19,7 +19,7 @@ von Fehlerbehebungen.
 Hinweise zu älteren Versionen finden Sie auf der Seite
 [Versionshinweise für 1.x]({{ "/v1.0-release-notes.html" | relative_url }}).
 
-## Änderungen in 2.0.135
+## Änderungen in 2.0.136
 
 Dies sind die Änderungen seit der vorherigen Produktionsversion 2.0.120.
 

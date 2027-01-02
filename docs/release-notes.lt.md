@@ -18,7 +18,7 @@ dvidešimt viena nauja kalba ir ištaisyta daugybė klaidų.
 Senesnių versijų aprašai pateikti puslapyje
 [1.x versijų aprašai]({{ "/v1.0-release-notes.html" | relative_url }}).
 
-## Pakeitimai 2.0.135 versijoje
+## Pakeitimai 2.0.136 versijoje
 
 Tai pakeitimai nuo ankstesnės gamybinės versijos 2.0.120.
 

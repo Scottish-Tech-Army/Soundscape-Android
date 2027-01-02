@@ -19,7 +19,7 @@ descritos, vinte e um novos idiomas e uma longa lista de correções.
 As notas de versões anteriores estão na página
 [Notas de versão da 1.x]({{ "/v1.0-release-notes.html" | relative_url }}).
 
-## Mudanças na 2.0.135
+## Mudanças na 2.0.136
 
 Estas são as mudanças desde a versão de produção anterior, a 2.0.120.
 
