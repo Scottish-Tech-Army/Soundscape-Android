@@ -57,6 +57,7 @@ import org.scottishtecharmy.soundscape.resources.offline_maps_nearby
 import org.scottishtecharmy.soundscape.resources.preview_title
 import org.scottishtecharmy.soundscape.resources.share_title
 import org.scottishtecharmy.soundscape.resources.universal_links_alert_action_marker
+import org.scottishtecharmy.soundscape.screens.home.OngoingActivity
 import org.scottishtecharmy.soundscape.screens.home.data.LocationDescription
 import org.scottishtecharmy.soundscape.screens.home.home.FullScreenMapFab
 import org.scottishtecharmy.soundscape.screens.home.home.rememberFullScreenableMap
@@ -91,6 +92,7 @@ fun SharedLocationDetailsScreen(
      * disables the lookup and leaves whatever the caller supplied.
      */
     resolveAddress: (suspend (LngLatAlt) -> LocationDescription?)? = null,
+    ongoingActivity: OngoingActivity = OngoingActivity(),
 ) {
     val showMap by rememberBooleanPreference(
         preferencesProvider,
@@ -159,6 +161,7 @@ fun SharedLocationDetailsScreen(
                     preferencesProvider = preferencesProvider,
                     onOpenInMapApp = onOpenInMapApp,
                     onOfflineMaps = onOfflineMaps,
+                    ongoingActivity = ongoingActivity,
                 )
             }
 
@@ -288,7 +291,19 @@ private fun LocationDescriptionButtonsSection(
     preferencesProvider: PreferencesProvider?,
     onOpenInMapApp: ((MapApp, LocationDescription) -> Unit)?,
     onOfflineMaps: ((LocationDescription) -> Unit)?,
+    ongoingActivity: OngoingActivity,
 ) {
+    var askToRestartSimulation by remember { mutableStateOf(false) }
+    if (askToRestartSimulation && onEnableStreetPreview != null) {
+        RestartSimulationDialog(
+            onRestart = {
+                askToRestartSimulation = false
+                onEnableStreetPreview(locationDescription.location)
+            },
+            onDismiss = { askToRestartSimulation = false },
+        )
+    }
+
     Column(
         verticalArrangement = Arrangement.spacedBy(spacing.none),
         modifier = Modifier
@@ -307,6 +322,7 @@ private fun LocationDescriptionButtonsSection(
             buttonTestTag = "locationDetailsStartBeacon",
             // Speaks "Beacon set on <name>, <distance>" and starts the beacon tone.
             startsSpeech = true,
+            disabledReason = ongoingActivity.startBeaconBlockedBy?.let { stringResource(it) },
         ) {
             onStartBeacon(locationDescription.location, locationDescription.name)
         }
@@ -321,7 +337,8 @@ private fun LocationDescriptionButtonsSection(
                 modifier = Modifier
                     .defaultMinSize(minHeight = spacing.targetSize)
                     .fillMaxWidth()
-                    .testTag("locationDetailsEditMarker")
+                    .testTag("locationDetailsEditMarker"),
+                disabledReason = ongoingActivity.editMarkerBlockedBy?.let { stringResource(it) },
             ) {
                 onEditMarker(locationDescription)
             }
@@ -351,10 +368,17 @@ private fun LocationDescriptionButtonsSection(
                     .defaultMinSize(minHeight = spacing.targetSize)
                     .fillMaxWidth(),
                 buttonTestTag = "locationDetailsStreetPreview",
-                // Entering street preview starts road and intersection callouts.
-                startsSpeech = true,
+                // Entering street preview starts road and intersection callouts, but asking
+                // whether to restart it only opens a dialog.
+                startsSpeech = !ongoingActivity.simulatingLocation,
+                disabledReason = ongoingActivity.simulateLocationBlockedBy
+                    ?.let { stringResource(it) },
             ) {
-                onEnableStreetPreview(locationDescription.location)
+                if (ongoingActivity.simulatingLocation) {
+                    askToRestartSimulation = true
+                } else {
+                    onEnableStreetPreview(locationDescription.location)
+                }
             }
         }
 

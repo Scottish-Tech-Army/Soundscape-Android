@@ -156,6 +156,18 @@
     <string name="talkback_double_tap_template">Double tap to %1$s</string>
     <!-- Notification, %s is the last entry in a comma delimited list e.g. roads within an intersection. e.g. " and Moor Road". The app adds the space before it itself, so a leading space is optional. -->
     <string name="last_entry_in_list"> and %1$s</string>
+    <!-- Title of a question asked when Simulate Location is chosen while a location is already being simulated. Followed by preview_alert_restart_message. -->
+    <string name="preview_alert_restart_title">Location simulation is already running</string>
+    <!-- Question asked when Simulate Location is chosen while a location is already being simulated. The new location is the one whose details are on screen. The buttons are preview_alert_restart_button and general_alert_cancel. -->
+    <string name="preview_alert_restart_message">Do you want to restart it at this location?</string>
+    <!-- Button which restarts the location simulation at the new location -->
+    <string name="preview_alert_restart_button">Restart</string>
+    <!-- Spoken by the screen reader after a button that can’t be used because a route is being followed, e.g. "Start Audio Beacon, not available while a route is playing". -->
+    <string name="unavailable_route_playing">Not available while a route is playing</string>
+    <!-- Spoken by the screen reader after a button that can’t be used because a location is being simulated, e.g. "Start Route, not available while simulating a location". -->
+    <string name="unavailable_location_simulated">Not available while simulating a location</string>
+    <!-- Spoken by the screen reader after a button that can’t be used because the guided tutorial is running, e.g. "Start Route, not available during the guided tutorial". -->
+    <string name="unavailable_tutorial_running">Not available during the guided tutorial</string>
     <!-- Title for a setting to include unnamed roads -->
     <string name="preview_include_unnamed_roads_title">Unnamed Roads</string>
     <!-- Location Details page title. This page shows information about the location including the address and a map. -->

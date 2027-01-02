@@ -49,6 +49,7 @@ fun RoutesScreen(
     onStartPlayback: (Long) -> Unit = {},
     onNavigateUp: () -> Unit = {},
     onAddRoute: () -> Unit = {},
+    canStartRoute: Boolean = true,
 ) {
     Scaffold(
         modifier = Modifier.testTag("routesScreen"),
@@ -72,6 +73,7 @@ fun RoutesScreen(
                 onSelectItem = onSelectItem,
                 onShowError = onShowError,
                 onStartPlayback = onStartPlayback,
+                canStartRoute = canStartRoute,
             )
         }
     }
@@ -86,6 +88,7 @@ private fun RoutesList(
     onSelectItem: (LocationDescription) -> Unit,
     onShowError: (String) -> Unit,
     onStartPlayback: (Long) -> Unit,
+    canStartRoute: Boolean,
 ) {
     Column(
         modifier =
@@ -168,7 +171,8 @@ private fun RoutesList(
                         onSelect = onSelectItem,
                         onStartPlayback = { desc ->
                             onStartPlayback(desc.databaseId)
-                        }
+                        },
+                        canStartRoute = canStartRoute,
                     )
                 }
             }

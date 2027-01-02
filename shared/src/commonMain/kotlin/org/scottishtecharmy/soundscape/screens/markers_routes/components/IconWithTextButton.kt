@@ -17,6 +17,8 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.semantics.stateDescription
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.TextUnit
@@ -25,6 +27,9 @@ import org.scottishtecharmy.soundscape.screens.StartsSpeechControl
 import org.scottishtecharmy.soundscape.screens.talkbackHint
 import org.scottishtecharmy.soundscape.ui.theme.spacing
 import org.scottishtecharmy.soundscape.ui.theme.tinyPadding
+
+/** How much of its color a disabled control keeps, the same as Material's own. */
+const val DISABLED_ALPHA = 0.38f
 
 /**
  * @param buttonTestTag when set, tags the button and - for a [startsSpeech] button, whose iOS
@@ -39,6 +44,8 @@ import org.scottishtecharmy.soundscape.ui.theme.tinyPadding
  * and hold to [onLongClickLabel]"; VoiceOver has no equivalent, so on iOS pair it with a
  * semantics custom action passed via [modifier].
  * @param onLongClickLabel what the long press does, read out by TalkBack.
+ * @param disabledReason when set, the button is dimmed and does nothing, and a screen reader gives
+ * this as the reason.
  */
 @OptIn(ExperimentalFoundationApi::class)
 @Composable
@@ -58,25 +65,35 @@ fun IconWithTextButton(
     startsSpeech: Boolean = false,
     onLongClick: (() -> Unit)? = null,
     onLongClickLabel: String? = null,
+    disabledReason: String? = null,
     onClick: () -> Unit
 ) {
+    val enabled = disabledReason == null
+    val contentColor = if (enabled) color else color.copy(alpha = DISABLED_ALPHA)
     val button: @Composable (Modifier) -> Unit = { buttonModifier ->
         Row(
             modifier = buttonModifier
                 .then(
                     if (onLongClick != null) {
                         Modifier.combinedClickable(
+                            enabled = enabled,
                             role = Role.Button,
                             onLongClick = onLongClick,
                             onLongClickLabel = onLongClickLabel,
                             onClick = onClick,
                         )
                     } else {
-                        Modifier.clickable(role = Role.Button) { onClick() }
+                        Modifier.clickable(enabled = enabled, role = Role.Button) { onClick() }
                     }
                 )
                 .tinyPadding()
-                .talkbackHint(talkbackHint)
+                .then(
+                    if (disabledReason == null) {
+                        Modifier.talkbackHint(talkbackHint)
+                    } else {
+                        Modifier.semantics { stateDescription = disabledReason }
+                    }
+                )
                 .then(if (buttonTestTag != null) Modifier.testTag(buttonTestTag) else Modifier),
             verticalAlignment = Alignment.CenterVertically
         ) {
@@ -84,7 +101,7 @@ fun IconWithTextButton(
                 modifier = iconModifier, // Only modifies the set Icon
                 imageVector = icon,
                 contentDescription = contentDescription,
-                tint = color
+                tint = contentColor
             )
             if (text.isNotEmpty()) {
                 Text(
@@ -94,13 +111,13 @@ fun IconWithTextButton(
                         fontWeight = fontWeight,
                         fontSize = fontSize
                     ),
-                    color = color
+                    color = contentColor
                 )
             }
         }
     }
 
-    if (startsSpeech) {
+    if (startsSpeech && enabled) {
         StartsSpeechControl(
             // What Compose would otherwise have merged for the label, in the same order: the
             // icon's description first, then the visible text.

@@ -57,7 +57,9 @@ import org.scottishtecharmy.soundscape.resources.route_detail_action_stop_route
 import org.scottishtecharmy.soundscape.resources.route_detail_action_stop_route_hint
 import org.scottishtecharmy.soundscape.resources.route_not_found
 import org.scottishtecharmy.soundscape.resources.share_title
+import org.scottishtecharmy.soundscape.resources.unavailable_route_playing
 import org.scottishtecharmy.soundscape.resources.waypoint_title
+import org.scottishtecharmy.soundscape.screens.home.OngoingActivity
 import org.scottishtecharmy.soundscape.screens.home.data.LocationDescription
 import org.scottishtecharmy.soundscape.screens.home.home.FullScreenMapFab
 import org.scottishtecharmy.soundscape.screens.home.home.rememberFullScreenableMap
@@ -82,12 +84,14 @@ fun SharedRouteDetailsScreen(
     onEditRoute: () -> Unit,
     onShareRoute: (() -> Unit)? = null,
     /**
-     * Opens the location details for a waypoint. The original iOS app allowed this too, though
-     * it greyed out most of the actions there; a waypoint here is an ordinary marker, so its
-     * details screen is fully functional. Null leaves the rows unclickable.
+     * Opens the location details for a waypoint. The original iOS app allowed this too, and
+     * greyed out most of the actions there; a waypoint here is an ordinary marker, so only the
+     * actions that would disturb a route being played are. Null leaves the rows unclickable.
      */
     onSelectWaypoint: ((LocationDescription) -> Unit)? = null,
+    ongoingActivity: OngoingActivity = OngoingActivity(routePlaying = isRoutePlaying),
 ) {
+    val startBlockedBy = ongoingActivity.startRouteBlockedBy?.let { stringResource(it) }
     val showMap by rememberBooleanPreference(
         preferencesProvider,
         PreferenceKeys.SHOW_MAP,
@@ -207,6 +211,7 @@ fun SharedRouteDetailsScreen(
                                 color = MaterialTheme.colorScheme.onSurface,
                                 // Speaks the first waypoint's beacon-set text and starts its beacon.
                                 startsSpeech = true,
+                                disabledReason = startBlockedBy,
                             ) {
                                 onStartRoute()
                             }
@@ -220,6 +225,7 @@ fun SharedRouteDetailsScreen(
                                 color = MaterialTheme.colorScheme.onSurface,
                                 // Same, walking the waypoints in reverse.
                                 startsSpeech = true,
+                                disabledReason = startBlockedBy,
                             ) {
                                 onStartRouteInReverse()
                             }
@@ -232,7 +238,12 @@ fun SharedRouteDetailsScreen(
                             textModifier = Modifier.padding(horizontal = spacing.extraSmall),
                             text = stringResource(Res.string.route_detail_action_edit),
                             talkbackHint = stringResource(Res.string.route_detail_action_edit_hint),
-                            color = MaterialTheme.colorScheme.onSurface
+                            color = MaterialTheme.colorScheme.onSurface,
+                            disabledReason = if (isRoutePlaying) {
+                                stringResource(Res.string.unavailable_route_playing)
+                            } else {
+                                null
+                            },
                         ) {
                             onEditRoute()
                         }

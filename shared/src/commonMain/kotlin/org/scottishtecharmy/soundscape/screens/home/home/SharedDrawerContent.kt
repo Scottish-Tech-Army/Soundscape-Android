@@ -49,6 +49,7 @@ import org.scottishtecharmy.soundscape.resources.offline_maps_title
 import org.scottishtecharmy.soundscape.resources.settings_about_app
 import org.scottishtecharmy.soundscape.resources.settings_screen_title
 import org.scottishtecharmy.soundscape.resources.ui_menu_close
+import org.scottishtecharmy.soundscape.screens.home.OngoingActivity
 import org.scottishtecharmy.soundscape.ui.theme.spacing
 
 @Composable
@@ -64,6 +65,7 @@ fun SharedDrawerContent(
     tutorialRunning: Boolean,
     recordingEnabled: Boolean,
     exitApp: (() -> Unit)? = null,
+    ongoingActivity: OngoingActivity = OngoingActivity(),
 ) {
     val running = remember(tutorialRunning) { mutableStateOf(tutorialRunning) }
     var askAboutRecording by remember { mutableStateOf(false) }
@@ -157,6 +159,9 @@ fun SharedDrawerContent(
                         modifier = Modifier.testTag(
                             if (running.value) "menuAudioTutorialCancel" else "menuAudioTutorial"
                         ),
+                        disabledReason = ongoingActivity.startTutorialBlockedBy
+                            ?.takeIf { !running.value }
+                            ?.let { stringResource(it) },
                     )
                     DrawerMenuItem(
                         onClick = { rateSoundscape() },

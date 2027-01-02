@@ -84,7 +84,7 @@ fun PlacesNearbyList(
                             }
                         ),
                         startPlayback = EnabledFunction(
-                            enabled = true,
+                            enabled = itemActions.canStartBeacon,
                             functionLocation = onStartBeacon,
                             hint = stringResource(Res.string.location_detail_action_beacon_hint)
                         ),

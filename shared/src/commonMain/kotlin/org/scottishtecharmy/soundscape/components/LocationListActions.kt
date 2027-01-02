@@ -5,6 +5,7 @@ import org.jetbrains.compose.resources.stringResource
 import org.scottishtecharmy.soundscape.preferences.PreferencesProvider
 import org.scottishtecharmy.soundscape.resources.Res
 import org.scottishtecharmy.soundscape.resources.share_title
+import org.scottishtecharmy.soundscape.screens.home.OngoingActivity
 import org.scottishtecharmy.soundscape.screens.home.data.LocationDescription
 import org.scottishtecharmy.soundscape.screens.home.locationDetails.MapApp
 import org.scottishtecharmy.soundscape.screens.home.locationDetails.label
@@ -19,6 +20,8 @@ data class LocationListActions(
     val preferencesProvider: PreferencesProvider? = null,
     val onOpenInMapApp: ((MapApp, LocationDescription) -> Unit)? = null,
     val onShare: ((LocationDescription) -> Unit)? = null,
+    /** False while a beacon can't be started, see [OngoingActivity]. */
+    val canStartBeacon: Boolean = true,
 )
 
 /** The "Open in …" and "Share" actions for [LocationItemDecoration.extraActions]. */
