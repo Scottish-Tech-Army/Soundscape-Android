@@ -304,6 +304,12 @@ class GrammarMarkersTest {
     fun turkishPossessivePlaceNamesTakeTheExtraN() {
         assertEquals("Atatürk Caddesi'nde", tr("Atatürk Caddesi'{DA}"))
         assertEquals("Bağdat Caddesi'ne", tr("Bağdat Caddesi'{A}"))
+        // English street words with a silent last letter go by their sound
+        assertEquals("Thornwood Drive'a", tr("Thornwood Drive'{A}"))
+        assertEquals("Thornwood Place'e", tr("Thornwood Place'{A}"))
+        assertEquals("Novar Drive'da", tr("Novar Drive'{DA}"))
+        assertEquals("Fifth Avenue'ya", tr("Fifth Avenue'{A}"))
+        assertEquals("Byres Road'a", tr("Byres Road'{A}"))
         assertEquals("Moda Parkı'ndan", tr("Moda Parkı'{DAn}"))
         assertEquals("Kadıköy Mahallesi'nin", tr("Kadıköy Mahallesi'{In}"))
         assertEquals("İstiklal Sokağı'nı", tr("İstiklal Sokağı'{I}"))
@@ -1137,5 +1143,41 @@ class GrammarMarkersTest {
         assertEquals("Aa تک راستے پر، بذریعہ پل، شمال", f("{ur:Aa تک راستہ، بذریعہ پل|پر} شمال"))
         assertEquals("بچوں کے پارک تک", f("{ur:بچوں کا پارک|تک}"))
         assertEquals("Main Street پر", f("{ur:Main Street|پر}"))
+    }
+
+    /**
+     * A stop or a station is a label in front of a name. After a preposition the label takes its
+     * case, and the colon or dash that set it apart goes. The phones said «tuż za Stacja kolejowa –
+     * Barnhill railway station».
+     */
+    @Test
+    fun aLabelInFrontOfANameIsDeclined() {
+        val f = ::resolveGrammarMarkers
+        assertEquals(
+            "tuż za stacją kolejową Barnhill railway station",
+            f("tuż za {pl-ins:Stacja kolejowa – Barnhill railway station}"),
+        )
+        assertEquals(
+            "tuż za przystankiem autobusowym Walnut Road, w kierunku północnym",
+            f("tuż za {pl-ins:Przystanek autobusowy: Walnut Road, w kierunku północnym}"),
+        )
+        assertEquals(
+            "blízko železničnej stanice Ashfield railway station",
+            f("blízko {sk-gen:Železničná stanica Ashfield railway station}"),
+        )
+        assertEquals(
+            "λίγο μετά από σιδηροδρομικό σταθμό Possilpark and Parkhouse",
+            f("λίγο μετά από {el-acc:Σιδηροδρομικός σταθμός Possilpark and Parkhouse}"),
+        )
+        assertEquals(
+            "între stația de autobuz Buchanan Bus Station",
+            f("între {ro-def:Stație de autobuz: Buchanan Bus Station}"),
+        )
+        assertEquals(
+            "tik za železniško postajo Ashfield",
+            f("tik za {sl-ins:Železniška postaja Ashfield}"),
+        )
+        // A name that only starts like one of the app's words is still a name
+        assertEquals("Na Park Tivoli", f("Na {pl-loc:Park Tivoli}"))
     }
 }

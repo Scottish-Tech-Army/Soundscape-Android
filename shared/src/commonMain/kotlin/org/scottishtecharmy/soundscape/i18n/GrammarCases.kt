@@ -212,9 +212,19 @@ internal fun resolveSlavicCases(text: String): String {
         val word = table.longestFirst.firstOrNull {
             val connectors = if (table.ways == null || it in table.ways) table.connectors else emptySet()
             lower.startsWith(it) && isDescription(name.substring(it.length), connectors)
-        } ?: return@replace name
-        val form = table.words.getValue(word).form(case) ?: return@replace name
-        form + name.substring(word.length)
+        }
+        if (word != null) {
+            val form = table.words.getValue(word).form(case) ?: return@replace name
+            return@replace form + name.substring(word.length)
+        }
+        // A label in front of a name: «tik za železniško postajo Ashfield»
+        for (label in table.longestFirst) {
+            if (!lower.startsWith(label)) continue
+            val rest = nameAfterLabel(label, name.substring(label.length)) ?: continue
+            val form = table.words.getValue(label).form(case) ?: return@replace name
+            return@replace form + rest
+        }
+        name
     }
 }
 

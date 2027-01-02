@@ -51,6 +51,17 @@ private class WordTable(cases: String, connectors: String, table: String) {
         }
     }
 
+    /** The place that [name] starts with as a label, and the name after it: see [nameAfterLabel] */
+    fun findLabel(name: String): Pair<String, String>? {
+        val lower = name.lowercase()
+        for (word in longestFirst) {
+            if (word in ways || !lower.startsWith(word)) continue
+            val rest = nameAfterLabel(word, name.substring(word.length)) ?: continue
+            return word to rest
+        }
+        return null
+    }
+
     fun form(word: String, case: String): String? = words.getValue(word).getOrNull(cases.indexOf(case) + 1)
 }
 
@@ -661,8 +672,10 @@ internal fun resolveWordTables(text: String): String {
         val (language, case, label, name) = match.destructured
         val asWritten = if (label.isEmpty()) name else "$label $name"
         val table = wordTables.getValue(language).value
-        val word = table.find(name) ?: return@replace asWritten
-        val rest = name.substring(word.length)
+        val described = table.find(name)
+        val labelled = if (described == null) table.findLabel(name) else null
+        val word = described ?: labelled?.first ?: return@replace asWritten
+        val rest = labelled?.second ?: name.substring(word.length)
         val bare = language == "ro" && ' ' !in word && !rest.startsWith(' ')
         val form = if (bare) word else table.form(word, case) ?: return@replace asWritten
         if (language == "ru") russian = true

@@ -370,8 +370,18 @@ private fun turkishStem(text: String, end: Int): TurkishStem? {
     if (word.length == 1 || (word.length <= 4 && word.all { it.isUpperCase() })) {
         return TurkishStem(turkishLetterName(lower.last()), possessive = false)
     }
+    // An English street word with a silent last letter takes the suffix by its sound
+    englishStreetWordsInTurkish[lower]?.let { return TurkishStem(it, possessive = false) }
     return TurkishStem(lower, possessive = isTurkishPossessive(lower))
 }
+
+// How a Turkish speaker says the English street words whose spelling ends in a letter that isn't
+// heard. By spelling, «Thornwood Drive'ye giden» and «Thornwood Place'ye» came out, for «Drive'a»
+// and «Place'e». Words that end as they sound (Road, Street, Crescent) need nothing.
+private val englishStreetWordsInTurkish = mapOf(
+    "drive" to "drayv", "place" to "pleys", "avenue" to "avenyu", "lane" to "leyn",
+    "square" to "skuer", "terrace" to "teris", "close" to "kloz", "gate" to "geyt", "grove" to "grov",
+)
 
 /**
  * The last word of a number as spoken: 3 üç, 40 kırk, 100 yüz, 2000 iki bin. Only that word
@@ -1254,6 +1264,23 @@ internal fun resolveGermanicArticles(text: String): String {
 internal fun isDescription(rest: String, connectors: Set<String>): Boolean =
     rest.isEmpty() || rest[0] == ',' ||
         (rest[0] == ' ' && rest.substring(1).takeWhile { it.isLetter() } in connectors)
+
+/**
+ * What follows [word] when it is a label in front of a name, as the osm_*_named templates write a
+ * stop or a station: «Przystanek autobusowy: Walnut Road», «Stacja kolejowa – Barnhill», «Železničná
+ * stanica Ashfield». Null if [rest] isn't a name after a label.
+ *
+ * After a preposition the label takes its case like any other of the app's words, and the colon or
+ * dash that set it apart goes: «tuż za stacją kolejową Barnhill», not «tuż za Stacja kolejowa –
+ * Barnhill». With only a space between them, a one-word label can't be told from a name («Park
+ * Tivoli»), so that is left alone.
+ */
+internal fun nameAfterLabel(word: String, rest: String): String? = when {
+    rest.startsWith(": ") -> rest.substring(1)
+    rest.startsWith(" – ") -> rest.substring(2)
+    ' ' in word && rest.length > 1 && rest[0] == ' ' && !rest[1].isLowerCase() && rest[1] != '–' -> rest
+    else -> null
+}
 
 // ---------------------------------------------------------------------------------------------
 // Greek: the article agrees with the road word, which takes the accusative or the genitive.
