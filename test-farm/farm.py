@@ -51,10 +51,16 @@ FARM_SETTINGS_FLOW = os.path.join(FARM_DIR, "flows", "FarmSettings.yaml")
 DOWNLOAD_EXTRACT_FLOW = os.path.join(FARM_DIR, "flows", "DownloadExtract.yaml")
 SHOW_MAP_FLOW = os.path.join(FARM_DIR, "flows", "ShowMap.yaml")
 RESTORE_FLOW = os.path.join(FARM_DIR, "flows", "Restore.yaml")
+SPEECH_ENGINE_FLOW = os.path.join(FARM_DIR, "flows", "SpeechEngine.yaml")
 ROAM_DIR = os.path.join(FARM_DIR, "flows", "roam")
 RUNS_DIR = os.path.join(FARM_DIR, "runs")
 DB_PATH = os.path.join(FARM_DIR, "farm.db")
 REPORT_PATH = os.path.join(FARM_DIR, "report.html")
+# What the app said in each of speech_languages, as the TTS logger wrote it down
+SPEECH_DIR = os.path.join(FARM_DIR, "speech")
+TTS_LOGGER_APK = os.path.join(FARM_DIR, "tts-logger", "build", "tts-logger.apk")
+TTS_LOGGER = "org.scottishtecharmy.ttslogger"
+DEVICE_SPEECH_DIR = "/sdcard/Download/tts-log"
 
 PACKAGE = "org.scottishtecharmy.soundscape"
 MOCK_PROVIDERS = ("gps", "network")
@@ -70,6 +76,11 @@ DEFAULTS = {
     "monkey_events": 5000,
     # Rounds of the roaming flows (flows/roam/, shuffled each round) per cycle.
     "roam_rounds": 2,
+    # Languages to roam in, one a cycle in turn, on phones with Android 13 or later (see
+    # Worker.speak_in). Those phones get the TTS logger as their speech engine, which writes
+    # down what the app says without speaking it, for reading afterwards. Empty leaves every
+    # phone in English with its own engine.
+    "speech_languages": [],
     "monkey_throttle_ms": 250,
     "flow_timeout_minutes": 15,
     "keep_days": 14,
@@ -147,6 +158,46 @@ def set_state(serial, state, **extra):
 
 
 # --------------------------------------------------------------------------- config
+
+
+_speech_lock = threading.Lock()
+_language_places = {}
+
+
+def speech_skeleton(text):
+    """The text with its names and numbers taken out, so that "Path to Main Street" and
+    "Path to Moor Road" count as one thing said. Names from the map are in Latin letters;
+    in a language that is written in them too, a name is a run of capitalised words."""
+    text = re.sub(r"\d+(?:[.,٫]\d+)*", "0", text)
+    if re.search(r"[^\W\d_a-zA-Z\u00C0-\u024F]", text):  # letters of another script
+        text = re.sub(r"[A-Za-z\u00C0-\u024F][\w'’&.\-]*(?:\s+[A-Za-z\u00C0-\u024F][\w'’&.\-]*)*", "N", text)
+    else:
+        text = re.sub(r"(?<!^)(?<![.!?:] )\b[A-Z\u00C0-\u00DE][\w'’&\-]*(?:\s+(?:of |the |and |de |do |da )?"
+                      r"[A-Z\u00C0-\u00DE][\w'’&\-]*)*", "N", text)
+    return " ".join(text.split())
+
+
+def add_speech(language, texts, serial):
+    """Adds to speech/<language>.jsonl each text whose skeleton isn't there yet, and returns
+    how many were added"""
+    os.makedirs(SPEECH_DIR, exist_ok=True)
+    path = os.path.join(SPEECH_DIR, f"{language}.jsonl")
+    with _speech_lock:
+        known = set()
+        if os.path.exists(path):
+            with open(path, encoding="utf-8") as f:
+                known = {json.loads(line)["skeleton"] for line in f if line.strip()}
+        added = 0
+        with open(path, "a", encoding="utf-8") as f:
+            for text in texts:
+                skeleton = speech_skeleton(text)
+                if skeleton and skeleton not in known:
+                    known.add(skeleton)
+                    f.write(json.dumps({"text": text, "skeleton": skeleton, "serial": serial,
+                                        "seen": dt.datetime.now().strftime("%Y-%m-%d %H:%M")},
+                                       ensure_ascii=False) + "\n")
+                    added += 1
+    return added
 
 
 def load_config(path):
@@ -969,6 +1020,69 @@ class Worker(threading.Thread):
         # The farm may have stopped mid-soak or mid-Restore, leaving whatever the
         # monkey did (a guided tutorial running, say) for the first roam round.
         self.restore_first = True
+        self.language = None  # the one of speech_languages the app is in, or None for English
+        self.engine_chosen = False  # the TTS logger, in the app's own settings
+        self.cycles = 0
+
+    # ----- the app's language, and what it says
+
+    def logs_speech(self):
+        """Whether this phone roams in speech_languages with the TTS logger as its engine.
+        The app's language can only be set from here on Android 13 or later."""
+        return bool(self.cfg["speech_languages"]) and self.android.split(".")[0].isdigit() \
+            and int(self.android.split(".")[0]) >= 13 and self.dev_cfg.get("speech_log", True)
+
+    def use_tts_logger(self):
+        """Makes the TTS logger the phone's speech engine. The app chooses its engine when
+        it starts, so it is restarted once."""
+        s = self.serial
+        if not os.path.exists(TTS_LOGGER_APK):
+            log(s, f"no {TTS_LOGGER_APK}: build it with tts-logger/build.sh")
+            return False
+        if TTS_LOGGER not in shell(s, f"pm list packages {TTS_LOGGER}"):
+            adb(s, "install", "-r", TTS_LOGGER_APK)
+        engine = shell(s, "settings get secure tts_default_synth")
+        if engine != TTS_LOGGER:
+            os.makedirs(SPEECH_DIR, exist_ok=True)
+            with open(os.path.join(SPEECH_DIR, f"engine-{s}.txt"), "w") as f:
+                f.write(engine + "\n")  # to put back by hand
+            shell(s, f"settings put secure tts_default_synth {TTS_LOGGER}; "
+                     f"settings delete global tts_logger_speak; am force-stop {PACKAGE}")
+            log(s, f"speech engine is now the TTS logger (was {engine})")
+        return True
+
+    def speak_in(self, language):
+        """Puts the app into a language, or back into English with None, and files what it
+        said in the one it was in. The app is restarted: left running it kept place names it
+        had read in the last language (a university's name in Persian, spoken in Croatian).
+        The next flow starts it again."""
+        if not self.logs_speech() or language == self.language:
+            return
+        s = self.serial
+        # Stopped before its speech is collected, or a last line said in the old language
+        # is filed under the new one
+        shell(s, f"am force-stop {PACKAGE}")
+        self.collect_speech()
+        shell(s, f"cmd locale set-app-locales {PACKAGE} --user 0 --locales '{language or ''}'")
+        self.language = language
+        log(s, f"app language: {language or 'English'}")
+
+    def collect_speech(self):
+        """Takes the TTS logger's files off the phone and adds what is new in them to
+        speech/<language>.jsonl. They are deleted from the phone, so each collection holds
+        only what was said in the language the app was in."""
+        s = self.serial
+        names = [n for n in shell(s, f"ls {DEVICE_SPEECH_DIR} 2>/dev/null").split()
+                 if n.startswith("soundscape") and n.endswith(".txt")]
+        said = []
+        for name in names:
+            said += shell(s, f"cat {DEVICE_SPEECH_DIR}/{name}").splitlines()
+            shell(s, f"rm {DEVICE_SPEECH_DIR}/{name}")
+        texts = [line.split("\t", 1)[1].strip() for line in said
+                 if "\t" in line and not line.startswith("#")]
+        added = add_speech(self.language or "en", [t for t in texts if t != "[interrupted]"], s)
+        if texts:
+            log(s, f"{len(texts)} utterances in {self.language or 'English'}, {added} new")
 
     # ----- setup
 
@@ -998,6 +1112,14 @@ class Worker(threading.Thread):
         # MainActivity uses dummy analytics when this is set, which keeps the
         # farm's traffic out of the production Firebase numbers.
         shell(s, "settings put system firebase.test.lab true")
+        if self.logs_speech() and self.use_tts_logger():
+            # Whatever language the farm stopped in, set-up and Restore need English. What was
+            # said since the last collection was said in that language.
+            was = re.search(r"\[([\w-]+)", shell(s, f"cmd locale get-app-locales {PACKAGE} --user 0"))
+            self.language = was.group(1) if was else None
+            self.collect_speech()
+            shell(s, f"cmd locale set-app-locales {PACKAGE} --user 0 --locales ''")
+            self.language = None
         adb(s, "logcat", "-G", "16M")
         self.log_watcher = LogWatcher(s, self.db, self.alive)
         self.log_watcher.start()
@@ -1686,6 +1808,7 @@ class Worker(threading.Thread):
             (s, self.model, self.android, version, time.time(), "running", cycle_dir))
 
         tally = {True: 0, False: 0}
+        self.speak_in(None)  # set-up and Restore match on English text
         if self.set_up_version() != version:
             self.set_up(cycle_id, cycle_dir, version, tally)
             self.restore_first = False  # a fresh set-up has nothing to put back
@@ -1710,7 +1833,20 @@ class Worker(threading.Thread):
             if restored:
                 self.db.execute("UPDATE setups SET complete=1 WHERE serial=?", (s,))
         self.restore_first = False
+        if flows and self.logs_speech() and not stop_event.is_set():
+            if not self.engine_chosen:
+                self.engine_chosen = bool(self.run_flow(cycle_id, SPEECH_ENGINE_FLOW, cycle_dir,
+                                                        kind="setup"))
         for _ in range(self.cfg["roam_rounds"]):
+            if flows and self.logs_speech() and self.engine_chosen and not stop_event.is_set():
+                # Roaming and the monkey go by ids, not text, so they run in another language:
+                # the next one each round. The phones start a third of the list apart.
+                languages = self.cfg["speech_languages"]
+                with _speech_lock:
+                    place = _language_places.setdefault(s, len(_language_places))
+                self.speak_in(languages[(self.cycles + place * len(languages) // 3)
+                                        % len(languages)])
+                self.cycles += 1
             random.shuffle(flows)
             for flow in flows:
                 if stop_event.is_set():
@@ -1719,6 +1855,8 @@ class Worker(threading.Thread):
                                        kind="roam")
                 if result is not None:
                     tally[result] += 1
+                if self.language:
+                    self.collect_speech()  # as it goes, so it can be read while the farm runs
         if not stop_event.is_set():
             self.run_monkey(cycle_id, cycle_dir)
         if not stop_event.is_set() and self.set_up_version() == version:
@@ -1735,6 +1873,7 @@ class Worker(threading.Thread):
         # a set-up that completed: after one that didn't, it would most likely
         # fail the same way and onboard again every cycle.
         complete = self.db.query("SELECT complete FROM setups WHERE serial=?", (s,))
+        self.speak_in(None)
         if not stop_event.is_set() and self.set_up_version() == version:
             with self.suite_location():
                 self.redraw_app()
