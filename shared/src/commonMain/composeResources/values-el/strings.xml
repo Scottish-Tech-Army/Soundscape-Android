@@ -179,6 +179,14 @@
     <string name="directions_along_heading_sw">Κατεύθυνση νοτιοδυτικά κατά μήκος {el:της %1$s}</string>
     <string name="directions_along_heading_w">Κατεύθυνση δυτικά κατά μήκος {el:της %1$s}</string>
     <string name="directions_along_heading_nw">Κατεύθυνση βορειοδυτικά κατά μήκος {el:της %1$s}</string>
+    <string name="distance_and_compass_north">%1$s, βόρεια</string>
+    <string name="distance_and_compass_north_east">%1$s, βορειοανατολικά</string>
+    <string name="distance_and_compass_east">%1$s, ανατολικά</string>
+    <string name="distance_and_compass_south_east">%1$s, νοτιοανατολικά</string>
+    <string name="distance_and_compass_south">%1$s, νότια</string>
+    <string name="distance_and_compass_south_west">%1$s, νοτιοδυτικά</string>
+    <string name="distance_and_compass_west">%1$s, δυτικά</string>
+    <string name="distance_and_compass_north_west">%1$s, βορειοδυτικά</string>
     <plurals name="distance_format_meters">
         <item quantity="one">%1$s μέτρο</item>
         <item quantity="other">%1$s μέτρα</item>

@@ -1311,6 +1311,14 @@
     <string name="directions_along_heading_sw">正在沿%1$s向西南前行</string>
     <string name="directions_along_heading_w">正在沿%1$s向西前行</string>
     <string name="directions_along_heading_nw">正在沿%1$s向西北前行</string>
+    <string name="distance_and_compass_north">%1$s，北边</string>
+    <string name="distance_and_compass_north_east">%1$s，东北边</string>
+    <string name="distance_and_compass_east">%1$s，东边</string>
+    <string name="distance_and_compass_south_east">%1$s，东南边</string>
+    <string name="distance_and_compass_south">%1$s，南边</string>
+    <string name="distance_and_compass_south_west">%1$s，西南边</string>
+    <string name="distance_and_compass_west">%1$s，西边</string>
+    <string name="distance_and_compass_north_west">%1$s，西北边</string>
     <string name="directions_cardinal_north">北</string>
     <string name="directions_cardinal_north_east">东北</string>
     <string name="directions_cardinal_east">东</string>

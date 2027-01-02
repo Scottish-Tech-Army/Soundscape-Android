@@ -998,6 +998,14 @@
     <string name="directions_along_heading_sw">Krećete se prema jugozapadu {hr-ins:cestom|%1$s}</string>
     <string name="directions_along_heading_w">Krećete se prema zapadu {hr-ins:cestom|%1$s}</string>
     <string name="directions_along_heading_nw">Krećete se prema sjeverozapadu {hr-ins:cestom|%1$s}</string>
+    <string name="distance_and_compass_north">%1$s prema sjeveru</string>
+    <string name="distance_and_compass_north_east">%1$s prema sjeveroistoku</string>
+    <string name="distance_and_compass_east">%1$s prema istoku</string>
+    <string name="distance_and_compass_south_east">%1$s prema jugoistoku</string>
+    <string name="distance_and_compass_south">%1$s prema jugu</string>
+    <string name="distance_and_compass_south_west">%1$s prema jugozapadu</string>
+    <string name="distance_and_compass_west">%1$s prema zapadu</string>
+    <string name="distance_and_compass_north_west">%1$s prema sjeverozapadu</string>
     <string name="directions_cardinal_north">Sjever</string>
     <string name="directions_cardinal_north_east">Sjeveroistok</string>
     <string name="directions_cardinal_east">Istok</string>

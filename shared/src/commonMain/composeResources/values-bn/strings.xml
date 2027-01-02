@@ -691,6 +691,14 @@
     <string name="directions_along_heading_sw">%1$s ধরে দক্ষিণ-পশ্চিম দিকে এগোচ্ছেন</string>
     <string name="directions_along_heading_w">%1$s ধরে পশ্চিম দিকে এগোচ্ছেন</string>
     <string name="directions_along_heading_nw">%1$s ধরে উত্তর-পশ্চিম দিকে এগোচ্ছেন</string>
+    <string name="distance_and_compass_north">%1$s, উত্তরে</string>
+    <string name="distance_and_compass_north_east">%1$s, উত্তর-পূর্বে</string>
+    <string name="distance_and_compass_east">%1$s, পূর্বে</string>
+    <string name="distance_and_compass_south_east">%1$s, দক্ষিণ-পূর্বে</string>
+    <string name="distance_and_compass_south">%1$s, দক্ষিণে</string>
+    <string name="distance_and_compass_south_west">%1$s, দক্ষিণ-পশ্চিমে</string>
+    <string name="distance_and_compass_west">%1$s, পশ্চিমে</string>
+    <string name="distance_and_compass_north_west">%1$s, উত্তর-পশ্চিমে</string>
     <string name="directions_cardinal_north">উত্তর</string>
     <string name="directions_cardinal_north_east">উত্তর-পূর্ব</string>
     <string name="directions_cardinal_east">পূর্ব</string>

@@ -319,6 +319,14 @@
     <string name="directions_along_heading_sw">{pa:%1$s|'ਤੇ} ਦੱਖਣ-ਪੱਛਮ ਵੱਲ ਤੁਰਦੇ ਹੋਏ</string>
     <string name="directions_along_heading_w">{pa:%1$s|'ਤੇ} ਪੱਛਮ ਵੱਲ ਤੁਰਦੇ ਹੋਏ</string>
     <string name="directions_along_heading_nw">{pa:%1$s|'ਤੇ} ਉੱਤਰ-ਪੱਛਮ ਵੱਲ ਤੁਰਦੇ ਹੋਏ</string>
+    <string name="distance_and_compass_north">%1$s, ਉੱਤਰ ਵੱਲ</string>
+    <string name="distance_and_compass_north_east">%1$s, ਉੱਤਰ-ਪੂਰਬ ਵੱਲ</string>
+    <string name="distance_and_compass_east">%1$s, ਪੂਰਬ ਵੱਲ</string>
+    <string name="distance_and_compass_south_east">%1$s, ਦੱਖਣ-ਪੂਰਬ ਵੱਲ</string>
+    <string name="distance_and_compass_south">%1$s, ਦੱਖਣ ਵੱਲ</string>
+    <string name="distance_and_compass_south_west">%1$s, ਦੱਖਣ-ਪੱਛਮ ਵੱਲ</string>
+    <string name="distance_and_compass_west">%1$s, ਪੱਛਮ ਵੱਲ</string>
+    <string name="distance_and_compass_north_west">%1$s, ਉੱਤਰ-ਪੱਛਮ ਵੱਲ</string>
     <string name="directions_cardinal_north">ਉੱਤਰ</string>
     <string name="directions_cardinal_north_east">ਉੱਤਰ-ਪੂਰਬ</string>
     <string name="directions_cardinal_east">ਪੂਰਬ</string>

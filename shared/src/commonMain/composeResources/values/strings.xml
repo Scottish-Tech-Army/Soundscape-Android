@@ -640,6 +640,22 @@
     <string name="directions_along_heading_w">Heading west along %1$s</string>
     <!-- Walking with a cardinal direction. If the user is walking and heading along a road in a specific direction then the app will know the direction of travel of the user along that road e.g. Heading east along High Street. This is different to when a user is moving in a vehicle. %s is a road name -->
     <string name="directions_along_heading_nw">Heading northwest along %1$s</string>
+    <!-- A distance and the compass direction that a place is in from the listener, spoken after the place's name: "Post Box; 15 meters, North", "The library is currently 2 kilometers, North." %1$s is the distance with its unit, such as "15 meters" or "1.2 kilometers". Say it as your language says how far away and which way something is, with the direction in the form that follows a distance ("15 metrů na sever", "15 metriä pohjoiseen"), not as a bare noun, which can be heard as another word ("exit", "noon", "lunch"). There are eight of these, one for each direction. Don't capitalise the direction unless your language does so in the middle of a sentence. -->
+    <string name="distance_and_compass_north">%1$s, North</string>
+    <!-- See distance_and_compass_north. -->
+    <string name="distance_and_compass_north_east">%1$s, North East</string>
+    <!-- See distance_and_compass_north. -->
+    <string name="distance_and_compass_east">%1$s, East</string>
+    <!-- See distance_and_compass_north. -->
+    <string name="distance_and_compass_south_east">%1$s, South East</string>
+    <!-- See distance_and_compass_north. -->
+    <string name="distance_and_compass_south">%1$s, South</string>
+    <!-- See distance_and_compass_north. -->
+    <string name="distance_and_compass_south_west">%1$s, South West</string>
+    <!-- See distance_and_compass_north. -->
+    <string name="distance_and_compass_west">%1$s, West</string>
+    <!-- See distance_and_compass_north. -->
+    <string name="distance_and_compass_north_west">%1$s, North West</string>
     <!-- Direction, North -->
     <string name="directions_cardinal_north">North</string>
     <!-- Direction, North East -->

@@ -233,6 +233,14 @@
     <string name="directions_along_heading_sw">%1$s boyunca güneybatıya ilerliyorsunuz</string>
     <string name="directions_along_heading_w">%1$s boyunca batıya ilerliyorsunuz</string>
     <string name="directions_along_heading_nw">%1$s boyunca kuzeybatıya ilerliyorsunuz</string>
+    <string name="distance_and_compass_north">%1$s, kuzeyde</string>
+    <string name="distance_and_compass_north_east">%1$s, kuzeydoğuda</string>
+    <string name="distance_and_compass_east">%1$s, doğuda</string>
+    <string name="distance_and_compass_south_east">%1$s, güneydoğuda</string>
+    <string name="distance_and_compass_south">%1$s, güneyde</string>
+    <string name="distance_and_compass_south_west">%1$s, güneybatıda</string>
+    <string name="distance_and_compass_west">%1$s, batıda</string>
+    <string name="distance_and_compass_north_west">%1$s, kuzeybatıda</string>
     <string name="directions_cardinal_north">Kuzey</string>
     <string name="directions_cardinal_north_east">Kuzeydoğu</string>
     <string name="directions_cardinal_east">Doğu</string>

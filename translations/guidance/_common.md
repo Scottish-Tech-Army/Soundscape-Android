@@ -785,3 +785,26 @@ every translation of it is AI and `unconfirmed`.
 **How to apply:** never put a grammar marker, a case ending or a verb after `%1$s` in
 `directions_approaching_transit_stop`. The same goes for any new string that takes a whole
 callout rather than a name.
+
+## C34 — A distance and its compass point are one string (code, 2027-01-02)
+
+Found by reading what the test farm's phones said in 46 languages (2027-01-01).
+
+A spoken distance had the compass point joined on as a bare noun: «Post Box; 15 metres, North».
+Readers of nearly every language heard it as tacked on, and in some it is another word: Czech
+«Východ» is "exit", Finnish «Lounas» and Estonian «Lõuna» are "lunch", Polish «Południe» is
+"noon", and French «est» is the verb.
+
+The eight `distance_and_compass_*` strings now say the two together, so the direction takes the
+form that follows a distance: «15 metrů na sever», «320 metriä lounaaseen», «30 meetrit lõuna
+suunas», «60 mètres, à l’est», «15 Meter nördlich». They are used in speech only. On screen the
+abbreviated `directions_cardinal_*_abb` is still joined on with `list_separator`. The bare
+`directions_cardinal_*` strings are no longer spoken after a distance.
+
+No speaker was involved: every translation is AI and `unconfirmed`. Hausa, Korean and British
+English keep the old wording.
+
+**How to apply:** all eight strings of a language use one pattern. `%1$s` is a whole distance
+with its unit, already in the case its number needs, so nothing in the string may depend on that
+case.
+

@@ -1233,6 +1233,14 @@
     <string name="directions_along_heading_sw">{ur:%1$s|پر} جنوب مغرب کی طرف چلتے ہوئے</string>
     <string name="directions_along_heading_w">{ur:%1$s|پر} مغرب کی طرف چلتے ہوئے</string>
     <string name="directions_along_heading_nw">{ur:%1$s|پر} شمال مغرب کی طرف چلتے ہوئے</string>
+    <string name="distance_and_compass_north">%1$s، شمال کی طرف</string>
+    <string name="distance_and_compass_north_east">%1$s، شمال مشرق کی طرف</string>
+    <string name="distance_and_compass_east">%1$s، مشرق کی طرف</string>
+    <string name="distance_and_compass_south_east">%1$s، جنوب مشرق کی طرف</string>
+    <string name="distance_and_compass_south">%1$s، جنوب کی طرف</string>
+    <string name="distance_and_compass_south_west">%1$s، جنوب مغرب کی طرف</string>
+    <string name="distance_and_compass_west">%1$s، مغرب کی طرف</string>
+    <string name="distance_and_compass_north_west">%1$s، شمال مغرب کی طرف</string>
     <string name="directions_cardinal_north">شمال</string>
     <string name="directions_cardinal_north_east">شمال مشرق</string>
     <string name="directions_cardinal_east">مشرق</string>

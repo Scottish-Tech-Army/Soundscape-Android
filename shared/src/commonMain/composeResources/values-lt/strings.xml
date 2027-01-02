@@ -319,6 +319,14 @@
     <string name="directions_along_heading_sw">Einate į pietvakarius, %1$s</string>
     <string name="directions_along_heading_w">Einate į vakarus, %1$s</string>
     <string name="directions_along_heading_nw">Einate į šiaurės vakarus, %1$s</string>
+    <string name="distance_and_compass_north">%1$s į šiaurę</string>
+    <string name="distance_and_compass_north_east">%1$s į šiaurės rytus</string>
+    <string name="distance_and_compass_east">%1$s į rytus</string>
+    <string name="distance_and_compass_south_east">%1$s į pietryčius</string>
+    <string name="distance_and_compass_south">%1$s į pietus</string>
+    <string name="distance_and_compass_south_west">%1$s į pietvakarius</string>
+    <string name="distance_and_compass_west">%1$s į vakarus</string>
+    <string name="distance_and_compass_north_west">%1$s į šiaurės vakarus</string>
     <string name="directions_cardinal_north">Šiaurė</string>
     <string name="directions_cardinal_north_east">Šiaurės rytai</string>
     <string name="directions_cardinal_east">Rytai</string>

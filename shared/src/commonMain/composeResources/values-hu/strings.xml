@@ -997,6 +997,14 @@
     <string name="directions_along_heading_sw">Gyaloglás délnyugat felé a(z) %1$s{úton}</string>
     <string name="directions_along_heading_w">Gyaloglás nyugat felé a(z) %1$s{úton}</string>
     <string name="directions_along_heading_nw">Gyaloglás északnyugat felé a(z) %1$s{úton}</string>
+    <string name="distance_and_compass_north">%1$s, északra</string>
+    <string name="distance_and_compass_north_east">%1$s, északkeletre</string>
+    <string name="distance_and_compass_east">%1$s, keletre</string>
+    <string name="distance_and_compass_south_east">%1$s, délkeletre</string>
+    <string name="distance_and_compass_south">%1$s, délre</string>
+    <string name="distance_and_compass_south_west">%1$s, délnyugatra</string>
+    <string name="distance_and_compass_west">%1$s, nyugatra</string>
+    <string name="distance_and_compass_north_west">%1$s, északnyugatra</string>
     <string name="directions_cardinal_north">Észak</string>
     <string name="directions_cardinal_north_east">Északkelet</string>
     <string name="directions_cardinal_east">Kelet</string>

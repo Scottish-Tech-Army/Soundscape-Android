@@ -1084,6 +1084,14 @@
     <string name="directions_along_heading_sw">%1$s వెంట నైరుతి వైపు నడుస్తున్నారు</string>
     <string name="directions_along_heading_w">%1$s వెంట పడమర వైపు నడుస్తున్నారు</string>
     <string name="directions_along_heading_nw">%1$s వెంట వాయువ్యం వైపు నడుస్తున్నారు</string>
+    <string name="distance_and_compass_north">%1$s, ఉత్తరం వైపు</string>
+    <string name="distance_and_compass_north_east">%1$s, ఈశాన్యం వైపు</string>
+    <string name="distance_and_compass_east">%1$s, తూర్పు వైపు</string>
+    <string name="distance_and_compass_south_east">%1$s, ఆగ్నేయం వైపు</string>
+    <string name="distance_and_compass_south">%1$s, దక్షిణం వైపు</string>
+    <string name="distance_and_compass_south_west">%1$s, నైరుతి వైపు</string>
+    <string name="distance_and_compass_west">%1$s, పడమర వైపు</string>
+    <string name="distance_and_compass_north_west">%1$s, వాయువ్యం వైపు</string>
     <string name="directions_cardinal_north">ఉత్తరం</string>
     <string name="directions_cardinal_north_east">ఈశాన్యం</string>
     <string name="directions_cardinal_east">తూర్పు</string>

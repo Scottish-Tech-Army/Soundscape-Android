@@ -423,7 +423,7 @@ class ManualCalloutsTest {
         assertEquals(1, callout.positionedStrings.size)
         val spoken = callout.positionedStrings[0]
         assertTrue(spoken.text.startsWith("${StringKey.DirectionsNameIsCurrentlyStreetAddress}(Library, "))
-        assertTrue(spoken.text.contains("${StringKey.DirectionsCardinalNorth}"))
+        assertTrue(spoken.text.contains("${StringKey.DistanceAndCompassNorth}"))
         assertTrue(spoken.text.endsWith(", 1 Main Street)"))
         assertEquals(beacon, spoken.location)
         assertEquals(AudioType.LOCALIZED, spoken.type)
@@ -489,12 +489,12 @@ class ManualCalloutsTest {
             localizedStrings = strings,
             gridState = gridState,
         )
-        assertTrue(callout.positionedStrings[0].text.endsWith(", DirectionsCardinalNorth()"))
+        assertTrue(callout.positionedStrings[0].text.contains("DistanceAndCompassNorth("))
     }
 
     @Test
     fun aroundMe_compassMode_givesCompassPoints() {
-        assertTrue(aroundMeNorthText(DirectionMode.COMPASS).endsWith(", DirectionsCardinalNorth()"))
+        assertTrue(aroundMeNorthText(DirectionMode.COMPASS).contains("DistanceAndCompassNorth("))
     }
 
     @Test
@@ -548,7 +548,7 @@ class ManualCalloutsTest {
             directionMode = DirectionMode.LEFT_RIGHT,
         )
         assertNotNull(callout)
-        assertTrue(callout.positionedStrings[0].text.endsWith(", DirectionsCardinalEast()"))
+        assertTrue(callout.positionedStrings[0].text.contains("DistanceAndCompassEast("))
     }
 
     @Test
@@ -563,7 +563,7 @@ class ManualCalloutsTest {
         val compass = buildNearbyMarkersCallout(
             userGeometry, true, strings, gridState, DirectionMode.COMPASS
         )
-        assertTrue(compass.positionedStrings[0].text.endsWith(", DirectionsCardinalNorth()"))
+        assertTrue(compass.positionedStrings[0].text.contains("DistanceAndCompassNorth("))
 
         val leftRight = buildNearbyMarkersCallout(
             userGeometry, true, strings, gridState, DirectionMode.LEFT_RIGHT
@@ -582,7 +582,7 @@ class ManualCalloutsTest {
 
         val compass = buildBeaconMoreInfoCallout(userGeometry, strings, "Library", null)
         assertNotNull(compass)
-        assertTrue(compass.positionedStrings[0].text.contains("DirectionsCardinalNorth()"))
+        assertTrue(compass.positionedStrings[0].text.contains("DistanceAndCompassNorth("))
 
         val leftRight = buildBeaconMoreInfoCallout(
             userGeometry, strings, "Library", null, DirectionMode.LEFT_RIGHT

@@ -634,6 +634,14 @@
     <string name="directions_along_heading_sw">มุ่งหน้าไปทางทิศตะวันตกเฉียงใต้ตาม %1$s</string>
     <string name="directions_along_heading_w">มุ่งหน้าไปทางทิศตะวันตกตาม %1$s</string>
     <string name="directions_along_heading_nw">มุ่งหน้าไปทางทิศตะวันตกเฉียงเหนือตาม %1$s</string>
+    <string name="distance_and_compass_north">%1$s ทางทิศเหนือ</string>
+    <string name="distance_and_compass_north_east">%1$s ทางทิศตะวันออกเฉียงเหนือ</string>
+    <string name="distance_and_compass_east">%1$s ทางทิศตะวันออก</string>
+    <string name="distance_and_compass_south_east">%1$s ทางทิศตะวันออกเฉียงใต้</string>
+    <string name="distance_and_compass_south">%1$s ทางทิศใต้</string>
+    <string name="distance_and_compass_south_west">%1$s ทางทิศตะวันตกเฉียงใต้</string>
+    <string name="distance_and_compass_west">%1$s ทางทิศตะวันตก</string>
+    <string name="distance_and_compass_north_west">%1$s ทางทิศตะวันตกเฉียงเหนือ</string>
     <string name="directions_cardinal_north">ทิศเหนือ</string>
     <string name="directions_cardinal_north_east">ทิศตะวันออกเฉียงเหนือ</string>
     <string name="directions_cardinal_east">ทิศตะวันออก</string>

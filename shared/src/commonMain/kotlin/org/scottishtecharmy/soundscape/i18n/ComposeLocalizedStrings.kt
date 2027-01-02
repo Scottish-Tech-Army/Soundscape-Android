@@ -167,6 +167,14 @@ import org.scottishtecharmy.soundscape.resources.directions_on_road_and_settleme
 import org.scottishtecharmy.soundscape.resources.directions_on_road_and_settlement_since
 import org.scottishtecharmy.soundscape.resources.directions_on_road_at_junction
 import org.scottishtecharmy.soundscape.resources.directions_approaching_name
+import org.scottishtecharmy.soundscape.resources.distance_and_compass_north
+import org.scottishtecharmy.soundscape.resources.distance_and_compass_north_east
+import org.scottishtecharmy.soundscape.resources.distance_and_compass_east
+import org.scottishtecharmy.soundscape.resources.distance_and_compass_south_east
+import org.scottishtecharmy.soundscape.resources.distance_and_compass_south
+import org.scottishtecharmy.soundscape.resources.distance_and_compass_south_west
+import org.scottishtecharmy.soundscape.resources.distance_and_compass_west
+import org.scottishtecharmy.soundscape.resources.distance_and_compass_north_west
 import org.scottishtecharmy.soundscape.resources.directions_approaching_transit_stop
 import org.scottishtecharmy.soundscape.resources.directions_at_junction_inline
 import org.scottishtecharmy.soundscape.resources.directions_road_then_inline
@@ -375,6 +383,14 @@ class ComposeLocalizedStrings : LocalizedStrings {
         StringKey.RelativeLeftRightDirectionBehindLeft -> Res.string.relative_left_right_direction_behind_left
         StringKey.RelativeLeftRightDirectionLeft -> Res.string.relative_left_right_direction_left
         StringKey.RelativeLeftRightDirectionAheadLeft -> Res.string.relative_left_right_direction_ahead_left
+        StringKey.DistanceAndCompassNorth -> Res.string.distance_and_compass_north
+        StringKey.DistanceAndCompassNorthEast -> Res.string.distance_and_compass_north_east
+        StringKey.DistanceAndCompassEast -> Res.string.distance_and_compass_east
+        StringKey.DistanceAndCompassSouthEast -> Res.string.distance_and_compass_south_east
+        StringKey.DistanceAndCompassSouth -> Res.string.distance_and_compass_south
+        StringKey.DistanceAndCompassSouthWest -> Res.string.distance_and_compass_south_west
+        StringKey.DistanceAndCompassWest -> Res.string.distance_and_compass_west
+        StringKey.DistanceAndCompassNorthWest -> Res.string.distance_and_compass_north_west
         StringKey.DirectionsCardinalNorth -> Res.string.directions_cardinal_north
         StringKey.DirectionsCardinalNorthEast -> Res.string.directions_cardinal_north_east
         StringKey.DirectionsCardinalEast -> Res.string.directions_cardinal_east

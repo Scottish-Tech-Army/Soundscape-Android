@@ -999,6 +999,14 @@
     <string name="directions_along_heading_sw">Jdete na jihozápad po {cs-loc:%1$s}</string>
     <string name="directions_along_heading_w">Jdete na západ po {cs-loc:%1$s}</string>
     <string name="directions_along_heading_nw">Jdete na severozápad po {cs-loc:%1$s}</string>
+    <string name="distance_and_compass_north">%1$s na sever</string>
+    <string name="distance_and_compass_north_east">%1$s na severovýchod</string>
+    <string name="distance_and_compass_east">%1$s na východ</string>
+    <string name="distance_and_compass_south_east">%1$s na jihovýchod</string>
+    <string name="distance_and_compass_south">%1$s na jih</string>
+    <string name="distance_and_compass_south_west">%1$s na jihozápad</string>
+    <string name="distance_and_compass_west">%1$s na západ</string>
+    <string name="distance_and_compass_north_west">%1$s na severozápad</string>
     <string name="directions_cardinal_north">Sever</string>
     <string name="directions_cardinal_north_east">Severovýchod</string>
     <string name="directions_cardinal_east">Východ</string>

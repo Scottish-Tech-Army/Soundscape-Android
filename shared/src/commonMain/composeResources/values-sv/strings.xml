@@ -179,6 +179,14 @@
     <string name="directions_along_heading_sw">På väg mot sydväst {sv:utmed %1$s}</string>
     <string name="directions_along_heading_w">På väg västerut {sv:utmed %1$s}</string>
     <string name="directions_along_heading_nw">På väg mot nordväst {sv:utmed %1$s}</string>
+    <string name="distance_and_compass_north">%1$s åt norr</string>
+    <string name="distance_and_compass_north_east">%1$s åt nordost</string>
+    <string name="distance_and_compass_east">%1$s åt öster</string>
+    <string name="distance_and_compass_south_east">%1$s åt sydost</string>
+    <string name="distance_and_compass_south">%1$s åt söder</string>
+    <string name="distance_and_compass_south_west">%1$s åt sydväst</string>
+    <string name="distance_and_compass_west">%1$s åt väster</string>
+    <string name="distance_and_compass_north_west">%1$s åt nordväst</string>
     <plurals name="distance_format_meters">
         <item quantity="one">%1$s meter</item>
         <item quantity="other">%1$s meter</item>

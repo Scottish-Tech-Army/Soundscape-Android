@@ -1298,6 +1298,14 @@
     <string name="directions_along_heading_sw">أنت تسير نحو الجنوب الغربي على %1$s</string>
     <string name="directions_along_heading_w">أنت تسير نحو الغرب على %1$s</string>
     <string name="directions_along_heading_nw">أنت تسير نحو الشمال الغربي على %1$s</string>
+    <string name="distance_and_compass_north">%1$s إلى الشمال</string>
+    <string name="distance_and_compass_north_east">%1$s إلى الشمال الشرقي</string>
+    <string name="distance_and_compass_east">%1$s إلى الشرق</string>
+    <string name="distance_and_compass_south_east">%1$s إلى الجنوب الشرقي</string>
+    <string name="distance_and_compass_south">%1$s إلى الجنوب</string>
+    <string name="distance_and_compass_south_west">%1$s إلى الجنوب الغربي</string>
+    <string name="distance_and_compass_west">%1$s إلى الغرب</string>
+    <string name="distance_and_compass_north_west">%1$s إلى الشمال الغربي</string>
     <string name="directions_cardinal_north">الشمال</string>
     <string name="directions_cardinal_north_east">الشمال الشرقي</string>
     <string name="directions_cardinal_east">الشرق</string>

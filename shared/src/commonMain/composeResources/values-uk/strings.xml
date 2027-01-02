@@ -186,6 +186,14 @@
     <string name="directions_along_heading_sw">Ви йдете на південний захід по {uk-loc:%1$s}</string>
     <string name="directions_along_heading_w">Ви йдете на захід по {uk-loc:%1$s}</string>
     <string name="directions_along_heading_nw">Ви йдете на північний захід по {uk-loc:%1$s}</string>
+    <string name="distance_and_compass_north">%1$s на північ</string>
+    <string name="distance_and_compass_north_east">%1$s на північний схід</string>
+    <string name="distance_and_compass_east">%1$s на схід</string>
+    <string name="distance_and_compass_south_east">%1$s на південний схід</string>
+    <string name="distance_and_compass_south">%1$s на південь</string>
+    <string name="distance_and_compass_south_west">%1$s на південний захід</string>
+    <string name="distance_and_compass_west">%1$s на захід</string>
+    <string name="distance_and_compass_north_west">%1$s на північний захід</string>
     <string name="directions_cardinal_north">Північ</string>
     <string name="directions_cardinal_north_east">Північний схід</string>
     <string name="directions_cardinal_east">Схід</string>
