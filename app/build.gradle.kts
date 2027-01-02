@@ -62,8 +62,8 @@ android {
         applicationId = "org.scottishtecharmy.soundscape"
         minSdk = 30
         targetSdk = 37
-        versionCode = 1135
-        versionName = "2.0.135"
+        versionCode = 1136
+        versionName = "2.0.136"
 
 
         // Retrieve the tile provider URL and API key from local.properties. This is not under
