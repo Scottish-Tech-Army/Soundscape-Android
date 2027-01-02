@@ -39,6 +39,11 @@ is no `ha.lproj`, so the Siri phrases stay in English. Questions:
 `directions_name_goes_left` «%1$s, ta juya hagu» ("…, it turned/turns left").
 Check that it reads as a description, not an instruction (C11).
 
+**2027-01-02:** three blind readers of the test farm's speech heard «ta juya hagu» as "the road
+has turned left", a bend in it. Changed to «ta nufi hagu» / «ta nufi dama» ("heads left"), and
+`directions_name_continues_ahead` to «tana ci gaba kai tsaye». Still AI and `unconfirmed`; the
+question to a speaker stands, now about «ta nufi hagu».
+
 ## Rejected
 
 Nothing yet.
@@ -48,7 +53,7 @@ Nothing yet.
 1. Is the Hausa generally understandable, or does it read as machine translation?
 2. Waypoint «matsayi»: does it mean a stop on a route?
 3. Callout «sanarwa» and Beacon «Siginar Sauti»: natural?
-4. «Titin X, ta juya hagu»: a description, or an instruction? (HA-S1)
+4. «Titin X, ta nufi hagu»: a description, or an instruction? (HA-S1)
 5. Register: respectful plural «ku» or singular «ka»? The app mixes them («Kun shirya!» vs «Yanzu kana iya jin…»).
 6. The four home-screen buttons have three names each (label «Matsayi Na» / help «Inda Nake» / directions «Wurina», and so on); which? Also Snooze «Hutawa» (UI) vs «Jinkirtawa» (FAQ).
 7. **The four detail levels** (Cikakke / Sauƙaƙe / Muhimmi / Shiru), renamed 2026-09-30 (C22) and retranslated literally: distinct by ear? Better names for the middle two?

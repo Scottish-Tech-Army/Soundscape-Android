@@ -1006,9 +1006,9 @@ Da fatan za a ci gaba da ba da rahoton duk wata matsala, ko da ƙarama ce, ta ha
     <string name="directions_transit_stop_street_locality_bound">%1$s, %2$s, %3$s</string>
     <string name="directions_transit_stop_common_name_bound">%1$s, %2$s</string>
     <string name="directions_transit_stop_with_landmark">%1$s kusa da %2$s</string>
-    <string name="directions_name_goes_left">%1$s, ta juya hagu</string>
-    <string name="directions_name_goes_right">%1$s, ta juya dama</string>
-    <string name="directions_name_continues_ahead">%1$s, ta ci gaba kai tsaye</string>
+    <string name="directions_name_goes_left">%1$s, ta nufi hagu</string>
+    <string name="directions_name_goes_right">%1$s, ta nufi dama</string>
+    <string name="directions_name_continues_ahead">%1$s, tana ci gaba kai tsaye</string>
     <string name="directions_ahead_road">A gaba, %1$s</string>
     <string name="directions_ahead_road_heading_n">A gaba, %1$s, ana nufar arewa</string>
     <string name="directions_ahead_road_heading_ne">A gaba, %1$s, ana nufar arewa maso gabas</string>

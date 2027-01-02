@@ -119,7 +119,7 @@ the tutorial.*
 **Tambaya:** Suna da kyau? Idan ba haka ba, me za ku ce?
 *Are they natural? If not, what would you say?*
 
-### Q4 — "Titin X, ta juya hagu" *(Description or instruction?)*
+### Q4 — "Titin X, ta nufi hagu" *(Description or instruction?)*
 
 **Lokacin da ake ji:** a mahaɗar hanya, manhajar tana faɗin inda kowane titi ya
 nufa.
@@ -127,7 +127,7 @@ nufa.
 
 **Da Turanci:** "Titin Zaria, goes left".
 
-**Yadda yake yanzu:** "Titin Zaria, ta juya hagu".
+**Yadda yake yanzu:** "Titin Zaria, ta nufi hagu".
 
 **Abin da ke damun mu:** yana iya kama da umarni ("ku juya hagu").
 *It may sound like an instruction to turn.*
