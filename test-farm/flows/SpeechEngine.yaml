@@ -1,0 +1,34 @@
+# Chooses the TTS logger as the speech engine in Soundscape's own settings. The phone's
+# default engine isn't enough: the app keeps the engine it once chose, or fell back to for a
+# language the default didn't have, and goes on using it. Run in English, with the new
+# settings tags (2.0.135 on).
+appId: org.scottishtecharmy.soundscape
+---
+- runFlow: LaunchHome.yaml
+- tapOn:
+    id: topBarMenu
+- scrollUntilVisible:
+    element:
+      id: menuSettings
+    direction: UP
+- tapOn:
+    id: menuSettings
+- runFlow:
+    file: ../../maestro/Wait.yaml
+    env:
+      timeout: 2000
+- scrollUntilVisible:
+    element:
+      id: settingsSectionAudio
+    direction: DOWN
+- tapOn:
+    id: settingsSectionAudio
+- scrollUntilVisible:
+    element:
+      id: settingsSpeechEngine
+    direction: DOWN
+- tapOn:
+    id: settingsSpeechEngine
+- tapOn:
+    id: "settingsOption-.*ttslogger"
+- back
