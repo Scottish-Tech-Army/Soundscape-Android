@@ -584,7 +584,7 @@ internal fun resolveEstonianRoadCase(text: String): String {
 // [resolveEstonianTerminative] has run. The way takes the ending, not the last word of all that.
 // A comma alone doesn't show a description: «Glasgow, Barrhead and Kilmarnock Line» is a name.
 private val estonianDescription = Regex(
-    "^(.+?)(, mis .*|, teepeal .*| kuni .*| lukustatud väravani.*| läbipääsukeeluga väravani.*)$"
+    "^(.+?)(, mis .*|, teel on .*| kuni .*| lukustatud väravani.*| läbipääsukeeluga väravani.*)$"
 )
 
 private val estonianWayTypes = listOf(

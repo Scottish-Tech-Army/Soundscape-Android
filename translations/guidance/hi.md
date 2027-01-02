@@ -251,3 +251,5 @@ Left for a speaker:
 - `action_at_route_start`: «आप पहले से ही पहले मार्ग बिंदु पर हैं» → «आप अभी पहले मार्ग बिंदु पर ही हैं». Heard as: You are already-first at the first route point (a stumble).
 
 `confect_name_to` puts the place first so that «के ठीक बाद» and «से» can follow the way (HI-G1).
+
+**2027-01-02 — heard on the test farm's phones, no speaker involved.** The `directions_cardinal_*_bound` strings say «… की ओर जाने वाला»: «… जाने के लिए» was heard as a purpose ("the stop is coming closer in order to go east"). The `_via` strings say «रास्ते में %2$s» ("on the way, steps"): «वाया» is only used before place names on timetables. Both take a filled-in word unchanged. AI, `unconfirmed`.

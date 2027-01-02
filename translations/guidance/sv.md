@@ -219,3 +219,5 @@ Left for a speaker, or for code:
 - `confect_name_next_to`: «%1$s intill %2$s» → «%1$s längs %2$s». Heard as: a trail beside the water at some point.
 - `confect_name_no_access_gate` (and 2 like it): «Grind med tillträde förbjudet» → «Grind, tillträde förbjudet». Heard as: a gate 'with access forbidden': understood, but stilted.
 - `action_no_route_active`: «Ingen rutt spelas upp» → «Ingen rutt är aktiv». Heard as: no route is being played back, like a recording.
+
+**2027-01-02 — heard on the test farm's phones, no speaker involved.** The five `_via` strings say «via en %2$s»: «Gångväg via Trappa» had no article. Trappa, tunnel and bro all take «en». AI, `unconfirmed`.

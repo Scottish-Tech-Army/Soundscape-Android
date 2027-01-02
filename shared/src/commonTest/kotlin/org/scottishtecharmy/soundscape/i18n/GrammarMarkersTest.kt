@@ -472,11 +472,11 @@ class GrammarMarkersTest {
     fun estonianDescribedWayTakesTheEndingItself() {
         assertEquals("Rajal, mis ühendab Tee ja Parkla", et("{Tänaval Rada, mis ühendab Tee ja Parkla}"))
         assertEquals("Rajal kuni Lennox Park", et("{Teel Rada kuni Lennox Park}"))
-        assertEquals("Teel, mis lõpeb tupikuga, teepeal Trepp", et("{Teel Tee, mis lõpeb tupikuga, teepeal Trepp}"))
+        assertEquals("Teel, mis lõpeb tupikuga, teel on Trepp", et("{Teel Tee, mis lõpeb tupikuga, teel on Trepp}"))
         assertEquals("Kõnniteel Main Street kõrval", et("{Tänaval Kõnnitee Main Street kõrval}"))
         assertEquals("Rajal peronini", et("{Teel Rada peronini}"))
         assertEquals("Pärnu maanteel lukustatud väravani", et("{Teel Pärnu mnt lukustatud väravani}"))
-        assertEquals("Teel M80, teepeal Trepp", et("{Teel M80, teepeal Trepp}"))
+        assertEquals("Teel M80, teel on Trepp", et("{Teel M80, teel on Trepp}"))
         // A comma can be part of a name
         assertEquals("Teel Glasgow, Barrhead and Kilmarnock Line", et("{Teel Glasgow, Barrhead and Kilmarnock Line}"))
         // A name that only starts like a way type
@@ -486,7 +486,7 @@ class GrammarMarkersTest {
     @Test
     fun estonianTerminativeJoinsOrdinaryWordsOnly() {
         assertEquals("Rada peronini", et("Rada {kuni Peron}"))
-        assertEquals("Tee mänguväljakuni, teepeal Trepp", et("Tee {kuni Mänguväljak}, teepeal Trepp"))
+        assertEquals("Tee mänguväljakuni, teel on Trepp", et("Tee {kuni Mänguväljak}, teel on Trepp"))
         assertEquals("Rada kuni Lennox Park", et("Rada {kuni Lennox Park}"))
     }
 

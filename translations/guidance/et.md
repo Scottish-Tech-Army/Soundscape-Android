@@ -228,3 +228,5 @@ Left for a speaker: `osm_chemist` is «Apteek», the same as the pharmacy; is th
 - `street_description_intersection`: «Ristmiku %1$s lähedal» → «Ristmiku lähedal: %1$s». Heard as: of the junction Main Street, near Station Road.
 - `intersection_approaching_intersection` (and 2 like it): «Lähenemine ristmikule» → «Lähened ristmikule». Heard as: "Entry into a tunnel", like a sign or a heading.
 - `osm_clock`: «Kell» → «Avalik kell». Heard as: clock, bell, or the start of a time announcement.
+
+**2027-01-02 — heard on the test farm's phones, no speaker involved.** The five `_via` strings say «teel on %2$s» ("on the way there is …"): «teepeal» is not a word, and «tee peal» means on top of the road. The filled-in word stays in the nominative. `estonianDescription` in `GrammarMarkers.kt` matches the new wording. AI, `unconfirmed`.

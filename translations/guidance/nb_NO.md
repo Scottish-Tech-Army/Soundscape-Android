@@ -190,3 +190,5 @@ For a speaker: is «Bilvei» right for an unnamed road in the country?
 - `action_no_route_active`: «Ingen rute spilles av» → «Ingen rute er i gang». Heard as: no route is being played back, like a recording.
 
 **2026-12-31 — `check-translations.py` findings fixed, no speaker involved.** AI choices, `unconfirmed`. Three names were shared by two features: `osm_tax` «Skatterådgiver» → «Skatterådgivning», `osm_water_works` «Vannverk» → «Vannbehandlingsanlegg» (`osm_water_utility` keeps «Vannverk»), `osm_stone` «Stein» → «Kampestein» (`osm_rock` keeps «Stein»).
+
+**2027-01-02 — heard on the test farm's phones, no speaker involved.** The five `_via` strings say «via en %2$s»: «en sti via Trapp» sounded like a place name. Trapp, tunnel and bro all take «en». AI, `unconfirmed`.
