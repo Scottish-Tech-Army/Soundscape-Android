@@ -1338,6 +1338,8 @@ Palun anna edaspidigi kõigist probleemidest teada, olgu need kui tahes väikese
         <item quantity="one">%1$s kilomeeter</item>
         <item quantity="other">%1$s kilomeetrit</item>
     </plurals>
+    <string name="distance_format_km_fraction">%1$s kilomeetrit</string>
+    <string name="distance_format_miles_fraction">%1$s miili</string>
     <plurals name="distance_format_feet">
         <item quantity="one">%1$s jalg</item>
         <item quantity="other">%1$s jalga</item>

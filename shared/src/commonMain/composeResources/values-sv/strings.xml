@@ -1500,6 +1500,8 @@ Fortsätt gärna rapportera eventuella problem, hur små de än är, via ”Kont
         <item quantity="one">%1$s kilometer</item>
         <item quantity="other">%1$s kilometer</item>
     </plurals>
+    <string name="distance_format_km_fraction">%1$s kilometer</string>
+    <string name="distance_format_miles_fraction">%1$s engelska mil</string>
     <string name="number_decimal_separator">,</string>
     <string name="number_decimal_separator_a11y">komma</string>
     <string name="list_separator">,</string>

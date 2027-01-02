@@ -307,6 +307,8 @@
         <item quantity="one">%1$s கிலோமீட்டர்</item>
         <item quantity="other">%1$s கிலோமீட்டர்கள்</item>
     </plurals>
+    <string name="distance_format_km_fraction">%1$s கிலோமீட்டர்கள்</string>
+    <string name="distance_format_miles_fraction">%1$s மைல்கள்</string>
     <plurals name="distance_format_feet">
         <item quantity="one">%1$s அடி</item>
         <item quantity="other">%1$s அடி</item>

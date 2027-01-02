@@ -1126,6 +1126,8 @@ Silakan terus laporkan masalah apa pun, sekecil apa pun itu, melalui “Hubungi 
     <plurals name="distance_format_km_a11y">
         <item quantity="other">%1$s kilometer</item>
     </plurals>
+    <string name="distance_format_km_fraction">%1$s kilometer</string>
+    <string name="distance_format_miles_fraction">%1$s mil</string>
     <plurals name="distance_format_feet">
         <item quantity="other">%1$s kaki</item>
     </plurals>

@@ -310,6 +310,8 @@
         <item quantity="many">%1$s quilòmetres</item>
         <item quantity="other">%1$s quilòmetres</item>
     </plurals>
+    <string name="distance_format_km_fraction">%1$s quilòmetres</string>
+    <string name="distance_format_miles_fraction">%1$s milles</string>
     <plurals name="distance_format_feet">
         <item quantity="one">%1$s peu</item>
         <item quantity="many">%1$s peus</item>

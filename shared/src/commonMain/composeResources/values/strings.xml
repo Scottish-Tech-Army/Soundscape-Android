@@ -721,6 +721,10 @@
         <item quantity="one">%1$s kilometre</item>
         <item quantity="other">%1$s kilometres</item>
     </plurals>
+    <!-- A spoken distance in kilometres that is not a whole number. %1$s is a number with one decimal place, such as "0.3", "1.4" or "12.5": "1.4 kilometres". It is never a whole number. Use the form of the unit that your language puts after a decimal, which in many languages is not the form after 2 or 5: Polish "1,4 kilometra", Czech "0,3 kilometru", French "1,4 kilomètre". Spell the unit out, as in distance_format_km_a11y. -->
+    <string name="distance_format_km_fraction">%1$s kilometres</string>
+    <!-- A spoken distance in miles that is not a whole number. See distance_format_km_fraction. %1$s is a number with one decimal place, "1.4 miles". -->
+    <string name="distance_format_miles_fraction">%1$s miles</string>
     <!-- Preserve feet unit - Do not convert but can translate. Distance string. %s is a number, "15 feet". The singular form is only ever used for exactly 1. -->
     <plurals name="distance_format_feet">
         <item quantity="one">%1$s foot</item>

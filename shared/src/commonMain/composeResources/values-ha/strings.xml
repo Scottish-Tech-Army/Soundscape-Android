@@ -1129,6 +1129,8 @@ Da fatan za a ci gaba da ba da rahoton duk wata matsala, ko da ƙarama ce, ta ha
         <item quantity="one">kilomita %1$s</item>
         <item quantity="other">kilomita %1$s</item>
     </plurals>
+    <string name="distance_format_km_fraction">kilomita %1$s</string>
+    <string name="distance_format_miles_fraction">mil %1$s</string>
     <plurals name="distance_format_feet">
         <item quantity="one">ƙafa %1$s</item>
         <item quantity="other">ƙafa %1$s</item>

@@ -1046,6 +1046,8 @@
         <item quantity="few">%1$s kilometra</item>
         <item quantity="other">%1$s kilometara</item>
     </plurals>
+    <string name="distance_format_km_fraction">%1$s kilometra</string>
+    <string name="distance_format_miles_fraction">%1$s milje</string>
     <plurals name="distance_format_feet">
         <item quantity="one">%1$s stopa</item>
         <item quantity="few">%1$s stope</item>

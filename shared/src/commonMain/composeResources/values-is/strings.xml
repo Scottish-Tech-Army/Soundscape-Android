@@ -1500,6 +1500,8 @@ Vinsamlegast haltu áfram að láta okkur vita af öllum vandamálum, sama hvers
         <item quantity="one">%1$s kílómetri</item>
         <item quantity="other">%1$s kílómetrar</item>
     </plurals>
+    <string name="distance_format_km_fraction">%1$s kílómetrar</string>
+    <string name="distance_format_miles_fraction">%1$s mílur</string>
     <string name="number_decimal_separator">,</string>
     <string name="number_decimal_separator_a11y">komma</string>
     <string name="list_separator">,</string>

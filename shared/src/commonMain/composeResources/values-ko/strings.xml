@@ -304,6 +304,8 @@
     <plurals name="distance_format_km_a11y">
         <item quantity="other">%1$s 킬로미터</item>
     </plurals>
+    <string name="distance_format_km_fraction">%1$s 킬로미터</string>
+    <string name="distance_format_miles_fraction">%1$s마일</string>
     <plurals name="distance_format_feet">
         <item quantity="other">%1$s피트</item>
     </plurals>

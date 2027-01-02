@@ -1050,6 +1050,8 @@
         <item quantity="many">%1$s kilometrů</item>
         <item quantity="other">%1$s kilometrů</item>
     </plurals>
+    <string name="distance_format_km_fraction">%1$s kilometru</string>
+    <string name="distance_format_miles_fraction">%1$s míle</string>
     <plurals name="distance_format_feet">
         <item quantity="one">%1$s stopa</item>
         <item quantity="few">%1$s stopy</item>

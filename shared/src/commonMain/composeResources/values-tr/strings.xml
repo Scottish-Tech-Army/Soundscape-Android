@@ -1500,6 +1500,8 @@ Ne kadar küçük olursa olsun karşılaştığınız sorunları lütfen ana men
         <item quantity="one">%1$s kilometre</item>
         <item quantity="other">%1$s kilometre</item>
     </plurals>
+    <string name="distance_format_km_fraction">%1$s kilometre</string>
+    <string name="distance_format_miles_fraction">%1$s mil</string>
     <string name="number_decimal_separator">,</string>
     <string name="number_decimal_separator_a11y">virgül</string>
     <string name="list_separator">,</string>
