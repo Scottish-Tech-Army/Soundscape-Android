@@ -179,6 +179,14 @@
     <string name="directions_along_heading_sw">Matkalla lounaaseen {tiellä %1$s}</string>
     <string name="directions_along_heading_w">Matkalla länteen {tiellä %1$s}</string>
     <string name="directions_along_heading_nw">Matkalla luoteeseen {tiellä %1$s}</string>
+    <string name="distance_and_compass_north">%1$s pohjoiseen</string>
+    <string name="distance_and_compass_north_east">%1$s koilliseen</string>
+    <string name="distance_and_compass_east">%1$s itään</string>
+    <string name="distance_and_compass_south_east">%1$s kaakkoon</string>
+    <string name="distance_and_compass_south">%1$s etelään</string>
+    <string name="distance_and_compass_south_west">%1$s lounaaseen</string>
+    <string name="distance_and_compass_west">%1$s länteen</string>
+    <string name="distance_and_compass_north_west">%1$s luoteeseen</string>
     <plurals name="distance_format_meters">
         <item quantity="one">%1$s metri</item>
         <item quantity="other">%1$s metriä</item>

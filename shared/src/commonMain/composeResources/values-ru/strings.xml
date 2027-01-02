@@ -417,6 +417,14 @@
     <string name="directions_along_heading_sw">Идёте на юго-запад по {ru-dat:%1$s}</string>
     <string name="directions_along_heading_w">Идёте на запад по {ru-dat:%1$s}</string>
     <string name="directions_along_heading_nw">Идёте на северо-запад по {ru-dat:%1$s}</string>
+    <string name="distance_and_compass_north">%1$s к северу</string>
+    <string name="distance_and_compass_north_east">%1$s к северо-востоку</string>
+    <string name="distance_and_compass_east">%1$s к востоку</string>
+    <string name="distance_and_compass_south_east">%1$s к юго-востоку</string>
+    <string name="distance_and_compass_south">%1$s к югу</string>
+    <string name="distance_and_compass_south_west">%1$s к юго-западу</string>
+    <string name="distance_and_compass_west">%1$s к западу</string>
+    <string name="distance_and_compass_north_west">%1$s к северо-западу</string>
     <string name="help_config_voices_content">Soundscape может использовать любой голос, установленный на телефоне. Чтобы добавить голоса, откройте настройки телефона и найдите пункт *Синтез речи*. Чтобы выбрать голос в Soundscape, откройте меню и выберите *Настройки*, затем *Аудио*, затем *Голоса*.</string>
     <string name="help_offline_page_title">Использование Soundscape без интернета</string>
     <string name="help_offline_description">Обычно Soundscape загружает данные карты по мере вашего движения. Без подключения к интернету это невозможно. Чтобы всё продолжало работать, загрузите офлайн-карту перед поездкой.</string>

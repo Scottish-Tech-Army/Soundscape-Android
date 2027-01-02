@@ -187,6 +187,14 @@
     <string name="directions_along_heading_sw">Þú stefnir í suðvestur eftir {is-dat:%1$s}</string>
     <string name="directions_along_heading_w">Þú stefnir í vestur eftir {is-dat:%1$s}</string>
     <string name="directions_along_heading_nw">Þú stefnir í norðvestur eftir {is-dat:%1$s}</string>
+    <string name="distance_and_compass_north">%1$s í norður</string>
+    <string name="distance_and_compass_north_east">%1$s í norðaustur</string>
+    <string name="distance_and_compass_east">%1$s í austur</string>
+    <string name="distance_and_compass_south_east">%1$s í suðaustur</string>
+    <string name="distance_and_compass_south">%1$s í suður</string>
+    <string name="distance_and_compass_south_west">%1$s í suðvestur</string>
+    <string name="distance_and_compass_west">%1$s í vestur</string>
+    <string name="distance_and_compass_north_west">%1$s í norðvestur</string>
     <string name="directions_cardinal_north">norður</string>
     <string name="directions_cardinal_north_east">norðaustur</string>
     <string name="directions_cardinal_east">austur</string>

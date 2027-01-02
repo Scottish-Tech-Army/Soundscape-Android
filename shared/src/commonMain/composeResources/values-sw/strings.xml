@@ -669,6 +669,14 @@
     <string name="directions_along_heading_sw">Unatembea kuelekea kusini magharibi kwenye %1$s</string>
     <string name="directions_along_heading_w">Unatembea kuelekea magharibi kwenye %1$s</string>
     <string name="directions_along_heading_nw">Unatembea kuelekea kaskazini magharibi kwenye %1$s</string>
+    <string name="distance_and_compass_north">%1$s, upande wa kaskazini</string>
+    <string name="distance_and_compass_north_east">%1$s, upande wa kaskazini mashariki</string>
+    <string name="distance_and_compass_east">%1$s, upande wa mashariki</string>
+    <string name="distance_and_compass_south_east">%1$s, upande wa kusini mashariki</string>
+    <string name="distance_and_compass_south">%1$s, upande wa kusini</string>
+    <string name="distance_and_compass_south_west">%1$s, upande wa kusini magharibi</string>
+    <string name="distance_and_compass_west">%1$s, upande wa magharibi</string>
+    <string name="distance_and_compass_north_west">%1$s, upande wa kaskazini magharibi</string>
     <string name="directions_cardinal_north">Kaskazini</string>
     <string name="directions_cardinal_north_east">Kaskazini Mashariki</string>
     <string name="directions_cardinal_east">Mashariki</string>

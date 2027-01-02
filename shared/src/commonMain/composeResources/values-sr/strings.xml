@@ -654,6 +654,14 @@
     <string name="directions_along_heading_sw">Идете ка југозападу дуж {sr-gen:%1$s}</string>
     <string name="directions_along_heading_w">Идете ка западу дуж {sr-gen:%1$s}</string>
     <string name="directions_along_heading_nw">Идете ка северозападу дуж {sr-gen:%1$s}</string>
+    <string name="distance_and_compass_north">%1$s северно</string>
+    <string name="distance_and_compass_north_east">%1$s североисточно</string>
+    <string name="distance_and_compass_east">%1$s источно</string>
+    <string name="distance_and_compass_south_east">%1$s југоисточно</string>
+    <string name="distance_and_compass_south">%1$s јужно</string>
+    <string name="distance_and_compass_south_west">%1$s југозападно</string>
+    <string name="distance_and_compass_west">%1$s западно</string>
+    <string name="distance_and_compass_north_west">%1$s северозападно</string>
     <string name="directions_cardinal_north">Север</string>
     <string name="directions_cardinal_north_east">Североисток</string>
     <string name="directions_cardinal_east">Исток</string>

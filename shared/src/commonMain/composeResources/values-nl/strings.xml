@@ -179,6 +179,14 @@
     <string name="directions_along_heading_sw">U loopt naar het zuidwesten {nl:op %1$s}</string>
     <string name="directions_along_heading_w">U loopt naar het westen {nl:op %1$s}</string>
     <string name="directions_along_heading_nw">U loopt naar het noordwesten {nl:op %1$s}</string>
+    <string name="distance_and_compass_north">%1$s naar het noorden</string>
+    <string name="distance_and_compass_north_east">%1$s naar het noordoosten</string>
+    <string name="distance_and_compass_east">%1$s naar het oosten</string>
+    <string name="distance_and_compass_south_east">%1$s naar het zuidoosten</string>
+    <string name="distance_and_compass_south">%1$s naar het zuiden</string>
+    <string name="distance_and_compass_south_west">%1$s naar het zuidwesten</string>
+    <string name="distance_and_compass_west">%1$s naar het westen</string>
+    <string name="distance_and_compass_north_west">%1$s naar het noordwesten</string>
     <plurals name="distance_format_meters">
         <item quantity="one">%1$s meter</item>
         <item quantity="other">%1$s meter</item>

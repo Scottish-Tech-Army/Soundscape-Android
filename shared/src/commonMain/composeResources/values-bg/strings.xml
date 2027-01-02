@@ -262,6 +262,14 @@
     <string name="directions_along_heading_sw">Вървите на югозапад по %1$s</string>
     <string name="directions_along_heading_w">Вървите на запад по %1$s</string>
     <string name="directions_along_heading_nw">Вървите на северозапад по %1$s</string>
+    <string name="distance_and_compass_north">%1$s на север</string>
+    <string name="distance_and_compass_north_east">%1$s на североизток</string>
+    <string name="distance_and_compass_east">%1$s на изток</string>
+    <string name="distance_and_compass_south_east">%1$s на югоизток</string>
+    <string name="distance_and_compass_south">%1$s на юг</string>
+    <string name="distance_and_compass_south_west">%1$s на югозапад</string>
+    <string name="distance_and_compass_west">%1$s на запад</string>
+    <string name="distance_and_compass_north_west">%1$s на северозапад</string>
     <string name="directions_cardinal_north">Север</string>
     <string name="directions_cardinal_north_east">Североизток</string>
     <string name="directions_cardinal_east">Изток</string>

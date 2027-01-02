@@ -1084,6 +1084,14 @@ Da fatan za a ci gaba da ba da rahoton duk wata matsala, ko da ƙarama ce, ta ha
     <string name="directions_along_heading_sw">Ana nufar kudu maso yamma a kan %1$s</string>
     <string name="directions_along_heading_w">Ana nufar yamma a kan %1$s</string>
     <string name="directions_along_heading_nw">Ana nufar arewa maso yamma a kan %1$s</string>
+    <string name="distance_and_compass_north">%1$s, Arewa</string>
+    <string name="distance_and_compass_north_east">%1$s, Arewa Maso Gabas</string>
+    <string name="distance_and_compass_east">%1$s, Gabas</string>
+    <string name="distance_and_compass_south_east">%1$s, Kudu Maso Gabas</string>
+    <string name="distance_and_compass_south">%1$s, Kudu</string>
+    <string name="distance_and_compass_south_west">%1$s, Kudu Maso Yamma</string>
+    <string name="distance_and_compass_west">%1$s, Yamma</string>
+    <string name="distance_and_compass_north_west">%1$s, Arewa Maso Yamma</string>
     <string name="directions_cardinal_north">Arewa</string>
     <string name="directions_cardinal_north_east">Arewa Maso Gabas</string>
     <string name="directions_cardinal_east">Gabas</string>

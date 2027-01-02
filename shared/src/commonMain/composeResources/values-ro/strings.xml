@@ -212,6 +212,14 @@
     <string name="directions_along_heading_sw">Te îndrepți spre sud-vest pe {ro-def:%1$s}</string>
     <string name="directions_along_heading_w">Te îndrepți spre vest pe {ro-def:%1$s}</string>
     <string name="directions_along_heading_nw">Te îndrepți spre nord-vest pe {ro-def:%1$s}</string>
+    <string name="distance_and_compass_north">%1$s spre nord</string>
+    <string name="distance_and_compass_north_east">%1$s spre nord-est</string>
+    <string name="distance_and_compass_east">%1$s spre est</string>
+    <string name="distance_and_compass_south_east">%1$s spre sud-est</string>
+    <string name="distance_and_compass_south">%1$s spre sud</string>
+    <string name="distance_and_compass_south_west">%1$s spre sud-vest</string>
+    <string name="distance_and_compass_west">%1$s spre vest</string>
+    <string name="distance_and_compass_north_west">%1$s spre nord-vest</string>
     <string name="directions_cardinal_north">Nord</string>
     <string name="directions_cardinal_north_east">Nord-Est</string>
     <string name="directions_cardinal_east">Est</string>

@@ -25,6 +25,24 @@ fun getCompassLabel(degrees: Int): StringKey {
 }
 
 /**
+ * The string that says a distance and the compass point it's in, "15 metres, North", for
+ * [degrees]. One string for the pair, not the compass point joined on, so that a language can put
+ * the point in the case that follows a distance: a bare noun was heard as another word, "10
+ * metrů, Východ" as "exit" in Czech and "320 metriä, Lounas" as "lunch" in Finnish.
+ */
+fun getDistanceAndCompassLabel(degrees: Int): StringKey =
+    when (getCompassLabel(degrees)) {
+        StringKey.DirectionsCardinalNorthEast -> StringKey.DistanceAndCompassNorthEast
+        StringKey.DirectionsCardinalEast -> StringKey.DistanceAndCompassEast
+        StringKey.DirectionsCardinalSouthEast -> StringKey.DistanceAndCompassSouthEast
+        StringKey.DirectionsCardinalSouth -> StringKey.DistanceAndCompassSouth
+        StringKey.DirectionsCardinalSouthWest -> StringKey.DistanceAndCompassSouthWest
+        StringKey.DirectionsCardinalWest -> StringKey.DistanceAndCompassWest
+        StringKey.DirectionsCardinalNorthWest -> StringKey.DistanceAndCompassNorthWest
+        else -> StringKey.DistanceAndCompassNorth
+    }
+
+/**
  * The abbreviated cardinal for [degrees] ("NW"), as used where there isn't room for the word -
  * the beacon card on the home screen. Speech uses [getCompassLabel] instead, because a screen
  * reader saying "NW" is worse than one saying "north west".

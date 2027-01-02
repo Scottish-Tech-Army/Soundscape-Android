@@ -1301,6 +1301,14 @@ Palun anna edaspidigi kõigist probleemidest teada, olgu need kui tahes väikese
     <string name="directions_along_heading_sw">Liigud edela suunas {teel %1$s}</string>
     <string name="directions_along_heading_w">Liigud lääne suunas {teel %1$s}</string>
     <string name="directions_along_heading_nw">Liigud loode suunas {teel %1$s}</string>
+    <string name="distance_and_compass_north">%1$s põhja suunas</string>
+    <string name="distance_and_compass_north_east">%1$s kirde suunas</string>
+    <string name="distance_and_compass_east">%1$s ida suunas</string>
+    <string name="distance_and_compass_south_east">%1$s kagu suunas</string>
+    <string name="distance_and_compass_south">%1$s lõuna suunas</string>
+    <string name="distance_and_compass_south_west">%1$s edela suunas</string>
+    <string name="distance_and_compass_west">%1$s lääne suunas</string>
+    <string name="distance_and_compass_north_west">%1$s loode suunas</string>
     <string name="directions_cardinal_north">Põhi</string>
     <string name="directions_cardinal_north_east">Kirre</string>
     <string name="directions_cardinal_east">Ida</string>

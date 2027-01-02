@@ -179,6 +179,14 @@
     <string name="directions_along_heading_sw">Auf %1$s in Richtung Südwesten</string>
     <string name="directions_along_heading_w">Auf %1$s in Richtung Westen</string>
     <string name="directions_along_heading_nw">Auf %1$s in Richtung Nordwesten</string>
+    <string name="distance_and_compass_north">%1$s nördlich</string>
+    <string name="distance_and_compass_north_east">%1$s nordöstlich</string>
+    <string name="distance_and_compass_east">%1$s östlich</string>
+    <string name="distance_and_compass_south_east">%1$s südöstlich</string>
+    <string name="distance_and_compass_south">%1$s südlich</string>
+    <string name="distance_and_compass_south_west">%1$s südwestlich</string>
+    <string name="distance_and_compass_west">%1$s westlich</string>
+    <string name="distance_and_compass_north_west">%1$s nordwestlich</string>
     <plurals name="distance_format_meters">
         <item quantity="one">%1$s Meter</item>
         <item quantity="other">%1$s Meter</item>

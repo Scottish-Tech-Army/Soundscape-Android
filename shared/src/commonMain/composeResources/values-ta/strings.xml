@@ -262,6 +262,14 @@
     <string name="directions_along_heading_sw">%1$s வழியாக தென்மேற்கு நோக்கிச் செல்கிறீர்கள்</string>
     <string name="directions_along_heading_w">%1$s வழியாக மேற்கு நோக்கிச் செல்கிறீர்கள்</string>
     <string name="directions_along_heading_nw">%1$s வழியாக வடமேற்கு நோக்கிச் செல்கிறீர்கள்</string>
+    <string name="distance_and_compass_north">%1$s, வடக்கில்</string>
+    <string name="distance_and_compass_north_east">%1$s, வடகிழக்கில்</string>
+    <string name="distance_and_compass_east">%1$s, கிழக்கில்</string>
+    <string name="distance_and_compass_south_east">%1$s, தென்கிழக்கில்</string>
+    <string name="distance_and_compass_south">%1$s, தெற்கில்</string>
+    <string name="distance_and_compass_south_west">%1$s, தென்மேற்கில்</string>
+    <string name="distance_and_compass_west">%1$s, மேற்கில்</string>
+    <string name="distance_and_compass_north_west">%1$s, வடமேற்கில்</string>
     <string name="directions_cardinal_north">வடக்கு</string>
     <string name="directions_cardinal_north_east">வடகிழக்கு</string>
     <string name="directions_cardinal_east">கிழக்கு</string>

@@ -179,6 +179,14 @@
     <string name="directions_along_heading_sw">%1$s を南西へ進んでいます</string>
     <string name="directions_along_heading_w">%1$s を西へ進んでいます</string>
     <string name="directions_along_heading_nw">%1$s を北西へ進んでいます</string>
+    <string name="distance_and_compass_north">%1$s、北方向</string>
+    <string name="distance_and_compass_north_east">%1$s、北東方向</string>
+    <string name="distance_and_compass_east">%1$s、東方向</string>
+    <string name="distance_and_compass_south_east">%1$s、南東方向</string>
+    <string name="distance_and_compass_south">%1$s、南方向</string>
+    <string name="distance_and_compass_south_west">%1$s、南西方向</string>
+    <string name="distance_and_compass_west">%1$s、西方向</string>
+    <string name="distance_and_compass_north_west">%1$s、北西方向</string>
     <plurals name="distance_format_meters">
         <item quantity="other">%1$s メートル</item>
     </plurals>

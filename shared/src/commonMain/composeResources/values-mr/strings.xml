@@ -1296,6 +1296,14 @@
     <string name="directions_along_heading_sw">{mr:%1$s|वरून} नैऋत्येकडे जात आहात</string>
     <string name="directions_along_heading_w">{mr:%1$s|वरून} पश्चिमेकडे जात आहात</string>
     <string name="directions_along_heading_nw">{mr:%1$s|वरून} वायव्येकडे जात आहात</string>
+    <string name="distance_and_compass_north">%1$s, उत्तरेकडे</string>
+    <string name="distance_and_compass_north_east">%1$s, ईशान्येकडे</string>
+    <string name="distance_and_compass_east">%1$s, पूर्वेकडे</string>
+    <string name="distance_and_compass_south_east">%1$s, आग्नेयेकडे</string>
+    <string name="distance_and_compass_south">%1$s, दक्षिणेकडे</string>
+    <string name="distance_and_compass_south_west">%1$s, नैऋत्येकडे</string>
+    <string name="distance_and_compass_west">%1$s, पश्चिमेकडे</string>
+    <string name="distance_and_compass_north_west">%1$s, वायव्येकडे</string>
     <string name="directions_cardinal_north">उत्तर</string>
     <string name="directions_cardinal_north_east">ईशान्य</string>
     <string name="directions_cardinal_east">पूर्व</string>

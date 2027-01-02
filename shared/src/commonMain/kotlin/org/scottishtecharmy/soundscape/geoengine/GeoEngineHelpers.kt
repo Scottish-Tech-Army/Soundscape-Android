@@ -13,7 +13,7 @@ import org.scottishtecharmy.soundscape.geoengine.utils.forEachAlongWayFeatureAhe
 import org.scottishtecharmy.soundscape.geoengine.mvttranslation.Way
 import org.scottishtecharmy.soundscape.geoengine.utils.SuperCategoryId
 import org.scottishtecharmy.soundscape.geoengine.utils.calculateHeadingOffset
-import org.scottishtecharmy.soundscape.geoengine.utils.getCompassLabel
+import org.scottishtecharmy.soundscape.geoengine.utils.getDistanceAndCompassLabel
 import org.scottishtecharmy.soundscape.geoengine.utils.getCompassLabelAbbreviated
 import org.scottishtecharmy.soundscape.geoengine.utils.getCompassLabelFacingDirectionAlong
 import org.scottishtecharmy.soundscape.geoengine.utils.getRelativeClockHourLabel
@@ -246,10 +246,13 @@ fun formatDistanceAndDirection(
     if ((heading != null) && (roundedDistance > 0.0)) {
         if (userHeading == null) {
             if (localized != null) {
-                val key =
-                    if (abbreviatedDirection) getCompassLabelAbbreviated(heading.toInt())
-                    else getCompassLabel(heading.toInt())
-                headingText = listSeparator + localized.get(key)
+                if (abbreviatedDirection) {
+                    headingText =
+                        listSeparator + localized.get(getCompassLabelAbbreviated(heading.toInt()))
+                } else {
+                    // Spoken, so the language says the two together in its own grammar
+                    return localized.get(getDistanceAndCompassLabel(heading.toInt()), distanceText)
+                }
             }
         } else {
             // COMPASS gives left/right here: a caller that wants a compass point in that mode

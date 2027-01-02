@@ -188,6 +188,14 @@
     <string name="directions_along_heading_sw">به سمت جنوب غربی در امتداد %1$s</string>
     <string name="directions_along_heading_w">به سمت غرب در امتداد %1$s</string>
     <string name="directions_along_heading_nw">به سمت شمال غربی در امتداد %1$s</string>
+    <string name="distance_and_compass_north">%1$s به سمت شمال</string>
+    <string name="distance_and_compass_north_east">%1$s به سمت شمال شرقی</string>
+    <string name="distance_and_compass_east">%1$s به سمت شرق</string>
+    <string name="distance_and_compass_south_east">%1$s به سمت جنوب شرقی</string>
+    <string name="distance_and_compass_south">%1$s به سمت جنوب</string>
+    <string name="distance_and_compass_south_west">%1$s به سمت جنوب غربی</string>
+    <string name="distance_and_compass_west">%1$s به سمت غرب</string>
+    <string name="distance_and_compass_north_west">%1$s به سمت شمال غربی</string>
     <string name="directions_cardinal_north">شمال</string>
     <string name="directions_cardinal_north_east">شمال شرقی</string>
     <string name="directions_cardinal_east">شرق</string>

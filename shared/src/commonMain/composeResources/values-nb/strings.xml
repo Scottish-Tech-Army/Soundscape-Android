@@ -179,6 +179,14 @@
     <string name="directions_along_heading_sw">Går mot sørvest {nb:langs %1$s}</string>
     <string name="directions_along_heading_w">Går mot vest {nb:langs %1$s}</string>
     <string name="directions_along_heading_nw">Går mot nordvest {nb:langs %1$s}</string>
+    <string name="distance_and_compass_north">%1$s mot nord</string>
+    <string name="distance_and_compass_north_east">%1$s mot nordøst</string>
+    <string name="distance_and_compass_east">%1$s mot øst</string>
+    <string name="distance_and_compass_south_east">%1$s mot sørøst</string>
+    <string name="distance_and_compass_south">%1$s mot sør</string>
+    <string name="distance_and_compass_south_west">%1$s mot sørvest</string>
+    <string name="distance_and_compass_west">%1$s mot vest</string>
+    <string name="distance_and_compass_north_west">%1$s mot nordvest</string>
     <plurals name="distance_format_meters">
         <item quantity="one">%1$s meter</item>
         <item quantity="other">%1$s meter</item>

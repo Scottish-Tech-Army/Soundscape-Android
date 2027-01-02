@@ -262,6 +262,14 @@
     <string name="directions_along_heading_sw">Hoja proti jugozahodu po {sl-loc:%1$s}</string>
     <string name="directions_along_heading_w">Hoja proti zahodu po {sl-loc:%1$s}</string>
     <string name="directions_along_heading_nw">Hoja proti severozahodu po {sl-loc:%1$s}</string>
+    <string name="distance_and_compass_north">%1$s severno</string>
+    <string name="distance_and_compass_north_east">%1$s severovzhodno</string>
+    <string name="distance_and_compass_east">%1$s vzhodno</string>
+    <string name="distance_and_compass_south_east">%1$s jugovzhodno</string>
+    <string name="distance_and_compass_south">%1$s južno</string>
+    <string name="distance_and_compass_south_west">%1$s jugozahodno</string>
+    <string name="distance_and_compass_west">%1$s zahodno</string>
+    <string name="distance_and_compass_north_west">%1$s severozahodno</string>
     <string name="directions_cardinal_north">Sever</string>
     <string name="directions_cardinal_north_east">Severovzhod</string>
     <string name="directions_cardinal_east">Vzhod</string>

@@ -262,6 +262,14 @@
     <string name="directions_along_heading_sw">Caminant cap al sud-oest {ca:per %1$s}</string>
     <string name="directions_along_heading_w">Caminant cap a l'oest {ca:per %1$s}</string>
     <string name="directions_along_heading_nw">Caminant cap al nord-oest {ca:per %1$s}</string>
+    <string name="distance_and_compass_north">%1$s, al nord</string>
+    <string name="distance_and_compass_north_east">%1$s, al nord-est</string>
+    <string name="distance_and_compass_east">%1$s, a l'est</string>
+    <string name="distance_and_compass_south_east">%1$s, al sud-est</string>
+    <string name="distance_and_compass_south">%1$s, al sud</string>
+    <string name="distance_and_compass_south_west">%1$s, al sud-oest</string>
+    <string name="distance_and_compass_west">%1$s, a l'oest</string>
+    <string name="distance_and_compass_north_west">%1$s, al nord-oest</string>
     <string name="directions_cardinal_north">Nord</string>
     <string name="directions_cardinal_north_east">Nord-est</string>
     <string name="directions_cardinal_east">Est</string>

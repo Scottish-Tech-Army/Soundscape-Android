@@ -212,6 +212,14 @@
     <string name="directions_along_heading_sw">%1$s पर दक्षिण-पश्चिम दिशा में चलते हुए</string>
     <string name="directions_along_heading_w">%1$s पर पश्चिम दिशा में चलते हुए</string>
     <string name="directions_along_heading_nw">%1$s पर उत्तर-पश्चिम दिशा में चलते हुए</string>
+    <string name="distance_and_compass_north">%1$s, उत्तर की ओर</string>
+    <string name="distance_and_compass_north_east">%1$s, उत्तर-पूर्व की ओर</string>
+    <string name="distance_and_compass_east">%1$s, पूर्व की ओर</string>
+    <string name="distance_and_compass_south_east">%1$s, दक्षिण-पूर्व की ओर</string>
+    <string name="distance_and_compass_south">%1$s, दक्षिण की ओर</string>
+    <string name="distance_and_compass_south_west">%1$s, दक्षिण-पश्चिम की ओर</string>
+    <string name="distance_and_compass_west">%1$s, पश्चिम की ओर</string>
+    <string name="distance_and_compass_north_west">%1$s, उत्तर-पश्चिम की ओर</string>
     <string name="directions_cardinal_north">उत्तर</string>
     <string name="directions_cardinal_north_east">उत्तर-पूर्व</string>
     <string name="directions_cardinal_east">पूर्व</string>

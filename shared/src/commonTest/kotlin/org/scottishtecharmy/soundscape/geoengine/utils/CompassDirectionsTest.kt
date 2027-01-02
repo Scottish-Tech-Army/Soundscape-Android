@@ -166,4 +166,18 @@ class CompassDirectionsTest {
         // -90 normalizes to 270 -> Left
         assertEquals(StringKey.RelativeLeftRightDirectionLeft, getRelativeLeftRightLabel(-90))
     }
+
+    /** Each compass point has its own "distance, direction" string, in step with the bare ones. */
+    @Test
+    fun distanceAndCompassLabelFollowsTheCompassLabel() {
+        assertEquals(StringKey.DistanceAndCompassNorth, getDistanceAndCompassLabel(0))
+        assertEquals(StringKey.DistanceAndCompassNorth, getDistanceAndCompassLabel(350))
+        assertEquals(StringKey.DistanceAndCompassNorthEast, getDistanceAndCompassLabel(45))
+        assertEquals(StringKey.DistanceAndCompassEast, getDistanceAndCompassLabel(90))
+        assertEquals(StringKey.DistanceAndCompassSouthEast, getDistanceAndCompassLabel(135))
+        assertEquals(StringKey.DistanceAndCompassSouth, getDistanceAndCompassLabel(180))
+        assertEquals(StringKey.DistanceAndCompassSouthWest, getDistanceAndCompassLabel(225))
+        assertEquals(StringKey.DistanceAndCompassWest, getDistanceAndCompassLabel(270))
+        assertEquals(StringKey.DistanceAndCompassNorthWest, getDistanceAndCompassLabel(315))
+    }
 }

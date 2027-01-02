@@ -870,6 +870,14 @@ Vui lòng tiếp tục báo cáo bất kỳ vấn đề nào bạn gặp phải,
     <string name="directions_along_heading_sw">Đang đi về hướng Tây Nam trên %1$s</string>
     <string name="directions_along_heading_w">Đang đi về hướng Tây trên %1$s</string>
     <string name="directions_along_heading_nw">Đang đi về hướng Tây Bắc trên %1$s</string>
+    <string name="distance_and_compass_north">%1$s, hướng Bắc</string>
+    <string name="distance_and_compass_north_east">%1$s, hướng Đông Bắc</string>
+    <string name="distance_and_compass_east">%1$s, hướng Đông</string>
+    <string name="distance_and_compass_south_east">%1$s, hướng Đông Nam</string>
+    <string name="distance_and_compass_south">%1$s, hướng Nam</string>
+    <string name="distance_and_compass_south_west">%1$s, hướng Tây Nam</string>
+    <string name="distance_and_compass_west">%1$s, hướng Tây</string>
+    <string name="distance_and_compass_north_west">%1$s, hướng Tây Bắc</string>
     <string name="directions_cardinal_north">Bắc</string>
     <string name="directions_cardinal_north_east">Đông Bắc</string>
     <string name="directions_cardinal_east">Đông</string>

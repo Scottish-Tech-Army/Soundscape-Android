@@ -179,6 +179,14 @@
     <string name="directions_along_heading_sw">Indo para o sudoeste ao longo {pt:da %1$s}</string>
     <string name="directions_along_heading_w">Indo para o oeste ao longo {pt:da %1$s}</string>
     <string name="directions_along_heading_nw">Indo para o noroeste ao longo {pt:da %1$s}</string>
+    <string name="distance_and_compass_north">%1$s, a norte</string>
+    <string name="distance_and_compass_north_east">%1$s, a nordeste</string>
+    <string name="distance_and_compass_east">%1$s, a leste</string>
+    <string name="distance_and_compass_south_east">%1$s, a sudeste</string>
+    <string name="distance_and_compass_south">%1$s, a sul</string>
+    <string name="distance_and_compass_south_west">%1$s, a sudoeste</string>
+    <string name="distance_and_compass_west">%1$s, a oeste</string>
+    <string name="distance_and_compass_north_west">%1$s, a noroeste</string>
     <plurals name="distance_format_meters">
         <item quantity="one">%1$s metro</item>
         <item quantity="many">%1$s metros</item>

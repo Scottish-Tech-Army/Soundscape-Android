@@ -325,7 +325,7 @@ class FormatDistanceTest {
             formatDistanceAndDirection(390.0, 135.0, localized, abbreviatedDirection = true),
         )
         assertEquals(
-            "DistanceMeters[390](390), DirectionsCardinalSouthEast()",
+            "DistanceAndCompassSouthEast(DistanceMeters[390](390))",
             formatDistanceAndDirection(390.0, 135.0, localized, forAccessibility = true),
         )
     }

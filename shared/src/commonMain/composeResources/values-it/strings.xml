@@ -179,6 +179,14 @@
     <string name="directions_along_heading_sw">Sei diretto verso sud ovest {it:lungo %1$s}</string>
     <string name="directions_along_heading_w">Sei diretto verso ovest {it:lungo %1$s}</string>
     <string name="directions_along_heading_nw">Sei diretto verso nord ovest {it:lungo %1$s}</string>
+    <string name="distance_and_compass_north">%1$s a nord</string>
+    <string name="distance_and_compass_north_east">%1$s a nord-est</string>
+    <string name="distance_and_compass_east">%1$s a est</string>
+    <string name="distance_and_compass_south_east">%1$s a sud-est</string>
+    <string name="distance_and_compass_south">%1$s a sud</string>
+    <string name="distance_and_compass_south_west">%1$s a sud-ovest</string>
+    <string name="distance_and_compass_west">%1$s a ovest</string>
+    <string name="distance_and_compass_north_west">%1$s a nord-ovest</string>
     <plurals name="distance_format_meters">
         <item quantity="one">%1$s metro</item>
         <item quantity="many">%1$s metri</item>

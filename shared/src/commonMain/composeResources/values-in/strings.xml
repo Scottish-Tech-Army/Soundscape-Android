@@ -1084,6 +1084,14 @@ Silakan terus laporkan masalah apa pun, sekecil apa pun itu, melalui “Hubungi 
     <string name="directions_along_heading_sw">Berjalan ke barat daya di sepanjang %1$s</string>
     <string name="directions_along_heading_w">Berjalan ke barat di sepanjang %1$s</string>
     <string name="directions_along_heading_nw">Berjalan ke barat laut di sepanjang %1$s</string>
+    <string name="distance_and_compass_north">%1$s di sebelah utara</string>
+    <string name="distance_and_compass_north_east">%1$s di sebelah timur laut</string>
+    <string name="distance_and_compass_east">%1$s di sebelah timur</string>
+    <string name="distance_and_compass_south_east">%1$s di sebelah tenggara</string>
+    <string name="distance_and_compass_south">%1$s di sebelah selatan</string>
+    <string name="distance_and_compass_south_west">%1$s di sebelah barat daya</string>
+    <string name="distance_and_compass_west">%1$s di sebelah barat</string>
+    <string name="distance_and_compass_north_west">%1$s di sebelah barat laut</string>
     <string name="directions_cardinal_north">Utara</string>
     <string name="directions_cardinal_north_east">Timur Laut</string>
     <string name="directions_cardinal_east">Timur</string>

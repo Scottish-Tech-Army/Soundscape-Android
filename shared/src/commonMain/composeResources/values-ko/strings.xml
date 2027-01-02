@@ -262,6 +262,14 @@
     <string name="directions_along_heading_sw">%1$s에서 남서쪽으로 이동 중</string>
     <string name="directions_along_heading_w">%1$s에서 서쪽으로 이동 중</string>
     <string name="directions_along_heading_nw">%1$s에서 북서쪽으로 이동 중</string>
+    <string name="distance_and_compass_north">%1$s, 북쪽</string>
+    <string name="distance_and_compass_north_east">%1$s, 북동쪽</string>
+    <string name="distance_and_compass_east">%1$s, 동쪽</string>
+    <string name="distance_and_compass_south_east">%1$s, 남동쪽</string>
+    <string name="distance_and_compass_south">%1$s, 남쪽</string>
+    <string name="distance_and_compass_south_west">%1$s, 남서쪽</string>
+    <string name="distance_and_compass_west">%1$s, 서쪽</string>
+    <string name="distance_and_compass_north_west">%1$s, 북서쪽</string>
     <string name="directions_cardinal_north">북쪽</string>
     <string name="directions_cardinal_north_east">북동쪽</string>
     <string name="directions_cardinal_east">동쪽</string>
