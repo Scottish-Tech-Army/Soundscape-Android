@@ -1663,6 +1663,7 @@
     <string name="legacy_migration_failed">உங்கள் தரவை இறக்குமதி செய்ய முடியவில்லை. Soundscape இன் உங்கள் முந்தைய பதிப்பில் அது இன்னும் உள்ளது — அமைப்புகள், உதவி என்பதிலிருந்து ஆதரவைத் தொடர்பு கொள்ளவும்.</string>
     <string name="legacy_migration_continue">தொடரவும்</string>
     <string name="directions_approaching_name">{ta:%1$s-ஐ} நெருங்குகிறீர்கள்</string>
+    <string name="directions_approaching_transit_stop">நெருங்குகிறீர்கள்: %1$s</string>
     <string name="directions_generic_tram">டிராம் பாதை</string>
     <string name="ios_permission_location_when_in_use">ஆடியோ வழிசெலுத்தலை வழங்கவும் உங்கள் சுற்றுப்புறத்தை விவரிக்கவும் Soundscape க்கு உங்கள் இருப்பிடம் தேவை.</string>
     <string name="ios_permission_location_always">செயலி பின்னணியில் இருக்கும்போதும் ஆடியோ வழிசெலுத்தலை வழங்க Soundscape க்கு உங்கள் இருப்பிடம் தேவை.</string>

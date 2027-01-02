@@ -227,6 +227,7 @@
     <string name="directions_my_location">ਮੇਰਾ ਟਿਕਾਣਾ</string>
     <string name="directions_near_name">{pa:%1$s|ਦੇ ਨੇੜੇ}</string>
     <string name="directions_approaching_name">{pa:%1$s|ਨੇੜੇ} ਆ ਰਿਹਾ ਹੈ</string>
+    <string name="directions_approaching_transit_stop">ਨੇੜੇ ਆ ਰਿਹਾ ਹੈ: %1$s</string>
     <string name="directions_street_settlement">%1$s, %2$s</string>
     <string name="directions_transit_stop_near_settlement">%1$s, %2$s</string>
     <string name="directions_transit_stop_near_poi">%1$s, {pa:%2$s|ਦੇ ਨੇੜੇ}</string>

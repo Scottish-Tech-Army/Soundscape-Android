@@ -40,8 +40,27 @@ interface LocalizedStrings {
      */
     val listSeparator: String get() = ", "
 
+    /**
+     * What joins a place's name to where it is, "Hynds Travel; 15 metres, North". It was a full
+     * stop, but a name that ends in a number then reads as an ordinal in the many languages that
+     * write "1st" as "1.": Google's German voice said "Marker erster" for "Marker 1. 1,2 km". Its
+     * Hindi voice also read the number after the full stop in English. A semicolon gives the same
+     * pause in every voice that was tried, and a colon does too, but a comma runs into a decimal
+     * comma and a dash is read as a range, "1 bis 1,2".
+     *
+     * Greek is the exception: its question mark is written ";", so every name would be a
+     * question, "Postbox? 70 metres, south". It gets the colon.
+     */
+    val nameThenWhere: String get() = NAME_THEN_WHERE
+
     fun resolveFeatureClass(key: String): String?
 }
+
+/** [LocalizedStrings.nameThenWhere] for every language but Greek, and where there are no strings. */
+const val NAME_THEN_WHERE = "; "
+
+/** [LocalizedStrings.nameThenWhere] for Greek. */
+const val NAME_THEN_WHERE_GREEK = ": "
 
 /**
  * Turns the `list_separator` string, which holds only the comma because resource files don't keep
@@ -203,6 +222,7 @@ enum class StringKey {
     OsmEntranceWithDestination,
     DirectionsNearName,
     DirectionsApproachingName,
+    DirectionsApproachingTransitStop,
     DirectionsStreetSettlement,
     DirectionsNearRoadAndSettlement,
     DirectionsTransitStopNearSettlement,

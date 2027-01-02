@@ -1003,8 +1003,8 @@ Da fatan za a ci gaba da ba da rahoton duk wata matsala, ko da ƙarama ce, ta ha
     <string name="osm_clock">Agogo</string>
     <string name="directions_transit_stop_near_poi">%1$s kusa da %2$s</string>
     <string name="directions_transit_stop_street_locality">%1$s, %2$s</string>
-    <string name="directions_transit_stop_street_locality_bound">%1$s, %2$s %3$s</string>
-    <string name="directions_transit_stop_common_name_bound">%1$s %2$s</string>
+    <string name="directions_transit_stop_street_locality_bound">%1$s, %2$s, %3$s</string>
+    <string name="directions_transit_stop_common_name_bound">%1$s, %2$s</string>
     <string name="directions_transit_stop_with_landmark">%1$s kusa da %2$s</string>
     <string name="directions_name_goes_left">%1$s, ta juya hagu</string>
     <string name="directions_name_goes_right">%1$s, ta juya dama</string>
@@ -1663,6 +1663,7 @@ Da fatan za a ci gaba da ba da rahoton duk wata matsala, ko da ƙarama ce, ta ha
     <string name="legacy_migration_failed">Ba a iya shigo da bayananka ba. Tsohuwar sigar Soundscape taka tana nan da su — da fatan za ka tuntuɓi Tallafi daga Saitunan, Taimako.</string>
     <string name="legacy_migration_continue">Ci gaba</string>
     <string name="directions_approaching_name">Ana kusantar %1$s</string>
+    <string name="directions_approaching_transit_stop">Ana kusantar %1$s</string>
     <string name="directions_generic_tram">layin tram</string>
     <string name="ios_permission_location_when_in_use">Soundscape yana buƙatar wurin da kuke domin ya ba da jagorar sauti da kuma bayyana abin da ke kewaye da ku.</string>
     <string name="ios_permission_location_always">Soundscape yana buƙatar wurin da kuke domin ya ba da jagorar sauti ko da manhajar tana aiki a bayan fage.</string>

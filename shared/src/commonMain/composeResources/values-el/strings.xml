@@ -1564,8 +1564,8 @@
     <string name="directions_transit_stop_near_settlement">%1$s, %2$s</string>
     <string name="directions_transit_stop_near_poi">%1$s κοντά σε %2$s</string>
     <string name="directions_transit_stop_street_locality">%1$s, %2$s</string>
-    <string name="directions_transit_stop_street_locality_bound">%1$s, %2$s %3$s</string>
-    <string name="directions_transit_stop_common_name_bound">%1$s %2$s</string>
+    <string name="directions_transit_stop_street_locality_bound">%1$s, %2$s, %3$s</string>
+    <string name="directions_transit_stop_common_name_bound">%1$s, %2$s</string>
     <string name="directions_transit_stop_with_landmark">%1$s κοντά σε %2$s</string>
     <string name="directions_junction_with_ref">κόμβο %1$s</string>
     <string name="directions_junction_with_ref_and_name">κόμβο %1$s, %2$s</string>
@@ -1663,6 +1663,7 @@
     <string name="legacy_migration_failed">Δεν ήταν δυνατή η εισαγωγή των δεδομένων σας. Η προηγούμενη έκδοση του Soundscape τα διατηρεί ακόμη — επικοινωνήστε με την υποστήριξη από τις Ρυθμίσεις, Βοήθεια.</string>
     <string name="legacy_migration_continue">Συνέχεια</string>
     <string name="directions_approaching_name">Πλησιάζετε %1$s</string>
+    <string name="directions_approaching_transit_stop">Πλησιάζετε: %1$s</string>
     <string name="directions_generic_tram">γραμμή του τραμ</string>
     <string name="ios_permission_location_when_in_use">Το Soundscape χρειάζεται την τοποθεσία σας για να παρέχει ηχητική πλοήγηση και να περιγράφει το περιβάλλον σας.</string>
     <string name="ios_permission_location_always">Το Soundscape χρειάζεται την τοποθεσία σας για να παρέχει ηχητική πλοήγηση ακόμη και όταν η εφαρμογή βρίσκεται στο παρασκήνιο.</string>

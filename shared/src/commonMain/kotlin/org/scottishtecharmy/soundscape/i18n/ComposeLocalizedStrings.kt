@@ -167,6 +167,7 @@ import org.scottishtecharmy.soundscape.resources.directions_on_road_and_settleme
 import org.scottishtecharmy.soundscape.resources.directions_on_road_and_settlement_since
 import org.scottishtecharmy.soundscape.resources.directions_on_road_at_junction
 import org.scottishtecharmy.soundscape.resources.directions_approaching_name
+import org.scottishtecharmy.soundscape.resources.directions_approaching_transit_stop
 import org.scottishtecharmy.soundscape.resources.directions_at_junction_inline
 import org.scottishtecharmy.soundscape.resources.directions_road_then_inline
 import org.scottishtecharmy.soundscape.resources.directions_towards_settlement
@@ -282,6 +283,11 @@ class ComposeLocalizedStrings : LocalizedStrings {
 
     override val listSeparator: String
         get() = listSeparatorFromMark(get(StringKey.ListSeparator))
+
+    override val nameThenWhere: String
+        get() =
+            if ((getAppLocale() ?: getSystemLocale()).language == "el") NAME_THEN_WHERE_GREEK
+            else NAME_THEN_WHERE
 
     override fun resolveFeatureClass(key: String): String? =
         ResourceMapper.getStringResource(key)?.let {
@@ -411,6 +417,7 @@ class ComposeLocalizedStrings : LocalizedStrings {
         StringKey.OsmEntranceWithDestination -> Res.string.osm_entrance_with_destination
         StringKey.DirectionsNearName -> Res.string.directions_near_name
         StringKey.DirectionsApproachingName -> Res.string.directions_approaching_name
+        StringKey.DirectionsApproachingTransitStop -> Res.string.directions_approaching_transit_stop
         StringKey.DirectionsStreetSettlement -> Res.string.directions_street_settlement
         StringKey.DirectionsNearRoadAndSettlement -> Res.string.directions_near_road_and_settlement
         StringKey.DirectionsTransitStopNearSettlement -> Res.string.directions_transit_stop_near_settlement

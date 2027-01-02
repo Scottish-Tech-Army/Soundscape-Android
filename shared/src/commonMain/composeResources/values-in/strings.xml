@@ -1003,8 +1003,8 @@ Silakan terus laporkan masalah apa pun, sekecil apa pun itu, melalui “Hubungi 
     <string name="directions_transit_stop_near_settlement">%1$s, %2$s</string>
     <string name="directions_transit_stop_near_poi">%1$s dekat %2$s</string>
     <string name="directions_transit_stop_street_locality">%1$s, %2$s</string>
-    <string name="directions_transit_stop_street_locality_bound">%1$s, %2$s %3$s</string>
-    <string name="directions_transit_stop_common_name_bound">%1$s %2$s</string>
+    <string name="directions_transit_stop_street_locality_bound">%1$s, %2$s, %3$s</string>
+    <string name="directions_transit_stop_common_name_bound">%1$s, %2$s</string>
     <string name="directions_transit_stop_with_landmark">%1$s dekat %2$s</string>
     <string name="directions_name_goes_left">%1$s, mengarah ke kiri</string>
     <string name="directions_name_goes_right">%1$s, mengarah ke kanan</string>
@@ -1647,6 +1647,7 @@ Silakan terus laporkan masalah apa pun, sekecil apa pun itu, melalui “Hubungi 
     <string name="legacy_migration_failed">Data Anda tidak dapat diimpor. Soundscape versi sebelumnya masih menyimpannya — silakan hubungi dukungan dari Pengaturan, Bantuan.</string>
     <string name="legacy_migration_continue">Lanjutkan</string>
     <string name="directions_approaching_name">Mendekati %1$s</string>
+    <string name="directions_approaching_transit_stop">Mendekati %1$s</string>
     <string name="directions_generic_tram">jalur trem</string>
     <string name="ios_permission_location_when_in_use">Soundscape memerlukan lokasi Anda untuk menyediakan navigasi audio dan menjelaskan lingkungan sekitar Anda.</string>
     <string name="ios_permission_location_always">Soundscape memerlukan lokasi Anda untuk menyediakan navigasi audio bahkan saat aplikasi berjalan di latar belakang.</string>

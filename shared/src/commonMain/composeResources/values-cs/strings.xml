@@ -918,8 +918,8 @@
     <string name="directions_transit_stop_near_settlement">%1$s, %2$s</string>
     <string name="directions_transit_stop_near_poi">%1$s poblíž %2$s</string>
     <string name="directions_transit_stop_street_locality">%1$s, %2$s</string>
-    <string name="directions_transit_stop_street_locality_bound">%1$s, %2$s %3$s</string>
-    <string name="directions_transit_stop_common_name_bound">%1$s %2$s</string>
+    <string name="directions_transit_stop_street_locality_bound">%1$s, %2$s, %3$s</string>
+    <string name="directions_transit_stop_common_name_bound">%1$s, %2$s</string>
     <string name="directions_transit_stop_with_landmark">%1$s u %2$s</string>
     <string name="directions_name_goes_left">%1$s, vede doleva</string>
     <string name="directions_name_goes_right">%1$s, vede doprava</string>
@@ -1695,6 +1695,7 @@ Nahlašujte nám prosím i nadále jakékoli problémy, ať jsou sebemenší, pr
     <string name="legacy_migration_failed">Vaše data se nepodařilo importovat. Předchozí verze Soundscape je stále má — kontaktujte prosím podporu v Nastavení, Nápověda.</string>
     <string name="legacy_migration_continue">Pokračovat</string>
     <string name="directions_approaching_name">Blížíte se k %1$s</string>
+    <string name="directions_approaching_transit_stop">Blížíte se: %1$s</string>
     <string name="directions_generic_tram">tramvajové trati</string>
     <string name="ios_permission_location_when_in_use">Soundscape potřebuje vaši polohu, aby mohl poskytovat zvukovou navigaci a popisovat vaše okolí.</string>
     <string name="ios_permission_location_always">Soundscape potřebuje vaši polohu, aby mohl poskytovat zvukovou navigaci, i když je aplikace na pozadí.</string>

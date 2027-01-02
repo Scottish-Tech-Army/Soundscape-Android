@@ -1695,6 +1695,7 @@
     <string name="legacy_migration_failed">Не вдалося імпортувати ваші дані. Попередня версія Soundscape усе ще зберігає їх — будь ласка, зверніться до служби підтримки через Налаштування, Довідка.</string>
     <string name="legacy_migration_continue">Продовжити</string>
     <string name="directions_approaching_name">Наближення до %1$s</string>
+    <string name="directions_approaching_transit_stop">Наближення: %1$s</string>
     <string name="directions_generic_tram">трамвайній лінії</string>
     <string name="ios_permission_location_when_in_use">Soundscape потрібне ваше місцезнаходження, щоб надавати аудіонавігацію та описувати ваше оточення.</string>
     <string name="ios_permission_location_always">Soundscape потрібне ваше місцезнаходження, щоб надавати аудіонавігацію навіть тоді, коли програма працює у фоновому режимі.</string>

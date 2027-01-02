@@ -573,8 +573,8 @@
     <string name="directions_transit_stop_near_settlement">%1$s, %2$s</string>
     <string name="directions_transit_stop_near_poi">%1$s близу %2$s</string>
     <string name="directions_transit_stop_street_locality">%1$s, %2$s</string>
-    <string name="directions_transit_stop_street_locality_bound">%1$s, %2$s %3$s</string>
-    <string name="directions_transit_stop_common_name_bound">%1$s %2$s</string>
+    <string name="directions_transit_stop_street_locality_bound">%1$s, %2$s, %3$s</string>
+    <string name="directions_transit_stop_common_name_bound">%1$s, %2$s</string>
     <string name="directions_transit_stop_with_landmark">%1$s близу %2$s</string>
     <string name="directions_name_goes_left">%1$s, иде лево</string>
     <string name="directions_name_goes_right">%1$s, иде десно</string>
@@ -1679,6 +1679,7 @@
     <string name="legacy_migration_failed">Ваши подаци нису могли бити увезени. Претходна верзија Soundscape-а их и даље има — контактирајте подршку преко ставки Подешавања, Помоћ.</string>
     <string name="legacy_migration_continue">Настави</string>
     <string name="directions_approaching_name">Приближавате се {sr-loc:%1$s}</string>
+    <string name="directions_approaching_transit_stop">Приближавате се: %1$s</string>
     <string name="directions_generic_tram">трамвајска пруга</string>
     <string name="ios_permission_location_when_in_use">Soundscape-у је потребна ваша локација да би пружао звучну навигацију и описивао вашу околину.</string>
     <string name="ios_permission_location_always">Soundscape-у је потребна ваша локација да би пружао звучну навигацију и када је апликација у позадини.</string>

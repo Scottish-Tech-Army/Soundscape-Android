@@ -1664,6 +1664,7 @@
     <string name="legacy_migration_failed">وارد کردن داده‌های شما ممکن نشد. نسخه‌ی پیشین ساند‌اسکیپ هنوز آن‌ها را دارد — لطفاً از تنظیمات، راهنما با پشتیبانی تماس بگیرید.</string>
     <string name="legacy_migration_continue">ادامه</string>
     <string name="directions_approaching_name">به %1$s نزدیک می‌شوید</string>
+    <string name="directions_approaching_transit_stop">در حال نزدیک شدن به %1$s</string>
     <string name="directions_generic_tram">خط تراموا</string>
     <string name="ios_permission_location_when_in_use">ساند‌اسکیپ برای ارائه‌ی ناوبری صوتی و توصیف محیط پیرامون شما به موقعیت مکانی شما نیاز دارد.</string>
     <string name="ios_permission_location_always">ساند‌اسکیپ برای ارائه‌ی ناوبری صوتی حتی زمانی که اپلیکیشن در پس‌زمینه است، به موقعیت مکانی شما نیاز دارد.</string>

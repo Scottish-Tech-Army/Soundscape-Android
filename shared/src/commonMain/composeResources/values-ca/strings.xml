@@ -181,8 +181,8 @@
     <string name="directions_transit_stop_near_settlement">%1$s, %2$s</string>
     <string name="directions_transit_stop_near_poi">%1$s prop {ca:de %2$s}</string>
     <string name="directions_transit_stop_street_locality">%1$s, %2$s</string>
-    <string name="directions_transit_stop_street_locality_bound">%1$s, %2$s %3$s</string>
-    <string name="directions_transit_stop_common_name_bound">%1$s %2$s</string>
+    <string name="directions_transit_stop_street_locality_bound">%1$s, %2$s, %3$s</string>
+    <string name="directions_transit_stop_common_name_bound">%1$s, %2$s</string>
     <string name="directions_transit_stop_with_landmark">%1$s prop {ca:de %2$s}</string>
     <string name="directions_name_goes_left">%1$s, va cap a l'esquerra</string>
     <string name="directions_name_goes_right">%1$s, va cap a la dreta</string>
@@ -1679,6 +1679,7 @@ Continua informant-nos de qualsevol problema, per petit que sigui, mitjançant �
     <string name="legacy_migration_failed">No s'han pogut importar les teves dades. La teva versió anterior de Soundscape encara les té — contacta amb el suport des de Configuració, Ajuda.</string>
     <string name="legacy_migration_continue">Continua</string>
     <string name="directions_approaching_name">T'acostes {ca:a %1$s}</string>
+    <string name="directions_approaching_transit_stop">T'acostes a: %1$s</string>
     <string name="directions_generic_tram">la via del tramvia</string>
     <string name="ios_permission_location_when_in_use">Soundscape necessita la teva ubicació per proporcionar navegació per àudio i descriure el teu entorn.</string>
     <string name="ios_permission_location_always">Soundscape necessita la teva ubicació per proporcionar navegació per àudio fins i tot quan l'aplicació està en segon pla.</string>

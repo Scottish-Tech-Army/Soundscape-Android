@@ -1663,6 +1663,7 @@ Palun anna edaspidigi kõigist probleemidest teada, olgu need kui tahes väikese
     <string name="legacy_migration_failed">Sinu andmeid ei õnnestunud importida. Soundscape'i eelmine versioon hoiab neid endiselt alles — palun võta ühendust toega menüüs Seadistused, Abi.</string>
     <string name="legacy_migration_continue">Jätka</string>
     <string name="directions_approaching_name">Lähenemas: %1$s</string>
+    <string name="directions_approaching_transit_stop">Lähenemas: %1$s</string>
     <string name="directions_generic_tram">trammitee</string>
     <string name="ios_permission_location_when_in_use">Soundscape vajab teie asukohta, et pakkuda helinavigatsiooni ja kirjeldada teie ümbrust.</string>
     <string name="ios_permission_location_always">Soundscape vajab teie asukohta, et pakkuda helinavigatsiooni ka siis, kui rakendus töötab taustal.</string>

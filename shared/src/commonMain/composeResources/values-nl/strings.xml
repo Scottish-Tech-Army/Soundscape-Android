@@ -1564,8 +1564,8 @@ Meld eventuele problemen, hoe klein ook, via “Contact opnemen met ondersteunin
     <string name="directions_transit_stop_near_settlement">%1$s, %2$s</string>
     <string name="directions_transit_stop_near_poi">%1$s bij %2$s</string>
     <string name="directions_transit_stop_street_locality">%1$s, %2$s</string>
-    <string name="directions_transit_stop_street_locality_bound">%1$s, %2$s %3$s</string>
-    <string name="directions_transit_stop_common_name_bound">%1$s %2$s</string>
+    <string name="directions_transit_stop_street_locality_bound">%1$s, %2$s, %3$s</string>
+    <string name="directions_transit_stop_common_name_bound">%1$s, %2$s</string>
     <string name="directions_transit_stop_with_landmark">%1$s bij %2$s</string>
     <string name="directions_junction_with_ref">Afslag %1$s</string>
     <string name="directions_junction_with_ref_and_name">Afslag %1$s, %2$s</string>
@@ -1663,6 +1663,7 @@ Meld eventuele problemen, hoe klein ook, via “Contact opnemen met ondersteunin
     <string name="legacy_migration_failed">Uw gegevens konden niet worden geïmporteerd. Uw vorige versie van Soundscape heeft ze nog — neem contact op met ondersteuning via Instellingen, Help.</string>
     <string name="legacy_migration_continue">Doorgaan</string>
     <string name="directions_approaching_name">U nadert %1$s</string>
+    <string name="directions_approaching_transit_stop">U nadert: %1$s</string>
     <string name="directions_generic_tram">de tramlijn</string>
     <string name="ios_permission_location_when_in_use">Soundscape heeft uw locatie nodig om audionavigatie te bieden en uw omgeving te beschrijven.</string>
     <string name="ios_permission_location_always">Soundscape heeft uw locatie nodig om audionavigatie te bieden, zelfs wanneer de app op de achtergrond draait.</string>

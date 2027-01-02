@@ -1663,6 +1663,7 @@
     <string name="legacy_migration_failed">आपका डेटा आयात नहीं किया जा सका। Soundscape के आपके पिछले संस्करण में यह अब भी मौजूद है — कृपया सेटिंग्स, सहायता में जाकर सहायता से संपर्क करें।</string>
     <string name="legacy_migration_continue">जारी रखें</string>
     <string name="directions_approaching_name">%1$s के पास पहुँच रहे हैं</string>
+    <string name="directions_approaching_transit_stop">पास पहुँच रहे हैं: %1$s</string>
     <string name="directions_generic_tram">ट्राम लाइन</string>
     <string name="ios_permission_location_when_in_use">Soundscape को ऑडियो नेविगेशन प्रदान करने और आपके परिवेश का वर्णन करने के लिए आपके स्थान की आवश्यकता है।</string>
     <string name="ios_permission_location_always">Soundscape को ऐप के बैकग्राउंड में होने पर भी ऑडियो नेविगेशन प्रदान करने के लिए आपके स्थान की आवश्यकता है।</string>

@@ -321,7 +321,12 @@ class OfflineGeocoder(
                     text = localizedStrings?.get(
                         StringKey.StreetDescriptionRelativeNear, nearbyName, closest.name
                     ) ?: "On $nearbyName near ${closest.name}"
-                } else if (result.ahead.name.isNotEmpty() && result.behind.name.isNotEmpty()) {
+                } else if (
+                    result.ahead.name.isNotEmpty() && result.behind.name.isNotEmpty() &&
+                    // Two ends with one description place nothing: "between path to Asda and
+                    // path to Asda". The forms below say how far one of them is instead.
+                    !result.ahead.name.equals(result.behind.name, ignoreCase = true)
+                ) {
                     text = localizedStrings?.get(
                         StringKey.StreetDescriptionBetween,
                         nearbyName,
