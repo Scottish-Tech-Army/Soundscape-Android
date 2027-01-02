@@ -110,7 +110,8 @@ Numbered as on the questionnaire.
 7. **Sleep/Snooze (FRCA-T1):** keep Microsoft's «Mettre en veille» / «Sortir de veille quand je m’éloigne», or take French's «Mettre en pause» / «Reprendre au déplacement»? The French reviewer found «Reprendre quand je pars» too long; the Microsoft label is longer still.
 8. Gender-free wording (C15/C28), carried over from French 2026-12-05: «Réinitialiser les réglages?», «Quand vous souhaitez arrêter la balise sonore…», «la direction à laquelle vous faites face». Natural? (French round-5 Q3 asks the same.)
 9. `osm_pharmacy` and `osm_drugstore` are both «Pharmacie» (left: likely right for Quebec, but indistinguishable by ear); `osm_chemist` is now «Parapharmacie» from French. Right for Quebec?
-10. Anything else.
+10. `osm_bus_stop` «Arrêt de bus»: Quebec usage is «arrêt d’autobus». Change? (heard on the test farm 2027-01-02)
+11. Anything else.
 
 ## Provenance
 

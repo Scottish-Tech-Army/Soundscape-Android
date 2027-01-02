@@ -229,7 +229,21 @@ France.
 **La question :** ces trois mots conviennent-ils au Québec? Faudrait-il un
 autre mot pour *drugstore*?
 
-### Q10 — Autre chose? *(Anything else)*
+### Q10 — « Arrêt de bus » *(Bus Stop)*
+
+**Quand on l'entend :** quand vous passez près d'un arrêt, ou dans la liste des
+lieux à proximité. Par exemple : « Arrêt de bus : Walnut Road ».
+
+**En anglais :** « Bus Stop ».
+
+**Ce que dit l'application :** « Arrêt de bus ».
+
+**Ce qui nous fait hésiter :** au Québec, on dit plutôt « arrêt d'autobus ».
+« Arrêt de bus » vient de la traduction faite pour la France.
+
+**La question :** faut-il dire « Arrêt d'autobus »?
+
+### Q11 — Autre chose? *(Anything else)*
 
 Si une phrase sonne comme une traduction de l'anglais, est trop longue ou peu
 claire, dites-le-nous.

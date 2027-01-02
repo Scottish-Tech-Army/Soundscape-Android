@@ -220,3 +220,5 @@ Held for a speaker, because the wording is Yurt Page's: `directions_traveling_*`
 **2026-12-29 — endings and articles on ways and places without a name, in code (C18), no speaker involved.** The app's own words take the form that the sentence needs; map names stay as they are. «На дорожке между…», «к детской площадке», «через ступеньки», «рядом со школой» («с» becomes «со» where it must). This also settles «трамвай» and «поезд»: «На трамвае», «вдоль трамвая». `directions_at_poi` «Вы здесь: …» keeps the nominative. An AI choice, `unconfirmed`.
 
 **2027-01-02 — one-off faults heard on the test farm's phones, no speaker involved.** «%2$s от вас» → «до него %2$s» in the two beacon-set callouts: «от вас» needs «в 65 километрах», a case the filled-in distance can't take. AI, `unconfirmed`.
+
+**2027-01-02 — "via steps" is now a whole string (C37).** The question sheet's Q10 quotes the new wording and asks whether the noun should be declined; the open question above it still describes the old, filled-in form.

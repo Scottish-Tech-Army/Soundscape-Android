@@ -228,3 +228,5 @@ Not changed: the comma in «Herää kun poistut» (see 2026-12-07).
 - `osm_pier`: «Laituri» → «Venelaituri». Heard as: a railway platform.
 
 **2026-12-31 — `check-translations.py` findings fixed, no speaker involved.** AI choices, `unconfirmed`. `osm_water_works` «Vesilaitos» → «Vedenpuhdistamo»; `osm_water_utility` keeps «Vesilaitos».
+
+**2027-01-02 — "via steps" is now a whole string (C37).** The question sheet's Q7 quotes the new wording and asks whether the noun should be declined; the open question above it still describes the old, filled-in form.

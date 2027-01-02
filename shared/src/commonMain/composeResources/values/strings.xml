@@ -850,6 +850,10 @@
     <string name="ui_back_button_title">Back</string>
     <!-- Title of the screen that lists all of the details for a route -->
     <string name="behavior_experiences_route_nav_title">Route Details</string>
+    <!-- Spoken in place of "Beacon set on %1$s, …" when the waypoint has no name of its own and %1$s is a description of where it is, which already starts with its own preposition: "Beacon set. On Dundas Street near Buchanan Galleries, 380 metres away, 1 of 4". Do not put a preposition before %1$s. %2$s is the distance, %3$s the waypoint's number and %4$s the number of waypoints. -->
+    <string name="beacon_set_described_place">Beacon set. %1$s, %2$s away, %3$s of %4$s</string>
+    <!-- As the one before, for a beacon that is not part of a route: "Beacon set. On Dundas Street near Buchanan Galleries, 380 metres away". Do not put a preposition before %1$s. -->
+    <string name="beacon_set_described_place_short_route">Beacon set. %1$s, %2$s away</string>
     <!-- Callout indicating the current waypoint has changed, %1$s is the waypoint name, %2$s is the distance to waypoint, %3$s is the waypoint index, %4$s is the total number of waypoints. "Beacon set on control 1. 450 feet away. 1 of 4." -->
     <string name="behavior_scavenger_hunt_callout_next_flag">Beacon set on %1$s, %2$s away, %3$s of %4$s</string>
     <!-- Callout indicating the current waypoint has changed, %1$s is the waypoint name, %2$s is the distance to waypoint -->
@@ -1381,6 +1385,22 @@
     <string name="confect_name_to_no_access_gate_via">%1$s to no-access gate via %2$s</string>
     <!-- Describes a very short unnamed way that is little more than the approach to a no-access gate (one the public isn't allowed through, though it may not be locked), so it is called just that -->
     <string name="confect_name_no_access_gate">No-access gate</string>
+    <!-- The fifteen strings from here are the five "via" descriptions above (confect_name_via, confect_name_to_via and the three to a dead end or a gate), written out in full for each thing a way can pass: steps, a tunnel or a bridge. Write the whole phrase as a speaker would say it. The word for "via" need not be the same for all three: up the steps, through the tunnel and across the bridge are all fine, and the noun takes whatever case or article that word needs. Keep the order, the wording and any grammar markers of the matching string above for everything else. -->
+    <string name="confect_name_via_steps">%1$s via steps</string>
+    <string name="confect_name_via_tunnel">%1$s via a tunnel</string>
+    <string name="confect_name_via_bridge">%1$s via a bridge</string>
+    <string name="confect_name_to_via_steps">%1$s to %2$s via steps</string>
+    <string name="confect_name_to_via_tunnel">%1$s to %2$s via a tunnel</string>
+    <string name="confect_name_to_via_bridge">%1$s to %2$s via a bridge</string>
+    <string name="confect_name_to_dead_end_via_steps">%1$s to dead end via steps</string>
+    <string name="confect_name_to_dead_end_via_tunnel">%1$s to dead end via a tunnel</string>
+    <string name="confect_name_to_dead_end_via_bridge">%1$s to dead end via a bridge</string>
+    <string name="confect_name_to_locked_gate_via_steps">%1$s to locked gate via steps</string>
+    <string name="confect_name_to_locked_gate_via_tunnel">%1$s to locked gate via a tunnel</string>
+    <string name="confect_name_to_locked_gate_via_bridge">%1$s to locked gate via a bridge</string>
+    <string name="confect_name_to_no_access_gate_via_steps">%1$s to no-access gate via steps</string>
+    <string name="confect_name_to_no_access_gate_via_tunnel">%1$s to no-access gate via a tunnel</string>
+    <string name="confect_name_to_no_access_gate_via_bridge">%1$s to no-access gate via a bridge</string>
     <!-- Offscreen maps screen title - offline maps are map files which can be downloaded by the app so that the app can work without Internet -->
     <string name="offline_maps_title">Offline maps</string>
     <!-- Offscreen maps details title - this screen describes a single offline map extract that can be downloaded. -->

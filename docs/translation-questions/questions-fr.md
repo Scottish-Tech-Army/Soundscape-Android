@@ -102,19 +102,19 @@ pour le bouton principal. Ces trois textes, nous les avons adaptés nous-mêmes.
 **La question :** sonnent-ils naturellement, en particulier « sur ce
 marqueur » et « placez-y » ?
 
-## Q2 — « Chemin sans issue via Marches » *(Dead end, with what the way passes)*
+## Q2 — « Chemin sans issue par des marches » *(Dead end, with what the way passes)*
 
 **Quand on l'entend :** en marchant, pour un chemin sans nom qui ne mène nulle part
 et passe par des marches, un pont ou un tunnel.
 
-**En anglais :** « Path to dead end via Steps ».
+**En anglais :** « Path to dead end via steps ».
 
-**Ce que ça donne aujourd'hui :** « Chemin sans issue via Marches » (ou « via
-Pont », « via Tunnel »).
+**Ce que ça donne aujourd'hui :** « Chemin sans issue par des marches » (ou
+« par un pont », « par un tunnel »). Jusqu'au 2 janvier 2027 : « via Marches ».
 
 **Ce qui nous fait hésiter :** la forme courte « Chemin sans issue » est la
-vôtre. Pour la forme longue, nous avons simplement ajouté « via … » à la fin,
-et le mot ajouté garde sa majuscule.
+vôtre. Pour la forme longue, nous avons ajouté « par des marches » à la fin,
+sans l'avis d'un francophone.
 
 **La question :** est-ce compréhensible ainsi ? Faudrait-il plutôt « Chemin sans
 issue, par des marches », ou une autre tournure ?

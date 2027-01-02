@@ -235,6 +235,11 @@ Buchanan Bus Station». The phones had said «tuż za Stacja kolejowa – Barnhi
 space between them, a one-word label is left alone, because it can't be told from a name («Park Tivoli»).
 So keep the label of a `_named` template identical to the word in the language's table.
 
+**Articles on a label (2027-01-02).** Italian recognises its own words as a label too («alla stazione
+ferroviaria Maryhill», «dopo la fermata dell'autobus Walnut Road»), and French and Catalan know «Arrêt» and
+«Terminal» («à l’Arrêt de bus : Walnut Road», «a la Terminal de ferri»). Spanish and Portuguese already did.
+A map name still gets no article, because its gender is a guess.
+
 **Turkish and English street words (2027-01-02).** Drive, Place, Avenue, Lane, Square, Terrace, Close, Gate
 and Grove take their suffix by how they are said: «Drive'a», «Place'e», «Avenue'ya». By spelling they gave
 «Drive'ye».
@@ -837,3 +842,27 @@ The abbreviated «km» on screen still goes through the plural, because it doesn
 **How to apply:** `%1$s` there is never a whole number. When a language's `distance_format_km_a11y`
 or `distance_format_miles` changes, check its `_fraction` string too.
 
+## C36 — A place named by where it is can’t follow "Beacon set on" (code, 2027-01-02)
+
+The offline geocoder names a place that has no name by where it is («On Dundas Street near Buchanan
+Galleries»), and that becomes the name of a marker saved there. The phones said «Beacon set on On Petershill
+Road…», «Sinalizador definido em Na Dundas Street…». For such a name the app now says
+`beacon_set_described_place` («Beacon set. %1$s, %2$s away, %3$s of %4$s») or its `_short_route` form:
+**no preposition before %1$s**. The name is recognised by matching it against the six
+`street_description_*` templates of the current language (`isDescribedPlace`, checked in every language by
+`DescribedPlaceTest`), so keep at least one fixed word of two letters or more outside the grammar markers in
+each of those templates. Estonian and Hungarian `street_description_until` have none, and are said the old way.
+
+## C37 — "Via steps", "via a tunnel" and "via a bridge" are whole strings (code, 2027-01-02)
+
+The five `confect_name_*via` templates took the thing a way passes as a placeholder, so the connector was
+one word for all three and the noun stayed in its dictionary form: «cestou Schody», «успут Степенице»,
+«via Treppe». Each now has three whole strings (`confect_name_via_steps`, `…_tunnel`, `…_bridge`, and the same
+for `to_via`, `to_dead_end_via`, `to_locked_gate_via`, `to_no_access_gate_via`). Write the phrase a speaker
+would say: the connector may differ (cs «po schodech», «tunelem», «přes most»; de «über eine Treppe», «durch
+einen Tunnel», «über eine Brücke»; sr «преко степеница», «кроз тунел», «преко моста»), and the noun takes its
+case or article. Everything else must match the generic template, which is still used for any other kind.
+A new first word after the way type must be one of the language's connectors in the grammar code
+(`GrammarMarkerStringsTest` fails otherwise; Spanish «por» was added). First written by machine from each
+language's generic template, with the connector changed in cs, de, es, fa, fr, fr_CA, hr, nl, sl, sr and the
+form tidied in en_GB, ha, ja, ko, th, tr. AI, `unconfirmed`.

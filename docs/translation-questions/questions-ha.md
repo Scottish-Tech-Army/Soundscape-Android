@@ -201,7 +201,23 @@ Gabana", "Alamomin Kusa"; koyarwa tana cewa "Gaba da Ni", "Alamomi Kusa da Ni".
 **Tambaya:** yaya za a faɗi wannan a Hausa: sauti mai siririn murya, kamar ƙaramar ƙararrawa?
 *How would you say it: a thin, high sound, like a small bell?*
 
-### Q9 — Wani abu kuma? *(Anything else)*
+### Q9 — "Tashar Bas" *(Bus Stop)*
+
+**Lokacin da ake ji:** idan kun wuce kusa da wurin da bas ke tsayawa a gefen titi, ko a cikin jerin wuraren da ke kusa.
+*When you pass a roadside bus stop, or in the list of nearby places.*
+
+**Da Turanci:** "Bus Stop"
+
+**Yadda yake yanzu:** "Tashar Bas". Babbar tasha ("Bus Station") ita ce "Babbar Tashar Bas".
+*A bus stop is «Tashar Bas»; a bus station is «Babbar Tashar Bas».*
+
+**Abin da ke damun mu:** "tasha" na iya nufin babbar tashar mota, ba ƙaramin wurin tsayawa a gefen titi ba.
+*«Tasha» may mean a bus station or motor park, not a small stop at the side of the road.*
+
+**Tambaya:** me kuke kiran wurin da bas ke tsayawa a gefen titi? Shin "Wurin Tsayawar Bas" ya fi dacewa?
+*What do you call a roadside bus stop? Would «Wurin Tsayawar Bas» be better?*
+
+### Q10 — Wani abu kuma? *(Anything else)*
 
 Idan wata jimla ta yi kama da fassara daga Turanci, ta yi tsayi, ko ba a fahimce
 ta ba, ku faɗa mana.

@@ -21,6 +21,9 @@ import org.scottishtecharmy.soundscape.geoengine.utils.rulers.createCheapRuler
 import org.scottishtecharmy.soundscape.geojsonparser.geojson.LngLatAlt
 import org.scottishtecharmy.soundscape.i18n.ComposeLocalizedStrings
 import org.scottishtecharmy.soundscape.resources.Res
+import org.scottishtecharmy.soundscape.i18n.isDescribedPlace
+import org.scottishtecharmy.soundscape.resources.beacon_set_described_place
+import org.scottishtecharmy.soundscape.resources.beacon_set_described_place_short_route
 import org.scottishtecharmy.soundscape.resources.behavior_scavenger_hunt_callout_next_flag
 import org.scottishtecharmy.soundscape.resources.behavior_scavenger_hunt_callout_next_flag_short_route
 import org.scottishtecharmy.soundscape.resources.route_end_completed_accessibility
@@ -196,34 +199,33 @@ class RoutePlayer(
                             LngLatAlt(currentLocation.longitude, currentLocation.latitude),
                             location
                         )
-                    val beaconSetText =
-                        if (route.markers.size > 1) {
-                            kotlinx.coroutines.runBlocking {
-                                resolveGrammarMarkers(getString(
-                                    Res.string.behavior_scavenger_hunt_callout_next_flag,
-                                    protectName(route.markers[index].name),
-                                    formatDistanceAndDirection(
-                                        distance,
-                                        null,
-                                        ComposeLocalizedStrings()
-                                    ),
+                    val localized = ComposeLocalizedStrings()
+                    val name = route.markers[index].name
+                    // A place that is named by where it is («On Dundas Street near…») already
+                    // has its preposition, so it can't follow "Beacon set on"
+                    val described = isDescribedPlace(name, localized)
+                    val distanceText = formatDistanceAndDirection(distance, null, localized)
+                    val beaconSetText = kotlinx.coroutines.runBlocking {
+                        resolveGrammarMarkers(
+                            if (route.markers.size > 1) {
+                                getString(
+                                    if (described) Res.string.beacon_set_described_place
+                                    else Res.string.behavior_scavenger_hunt_callout_next_flag,
+                                    protectName(name),
+                                    distanceText,
                                     (index + 1).toString(),
                                     (route.markers.size).toString()
-                                ))
+                                )
+                            } else {
+                                getString(
+                                    if (described) Res.string.beacon_set_described_place_short_route
+                                    else Res.string.behavior_scavenger_hunt_callout_next_flag_short_route,
+                                    protectName(name),
+                                    distanceText
+                                )
                             }
-                        } else {
-                            kotlinx.coroutines.runBlocking {
-                                resolveGrammarMarkers(getString(
-                                    Res.string.behavior_scavenger_hunt_callout_next_flag_short_route,
-                                    protectName(route.markers[index].name),
-                                    formatDistanceAndDirection(
-                                        distance,
-                                        null,
-                                        ComposeLocalizedStrings()
-                                    )
-                                ))
-                            }
-                        }
+                        )
+                    }
                     if (userInitiated) service.clearTextToSpeechQueue()
                     service.speakText(
                         beaconSetText,

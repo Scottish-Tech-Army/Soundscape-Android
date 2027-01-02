@@ -56,11 +56,11 @@ A difference is a reason to look, not an error. iD names features for people who
 
 ### Hearing translations in place
 
-Strings are translated one at a time but heard joined together: "Path to Post Box via Bridge, goes right" is made from five of them. Each can be right alone and still be wrong in place, because the feature name needs a case ending or an article that the template doesn't allow for, or because two pieces meet awkwardly. `scripts/render-callouts.py` replays a fixed set of recorded journeys through the app's own code in every language, with real street names and distances, and shows the text that would be spoken:
+Strings are translated one at a time but heard joined together: "Path to Post Box via a bridge, goes right" is made from four of them. Each can be right alone and still be wrong in place, because the feature name needs a case ending or an article that the template doesn't allow for, or because two pieces meet awkwardly. `scripts/render-callouts.py` replays a fixed set of recorded journeys through the app's own code in every language, with real street names and distances, and shows the text that would be spoken:
 ```
 scripts/render-callouts.py --run                        # replay everything, about a minute
 scripts/render-callouts.py --lang de                    # German callouts beside the English
-scripts/render-callouts.py --string ConfectNameToVia    # one string, heard in every language
+scripts/render-callouts.py --string ConfectNameTo       # one string, heard in every language
 scripts/render-callouts.py --problems                   # stray placeholders, spaces and punctuation
 scripts/render-callouts.py --unheard                    # callout strings that nothing here reaches
 ```

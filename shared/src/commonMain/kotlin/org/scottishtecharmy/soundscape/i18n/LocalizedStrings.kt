@@ -5,6 +5,12 @@ interface LocalizedStrings {
     fun getOrNull(key: StringKey, vararg args: Any?): String?
 
     /**
+     * The string as the translator wrote it, with its placeholders and grammar markers, or null
+     * if there is none. [isDescribedPlace] recognises a text that a template wrote by it.
+     */
+    fun template(key: StringKey): String? = null
+
+    /**
      * Resolves a string whose wording depends on how many of something it describes, e.g. "1
      * mile" against "5 miles".
      *
@@ -129,6 +135,21 @@ enum class StringKey {
     ConfectNameLockedGate,
     ConfectNameToNoAccessGate,
     ConfectNameToNoAccessGateVia,
+    ConfectNameViaSteps,
+    ConfectNameViaTunnel,
+    ConfectNameViaBridge,
+    ConfectNameToViaSteps,
+    ConfectNameToViaTunnel,
+    ConfectNameToViaBridge,
+    ConfectNameToDeadEndViaSteps,
+    ConfectNameToDeadEndViaTunnel,
+    ConfectNameToDeadEndViaBridge,
+    ConfectNameToLockedGateViaSteps,
+    ConfectNameToLockedGateViaTunnel,
+    ConfectNameToLockedGateViaBridge,
+    ConfectNameToNoAccessGateViaSteps,
+    ConfectNameToNoAccessGateViaTunnel,
+    ConfectNameToNoAccessGateViaBridge,
     ConfectNameNoAccessGate,
     ConfectNamePavementNextTo,
     ConfectNamePavement,
