@@ -102,6 +102,8 @@ class AutoCallout(
     // When the last walking POI callout (other than a marker) was made - see
     // CalloutVerbosity.minimumPoiGapMs.
     private var lastPoiCalloutTimestampMs: Long? = null
+    // Streets and places outside aren't called out while the user is in a shop or a station
+    private val insideBuilding = InsideBuilding()
     private val roadSenseCalloutHistory = CalloutHistory()
     private val vehicleLandmarkFilter = LocationUpdateFilter(10000, 50.0)
     private val vehicleLandmarkCalloutHistory = CalloutHistory()
@@ -1552,6 +1554,9 @@ class AutoCallout(
             if (name.text.isEmpty())
                 return@filter true
 
+            if (!isMarker && insideBuilding.leavesOut(feature, nearestPoint, userGeometry.ruler))
+                return@filter true
+
             val callout = TrackedCallout(
                 userGeometry,
                 name.text,
@@ -1667,6 +1672,8 @@ class AutoCallout(
 
                 applyVerbosity(verbosity())
 
+                insideBuilding.update(userGeometry, gridState)
+
                 val destinationCallout = buildCalloutForDestination(userGeometry)
                 if (destinationCallout != null) {
                     // Update the destination filter if we're outputting it
@@ -1712,7 +1719,8 @@ class AutoCallout(
                         trackedCallout = primary
                     } else {
                         val intersectionCallout =
-                            buildCalloutForIntersections(userGeometry, gridState)
+                            if (insideBuilding.leavesOutWays(userGeometry)) null
+                            else buildCalloutForIntersections(userGeometry, gridState)
                         if (intersectionCallout != null) {
                             intersectionCallout.locationFilter = intersectionFilter
                             trackedCallout = intersectionCallout

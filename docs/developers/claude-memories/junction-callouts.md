@@ -55,6 +55,13 @@ walking forwards would step straight past the node it is standing on.
 `junctionSearchTrace` (test-only) reports every candidate the walk considers. Use it rather than
 the callout's polygon centroid to see where a decision was made.
 
+**Inside a building** (`InsideBuilding`) no junction is announced, nor the road ahead, nor any place
+outside the building. The exception is a user matched to a path that is itself in the building, as
+in Edinburgh Waverley, who still hears the junctions along it. The user counts as inside from the
+first position 10 m in from the outline until the first one outside it. A position that is only just
+inside is as likely to come from somebody on the pavement: walking past St Joseph's Church in
+Milngavie, seven in a row were.
+
 ## Which junctions are worth announcing
 
 `checkWhetherIntersectionIsOfInterest` (`FovAndIntersections.kt`) scores a candidate, and the
