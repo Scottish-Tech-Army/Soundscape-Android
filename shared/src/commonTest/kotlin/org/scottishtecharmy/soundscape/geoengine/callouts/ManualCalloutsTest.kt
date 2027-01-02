@@ -70,6 +70,20 @@ class ManualCalloutsTest {
 
     private val strings = FakeLocalizedStrings()
 
+    // ---- a marker's text -----------------------------------------------------------------
+
+    /** A marker saved without a note has an empty one, which used to be joined on: "Costa, ". */
+    @Test
+    fun markerWithAnEmptyNoteIsJustItsName() {
+        val costa = marker("Costa", LngLatAlt(0.0, 0.0))
+        costa.setProperty("description", "")
+        assertEquals("MarkersMarkerWithName(Costa)", costa.getText(strings).text)
+        costa.setProperty("description", "  ")
+        assertEquals("MarkersMarkerWithName(Costa)", costa.getText(strings).text)
+        costa.setProperty("description", "by the door")
+        assertEquals("MarkersMarkerWithName(Costa, by the door)", costa.getText(strings).text)
+    }
+
     // ---- buildMyLocationCallout ----------------------------------------------------------
 
     @Test

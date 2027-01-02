@@ -113,6 +113,21 @@ class FormatDistanceTest {
         )
     }
 
+    /** Something the user is standing at or in isn't in a direction from them. */
+    @Test
+    fun noDirectionAtNoDistance() {
+        assertEquals(
+            "DistanceMeters[0](0)",
+            formatDistanceAndDirection(1.0, 270.0, localized, userHeading = 0.0),
+        )
+        assertEquals("DistanceMeters[0](0)", formatDistanceAndDirection(0.0, 90.0, localized))
+        // 3 metres rounds to 5, so it still has one
+        assertEquals(
+            "DistanceMeters[5](5), RelativeLeftRightDirectionLeft()",
+            formatDistanceAndDirection(3.0, 270.0, localized, userHeading = 0.0),
+        )
+    }
+
     @Test
     fun compassModeWithAHeadingIsLeftRight() {
         assertEquals(

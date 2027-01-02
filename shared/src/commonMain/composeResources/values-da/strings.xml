@@ -1564,8 +1564,8 @@ Bliv endelig ved med at rapportere eventuelle problemer, uanset hvor små de er,
     <string name="directions_transit_stop_near_settlement">%1$s, %2$s</string>
     <string name="directions_transit_stop_near_poi">%1$s nær %2$s</string>
     <string name="directions_transit_stop_street_locality">%1$s, %2$s</string>
-    <string name="directions_transit_stop_street_locality_bound">%1$s, %2$s %3$s</string>
-    <string name="directions_transit_stop_common_name_bound">%1$s %2$s</string>
+    <string name="directions_transit_stop_street_locality_bound">%1$s, %2$s, %3$s</string>
+    <string name="directions_transit_stop_common_name_bound">%1$s, %2$s</string>
     <string name="directions_transit_stop_with_landmark">%1$s ved %2$s</string>
     <string name="directions_junction_with_ref">Afkørsel %1$s</string>
     <string name="directions_junction_with_ref_and_name">Afkørsel %1$s, %2$s</string>
@@ -1663,6 +1663,7 @@ Bliv endelig ved med at rapportere eventuelle problemer, uanset hvor små de er,
     <string name="legacy_migration_failed">Dine data kunne ikke importeres. Din tidligere version af Soundscape har dem stadig — kontakt venligst support via Indstillinger, Hjælp.</string>
     <string name="legacy_migration_continue">Fortsæt</string>
     <string name="directions_approaching_name">Du nærmer dig %1$s</string>
+    <string name="directions_approaching_transit_stop">Du nærmer dig: %1$s</string>
     <string name="directions_generic_tram">sporvognslinjen</string>
     <string name="ios_permission_location_when_in_use">Soundscape har brug for din placering for at kunne levere lydnavigation og beskrive dine omgivelser.</string>
     <string name="ios_permission_location_always">Soundscape har brug for din placering for at kunne levere lydnavigation, også når appen kører i baggrunden.</string>

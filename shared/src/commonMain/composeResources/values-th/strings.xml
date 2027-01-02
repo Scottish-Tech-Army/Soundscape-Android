@@ -553,8 +553,8 @@
     <string name="osm_sawmill">โรงเลื่อยไม้</string>
     <string name="directions_transit_stop_near_poi">%1$s ใกล้ %2$s</string>
     <string name="directions_transit_stop_street_locality">%1$s, %2$s</string>
-    <string name="directions_transit_stop_street_locality_bound">%1$s, %2$s %3$s</string>
-    <string name="directions_transit_stop_common_name_bound">%1$s %2$s</string>
+    <string name="directions_transit_stop_street_locality_bound">%1$s, %2$s, %3$s</string>
+    <string name="directions_transit_stop_common_name_bound">%1$s, %2$s</string>
     <string name="directions_transit_stop_with_landmark">%1$s ใกล้ %2$s</string>
     <string name="directions_name_goes_left">%1$s, อยู่ทางซ้าย</string>
     <string name="directions_name_goes_right">%1$s, อยู่ทางขวา</string>
@@ -1647,6 +1647,7 @@
     <string name="legacy_migration_failed">ไม่สามารถนำเข้าข้อมูลของคุณได้ Soundscape เวอร์ชันก่อนหน้ายังคงมีข้อมูลอยู่ — กรุณาติดต่อฝ่ายสนับสนุนจากการตั้งค่า ความช่วยเหลือ</string>
     <string name="legacy_migration_continue">ดำเนินการต่อ</string>
     <string name="directions_approaching_name">กำลังใกล้ถึง %1$s</string>
+    <string name="directions_approaching_transit_stop">กำลังใกล้ถึง %1$s</string>
     <string name="directions_generic_tram">เส้นทางรถราง</string>
     <string name="ios_permission_location_when_in_use">Soundscape ต้องการตำแหน่งที่ตั้งของคุณเพื่อให้บริการนำทางด้วยเสียงและอธิบายสภาพแวดล้อมรอบตัวคุณ</string>
     <string name="ios_permission_location_always">Soundscape ต้องการตำแหน่งที่ตั้งของคุณเพื่อให้บริการนำทางด้วยเสียงแม้ในขณะที่แอปทำงานอยู่เบื้องหลัง</string>

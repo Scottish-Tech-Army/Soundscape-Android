@@ -1564,8 +1564,8 @@ Ilmoita meille jatkossakin kaikista ongelmista, olivatpa ne kuinka pieniä tahan
     <string name="directions_transit_stop_near_settlement">%1$s, %2$s</string>
     <string name="directions_transit_stop_near_poi">%1$s lähellä kohdetta %2$s</string>
     <string name="directions_transit_stop_street_locality">%1$s, %2$s</string>
-    <string name="directions_transit_stop_street_locality_bound">%1$s, %2$s %3$s</string>
-    <string name="directions_transit_stop_common_name_bound">%1$s %2$s</string>
+    <string name="directions_transit_stop_street_locality_bound">%1$s, %2$s, %3$s</string>
+    <string name="directions_transit_stop_common_name_bound">%1$s, %2$s</string>
     <string name="directions_transit_stop_with_landmark">%1$s lähellä kohdetta %2$s</string>
     <string name="directions_junction_with_ref">Liittymä %1$s</string>
     <string name="directions_junction_with_ref_and_name">Liittymä %1$s, %2$s</string>
@@ -1663,6 +1663,7 @@ Ilmoita meille jatkossakin kaikista ongelmista, olivatpa ne kuinka pieniä tahan
     <string name="legacy_migration_failed">Tietojasi ei voitu tuoda. Ne ovat edelleen tallessa Soundscapen aiemmassa versiossa — ota yhteyttä tukeen kohdasta Asetukset, Ohjeet.</string>
     <string name="legacy_migration_continue">Jatka</string>
     <string name="directions_approaching_name">Lähestytään kohdetta %1$s</string>
+    <string name="directions_approaching_transit_stop">Lähestytään: %1$s</string>
     <string name="directions_generic_tram">raitiotie</string>
     <string name="ios_permission_location_when_in_use">Soundscape tarvitsee sijaintisi tarjotakseen ääninavigointia ja kuvaillakseen ympäristöäsi.</string>
     <string name="ios_permission_location_always">Soundscape tarvitsee sijaintisi tarjotakseen ääninavigointia myös silloin, kun sovellus on taustalla.</string>

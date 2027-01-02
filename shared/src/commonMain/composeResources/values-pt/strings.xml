@@ -1679,6 +1679,7 @@ Continue a comunicar quaisquer problemas, por pequenos que sejam, através de «
     <string name="legacy_migration_failed">Não foi possível importar os seus dados. A sua versão anterior do Soundscape ainda os tem — por favor, contacte o apoio ao cliente em Definições, Ajuda.</string>
     <string name="legacy_migration_continue">Continuar</string>
     <string name="directions_approaching_name">A aproximar-se {pt:de %1$s}</string>
+    <string name="directions_approaching_transit_stop">A aproximar-se: %1$s</string>
     <string name="directions_generic_tram">linha do elétrico</string>
     <string name="ios_permission_location_when_in_use">O Soundscape necessita da sua localização para fornecer navegação por áudio e descrever as suas imediações.</string>
     <string name="ios_permission_location_always">O Soundscape necessita da sua localização para fornecer navegação por áudio mesmo quando a aplicação está em segundo plano.</string>

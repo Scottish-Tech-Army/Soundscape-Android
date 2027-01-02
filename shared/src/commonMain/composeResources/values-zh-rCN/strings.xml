@@ -1548,8 +1548,8 @@
     <string name="directions_transit_stop_near_settlement">%1$s，%2$s</string>
     <string name="directions_transit_stop_near_poi">%1$s，靠近%2$s</string>
     <string name="directions_transit_stop_street_locality">%1$s，%2$s</string>
-    <string name="directions_transit_stop_street_locality_bound">%1$s，%2$s %3$s</string>
-    <string name="directions_transit_stop_common_name_bound">%1$s %2$s</string>
+    <string name="directions_transit_stop_street_locality_bound">%1$s，%2$s，%3$s</string>
+    <string name="directions_transit_stop_common_name_bound">%1$s，%2$s</string>
     <string name="directions_transit_stop_with_landmark">%1$s，靠近%2$s</string>
     <string name="directions_junction_with_ref">%1$s号出口</string>
     <string name="directions_junction_with_ref_and_name">%1$s号出口，%2$s</string>
@@ -1647,6 +1647,7 @@
     <string name="legacy_migration_failed">无法导入您的数据。您之前版本的 Soundscape 中仍保留着这些数据 — 请从设置、帮助中联系客服。</string>
     <string name="legacy_migration_continue">继续</string>
     <string name="directions_approaching_name">正在接近%1$s</string>
+    <string name="directions_approaching_transit_stop">正在接近%1$s</string>
     <string name="directions_generic_tram">有轨电车线路</string>
     <string name="ios_permission_location_when_in_use">Soundscape 需要您的位置信息，以便提供音频导航并描述您周围的环境。</string>
     <string name="ios_permission_location_always">Soundscape 需要您的位置信息，以便在应用处于后台时仍能提供音频导航。</string>

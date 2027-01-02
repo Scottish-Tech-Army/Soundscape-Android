@@ -227,13 +227,15 @@ open class MvtFeature : Feature() {
         }
 
         if (isMarker) {
-            val description = properties?.get("description")
-            var text = name
+            // A marker saved without a note has an empty one, not none: joining that on gave
+            // "Marker. Costa, ; 520 metres, West".
+            val description = (properties?.get("description") as? String)?.takeIf { it.isNotBlank() }
+            var text = name?.takeIf { it.isNotBlank() }
             if (description != null) {
                 if (text != null)
                     text += ", $description"
                 else
-                    text = description as String
+                    text = description
             }
             return if (text != null)
                 TextForFeature(

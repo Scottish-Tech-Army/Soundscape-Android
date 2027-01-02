@@ -456,6 +456,8 @@
     <string name="directions_near_name">Near %1$s</string>
     <!-- Notification announced to a passenger while travelling, when a stop they are heading towards is coming up but has not been reached yet, %s is the name of a bus stop, tram stop or railway station, examples: "Approaching Princes Street", "Approaching Milngavie" -->
     <string name="directions_approaching_name">Approaching %1$s</string>
+    <!-- Notification announced to a passenger in a vehicle when a bus or tram stop is coming up on the road ahead. %1$s is a whole description of the stop, made of several parts: its type, its name, and often the direction its buses go and a nearby landmark, examples: "Approaching Bus Stop: Baird Street Northbound", "Approaching Bus Stop: Main Street, Milngavie Northeastbound for Marks &amp; Spencer". The description cannot take a case ending, an article or a postposition, and anything placed after it is heard as belonging to its last word, which may be a compass direction or a landmark. So put %1$s last with nothing after it. Where the language would need to inflect it, use a form that stands apart, such as "Coming up: %1$s". -->
+    <string name="directions_approaching_transit_stop">Approaching %1$s</string>
     <!-- The location of a place which has no street address of its own, %1$s is the nearest road or path, %2$s is the settlement it's in, example: "London Road, Bridgeton" -->
     <string name="directions_street_settlement">%1$s, %2$s</string>
     <!-- An unnamed transit stop (e.g. "Bus Stop") with a nearby small settlement added for context while travelling by vehicle, %1$s is the generic stop description, %2$s is the settlement name, example: "Bus Stop, Kingsbarns" -->
@@ -464,9 +466,9 @@
     <string name="directions_transit_stop_near_poi">%1$s near %2$s</string>
     <!-- A NaPTAN-imported bus stop's name reformatted from "Locality, Street (Indicator)" to "Street, Locality", %1$s is the street, %2$s is the locality, example: "Lynn Drive, Milngavie" -->
     <string name="directions_transit_stop_street_locality">%1$s, %2$s</string>
-    <!-- Same as directions_transit_stop_street_locality but with the stop's direction of travel added, %1$s is the street, %2$s is the locality, %3$s is the direction, example: "Lynn Drive, Milngavie Westbound" -->
+    <!-- Same as directions_transit_stop_street_locality but with the stop's direction of travel added, %1$s is the street, %2$s is the locality, %3$s is the direction, example: "Lynn Drive, Milngavie Westbound". Where the direction is a phrase, not one word like "Westbound", put a comma before it, so that it isn't heard as part of the name. -->
     <string name="directions_transit_stop_street_locality_bound">%1$s, %2$s %3$s</string>
-    <!-- A NaPTAN-imported bus stop's CommonName with its direction of travel added but no locality (naptanLocalityName wasn't available for this stop), %1$s is the CommonName, %2$s is the direction, example: "Lynn Drive Westbound" -->
+    <!-- A NaPTAN-imported bus stop's CommonName with its direction of travel added but no locality (naptanLocalityName wasn't available for this stop), %1$s is the CommonName, %2$s is the direction, example: "Lynn Drive Westbound". Where the direction is a phrase, not one word like "Westbound", put a comma before it, so that it isn't heard as part of the name. -->
     <string name="directions_transit_stop_common_name_bound">%1$s %2$s</string>
     <!-- A public transport stop, with a nearby landmark that helps people recognise it. %1$s is the callout for the stop, %2$s is the landmark, e.g. "Main Street, Milngavie Northeastbound Bus Stop for Marks &amp; Spencer". Here "for" means that you get off at this stop to reach the landmark, or that it is close by. It doesn't mean that the stop belongs to it or is reserved for it. -->
     <string name="directions_transit_stop_with_landmark">%1$s for %2$s</string>

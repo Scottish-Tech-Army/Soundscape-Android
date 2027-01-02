@@ -1580,8 +1580,8 @@ Te rugăm să continui să ne raportezi orice problemă, oricât de mică, prin 
     <string name="directions_transit_stop_near_settlement">%1$s, %2$s</string>
     <string name="directions_transit_stop_near_poi">%1$s lângă %2$s</string>
     <string name="directions_transit_stop_street_locality">%1$s, %2$s</string>
-    <string name="directions_transit_stop_street_locality_bound">%1$s, %2$s %3$s</string>
-    <string name="directions_transit_stop_common_name_bound">%1$s %2$s</string>
+    <string name="directions_transit_stop_street_locality_bound">%1$s, %2$s, %3$s</string>
+    <string name="directions_transit_stop_common_name_bound">%1$s, %2$s</string>
     <string name="directions_transit_stop_with_landmark">%1$s lângă %2$s</string>
     <string name="directions_junction_with_ref">Ieșirea %1$s</string>
     <string name="directions_junction_with_ref_and_name">Ieșirea %1$s, %2$s</string>
@@ -1679,6 +1679,7 @@ Te rugăm să continui să ne raportezi orice problemă, oricât de mică, prin 
     <string name="legacy_migration_failed">Datele tale nu au putut fi importate. Versiunea ta anterioară de Soundscape le are în continuare — te rugăm să contactezi asistența din Setări, Ajutor.</string>
     <string name="legacy_migration_continue">Continuă</string>
     <string name="directions_approaching_name">Te apropii de %1$s</string>
+    <string name="directions_approaching_transit_stop">Te apropii: %1$s</string>
     <string name="directions_generic_tram">linia de tramvai</string>
     <string name="ios_permission_location_when_in_use">Soundscape are nevoie de locația ta pentru a oferi navigare audio și a descrie împrejurimile tale.</string>
     <string name="ios_permission_location_always">Soundscape are nevoie de locația ta pentru a oferi navigare audio chiar și atunci când aplicația este în fundal.</string>

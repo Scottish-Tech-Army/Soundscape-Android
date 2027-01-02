@@ -3,6 +3,7 @@
     "Beacon": "The app's audio beacon, and a navigation beacon on the map (C19)",
     "Signal": "The name of a beacon sound, and a railway signal",
     "%1$s %2$s": "A bus stop with its direction, and a place with its entrance",
+    "Approaching %1$s": "A station's bare name, which a sentence can inflect, and a bus stop's whole description, which it can't",
     "Entering a tunnel": "On foot, and in a vehicle (C29)",
     "Entering %1$s": "On foot, and in a vehicle (C29)",
     "Beacons and Callouts": "Two headings, one of which can be shorter",

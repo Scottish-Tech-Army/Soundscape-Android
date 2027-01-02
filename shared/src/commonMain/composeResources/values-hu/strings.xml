@@ -1663,6 +1663,7 @@ Kérjük, továbbra is jelezze nekünk a felmerülő problémákat, bármilyen k
     <string name="legacy_migration_failed">Az adatait nem sikerült importálni. A Soundscape korábbi verziója továbbra is tárolja őket — kérjük, vegye fel a kapcsolatot az ügyfélszolgálattal a Beállítások, Súgó menüpontban.</string>
     <string name="legacy_migration_continue">Folytatás</string>
     <string name="directions_approaching_name">Közeledés ide: %1$s</string>
+    <string name="directions_approaching_transit_stop">Közeledés ide: %1$s</string>
     <string name="directions_generic_tram">villamosvonal</string>
     <string name="ios_permission_location_when_in_use">A Soundscape-nek szüksége van a tartózkodási helyére, hogy hangos navigációt nyújtson és leírja a környezetét.</string>
     <string name="ios_permission_location_always">A Soundscape-nek szüksége van a tartózkodási helyére, hogy hangos navigációt nyújtson akkor is, amikor az alkalmazás a háttérben fut.</string>

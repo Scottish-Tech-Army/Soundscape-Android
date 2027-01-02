@@ -754,8 +754,9 @@ not by reading them.
   Catalan ones said nothing for it, and the Estonian, Romanian, Serbian and Punjabi ones read it
   as a word or as letters. So `distance_format_km_a11y` is the wording a listener hears, and must
   read naturally in a sentence ("The beacon is 1.2 kilometres away").
-- **A place's name is joined to where it is with "; "**, in every language: «Marker 1; 1,2
-  Kilometer, Nordost». It was a full stop. After a name ending in a number, voices read "1." as an
+- **A place's name is joined to where it is with "; "**, in every language but Greek: «Marker 1;
+  1,2 Kilometer, Nordost». Greek gets ": " (2027-01-02), because ";" is its question mark:
+  «Γραμματοκιβώτιο; 70 μέτρα» reads as a question. The colon has not been heard on a Greek voice. It was a full stop. After a name ending in a number, voices read "1." as an
   ordinal in the languages that write "1st" that way («Marker erster» in German, and the same in
   Bulgarian, Czech, Danish, Estonian, Croatian, Hungarian, Icelandic, Norwegian, Polish, Slovak
   and Turkish). Google's Hindi voice also read the number after the full stop in English.
@@ -763,3 +764,24 @@ not by reading them.
   (`decimalMarkSpokenAsWord`), because its voice read «0,8» as «nulis aštuoni». A language is
   added to that list only when a voice is heard to drop the mark.
 - Not changed: Korean and Slovak voices say "ampersand" for "&" in a name from the map.
+
+## C33 — A bus stop coming up has its own string, with the stop last (code, 2027-01-02)
+
+Found by reading what the test farm's phones said in 46 languages (2027-01-01).
+
+In a vehicle, a stop ahead is announced as «Approaching Bus Stop: Baird Street Northbound for
+Tesco». That used `directions_approaching_name`, which was written for a station's bare name
+(«Approaching Milngavie») and in many languages inflects it or puts a verb after it. Around a
+whole description, the ending landed on its last word: «Otobüs Durağı: Novar Drive Güney yönü,
+Kingsbourgh Gardens yakınında'ya yaklaşılıyor», «… செல்வதற்கை நெருங்குகிறீர்கள்», and in Hindi,
+Marathi, Urdu and Punjabi the stop "came closer in order to go east".
+
+`directions_approaching_transit_stop` is now used for the stop, and `directions_approaching_name`
+only for a station's name. In the new string `%1$s` comes last with nothing after it. Where the
+old wording needed a case or a postposition, it stands apart after a colon («Yaklaşılıyor: %1$s»,
+«நெருங்குகிறீர்கள்: %1$s», «Blížíte se: %1$s», «À l’approche : %1$s»). No speaker was involved;
+every translation of it is AI and `unconfirmed`.
+
+**How to apply:** never put a grammar marker, a case ending or a verb after `%1$s` in
+`directions_approaching_transit_stop`. The same goes for any new string that takes a whole
+callout rather than a name.

@@ -673,7 +673,10 @@ class AutoCallout(
                     // "Approaching", not "Near": this fires while the stop is still ahead, and
                     // "Near X" reads as a note of passing something rather than a warning that
                     // it's coming up.
-                    text = localized?.get(StringKey.DirectionsApproachingName, calloutText)
+                    // Its own string, not the one a station's bare name goes into: this is a
+                    // whole description ("Bus Stop: Novar Drive Southbound for Tesco"), which a
+                    // sentence can't inflect. Turkish put its dative on the landmark.
+                    text = localized?.get(StringKey.DirectionsApproachingTransitStop, calloutText)
                         ?: "Approaching $calloutText",
                     location = found.feature.point,
                     type = AudioType.LOCALIZED

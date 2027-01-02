@@ -1596,8 +1596,8 @@ Prosimy o dalsze zgłaszanie wszelkich problemów, nawet najmniejszych, za pomoc
     <string name="directions_transit_stop_near_settlement">%1$s, %2$s</string>
     <string name="directions_transit_stop_near_poi">%1$s w pobliżu %2$s</string>
     <string name="directions_transit_stop_street_locality">%1$s, %2$s</string>
-    <string name="directions_transit_stop_street_locality_bound">%1$s, %2$s %3$s</string>
-    <string name="directions_transit_stop_common_name_bound">%1$s %2$s</string>
+    <string name="directions_transit_stop_street_locality_bound">%1$s, %2$s, %3$s</string>
+    <string name="directions_transit_stop_common_name_bound">%1$s, %2$s</string>
     <string name="directions_transit_stop_with_landmark">%1$s w pobliżu %2$s</string>
     <string name="directions_junction_with_ref">zjazdu %1$s</string>
     <string name="directions_junction_with_ref_and_name">zjazdu %1$s, %2$s</string>
@@ -1695,6 +1695,7 @@ Prosimy o dalsze zgłaszanie wszelkich problemów, nawet najmniejszych, za pomoc
     <string name="legacy_migration_failed">Nie udało się zaimportować Twoich danych. Poprzednia wersja Soundscape nadal je przechowuje — skontaktuj się z pomocą techniczną w Ustawieniach, Pomoc.</string>
     <string name="legacy_migration_continue">Kontynuuj</string>
     <string name="directions_approaching_name">Zbliżasz się do %1$s</string>
+    <string name="directions_approaching_transit_stop">Zbliżasz się: %1$s</string>
     <string name="directions_generic_tram">linii tramwajowej</string>
     <string name="ios_permission_location_when_in_use">Soundscape potrzebuje Twojej lokalizacji, aby zapewniać nawigację audio i opisywać Twoje otoczenie.</string>
     <string name="ios_permission_location_always">Soundscape potrzebuje Twojej lokalizacji, aby zapewniać nawigację audio nawet wtedy, gdy aplikacja działa w tle.</string>

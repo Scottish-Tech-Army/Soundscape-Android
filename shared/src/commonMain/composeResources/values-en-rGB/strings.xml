@@ -1663,6 +1663,7 @@ Please continue to report any problems, however small, through “Contact suppor
     <string name="legacy_migration_failed">Your data couldn't be imported. Your previous version of Soundscape still has it — please contact support from Settings, Help.</string>
     <string name="legacy_migration_continue">Continue</string>
     <string name="directions_approaching_name">Approaching %1$s</string>
+    <string name="directions_approaching_transit_stop">Approaching %1$s</string>
     <string name="directions_generic_tram">the tram</string>
     <string name="ios_permission_location_when_in_use">Soundscape needs your location to provide audio navigation and describe your surroundings.</string>
     <string name="ios_permission_location_always">Soundscape needs your location to provide audio navigation even when the app is in the background.</string>

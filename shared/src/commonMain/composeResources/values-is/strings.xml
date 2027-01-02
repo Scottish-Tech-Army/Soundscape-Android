@@ -1663,6 +1663,7 @@ Vinsamlegast haltu áfram að láta okkur vita af öllum vandamálum, sama hvers
     <string name="legacy_migration_failed">Ekki tókst að flytja gögnin þín inn. Fyrri útgáfa Soundscape er enn með þau — farðu í Stillingar, Hjálp og hafðu samband við þjónustuver.</string>
     <string name="legacy_migration_continue">Áfram</string>
     <string name="directions_approaching_name">Nálgast %1$s</string>
+    <string name="directions_approaching_transit_stop">Nálgast: %1$s</string>
     <string name="directions_generic_tram">sporvagnsleiðinni</string>
     <string name="ios_permission_location_when_in_use">Soundscape þarf staðsetningu þína til að veita hljóðleiðsögn og lýsa umhverfi þínu.</string>
     <string name="ios_permission_location_always">Soundscape þarf staðsetningu þína til að veita hljóðleiðsögn jafnvel þegar forritið er í bakgrunni.</string>

@@ -1647,6 +1647,7 @@
     <string name="legacy_migration_failed">データをインポートできませんでした。以前のバージョンの Soundscape にはまだデータが残っています — 設定、ヘルプからサポートにご連絡ください。</string>
     <string name="legacy_migration_continue">続行</string>
     <string name="directions_approaching_name">まもなく %1$s</string>
+    <string name="directions_approaching_transit_stop">まもなく %1$s</string>
     <string name="directions_generic_tram">トラム</string>
     <string name="ios_permission_location_when_in_use">Soundscape は、音声ナビを提供し、周囲の状況をお伝えするために位置情報を必要とします。</string>
     <string name="ios_permission_location_always">Soundscape は、アプリがバックグラウンドにあるときも音声ナビを提供するために位置情報を必要とします。</string>

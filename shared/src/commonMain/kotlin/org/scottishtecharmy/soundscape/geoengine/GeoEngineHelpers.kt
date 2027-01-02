@@ -241,7 +241,9 @@ fun formatDistanceAndDirection(
 
     var headingText = ""
     val listSeparator = localized?.listSeparator ?: ", "
-    if (heading != null) {
+    // Nothing is in a direction from where the user is standing: "Cowlairs Park; 0 metres, North"
+    // is the bearing to whichever edge of the park happened to be nearest.
+    if ((heading != null) && (roundedDistance > 0.0)) {
         if (userHeading == null) {
             if (localized != null) {
                 val key =

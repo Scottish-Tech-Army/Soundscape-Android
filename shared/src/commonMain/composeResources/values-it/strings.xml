@@ -1580,8 +1580,8 @@ Continua a segnalarci eventuali problemi, per quanto piccoli, tramite «Contatta
     <string name="directions_transit_stop_near_settlement">%1$s, %2$s</string>
     <string name="directions_transit_stop_near_poi">%1$s vicino {it:a %2$s}</string>
     <string name="directions_transit_stop_street_locality">%1$s, %2$s</string>
-    <string name="directions_transit_stop_street_locality_bound">%1$s, %2$s %3$s</string>
-    <string name="directions_transit_stop_common_name_bound">%1$s %2$s</string>
+    <string name="directions_transit_stop_street_locality_bound">%1$s, %2$s, %3$s</string>
+    <string name="directions_transit_stop_common_name_bound">%1$s, %2$s</string>
     <string name="directions_transit_stop_with_landmark">%1$s vicino {it:a %2$s}</string>
     <string name="directions_junction_with_ref">L’uscita %1$s</string>
     <string name="directions_junction_with_ref_and_name">L’uscita %1$s, %2$s</string>
@@ -1679,6 +1679,7 @@ Continua a segnalarci eventuali problemi, per quanto piccoli, tramite «Contatta
     <string name="legacy_migration_failed">Non è stato possibile importare i tuoi dati. La tua versione precedente di Soundscape li contiene ancora — contatta l'assistenza da Impostazioni, Guida.</string>
     <string name="legacy_migration_continue">Continua</string>
     <string name="directions_approaching_name">Ti stai avvicinando {it:a %1$s}</string>
+    <string name="directions_approaching_transit_stop">Ti stai avvicinando a: %1$s</string>
     <string name="directions_generic_tram">La linea del tram</string>
     <string name="ios_permission_location_when_in_use">Soundscape ha bisogno della tua posizione per fornire la navigazione audio e descrivere i tuoi dintorni.</string>
     <string name="ios_permission_location_always">Soundscape ha bisogno della tua posizione per fornire la navigazione audio anche quando l'app è in background.</string>

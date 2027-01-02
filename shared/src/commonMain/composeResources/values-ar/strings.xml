@@ -910,8 +910,8 @@
     <string name="osm_chemist">متجر أدوات النظافة الشخصية</string>
     <string name="osm_checkpoint">نقطة تفتيش</string>
     <string name="osm_dog_park">حديقة كلاب</string>
-    <string name="directions_transit_stop_street_locality_bound">%1$s، %2$s %3$s</string>
-    <string name="directions_transit_stop_common_name_bound">%1$s %2$s</string>
+    <string name="directions_transit_stop_street_locality_bound">%1$s، %2$s، %3$s</string>
+    <string name="directions_transit_stop_common_name_bound">%1$s، %2$s</string>
     <string name="directions_transit_stop_with_landmark">%1$s، قرب %2$s</string>
     <string name="directions_name_goes_left">%1$s، يتجه يسارًا</string>
     <string name="directions_name_goes_right">%1$s، يتجه يمينًا</string>
@@ -1727,6 +1727,7 @@
     <string name="legacy_migration_failed">تعذّر استيراد بياناتك. لا يزال إصدارك السابق من Soundscape يحتفظ بها — يُرجى التواصل مع الدعم من الإعدادات، المساعدة.</string>
     <string name="legacy_migration_continue">متابعة</string>
     <string name="directions_approaching_name">الاقتراب من %1$s</string>
+    <string name="directions_approaching_transit_stop">الاقتراب من %1$s</string>
     <string name="directions_generic_tram">خط الترام</string>
     <string name="ios_permission_location_when_in_use">يحتاج Soundscape إلى موقعك لتقديم التنقل الصوتي ووصف ما يحيط بك.</string>
     <string name="ios_permission_location_always">يحتاج Soundscape إلى موقعك لتقديم التنقل الصوتي حتى عندما يكون التطبيق في الخلفية.</string>

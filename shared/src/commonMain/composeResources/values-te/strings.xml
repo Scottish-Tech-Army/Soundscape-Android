@@ -1003,8 +1003,8 @@
     <string name="osm_transformer_tower">ట్రాన్స్‌ఫార్మర్ టవర్</string>
     <string name="directions_transit_stop_near_poi">%1$s, %2$s సమీపంలో</string>
     <string name="directions_transit_stop_street_locality">%1$s, %2$s</string>
-    <string name="directions_transit_stop_street_locality_bound">%1$s, %2$s %3$s</string>
-    <string name="directions_transit_stop_common_name_bound">%1$s %2$s</string>
+    <string name="directions_transit_stop_street_locality_bound">%1$s, %2$s, %3$s</string>
+    <string name="directions_transit_stop_common_name_bound">%1$s, %2$s</string>
     <string name="directions_transit_stop_with_landmark">%1$s, %2$s సమీపంలో</string>
     <string name="directions_name_goes_left">%1$s, ఎడమవైపుకు వెళ్తుంది</string>
     <string name="directions_name_goes_right">%1$s, కుడివైపుకు వెళ్తుంది</string>
@@ -1663,6 +1663,7 @@
     <string name="legacy_migration_failed">మీ డేటాను దిగుమతి చేయడం సాధ్యం కాలేదు. Soundscape యొక్క మీ మునుపటి వెర్షన్లో అది ఇప్పటికీ ఉంది — దయచేసి సెట్టింగ్‌లు, సహాయం నుండి సపోర్ట్‌ను సంప్రదించండి.</string>
     <string name="legacy_migration_continue">కొనసాగించు</string>
     <string name="directions_approaching_name">%1$s సమీపిస్తోంది</string>
+    <string name="directions_approaching_transit_stop">సమీపిస్తోంది: %1$s</string>
     <string name="directions_generic_tram">ట్రామ్ మార్గం</string>
     <string name="ios_permission_location_when_in_use">ఆడియో నావిగేషన్ అందించడానికి మరియు మీ పరిసరాలను వివరించడానికి Soundscapeకు మీ లొకేషన్ అవసరం.</string>
     <string name="ios_permission_location_always">యాప్ బ్యాక్‌గ్రౌండ్‌లో ఉన్నప్పుడు కూడా ఆడియో నావిగేషన్ అందించడానికి Soundscapeకు మీ లొకేషన్ అవసరం.</string>
