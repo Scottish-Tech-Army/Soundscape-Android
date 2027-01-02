@@ -1654,7 +1654,7 @@ Continue a comunicar quaisquer problemas, por pequenos que sejam, através de «
     <string name="action_no_markers_saved">Nenhum marco guardado</string>
     <string name="action_no_location">O Soundscape ainda não sabe a sua localização</string>
     <string name="action_no_map_data">O Soundscape ainda está a carregar o mapa da sua zona</string>
-    <string name="action_no_route_active">Não está nenhuma rota em reprodução</string>
+    <string name="action_no_route_active">Nenhuma rota em reprodução</string>
     <string name="siri_type_callout">Aviso</string>
     <string name="siri_type_route_command">Comando de Rota</string>
     <string name="siri_type_list">Lista</string>

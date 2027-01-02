@@ -813,7 +813,7 @@ Vui lòng tiếp tục báo cáo bất kỳ vấn đề nào bạn gặp phải,
     <string name="directions_at_junction_inline">tại %1$s</string>
     <string name="directions_road_then_inline">%1$s %2$s</string>
     <string name="directions_on_road_and_settlement_since">Trên %1$s, gần %2$s, đã đi %3$s kể từ %4$s</string>
-    <string name="directions_towards_settlement">hướng về %1$s, cách %2$s</string>
+    <string name="directions_towards_settlement">đi về phía %1$s, còn cách %2$s</string>
     <string name="directions_away_from_settlement">rời xa %1$s, cách bạn %2$s ở phía sau</string>
     <string name="directions_near_settlement_inline">gần %1$s</string>
     <string name="directions_close_to_settlement_inline">gần %1$s</string>

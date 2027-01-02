@@ -219,3 +219,5 @@ Left for a speaker:
 - `street_description_since`: «%1$sలో, %3$s నుండి %2$s» → «%1$sలో, %3$s దాటి %2$s». Heard as: 'On the M80, 630 metres from Cumbernauld Community Park', on either side of it.
 - `directions_away_from_settlement`: «%1$s నుండి దూరంగా, %2$s మీ వెనుక» → «%1$s నుండి దూరంగా, అది మీ వెనుక %2$s». Heard as: 'away from Cumbernauld, 1.3 kee-mee mee behind'.
 - `confect_name_joins`: «%2$s మరియు %3$sలను కలిపే %1$s» → «%2$s నుండి %3$s వరకు వెళ్ళే %1$s». Heard as: Understood here, but the ending breaks on other names («పార్కింగ్ స్థలంలను»).
+
+**2027-01-02 — one-off faults heard on the test farm's phones, no speaker involved.** «ఏ బీకాన్ యాక్టివ్‌గా లేదు», «ఏ రూట్ ప్లే కావడం లేదు» → «బీకాన్ ఏదీ యాక్టివ్‌గా లేదు», «రూట్ ఏదీ ప్లే కావడం లేదు»: the old ones were heard as questions ("which beacon is not active?"). AI, `unconfirmed`.

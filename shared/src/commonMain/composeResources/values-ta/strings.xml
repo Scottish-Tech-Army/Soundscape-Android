@@ -1725,8 +1725,8 @@
     <string name="menu_beacon_info">பீக்கன் தகவல்</string>
     <string name="markers_action_add_to_markers">குறிப்பான்களில் சேர்</string>
     <string name="callouts_no_beacon_active">செயலில் உள்ள பீக்கன் எதுவும் இல்லை</string>
-    <string name="directions_name_is_currently_street_address">%1$s தற்போதைய தூரம்: %2$s. தெரு முகவரி %3$s.</string>
-    <string name="directions_name_is_currently">%1$s தற்போதைய தூரம்: %2$s.</string>
+    <string name="directions_name_is_currently_street_address">%1$s வரை தற்போதைய தூரம்: %2$s. தெரு முகவரி %3$s.</string>
+    <string name="directions_name_is_currently">%1$s வரை தற்போதைய தூரம்: %2$s.</string>
     <string name="search_synonyms_pharmacy">மருந்தகம், மருந்துக் கடை, மெடிக்கல், பார்மசி</string>
     <string name="search_synonyms_cafe">கஃபே, காபி கடை, டீக்கடை</string>
     <string name="search_synonyms_restaurant">உணவகம், ரெஸ்டாரன்ட், சாப்பாட்டுக் கடை, மெஸ்</string>

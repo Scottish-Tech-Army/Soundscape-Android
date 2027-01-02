@@ -250,3 +250,5 @@ Left out: the iOS button names in `first_launch_permissions_location_always` (th
 - `relative_left_right_direction_ahead` «À frente»; the two scavenger-hunt callouts say «Sinal de Áudio definido em»; the three full-screen map buttons are labels with a capital; `location_detail_action_edit_hint` «notas»; `faq_why_not_every_business_question` «estabelecimentos».
 
 Not changed: `osm_helipad` (Q9), `help_config_voices_content` (Q10).
+
+**2027-01-02 — one-off faults heard on the test farm's phones, no speaker involved.** `action_no_route_active` «Não está nenhuma rota em reprodução» → «Nenhuma rota em reprodução», matching «Nenhum Sinal de Áudio ativo». AI, `unconfirmed`.

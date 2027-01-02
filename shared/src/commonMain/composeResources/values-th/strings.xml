@@ -1622,7 +1622,7 @@
     <string name="action_no_markers_saved">ไม่มีหมุดที่บันทึกไว้</string>
     <string name="action_no_location">Soundscape ยังไม่ทราบตำแหน่งของคุณ</string>
     <string name="action_no_map_data">Soundscape ยังโหลดแผนที่พื้นที่ของคุณอยู่</string>
-    <string name="action_no_route_active">ไม่มีเส้นทางที่กำลังเล่นอยู่</string>
+    <string name="action_no_route_active">ไม่มีเส้นทางที่ใช้งานอยู่</string>
     <string name="siri_type_callout">การแจ้งเตือนด้วยเสียง</string>
     <string name="siri_type_route_command">คำสั่งเส้นทาง</string>
     <string name="siri_type_list">รายการ</string>

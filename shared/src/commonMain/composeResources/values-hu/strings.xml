@@ -1127,8 +1127,8 @@
     <string name="advanced_markers_and_routes_description">Ezen a képernyőn exportálhatja vagy importálhatja a jelölőket és útvonalakat, és törölheti az összes meglévő jelölőt és útvonalat.</string>
     <string name="ui_back_button_title">Vissza</string>
     <string name="behavior_experiences_route_nav_title">Útvonal adatai</string>
-    <string name="behavior_scavenger_hunt_callout_next_flag">Irányjelző hang beállítva itt: %1$s, %2$s távolságra, %3$s. útvonalpont, összesen %4$s</string>
-    <string name="behavior_scavenger_hunt_callout_next_flag_short_route">Irányjelző hang beállítva itt: %1$s, %2$s távolságra</string>
+    <string name="behavior_scavenger_hunt_callout_next_flag">Irányjelző hang beállítva ide: %1$s, %2$s távolságra, %3$s. útvonalpont, összesen %4$s</string>
+    <string name="behavior_scavenger_hunt_callout_next_flag_short_route">Irányjelző hang beállítva ide: %1$s, %2$s távolságra</string>
     <string name="help_configuration_section_title">A Soundscape beállítása</string>
     <string name="help_getting_started_section_title">Első lépések</string>
     <string name="help_more_help_section_title">További segítség</string>

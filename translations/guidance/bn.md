@@ -225,3 +225,5 @@ Left for a speaker:
 - `osm_recycling_bin`: «পুনর্ব্যবহার বিন» → «রিসাইক্লিং বিন». Heard as: 'A reuse bin'.
 
 **2026-12-29 — endings and articles on ways and places without a name, in code (C18), no speaker involved.** The app's own words take the form that the sentence needs; map names stay as they are. The ending is joined to any word written in Bengali: «পথে», «রাস্তার কাছে», «কাম্বারনল্ডের দিকে». Latin names keep the hyphen. An AI choice, `unconfirmed`.
+
+**2027-01-02 — one-off faults heard on the test farm's phones, no speaker involved.** `directions_away_from_settlement` «%1$s থেকে দূরে» → «%1$s ছেড়ে যাচ্ছেন» ("far from" is not "moving away from"); `directions_towards_settlement` → «%2$s দূরের {bn:%1$s-এর} দিকে», so that the distance belongs to the town. AI, `unconfirmed`.

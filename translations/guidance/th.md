@@ -194,3 +194,5 @@ Words made consistent: marking a place is «ปักหมุด» (not «ท�
 - `directions_generic_train` (and 1 like it): «ทางรถไฟ» → «เส้นทางรถไฟ». Heard as: On the tram track, as if standing on it.
 - `confect_name_to_dead_end` (and 1 like it): «%1$s ไปยังทางตัน» → «%1$s ซึ่งเป็นทางตัน». Heard as: A road that goes to some dead end, as if that were a destination.
 - `osm_shelter`: «ที่พักคอย» → «ที่หลบแดดหลบฝน». Heard as: A place to stay and wait; also the name of the Covid isolation centres.
+
+**2027-01-02 — one-off faults heard on the test farm's phones, no speaker involved.** `action_no_route_active` «ไม่มีเส้นทางที่กำลังเล่นอยู่» → «ไม่มีเส้นทางที่ใช้งานอยู่», matching the no-beacon callout: a route is not "played". AI, `unconfirmed`.

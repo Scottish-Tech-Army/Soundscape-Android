@@ -320,3 +320,5 @@ Left for a speaker:
 - `action_no_route_active`: «Engin leið er í spilun» → «Engin leið er í gangi». Heard as: No route is being played back, like a video.
 
 **2026-12-29 — endings and articles on ways and places without a name, in code (C18), no speaker involved.** The app's own words take the form that the sentence needs; map names stay as they are. «Á stíg sem tengir…», «til bílastæðis», «um tröppur». An AI choice, `unconfirmed`.
+
+**2027-01-02 — one-off faults heard on the test farm's phones, no speaker involved.** «%2$s í burtu» → «fjarlægð %2$s» in the two beacon-set callouts: «í burtu» needs the accusative («64 kílómetra»), which a filled-in distance can't take. AI, `unconfirmed`.

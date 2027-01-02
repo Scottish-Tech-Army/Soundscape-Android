@@ -197,3 +197,5 @@ For a speaker, before anything else: clock directions «katika saa 3» can be he
 - `osm_car_wash`: «Kuosha Magari» → «Sehemu ya Kuosha Magari». Heard as: Washing cars, an activity.
 - `osm_clock`: «Saa» → «Saa ya Umma». Heard as: Hour, time or watch, as if the time is about to be told.
 - `osm_shelter`: «Banda la Kujikinga» → «Banda la Kujikinga na Mvua». Heard as: A shed for protecting yourself, from what is unclear.
+
+**2027-01-02 — one-off faults heard on the test farm's phones, no speaker involved.** `action_no_route_active` «Hakuna njia inayoendeshwa» → «Hakuna njia inayotumika»: «inayoendeshwa» is "being driven". AI, `unconfirmed`.

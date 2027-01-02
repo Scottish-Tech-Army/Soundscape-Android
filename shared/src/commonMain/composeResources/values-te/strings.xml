@@ -1638,7 +1638,7 @@
     <string name="action_no_markers_saved">సేవ్ చేసిన మార్కర్‌లు లేవు</string>
     <string name="action_no_location">మీరు ఎక్కడ ఉన్నారో Soundscape కి ఇంకా తెలియదు</string>
     <string name="action_no_map_data">మీ ప్రాంతపు మ్యాప్‌ను Soundscape ఇంకా లోడ్ చేస్తోంది</string>
-    <string name="action_no_route_active">ఏ రూట్ ప్లే కావడం లేదు</string>
+    <string name="action_no_route_active">రూట్ ఏదీ ప్లే కావడం లేదు</string>
     <string name="siri_type_callout">కాలౌట్</string>
     <string name="siri_type_route_command">రూట్ కమాండ్</string>
     <string name="siri_type_list">జాబితా</string>
@@ -1724,7 +1724,7 @@
     <string name="callouts_action_more_info">మరింత సమాచారం</string>
     <string name="menu_beacon_info">బీకాన్ సమాచారం</string>
     <string name="markers_action_add_to_markers">మార్కర్‌లకు జోడించు</string>
-    <string name="callouts_no_beacon_active">ఏ బీకాన్ యాక్టివ్‌గా లేదు</string>
+    <string name="callouts_no_beacon_active">బీకాన్ ఏదీ యాక్టివ్‌గా లేదు</string>
     <string name="directions_name_is_currently_street_address">%1$s ప్రస్తుత దూరం %2$s. వీధి చిరునామా %3$s.</string>
     <string name="directions_name_is_currently">%1$s ప్రస్తుత దూరం %2$s.</string>
     <string name="search_synonyms_pharmacy">మందుల దుకాణం, ఫార్మసీ, మెడికల్ షాప్, ఔషధ దుకాణం</string>

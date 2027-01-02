@@ -1398,12 +1398,12 @@ Da fatan za a ci gaba da ba da rahoton duk wata matsala, ko da ƙarama ce, ta ha
         <item quantity="other">a digiri %1$s</item>
     </plurals>
     <string name="relative_left_right_direction_ahead">Gaba</string>
-    <string name="relative_left_right_direction_ahead_left">Gaba hagu</string>
-    <string name="relative_left_right_direction_ahead_right">Gaba dama</string>
+    <string name="relative_left_right_direction_ahead_left">A gaba ta hagu</string>
+    <string name="relative_left_right_direction_ahead_right">A gaba ta dama</string>
     <string name="relative_left_right_direction_left">Hagu</string>
     <string name="relative_left_right_direction_right">Dama</string>
-    <string name="relative_left_right_direction_behind_left">Baya hagu</string>
-    <string name="relative_left_right_direction_behind_right">Baya dama</string>
+    <string name="relative_left_right_direction_behind_left">A baya ta hagu</string>
+    <string name="relative_left_right_direction_behind_right">A baya ta dama</string>
     <string name="relative_left_right_direction_behind">Baya</string>
     <string name="loading_indicator_content_description">Ana Lodawa</string>
     <string name="menu_exit_app">Fita daga Soundscape</string>
@@ -1609,7 +1609,7 @@ Da fatan za a ci gaba da ba da rahoton duk wata matsala, ko da ƙarama ce, ta ha
     <string name="confect_name_joins">%1$s tsakanin %2$s da %3$s</string>
     <string name="confect_name_via">%1$s da ke bi ta %2$s</string>
     <string name="confect_name_pavement_next_to">Titin ƙafa a gefen %1$s</string>
-    <string name="callouts_audio_beacon_distance">Siginar sauti tana a nisan %1$s a yanzu</string>
+    <string name="callouts_audio_beacon_distance">Yanzu siginar sauti tana nisan %1$s</string>
     <string name="directions_street_settlement">%1$s, %2$s</string>
     <string name="confect_name_next_to">%1$s a gefen %2$s</string>
     <string name="street_description_relative_near">A kan %1$s kusa da %2$s</string>

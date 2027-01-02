@@ -245,3 +245,5 @@ For a speaker: waypoint «matsayi» was heard as "rank" («matsayi na farko», "
 - `confect_name_next_to` (and 1 like it): «%1$s kusa da %2$s» → «%1$s a gefen %2$s». Heard as: A path near the river; a pavement near Main Street.
 
 **2026-12-31 — `check-translations.py` findings fixed, no speaker involved.** AI choices, `unconfirmed`. `osm_stone` «Dutse» → «Babban Dutse» (a single boulder); `osm_rock` keeps «Dutse». Low confidence.
+
+**2027-01-02 — one-off faults heard on the test farm's phones, no speaker involved.** `callouts_audio_beacon_distance` «Siginar sauti tana a nisan %1$s a yanzu» → «Yanzu siginar sauti tana nisan %1$s» («tana a nisan» is ungrammatical). The four diagonal directions «Gaba hagu» … → «A gaba ta hagu», «A gaba ta dama», «A baya ta hagu», «A baya ta dama». AI, `unconfirmed`.

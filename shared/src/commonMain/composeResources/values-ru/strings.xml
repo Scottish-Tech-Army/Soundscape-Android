@@ -263,7 +263,7 @@
     <string name="ui_action_button_ahead_of_me">Передо\nмной</string>
     <string name="ui_action_button_ahead_of_me_acc_hint">узнать о местах перед вами</string>
     <string name="menu_manage_callouts">Управление уточнениями</string>
-    <string name="behavior_scavenger_hunt_callout_next_flag">Маяк установлен на %1$s, %2$s от вас, %3$s из %4$s</string>
+    <string name="behavior_scavenger_hunt_callout_next_flag">Маяк установлен на %1$s, до него %2$s, %3$s из %4$s</string>
     <string name="help_configuration_section_title">Настройка Soundscape</string>
     <string name="help_getting_started_section_title">Начало работы</string>
     <string name="help_more_help_section_title">Дополнительная помощь</string>
@@ -1443,7 +1443,7 @@
     <string name="error_message_deleting_route">Не удалось удалить маршрут.</string>
     <string name="error_message_saving_route">Не удалось сохранить маршрут.</string>
     <string name="service_still_running">Служба местоположения Soundscape всё ещё работает.</string>
-    <string name="behavior_scavenger_hunt_callout_next_flag_short_route">Маяк установлен на %1$s, %2$s от вас</string>
+    <string name="behavior_scavenger_hunt_callout_next_flag_short_route">Маяк установлен на %1$s, до него %2$s</string>
     <string name="route_beacon_progress">Маяк установлен на %1$s</string>
     <string name="menu_route">Управление маршрутом</string>
     <string name="menu_route_next_waypoint">Следующая путевая точка</string>

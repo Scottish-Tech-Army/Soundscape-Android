@@ -634,8 +634,8 @@
     <string name="directions_at_junction_inline">{bn:%1$s-এর} কাছ দিয়ে</string>
     <string name="directions_road_then_inline">%1$s, %2$s</string>
     <string name="directions_on_road_and_settlement_since">%1$s ধরে, {bn:%2$s-এর} কাছে, %4$s পেরিয়ে %3$s</string>
-    <string name="directions_towards_settlement">{bn:%1$s-এর} দিকে, %2$s দূরে</string>
-    <string name="directions_away_from_settlement">%1$s থেকে দূরে, সেটি আপনার %2$s পেছনে</string>
+    <string name="directions_towards_settlement">%2$s দূরের {bn:%1$s-এর} দিকে</string>
+    <string name="directions_away_from_settlement">%1$s ছেড়ে যাচ্ছেন, সেটি আপনার %2$s পেছনে</string>
     <string name="directions_near_settlement_inline">{bn:%1$s-এর} কাছ দিয়ে</string>
     <string name="directions_close_to_settlement_inline">{bn:%1$s-এর} কাছ দিয়ে</string>
     <string name="directions_generic_train">রেললাইন</string>

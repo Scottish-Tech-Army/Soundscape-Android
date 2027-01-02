@@ -191,3 +191,5 @@ Words made consistent: service road «서비스 도로», details «세부 정�
 - `confect_name_to_via` (and 4 like it): «%3$s을(를) 지나 %2$s(으)로 이어지는 %1$s» → «%3$s을(를) 거쳐 %2$s(으)로 이어지는 %1$s». Heard as: a path that passes by some steps.
 - `street_description_since` (and 1 like it): «%1$s, %3$s부터 %2$s 지남» → «%1$s, %3$s에서 %2$s 지남». Heard as: passed 630 metres, starting from the park (understood, but ungrammatical).
 - `stationary_on_way`: «%1$s에서 움직이지 않음» → «%1$s에 멈춰 있음». Heard as: something on Main Street does not move, as if stuck.
+
+**2027-01-02 — one-off faults heard on the test farm's phones, no speaker involved.** «%4$s 중 %3$s번째» → «%4$s개 중 %3$s번째» in the beacon-set callout: «2 중» was heard as «이 중», "among these". AI, `unconfirmed`.
