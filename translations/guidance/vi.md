@@ -190,3 +190,5 @@ Left for a speaker:
 - `osm_shelter`: «Mái che trú» → «Mái che mưa nắng». Heard as: A roof for sheltering… (from what?).
 - `osm_car_wash`: «Rửa xe» → «Điểm rửa xe». Heard as: Wash the car (an action).
 - `voice_cmd_routes_list` (and 1 like it): «Các lộ trình khả dụng là,» → «Các lộ trình hiện có là,». Heard as: The usable routes are….
+
+**2027-01-02 — one-off faults heard on the test farm's phones, no speaker involved.** `directions_towards_settlement` «hướng về %1$s, cách %2$s» → «đi về phía %1$s, còn cách %2$s»: «hướng» was said twice and the distance hung. AI, `unconfirmed`.

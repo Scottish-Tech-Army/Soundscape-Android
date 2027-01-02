@@ -1638,7 +1638,7 @@ Tafadhali endelea kuripoti tatizo lolote, hata liwe dogo kiasi gani, kupitia “
     <string name="action_no_markers_saved">Hakuna alama zilizohifadhiwa</string>
     <string name="action_no_location">Soundscape bado haijui ulipo</string>
     <string name="action_no_map_data">Soundscape bado inapakia ramani ya eneo lako</string>
-    <string name="action_no_route_active">Hakuna njia inayoendeshwa</string>
+    <string name="action_no_route_active">Hakuna njia inayotumika</string>
     <string name="siri_type_callout">Tangazo la Sauti</string>
     <string name="siri_type_route_command">Amri ya Njia</string>
     <string name="siri_type_list">Orodha</string>

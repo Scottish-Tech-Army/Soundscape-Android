@@ -266,3 +266,5 @@ Left for a speaker:
 - `osm_clock`: «Saat» → «Meydan Saati». Heard as: time/hour: a time announcement that was cut off.
 - `callouts_audio_beacon_distance` (and 1 like it): «İşaret şu anda %1$s uzaklıkta» → «Sesli işaret şu anda %1$s uzaklıkta». Heard as: some sign, signal or mark is 1.2 km away.
 - `stationary_on_way`: «%1$s üzerinde hareketsiz» → «%1$s üzerinde duruyorsunuz». Heard as: something motionless on Main Street, like an object or an unconscious person.
+
+**2027-01-02 — one-off faults heard on the test farm's phones, no speaker involved.** `directions_towards_settlement` «%1$s yönünde, %2$s uzaklıkta» → «%2$s uzaklıktaki %1$s yönünde», so that the distance belongs to the town. AI, `unconfirmed`.

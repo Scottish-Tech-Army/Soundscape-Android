@@ -211,3 +211,5 @@ Left for a speaker:
 **2026-12-29 — endings and articles on ways and places without a name, in code (C18), no speaker involved.** The app's own words take the form that the sentence needs; map names stay as they are. «راستے پر», «بچوں کے پارک تک». In `confect_name_via`, `confect_name_to_dead_end*` and the two gate templates the way now comes after what it leads to («بند گلی تک راستہ»), as it already did in `confect_name_to`, and "via" is «، بذریعہ …» in all of them. An AI choice, `unconfirmed`.
 
 **2027-01-02 — heard on the test farm's phones, no speaker involved.** The `directions_cardinal_*_bound` strings say «… کی طرف جانے والا»: «… جانے کے لیے» was heard as a purpose, and stacked two postpositions when a beacon was set on the stop («کے لیے پر»). AI, `unconfirmed`.
+
+**2027-01-02 — one-off faults heard on the test farm's phones, no speaker involved.** `directions_name_continues_ahead` «سیدھ میں آگے» → «سیدھا آگے». AI, `unconfirmed`.

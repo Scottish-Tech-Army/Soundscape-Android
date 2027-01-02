@@ -249,7 +249,7 @@
     <string name="contact_support_recording_exclude">Ekki láta fylgja</string>
     <string name="ui_back_button_title">Til baka</string>
     <string name="behavior_experiences_route_nav_title">Upplýsingar um leið</string>
-    <string name="behavior_scavenger_hunt_callout_next_flag">Hljóðviti settur á %1$s, %2$s í burtu, %3$s af %4$s</string>
+    <string name="behavior_scavenger_hunt_callout_next_flag">Hljóðviti settur á %1$s, fjarlægð %2$s, %3$s af %4$s</string>
     <string name="help_configuration_section_title">Stillingar Soundscape</string>
     <string name="help_getting_started_section_title">Fyrstu skrefin</string>
     <string name="help_more_help_section_title">Meiri hjálp</string>
@@ -1435,7 +1435,7 @@ Vinsamlegast haltu áfram að láta okkur vita af öllum vandamálum, sama hvers
     <string name="error_message_deleting_route">Mistókst að eyða leiðinni.</string>
     <string name="error_message_saving_route">Mistókst að vista leið.</string>
     <string name="service_still_running">Staðsetningarþjónusta Soundscape er enn í gangi.</string>
-    <string name="behavior_scavenger_hunt_callout_next_flag_short_route">Hljóðviti settur á %1$s, %2$s í burtu</string>
+    <string name="behavior_scavenger_hunt_callout_next_flag_short_route">Hljóðviti settur á %1$s, fjarlægð %2$s</string>
     <string name="route_beacon_progress">Hljóðviti á %1$s</string>
     <string name="menu_route">Stjórnun leiða</string>
     <string name="menu_route_next_waypoint">Næsti leiðarpunktur</string>

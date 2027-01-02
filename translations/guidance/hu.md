@@ -327,3 +327,5 @@ Left for a speaker, or for code:
 - `confect_name_to_locked_gate` (and 3 like it): «%1$s bezárt kapuhoz» → «%1$s, bezárt kapuhoz vezet». Heard as: path to-a-closed-gate, with the verb missing; passage "touching the stairs" is what is forbidden.
 - `callouts_audio_beacon_distance`: «Az irányjelző hang jelenleg %1$s távolságra van» → «Az irányjelző hang helye jelenleg %1$s távolságra van». Heard as: the sound itself is 1.2 km away.
 - `osm_clock`: «Óra» → «Köztéri óra». Heard as: "hour", "o'clock" or "lesson", like a time with the number missing.
+
+**2027-01-02 — one-off faults heard on the test farm's phones, no speaker involved.** «beállítva itt:» → «beállítva ide:» in the two beacon-set callouts: «itt» is "here, where you stand", said of a place 380 m away. AI, `unconfirmed`.

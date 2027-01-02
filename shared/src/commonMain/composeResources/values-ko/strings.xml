@@ -377,7 +377,7 @@
     <string name="advanced_markers_and_routes_description">이 화면에서는 마커와 경로를 내보내거나 가져올 수 있으며, 기존의 모든 마커와 경로를 삭제할 수 있습니다.</string>
     <string name="ui_back_button_title">뒤로</string>
     <string name="behavior_experiences_route_nav_title">경로 세부 정보</string>
-    <string name="behavior_scavenger_hunt_callout_next_flag">%1$s에 비콘 설정됨, %2$s 거리, %4$s 중 %3$s번째</string>
+    <string name="behavior_scavenger_hunt_callout_next_flag">%1$s에 비콘 설정됨, %2$s 거리, %4$s개 중 %3$s번째</string>
     <string name="behavior_scavenger_hunt_callout_next_flag_short_route">%1$s에 비콘 설정됨, %2$s 거리</string>
     <string name="help_configuration_section_title">Soundscape 설정하기</string>
     <string name="help_getting_started_section_title">시작하기</string>
