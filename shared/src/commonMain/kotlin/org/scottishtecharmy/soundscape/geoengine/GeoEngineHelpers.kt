@@ -236,7 +236,19 @@ fun formatDistanceAndDirection(
         } else {
             PluralKey.DistanceMiles
         }
-        distanceText = localized?.getPlural(bigUnitKey, quantity, formatted) ?: "$formatted km"
+        // A unit that is spelled out has its own string for a decimal, because no whole number
+        // selects the form that many languages put after one: Polish "1,4 kilometra" is neither
+        // the "2 kilometry" nor the "5 kilometrów" that the plural rules can reach. The
+        // abbreviation on screen doesn't inflect, so it stays with the plural.
+        val fractionKey = when {
+            bigUnitDecimals == 0 -> null
+            bigUnitKey == PluralKey.DistanceKmA11y -> StringKey.DistanceKmFraction
+            bigUnitKey == PluralKey.DistanceMiles -> StringKey.DistanceMilesFraction
+            else -> null
+        }
+        distanceText =
+            if ((fractionKey != null) && (localized != null)) localized.get(fractionKey, formatted)
+            else localized?.getPlural(bigUnitKey, quantity, formatted) ?: "$formatted km"
     }
 
     var headingText = ""

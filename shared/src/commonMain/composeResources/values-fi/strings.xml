@@ -1500,6 +1500,8 @@ Ilmoita meille jatkossakin kaikista ongelmista, olivatpa ne kuinka pieniä tahan
         <item quantity="one">%1$s kilometri</item>
         <item quantity="other">%1$s kilometriä</item>
     </plurals>
+    <string name="distance_format_km_fraction">%1$s kilometriä</string>
+    <string name="distance_format_miles_fraction">%1$s mailia</string>
     <string name="number_decimal_separator">,</string>
     <string name="number_decimal_separator_a11y">pilkku</string>
     <string name="list_separator">,</string>

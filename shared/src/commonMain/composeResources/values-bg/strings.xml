@@ -307,6 +307,8 @@
         <item quantity="one">%1$s километър</item>
         <item quantity="other">%1$s километра</item>
     </plurals>
+    <string name="distance_format_km_fraction">%1$s километра</string>
+    <string name="distance_format_miles_fraction">%1$s мили</string>
     <plurals name="distance_format_feet">
         <item quantity="one">%1$s фут</item>
         <item quantity="other">%1$s фута</item>

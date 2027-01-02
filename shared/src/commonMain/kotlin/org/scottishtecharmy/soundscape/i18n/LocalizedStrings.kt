@@ -186,6 +186,8 @@ enum class StringKey {
     DistanceAndCompassSouthWest,
     DistanceAndCompassWest,
     DistanceAndCompassNorthWest,
+    DistanceKmFraction,
+    DistanceMilesFraction,
     DirectionsCardinalNorth,
     DirectionsCardinalNorthEast,
     DirectionsCardinalEast,

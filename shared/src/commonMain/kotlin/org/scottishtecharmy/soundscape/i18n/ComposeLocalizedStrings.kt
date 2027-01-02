@@ -167,6 +167,8 @@ import org.scottishtecharmy.soundscape.resources.directions_on_road_and_settleme
 import org.scottishtecharmy.soundscape.resources.directions_on_road_and_settlement_since
 import org.scottishtecharmy.soundscape.resources.directions_on_road_at_junction
 import org.scottishtecharmy.soundscape.resources.directions_approaching_name
+import org.scottishtecharmy.soundscape.resources.distance_format_km_fraction
+import org.scottishtecharmy.soundscape.resources.distance_format_miles_fraction
 import org.scottishtecharmy.soundscape.resources.distance_and_compass_north
 import org.scottishtecharmy.soundscape.resources.distance_and_compass_north_east
 import org.scottishtecharmy.soundscape.resources.distance_and_compass_east
@@ -391,6 +393,8 @@ class ComposeLocalizedStrings : LocalizedStrings {
         StringKey.DistanceAndCompassSouthWest -> Res.string.distance_and_compass_south_west
         StringKey.DistanceAndCompassWest -> Res.string.distance_and_compass_west
         StringKey.DistanceAndCompassNorthWest -> Res.string.distance_and_compass_north_west
+        StringKey.DistanceKmFraction -> Res.string.distance_format_km_fraction
+        StringKey.DistanceMilesFraction -> Res.string.distance_format_miles_fraction
         StringKey.DirectionsCardinalNorth -> Res.string.directions_cardinal_north
         StringKey.DirectionsCardinalNorthEast -> Res.string.directions_cardinal_north_east
         StringKey.DirectionsCardinalEast -> Res.string.directions_cardinal_east

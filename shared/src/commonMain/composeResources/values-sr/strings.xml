@@ -702,6 +702,8 @@
         <item quantity="few">%1$s километра</item>
         <item quantity="other">%1$s километара</item>
     </plurals>
+    <string name="distance_format_km_fraction">%1$s километра</string>
+    <string name="distance_format_miles_fraction">%1$s миље</string>
     <plurals name="distance_format_feet">
         <item quantity="one">%1$s стопа</item>
         <item quantity="few">%1$s стопе</item>

@@ -1341,6 +1341,8 @@
         <item quantity="one">%1$s किलोमीटर</item>
         <item quantity="other">%1$s किलोमीटर</item>
     </plurals>
+    <string name="distance_format_km_fraction">%1$s किलोमीटर</string>
+    <string name="distance_format_miles_fraction">%1$s मैल</string>
     <plurals name="distance_format_feet">
         <item quantity="one">%1$s फूट</item>
         <item quantity="other">%1$s फूट</item>

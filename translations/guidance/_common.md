@@ -808,3 +808,20 @@ English keep the old wording.
 with its unit, already in the case its number needs, so nothing in the string may depend on that
 case.
 
+## C35 — A spoken decimal distance has its own unit string (code, 2027-01-02)
+
+Found by reading what the test farm's phones said in 46 languages (2027-01-01).
+
+Plural forms are chosen from a whole number, so "1.4 kilometres" took the form of 2 (or of 1 in
+the languages of `singularFractionLanguages`). In Polish, Czech, Slovak, Lithuanian and Ukrainian
+the form after a decimal is the genitive singular, which no whole number selects: «0,1 kilometry»
+was said for «0,1 kilometra», «0,3 kilometry» for «0,3 kilometru», «1 kablelis 7 kilometrai» for
+«… kilometro».
+
+`distance_format_km_fraction` and `distance_format_miles_fraction` are now used for every spoken
+distance with a decimal place. In the other languages they are the form that was already spoken.
+The abbreviated «km» on screen still goes through the plural, because it doesn't inflect.
+
+**How to apply:** `%1$s` there is never a whole number. When a language's `distance_format_km_a11y`
+or `distance_format_miles` changes, check its `_fraction` string too.
+

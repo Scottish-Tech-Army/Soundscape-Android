@@ -1278,6 +1278,8 @@
         <item quantity="one">%1$s کلومیٹر</item>
         <item quantity="other">%1$s کلومیٹر</item>
     </plurals>
+    <string name="distance_format_km_fraction">%1$s کلومیٹر</string>
+    <string name="distance_format_miles_fraction">%1$s میل</string>
     <plurals name="distance_format_feet">
         <item quantity="one">%1$s فٹ</item>
         <item quantity="other">%1$s فٹ</item>

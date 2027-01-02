@@ -736,6 +736,8 @@
         <item quantity="one">%1$s কিলোমিটার</item>
         <item quantity="other">%1$s কিলোমিটার</item>
     </plurals>
+    <string name="distance_format_km_fraction">%1$s কিলোমিটার</string>
+    <string name="distance_format_miles_fraction">%1$s মাইল</string>
     <plurals name="distance_format_feet">
         <item quantity="one">%1$s ফুট</item>
         <item quantity="other">%1$s ফুট</item>

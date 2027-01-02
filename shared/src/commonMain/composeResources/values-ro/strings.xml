@@ -1506,6 +1506,8 @@ Te rugăm să continui să ne raportezi orice problemă, oricât de mică, prin 
         <item quantity="few">%1$s kilometri</item>
         <item quantity="other">%1$s de kilometri</item>
     </plurals>
+    <string name="distance_format_km_fraction">%1$s kilometri</string>
+    <string name="distance_format_miles_fraction">%1$s mile</string>
     <string name="number_decimal_separator">,</string>
     <string name="number_decimal_separator_a11y">virgulă</string>
     <string name="list_separator">,</string>

@@ -1355,6 +1355,8 @@
         <item quantity="many">%1$s كيلومترًا</item>
         <item quantity="other">%1$s كيلومتر</item>
     </plurals>
+    <string name="distance_format_km_fraction">%1$s كيلومتر</string>
+    <string name="distance_format_miles_fraction">%1$s ميل</string>
     <plurals name="distance_format_feet">
         <item quantity="zero">%1$s قدم</item>
         <item quantity="one">%1$s قدم</item>

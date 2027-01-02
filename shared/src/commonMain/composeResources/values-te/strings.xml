@@ -1129,6 +1129,8 @@
         <item quantity="one">%1$s కిలోమీటరు</item>
         <item quantity="other">%1$s కిలోమీటర్లు</item>
     </plurals>
+    <string name="distance_format_km_fraction">%1$s కిలోమీటర్లు</string>
+    <string name="distance_format_miles_fraction">%1$s మైళ్ళు</string>
     <plurals name="distance_format_feet">
         <item quantity="one">%1$s అడుగు</item>
         <item quantity="other">%1$s అడుగులు</item>

@@ -364,6 +364,8 @@
         <item quantity="one">%1$s ਕਿਲੋਮੀਟਰ</item>
         <item quantity="other">%1$s ਕਿਲੋਮੀਟਰ</item>
     </plurals>
+    <string name="distance_format_km_fraction">%1$s ਕਿਲੋਮੀਟਰ</string>
+    <string name="distance_format_miles_fraction">%1$s ਮੀਲ</string>
     <plurals name="distance_format_feet">
         <item quantity="one">%1$s ਫੁੱਟ</item>
         <item quantity="other">%1$s ਫੁੱਟ</item>

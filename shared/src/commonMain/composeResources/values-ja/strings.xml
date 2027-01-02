@@ -1494,6 +1494,8 @@
     <plurals name="distance_format_km_a11y">
         <item quantity="other">%1$s キロメートル</item>
     </plurals>
+    <string name="distance_format_km_fraction">%1$s キロメートル</string>
+    <string name="distance_format_miles_fraction">%1$s マイル</string>
     <string name="number_decimal_separator">.</string>
     <string name="number_decimal_separator_a11y">点</string>
     <string name="list_separator">、</string>

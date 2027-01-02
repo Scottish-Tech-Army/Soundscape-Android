@@ -1506,6 +1506,8 @@ Sigue informándonos de cualquier problema, por pequeño que sea, a través de �
         <item quantity="many">%1$s kilómetros</item>
         <item quantity="other">%1$s kilómetros</item>
     </plurals>
+    <string name="distance_format_km_fraction">%1$s kilómetros</string>
+    <string name="distance_format_miles_fraction">%1$s millas</string>
     <string name="number_decimal_separator">,</string>
     <string name="number_decimal_separator_a11y">coma</string>
     <string name="list_separator">,</string>

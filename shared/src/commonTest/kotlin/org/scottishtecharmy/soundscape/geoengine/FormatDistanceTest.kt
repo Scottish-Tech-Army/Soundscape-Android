@@ -48,17 +48,23 @@ class FormatDistanceTest {
         )
 
     /**
-     * A fraction can't reach the plural rules, which only ever see a whole number, so each
-     * language names the whole number that falls in the category its fractional wording lives in.
-     * English puts "1.4" with the plural; French puts "1,4 kilomètre" with the singular, because
-     * its CLDR "one" covers an integer part of 0 or 1.
+     * A fraction can't reach the plural rules, which only ever see a whole number. A unit that
+     * is spelled out has a string of its own for one, because the form after a decimal is often
+     * one that no whole number selects: Polish "1,4 kilometra". The abbreviation on screen still
+     * goes through the plural, with the whole number that the language names: French puts "1,4
+     * km" with the singular, because its CLDR "one" covers an integer part of 0 or 1.
      */
     @Test
-    fun fractionalBigUnitsTakeTheLanguagesOwnQuantity() {
+    fun fractionalBigUnitsHaveTheirOwnString() {
         val french = FakeLocalizedStrings(fractionalPluralQuantity = 1)
         assertEquals(
-            "DistanceKmA11y[1](1 point 4)",
+            "DistanceKmFraction(1 point 4)",
             formatDistanceAndDirection(1400.0, null, french, forAccessibility = true),
+        )
+        assertEquals("DistanceKmFraction(1.4)", formatDistanceAndDirection(1400.0, null, french))
+        assertEquals(
+            "DistanceKm[1](1.4)",
+            formatDistanceAndDirection(1400.0, null, french, abbreviatedUnit = true),
         )
         // A whole number of big units is unaffected - it selects on itself in every language.
         assertEquals(
@@ -162,9 +168,9 @@ class FormatDistanceTest {
 
     @Test
     fun bigUnitsUnderTenGetOneDecimalPlace() {
-        assertEquals("DistanceKmA11y[2](1.4)", format(1400.0))
-        assertEquals("DistanceKmA11y[2](3.5)", format(3456.0))
-        assertEquals("DistanceKmA11y[2](9.9)", format(9876.0))
+        assertEquals("DistanceKmFraction(1.4)", format(1400.0))
+        assertEquals("DistanceKmFraction(3.5)", format(3456.0))
+        assertEquals("DistanceKmFraction(9.9)", format(9876.0))
     }
 
     /**
@@ -200,8 +206,8 @@ class FormatDistanceTest {
     @Test
     fun aboveThirtyMilesPerHourEverythingIsInBigUnits() {
         val fast = UserGeometry.BIG_UNIT_SPEED_THRESHOLD_MPS + 1.0
-        assertEquals("DistanceKmA11y[2](0.2)", format(155.0, speed = fast))
-        assertEquals("DistanceKmA11y[2](0.8)", format(800.0, speed = fast))
+        assertEquals("DistanceKmFraction(0.2)", format(155.0, speed = fast))
+        assertEquals("DistanceKmFraction(0.8)", format(800.0, speed = fast))
     }
 
     @Test
@@ -225,7 +231,7 @@ class FormatDistanceTest {
      */
     @Test
     fun onlyTextOnScreenAbbreviatesTheUnit() {
-        assertEquals("DistanceKmA11y[2](1.4)", format(1400.0))
+        assertEquals("DistanceKmFraction(1.4)", format(1400.0))
         assertEquals(
             "DistanceKm[2](1.4)",
             formatDistanceAndDirection(1400.0, null, localized, abbreviatedUnit = true)
@@ -240,7 +246,7 @@ class FormatDistanceTest {
     fun aLanguageWhoseVoicesSkipTheDecimalMarkHearsItAsAWord() {
         val strings = FakeLocalizedStrings(decimalMarkSpokenAsWord = true)
         assertEquals(
-            "DistanceKmA11y[2](1 point 4)", formatDistanceAndDirection(1400.0, null, strings)
+            "DistanceKmFraction(1 point 4)", formatDistanceAndDirection(1400.0, null, strings)
         )
         assertEquals("DistanceKmA11y[12](12)", formatDistanceAndDirection(12345.0, null, strings))
         assertEquals(
@@ -256,8 +262,8 @@ class FormatDistanceTest {
      */
     @Test
     fun accessibilityBigUnitsSpellOutTheDecimalPoint() {
-        assertEquals("DistanceKmA11y[2](3 point 5)", formatForA11y(3456.0))
-        assertEquals("DistanceKmA11y[2](1 point 4)", formatForA11y(1400.0))
+        assertEquals("DistanceKmFraction(3 point 5)", formatForA11y(3456.0))
+        assertEquals("DistanceKmFraction(1 point 4)", formatForA11y(1400.0))
     }
 
     /**
@@ -283,7 +289,7 @@ class FormatDistanceTest {
     @Test
     fun accessibilityHonoursTheBigUnitSpeedThreshold() {
         val fast = UserGeometry.BIG_UNIT_SPEED_THRESHOLD_MPS + 1.0
-        assertEquals("DistanceKmA11y[2](0 point 2)", formatForA11y(155.0, speed = fast))
+        assertEquals("DistanceKmFraction(0 point 2)", formatForA11y(155.0, speed = fast))
         assertEquals("DistanceMeters[160](160)", formatForA11y(155.0))
     }
 
@@ -294,7 +300,7 @@ class FormatDistanceTest {
     @Test
     fun accessibilityImperialSpellsOutTheDecimalPoint() {
         metric = false
-        assertEquals("DistanceMiles[2](3 point 1)", formatForA11y(5000.0))
+        assertEquals("DistanceMilesFraction(3 point 1)", formatForA11y(5000.0))
         assertEquals("DistanceMiles[12](12)", formatForA11y(20000.0))
         assertEquals("DistanceFeet[110](110)", formatForA11y(35.0))
     }
@@ -307,7 +313,7 @@ class FormatDistanceTest {
     @Test
     fun onlyExactlyOneBigUnitSelectsTheSingularForm() {
         assertEquals("DistanceKmA11y[1](1)", format(1000.0))
-        assertEquals("DistanceKmA11y[2](1.1)", format(1100.0))
+        assertEquals("DistanceKmFraction(1.1)", format(1100.0))
         assertEquals("DistanceKmA11y[2](2)", format(2000.0))
         metric = false
         assertEquals("DistanceMiles[1](1)", format(1609.0))
@@ -349,6 +355,6 @@ class FormatDistanceTest {
         // 20000m is 12.4 miles, past the point where the decimal place is dropped.
         assertEquals("DistanceMiles[12](12)", format(20000.0))
         // 5000m is 3.1 miles.
-        assertEquals("DistanceMiles[2](3.1)", format(5000.0))
+        assertEquals("DistanceMilesFraction(3.1)", format(5000.0))
     }
 }
