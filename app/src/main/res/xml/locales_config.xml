@@ -46,5 +46,7 @@
     <locale android:name="uk" /> <!-- Ukrainian -->
     <locale android:name="ur" /> <!-- Urdu -->
     <locale android:name="vi" /> <!-- Vietnamese -->
-    <locale android:name="zh" /> <!-- Chinese -->
+    <!-- With its region, as the folder values-zh-rCN has it. A bare "zh" set from the system's
+         app language list matches no Compose resources, and the app came up in English. -->
+    <locale android:name="zh-CN" /> <!-- Chinese (Simplified) -->
 </locale-config>
