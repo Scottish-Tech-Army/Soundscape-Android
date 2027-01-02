@@ -790,6 +790,9 @@ private val frenchTypes: Map<String, NounType> = buildMap {
         "faubourg", "quartier", "rang", "croissant", "lotissement", "domaine")
     words(NounType(Gender.F), "pharmacie", "maison", "mairie", "crèche", "boucherie", "gare", "salle",
         "boulangerie", "porte", "bibliothèque", "piscine", "station", "banque", "poste", "clinique")
+    // The app's own labels for a bus or tram stop and a ferry terminal: «à l’Arrêt de bus : Walnut Road»
+    words(NounType(Gender.M, elides = true), "arrêt")
+    words(NounType(Gender.M), "terminal")
     words(NounType(Gender.F, elides = true), "école", "église")
     words(NounType(Gender.M), "centre", "collège", "gymnase", "lycée", "château", "stade", "café",
         "cimetière", "marché", "musée", "théâtre", "cinéma", "restaurant", "supermarché", "magasin",
@@ -872,7 +875,7 @@ private val spanishOwnWords: Map<String, String> = buildMap {
     put("escaleras", "las ")
 }
 private val spanishOwnWordsLongestFirst = spanishOwnWords.keys.sortedByDescending { it.length }
-private val spanishConnectors = setOf("hacia", "entre", "vía", "junto")
+private val spanishConnectors = setOf("hacia", "entre", "vía", "junto", "por")
 
 private val spanishFeminineOrdinal = Regex("^\\d+[aª]$")
 private val spanishMasculineOrdinal = Regex("^\\d+[oº]$")
@@ -963,6 +966,16 @@ private fun italianPhrase(preposition: String, name: String): String {
         val opening = italianArticulated[preposition.lowercase()]?.let { capitaliseLike(preposition, it[index]) }
             ?: "$preposition ${italianPlainArticles[index]}"
         return opening + (if (index == 3) "" else " ") + ownWord + name.substring(ownWord.length)
+    }
+    // One of them as a label in front of a name: «alla stazione ferroviaria Maryhill», «dopo la fermata
+    // dell'autobus Walnut Road». See [nameAfterLabel].
+    for (label in italianOwnWordsLongestFirst) {
+        if (!name.startsWith(label, ignoreCase = true)) continue
+        val rest = nameAfterLabel(label, name.substring(label.length)) ?: continue
+        val index = italianOwnWords.getValue(label)
+        val opening = italianArticulated[preposition.lowercase()]?.let { capitaliseLike(preposition, it[index]) }
+            ?: "$preposition ${italianPlainArticles[index]}"
+        return opening + (if (index == 3) "" else " ") + label + rest
     }
     val forms = italianArticulated[preposition.lowercase()] ?: return "$preposition $name"
     val normalised = name.replace("L'", "L’")
@@ -1124,7 +1137,7 @@ private val catalanTypes: Map<String, NounType> = buildMap {
     words(NounType(Gender.M, elides = true, lowercase = true), "aparcament")
     words(NounType(Gender.F, lowercase = true, plural = true), "escales")
     words(NounType(Gender.F), "biblioteca", "universitat", "farmàcia", "parada", "piscina",
-        "parròquia", "platja", "casa", "torre")
+        "parròquia", "platja", "casa", "torre", "terminal")
     words(NounType(Gender.F, elides = true), "estació", "escola", "església", "ermita")
     words(NounType(Gender.M), "parc", "mercat", "museu", "teatre", "restaurant", "centre", "jardí",
         "cementiri", "poliesportiu", "banc", "castell", "monestir", "camp", "palau", "col·legi")

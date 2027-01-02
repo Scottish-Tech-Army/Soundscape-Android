@@ -176,7 +176,7 @@ class Way : MvtFeature() {
     ): String {
 
         var destinationModifier: Any? = null
-        var passesModifier: Any?
+        var passesModifier: Any? = null
         var result = displayName
         var genericName = (result == null)
         var passesString = ""
@@ -266,17 +266,16 @@ class Way : MvtFeature() {
                                 destinationModifier,
                                 result,
                                 passesString,
+                                passesModifier,
                                 strings,
                                 gateOnly = true
                             )
                         }
 
                         return if (passesString.isNotEmpty()) {
-                            strings?.getOrNull(
-                                StringKey.ConfectNameToVia,
-                                result,
-                                destinationModifier,
-                                passesString
+                            viaName(
+                                strings, StringKey.ConfectNameToVia, passesModifier, passesString,
+                                result, destinationModifier
                             )
                                 ?: "$result to $destinationModifier via $passesString"
                         } else {
@@ -304,14 +303,12 @@ class Way : MvtFeature() {
         if (destinationModifier != null) {
             if (isDeadEnd(destinationModifier)) {
                 // A named way keeps its name however short the way to the gate is
-                return deadEndName(destinationModifier, result, passesString, strings, gateOnly = false)
+                return deadEndName(destinationModifier, result, passesString, passesModifier, strings, gateOnly = false)
             }
             return if (passesString.isNotEmpty()) {
-                strings?.getOrNull(
-                    StringKey.ConfectNameToVia,
-                    result,
-                    destinationModifier,
-                    passesString
+                viaName(
+                    strings, StringKey.ConfectNameToVia, passesModifier, passesString,
+                    result, destinationModifier
                 )
                     ?: "$result to $destinationModifier via $passesString"
             } else {
@@ -320,7 +317,7 @@ class Way : MvtFeature() {
             }
         } else {
             return if (passesString.isNotEmpty()) {
-                strings?.getOrNull(StringKey.ConfectNameVia, result, passesString)
+                viaName(strings, StringKey.ConfectNameVia, passesModifier, passesString, result)
                     ?: "$result via $passesString"
             } else {
                 // This is a path/service/track with no other qualifiers, so just return the name
@@ -732,6 +729,7 @@ private fun deadEndName(
     deadEnd: Any,
     way: String,
     passes: String,
+    passesKind: Any?,
     strings: LocalizedStrings?,
     gateOnly: Boolean
 ): String {
@@ -740,7 +738,7 @@ private fun deadEndName(
             if (gateOnly && (deadEnd as String).endsWith(GATE_ONLY_SUFFIX))
                 return strings?.getOrNull(StringKey.ConfectNameLockedGate) ?: "Locked gate"
             return if (passes.isNotEmpty())
-                strings?.getOrNull(StringKey.ConfectNameToLockedGateVia, way, passes)
+                viaName(strings, StringKey.ConfectNameToLockedGateVia, passesKind, passes, way)
                     ?: "$way to locked gate via $passes"
             else
                 strings?.getOrNull(StringKey.ConfectNameToLockedGate, way) ?: "$way to locked gate"
@@ -750,7 +748,7 @@ private fun deadEndName(
             if (gateOnly && (deadEnd as String).endsWith(GATE_ONLY_SUFFIX))
                 return strings?.getOrNull(StringKey.ConfectNameNoAccessGate) ?: "No-access gate"
             return if (passes.isNotEmpty())
-                strings?.getOrNull(StringKey.ConfectNameToNoAccessGateVia, way, passes)
+                viaName(strings, StringKey.ConfectNameToNoAccessGateVia, passesKind, passes, way)
                     ?: "$way to no-access gate via $passes"
             else
                 strings?.getOrNull(StringKey.ConfectNameToNoAccessGate, way)
@@ -758,7 +756,7 @@ private fun deadEndName(
         }
 
         null -> return if (passes.isNotEmpty()) {
-            strings?.getOrNull(StringKey.ConfectNameToDeadEndVia, way, passes)
+            viaName(strings, StringKey.ConfectNameToDeadEndVia, passesKind, passes, way)
                 ?: "$way to dead end via $passes"
         } else {
             strings?.getOrNull(StringKey.ConfectNameToDeadEnd, way) ?: "$way to dead end"
@@ -1225,3 +1223,39 @@ class WayGenerator(val transit: Boolean = false) {
  * leaves in rather than where a bend takes it.
  */
 private const val HEADING_SAMPLE_METRES = 10.0
+
+// The "via" descriptions written out whole for each thing a way can pass. A language's word for
+// "via" depends on it (up the steps, through the tunnel, across the bridge), and the noun takes a
+// case or an article that a filled-in word can't.
+private val wholeViaNames: Map<Pair<StringKey, String>, StringKey> = mapOf(
+    StringKey.ConfectNameVia to "steps" to StringKey.ConfectNameViaSteps,
+    StringKey.ConfectNameVia to "tunnel" to StringKey.ConfectNameViaTunnel,
+    StringKey.ConfectNameVia to "bridge" to StringKey.ConfectNameViaBridge,
+    StringKey.ConfectNameToVia to "steps" to StringKey.ConfectNameToViaSteps,
+    StringKey.ConfectNameToVia to "tunnel" to StringKey.ConfectNameToViaTunnel,
+    StringKey.ConfectNameToVia to "bridge" to StringKey.ConfectNameToViaBridge,
+    StringKey.ConfectNameToDeadEndVia to "steps" to StringKey.ConfectNameToDeadEndViaSteps,
+    StringKey.ConfectNameToDeadEndVia to "tunnel" to StringKey.ConfectNameToDeadEndViaTunnel,
+    StringKey.ConfectNameToDeadEndVia to "bridge" to StringKey.ConfectNameToDeadEndViaBridge,
+    StringKey.ConfectNameToLockedGateVia to "steps" to StringKey.ConfectNameToLockedGateViaSteps,
+    StringKey.ConfectNameToLockedGateVia to "tunnel" to StringKey.ConfectNameToLockedGateViaTunnel,
+    StringKey.ConfectNameToLockedGateVia to "bridge" to StringKey.ConfectNameToLockedGateViaBridge,
+    StringKey.ConfectNameToNoAccessGateVia to "steps" to StringKey.ConfectNameToNoAccessGateViaSteps,
+    StringKey.ConfectNameToNoAccessGateVia to "tunnel" to StringKey.ConfectNameToNoAccessGateViaTunnel,
+    StringKey.ConfectNameToNoAccessGateVia to "bridge" to StringKey.ConfectNameToNoAccessGateViaBridge,
+)
+
+/**
+ * The [generic] "via" description of a way. [kind] is what it passes as the tiles name it, and
+ * [passes] is that in the user's language, for a kind that has no string of its own.
+ */
+private fun viaName(
+    strings: LocalizedStrings?,
+    generic: StringKey,
+    kind: Any?,
+    passes: String,
+    vararg names: Any?
+): String? {
+    val whole = wholeViaNames[generic to kind?.toString()]
+    return whole?.let { strings?.getOrNull(it, *names) } ?: strings?.getOrNull(generic, *names, passes)
+}

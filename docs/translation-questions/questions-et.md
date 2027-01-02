@@ -174,7 +174,21 @@ kõlas nagu lahtiolekuaeg. Uut sõnastust ei ole ükski emakeelne kõneleja kont
 **Küsimus:** kas „kella kolme suunas“ on suunana arusaadav ja loomulik, või
 ütleksite teisiti?
 
-### Q9 — Midagi muud? *(Anything else)*
+### Q9 — „Marker“ *(Marker)*
+
+**Millal see kõlab:** kui salvestate koha, et rakendus seda edaspidi nimetaks,
+ja kui küsite lähedal asuvaid salvestatud kohti.
+
+**Inglise keeles:** „Marker“, „There are no nearby markers“.
+
+**Kuidas see praegu kõlab:** „Marker“, „Lähedal ei ole markereid“.
+
+**Mis meid kahtlema paneb:** „marker“ on eesti keeles ka viltpliiats.
+
+**Küsimus:** kas „marker“ on salvestatud koha kohta arusaadav, või ütleksite
+näiteks „tähis“?
+
+### Q10 — Midagi muud? *(Anything else)*
 
 Kui mõni lause kõlab nagu tõlge inglise keelest, on liiga pikk või ebaselge,
 andke teada.

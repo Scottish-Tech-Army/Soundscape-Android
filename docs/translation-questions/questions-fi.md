@@ -159,17 +159,17 @@ kellotaulu on valinnainen asetus.)
 
 **Kysymys:** miten sanoisit tämän?
 
-### Q7 — "Polku, Portaat reitillä" *(Way description with "via", changed 2026-12-29)*
+### Q7 — "Polku, portaat reitillä" *(Way description with "via", changed 2026-12-29)*
 
 **Milloin sen kuulee:** kävellessä, kun ohitat sivutien, joka kulkee jonkin toisen väylän, esimerkiksi portaiden, kautta.
 
-**Englanniksi:** "%1$s via %2$s", esimerkiksi "Path via Steps".
+**Englanniksi:** "Path via steps".
 
-**Nyt se kuulostaa tältä:** "Polku, Portaat reitillä". Aiemmin se oli "Polku kulkien kohteen Portaat kautta", mikä kuulosti siltä, että Portaat on paikan nimi.
+**Nyt se kuulostaa tältä:** "Polku, portaat reitillä". Aiemmin se oli "Polku kulkien kohteen Portaat kautta", mikä kuulosti siltä, että Portaat on paikan nimi.
 
-**Mikä meitä epäilyttää:** muoto ei vaadi nimen taivuttamista, mutta voi kuulostaa kankealta.
+**Mikä meitä epäilyttää:** muoto voi kuulostaa kankealta. Ilmaus on nyt kirjoitettu kokonaan portaille, sillalle ja tunnelille, joten sanan voi taivuttaa.
 
-**Kysymys:** kuulostaako tämä hyväksyttävältä? Miten sanoisit sen niin, ettei nimeä tarvitse taivuttaa?
+**Kysymys:** kuulostaako tämä hyväksyttävältä? Sanoisitko mieluummin esimerkiksi "Polku portaiden kautta"?
 
 ### Q8 — Jotain muuta? *(Anything else)*
 

@@ -542,3 +542,5 @@ Left for a speaker, or for code:
 - `confect_name_joins`: «%1$s qui relie %2$s et %3$s» → «%1$s {fr:entre %2$s} {fr:et %3$s}». Heard as: the road that links "Parking" and Station Road.
 - `action_beacon_started` (and 3 like it): «Balise sonore définie sur %1$s» → «Balise sonore placée sur %1$s». Heard as: audio beacon "defined on" the library.
 - `confect_name_no_access_gate` (and 1 like it): «Barrière à accès interdit» → «Barrière, accès interdit». Heard as: a barrier "with forbidden access".
+
+**2027-01-02 — "via steps" is now a whole string (C37).** The question sheet's Q2 quotes the new wording and asks whether the noun should be declined; the open question above it still describes the old, filled-in form.

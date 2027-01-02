@@ -27,7 +27,10 @@ class GrammarMarkerStringsTest {
         "confect_name_next_to", "confect_name_to_dead_end", "confect_name_to_dead_end_via",
         "confect_name_to_locked_gate", "confect_name_to_locked_gate_via",
         "confect_name_to_no_access_gate", "confect_name_to_no_access_gate_via",
-    )
+    ) + listOf(
+        "confect_name_via", "confect_name_to_via", "confect_name_to_dead_end_via",
+        "confect_name_to_locked_gate_via", "confect_name_to_no_access_gate_via",
+    ).flatMap { via -> listOf("steps", "tunnel", "bridge").map { "${via}_$it" } }
 
     private val articles = mapOf(
         "sv" to listOf("På en ", "På ett "),

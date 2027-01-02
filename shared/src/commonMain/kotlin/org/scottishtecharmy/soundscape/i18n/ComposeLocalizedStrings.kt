@@ -60,6 +60,21 @@ import org.scottishtecharmy.soundscape.resources.confect_name_to_locked_gate_via
 import org.scottishtecharmy.soundscape.resources.confect_name_locked_gate
 import org.scottishtecharmy.soundscape.resources.confect_name_to_no_access_gate
 import org.scottishtecharmy.soundscape.resources.confect_name_to_no_access_gate_via
+import org.scottishtecharmy.soundscape.resources.confect_name_via_steps
+import org.scottishtecharmy.soundscape.resources.confect_name_via_tunnel
+import org.scottishtecharmy.soundscape.resources.confect_name_via_bridge
+import org.scottishtecharmy.soundscape.resources.confect_name_to_via_steps
+import org.scottishtecharmy.soundscape.resources.confect_name_to_via_tunnel
+import org.scottishtecharmy.soundscape.resources.confect_name_to_via_bridge
+import org.scottishtecharmy.soundscape.resources.confect_name_to_dead_end_via_steps
+import org.scottishtecharmy.soundscape.resources.confect_name_to_dead_end_via_tunnel
+import org.scottishtecharmy.soundscape.resources.confect_name_to_dead_end_via_bridge
+import org.scottishtecharmy.soundscape.resources.confect_name_to_locked_gate_via_steps
+import org.scottishtecharmy.soundscape.resources.confect_name_to_locked_gate_via_tunnel
+import org.scottishtecharmy.soundscape.resources.confect_name_to_locked_gate_via_bridge
+import org.scottishtecharmy.soundscape.resources.confect_name_to_no_access_gate_via_steps
+import org.scottishtecharmy.soundscape.resources.confect_name_to_no_access_gate_via_tunnel
+import org.scottishtecharmy.soundscape.resources.confect_name_to_no_access_gate_via_bridge
 import org.scottishtecharmy.soundscape.resources.confect_name_no_access_gate
 import org.scottishtecharmy.soundscape.resources.confect_name_to_via
 import org.scottishtecharmy.soundscape.resources.confect_name_via
@@ -275,6 +290,9 @@ class ComposeLocalizedStrings : LocalizedStrings {
     override fun getOrNull(key: StringKey, vararg args: Any?): String? =
         runCatching { get(key, *args) }.getOrNull()
 
+    override fun template(key: StringKey): String? =
+        runCatching { runBlocking { getString(resId(key)) } }.getOrNull()
+
     override fun getPlural(key: PluralKey, quantity: Int, vararg args: Any?): String =
         runBlocking {
             resolveGrammarMarkers(
@@ -335,6 +353,21 @@ class ComposeLocalizedStrings : LocalizedStrings {
         StringKey.ConfectNameLockedGate -> Res.string.confect_name_locked_gate
         StringKey.ConfectNameToNoAccessGate -> Res.string.confect_name_to_no_access_gate
         StringKey.ConfectNameToNoAccessGateVia -> Res.string.confect_name_to_no_access_gate_via
+        StringKey.ConfectNameViaSteps -> Res.string.confect_name_via_steps
+        StringKey.ConfectNameViaTunnel -> Res.string.confect_name_via_tunnel
+        StringKey.ConfectNameViaBridge -> Res.string.confect_name_via_bridge
+        StringKey.ConfectNameToViaSteps -> Res.string.confect_name_to_via_steps
+        StringKey.ConfectNameToViaTunnel -> Res.string.confect_name_to_via_tunnel
+        StringKey.ConfectNameToViaBridge -> Res.string.confect_name_to_via_bridge
+        StringKey.ConfectNameToDeadEndViaSteps -> Res.string.confect_name_to_dead_end_via_steps
+        StringKey.ConfectNameToDeadEndViaTunnel -> Res.string.confect_name_to_dead_end_via_tunnel
+        StringKey.ConfectNameToDeadEndViaBridge -> Res.string.confect_name_to_dead_end_via_bridge
+        StringKey.ConfectNameToLockedGateViaSteps -> Res.string.confect_name_to_locked_gate_via_steps
+        StringKey.ConfectNameToLockedGateViaTunnel -> Res.string.confect_name_to_locked_gate_via_tunnel
+        StringKey.ConfectNameToLockedGateViaBridge -> Res.string.confect_name_to_locked_gate_via_bridge
+        StringKey.ConfectNameToNoAccessGateViaSteps -> Res.string.confect_name_to_no_access_gate_via_steps
+        StringKey.ConfectNameToNoAccessGateViaTunnel -> Res.string.confect_name_to_no_access_gate_via_tunnel
+        StringKey.ConfectNameToNoAccessGateViaBridge -> Res.string.confect_name_to_no_access_gate_via_bridge
         StringKey.ConfectNameNoAccessGate -> Res.string.confect_name_no_access_gate
         StringKey.ConfectNamePavementNextTo -> Res.string.confect_name_pavement_next_to
         StringKey.ConfectNamePavement -> Res.string.confect_name_pavement

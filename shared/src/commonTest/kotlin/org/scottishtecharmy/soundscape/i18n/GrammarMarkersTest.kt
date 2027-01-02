@@ -550,6 +550,12 @@ class GrammarMarkersTest {
         assertEquals("பூங்காவில்", f("{ta:பூங்கா இல்}"))
         assertEquals("பாதைக்கு மேலே", f("{ta:பாதை-க்கு} மேலே"))
         assertEquals("திருவள்ளூருக்கு", f("{ta:திருவள்ளூர்-க்கு}"))
+        // «இடையே» takes the dative and «உம்» on both: street_description_between
+        assertEquals(
+            "நடைவழியில், பாலத்துக்கும் படிக்கட்டுகளுக்கும் இடையே",
+            f("{ta:நடைவழி இல்}, {ta:பாலம்-க்கு}ம் {ta:படிக்கட்டுகள்-க்கு}ம் இடையே"),
+        )
+        assertEquals("Hope Street-க்கும் Bath Street-க்கும் இடையே", f("{ta:Hope Street-க்கு}ம் {ta:Bath Street-க்கு}ம் இடையே"))
         assertEquals("ரயில் நிலையத்தை நெருங்குகிறீர்கள்", f("{ta:ரயில் நிலையம்-ஐ} நெருங்குகிறீர்கள்"))
         assertEquals("சென்னையிலிருந்து விலகி", f("{ta:சென்னை இலிருந்து} விலகி"))
     }
@@ -1179,5 +1185,18 @@ class GrammarMarkersTest {
         )
         // A name that only starts like one of the app's words is still a name
         assertEquals("Na Park Tivoli", f("Na {pl-loc:Park Tivoli}"))
+    }
+
+    /** The same for the article in Italian, French and Catalan: «Ti stai avvicinando a Stazione ferroviaria…» */
+    @Test
+    fun aLabelInFrontOfANameTakesItsArticle() {
+        val f = ::resolveGrammarMarkers
+        assertEquals("alla stazione ferroviaria Maryhill", f("{it:a Stazione ferroviaria Maryhill}"))
+        assertEquals("dopo la fermata dell'autobus Walnut Road", f("{it:dopo Fermata dell'autobus: Walnut Road}"))
+        assertEquals("al terminal dei traghetti Gourock", f("{it:a Terminal dei traghetti Gourock}"))
+        assertEquals("Su Strada del Vino", f("{it:Su Strada del Vino}"))
+        assertEquals("à l’Arrêt de bus : Walnut Road", f("{fr:à Arrêt de bus : Walnut Road}"))
+        assertEquals("du Terminal de ferry de Gourock", f("{fr:de Terminal de ferry de Gourock}"))
+        assertEquals("a la Terminal de ferri de Gourock", f("{ca:a Terminal de ferri de Gourock}"))
     }
 }

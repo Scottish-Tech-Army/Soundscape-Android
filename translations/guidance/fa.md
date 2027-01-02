@@ -25,7 +25,7 @@ Things that already work:
 - «مختصر» (brief) for Quiet keeps it apart from «بی‌صدا» (silent).
 - There is no `fa.lproj`, so the Siri phrases stay in English.
 
-Questions: `docs/translation-questions/questions-fa.md` (Q1…Q13).
+Questions: `docs/translation-questions/questions-fa.md` (Q1…Q15).
 
 ## Glossary
 
@@ -70,7 +70,9 @@ Nothing yet.
 10. `osm_viewpoint` «منظره‌گاه»: sounds coined. «چشم‌انداز»?
 11. `osm_static_caravan` «کاروان ثابت» and `osm_caravan_site` «محل توقف کاروان»: «کاروان» is mostly a group of travellers or pilgrims.
 12. `terms_of_use_medical_safety_disclaimer`, clause (2): the Persian is condensed to "should not be used as a substitute" and drops "not designed or intended" and "judgment". Legal text, so not for a machine to change.
-13. Anything else.
+13. `callouts_verbosity_level_detailed` «مفصل», spoken alone: an unvowelled homograph (*mofassal* detailed, *mafsal* joint) that a voice may read as "joint". «پرجزئیات» or «با جزئیات کامل»? (heard on the test farm 2027-01-02)
+14. `osm_path` «باریکه‌راه»: rare and bookish. «مسیر پیاده» or «راه پیاده»? (heard on the test farm 2027-01-02)
+15. Anything else.
 
 ## Provenance
 

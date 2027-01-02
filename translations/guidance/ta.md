@@ -261,3 +261,5 @@ Not changed: `osm_boutique` and `osm_defibrillator` (Q15). The scavenger-hunt ca
 **2026-12-31 — route beacon callouts take the marker.** `RoutePlayer` now resolves grammar markers, so `behavior_scavenger_hunt_callout_next_flag` and `_short_route` say «{ta:%1$s இல்} பீக்கன் அமைக்கப்பட்டது…», as `action_beacon_started` does (TA-G3).
 
 **2027-01-02 — one-off faults heard on the test farm's phones, no speaker involved.** `directions_name_is_currently` (and the street-address one): «%1$s தற்போதைய தூரம்» → «%1$s வரை தற்போதைய தூரம்», so that the name is joined to the distance. AI, `unconfirmed`.
+
+**2027-01-02 — «இடையே» with datives, heard on the test farm's phones, no speaker involved.** `street_description_between`: «%2$s மற்றும் %3$s இடையே» → «{ta:%2$s-க்கு}ம் {ta:%3$s-க்கு}ம் இடையே», so that the app's own words read «நடைவழிக்கும் படிக்கட்டுகளுக்கும் இடையே». A Latin name keeps the ending apart: «Hope Street-க்கும்». AI, `unconfirmed`.
