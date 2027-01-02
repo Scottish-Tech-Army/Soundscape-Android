@@ -19,7 +19,7 @@ como os locais são descritos, vinte e um novos idiomas e uma longa lista de cor
 As notas de versões anteriores estão na página
 [Notas de lançamento da 1.x]({{ "/v1.0-release-notes.html" | relative_url }}).
 
-## Alterações na 2.0.135
+## Alterações na 2.0.136
 
 Estas são as alterações desde a versão de produção anterior, a 2.0.120.
 

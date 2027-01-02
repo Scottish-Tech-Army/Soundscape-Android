@@ -19,7 +19,7 @@ leírja, huszonegy új nyelv került be, és hosszú a javítások listája.
 A korábbi verziók megjegyzései a
 [Kiadási megjegyzések az 1.x-hez]({{ "/v1.0-release-notes.html" | relative_url }}) oldalon találhatók.
 
-## Változások a 2.0.135-ben
+## Változások a 2.0.136-ban
 
 Ezek a változások az előző éles verzió, a 2.0.120 óta.
 

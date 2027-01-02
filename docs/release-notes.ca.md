@@ -19,7 +19,7 @@ noves i una llarga llista de correccions.
 Les notes de versions anteriors són a la pàgina
 [Notes de la versió 1.x]({{ "/v1.0-release-notes.html" | relative_url }}).
 
-## Canvis a la 2.0.135
+## Canvis a la 2.0.136
 
 Aquests són els canvis des de la versió de producció anterior, la 2.0.120.
 

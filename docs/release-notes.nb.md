@@ -19,7 +19,7 @@ med feilrettinger.
 Merknader for eldre versjoner finnes på siden
 [Versjonsmerknader for 1.x]({{ "/v1.0-release-notes.html" | relative_url }}).
 
-## Endringer i 2.0.135
+## Endringer i 2.0.136
 
 Dette er endringene siden forrige produksjonsversjon, 2.0.120.
 

@@ -19,7 +19,7 @@ kraji, dodanih je enaindvajset novih jezikov in dolg je seznam popravkov.
 Opombe za starejše različice so na strani
 [Opombe ob izdajah 1.x]({{ "/v1.0-release-notes.html" | relative_url }}).
 
-## Spremembe v različici 2.0.135
+## Spremembe v različici 2.0.136
 
 To so spremembe od prejšnje produkcijske različice 2.0.120.
 

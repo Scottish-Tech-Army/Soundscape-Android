@@ -19,7 +19,7 @@ dvacet jedna nových jazyků a dlouhý seznam oprav.
 Poznámky ke starším verzím najdete na stránce
 [Poznámky k vydání pro 1.x]({{ "/v1.0-release-notes.html" | relative_url }}).
 
-## Změny ve verzi 2.0.135
+## Změny ve verzi 2.0.136
 
 Toto jsou změny od předchozí produkční verze 2.0.120.
 

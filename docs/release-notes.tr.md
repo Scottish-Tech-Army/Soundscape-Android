@@ -19,7 +19,7 @@ yeni dil ve uzun bir düzeltme listesi var.
 Daha eski sürümlerin notları
 [1.x sürüm notları]({{ "/v1.0-release-notes.html" | relative_url }}) sayfasında.
 
-## 2.0.135 sürümündeki değişiklikler
+## 2.0.136 sürümündeki değişiklikler
 
 Bunlar, bir önceki kararlı sürüm olan 2.0.120'den bu yana yapılan değişikliklerdir.
 

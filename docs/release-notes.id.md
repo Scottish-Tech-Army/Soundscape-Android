@@ -20,7 +20,7 @@ panjang.
 Catatan untuk versi lama ada di halaman
 [Catatan rilis untuk 1.x]({{ "/v1.0-release-notes.html" | relative_url }}).
 
-## Perubahan di 2.0.135
+## Perubahan di 2.0.136
 
 Inilah perubahan sejak rilis produksi sebelumnya, 2.0.120.
 

@@ -16,7 +16,7 @@ twenty-one new languages, and a long list of fixes.
 
 Notes for older versions are on the [Release notes for 1.x]({% link v1.0-release-notes.md %}) page.
 
-## Changes in 2.0.135
+## Changes in 2.0.136
 
 These are the changes since the previous production release, 2.0.120.
 

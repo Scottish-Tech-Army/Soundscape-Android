@@ -19,7 +19,7 @@ novi jezik i dug je popis ispravaka.
 Bilješke za starija izdanja nalaze se na stranici
 [Bilješke o izdanjima 1.x]({{ "/v1.0-release-notes.html" | relative_url }}).
 
-## Promjene u verziji 2.0.135
+## Promjene u verziji 2.0.136
 
 Ovo su promjene od prethodne produkcijske verzije 2.0.120.
 
