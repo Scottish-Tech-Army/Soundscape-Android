@@ -74,6 +74,13 @@ What doesn't count as an arm:
   its own pavement is detected by `isSidewalkConnector`, which checks every way at the far node.
 * A road `ref` counts as a name.
 
+**In a car park** (`GridState.isInCarPark`) a junction needs a way out as well: a street, or a way
+that leads to one or to a landmark (`intersectionMeetsRoadTier`). So does the way ahead
+(`minimumAheadTier`). Every row of spaces meets the next at a junction, and at the Detailed level
+each of them was announced. Underground car parks and the bays along a street don't count, because
+the user isn't walking across those, and nor does any car park while the user is on a street with a
+name.
+
 ## Pavements and cycle paths
 
 A way is treated as pavement (`Way.isSidewalkOrCrossing`) when any of these hold:
