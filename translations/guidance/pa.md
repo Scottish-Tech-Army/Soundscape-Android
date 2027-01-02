@@ -238,3 +238,5 @@ The app's own words need the oblique before a postposition («ਦਰਵਾਜ਼
 - `directions_ahead_road` (and 8 like it): «%1$s ਅੱਗੇ» → «ਅੱਗੇ: %1$s». Heard as: A footpath; go on by the steps, walking south.
 - `directions_name_is_currently` (and 1 like it): «{pa:%1$s|ਦੀ} ਮੌਜੂਦਾ ਦੂਰੀ %2$s ਹੈ।» → «%1$s ਇਸ ਵੇਲੇ ਇੰਨੀ ਦੂਰ ਹੈ: %2$s।». Heard as: The library's present distance is north-west; and 'the lane's address is 12 Main Street'.
 - `osm_restroom`: «ਪਖਾਨਾ» → «ਟਾਇਲਟ». Heard as: A latrine; the word also means excrement.
+
+**2027-01-02 — heard on the test farm's phones, no speaker involved.** The `directions_cardinal_*_bound` strings say «… ਵੱਲ ਜਾਣ ਵਾਲਾ»: «… ਜਾਣ ਲਈ» was heard as a purpose ("the stop is coming closer in order to go east"). AI, `unconfirmed`.

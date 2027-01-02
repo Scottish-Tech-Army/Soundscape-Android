@@ -217,3 +217,5 @@ The app's own words before a postposition («वाट वर», «फलाट 
 - `confect_name_to_via` (and 5 like it): «%1$s, {mr:%3$s|मार्गे} {mr:%2$s|कडे}» → «%1$s, %3$s पार करून {mr:%2$s|पर्यंत}». Heard as: A path, via steps (bare noun), towards Main Street, goes to the left.
 - `directions_away_from_settlement`: «{mr:%1$s|पासून} दूर, %2$s तुमच्या मागे» → «{mr:%1$s|पासून} दूर जात, %2$s तुमच्या मागे». Heard as: You are travelling north-east along the M80, far from Cumbernauld, 1.3 km behind you.
 - `street_description_intersection`: «%1$s च्या चौकाजवळ» → «%1$s यांच्या चौकाजवळ». Heard as: On Main Street, near the Station Road crossroads.
+
+**2027-01-02 — heard on the test farm's phones, no speaker involved.** The `directions_cardinal_*_bound` strings say «…कडे जाणारा»: «…कडे जाण्यासाठी» was heard as a purpose ("is coming near in order to go west"). AI, `unconfirmed`.

@@ -225,3 +225,5 @@ Dave approved changing the 16 «facing» strings, which are Microsoft's wording 
 - `relative_left_right_direction_behind` (and 2 like it): «bagved» → «bag dig». Heard as: a post box, 10 metres, behind it.
 
 **2026-12-31 — `check-translations.py` findings fixed, no speaker involved.** AI choices, `unconfirmed`. Two names were shared by two features: `osm_tax` «Skatterådgiver» → «Skatterådgivning» (`osm_tax_advisor` keeps the person), `osm_water_utility` «Vandværk» → «Vandforsyning» (`osm_water_works` keeps the plant).
+
+**2027-01-02 — heard on the test farm's phones, no speaker involved.** The five `_via` strings say «via en %2$s»: «Sti via Trappe» had no article. Trappe, tunnel and bro all take «en». AI, `unconfirmed`.
